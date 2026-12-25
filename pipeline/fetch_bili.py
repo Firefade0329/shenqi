@@ -8,6 +8,8 @@
 子命令:
   list                    列出 UP 主投稿（关键词「神奇」），与已有清单比对，报告新增 BV
   subtitles BV... | --new 逐分P取 cid → 字幕列表 → 下载，写 subtitles/ 与 subtitle_inventory.json
+                          （写入前先确认已登录；未登录直接停止，退出码 3）
+  check [BV...]           核对已登记视频的分P增减（只读，未登录可用）
 
 通用参数:
   --out DIR     输出根目录（默认仓库根）。指向临时目录可做不落仓库的验证。
@@ -55,12 +57,17 @@ class RiskControl(Exception):
     pass
 
 
+class LoginRequired(Exception):
+    """接口表示字幕需要登录才能查询：此时「没拿到」不等于「没有字幕」。"""
+
+
 class Client:
     def __init__(self, sleep=1.5, retries=3):
         self.sleep = sleep
         self.retries = retries
         self.sessdata = os.environ.get("BILI_SESSDATA", "").strip()
         self._mixin = None
+        self._login = None
         self._last = 0.0
         self.endpoints = set()
         self.requests = 0
@@ -123,13 +130,15 @@ class Client:
         # nav 未登录时 code=-101 但仍返回 wbi_img
         self.endpoints.add(EP_NAV)
         d = json.loads(self.get_raw(EP_NAV).decode("utf-8"))
+        self._login = bool(d["data"].get("isLogin"))
         return d["data"]
 
     def is_login(self):
-        try:
-            return bool(self.get_json_nav().get("isLogin"))
-        except Exception:
-            return False
+        """以 nav 的 isLogin 为准：Cookie 可能来自环境变量，也可能由代理在请求离开后附加，
+        还可能已经过期，所以不能只看本地有没有 SESSDATA。结果缓存。"""
+        if self._login is None:
+            self._login = bool(self.get_json_nav().get("isLogin"))
+        return self._login
 
     def sign(self, params):
         params = dict(params, wts=int(time.time()))
@@ -286,9 +295,12 @@ def fetch_video(cli, bvid, meta=None):
 
 
 def fetch_page_subtitle(cli, bvid, cid):
+    """返回 (lan, body)。接口声明 need_login_subtitle 时抛 LoginRequired，不当作「无字幕」。"""
     d = cli.get_json(EP_PLAYER, {"bvid": bvid, "cid": cid}, wbi=True,
                      referer=f"https://www.bilibili.com/video/{bvid}")
     subs = ((d or {}).get("subtitle") or {}).get("subtitles") or []
+    if not subs and (d or {}).get("need_login_subtitle"):
+        raise LoginRequired(f"{bvid} cid={cid}: 字幕需登录后才能查询")
     pick = next((s for s in subs if s.get("lan") == "ai-zh"), None) or \
         next((s for s in subs if s.get("lan", "").startswith("zh")), None)
     if not pick or not pick.get("subtitle_url"):
@@ -312,8 +324,10 @@ def lookup_meta(cli, bvid, cache):
 
 
 def cmd_subtitles(cli, args):
-    if not cli.sessdata:
-        print("[warn] 未设置 BILI_SESSDATA：ai-zh 字幕通常需要登录，结果可能全为无字幕", file=sys.stderr)
+    if not cli.is_login():
+        if not args.dry_run:
+            raise LoginRequired("当前未登录，拿不到 ai-zh 字幕；为避免把「需登录」误写成「无字幕」，已停止且未写任何文件")
+        print("[warn] 当前未登录：只核对分P，字幕状态可能显示为「需登录」", file=sys.stderr)
     bvids, meta = list(args.bvids), {}
     if args.new:
         res, _ = cmd_list(cli, argparse.Namespace(out=args.out, full=False, write=False,
@@ -324,11 +338,23 @@ def cmd_subtitles(cli, args):
     inv = load_json(p["inventory"], None)
     if inv is None:
         inv = load_json(paths(ROOT)["inventory"], []) if args.out == ROOT else []
+    known = {(e["bvid"], pg["cid"]): pg
+             for e in inv or load_json(paths(ROOT)["inventory"], []) for pg in e["pages"]}
     written, entries = {}, []
     for bvid in bvids:
         v = fetch_video(cli, bvid, meta.get(bvid) or (lambda b=bvid: lookup_meta(cli, b, meta)))
         for pg in v["pages"]:
-            lan, body = fetch_page_subtitle(cli, bvid, pg["cid"])
+            old = known.get((bvid, pg["cid"]), {})
+            try:
+                lan, body = fetch_page_subtitle(cli, bvid, pg["cid"])
+            except LoginRequired:
+                if not args.dry_run:
+                    raise
+                pg["has_subtitle"] = old.get("has_subtitle")
+                print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s 需登录，字幕状态未知")
+                continue
+            # has_audio/audio_file 等本脚本不产出的字段原样保留
+            pg.update({k: val for k, val in old.items() if k not in pg})
             if body:
                 fn = f"{bvid}_p{pg['page']}_{pg['cid']}.json"
                 doc = {"bvid": bvid, "title": v["title"], "page": pg["page"], "part": pg["part"],
@@ -340,7 +366,9 @@ def cmd_subtitles(cli, args):
                 pg.update(has_subtitle=True, sub_type=lan, sub_file=fn, items_count=len(body),
                           total_chars=sum(len(b.get("content", "")) for b in body))
             else:
-                pg["has_subtitle"] = False
+                pg.setdefault("has_subtitle", False)
+                if pg["has_subtitle"]:  # 已归档过字幕而本次没拿到：不降级，留给人工核对
+                    print(f"  [warn] {bvid} P{pg['page']} 本次未返回字幕，保留已归档记录", file=sys.stderr)
             print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s "
                   f"{'字幕 ' + lan + ' ' + str(pg.get('items_count')) + ' 条' if body else '无字幕（待 ASR）'}")
         entries.append(v)
@@ -349,6 +377,25 @@ def cmd_subtitles(cli, args):
     inv = entries + [e for e in inv if e["bvid"] not in done]
     written[p["inventory"]] = dump_json(p["inventory"], inv, args.dry_run)
     return {"bvids": bvids, "videos": entries}, written
+
+
+# ---------------------------------------------------------------- check
+def cmd_check(cli, args):
+    """核对已登记视频的分P是否有变化（只读，未登录可用）。"""
+    inv = {e["bvid"]: e for e in load_json(paths(ROOT)["inventory"], [])}
+    bvids = list(args.bvids) or list(inv)[:args.recent]
+    changed = []
+    for bvid in bvids:
+        now = {p["cid"]: p for p in cli.get_json(EP_PAGELIST, {"bvid": bvid}) or []}
+        old = {p["cid"]: p for p in inv.get(bvid, {}).get("pages", [])}
+        added = [now[c] for c in now if c not in old]
+        removed = [old[c] for c in old if c not in now]
+        if added or removed:
+            changed.append({"bvid": bvid, "added": [[p["page"], p["cid"], p["duration"]] for p in added],
+                            "removed": [[p["page"], p["cid"], p["duration"]] for p in removed]})
+        print(f"  {bvid} 登记 {len(old)}P / 现有 {len(now)}P  新增 {len(added)}  消失 {len(removed)}")
+    print(f"核对 {len(bvids)} 个 BV；分P有变化 {len(changed)} 个")
+    return {"checked": bvids, "changed": changed}, {}
 
 
 # ---------------------------------------------------------------- main
@@ -365,12 +412,12 @@ def write_manifest(args, cli, result, written, started):
            "finished_at": now.isoformat(timespec="seconds"),
            "args": {k: (_rel_out(v) if k == "out" else v)
                     for k, v in vars(args).items()},
-           "logged_in": bool(cli.sessdata), "endpoints": sorted(cli.endpoints),
+           "logged_in": cli._login, "endpoints": sorted(cli.endpoints),
            "requests": cli.requests,
            "result": {k: v for k, v in result.items() if k != "videos"},
            "outputs": {os.path.relpath(k, args.out).replace(os.sep, "/"): v
                        for k, v in sorted(written.items())}}
-    if args.dry_run:
+    if args.dry_run or args.cmd == "check":  # check 只读，不留文件
         print(json.dumps(rec, ensure_ascii=False, indent=2))
         return
     path = os.path.join(args.out, "runs", f"{started:%Y%m%d}_fetch", "manifest.json")
@@ -392,6 +439,9 @@ def main(argv=None):
     ps = sp.add_parser("subtitles", help="下载字幕并更新 subtitle_inventory.json")
     ps.add_argument("bvids", nargs="*")
     ps.add_argument("--new", action="store_true", help="处理 list 报告的全部新增 BV")
+    pc = sp.add_parser("check", help="核对已登记视频的分P增减（只读，未登录可用）")
+    pc.add_argument("bvids", nargs="*")
+    pc.add_argument("--recent", type=int, default=10, help="未指定 BV 时核对最近 N 个（默认 10）")
     args = ap.parse_args(argv)
     args.out = os.path.abspath(args.out)
     if args.cmd == "subtitles" and not (args.bvids or args.new):
@@ -399,7 +449,11 @@ def main(argv=None):
     cli = Client(sleep=args.sleep)
     started = _dt.datetime.now().astimezone()
     try:
-        result, written = (cmd_list if args.cmd == "list" else cmd_subtitles)(cli, args)
+        result, written = {"list": cmd_list, "subtitles": cmd_subtitles,
+                           "check": cmd_check}[args.cmd](cli, args)
+    except LoginRequired as e:
+        print(f"[stop] {e}", file=sys.stderr)
+        return 3
     except RiskControl as e:
         print(f"[stop] 触发风控，已停止：{e}\n  建议：稍后重试、加大 --sleep、确认 BILI_SESSDATA 有效。",
               file=sys.stderr)
