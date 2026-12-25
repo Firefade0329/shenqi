@@ -239,6 +239,8 @@ def evaluate(library):
     pos = {c['id']: i for i, c in enumerate(library)}
     index = Index(library)
     for name, rows in data['new_cards'].items():
+        # 故意写错的改写用 false_claim 存命题，免得全文搜索时被当成有出处的结论
+        rows = [dict(r, claim=r['false_claim']) if 'false_claim' in r else r for r in rows]
         usable = [r for r in rows if any(k in pos for k in r['expect'])]
         ranks = []
         for r in usable:
