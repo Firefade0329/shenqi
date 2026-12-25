@@ -26,6 +26,10 @@ def _sha256_text(s: str) -> str:
     return hashlib.sha256(s.encode('utf-8')).hexdigest()
 
 
+def _norm(s: str) -> str:
+    return re.sub(r'[\s，。、；：()（）,.;:！？、]', '', s)
+
+
 def entry_id(batch: str, stem: str, local_id: str, workorder_id: str) -> str:
     # local_id (c01, c02, ...) is only unique within one workorder, and one stem spans many
     # workorders, so the workorder id must be part of the entry id.
@@ -80,17 +84,18 @@ def verify_vod_entry(item: dict, batch: str, workorders_dir: Path, reviews_dir: 
         elif dec.get('verdict') != 'keep':
             errs.append(f'{wid}/{lid}: audit verdict is {dec.get("verdict")!r}, not keep')
 
-    # 验证引文在 source_file 中的存在性
-    src_file = ROOT / item['source_file']
-    if not src_file.exists():
-        errs.append(f'{wid}/{lid}: source_file {item["source_file"]} missing')
-    else:
-        raw_text = src_file.read_text(encoding='utf-8')
-        norm_raw = re.sub(r'[\s，。、；：()（）,.;:！？、]', '', raw_text)
-        for ev in item.get('evidence') or []:
-            norm_q = re.sub(r'[\s，。、；：()（）,.;:！？、]', '', ev.get('text', ''))
-            if norm_q not in norm_raw:
-                errs.append(f'{wid}/{lid}: quote not traceable in {item["source_file"]}')
+    # 引文和佐证引文都必须逐字存在于各自的源文件
+    quotes = [(item['source_file'], ev.get('text', '')) for ev in item.get('evidence') or []]
+    quotes += [(c['source_file'], c.get('text', '')) for c in item.get('corroboration') or []]
+    texts = {}
+    for src in dict.fromkeys([item['source_file']] + [s for s, _ in quotes]):
+        if not (ROOT / src).exists():
+            errs.append(f'{wid}/{lid}: source_file {src} missing')
+        else:
+            texts[src] = _norm((ROOT / src).read_text(encoding='utf-8'))
+    for src, text in quotes:
+        if src in texts and _norm(text) not in texts[src]:
+            errs.append(f'{wid}/{lid}: quote not traceable in {src}')
 
     return errs
 
@@ -123,6 +128,20 @@ def build_vod_entry(item: dict, batch: str):
         '_upstream_quote': quotes[0]['text'] if quotes else None,
     }
 
+    citations = [citation]
+    for i, c in enumerate(item.get('corroboration') or [], 1):
+        citations.append({
+            'id': f'{eid}#corroboration{i}',
+            'status': 'resolved_atom',
+            'role': 'corroboration',
+            'source_layers': ['official'] if 'transcripts_txt' in c['source_file'] else ['asr'],
+            'transcript_file': c['source_file'],
+            'bvid_stem': c['stem'],
+            'recorded_at': c.get('recorded_at'),
+            'quotes': [{'text': c['text'], 't_start': c.get('t_start'), 't_end': c.get('t_end')}],
+            '_upstream_quote': c['text'],
+        })
+
     entry = {
         'id': eid,
         'claim': item['claim'],
@@ -134,8 +153,8 @@ def build_vod_entry(item: dict, batch: str):
         'source_layer': source_layer,
         'source_layers': source_layers,
         'track': track,
-        'citations': [citation],
-        'source_files': [item['source_file']],
+        'citations': citations,
+        'source_files': list(dict.fromkeys(c['transcript_file'] for c in citations)),
         'origin': {
             'batch': batch,
             'stem': item.get('stem'),

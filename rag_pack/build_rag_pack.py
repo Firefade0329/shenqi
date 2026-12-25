@@ -12,6 +12,7 @@
 import hashlib
 import json
 import os
+import re
 from collections import Counter
 
 SRC = "kb_trial/curated_high_quality.json"
@@ -48,21 +49,19 @@ def collect_quotes(entry):
                 "transcript_file": cit.get("transcript_file"),
                 "window_id": cit.get("window_id"),
                 "citation_status": cit.get("status"),
+                **({"role": cit["role"]} if cit.get("role") else {}),
             })
     return quotes
 
 
 def first_source_url(entry):
+    """第一条录播引文的链接，带分P和秒数。分P取自逐字稿文件名 {BV}_p{分P}_{cid}。"""
     for cit in entry.get("citations", []):
-        bv = cit.get("bvid_stem")
-        t = None
-        for q in cit.get("quotes", []):
-            if q.get("t_start") is not None:
-                t = int(q["t_start"])
-                break
-        if bv:
-            bv_id = bv.split("_")[0]
-            return f"https://bilibili.com/video/{bv_id}" + (f"?t={t}" if t else "")
+        m = re.match(r"(BV\w+?)_p(\d+)_", os.path.basename(cit.get("transcript_file") or ""))
+        if not m:
+            continue
+        t = next((int(q["t_start"]) for q in cit.get("quotes", []) if q.get("t_start") is not None), 0)
+        return f"https://www.bilibili.com/video/{m[1]}?p={m[2]}" + (f"&t={t}" if t else "")
     return None
 
 
