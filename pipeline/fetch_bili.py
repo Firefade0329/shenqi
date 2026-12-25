@@ -7,8 +7,9 @@
 
 子命令:
   list                    列出 UP 主投稿（关键词「神奇」），与已有清单比对，报告新增 BV
-  subtitles BV... | --new 逐分P取 cid → 字幕列表 → 下载，写 subtitles/ 与 subtitle_inventory.json
-                          （写入前先确认已登录；未登录直接停止，退出码 3）
+  subtitles BV... | --new | --recheck
+                          逐分P取 cid → 字幕列表 → 下载，写 subtitles/ 与 subtitle_inventory.json
+                          （写入前先确认已登录；未登录直接停止，退出码 3；已归档的字幕不重抓）
   check [BV...]           核对已登记视频的分P增减（只读，未登录可用）
 
 通用参数:
@@ -254,8 +255,10 @@ def fetch_page_subtitle(cli, bvid, cid):
         raise LoginRequired(f"{bvid} cid={cid}: 字幕需登录后才能查询")
     pick = next((s for s in subs if s.get("lan") == "ai-zh"), None) or \
         next((s for s in subs if s.get("lan", "").startswith("zh")), None)
-    if not pick or not pick.get("subtitle_url"):
+    if not pick:
         return None, None
+    if not pick.get("subtitle_url"):  # 有字幕条目却没给地址：不能当作「确认无字幕」
+        raise RuntimeError(f"{bvid} cid={cid}: 字幕条目缺少下载地址")
     url = pick["subtitle_url"]
     url = "https:" + url if url.startswith("//") else url
     cli.endpoints.add("aisubtitle.hdslb.com (subtitle_url)")
@@ -263,12 +266,22 @@ def fetch_page_subtitle(cli, bvid, cid):
     return pick["lan"], body
 
 
-def pending_videos(out, extra=()):
-    """extra（刚列出的新投稿）加投稿清单里，subtitle_inventory.json 还没有的视频，即尚未抓取分P/字幕。"""
+def pending_videos(out):
+    """投稿清单已登记、subtitle_inventory.json 还没有的视频，即尚未抓取分P/字幕。"""
     base = out if os.path.exists(paths(out)["search"]) else ROOT
     have = {e["bvid"] for b in {base, out} for e in load_json(paths(b)["inventory"], [])}
-    videos = list(extra) + load_json(paths(base)["search"], {}).get("videos", [])
-    return [v for v in videos if v["bvid"] not in have]
+    return [v for v in load_json(paths(base)["search"], {}).get("videos", []) if v["bvid"] not in have]
+
+
+def recheck_videos(inv):
+    """还有分P没有字幕的已登记视频：从未在登录状态查过的在前，其余按上次检查日期从早到晚。"""
+    todo = []
+    for e in inv:
+        dates = [p.get("subtitle_checked_at", "") for p in e["pages"]
+                 if not p["has_subtitle"] and not p.get("missing_at_source")]
+        if dates:
+            todo.append((min(dates), e["bvid"]))
+    return [b for _, b in sorted(todo, key=lambda x: x[0])]
 
 
 def fetch_entry(cli, args, bvid, meta, known):
@@ -278,16 +291,19 @@ def fetch_entry(cli, args, bvid, meta, known):
     v = fetch_video(cli, bvid, meta)
     for pg in v["pages"]:
         old = known.get((bvid, pg["cid"]), {})
+        # has_audio/audio_file 等本脚本不产出的字段原样保留
+        pg.update({k: val for k, val in old.items() if k not in pg and k != "missing_at_source"})
+        if pg.get("has_subtitle"):  # 已归档：不重复请求，也不覆盖（甄选库引文按已归档的逐字稿校验）
+            print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s 字幕已归档，跳过")
+            continue
         try:
             lan, body = fetch_page_subtitle(cli, bvid, pg["cid"])
         except LoginRequired:
             if not args.dry_run:
                 raise
-            pg["has_subtitle"] = old.get("has_subtitle")
             print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s 需登录，字幕状态未知")
             continue
-        # has_audio/audio_file 等本脚本不产出的字段原样保留
-        pg.update({k: val for k, val in old.items() if k not in pg and k != "missing_at_source"})
+        pg["subtitle_checked_at"] = _dt.date.today().isoformat()
         if body:
             fn = f"{bvid}_p{pg['page']}_{pg['cid']}.json"
             docs[fn] = {"bvid": bvid, "title": v["title"], "page": pg["page"], "part": pg["part"],
@@ -297,11 +313,9 @@ def fetch_entry(cli, args, bvid, meta, known):
             pg.update(has_subtitle=True, sub_type=lan, sub_file=fn, items_count=len(body),
                       total_chars=sum(len(b.get("content", "")) for b in body))
         else:
-            pg.setdefault("has_subtitle", False)
-            if pg["has_subtitle"]:  # 已归档过字幕而本次没拿到：不降级，留给人工核对
-                print(f"  [warn] {bvid} P{pg['page']} 本次未返回字幕，保留已归档记录", file=sys.stderr)
+            pg["has_subtitle"] = False
         print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s "
-              f"{'字幕 ' + lan + ' ' + str(pg.get('items_count')) + ' 条' if body else '无字幕（待 ASR）'}")
+              f"{'字幕 ' + lan + ' ' + str(pg['items_count']) + ' 条' if body else '确认无字幕（待 ASR）'}")
     # 补档/替换视频会让已登记的 cid 从 B 站消失：旧记录和已归档文件保留，只加标记
     now = {pg["cid"] for pg in v["pages"]}
     for (b, cid), old in known.items():
@@ -320,21 +334,22 @@ def cmd_subtitles(cli, args):
     listed = (load_json(p["search"], None) or load_json(paths(ROOT)["search"], {})).get("videos", [])
     bvids = list(args.bvids)
     if args.new:
-        res, _ = cmd_list(cli, argparse.Namespace(out=args.out, full=False, write=False,
-                                                  dry_run=True))
-        listed = res["videos"] + listed
-        bvids += [v["bvid"] for v in pending_videos(args.out, res["videos"]) if v["bvid"] not in bvids]
-        print(f"待抓取 {len(bvids)} 个 BV（含已登记未抓取）")
-        if args.limit:
-            bvids = bvids[:args.limit]
-    inv = load_json(p["inventory"], None)
-    if inv is None:
-        inv = load_json(paths(ROOT)["inventory"], []) if args.out == ROOT else []
-    known = {(e["bvid"], pg["cid"]): pg
-             for e in inv or load_json(paths(ROOT)["inventory"], []) for pg in e["pages"]}
+        bvids += [v["bvid"] for v in pending_videos(args.out) if v["bvid"] not in bvids]
+        print(f"待抓取 {len(bvids)} 个 BV（已登记、尚未抓取）")
+    inv = load_json(p["inventory"], [])
+    # 临时目录里还没有的 BV 沿用仓库里的登记
+    have = {e["bvid"] for e in inv}
+    archived = inv + [e for e in load_json(paths(ROOT)["inventory"], []) if e["bvid"] not in have]
+    if args.recheck:
+        bvids += [b for b in recheck_videos(archived) if b not in bvids]
+        print(f"待补查 {len(bvids)} 个 BV（含没有字幕的分P）")
+    if args.limit:
+        bvids = bvids[:args.limit]
+    known = {(e["bvid"], pg["cid"]): pg for e in archived for pg in e["pages"]}
     # 顺序跟投稿清单（新→旧）一致，分批补抓时也不会乱；清单里没有的置前
-    meta = {v["bvid"]: v for v in listed}
-    order = {b: i for i, b in enumerate(meta)}
+    order = {v["bvid"]: i for i, v in enumerate(listed)}
+    meta = {e["bvid"]: {"title": e["title"], "created": e["pubdate"]} for e in archived}
+    meta.update({v["bvid"]: v for v in listed})
     written, result = {}, {"bvids": [], "videos": []}
     for i, bvid in enumerate(bvids):
         try:
@@ -432,15 +447,16 @@ def main(argv=None):
     pl.add_argument("--write", action="store_true", help="把新增条目并入 all_search_videos.json")
     ps = sp.add_parser("subtitles", help="下载字幕并更新 subtitle_inventory.json")
     ps.add_argument("bvids", nargs="*")
-    ps.add_argument("--new", action="store_true", help="处理全部新增 BV，以及已登记但尚未抓取的 BV")
-    ps.add_argument("--limit", type=int, default=0, help="本次最多处理 N 个 BV（默认不限），余下的下次 --new 继续")
+    ps.add_argument("--new", action="store_true", help="处理 list --write 已登记、尚未抓取的 BV（不请求投稿列表）")
+    ps.add_argument("--recheck", action="store_true", help="补查还有分P没有字幕的已登记视频，从未查过的在前")
+    ps.add_argument("--limit", type=int, default=0, help="本次最多处理 N 个 BV（默认不限），余下的下次继续")
     pc = sp.add_parser("check", help="核对已登记视频的分P增减（只读，未登录可用）")
     pc.add_argument("bvids", nargs="*")
     pc.add_argument("--recent", type=int, default=10, help="未指定 BV 时核对最近 N 个（默认 10）")
     args = ap.parse_args(argv)
     args.out = os.path.abspath(args.out)
-    if args.cmd == "subtitles" and not (args.bvids or args.new):
-        ap.error("subtitles 需要 BV 号或 --new")
+    if args.cmd == "subtitles" and not (args.bvids or args.new or args.recheck):
+        ap.error("subtitles 需要 BV 号、--new 或 --recheck")
     cli = Client(sleep=args.sleep)
     started = _dt.datetime.now().astimezone()
     try:
