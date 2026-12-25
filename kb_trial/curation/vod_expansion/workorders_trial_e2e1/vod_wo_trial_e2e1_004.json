@@ -1,0 +1,121 @@
+{
+  "workorder_id": "vod_wo_trial_e2e1_004",
+  "batch": "trial_e2e1",
+  "stem": "BV1dVcbzFEdd_p2_35992767409",
+  "bvid": "BV1dVcbzFEdd",
+  "recorded_at": "2026-02-11",
+  "parent_idx": 4,
+  "parent_topic": "望的假棋放置限制",
+  "chapter": {
+    "title": "望的假棋与静止弹道答疑",
+    "kind": "qa",
+    "start": 811,
+    "end": 861
+  },
+  "window": {
+    "start": 781,
+    "end": 891
+  },
+  "source_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1dVcbzFEdd_p2_35992767409:p4:a0:f4bda7e3",
+      "proposition": "望的假棋是静止弹道，与伊内丝的影哨同类",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [],
+      "applies_to": "望",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 814,
+          "end": 827,
+          "quote": "那个假骑是静止单道 静止弹道的话 他就和伊内丝的影哨一样"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1dVcbzFEdd_p2_35992767409:p4:a1:e1ad4777",
+      "proposition": "望的假棋所在位置不能重复放假棋，但可以放真棋；阻止重复放置的原因是假棋会被记录",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [
+        "目标位置已有假棋"
+      ],
+      "applies_to": "望",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 827,
+          "end": 832,
+          "quote": "假棋是不能重复下假棋的"
+        },
+        {
+          "start": 832,
+          "end": 844,
+          "quote": "假席上可以重复下真奇假骑是会被记录下 那个就是他阻止你下假棋的"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 785,
+      "time": "13:05",
+      "text": "唉我并不想乱填东西"
+    },
+    {
+      "t": 790,
+      "time": "13:10",
+      "text": "这小红点怎么能消"
+    },
+    {
+      "t": 811,
+      "time": "13:31",
+      "text": "小红点"
+    },
+    {
+      "t": 814,
+      "time": "13:34",
+      "text": "那个假骑是静止单道 静止弹道的话 他就和伊内丝的影哨一样 一个影哨 你下棋能有什么问题呢 不是甲齐上不能重复下假棋"
+    },
+    {
+      "t": 827,
+      "time": "13:47",
+      "text": "假棋是不能重复下假棋的"
+    },
+    {
+      "t": 832,
+      "time": "13:52",
+      "text": "假席上可以重复下真奇假骑是会被记录下 那个就是他阻止你下假棋的"
+    },
+    {
+      "t": 844,
+      "time": "14:04",
+      "text": "这都谁啊"
+    },
+    {
+      "t": 848,
+      "time": "14:08",
+      "text": "看一下不"
+    },
+    {
+      "t": 861,
+      "time": "14:21",
+      "text": "这是黑键"
+    },
+    {
+      "t": 866,
+      "time": "14:26",
+      "text": "我们看一下是不是 现在还是不是当初潮汐测的是"
+    },
+    {
+      "t": 887,
+      "time": "14:47",
+      "text": "我们前五个就过去啊"
+    }
+  ],
+  "source_sha256": "0524f41200c2d040551dfd3ca5f6591148a49eaa7e90358fb61900b884b6ff72"
+}

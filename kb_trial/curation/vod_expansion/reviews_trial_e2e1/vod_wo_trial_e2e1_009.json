@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_trial_e2e1_009",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "trial_e2e1",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "50eae382d8410e8702328e241f091216951de9dd148928ef3d7d805560c01386",
+  "reviewed_at": "2026-12-25T22:28:38+00:00",
+  "source_sha256": "38d1c92b7f1bff20cad3632634829a764032478ccc081ebddc0099bd5714319f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "卡夫卡的索敌检测（语境为施加睡眠）固定在部署后一帧进行，由逻辑帧计时。",
+      "subject": "卡夫卡的部署后索敌检测",
+      "condition": "卡夫卡部署后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "就是你可以认为他是从逻辑帧上走的 这个索敌卡夫卡就固定部署后一帧进行检测",
+          "t_start": 162,
+          "t_end": 170
+        }
+      ],
+      "reason": "原文给出主体、时点和「固定」的定性，参数完整。另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」同向佐证。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。",
+      "limitations": [
+        "原文没有点明是哪个技能；「用于施加睡眠」由同句对夜半「开技能之后多少帧去睡」的类比及上述另一录播补出。",
+        "帧数以部署当帧为第 0 帧计，这一口径来自 BV1qArGBPEQ8_p2，本场未说明。"
+      ],
+      "rewritten": true
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "夜半固定在开技能后若干帧施加睡眠",
+      "verdict": "reject",
+      "reason": "Gate 3 不通过：关键参数缺失，原文只说「固定开技能之后多少帧去睡」，没有给出帧数，「若干帧」不可用。库内 window:w000006#r0 已有带参数的同一机制（夜半开技能后第 16 帧施加睡眠），实质重复且信息更少。",
+      "failed_gates": [
+        "G3"
+      ],
+      "duplicate_of": [
+        "window:w000006#r0"
+      ]
+    }
+  ],
+  "review_note": "卡夫卡一条参数完整，保留；夜半一条缺帧数，且库内已有「第 16 帧」。"
+}
