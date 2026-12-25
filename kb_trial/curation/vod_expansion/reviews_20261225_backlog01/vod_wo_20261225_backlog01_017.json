@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_017",
+  "batch": "20261225_backlog01",
+  "stem": "BV1aTeV6yENP_p1_41898214714",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "0d26bef0ea9ac54efa0955f83459fba6412b55353681cd738b3075e6b116b950",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按0.8的移速推算，紧急远北猎场的羊出生后走到拐角格需要150帧，也就是五秒整；向上取整认为是151帧",
+      "verdict": "pending",
+      "reason": "算式对不上：原文「1.95个」「乘30+2.7加3.75」。若按 0.8×0.5=0.4 格/秒计，1.95÷0.4×30=146.25，加 3.75 正好是 150，2.7 没有着落；150 已是整数，「向上取整认为是151帧」又与 07:21、07:32 沿用的 150 帧不一致。缺：2.7 和 3.75 的含义、拐角格的坐标、最终采用 150 还是 151 帧，需看画面核对。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "紧急远北猎场用酒神的猫勾羊时，主播推得应该在羊出生150帧之后撤猫，并说150帧已经卡到极限值",
+      "verdict": "reject",
+      "reason": "「我应该在150帧之后撤」是推算中的计划，依赖本单 c01 尚未核实的 150 帧，没有给出撤退结果；07:32 随后又改成要在出生之前操作。属未闭合推导（Gate 4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

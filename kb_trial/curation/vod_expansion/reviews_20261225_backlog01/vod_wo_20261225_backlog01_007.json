@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_007",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "160ba0ce148499bef467376f93d8316c4baf7ad457612bd4a7d4ac470e444422",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "波卜在 3N+2 帧部署时，索敌帧落在 3N+1 系，例如第 1、4、7、10 帧。",
+      "subject": "波卜的索敌帧",
+      "condition": "波卜在 3N+2 帧部署，且尚未因断开攻击而使索敌帧平移",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "3N加二帧部署索敌帧在3N加一系",
+          "t_start": 2082,
+          "t_end": 2092
+        },
+        {
+          "text": "比如说这样在147十这些",
+          "t_start": 2092,
+          "t_end": 2121
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "在那个部署下去32帧之后 第一次抬手 那个叫冷却制索敌",
+          "t_start": 2143,
+          "t_end": 2157
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "他这里部署实际上是29帧部署的 然后部署之后32帧 索敌决定了索敌帧是3N加一帧",
+          "t_start": 2396,
+          "t_end": 2407
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "A了一串之后的话断了 然后索敌帧变成3+2帧",
+          "t_start": 2407,
+          "t_end": 2425
+        }
+      ],
+      "reason": "原话直接给出部署帧与索敌帧的余数对应。同一场录播 P3 说明部署后 32 帧第一次索敌，29 帧部署则索敌帧为 3N+1，两处吻合（29+32=61=3×20+1）。34:42 的「14797十」含多余的「97」，帧数举例改用 34:52 的「147十」。库内无波卜部署帧与索敌帧的对应关系。",
+      "limitations": [
+        "帧数按一秒 30 帧的秒内帧编号计。",
+        "断开攻击之后索敌帧会平移，不再适用。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}
