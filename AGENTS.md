@@ -71,7 +71,7 @@ shenqi/
 ├── workbench/              # [产品化/draft] 工作台前端模板与逻辑（template.html + app.js），产物输出至 dist/mechanics-workbench/index.html（dist/ 已被 .gitignore 忽略）
 ├── asr/                    # [实验性/独立层] 本地/云端 ASR 脚本集中目录（2026-10 由根目录迁入）：local_asr_pipeline / batch_vad_analysis / batch_asr_transcribe / benchmark_ground_truth（需 funasr/numpy/av）、plan_cloud_clips / cut_cloud_clips / transcribe_cloud / retry_failed_clips / audit_timeline；一律从仓库根目录运行，如 `python asr/plan_cloud_clips.py`
 ├── qq/                     # [补充语料] QQ 群聊管线脚本集中目录（2026-10 由根目录迁入）：qq_clean_pipeline、qq_cards_*（export/pack/validate/repair/merge/ingest_* 等）、qq_drop_xiaoxiao、local_ids、xp_rank/xp_page；输入均在 qq_info/（gitignore），从仓库根目录运行，如 `python qq/qq_cards_validate.py`
-├── tools/                  # [发布校验] stats.py（统一统计并刷新文档数字，--check 校验）、validate_release.py（只用已提交文件的结构+引文校验）、check_json.py（全库 JSON/JSONL 解析）
+├── tools/                  # [发布校验] stats.py（统一统计并刷新文档数字，--check 校验）、validate_release.py（只用已提交文件的结构+引文校验）、check_json.py（全库 JSON/JSONL 解析）、progress.py（每个分P处理到哪一步，由已提交文件推出）
 ├── .github/workflows/ci.yml # [CI] 推送/PR 时跑上述校验 + py_compile + 清洗/词表可复现性
 ├── LICENSE                 # 代码许可：MIT
 ├── LICENSE-CONTENT         # 内容许可（知识库/逐字稿/词表/报告）：CC BY-NC-SA 4.0
