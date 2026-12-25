@@ -74,7 +74,7 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
-| 逐字稿 / 清洗字幕 / 原始字幕 | 71 / 71 / 71 个分P文件 |
+| 逐字稿 / 清洗字幕 / 原始字幕 | 82 / 82 / 82 个分P文件 |
 | `curated_high_quality.json` sha256（LF） | `442eb190796742816181d51d3517d7efc8b00a3c9104bdac64cee66ac0442834` |
 | 同上（CRLF 工作区口径） | `cb079878cdde9c2b5c0a66cc814038d5d815c648b69252cc6c9489433dc9ba41` |
 <!-- stats:end -->

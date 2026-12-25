@@ -1,0 +1,99 @@
+{
+  "bvid": "BV1cjHK6GEE8",
+  "title": "【神祇读神奇】先看韭姐，再看鹰角│20261024直播",
+  "batch": null,
+  "purpose": "登录后首次真实入库：抓取、清洗、提炼",
+  "stems": [
+    "BV1cjHK6GEE8_p2_43015996653",
+    "BV1cjHK6GEE8_p4_43016522862",
+    "BV1cjHK6GEE8_p5_43016651641",
+    "BV1cjHK6GEE8_p7_43017176768",
+    "BV1cjHK6GEE8_p8_43017308723",
+    "BV1cjHK6GEE8_p9_43017633912",
+    "BV1cjHK6GEE8_p10_43018489599",
+    "BV1cjHK6GEE8_p12_43019206863",
+    "BV1cjHK6GEE8_p13_43019603898",
+    "BV1cjHK6GEE8_p16_43020388837",
+    "BV1cjHK6GEE8_p17_43042406840"
+  ],
+  "pages_pending_asr": [
+    "BV1cjHK6GEE8_p1_43015865122",
+    "BV1cjHK6GEE8_p3_43016061019",
+    "BV1cjHK6GEE8_p6_43017044861",
+    "BV1cjHK6GEE8_p11_43019013691",
+    "BV1cjHK6GEE8_p14_43019929810",
+    "BV1cjHK6GEE8_p15_43020320965"
+  ],
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "由 Claude Code 项目线程直接通读 11 份逐字稿，未调用外部或付费 API；没有候选，所以没有运行切窗和原子化脚本。"
+  },
+  "result": {
+    "candidates": 0,
+    "atoms": 0,
+    "workorders": 0,
+    "reason": "没有一处能构成对象、条件、结论齐全且可由原文支持的机制规则。官方前瞻直播的原声不是主播本人的结论，不提炼。"
+  },
+  "pages": [
+    {
+      "stem": "BV1cjHK6GEE8_p2_43015996653",
+      "candidates": 0,
+      "reason": "看直播时的零散反应，无机制内容"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p4_43016522862",
+      "candidates": 0,
+      "reason": "主要是官方前瞻直播的播报（节目原声），不是主播本人的话；主播只有几句反应"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p5_43016651641",
+      "candidates": 0,
+      "reason": "官方前瞻直播的抽奖环节原声"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p7_43017176768",
+      "candidates": 0,
+      "reason": "官方前瞻直播的新手任务与奖励介绍原声"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p8_43017308723",
+      "candidates": 0,
+      "reason": "官方前瞻直播的抽奖与特别招募介绍原声"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p9_43017633912",
+      "candidates": 0,
+      "reason": "官方前瞻直播的漫画、周边、线下活动介绍原声"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p10_43018489599",
+      "candidates": 0,
+      "reason": "共 4 条字幕，是词条描述的片段，没有对象和条件"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p12_43019206863",
+      "candidates": 0,
+      "reason": "实测「充能」和「掉层」时的短句，没说出关卡、对象和结论"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p13_43019603898",
+      "candidates": 0,
+      "reason": "逐帧观察时的短句，指代全靠画面"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p16_43020388837",
+      "candidates": 0,
+      "reason": "共 3 条字幕，无机制内容"
+    },
+    {
+      "stem": "BV1cjHK6GEE8_p17_43042406840",
+      "candidates": 0,
+      "reason": "实测灼燃损伤时的短句。[00:06]–[00:15]、[03:49]、[09:47] 提到灼燃损伤附带、10% 灼燃损伤和「暴跳 7000 固定伤害」，但没说出伤害来源、对象和条件，且前后没有结论；[02:45]–[02:52] 问层数上限，本人答「看不出来上限」"
+    }
+  ],
+  "followups": [
+    "6 个待转写分P合计 454 秒。已试过下载 P1 音频，媒体服务器返回 567（TencentEdgeOne 安全策略拦截），已停止，未改换请求方式",
+    "P10、P12、P13、P17 是看画面做的新合约实测，若以后补视觉材料可重看；仅凭字幕不要补写对象和数值"
+  ]
+}
