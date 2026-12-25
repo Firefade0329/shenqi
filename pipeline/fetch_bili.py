@@ -286,7 +286,9 @@ def fetch_page_subtitle(cli, bvid, cid):
     url = pick["subtitle_url"]
     url = "https:" + url if url.startswith("//") else url
     cli.endpoints.add("aisubtitle.hdslb.com (subtitle_url)")
-    body = parse_json(cli.get_raw(url), f"{bvid} cid={cid} 字幕文件").get("body") or []
+    body = parse_json(cli.get_raw(url), f"{bvid} cid={cid} 字幕文件").get("body")
+    if not isinstance(body, list):  # 有字幕条目，内容却没有正文：是坏数据，不能当作「确认无字幕」
+        raise RuntimeError(f"{bvid} cid={cid}: 字幕文件缺少正文")
     return pick["lan"], body
 
 
