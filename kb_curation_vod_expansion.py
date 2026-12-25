@@ -365,6 +365,25 @@ def converge_batch(batch: str, approve: bool = False):
                     quote_ok = False
                     errors.append(f"{wid}/{lid}: 引文在逐字稿中未找到逐字匹配: {qtext[:30]}...")
 
+            # 佐证引文：来自其他分P，只补主体、条件或口径，同样须逐字存在
+            corroboration = []
+            for q in cl.get("corroboration", []):
+                c_stem, qtext = q.get("stem", ""), q.get("text", "")
+                c_src, _, c_raw = load_transcript(c_stem)
+                norm_q = re.sub(r"[\s，。、；：()（）,.;:！？、]", "", qtext)
+                if not norm_q or norm_q not in re.sub(r"[\s，。、；：()（）,.;:！？、]", "", c_raw):
+                    quote_ok = False
+                    errors.append(f"{wid}/{lid}: 佐证引文在 {c_stem} 中未找到逐字匹配: {qtext[:30]}...")
+                    continue
+                corroboration.append({
+                    "stem": c_stem,
+                    "source_file": c_src,
+                    "recorded_at": BVID_DATE.get(c_stem.split("_")[0]),
+                    "text": qtext,
+                    "t_start": q.get("t_start"),
+                    "t_end": q.get("t_end"),
+                })
+
             if not quote_ok:
                 decisions.append({
                     "workorder": wid,
@@ -408,6 +427,7 @@ def converge_batch(batch: str, approve: bool = False):
                 "evidence_sha256": ev_sha,
                 "reviewer_model": reviewer_model,
                 "reason": cl.get("reason", "审读通过"),
+                **({"corroboration": corroboration} if corroboration else {}),
             })
 
         # 检查 excluded

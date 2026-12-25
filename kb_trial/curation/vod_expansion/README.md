@@ -52,6 +52,7 @@ python kb_curation_vod_expansion.py export --stem <STEM> --batch <BATCH_ID>
 python kb_curation_vod_expansion.py converge --batch <BATCH_ID>
 ```
 - 逐条校验 `source_sha256` 字节匹配，校验每条 quote 逐字存在于逐字稿，产出 `audit_decisions_{batch}.json` 与 `approved_manifest_{batch}.json`（状态默认为 `proposed_pending_parent_approval`）。
+- 回执里可选的 `corroboration`（佐证引文）按各自的 `stem` 逐字校验，并入后成为条目的附加 `citations`，带 `role: "corroboration"`；`rag_pack` 的引文同样带这个标记。
 
 ### 步骤 4: 父审核与合并并入
 - 人工或父代理抽查验收后将清单状态标为 `approved`。

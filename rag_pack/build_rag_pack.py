@@ -49,6 +49,7 @@ def collect_quotes(entry):
                 "transcript_file": cit.get("transcript_file"),
                 "window_id": cit.get("window_id"),
                 "citation_status": cit.get("status"),
+                **({"role": cit["role"]} if cit.get("role") else {}),
             })
     return quotes
 
