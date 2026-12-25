@@ -1,0 +1,26 @@
+{
+  "workorder_id": "vod_wo_trial_e2e1_005",
+  "stem": "BV1dVcbzFEdd_p2_35992767409",
+  "batch": "trial_e2e1",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "50eae382d8410e8702328e241f091216951de9dd148928ef3d7d805560c01386",
+  "reviewed_at": "2026-12-25T22:28:38+00:00",
+  "source_sha256": "a08231477678f367a577119fcdcc535067ab894315e037c42200c81ac0f2db93",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "黑键零帧开技能时在第六帧抬手，晚一帧开技能仍在同一帧抬手，与三帧索敌冷却下应在不同帧抬手的预期不符",
+      "verdict": "reject",
+      "reason": "Gate 1、Gate 4 不通过：这是画面依赖的实测过程记录。「第六帧」的计数起点（某一费内第六帧，还是开技能后第六帧）原文没有口述，敌人进入范围的时刻也只在画面里；候选写成「零帧开技能时在第六帧抬手」容易被读成开技能后第六帧，而主播要说明的是推迟开技能后抬手仍落在同一绝对帧。[18:53]「我再晚一帧开技能还是会这一帧抬手」说在第三次测试之前，属预测。其结论（黑键不受三帧索敌冷却约束）由 vod_wo_trial_e2e1_008/c01 承接，本条只作为该结论的实验依据。",
+      "failed_gates": [
+        "G1",
+        "G4"
+      ],
+      "duplicate_of": []
+    }
+  ],
+  "review_note": "实测过程，不是可独立检索的规则；作为 008/c01 的跨分P依据引用，不单独入库。"
+}

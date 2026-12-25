@@ -1,0 +1,37 @@
+{
+  "workorder_id": "vod_wo_trial_e2e1_014",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "trial_e2e1",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "50eae382d8410e8702328e241f091216951de9dd148928ef3d7d805560c01386",
+  "reviewed_at": "2026-12-25T22:28:38+00:00",
+  "source_sha256": "4e1974809183ac0b42a56efdee54c3ec93347386f2f84063eb511fa85188d196",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3（Mon3tr）阻挡敌人时与领主分支一样，走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+      "subject": "M3（Mon3tr）的阻挡抬手",
+      "condition": "M3 处于可阻挡形态并阻挡到敌人时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "他是因为阻挡不走索敌帧会直接抬手 这样一个逻辑 也包括M3",
+          "t_start": 757,
+          "t_end": 772
+        }
+      ],
+      "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」同向佐证。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。",
+      "limitations": [
+        "本场没有说明 M3 的形态或技能；BV1jd3m68E6f_p1 [14:35] 限定为三技能下地时，使用时应按该条件理解。",
+        "「立刻重置平A」原文只用于领主，未写入 M3 命题。",
+        "属库内 fc1:索敌-20-14#r5（大部分干员即使阻挡了也仍走三帧索敌）的例外，不构成矛盾；qq_expansion:w001769:c02 称该机制「一般干员没有」，也未点名 M3。"
+      ],
+      "rewritten": true
+    }
+  ],
+  "excluded": [],
+  "review_note": "领主部分重复，只保留 M3 这一增量；候选把「领主阻挡敌人」写反成「领主被阻挡」，已更正。"
+}
