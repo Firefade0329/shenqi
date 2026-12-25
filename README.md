@@ -74,7 +74,8 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
-| 逐字稿 / 清洗字幕 / 原始字幕 | 82 / 82 / 82 个分P文件 |
+| 分P字幕状态 | 有字幕 181、确认无字幕 24 |
+| 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
 | `curated_high_quality.json` sha256（LF） | `27cb5f6195beadb3136a6d88d262ee5c55a83aea37ba80d2f093020e9782842e` |
 | 同上（CRLF 工作区口径） | `64cbcbc7622d898f4ca747c08cfd52c2166eb1d5d943206ae0ecc3bc2050a233` |
 <!-- stats:end -->
@@ -117,6 +118,7 @@ python kb_curated_search.py "索敌帧 远程抬手"   # BM25 检索甄选层
 python kb_curated_search.py --self-test         # 甄选层自检
 python tools/validate_release.py                # 结构 + 引文校验（只用已提交文件）
 python tools/stats.py --check                   # 文档中的数字是否与产物一致
+python tools/progress.py                        # 各分P处理进度；--stage 待提炼 列出待办
 ```
 
 脚本目录：根目录为字幕清洗 / 知识库 / 甄选链路脚本；`asr/` 为本地与云端 ASR 脚本；`qq/` 为群聊管线脚本

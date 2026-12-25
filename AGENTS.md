@@ -62,6 +62,7 @@ shenqi/
 ├── merge_clusters.py       # [实验性/独立层] 跨批次议题归并(union-find确定合并+canonical门槛重跑)
 ├── enrich_atoms.py         # [实验性/独立层] 原子卡增强: claim_id/录制日期/PRTS实体挂接(纯本地)
 ├── rag_eval.py             # [实验性/独立层] RAG检索评测(纯本地BM25), 当前基线10/10
+├── pipeline/               # [生产] fetch_bili.py（列表与官方字幕抓取）、agent_extract.py（Claude 代理作答的抽取）、append_vod_expansion.py（仅追加入库）；云端每日/每周维护步骤见 pipeline/CLOUD_RUNBOOK.md
 ├── KNOWLEDGE_PIPELINE.md   # [实验性/独立层] 知识库生产管线文档, 新视频入库按此操作
 ├── pilot_extract_claims.py # [实验性/独立层] 方案1固定窗口知识卡抽取试点脚本（对照组）
 ├── asr/audit_timeline.py   # [实验性/独立层] VAD采样时间轴 vs 原媒体时间轴审计，产出 cloud_clips/timeline_audit.json
@@ -71,7 +72,7 @@ shenqi/
 ├── workbench/              # [产品化/draft] 工作台前端模板与逻辑（template.html + app.js），产物输出至 dist/mechanics-workbench/index.html（dist/ 已被 .gitignore 忽略）
 ├── asr/                    # [实验性/独立层] 本地/云端 ASR 脚本集中目录（2026-10 由根目录迁入）：local_asr_pipeline / batch_vad_analysis / batch_asr_transcribe / benchmark_ground_truth（需 funasr/numpy/av）、plan_cloud_clips / cut_cloud_clips / transcribe_cloud / retry_failed_clips / audit_timeline；一律从仓库根目录运行，如 `python asr/plan_cloud_clips.py`
 ├── qq/                     # [补充语料] QQ 群聊管线脚本集中目录（2026-10 由根目录迁入）：qq_clean_pipeline、qq_cards_*（export/pack/validate/repair/merge/ingest_* 等）、qq_drop_xiaoxiao、local_ids、xp_rank/xp_page；输入均在 qq_info/（gitignore），从仓库根目录运行，如 `python qq/qq_cards_validate.py`
-├── tools/                  # [发布校验] stats.py（统一统计并刷新文档数字，--check 校验）、validate_release.py（只用已提交文件的结构+引文校验）、check_json.py（全库 JSON/JSONL 解析）
+├── tools/                  # [发布校验] stats.py（统一统计并刷新文档数字，--check 校验）、validate_release.py（只用已提交文件的结构+引文校验）、check_json.py（全库 JSON/JSONL 解析）、progress.py（每个分P处理到哪一步，由已提交文件推出）
 ├── .github/workflows/ci.yml # [CI] 推送/PR 时跑上述校验 + py_compile + 清洗/词表可复现性
 ├── LICENSE                 # 代码许可：MIT
 ├── LICENSE-CONTENT         # 内容许可（知识库/逐字稿/词表/报告）：CC BY-NC-SA 4.0
@@ -150,7 +151,8 @@ shenqi/
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
-| 逐字稿 / 清洗字幕 / 原始字幕 | 82 / 82 / 82 个分P文件 |
+| 分P字幕状态 | 有字幕 181、确认无字幕 24 |
+| 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
 | `curated_high_quality.json` sha256（LF） | `27cb5f6195beadb3136a6d88d262ee5c55a83aea37ba80d2f093020e9782842e` |
 | 同上（CRLF 工作区口径） | `64cbcbc7622d898f4ca747c08cfd52c2166eb1d5d943206ae0ecc3bc2050a233` |
 <!-- stats:end -->
