@@ -26,6 +26,15 @@ jobs:
       - name: JSON / JSONL 解析
         run: python tools/check_json.py
 
+      - name: 字幕文件与登记一一对应
+        run: python tools/check_inventory.py
+
+      - name: 抓取与进度脚本回归测试（模拟接口，不联网）
+        run: |
+          python -m unittest discover -s tests
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+
       - name: 甄选层结构与引文校验
         run: python tools/validate_release.py
 

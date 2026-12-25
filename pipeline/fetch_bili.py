@@ -10,7 +10,7 @@
   subtitles BV... | --new | --recheck
                           逐分P取 cid → 字幕列表 → 下载，写 subtitles/ 与 subtitle_inventory.json
                           （写入前先确认已登录；未登录直接停止，退出码 3；已归档的字幕不重抓）
-  check [BV...]           核对已登记视频的分P增减（只读，未登录可用）
+  check [BV...]           核对已登记视频的分P增减和换顺序（只读，未登录可用）
 
 通用参数:
   --out DIR     输出根目录（默认仓库根）。指向临时目录可做不落仓库的验证。
@@ -24,10 +24,14 @@
 
 退出码: 0 正常；1 有视频查询失败（其余照常处理）或程序出错；2 触发风控已停止；3 需要登录已停止。
 2 和 3 之前已抓完的视频会照常写入，重跑 subtitles --new 续抓余下的。
+
+只在数据有实质变化时才写文件：新登记的视频、分P增减或顺序变化、新字幕、「未检查」变成「确认无字幕」。
+只有复查日期不同不算变化，这时连运行记录也只打印，工作区保持干净，跑完不需要清理。
 """
 import argparse
 import datetime as _dt
 import hashlib
+import http.client
 import json
 import os
 import sys
@@ -95,10 +99,10 @@ class Client:
                 with urllib.request.urlopen(req, timeout=30) as r:
                     return r.read()
             except urllib.error.HTTPError as e:
-                if e.code == 412:
-                    raise RiskControl(f"HTTP 412（请求被拦截）: {url.split('?')[0]}")
+                if e.code in (412, 429):
+                    raise RiskControl(f"HTTP {e.code}（请求被拦截）: {url.split('?')[0]}")
                 err = e
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
                 err = e
             time.sleep(self.sleep * (2 ** (i + 1)))
         raise RuntimeError(f"请求失败（已重试 {self.retries} 次）: {url.split('?')[0]}: {err}")
@@ -109,13 +113,16 @@ class Client:
             params = self.sign(params)
         url = endpoint + ("?" + urllib.parse.urlencode(params) if params else "")
         self.endpoints.add(endpoint)
-        d = json.loads(self.get_raw(url, referer).decode("utf-8"))
+        d = parse_json(self.get_raw(url, referer), endpoint)
         code = d.get("code", 0)
         if code in RISK_CODES:
             raise RiskControl(f"{endpoint} 返回 code={code}（{RISK_CODES[code]}）：{d.get('message')}")
         if code not in ok:
             raise RuntimeError(f"{endpoint} 返回 code={code}: {d.get('message')}")
-        return d.get("data")
+        data = d.get("data")
+        if isinstance(data, dict) and set(data) == {"v_voucher"}:  # code=0 但只给人机验证凭据，也是风控
+            raise RiskControl(f"{endpoint} 只返回 v_voucher（要求人机验证）")
+        return data
 
     # ---- WBI 签名 ----
     def mixin_key(self):
@@ -151,6 +158,17 @@ class Client:
 
 
 # ---------------------------------------------------------------- 文件工具
+def parse_json(raw, what):
+    """返回内容不是 JSON 时按「这一次查询失败」处理，不让一个视频的坏数据中断整批。"""
+    try:
+        d = json.loads(raw.decode("utf-8"))
+    except ValueError as e:
+        raise RuntimeError(f"{what} 返回的不是 JSON：{e}")
+    if not isinstance(d, dict):
+        raise RuntimeError(f"{what} 返回的 JSON 不是对象")
+    return d
+
+
 def load_json(path, default):
     if not os.path.exists(path):
         return default
@@ -164,8 +182,9 @@ def dump_json(path, obj, dry):
     if dry:
         return hashlib.sha256(text.encode("utf-8")).hexdigest()
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
+    with open(path + ".tmp", "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
+    os.replace(path + ".tmp", path)  # 写到一半被中断时，原文件仍是完整的
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
@@ -197,7 +216,9 @@ def fetch_list(cli, stop_at=None):
         d = cli.get_json(EP_ARC, {"mid": MID, "ps": 50, "pn": pn, "keyword": KEYWORD,
                                   "order": "pubdate", "tid": 0},
                          wbi=True, referer=f"https://space.bilibili.com/{MID}/video")
-        vl = (d.get("list") or {}).get("vlist") or []
+        vl = ((d or {}).get("list") or {}).get("vlist") or []
+        if not vl and pn == 1:  # 这个关键词一直有投稿，空列表是接口异常，不能当作「没有新增」
+            raise RuntimeError("投稿列表返回为空，无法判断有没有新投稿")
         for v in vl:
             if stop_at and v["bvid"] in stop_at:
                 run += 1
@@ -250,9 +271,12 @@ def fetch_page_subtitle(cli, bvid, cid):
     """返回 (lan, body)。接口声明 need_login_subtitle 时抛 LoginRequired，不当作「无字幕」。"""
     d = cli.get_json(EP_PLAYER, {"bvid": bvid, "cid": cid}, wbi=True,
                      referer=f"https://www.bilibili.com/video/{bvid}")
-    subs = ((d or {}).get("subtitle") or {}).get("subtitles") or []
+    info = (d or {}).get("subtitle") or {}
+    subs = info.get("subtitles") or []
     if not subs and (d or {}).get("need_login_subtitle"):
         raise LoginRequired(f"{bvid} cid={cid}: 字幕需登录后才能查询")
+    if "subtitles" not in info:  # 连字幕列表这一项都没有，不能当作「确认无字幕」
+        raise RuntimeError(f"{bvid} cid={cid}: 返回内容缺少字幕列表")
     pick = next((s for s in subs if s.get("lan") == "ai-zh"), None) or \
         next((s for s in subs if s.get("lan", "").startswith("zh")), None)
     if not pick:
@@ -262,7 +286,7 @@ def fetch_page_subtitle(cli, bvid, cid):
     url = pick["subtitle_url"]
     url = "https:" + url if url.startswith("//") else url
     cli.endpoints.add("aisubtitle.hdslb.com (subtitle_url)")
-    body = json.loads(cli.get_raw(url).decode("utf-8")).get("body") or []
+    body = parse_json(cli.get_raw(url), f"{bvid} cid={cid} 字幕文件").get("body") or []
     return pick["lan"], body
 
 
@@ -325,6 +349,14 @@ def fetch_entry(cli, args, bvid, meta, known):
     return v, docs
 
 
+def same_entry(old, new):
+    """除了复查日期，两份登记是否相同。第一次查过（原来没有日期）算变化：未检查变成了确认无字幕。"""
+    def key(e):
+        return dict(e, pages=[{k: bool(v) if k == "subtitle_checked_at" else v for k, v in p.items()}
+                              for p in e["pages"]])
+    return old is not None and key(old) == key(new)
+
+
 def cmd_subtitles(cli, args):
     if not cli.is_login():
         if not args.dry_run:
@@ -343,15 +375,19 @@ def cmd_subtitles(cli, args):
     if args.recheck:
         bvids += [b for b in recheck_videos(archived) if b not in bvids]
         print(f"待补查 {len(bvids)} 个 BV（含没有字幕的分P）")
-    if args.limit:
-        bvids = bvids[:args.limit]
+    # 分批补查时，复查日期就是「查到哪了」的记录，要写下来，否则每次都从同几个视频查起
+    keep_dates = bool(args.recheck and args.limit and len(bvids) > args.limit)
     known = {(e["bvid"], pg["cid"]): pg for e in archived for pg in e["pages"]}
     # 顺序跟投稿清单（新→旧）一致，分批补抓时也不会乱；清单里没有的置前
     order = {v["bvid"]: i for i, v in enumerate(listed)}
     meta = {e["bvid"]: {"title": e["title"], "created": e["pubdate"]} for e in archived}
     meta.update({v["bvid"]: v for v in listed})
-    written, result = {}, {"bvids": [], "videos": []}
+    written, result = {}, {"bvids": [], "unchanged": [], "videos": []}
     for i, bvid in enumerate(bvids):
+        # 只数查询成功的：一直失败的视频（如已删除）排在前面时，不能占满名额、挡住后面的
+        if args.limit and len(result["bvids"]) >= args.limit:
+            print(f"已处理 {args.limit} 个 BV，余下 {len(bvids) - i} 个下次继续")
+            break
         try:
             entry, docs = fetch_entry(cli, args, bvid, meta.get(bvid), known)
         except (RiskControl, LoginRequired) as e:
@@ -366,6 +402,12 @@ def cmd_subtitles(cli, args):
             result["exit_code"] = 1
             print(f"  [warn] {bvid} 查询失败，跳过：{e}", file=sys.stderr)
             continue
+        result["bvids"].append(bvid)
+        result["videos"].append(entry)
+        old = next((e for e in inv if e["bvid"] == bvid), None)
+        if old == entry or (same_entry(old, entry) and not keep_dates):
+            result["unchanged"].append(bvid)
+            continue
         # 每抓完一个 BV 就落盘：先字幕文件，后 inventory；中断后重跑 --new 会重抓未登记的 BV，结果一致
         for fn, doc in docs.items():
             path = os.path.join(p["subs"], fn)
@@ -373,14 +415,14 @@ def cmd_subtitles(cli, args):
         inv = sorted([entry] + [e for e in inv if e["bvid"] != bvid],
                      key=lambda e: order.get(e["bvid"], -1))
         written[p["inventory"]] = dump_json(p["inventory"], inv, args.dry_run)
-        result["bvids"].append(bvid)
-        result["videos"].append(entry)
+    print(f"查询 {len(result['bvids'])} 个 BV：有变化 {len(result['bvids']) - len(result['unchanged'])} 个，"
+          f"无变化 {len(result['unchanged'])} 个，失败 {len(result.get('failed', []))} 个")
     return result, written
 
 
 # ---------------------------------------------------------------- check
 def cmd_check(cli, args):
-    """核对已登记视频的分P是否有变化（只读，未登录可用）。"""
+    """核对已登记视频的分P有没有增减或换顺序（只读，未登录可用）。"""
     inv = {e["bvid"]: e for e in load_json(paths(ROOT)["inventory"], [])}
     bvids = list(args.bvids) or list(inv)[:args.recent]
     changed, failed = [], []
@@ -396,10 +438,11 @@ def cmd_check(cli, args):
         old = {p["cid"]: p for p in inv.get(bvid, {}).get("pages", []) if not p.get("missing_at_source")}
         added = [now[c] for c in now if c not in old]
         removed = [old[c] for c in old if c not in now]
-        if added or removed:
+        moved = [[old[c]["page"], now[c]["page"], c] for c in now if c in old and old[c]["page"] != now[c]["page"]]
+        if added or removed or moved:
             changed.append({"bvid": bvid, "added": [[p["page"], p["cid"], p["duration"]] for p in added],
-                            "removed": [[p["page"], p["cid"], p["duration"]] for p in removed]})
-        print(f"  {bvid} 登记 {len(old)}P / 现有 {len(now)}P  新增 {len(added)}  消失 {len(removed)}")
+                            "removed": [[p["page"], p["cid"], p["duration"]] for p in removed], "moved": moved})
+        print(f"  {bvid} 登记 {len(old)}P / 现有 {len(now)}P  新增 {len(added)}  消失 {len(removed)}  换顺序 {len(moved)}")
     print(f"核对 {len(bvids)} 个 BV；分P有变化 {len(changed)} 个；查询失败 {len(failed)} 个")
     return {"checked": bvids, "changed": changed, "failed": failed, "exit_code": 1 if failed else 0}, {}
 
@@ -423,7 +466,7 @@ def write_manifest(args, cli, result, written, started):
            "result": {k: v for k, v in result.items() if k != "videos"},
            "outputs": {os.path.relpath(k, args.out).replace(os.sep, "/"): v
                        for k, v in sorted(written.items())}}
-    if args.dry_run or args.cmd == "check":  # check 只读，不留文件
+    if args.dry_run or not written:  # 没有改动数据文件，就不留运行记录
         print(json.dumps(rec, ensure_ascii=False, indent=2))
         return
     path = os.path.join(args.out, "runs", f"{started:%Y%m%d}_fetch", "manifest.json")
@@ -449,8 +492,8 @@ def main(argv=None):
     ps.add_argument("bvids", nargs="*")
     ps.add_argument("--new", action="store_true", help="处理 list --write 已登记、尚未抓取的 BV（不请求投稿列表）")
     ps.add_argument("--recheck", action="store_true", help="补查还有分P没有字幕的已登记视频，从未查过的在前")
-    ps.add_argument("--limit", type=int, default=0, help="本次最多处理 N 个 BV（默认不限），余下的下次继续")
-    pc = sp.add_parser("check", help="核对已登记视频的分P增减（只读，未登录可用）")
+    ps.add_argument("--limit", type=int, default=0, help="本次最多处理 N 个 BV（默认不限，查询失败的不计入），余下的下次继续")
+    pc = sp.add_parser("check", help="核对已登记视频的分P增减和换顺序（只读，未登录可用）")
     pc.add_argument("bvids", nargs="*")
     pc.add_argument("--recent", type=int, default=10, help="未指定 BV 时核对最近 N 个（默认 10）")
     args = ap.parse_args(argv)
@@ -469,6 +512,9 @@ def main(argv=None):
         print(f"[stop] 触发风控，已停止：{e}\n  建议：隔较长时间再试一次，或加大 --sleep；登录状态下也可能被拦截，不要连续重试。",
               file=sys.stderr)
         return 2
+    except RuntimeError as e:
+        print(f"[error] {e}", file=sys.stderr)
+        return 1
     write_manifest(args, cli, result, written, started)
     return result.get("exit_code", 0)
 

@@ -118,7 +118,9 @@ python kb_curated_search.py "索敌帧 远程抬手"   # BM25 检索甄选层
 python kb_curated_search.py --self-test         # 甄选层自检
 python tools/validate_release.py                # 结构 + 引文校验（只用已提交文件）
 python tools/stats.py --check                   # 文档中的数字是否与产物一致
-python tools/progress.py                        # 各分P处理进度；--stage 待提炼 列出待办
+python tools/progress.py                        # 各分P处理进度；--stage 待提炼 列出待办，--pending 判断还有没有没做完的事
+python tools/check_inventory.py                 # 字幕文件与登记是否一一对应
+python -m unittest discover -s tests            # 抓取与进度脚本的回归测试（模拟接口，不联网）
 ```
 
 脚本目录：根目录为字幕清洗 / 知识库 / 甄选链路脚本；`asr/` 为本地与云端 ASR 脚本；`qq/` 为群聊管线脚本
