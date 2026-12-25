@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "note": "subtitles 写入临时目录（--out <external>）验证后，按 sha256 与 cid/page/条数校验原样复制进仓库，未重复请求 B 站；inventory 条目并入最前，其余条目不变。本次运行使用 dd66d7e 之前的脚本：view 返回 412 后退回 pagelist（该兜底已在 af3c062 删除）。投稿清单登录后成功查询过一次（只读，未落盘），之后返回 412，所以本视频尚未写入 all_search_videos.json，待列表恢复后由 list --write 补登记。 其余各次为旧录播补查：47 部、123 个登记为 has_subtitle=false 的分P，同样写入临时目录后按 cid 并入；其中 99 个补到字幕，24 个（含上述录播的 6 个）确认无字幕，subtitle_checked_at 由合并脚本按当天日期补写。已归档的分P重新抓取的内容与仓库逐字节一致，未覆盖。",
+  "note": "subtitles 写入临时目录（--out <external>）验证后，按 sha256 与 cid/page/条数校验原样复制进仓库，未重复请求 B 站；inventory 条目并入最前，其余条目不变。本次运行使用 dd66d7e 之前的脚本：view 返回 412 后退回 pagelist（该兜底已在 af3c062 删除）。投稿清单登录后成功查询过一次（只读，未落盘），之后返回 412，所以本视频尚未写入 all_search_videos.json，待列表恢复后由 list --write 补登记。 其余各次为旧录播补查：47 部、123 个登记为 has_subtitle=false 的分P，同样写入临时目录后按 cid 并入；其中 99 个补到字幕，24 个（含上述录播的 6 个）确认无字幕，subtitle_checked_at 由合并脚本按当天日期补写。已归档的分P重新抓取的内容与仓库逐字节一致，未覆盖。 官方字幕有长空白、不完整的分P（空白超过 15 分钟）：BV1W38zzVEDX P2 从 40:32 起到结尾（119:53）没有字幕，约 79 分钟；BV1JX8WzFEUU P1 从 1:20:21 起到结尾（1:43:50）没有字幕，约 23 分钟。progress.py 仍按有字幕计。",
   "runs": [
     {
       "tool": "pipeline/fetch_bili.py",
