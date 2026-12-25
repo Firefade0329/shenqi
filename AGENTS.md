@@ -62,6 +62,7 @@ shenqi/
 ├── merge_clusters.py       # [实验性/独立层] 跨批次议题归并(union-find确定合并+canonical门槛重跑)
 ├── enrich_atoms.py         # [实验性/独立层] 原子卡增强: claim_id/录制日期/PRTS实体挂接(纯本地)
 ├── rag_eval.py             # [实验性/独立层] RAG检索评测(纯本地BM25), 当前基线10/10
+├── pipeline/               # [生产] fetch_bili.py（列表与官方字幕抓取）、agent_extract.py（Claude 代理作答的抽取）、append_vod_expansion.py（仅追加入库）；云端每日/每周维护步骤见 pipeline/CLOUD_RUNBOOK.md
 ├── KNOWLEDGE_PIPELINE.md   # [实验性/独立层] 知识库生产管线文档, 新视频入库按此操作
 ├── pilot_extract_claims.py # [实验性/独立层] 方案1固定窗口知识卡抽取试点脚本（对照组）
 ├── asr/audit_timeline.py   # [实验性/独立层] VAD采样时间轴 vs 原媒体时间轴审计，产出 cloud_clips/timeline_audit.json

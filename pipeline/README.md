@@ -1,5 +1,7 @@
 # pipeline/
 
+每日检查、每周补查和批次提炼的完整步骤见 [CLOUD_RUNBOOK.md](CLOUD_RUNBOOK.md)。
+
 ## fetch_bili.py：录播列表与官方字幕抓取
 
 替代早期一次性交互抓取，产出与仓库已有文件逐字段一致：
@@ -51,3 +53,15 @@ python tools/validate_release.py
 - 加载与逐条复核走 `kb_curation_vod_loader.load_all_vod_expansions()`，与 `kb_curation_build.py` Phase-6 相同；只挂载 `status=approved` 的 `approved_manifest_*.json`，任一条复核失败即中止、不写盘。
 - 新增条目写入 `evidence_review.status=supported`（置信上限 text-source-supported，`supports=vod_transcript_verbatim`），并在 `evidence_review_summary.vod_expansion_reverified` 单列计数；未运行 `kb_curation_evidence_apply.py`（其工单未入库）。
 - 条目 id：`vod_expansion:{batch}:{stem}:{workorder_id}:{local_id}`（`local_id` 只在单个工单内唯一）。
+
+## agent_extract.py：由 Claude 代理作答的抽取与原子化
+
+代替外部 LLM 网关（`grok_client.py`），不需要 API 密钥。`chapter_extract_claims.py` 和 `atomize_claims.py` 的切窗、引文校验、去重、写盘照原样执行，只把调用模型的一步换成文件信箱：
+
+```bash
+python pipeline/agent_extract.py --stem <STEM> --model <实际作答的模型版本>
+```
+
+- 退出码 4：`knowledge_pilot/agent_llm/<STEM>/` 里有待回答的 `{id}.prompt.txt`，把 JSON 回答写成同名的 `{id}.answer.json` 后重跑同一条命令。每个分P问三轮：章节切分、逐窗抽取、逐卡拆分。
+- 退出码 0：`knowledge_pilot/<STEM>.atoms.jsonl` 已写好，接 `enrich_atoms.py` 和 `kb_curation_vod_expansion.py export`。
+- 提示的 id 由内容决定，中断后重跑不重复提问。用试运行批次 `trial_e2e1` 的回答重放，产出与原批次逐字节一致。

@@ -20,6 +20,7 @@
 import argparse
 import json
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,7 +49,7 @@ def traces():
 
 
 def progress():
-    """逐分P给出 {bvid, title, page, stem, duration, chars, cards, stage}，顺序同 inventory（新→旧）。"""
+    """逐分P给出 {bvid, title, published, page, stem, duration, chars, cards, stage}，顺序同 inventory（新→旧）。"""
     cards, extracted, waiting = traces()
     rows = []
     for v in load(ROOT / 'subtitle_inventory.json'):
@@ -64,10 +65,14 @@ def progress():
                 stage = '待清洗'
             else:
                 stage = '待提炼'
-            rows.append({'bvid': v['bvid'], 'title': v['title'], 'page': p['page'], 'stem': stem,
+            rows.append({'bvid': v['bvid'], 'title': v['title'], 'published': beijing_date(v['pubdate']), 'page': p['page'], 'stem': stem,
                          'duration': p['duration'], 'chars': p.get('total_chars', 0),
                          'cards': cards.get(stem, 0), 'stage': stage})
     return rows
+
+
+def beijing_date(ts):
+    return datetime.fromtimestamp(ts, timezone(timedelta(hours=8))).strftime('%Y-%m-%d')
 
 
 def hours(rows):
@@ -79,8 +84,9 @@ def main(argv=None):
         sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--stage', choices=STAGES, help='列出该阶段的分P')
+    ap.add_argument('--since', default='', metavar='YYYY-MM-DD', help='只看这一天（北京时间）及以后发布的录播')
     args = ap.parse_args(argv)
-    rows = progress()
+    rows = [r for r in progress() if r['published'] >= args.since]
     if not args.stage:
         for s in STAGES:
             sel = [r for r in rows if r['stage'] == s]
