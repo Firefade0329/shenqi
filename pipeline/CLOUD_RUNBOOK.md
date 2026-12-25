@@ -51,7 +51,8 @@ python tools/stats.py --write && python rag_pack/build_rag_pack.py
    一个分 P 交给一个子代理，免得主线程塞满逐字稿。
 2. `python enrich_atoms.py`，再运行一次 `python kb_curation_vod_expansion.py export --stems <STEM1>,<STEM2> --batch <批次>`，把本批全部分 P 一起列上：工单每次都从 001 编号，分开导出会互相覆盖。
 3. **审读**，交给没参与抽取的 Opus 子代理，高思考强度，只给它 `kb_trial/curation/vod_expansion/PROMPT.md`、本批的 `workorders_*`、`tasks_*` 和逐字稿，不给抽取方的判断。它另外要做：
-   - 每条候选用 `python kb_curated_search.py "<关键词>"` 换两三种说法查重。已有相同结论的判 `reject`，理由写明重复的条目 id；能补强旧条目的新证据另开修订 PR。与已有结论矛盾的判 `pending`，写明双方 id 和出处，并交 Harrison 判断。
+   - 查重：先按原文判完四道闸门，再看相似卡片列表。列表由 `python pipeline/screen_similar_cards.py batch <批次>` 生成（只读），在 `dist/similar_cards/`，每条候选列出最像的 12 张库内卡片。
+     列表只用于判断重复和矛盾，不能当作候选成立的依据；它有漏检，拿不准时再用 `python kb_curated_search.py "<关键词>"` 换两三种说法查。已有相同结论的判 `reject`，理由写明重复的条目 id；能补强旧条目的新证据另开修订 PR。与已有结论矛盾的判 `pending`，写明双方 id 和出处，并交 Harrison 判断。
    - 判 `reject`：讲工具或软件用法的、转述弹幕或他人未验证说法的、官方节目原声（看鹰角、看前瞻等环节，字幕是节目旁白，不是主播本人）。
    - 条件、主体和命题里不留审读备注，备注写进理由或限制。
    - 主播带保留语气的话（「可以认为」「应该是」）不写成定论：命题只写原话确定的部分，保留的部分写进限制。
