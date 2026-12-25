@@ -133,7 +133,7 @@
       "local_id": "c01",
       "claim": "黑键开启三技能后的索敌没有通常的三帧索敌冷却，是三帧索敌机制的例外。",
       "subject": "黑键（三技能）的索敌",
-      "condition": "黑键开启三技能后（本场复测条件）",
+      "condition": "黑键开启三技能后",
       "scope": "entity_mechanism",
       "category": "索敌",
       "recorded_at": "2026-02-11",
@@ -154,7 +154,7 @@
       "batch": "trial_e2e1",
       "stem": "BV1dVcbzFEdd_p3_35992830013",
       "local_id": "c01",
-      "claim": "卡夫卡的索敌检测（语境为施加睡眠）固定在部署后一帧进行，由逻辑帧计时。",
+      "claim": "卡夫卡部署后固定在下一帧（以部署当帧为第 0 帧）进行索敌检测并施加睡眠。",
       "subject": "卡夫卡的部署后索敌检测",
       "condition": "卡夫卡部署后",
       "scope": "entity_mechanism",
@@ -170,7 +170,7 @@
       ],
       "evidence_sha256": "2b0ebe31cc4a3279a658ebc606f55663b1fcb8f386f6494110ebdc18ea72e755",
       "reviewer_model": "claude-opus-5-6",
-      "reason": "原文给出主体、时点和「固定」的定性，参数完整。另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」同向佐证。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。"
+      "reason": "原文给出主体、时点和「固定」的定性，参数完整。「以部署当帧为第 0 帧」和「施加睡眠」的依据是另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」和 [42:52]「如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠」。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。"
     },
     {
       "workorder_id": "vod_wo_trial_e2e1_011",
