@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "note": "subtitles 写入临时目录（--out <external>）验证后，按 sha256 与 cid/page/条数校验原样复制进仓库，未重复请求 B 站；inventory 条目并入最前，其余条目不变。本次运行使用 dd66d7e 之前的脚本：view 返回 412 后退回 pagelist（该兜底已在 af3c062 删除）。投稿清单登录后成功查询过一次（只读，未落盘），之后返回 412，所以本视频尚未写入 all_search_videos.json，待列表恢复后由 list --write 补登记。",
+  "runs": [
+    {
+      "tool": "pipeline/fetch_bili.py",
+      "command": "subtitles",
+      "started_at": "2026-12-25T22:38:02+00:00",
+      "finished_at": "2026-12-25T22:39:40+00:00",
+      "args": {
+        "out": "<external>",
+        "dry_run": false,
+        "sleep": 3.0,
+        "cmd": "subtitles",
+        "bvids": [
+          "BV1cjHK6GEE8"
+        ],
+        "new": false
+      },
+      "logged_in": true,
+      "endpoints": [
+        "aisubtitle.hdslb.com (subtitle_url)",
+        "https://api.bilibili.com/x/player/pagelist",
+        "https://api.bilibili.com/x/player/wbi/v2",
+        "https://api.bilibili.com/x/space/wbi/arc/search",
+        "https://api.bilibili.com/x/web-interface/nav",
+        "https://api.bilibili.com/x/web-interface/view"
+      ],
+      "requests": 33,
+      "result": {
+        "bvids": [
+          "BV1cjHK6GEE8"
+        ]
+      },
+      "outputs": {
+        "subtitle_inventory.json": "aa8e458a99fc07cb72a1f78721471026f11499a56336cfd6d7fae8197d7e6be9",
+        "subtitles/BV1cjHK6GEE8_p10_43018489599.json": "0de6f00ea354e1ca51d88ef6ffb3c9e04e88438a96da642497738e7e72c20c3c",
+        "subtitles/BV1cjHK6GEE8_p12_43019206863.json": "d6d44901e341089e7db5e098f1969ed21a857ecfdc751e372d533af5b39d21b7",
+        "subtitles/BV1cjHK6GEE8_p13_43019603898.json": "b904e9e61a0a660e5144b48419e8297895dbfdbd224b778fa744b54dc554becd",
+        "subtitles/BV1cjHK6GEE8_p16_43020388837.json": "a88ae12a9a080da795c92b46c185601fe65eaa7cfc945da43affe0d8586d78bf",
+        "subtitles/BV1cjHK6GEE8_p17_43042406840.json": "85278e2aa4cb754f82abff4580db16e4cd73940b835fd4c3eb8f2088a7df94ac",
+        "subtitles/BV1cjHK6GEE8_p2_43015996653.json": "de84a4e4966d9e2d7669331bccbc723637c654649d0968fe70193e3bec5bcfba",
+        "subtitles/BV1cjHK6GEE8_p4_43016522862.json": "3f8da9217f65edb8a1d17d33d1747a7c78d4b90c7f792e1466b3cb5c1567fea5",
+        "subtitles/BV1cjHK6GEE8_p5_43016651641.json": "6df2bbb3d3a954c4400ce8322630f31820244a5879368a52ff771c858938de15",
+        "subtitles/BV1cjHK6GEE8_p7_43017176768.json": "fe9bccca8648079cac3a3327936ea94fc9a5bab3ed0eb73e1f2c8d58063ddf11",
+        "subtitles/BV1cjHK6GEE8_p8_43017308723.json": "600b82438a110b463878fc3fb97d93b2c4aa2e187a53df9056ded8f265b5c336",
+        "subtitles/BV1cjHK6GEE8_p9_43017633912.json": "9d55e42cde8ee3891fff6b8cbf845cf9dc671a9d2158c94ba41523061c64c818"
+      }
+    }
+  ]
+}
