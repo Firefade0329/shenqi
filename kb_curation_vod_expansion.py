@@ -139,6 +139,8 @@ def export_batch(stems: list[str], batch: str, limit: int = 0):
     EXPANSION_DIR.mkdir(parents=True, exist_ok=True)
     wos_dir = EXPANSION_DIR / f"workorders_{batch}"
     tasks_dir = EXPANSION_DIR / f"tasks_{batch}"
+    if any(wos_dir.glob("vod_wo_*.json")):
+        raise SystemExit(f"批次 {batch} 已有工单，编号会互相覆盖：同一批的分P用 --stems 一次导出，重做时先删除 {wos_dir}")
     wos_dir.mkdir(parents=True, exist_ok=True)
     tasks_dir.mkdir(parents=True, exist_ok=True)
 
