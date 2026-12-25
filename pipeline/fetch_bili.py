@@ -68,6 +68,7 @@ class Client:
         self.sessdata = os.environ.get("BILI_SESSDATA", "").strip()
         self._mixin = None
         self._login = None
+        self.view_blocked = False
         self._last = 0.0
         self.endpoints = set()
         self.requests = 0
@@ -174,15 +175,13 @@ def paths(out):
 
 
 def existing_bvids(out):
-    """已覆盖 BV：优先读 --out 下文件，缺失时回退仓库根（便于临时目录验证）。"""
-    seen = set()
+    """投稿清单已登记的 BV：优先读 --out 下文件，缺失时回退仓库根（便于临时目录验证）。
+    只看投稿清单；是否抓过字幕由 pending_videos 按 inventory 判断。"""
     for base in dict.fromkeys([out, ROOT]):
-        p = paths(base)
-        seen |= {v["bvid"] for v in load_json(p["search"], {}).get("videos", [])}
-        seen |= {v["bvid"] for v in load_json(p["inventory"], [])}
+        seen = {v["bvid"] for v in load_json(paths(base)["search"], {}).get("videos", [])}
         if seen:
-            break
-    return seen
+            return seen
+    return set()
 
 
 # ---------------------------------------------------------------- list
@@ -273,8 +272,10 @@ def cmd_list(cli, args):
 
 # ---------------------------------------------------------------- subtitles
 def fetch_video(cli, bvid, meta=None):
-    """view 取标题/发布时间/分P；view 被 412 拦截时退回 pagelist + 列表元数据。"""
+    """view 取标题/发布时间/分P；view 被 412 拦截时退回 pagelist + 列表元数据，本次运行不再请求 view。"""
     try:
+        if cli.view_blocked:
+            raise RiskControl("view 本次运行已被拦截过")
         d = cli.get_json(EP_VIEW, {"bvid": bvid})
         return {"bvid": d["bvid"], "title": d["title"], "total_duration": d["duration"],
                 "pubdate": d["pubdate"],
@@ -285,7 +286,9 @@ def fetch_video(cli, bvid, meta=None):
             meta = meta()
         if not meta:
             raise
-        print(f"[warn] view 被拦截（{e}），改用 pagelist + 列表元数据", file=sys.stderr)
+        if not cli.view_blocked:
+            print(f"[warn] view 被拦截（{e}），改用 pagelist + 列表元数据", file=sys.stderr)
+        cli.view_blocked = True
     pl = cli.get_json(EP_PAGELIST, {"bvid": bvid}) or []
     pages = [{"page": p["page"], "cid": p["cid"], "part": p["part"],
               "duration": p["duration"]} for p in pl]
@@ -323,6 +326,49 @@ def lookup_meta(cli, bvid, cache):
     return cache.get(bvid)
 
 
+def pending_videos(out, extra=()):
+    """extra（刚列出的新投稿）加投稿清单里，subtitle_inventory.json 还没有的视频，即尚未抓取分P/字幕。"""
+    base = out if os.path.exists(paths(out)["search"]) else ROOT
+    have = {e["bvid"] for b in {base, out} for e in load_json(paths(b)["inventory"], [])}
+    videos = list(extra) + load_json(paths(base)["search"], {}).get("videos", [])
+    return [v for v in videos if v["bvid"] not in have]
+
+
+def fetch_entry(cli, args, bvid, meta, known, written):
+    """抓一个 BV 的分P与字幕：写 subtitles/ 文件，返回 inventory 条目。"""
+    p = paths(args.out)
+    v = fetch_video(cli, bvid, meta.get(bvid) or (lambda: lookup_meta(cli, bvid, meta)))
+    for pg in v["pages"]:
+        old = known.get((bvid, pg["cid"]), {})
+        try:
+            lan, body = fetch_page_subtitle(cli, bvid, pg["cid"])
+        except LoginRequired:
+            if not args.dry_run:
+                raise
+            pg["has_subtitle"] = old.get("has_subtitle")
+            print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s 需登录，字幕状态未知")
+            continue
+        # has_audio/audio_file 等本脚本不产出的字段原样保留
+        pg.update({k: val for k, val in old.items() if k not in pg})
+        if body:
+            fn = f"{bvid}_p{pg['page']}_{pg['cid']}.json"
+            doc = {"bvid": bvid, "title": v["title"], "page": pg["page"], "part": pg["part"],
+                   "cid": pg["cid"], "lan": lan,
+                   "body": [{k: b.get(k) for k in ("from", "to", "sid", "location",
+                                                    "content", "music")} for b in body]}
+            written[os.path.join(p["subs"], fn)] = dump_json(
+                os.path.join(p["subs"], fn), doc, args.dry_run)
+            pg.update(has_subtitle=True, sub_type=lan, sub_file=fn, items_count=len(body),
+                      total_chars=sum(len(b.get("content", "")) for b in body))
+        else:
+            pg.setdefault("has_subtitle", False)
+            if pg["has_subtitle"]:  # 已归档过字幕而本次没拿到：不降级，留给人工核对
+                print(f"  [warn] {bvid} P{pg['page']} 本次未返回字幕，保留已归档记录", file=sys.stderr)
+        print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s "
+              f"{'字幕 ' + lan + ' ' + str(pg.get('items_count')) + ' 条' if body else '无字幕（待 ASR）'}")
+    return v
+
+
 def cmd_subtitles(cli, args):
     if not cli.is_login():
         if not args.dry_run:
@@ -332,8 +378,11 @@ def cmd_subtitles(cli, args):
     if args.new:
         res, _ = cmd_list(cli, argparse.Namespace(out=args.out, full=False, write=False,
                                                   dry_run=True))
-        bvids += [b for b in res["new"] if b not in bvids]
-        meta = {v["bvid"]: v for v in res["videos"]}
+        meta = {v["bvid"]: v for v in pending_videos(args.out, res["videos"])}
+        bvids += [b for b in meta if b not in bvids]
+        print(f"待抓取 {len(bvids)} 个 BV（含已登记未抓取）")
+        if args.limit:
+            bvids = bvids[:args.limit]
     p = paths(args.out)
     inv = load_json(p["inventory"], None)
     if inv is None:
@@ -341,42 +390,28 @@ def cmd_subtitles(cli, args):
     known = {(e["bvid"], pg["cid"]): pg
              for e in inv or load_json(paths(ROOT)["inventory"], []) for pg in e["pages"]}
     written, entries = {}, []
+    stopped = None
     for bvid in bvids:
-        v = fetch_video(cli, bvid, meta.get(bvid) or (lambda b=bvid: lookup_meta(cli, b, meta)))
-        for pg in v["pages"]:
-            old = known.get((bvid, pg["cid"]), {})
-            try:
-                lan, body = fetch_page_subtitle(cli, bvid, pg["cid"])
-            except LoginRequired:
-                if not args.dry_run:
-                    raise
-                pg["has_subtitle"] = old.get("has_subtitle")
-                print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s 需登录，字幕状态未知")
-                continue
-            # has_audio/audio_file 等本脚本不产出的字段原样保留
-            pg.update({k: val for k, val in old.items() if k not in pg})
-            if body:
-                fn = f"{bvid}_p{pg['page']}_{pg['cid']}.json"
-                doc = {"bvid": bvid, "title": v["title"], "page": pg["page"], "part": pg["part"],
-                       "cid": pg["cid"], "lan": lan,
-                       "body": [{k: b.get(k) for k in ("from", "to", "sid", "location",
-                                                        "content", "music")} for b in body]}
-                written[os.path.join(p["subs"], fn)] = dump_json(
-                    os.path.join(p["subs"], fn), doc, args.dry_run)
-                pg.update(has_subtitle=True, sub_type=lan, sub_file=fn, items_count=len(body),
-                          total_chars=sum(len(b.get("content", "")) for b in body))
-            else:
-                pg.setdefault("has_subtitle", False)
-                if pg["has_subtitle"]:  # 已归档过字幕而本次没拿到：不降级，留给人工核对
-                    print(f"  [warn] {bvid} P{pg['page']} 本次未返回字幕，保留已归档记录", file=sys.stderr)
-            print(f"  {bvid} P{pg['page']} cid={pg['cid']} {pg['duration']}s "
-                  f"{'字幕 ' + lan + ' ' + str(pg.get('items_count')) + ' 条' if body else '无字幕（待 ASR）'}")
-        entries.append(v)
-    # 新条目置前（与已有文件「新→旧」一致），同 BV 覆盖
+        try:
+            entries.append(fetch_entry(cli, args, bvid, meta, known, written))
+        except RiskControl as e:
+            if not entries:
+                raise
+            stopped = str(e)  # 已抓完的 BV 照常入库，余下的下次 --new 续抓
+            print(f"[stop] 触发风控，已停止，保留已抓完的 {len(entries)} 个 BV：{e}", file=sys.stderr)
+            break
+    # 同 BV 覆盖；顺序跟投稿清单（新→旧）一致，分批补抓时也不会乱；清单里没有的置前
     done = {e["bvid"] for e in entries}
     inv = entries + [e for e in inv if e["bvid"] not in done]
+    order = {v["bvid"]: i for i, v in enumerate(
+        (load_json(p["search"], None) or load_json(paths(ROOT)["search"], {})).get("videos", []))}
+    inv.sort(key=lambda e: order.get(e["bvid"], -1))
     written[p["inventory"]] = dump_json(p["inventory"], inv, args.dry_run)
-    return {"bvids": bvids, "videos": entries}, written
+    result = {"bvids": [e["bvid"] for e in entries], "videos": entries}
+    if stopped:
+        result["stopped"] = stopped
+        result["not_fetched"] = [b for b in bvids if b not in done]
+    return result, written
 
 
 # ---------------------------------------------------------------- check
@@ -422,8 +457,11 @@ def write_manifest(args, cli, result, written, started):
         return
     path = os.path.join(args.out, "runs", f"{started:%Y%m%d}_fetch", "manifest.json")
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    # 同一天多次运行（list 之后再 subtitles）逐次追加，不覆盖前一次的记录
+    doc = load_json(path, None) or {"date": f"{started:%Y-%m-%d}", "runs": []}
+    doc["runs"].append(rec)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(json.dumps(rec, ensure_ascii=False, indent=2) + "\n")
+        f.write(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
     print(f"运行记录: {os.path.relpath(path, args.out)}")
 
 
@@ -438,7 +476,8 @@ def main(argv=None):
     pl.add_argument("--write", action="store_true", help="把新增条目并入 all_search_videos.json")
     ps = sp.add_parser("subtitles", help="下载字幕并更新 subtitle_inventory.json")
     ps.add_argument("bvids", nargs="*")
-    ps.add_argument("--new", action="store_true", help="处理 list 报告的全部新增 BV")
+    ps.add_argument("--new", action="store_true", help="处理全部新增 BV，以及已登记但尚未抓取的 BV")
+    ps.add_argument("--limit", type=int, default=0, help="本次最多处理 N 个 BV（默认不限），余下的下次 --new 继续")
     pc = sp.add_parser("check", help="核对已登记视频的分P增减（只读，未登录可用）")
     pc.add_argument("bvids", nargs="*")
     pc.add_argument("--recent", type=int, default=10, help="未指定 BV 时核对最近 N 个（默认 10）")
@@ -459,7 +498,7 @@ def main(argv=None):
               file=sys.stderr)
         return 2
     write_manifest(args, cli, result, written, started)
-    return 0
+    return 2 if result.get("stopped") else 0
 
 
 if __name__ == "__main__":

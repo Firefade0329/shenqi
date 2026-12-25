@@ -16,7 +16,8 @@
 export BILI_SESSDATA=...            # 只从环境变量读取，绝不写盘/打印
 python pipeline/fetch_bili.py --dry-run list              # 报告新增 BV（只读）
 python pipeline/fetch_bili.py list --write                # 并入 all_search_videos.json
-python pipeline/fetch_bili.py subtitles --new             # 新增 BV 的字幕 + 更新 inventory
+python pipeline/fetch_bili.py subtitles --new             # 新增及已登记未抓取的 BV：字幕 + 更新 inventory
+python pipeline/fetch_bili.py subtitles --new --limit 3   # 分批：本次最多 3 个 BV，余下的下次继续
 python pipeline/fetch_bili.py subtitles BV17rp16HECP      # 指定 BV
 python pipeline/fetch_bili.py --out /tmp/x subtitles --new  # 写到临时目录做验证
 python pipeline/fetch_bili.py check --recent 10           # 核对最近 10 个已登记视频的分P增减（只读，免登录）
@@ -26,10 +27,11 @@ python pipeline/fetch_bili.py check --recent 10           # 核对最近 10 个�
 - **分P**：`x/web-interface/view`；被 412 拦截时退回 `x/player/pagelist` + 列表元数据（标题、发布时间）。
 - **字幕**：`x/player/wbi/v2`（ai-zh 需登录）。无字幕的分P记 `has_subtitle: false`，留待 ASR。
   未登录时该接口返回空列表并带 `need_login_subtitle: true`，这表示「需登录」，不是「无字幕」：`subtitles` 写入前先用 `nav` 的 `isLogin` 确认登录，未登录直接停止（退出码 3，不写文件）；`--dry-run` 只显示「字幕状态未知」。
+- **分批与续跑**：`list --write` 先登记全部新增 BV；`subtitles --new` 除新增外还处理「投稿清单里有、`subtitle_inventory.json` 里没有」的 BV，所以中断或分批后重跑 `--new` 即可续上，不重复已抓取的视频；中途被风控时，已抓完的 BV 照常写入，退出码 2。inventory 顺序始终跟投稿清单一致。
 - **更新已登记视频**：按 `cid` 对照原记录，本次没拿到字幕时不会把已归档的 `has_subtitle: true` 改成 `false`，`has_audio`/`audio_file` 等本脚本不产出的字段原样保留。
 - **登录态**：以 `nav` 实测为准，`BILI_SESSDATA` 环境变量和由网络代理附加的 Cookie 都适用；Cookie 过期会被识别为未登录。
 - **礼貌**：默认请求间隔 1.5s（`--sleep`），网络错误指数退避重试 3 次；接口返回风控码立即停止，不重试轰炸。
-- **运行记录**：每次运行写 `runs/<YYYYMMDD>_fetch/manifest.json`（时间、参数、端点、请求数、新增 BV、产物 sha256）；`--dry-run` 只打印。仓库外的 `--out` 记为 `<external>`。
+- **运行记录**：每次运行写 `runs/<YYYYMMDD>_fetch/manifest.json`（时间、参数、端点、请求数、新增 BV、产物 sha256），同一天多次运行追加到 `runs` 数组；`--dry-run` 只打印。仓库外的 `--out` 记为 `<external>`。
 
 ## append_vod_expansion.py：录播扩展批次仅追加并入甄选层
 
