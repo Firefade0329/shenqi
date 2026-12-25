@@ -43,6 +43,7 @@ python kb_curation_vod_expansion.py export --stem <STEM> --batch <BATCH_ID>
 ```
 - 输入：`knowledge_pilot/{stem}.atoms.enriched.jsonl`（或 `{stem}.atoms.jsonl`）与 `transcripts_txt/{stem}.txt`。
 - 输出：`workorders_{batch}/` 与 `tasks_{batch}/`。
+- 查重：`python pipeline/screen_similar_cards.py batch <BATCH_ID>` 为每条候选列出最像的库内卡片，和任务卡一起交给审读方。`converge` 不检查重复，审读方须据此判断重复和矛盾；列表有漏检，见 `pipeline/README.md`。
 
 ### 步骤 2: 代理逐条审读 (Agent Review)
 - 代理根据 `PROMPT.md` 与 `tasks_{batch}/`，回读工单内的原始逐字稿上下文，输出结构化回执至 `reviews_{batch}/vod_wo_{batch}_{idx:03d}.json`。
