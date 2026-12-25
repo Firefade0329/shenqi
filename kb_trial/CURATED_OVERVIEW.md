@@ -99,7 +99,8 @@
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
-| 逐字稿 / 清洗字幕 / 原始字幕 | 82 / 82 / 82 个分P文件 |
+| 分P字幕状态 | 有字幕 181、确认无字幕 24 |
+| 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
 | `curated_high_quality.json` sha256（LF） | `27cb5f6195beadb3136a6d88d262ee5c55a83aea37ba80d2f093020e9782842e` |
 | 同上（CRLF 工作区口径） | `64cbcbc7622d898f4ca747c08cfd52c2166eb1d5d943206ae0ecc3bc2050a233` |
 <!-- stats:end -->

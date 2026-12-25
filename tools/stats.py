@@ -6,6 +6,7 @@
   - kb_trial/curated_high_quality.json：条数、来源层/轨、审核状态、证据审核、scope、类别、sha256
   - glossary.json：词条数、带释义数
   - transcripts_txt/ cleaned_subtitles/ subtitles/：文件数
+  - subtitle_inventory.json：各分P的字幕状态
 
 文档中两种受管区域（本脚本只改区域内部，区域外正文不动）：
   1. 块：  <!-- stats:start -->  …生成的统计表…  <!-- stats:end -->
@@ -42,6 +43,16 @@ def sha256_lf(path):
     return hashlib.sha256(data).hexdigest(), hashlib.sha256(data.replace(b'\n', b'\r\n')).hexdigest()
 
 
+def subtitle_status():
+    """有字幕 / 确认无字幕（登录状态下查过，有 subtitle_checked_at） / 未检查。"""
+    c = Counter()
+    for video in json.loads((ROOT / 'subtitle_inventory.json').read_text(encoding='utf-8')):
+        for p in video['pages']:
+            c['有字幕' if p['has_subtitle'] else
+              '确认无字幕' if p.get('subtitle_checked_at') else '未检查'] += 1
+    return c
+
+
 def compute():
     payload = json.loads(CURATED.read_text(encoding='utf-8'))
     entries = payload['entries']
@@ -72,6 +83,7 @@ def compute():
         'glossary_count': len(gloss),
         'glossary_short_def': sum(1 for t in gloss if t.get('short_def')),
         'glossary_mechanic_def': sum(1 for t in gloss if t.get('mechanic_def')),
+        'subtitle_status': dict(subtitle_status().most_common()),
         'transcript_count': len(list((ROOT / 'transcripts_txt').glob('*.txt'))),
         'cleaned_subtitle_count': len(list((ROOT / 'cleaned_subtitles').glob('*.json'))),
         'subtitle_count': len(list((ROOT / 'subtitles').glob('*.json'))),
@@ -113,6 +125,7 @@ def block(s):
         ('含 `derived_text_repairs` 的条目', str(s['derived_text_repairs'])),
         ('隔离（`curation/curated_staging.json`）', str(s['staging_count'])),
         ('黑话词表 `glossary.json`', f"{s['glossary_count']} 条（`short_def` {s['glossary_short_def']}、`mechanic_def` {s['glossary_mechanic_def']}）"),
+        ('分P字幕状态', fmt(s['subtitle_status'])),
         ('逐字稿 / 清洗字幕 / 原始字幕', f"{s['transcript_count']} / {s['cleaned_subtitle_count']} / {s['subtitle_count']} 个分P文件"),
         ('`curated_high_quality.json` sha256（LF）', f"`{s['curated_sha256']}`"),
         ('同上（CRLF 工作区口径）', f"`{s['curated_sha256_crlf']}`"),

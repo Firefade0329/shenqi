@@ -79,6 +79,8 @@ python rag_eval.py            # 纯本地 bigram+BM25
 
 ## 3. 新视频入库步骤
 
+> 云端新克隆上的完整步骤（抓取、抽取、审读、入库、提交）见 `pipeline/CLOUD_RUNBOOK.md`。下面第 2、3 步在云端由 `pipeline/agent_extract.py` 代替；`kb_curation_build.py` 和 `kb_curation_validate.py` 依赖未入库的缓存，云端改用 `pipeline/append_vod_expansion.py` 和 `tools/validate_release.py`。
+
 **A. 有官方 AI 字幕的分 P**（首选路径）：
 1. 确认 `transcripts_txt/{stem}.txt` 已生成（没有则先走原有的字幕抓取+`clean_transcripts.py` 流程）。
 2. `python chapter_extract_claims.py --stem {stem} --source official`（记录 `extract_model` 与 `extract_prompt_sha256`）
