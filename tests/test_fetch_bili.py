@@ -6,7 +6,9 @@
 import http.client
 import json
 import os
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from support import (ARC, NAV, OLD_DATE, PAGELIST, PLAYER, SUBTITLE, RepoCase, entry, fetch_bili, http_error, no_sub,
@@ -112,6 +114,26 @@ class ArchivedDataTest(RepoCase):
         self.assertEqual(self.fetch('subtitles', '--recheck'), 1)
         self.assertEqual(self.inventory()[0], old[0])
         self.assertTrue(self.pages_of('BVbbb')[0]['has_subtitle'])
+
+
+class ExternalOutTest(RepoCase):
+    """--out 指向临时目录做验证：沿用仓库里的登记，但只写临时目录。"""
+
+    def test_repo_is_used_but_not_touched(self):
+        self.repo([A], [entry(A, with_sub('BVaaa', page(1, 11), **AUDIO), no_sub(page(2, 12), **AUDIO))])
+        self.bili.pages, self.bili.subs = {'BVaaa': [page(1, 11), page(2, 12)]}, {12: '新补发'}
+        before = self.tree()
+        with tempfile.TemporaryDirectory() as out:
+            self.assertEqual(self.fetch('--out', out, 'subtitles', '--recheck'), 0)
+            files = {f.relative_to(out).as_posix(): f.read_text(encoding='utf-8') for f in Path(out).rglob('*.json')}
+        self.assertEqual(self.tree(), before)
+        p1, p2 = json.loads(files['subtitle_inventory.json'])[0]['pages']
+        self.assertEqual(p1, with_sub('BVaaa', page(1, 11), **AUDIO))
+        self.assertEqual((p2['has_subtitle'], p2['audio_file']), (True, AUDIO['audio_file']))
+        self.assertIn('subtitles/BVaaa_p2_12.json', files)
+        manifest = next(v for k, v in files.items() if k.startswith('runs/'))
+        self.assertIn('<external>', manifest)
+        self.assertNotIn(out, manifest)                             # 本机路径不写进记录
 
 
 class PageChangeTest(RepoCase):
