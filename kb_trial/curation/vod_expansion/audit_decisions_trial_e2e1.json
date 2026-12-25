@@ -3,7 +3,7 @@
   "schema": "vod-expansion-audit-1.0",
   "workorders_total": 14,
   "decisions_count": 21,
-  "keep_count": 12,
+  "keep_count": 11,
   "errors": [],
   "decisions": [
     {
@@ -31,14 +31,9 @@
       "workorder": "vod_wo_trial_e2e1_002",
       "local_id": "c01",
       "stem": "BV1dVcbzFEdd_p2_35992767409",
-      "verdict": "keep",
-      "claim": "用程序（视觉算法）识别屏幕画面来推算帧数并不可靠：非子弹时间下画面可能不连续、出现跳帧，识别程序既可能把没过帧判成过帧，也可能把过帧判成没过帧。",
-      "subject": "基于屏幕画面识别的计帧程序（视觉算法）",
-      "condition": "非子弹时间下，以屏幕画面变化作为过帧依据",
-      "scope": "universal",
-      "category": "帧时序",
-      "reviewer_model": "claude-opus-5-6",
-      "reason": "主播对视觉算法计帧给出明确否定并说明两个误判方向；「可能」描述的是误差风险，不是对机制的猜测，结论句是「既不准确 也不严格」。候选泛化为「按画面变化计帧」，原文主语是「视觉算法」「程序」，故收窄。库内 qq_expansion:w000578:c01、qq_expansion:w001984:c01 讲的是渲染帧与逻辑帧分离，没有覆盖画面识别计帧的误判，不属重复。"
+      "verdict": "reject",
+      "reason": "PR 审核意见：讲的是用视觉算法识别画面计帧的工具局限，不是游戏机制，不入甄选库。原审读曾裁定 keep，引文逐字无误。",
+      "reviewer_model": "claude-opus-5-6"
     },
     {
       "workorder": "vod_wo_trial_e2e1_003",
@@ -226,13 +221,13 @@
       "local_id": "c01",
       "stem": "BV1dVcbzFEdd_p3_35992830013",
       "verdict": "keep",
-      "claim": "M3（Mon3tr）阻挡敌人时与领主分支一样，走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+      "claim": "M3（Mon3tr）在三技能下地时阻挡敌人，与领主分支一样走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
       "subject": "M3（Mon3tr）的阻挡抬手",
-      "condition": "M3 处于可阻挡形态并阻挡到敌人时",
+      "condition": "M3 三技能下地时，阻挡到敌人",
       "scope": "entity_mechanism",
       "category": "索敌",
       "reviewer_model": "claude-opus-5-6",
-      "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」同向佐证。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。"
+      "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」给出条件，据此把条件收窄为三技能下地时（PR 1 审核意见）。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2331,
+ "count": 2342,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -62305,6 +62305,427 @@
       "transcript_file": null,
       "window_id": "w002066",
       "citation_status": "resolved_qq_span"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_001:c01",
+   "text": "涉及对象：再部署倒计时求和计帧法（三名干员）\n触发条件：三名干员同时处于再部署倒计时中，且每一帧恰有其中一人的显示值变动\n机制：让三名干员的再部署倒计时相互错开、使每一帧都恰有一名干员的倒计时显示发生变动时，把这三个显示值去掉小数点后求和，总和每过一帧减一；因此即使费用条已满，也能据此逐帧准确计时。",
+   "metadata": {
+    "claim": "让三名干员的再部署倒计时相互错开、使每一帧都恰有一名干员的倒计时显示发生变动时，把这三个显示值去掉小数点后求和，总和每过一帧减一；因此即使费用条已满，也能据此逐帧准确计时。",
+    "subject": "再部署倒计时求和计帧法（三名干员）",
+    "condition": "三名干员同时处于再部署倒计时中，且每一帧恰有其中一人的显示值变动",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=67",
+    "quotes": [
+     {
+      "text": "那这样的话每一帧有一个人在动 每一帧有一个人在部署在动就可以了",
+      "time": "01:07",
+      "t_start": 67,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这样的话就是即使我们费用条爆了 也可以绝对的准确的计时帧数",
+      "time": "01:17",
+      "t_start": 77,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是你把底下这三个东西的小数点都去掉 然后求一个和就好了 把这三个小数点都去掉",
+      "time": "01:29",
+      "t_start": 89,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为一帧动一个嘛对吧 过了一帧就是这个和减一 过了一帧就是和减一",
+      "time": "01:45",
+      "t_start": 105,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c01",
+   "text": "涉及对象：望的假棋\n触发条件：universal\n机制：望的假棋在机制上属于静止弹道，与伊内丝的影哨同类。",
+   "metadata": {
+    "claim": "望的假棋在机制上属于静止弹道，与伊内丝的影哨同类。",
+    "subject": "望的假棋",
+    "condition": "universal",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=814",
+    "quotes": [
+     {
+      "text": "那个假骑是静止单道 静止弹道的话 他就和伊内丝的影哨一样",
+      "time": "13:34",
+      "t_start": 814,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c02",
+   "text": "涉及对象：望的假棋与真棋的放置判定\n触发条件：目标位置已有望的假棋\n机制：望的假棋所在位置不能再重复放置假棋，但可以放置真棋；已放置的假棋会被记录，正是这一记录阻止了重复放置假棋。",
+   "metadata": {
+    "claim": "望的假棋所在位置不能再重复放置假棋，但可以放置真棋；已放置的假棋会被记录，正是这一记录阻止了重复放置假棋。",
+    "subject": "望的假棋与真棋的放置判定",
+    "condition": "目标位置已有望的假棋",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=827",
+    "quotes": [
+     {
+      "text": "假棋是不能重复下假棋的",
+      "time": "13:47",
+      "t_start": 827,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "假席上可以重复下真奇假骑是会被记录下 那个就是他阻止你下假棋的",
+      "time": "13:52",
+      "t_start": 832,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_007:c01",
+   "text": "涉及对象：干员的索敌冷却\n触发条件：比较同一干员的不同部署帧或不同开技能帧；该干员具有索敌冷却\n机制：干员的索敌帧不是固定的绝对帧：索敌冷却是附在干员自身上计时的参数，因此同一干员在不同帧部署、不同帧开技能时，索敌冷却不会总在同一绝对帧转好。",
+   "metadata": {
+    "claim": "干员的索敌帧不是固定的绝对帧：索敌冷却是附在干员自身上计时的参数，因此同一干员在不同帧部署、不同帧开技能时，索敌冷却不会总在同一绝对帧转好。",
+    "subject": "干员的索敌冷却",
+    "condition": "比较同一干员的不同部署帧或不同开技能帧；该干员具有索敌冷却",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=95",
+    "quotes": [
+     {
+      "text": "嗯有没有可能索敌帧一直是固定的 这个其实不太有可能 因为无论如何 索敌帧是索敌的",
+      "time": "01:35",
+      "t_start": 95,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "冷却是转在干员身上的一个参数 不可能说我这个干员在不同帧部署不同帧 开技能 仍然能在这一帧转好",
+      "time": "01:49",
+      "t_start": 109,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_008:c01",
+   "text": "涉及对象：黑键（三技能）的索敌\n触发条件：黑键开启三技能后（本场复测条件）\n机制：黑键开启三技能后的索敌没有通常的三帧索敌冷却，是三帧索敌机制的例外。",
+   "metadata": {
+    "claim": "黑键开启三技能后的索敌没有通常的三帧索敌冷却，是三帧索敌机制的例外。",
+    "subject": "黑键（三技能）的索敌",
+    "condition": "黑键开启三技能后（本场复测条件）",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=180",
+    "quotes": [
+     {
+      "text": "一个比较特殊的是黑键的索敌帧 它不是三冷却",
+      "time": "03:00",
+      "t_start": 180,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_009:c01",
+   "text": "涉及对象：卡夫卡的部署后索敌检测\n触发条件：卡夫卡部署后\n机制：卡夫卡的索敌检测（语境为施加睡眠）固定在部署后一帧进行，由逻辑帧计时。",
+   "metadata": {
+    "claim": "卡夫卡的索敌检测（语境为施加睡眠）固定在部署后一帧进行，由逻辑帧计时。",
+    "subject": "卡夫卡的部署后索敌检测",
+    "condition": "卡夫卡部署后",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=162",
+    "quotes": [
+     {
+      "text": "就是你可以认为他是从逻辑帧上走的 这个索敌卡夫卡就固定部署后一帧进行检测",
+      "time": "02:42",
+      "t_start": 162,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c01",
+   "text": "涉及对象：卡夫卡的部署续控时序\n触发条件：敌人身上的睡眠即将结束，需要用卡夫卡接续；夜半施加的睡眠除外\n机制：用卡夫卡的部署接续睡眠控制时，要在敌人当前睡眠结束的同一帧部署卡夫卡才能无缝控住；在睡眠结束的前一帧部署不行。",
+   "metadata": {
+    "claim": "用卡夫卡的部署接续睡眠控制时，要在敌人当前睡眠结束的同一帧部署卡夫卡才能无缝控住；在睡眠结束的前一帧部署不行。",
+    "subject": "卡夫卡的部署续控时序",
+    "condition": "敌人身上的睡眠即将结束，需要用卡夫卡接续；夜半施加的睡眠除外",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=300",
+    "quotes": [
+     {
+      "text": "不卡夫卡不能在睡眠结束的前一帧部署 要在睡眠结束的同一帧部署 然后可以无缝控住 但是夜半的机制不太一样",
+      "time": "05:00",
+      "t_start": 300,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c02",
+   "text": "涉及对象：夜半与卡夫卡的睡眠结束时序\n触发条件：睡眠自然结束时；末句针对夜半，且眠兽在场可手动撤退\n机制：夜半眠兽施加的睡眠结束后，敌人会立刻移动；卡夫卡施加的睡眠结束后，敌人不会立刻移动（常规睡眠结束后一帧敌人仍不移动）。要让敌人在夜半的睡眠后也不立刻移动，需要手动撤退眠兽来打断睡眠。",
+   "metadata": {
+    "claim": "夜半眠兽施加的睡眠结束后，敌人会立刻移动；卡夫卡施加的睡眠结束后，敌人不会立刻移动（常规睡眠结束后一帧敌人仍不移动）。要让敌人在夜半的睡眠后也不立刻移动，需要手动撤退眠兽来打断睡眠。",
+    "subject": "夜半与卡夫卡的睡眠结束时序",
+    "condition": "睡眠自然结束时；末句针对夜半，且眠兽在场可手动撤退",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=311",
+    "quotes": [
+     {
+      "text": "夜半的睡眠结束之后会立刻走 卡夫卡在睡眠结束之后 他不会立刻走 夜卡夜半想要做到不立刻走的话 需要手动撤那个眠兽去打断他的睡眠",
+      "time": "05:11",
+      "t_start": 311,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "夜半的机制不太一样 正常来讲的话 睡眠结束后一帧是不走的",
+      "time": "05:25",
+      "t_start": 325,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_012:c02",
+   "text": "涉及对象：干员攻击间隔的前后摇保底下限\n触发条件：单段攻击；连击类另有至少一帧的连击间隔\n机制：攻击流程固有一帧保底前摇和一帧保底后摇，因此攻击间隔最短为两帧，没有干员能压缩到一帧。",
+   "metadata": {
+    "claim": "攻击流程固有一帧保底前摇和一帧保底后摇，因此攻击间隔最短为两帧，没有干员能压缩到一帧。",
+    "subject": "干员攻击间隔的前后摇保底下限",
+    "condition": "单段攻击；连击类另有至少一帧的连击间隔",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=476",
+    "quotes": [
+     {
+      "text": "因为鹰角有一帧保底前摇一帧保底后摇",
+      "time": "07:56",
+      "t_start": 476,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话连击间隔也至少一帧",
+      "time": "08:09",
+      "t_start": 489,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有人能压缩到一帧一帧保底前摇一帧 保底后摇 这是最低的 没有人可能一帧",
+      "time": "09:28",
+      "t_start": 568,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_013:c01",
+   "text": "涉及对象：涤火杰西卡（二技能）\n触发条件：涤火杰西卡开启二技能，攻速达到 600\n机制：涤火杰西卡二技能的攻击动画原始长度为 11 帧，按「最短为原长十分之一」的下限可压缩到两帧；其基础攻击间隔 1.2 秒经技能缩减后为 0.3 秒，在 600 攻速下理论攻击间隔也是两帧。这只是冷却与动画两侧的理论值，实际攻击还受三帧索敌冷却限制。",
+   "metadata": {
+    "claim": "涤火杰西卡二技能的攻击动画原始长度为 11 帧，按「最短为原长十分之一」的下限可压缩到两帧；其基础攻击间隔 1.2 秒经技能缩减后为 0.3 秒，在 600 攻速下理论攻击间隔也是两帧。这只是冷却与动画两侧的理论值，实际攻击还受三帧索敌冷却限制。",
+    "subject": "涤火杰西卡（二技能）",
+    "condition": "涤火杰西卡开启二技能，攻速达到 600",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=624",
+    "quotes": [
+     {
+      "text": "二技能的动画是11帧 因此它可以压缩到两帧 这个是一个最首要的限制 就是动画长度是最低为1/10",
+      "time": "10:24",
+      "t_start": 624,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话他有一个攻击间隔大幅缩小 然后攻基础攻击间隔1.2 所以他最后只剩0.3 0.3的话 再吃600攻速 他可以到两帧",
+      "time": "10:37",
+      "t_start": 637,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "还可以攻击间隔理论上是两帧 然后的话动画可以执行两帧 在这种情况下的话 他受到的是三帧索敌冷却的影响",
+      "time": "10:50",
+      "t_start": 650,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_014:c01",
+   "text": "涉及对象：M3（Mon3tr）的阻挡抬手\n触发条件：M3 三技能下地时，阻挡到敌人\n机制：M3（Mon3tr）在三技能下地时阻挡敌人，与领主分支一样走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+   "metadata": {
+    "claim": "M3（Mon3tr）在三技能下地时阻挡敌人，与领主分支一样走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+    "subject": "M3（Mon3tr）的阻挡抬手",
+    "condition": "M3 三技能下地时，阻挡到敌人",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://bilibili.com/video/BV1dVcbzFEdd?t=757",
+    "quotes": [
+     {
+      "text": "他是因为阻挡不走索敌帧会直接抬手 这样一个逻辑 也包括M3",
+      "time": "12:37",
+      "t_start": 757,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"

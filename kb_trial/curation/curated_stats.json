@@ -167,7 +167,7 @@
     "属性结算/藏品区间": 5,
     "属性结算/计算顺序": 2,
     "属性计算": 1,
-    "帧时序": 247,
+    "帧时序": 250,
     "帧时序/仇恨排序": 1,
     "帧时序/位移": 1,
     "帧时序/出怪": 2,
@@ -240,7 +240,7 @@
     "技能/部署": 1,
     "技能回转": 1,
     "技能机制/持续时间估算": 1,
-    "技能特例": 42,
+    "技能特例": 45,
     "技能特例/伤害结算": 2,
     "技能特例/位移/伤害结算": 1,
     "技能特例/地块判定": 3,
@@ -301,7 +301,7 @@
     "概率模型": 2,
     "模组/Buff判定": 3,
     "波次调度": 4,
-    "状态效果": 105,
+    "状态效果": 107,
     "状态效果/位移": 2,
     "状态效果/元素损伤": 1,
     "状态效果/判定体积": 1,
@@ -322,7 +322,7 @@
     "碰撞机制": 1,
     "碰撞检测/位移": 1,
     "碰撞结算": 2,
-    "索敌": 238,
+    "索敌": 241,
     "索敌(仇恨)": 2,
     "索敌(仇恨)/寻路": 1,
     "索敌/仇恨": 8,
@@ -420,20 +420,20 @@
     "高低地/电流反弹": 2
   },
   "by_review_status": {
-    "agent_verified": 2314,
+    "agent_verified": 2325,
     "user_verified": 17
   },
   "by_scope": {
-    "entity_mechanism": 502,
+    "entity_mechanism": 510,
     "general_mechanism": 590,
     "instance": 80,
-    "universal": 1158,
+    "universal": 1161,
     "未标注": 1
   },
   "by_source_layer": {
     "QQ群聊": 797,
     "云端ASR重转写(无官方字幕分P)": 28,
-    "官方AI字幕": 1489,
+    "官方AI字幕": 1500,
     "官方AI字幕+云端ASR重转写": 17
   },
   "by_track": {
@@ -441,12 +441,12 @@
     "qq": 8,
     "qq_chat": 789,
     "vod_cloud": 28,
-    "vod_official": 1489
+    "vod_official": 1500
   },
-  "entries": 2331,
+  "entries": 2342,
   "entries_before_dedupe": 606,
   "entries_before_semantic_review": 606,
-  "output_sha256": "442eb190796742816181d51d3517d7efc8b00a3c9104bdac64cee66ac0442834",
+  "output_sha256": "f3f57cce5b53343607f9a784dfdcf09695fa19469f2ecfd1bad82a1e60aba5e6",
   "qq_entries": 800,
   "qq_expansion_appended": 29,
   "removed_by_semantic_review": {
@@ -459,8 +459,9 @@
     },
     "count": 144
   },
-  "source_docs": 1341,
+  "source_docs": 1350,
   "vod_expansion_appended": {
+    "trial_e2e1": 11,
     "vod_b1": 169,
     "vod_b2": 774
   }
