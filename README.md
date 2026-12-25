@@ -11,7 +11,7 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 
 | 文件/目录 | 说明 |
 |---|---|
-| `curated_high_quality.json` | **甄选知识库（<!-- stat:card_count -->2331<!-- /stat --> 条）**，每条含 `claim`/`subject`/`condition`/`category`/引文证据（逐字稿文件 + 秒数 / 已脱敏 QQ 窗口）/审核结论，可直接灌入向量库做 RAG。根目录这份是对外发布副本，规范源（所有构建/检索/校验脚本读写的）是 `kb_trial/curated_high_quality.json`，两者逐字节相同（`tools/validate_release.py` 在 CI 中校验） |
+| `curated_high_quality.json` | **甄选知识库（<!-- stat:card_count -->2342<!-- /stat --> 条）**，每条含 `claim`/`subject`/`condition`/`category`/引文证据（逐字稿文件 + 秒数 / 已脱敏 QQ 窗口）/审核结论，可直接灌入向量库做 RAG。根目录这份是对外发布副本，规范源（所有构建/检索/校验脚本读写的）是 `kb_trial/curated_high_quality.json`，两者逐字节相同（`tools/validate_release.py` 在 CI 中校验） |
 | `transcripts_txt/` | 带 `[HH:MM:SS]` 时间戳的逐字稿（官方 AI 字幕消歧清洗版） |
 | `cleaned_subtitles/` | 消歧后的结构化字幕 JSON（保留毫秒时间戳） |
 | `glossary.json` | **黑话/实体消歧清单（<!-- stat:glossary_count -->2100<!-- /stat --> 条）**：正词 → 社区别名 + 英文别名 + ASR 讹写变体，<!-- stat:glossary_mechanic_def -->50<!-- /stat --> 条核心机制词带机制定义；由 `build_glossary.py` 从实体索引+词表+消歧规则确定性合成，RAG 同义词扩展直用 |
@@ -63,20 +63,20 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 
 | 维度 | 实测值 |
 | --- | --- |
-| 甄选知识卡条数（`entries`） | **2331**（`entry_count` 字段 2331） |
-| 来源层 `source_layer` | 官方AI字幕 1489、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
-| 来源轨 `track` | vod_official 1489、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
+| 甄选知识卡条数（`entries`） | **2342**（`entry_count` 字段 2342） |
+| 来源层 `source_layer` | 官方AI字幕 1500、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
+| 来源轨 `track` | vod_official 1500、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2314、user_verified 17 |
-| `evidence_review.status` | supported 2291、inherited_verified 40 |
-| `scope` | universal 1158、general_mechanism 590、entity_mechanism 502、instance 80、未标注 1 |
-| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 307、帧时序 247、位移 243、索敌 238、伤害结算 204、状态效果 105、帧时序与计时器 77、技能特例 42、干员机制 40、拆包数据 29 |
+| `review.status` | agent_verified 2325、user_verified 17 |
+| `evidence_review.status` | supported 2302、inherited_verified 40 |
+| `scope` | universal 1161、general_mechanism 590、entity_mechanism 510、instance 80、未标注 1 |
+| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 307、帧时序 250、位移 243、索敌 241、伤害结算 204、状态效果 107、帧时序与计时器 77、技能特例 45、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 82 / 82 / 82 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `442eb190796742816181d51d3517d7efc8b00a3c9104bdac64cee66ac0442834` |
-| 同上（CRLF 工作区口径） | `cb079878cdde9c2b5c0a66cc814038d5d815c648b69252cc6c9489433dc9ba41` |
+| `curated_high_quality.json` sha256（LF） | `27cb5f6195beadb3136a6d88d262ee5c55a83aea37ba80d2f093020e9782842e` |
+| 同上（CRLF 工作区口径） | `64cbcbc7622d898f4ca747c08cfd52c2166eb1d5d943206ae0ecc3bc2050a233` |
 <!-- stats:end -->
 
 ## 许可（双协议）

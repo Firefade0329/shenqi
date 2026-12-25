@@ -1,8 +1,8 @@
 {
   "schema": "vod-expansion-approved-1.0",
   "batch": "trial_e2e1",
-  "status": "proposed_pending_parent_approval",
-  "entry_count": 12,
+  "status": "approved",
+  "entry_count": 11,
   "source": {
     "workorders": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/",
     "reviews": "kb_trial/curation/vod_expansion/reviews_trial_e2e1/",
@@ -46,44 +46,6 @@
       "evidence_sha256": "54bdba6f9c5b8e6918f08a515f1033a1fb5d004bd0c78b52b7779196443d1087",
       "reviewer_model": "claude-opus-5-6",
       "reason": "四行原文依次给出前提（每帧有一人在动）、用途（费用条爆了仍可计时）、算法（三个数去小数点求和）和结果（过一帧和减一），推理闭合且可复现。与库内 fc1:帧时序与计时器-76-7#r2（每帧减 0.0333、显示保留一位小数）和 qq_expansion:w001648:c02（显示每3帧变动一次）相容：三人错开后恰好每帧变动 0.1。库内没有这一计帧方法，不属重复。候选写「多名」，按 [01:29]「这三个东西」收窄为三名。"
-    },
-    {
-      "workorder_id": "vod_wo_trial_e2e1_002",
-      "batch": "trial_e2e1",
-      "stem": "BV1dVcbzFEdd_p2_35992767409",
-      "local_id": "c01",
-      "claim": "用程序（视觉算法）识别屏幕画面来推算帧数并不可靠：非子弹时间下画面可能不连续、出现跳帧，识别程序既可能把没过帧判成过帧，也可能把过帧判成没过帧。",
-      "subject": "基于屏幕画面识别的计帧程序（视觉算法）",
-      "condition": "非子弹时间下，以屏幕画面变化作为过帧依据",
-      "scope": "universal",
-      "category": "帧时序",
-      "recorded_at": "2026-02-11",
-      "source_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
-      "evidence": [
-        {
-          "text": "那个视觉算法强行算出时间的最大问题在于",
-          "t_start": 158,
-          "t_end": 168
-        },
-        {
-          "text": "屏幕可能是不连续的 屏幕可能会跳帧 就是只要不是子弹时间 那么屏幕上的一些画面他就不足够可信",
-          "t_start": 169,
-          "t_end": 183
-        },
-        {
-          "text": "因为程序的话他可能把没过帧当成过帧 可能会把过帧当成没过帧 这两者都是有可能的",
-          "t_start": 186,
-          "t_end": 194
-        },
-        {
-          "text": "就是算法的障碍 就是在这里它既不准确 也不严格",
-          "t_start": 225,
-          "t_end": 237
-        }
-      ],
-      "evidence_sha256": "3765814465608fb71e9cdd22f481e1a18f674ac75a5134fc4b85883eb48d6b60",
-      "reviewer_model": "claude-opus-5-6",
-      "reason": "主播对视觉算法计帧给出明确否定并说明两个误判方向；「可能」描述的是误差风险，不是对机制的猜测，结论句是「既不准确 也不严格」。候选泛化为「按画面变化计帧」，原文主语是「视觉算法」「程序」，故收窄。库内 qq_expansion:w000578:c01、qq_expansion:w001984:c01 讲的是渲染帧与逻辑帧分离，没有覆盖画面识别计帧的误判，不属重复。"
     },
     {
       "workorder_id": "vod_wo_trial_e2e1_004",
@@ -171,7 +133,7 @@
       "local_id": "c01",
       "claim": "黑键开启三技能后的索敌没有通常的三帧索敌冷却，是三帧索敌机制的例外。",
       "subject": "黑键（三技能）的索敌",
-      "condition": "黑键开启三技能后（本场复测条件）",
+      "condition": "黑键开启三技能后",
       "scope": "entity_mechanism",
       "category": "索敌",
       "recorded_at": "2026-02-11",
@@ -192,7 +154,7 @@
       "batch": "trial_e2e1",
       "stem": "BV1dVcbzFEdd_p3_35992830013",
       "local_id": "c01",
-      "claim": "卡夫卡的索敌检测（语境为施加睡眠）固定在部署后一帧进行，由逻辑帧计时。",
+      "claim": "卡夫卡部署后固定在下一帧（以部署当帧为第 0 帧）进行索敌检测并施加睡眠。",
       "subject": "卡夫卡的部署后索敌检测",
       "condition": "卡夫卡部署后",
       "scope": "entity_mechanism",
@@ -208,7 +170,7 @@
       ],
       "evidence_sha256": "2b0ebe31cc4a3279a658ebc606f55663b1fcb8f386f6494110ebdc18ea72e755",
       "reviewer_model": "claude-opus-5-6",
-      "reason": "原文给出主体、时点和「固定」的定性，参数完整。另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」同向佐证。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。"
+      "reason": "原文给出主体、时点和「固定」的定性，参数完整。「以部署当帧为第 0 帧」和「施加睡眠」的依据是另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」和 [42:52]「如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠」。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。"
     },
     {
       "workorder_id": "vod_wo_trial_e2e1_011",
@@ -332,9 +294,9 @@
       "batch": "trial_e2e1",
       "stem": "BV1dVcbzFEdd_p3_35992830013",
       "local_id": "c01",
-      "claim": "M3（Mon3tr）阻挡敌人时与领主分支一样，走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+      "claim": "M3（Mon3tr）在三技能下地时阻挡敌人，与领主分支一样走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
       "subject": "M3（Mon3tr）的阻挡抬手",
-      "condition": "M3 处于可阻挡形态并阻挡到敌人时",
+      "condition": "M3 三技能下地时，阻挡到敌人",
       "scope": "entity_mechanism",
       "category": "索敌",
       "recorded_at": "2026-02-11",
@@ -348,7 +310,15 @@
       ],
       "evidence_sha256": "ea0a033d1be72551e152eadeaa56fba8f2c7888bb08b735ed9ae775efea9190e",
       "reviewer_model": "claude-opus-5-6",
-      "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」同向佐证。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。"
+      "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」给出条件，据此把条件收窄为三技能下地时（PR 1 审核意见）。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。"
     }
-  ]
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-25",
+  "post_review_rejections": {
+    "pr_review": 1,
+    "ids": [
+      "vod_wo_trial_e2e1_002/c01"
+    ]
+  }
 }

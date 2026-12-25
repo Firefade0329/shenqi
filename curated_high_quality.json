@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2331,
+ "entry_count": 2342,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -886,7 +886,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2331,
+  "released": 2342,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -897,11 +897,32 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 943,
+  "vod_expansion_reverified": 954,
   "vod_expansion_reverified_by_batch": {
+   "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
   }
+ },
+ "vod_expansion_manifest_trial_e2e1": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+  "manifest_status": "approved",
+  "appended": 11,
+  "entry_ids": [
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_001:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c02",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_007:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_008:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_009:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c02",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_012:c02",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_013:c01",
+   "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_014:c01"
+  ],
+  "note": "录播轨增量扩展批次 trial_e2e1 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
  },
  "vod_expansion_manifest_vod_b1": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_vod_b1.json",
@@ -138997,6 +139018,845 @@
     ],
     "reason": "结论由首条引文完整承载（与同窗「明日方舟有两种无视闪避」互证）；第二条引文经回源属另一话题，与本条无关，建议证据侧剔除（与 b4 审计 non_bearing_seq_in_evidence 注一致）。",
     "reviewer_type": "agent (external adversarial pass, qq_semantic_review)"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_001:c01",
+   "claim": "让三名干员的再部署倒计时相互错开、使每一帧都恰有一名干员的倒计时显示发生变动时，把这三个显示值去掉小数点后求和，总和每过一帧减一；因此即使费用条已满，也能据此逐帧准确计时。",
+   "subject": "再部署倒计时求和计帧法（三名干员）",
+   "condition": "三名干员同时处于再部署倒计时中，且每一帧恰有其中一人的显示值变动",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p2_35992767409",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "那这样的话每一帧有一个人在动 每一帧有一个人在部署在动就可以了",
+       "t_start": 67,
+       "t_end": 75,
+       "t_start_upstream": 67,
+       "t_start_line": 67,
+       "t_line_label": "01:07"
+      },
+      {
+       "text": "这样的话就是即使我们费用条爆了 也可以绝对的准确的计时帧数",
+       "t_start": 77,
+       "t_end": 85,
+       "t_start_upstream": 77,
+       "t_start_line": 77,
+       "t_line_label": "01:17"
+      },
+      {
+       "text": "就是你把底下这三个东西的小数点都去掉 然后求一个和就好了 把这三个小数点都去掉",
+       "t_start": 89,
+       "t_end": 106,
+       "t_start_upstream": 89,
+       "t_start_line": 89,
+       "t_line_label": "01:29"
+      },
+      {
+       "text": "因为一帧动一个嘛对吧 过了一帧就是这个和减一 过了一帧就是和减一",
+       "t_start": 105,
+       "t_end": 113,
+       "t_start_upstream": 105,
+       "t_start_line": 105,
+       "t_line_label": "01:45"
+      }
+     ],
+     "_upstream_quote": "那这样的话每一帧有一个人在动 每一帧有一个人在部署在动就可以了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p2_35992767409",
+    "workorder_id": "vod_wo_trial_e2e1_001",
+    "trial_doc_id": "vod_wo_trial_e2e1_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "四行原文依次给出前提（每帧有一人在动）、用途（费用条爆了仍可计时）、算法（三个数去小数点求和）和结果（过一帧和减一），推理闭合且可复现。与库内 fc1:帧时序与计时器-76-7#r2（每帧减 0.0333、显示保留一位小数）和 qq_expansion:w001648:c02（显示每3帧变动一次）相容：三人错开后恰好每帧变动 0.1。库内没有这一计帧方法，不属重复。候选写「多名」，按 [01:29]「这三个东西」收窄为三名。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "四行原文依次给出前提（每帧有一人在动）、用途（费用条爆了仍可计时）、算法（三个数去小数点求和）和结果（过一帧和减一），推理闭合且可复现。与库内 fc1:帧时序与计时器-76-7#r2（每帧减 0.0333、显示保留一位小数）和 qq_expansion:w001648:c02（显示每3帧变动一次）相容：三人错开后恰好每帧变动 0.1。库内没有这一计帧方法，不属重复。候选写「多名」，按 [01:29]「这三个东西」收窄为三名。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c01",
+   "claim": "望的假棋在机制上属于静止弹道，与伊内丝的影哨同类。",
+   "subject": "望的假棋",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p2_35992767409",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "那个假骑是静止单道 静止弹道的话 他就和伊内丝的影哨一样",
+       "t_start": 814,
+       "t_end": 821,
+       "t_start_upstream": 814,
+       "t_start_line": 814,
+       "t_line_label": "13:34"
+      }
+     ],
+     "_upstream_quote": "那个假骑是静止单道 静止弹道的话 他就和伊内丝的影哨一样"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p2_35992767409",
+    "workorder_id": "vod_wo_trial_e2e1_004",
+    "trial_doc_id": "vod_wo_trial_e2e1_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播以陈述句直接定性并给出同类参照。「假骑」「静止单道」是「假棋」「静止弹道」的同音错字：同一行后半句即改正为「静止弹道」，[13:47] 行即作「假棋」，glossary.json 也收有「假棋」。主体「望」由 [11:38]「那个望的棋子」承接。库内望的棋子/跟子条目（qq_expansion:w000168:c01、w000977:c01、w001181:c04、w001983:c02）均未说明其弹道归类，不属重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播以陈述句直接定性并给出同类参照。「假骑」「静止单道」是「假棋」「静止弹道」的同音错字：同一行后半句即改正为「静止弹道」，[13:47] 行即作「假棋」，glossary.json 也收有「假棋」。主体「望」由 [11:38]「那个望的棋子」承接。库内望的棋子/跟子条目（qq_expansion:w000168:c01、w000977:c01、w001181:c04、w001983:c02）均未说明其弹道归类，不属重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c02",
+   "claim": "望的假棋所在位置不能再重复放置假棋，但可以放置真棋；已放置的假棋会被记录，正是这一记录阻止了重复放置假棋。",
+   "subject": "望的假棋与真棋的放置判定",
+   "condition": "目标位置已有望的假棋",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p2_35992767409",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "假棋是不能重复下假棋的",
+       "t_start": 827,
+       "t_end": 831,
+       "t_start_upstream": 827,
+       "t_start_line": 827,
+       "t_line_label": "13:47"
+      },
+      {
+       "text": "假席上可以重复下真奇假骑是会被记录下 那个就是他阻止你下假棋的",
+       "t_start": 832,
+       "t_end": 843,
+       "t_start_upstream": 832,
+       "t_start_line": 832,
+       "t_line_label": "13:52"
+      }
+     ],
+     "_upstream_quote": "假棋是不能重复下假棋的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p2_35992767409.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p2_35992767409",
+    "workorder_id": "vod_wo_trial_e2e1_004",
+    "trial_doc_id": "vod_wo_trial_e2e1_004",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "两行原文分别给出禁止项、允许项与原因，陈述明确；[13:34]「一个影哨 你下棋能有什么问题呢」从静止弹道不妨碍落子的角度佐证可放真棋。库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_132:c01 只管高地/高台限制，与本条不重复也不冲突。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "两行原文分别给出禁止项、允许项与原因，陈述明确；[13:34]「一个影哨 你下棋能有什么问题呢」从静止弹道不妨碍落子的角度佐证可放真棋。库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_132:c01 只管高地/高台限制，与本条不重复也不冲突。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_007:c01",
+   "claim": "干员的索敌帧不是固定的绝对帧：索敌冷却是附在干员自身上计时的参数，因此同一干员在不同帧部署、不同帧开技能时，索敌冷却不会总在同一绝对帧转好。",
+   "subject": "干员的索敌冷却",
+   "condition": "比较同一干员的不同部署帧或不同开技能帧；该干员具有索敌冷却",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "嗯有没有可能索敌帧一直是固定的 这个其实不太有可能 因为无论如何 索敌帧是索敌的",
+       "t_start": 95,
+       "t_end": 110,
+       "t_start_upstream": 95,
+       "t_start_line": 95,
+       "t_line_label": "01:35"
+      },
+      {
+       "text": "冷却是转在干员身上的一个参数 不可能说我这个干员在不同帧部署不同帧 开技能 仍然能在这一帧转好",
+       "t_start": 109,
+       "t_end": 120,
+       "t_start_upstream": 109,
+       "t_start_line": 109,
+       "t_line_label": "01:49"
+      }
+     ],
+     "_upstream_quote": "嗯有没有可能索敌帧一直是固定的 这个其实不太有可能 因为无论如何 索敌帧是索敌的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_007",
+    "trial_doc_id": "vod_wo_trial_e2e1_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播针对「索敌帧是否一直固定」的提问给出否定，并说明理由（冷却转在干员身上）。后续 [02:03] 的反问只是强调，不是论据。库内 fc1:索敌-20-10#r1 讲的是敌人侧「从出生开始转」，干员侧没有对应条目，不属重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播针对「索敌帧是否一直固定」的提问给出否定，并说明理由（冷却转在干员身上）。后续 [02:03] 的反问只是强调，不是论据。库内 fc1:索敌-20-10#r1 讲的是敌人侧「从出生开始转」，干员侧没有对应条目，不属重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_008:c01",
+   "claim": "黑键开启三技能后的索敌没有通常的三帧索敌冷却，是三帧索敌机制的例外。",
+   "subject": "黑键（三技能）的索敌",
+   "condition": "黑键开启三技能后",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_008:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "一个比较特殊的是黑键的索敌帧 它不是三冷却",
+       "t_start": 180,
+       "t_end": 188,
+       "t_start_upstream": 180,
+       "t_start_line": 180,
+       "t_line_label": "03:00"
+      }
+     ],
+     "_upstream_quote": "一个比较特殊的是黑键的索敌帧 它不是三冷却"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_008",
+    "trial_doc_id": "vod_wo_trial_e2e1_008",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播复测后的收尾结论。「它不是三冷却」缺字，结合 P2 [09:36]「实测黑键不是三帧」、P2 [19:05]「如果按照三帧索敌的逻辑的话 他的索敌帧不一样 就会应该不同帧抬手」，补为「不是三帧（索敌）冷却」。依据是 P2 [17:30]~[18:53] 的对照实验：推迟一帧开技能，抬手仍在同一帧。另有两份逐字稿同向佐证：BV1jd3m68E6f_p1 [20:38]「缪缪和那个黑键的三技能是没有这个三帧索敌冷却的」，BV14y8269EbS_p2 [01:13:00]「不知道为什么他没有三帧索敌」。库内没有黑键索敌条目，不属重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播复测后的收尾结论。「它不是三冷却」缺字，结合 P2 [09:36]「实测黑键不是三帧」、P2 [19:05]「如果按照三帧索敌的逻辑的话 他的索敌帧不一样 就会应该不同帧抬手」，补为「不是三帧（索敌）冷却」。依据是 P2 [17:30]~[18:53] 的对照实验：推迟一帧开技能，抬手仍在同一帧。另有两份逐字稿同向佐证：BV1jd3m68E6f_p1 [20:38]「缪缪和那个黑键的三技能是没有这个三帧索敌冷却的」，BV14y8269EbS_p2 [01:13:00]「不知道为什么他没有三帧索敌」。库内没有黑键索敌条目，不属重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_009:c01",
+   "claim": "卡夫卡部署后固定在下一帧（以部署当帧为第 0 帧）进行索敌检测并施加睡眠。",
+   "subject": "卡夫卡的部署后索敌检测",
+   "condition": "卡夫卡部署后",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "就是你可以认为他是从逻辑帧上走的 这个索敌卡夫卡就固定部署后一帧进行检测",
+       "t_start": 162,
+       "t_end": 170,
+       "t_start_upstream": 162,
+       "t_start_line": 162,
+       "t_line_label": "02:42"
+      }
+     ],
+     "_upstream_quote": "就是你可以认为他是从逻辑帧上走的 这个索敌卡夫卡就固定部署后一帧进行检测"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_009",
+    "trial_doc_id": "vod_wo_trial_e2e1_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "原文给出主体、时点和「固定」的定性，参数完整。「以部署当帧为第 0 帧」和「施加睡眠」的依据是另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」和 [42:52]「如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠」。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "原文给出主体、时点和「固定」的定性，参数完整。「以部署当帧为第 0 帧」和「施加睡眠」的依据是另一录播 BV1qArGBPEQ8_p2 [40:40]「部署这是零帧 然后的话一帧是卡夫卡出睡眠」和 [42:52]「如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠」。库内卡夫卡条目（qq_expansion:w000221:c01、w000506:c01）只涉及落地隐匿与迷彩，不属重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c01",
+   "claim": "用卡夫卡的部署接续睡眠控制时，要在敌人当前睡眠结束的同一帧部署卡夫卡才能无缝控住；在睡眠结束的前一帧部署不行。",
+   "subject": "卡夫卡的部署续控时序",
+   "condition": "敌人身上的睡眠即将结束，需要用卡夫卡接续；夜半施加的睡眠除外",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "不卡夫卡不能在睡眠结束的前一帧部署 要在睡眠结束的同一帧部署 然后可以无缝控住 但是夜半的机制不太一样",
+       "t_start": 300,
+       "t_end": 312,
+       "t_start_upstream": 300,
+       "t_start_line": 300,
+       "t_line_label": "05:00"
+      }
+     ],
+     "_upstream_quote": "不卡夫卡不能在睡眠结束的前一帧部署 要在睡眠结束的同一帧部署 然后可以无缝控住 但是夜半的机制不太一样"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_011",
+    "trial_doc_id": "vod_wo_trial_e2e1_011",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "禁止项、正确时点和结果都有明确陈述。与同场两处内容自洽：卡夫卡部署后一帧检测（[02:42]），常规睡眠结束后一帧敌人不移动（[05:25]），因此睡眠结束帧部署、下一帧睡住正好衔接。BV1qArGBPEQ8_p2 [42:36]~[43:15] 的逐帧推导也得到同一时点。库内无此条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "禁止项、正确时点和结果都有明确陈述。与同场两处内容自洽：卡夫卡部署后一帧检测（[02:42]），常规睡眠结束后一帧敌人不移动（[05:25]），因此睡眠结束帧部署、下一帧睡住正好衔接。BV1qArGBPEQ8_p2 [42:36]~[43:15] 的逐帧推导也得到同一时点。库内无此条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c02",
+   "claim": "夜半眠兽施加的睡眠结束后，敌人会立刻移动；卡夫卡施加的睡眠结束后，敌人不会立刻移动（常规睡眠结束后一帧敌人仍不移动）。要让敌人在夜半的睡眠后也不立刻移动，需要手动撤退眠兽来打断睡眠。",
+   "subject": "夜半与卡夫卡的睡眠结束时序",
+   "condition": "睡眠自然结束时；末句针对夜半，且眠兽在场可手动撤退",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "夜半的睡眠结束之后会立刻走 卡夫卡在睡眠结束之后 他不会立刻走 夜卡夜半想要做到不立刻走的话 需要手动撤那个眠兽去打断他的睡眠",
+       "t_start": 311,
+       "t_end": 326,
+       "t_start_upstream": 311,
+       "t_start_line": 311,
+       "t_line_label": "05:11"
+      },
+      {
+       "text": "夜半的机制不太一样 正常来讲的话 睡眠结束后一帧是不走的",
+       "t_start": 325,
+       "t_end": 332,
+       "t_start_upstream": 325,
+       "t_start_line": 325,
+       "t_line_label": "05:25"
+      }
+     ],
+     "_upstream_quote": "夜半的睡眠结束之后会立刻走 卡夫卡在睡眠结束之后 他不会立刻走 夜卡夜半想要做到不立刻走的话 需要手动撤那个眠兽去打断他的睡眠"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_011",
+    "trial_doc_id": "vod_wo_trial_e2e1_011",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "两行原文给出对比、参数（一帧）和操作办法，陈述明确。BV1TomVBBEK1_p1 [02:13:03] 同向佐证：夜半「不是加二帧 是加一帧 就是睡眠结束之后会立即走」。库内 window:w000006#r0 只说撤退眠兽会立即解除睡眠，没有涉及敌人何时移动，不属重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "两行原文给出对比、参数（一帧）和操作办法，陈述明确。BV1TomVBBEK1_p1 [02:13:03] 同向佐证：夜半「不是加二帧 是加一帧 就是睡眠结束之后会立即走」。库内 window:w000006#r0 只说撤退眠兽会立即解除睡眠，没有涉及敌人何时移动，不属重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_012:c02",
+   "claim": "攻击流程固有一帧保底前摇和一帧保底后摇，因此攻击间隔最短为两帧，没有干员能压缩到一帧。",
+   "subject": "干员攻击间隔的前后摇保底下限",
+   "condition": "单段攻击；连击类另有至少一帧的连击间隔",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_012:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "因为鹰角有一帧保底前摇一帧保底后摇",
+       "t_start": 476,
+       "t_end": 490,
+       "t_start_upstream": 476,
+       "t_start_line": 476,
+       "t_line_label": "07:56"
+      },
+      {
+       "text": "然后的话连击间隔也至少一帧",
+       "t_start": 489,
+       "t_end": 492,
+       "t_start_upstream": 489,
+       "t_start_line": 489,
+       "t_line_label": "08:09"
+      },
+      {
+       "text": "没有人能压缩到一帧一帧保底前摇一帧 保底后摇 这是最低的 没有人可能一帧",
+       "t_start": 568,
+       "t_end": 578,
+       "t_start_upstream": 568,
+       "t_start_line": 568,
+       "t_line_label": "09:28"
+      }
+     ],
+     "_upstream_quote": "因为鹰角有一帧保底前摇一帧保底后摇"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_012",
+    "trial_doc_id": "vod_wo_trial_e2e1_012",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播两次陈述同一保底并给出下限结论。BV14VZCB1EJR_p1 [02:51:49]「方舟的机制保底 一帧前摇 一帧后摇 如果有连击类的干员 会有一帧连击保底」同向佐证。库内最接近的 fc1:帧时序与计时器-13-4#r1 只说前后摇会限制最短攻击间隔，没有数值；qq_expansion:w000600:c02 只给出 3 帧动画的情形。本条补上「各一帧、合计两帧」，不判重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播两次陈述同一保底并给出下限结论。BV14VZCB1EJR_p1 [02:51:49]「方舟的机制保底 一帧前摇 一帧后摇 如果有连击类的干员 会有一帧连击保底」同向佐证。库内最接近的 fc1:帧时序与计时器-13-4#r1 只说前后摇会限制最短攻击间隔，没有数值；qq_expansion:w000600:c02 只给出 3 帧动画的情形。本条补上「各一帧、合计两帧」，不判重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_013:c01",
+   "claim": "涤火杰西卡二技能的攻击动画原始长度为 11 帧，按「最短为原长十分之一」的下限可压缩到两帧；其基础攻击间隔 1.2 秒经技能缩减后为 0.3 秒，在 600 攻速下理论攻击间隔也是两帧。这只是冷却与动画两侧的理论值，实际攻击还受三帧索敌冷却限制。",
+   "subject": "涤火杰西卡（二技能）",
+   "condition": "涤火杰西卡开启二技能，攻速达到 600",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "二技能的动画是11帧 因此它可以压缩到两帧 这个是一个最首要的限制 就是动画长度是最低为1/10",
+       "t_start": 624,
+       "t_end": 638,
+       "t_start_upstream": 624,
+       "t_start_line": 624,
+       "t_line_label": "10:24"
+      },
+      {
+       "text": "然后的话他有一个攻击间隔大幅缩小 然后攻基础攻击间隔1.2 所以他最后只剩0.3 0.3的话 再吃600攻速 他可以到两帧",
+       "t_start": 637,
+       "t_end": 651,
+       "t_start_upstream": 637,
+       "t_start_line": 637,
+       "t_line_label": "10:37"
+      },
+      {
+       "text": "还可以攻击间隔理论上是两帧 然后的话动画可以执行两帧 在这种情况下的话 他受到的是三帧索敌冷却的影响",
+       "t_start": 650,
+       "t_end": 661,
+       "t_start_upstream": 650,
+       "t_start_line": 650,
+       "t_line_label": "10:50"
+      }
+     ],
+     "_upstream_quote": "二技能的动画是11帧 因此它可以压缩到两帧 这个是一个最首要的限制 就是动画长度是最低为1/10"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_013",
+    "trial_doc_id": "vod_wo_trial_e2e1_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "三行原文给出全部参数和推导。候选主体写作「杰西卡」有误：主播在 [09:53]~[10:08] 发现看错了杰西卡并换成另一个；二技能 1.2 减到 0.3 的数据，与 BV1jd3m68E6f_p1 [22:28]~[23:12] 明说的「涤火杰西卡」1.2、减 0.9、0.3 秒一致，BV14VZCB1EJR_p1 [02:53:19]~[02:53:48] 也称该二技能动画 11 帧。与库内 qq_expansion:w000483:c02（异格杰西卡二技能满攻速为 2 帧冷却、2 帧动画，索敌帧序列 0、2、6、8、12）结论部分重叠，本条的增量是 11 帧、1.2 秒、0.3 秒这组来源参数。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "三行原文给出全部参数和推导。候选主体写作「杰西卡」有误：主播在 [09:53]~[10:08] 发现看错了杰西卡并换成另一个；二技能 1.2 减到 0.3 的数据，与 BV1jd3m68E6f_p1 [22:28]~[23:12] 明说的「涤火杰西卡」1.2、减 0.9、0.3 秒一致，BV14VZCB1EJR_p1 [02:53:19]~[02:53:48] 也称该二技能动画 11 帧。与库内 qq_expansion:w000483:c02（异格杰西卡二技能满攻速为 2 帧冷却、2 帧动画，索敌帧序列 0、2、6、8、12）结论部分重叠，本条的增量是 11 帧、1.2 秒、0.3 秒这组来源参数。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_014:c01",
+   "claim": "M3（Mon3tr）在三技能下地时阻挡敌人，与领主分支一样走阻挡强制抬手逻辑：不经过索敌帧，直接抬手。",
+   "subject": "M3（Mon3tr）的阻挡抬手",
+   "condition": "M3 三技能下地时，阻挡到敌人",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_014:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "他是因为阻挡不走索敌帧会直接抬手 这样一个逻辑 也包括M3",
+       "t_start": 757,
+       "t_end": 772,
+       "t_start_upstream": 757,
+       "t_start_line": 757,
+       "t_line_label": "12:37"
+      }
+     ],
+     "_upstream_quote": "他是因为阻挡不走索敌帧会直接抬手 这样一个逻辑 也包括M3"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt"
+   ],
+   "origin": {
+    "batch": "trial_e2e1",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_trial_e2e1_014",
+    "trial_doc_id": "vod_wo_trial_e2e1_014",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」给出条件，据此把条件收窄为三技能下地时（PR 1 审核意见）。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "候选中领主部分与库内 qq_expansion:w001769:c02（领主有阻挡强制抬手）、fc1:索敌-20-14#r6 与 qq_expansion:w000433:c02（阻挡触发的抬手没有索敌帧）重复，已剔除；M3 同属此逻辑是库内没有的增量，原文直接点名，故收窄保留。BV1jd3m68E6f_p1 [14:35]「比如说领主 比如说M3的三技能 在下地的时候 只有这样的少部分干员」给出条件，据此把条件收窄为三技能下地时（PR 1 审核意见）。候选写「领主被阻挡后」主被动颠倒：原文是「领主阻挡之后」，即领主阻挡敌人。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 trial_e2e1：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_trial_e2e1/vod_wo_trial_e2e1_014.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_trial_e2e1.json",
+    "reviewer_model": "claude-opus-5-6"
    }
   },
   {
