@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2747,
+ "count": 2750,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -90592,6 +90592,169 @@
       "time": "18:18",
       "t_start": 1098,
       "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog12:BV1JX8WzFEUU_p1_31284463292:vod_wo_20261226_backlog12_017:c01",
+   "text": "涉及对象：费用条的位置与帧数读数\n触发条件：费用条一费的计数由0~29变成0~59；N从0开始数\n机制：当费用条一费的计数从0~29变成0~59时，原来第N的位置对应新计数的第2N+1。",
+   "metadata": {
+    "claim": "当费用条一费的计数从0~29变成0~59时，原来第N的位置对应新计数的第2N+1。",
+    "subject": "费用条的位置与帧数读数",
+    "condition": "费用条一费的计数由0~29变成0~59；N从0开始数",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-26",
+    "source_url": "https://www.bilibili.com/video/BV1JX8WzFEUU?p=1&t=2910",
+    "quotes": [
+     {
+      "text": "正常来讲的话 我是0~29计数 然后他现在变成了",
+      "time": "48:30",
+      "t_start": 2910,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它现在变成了0~59 同位只是2N加一 没问题没问题 同位置是2N加一",
+      "time": "48:42",
+      "t_start": 2922,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "部署费用降低50% 唉没事 我还有办法",
+      "time": "41:43",
+      "t_start": 2503,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog12:BV1tp8Sz1ELy_p1_31409438863:vod_wo_20261226_backlog12_030:c01",
+   "text": "涉及对象：敌人“十字路口”\n触发条件：敌人受到推力、拉力造成的失衡位移时\n机制：敌人“十字路口”免疫失衡。",
+   "metadata": {
+    "claim": "敌人“十字路口”免疫失衡。",
+    "subject": "敌人“十字路口”",
+    "condition": "敌人受到推力、拉力造成的失衡位移时",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-01",
+    "source_url": "https://www.bilibili.com/video/BV1tp8Sz1ELy?p=1&t=1673",
+    "quotes": [
+     {
+      "text": "说感觉这次推拉永控游戏呀可能有吧 嗯也不好说有那个什么十字路口 十字路口是免疫失衡的",
+      "time": "27:53",
+      "t_start": 1673,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "免疫失衡只是抵抗推拉的力度及位移",
+      "time": "13:51",
+      "t_start": 831,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个是我们在想鱼传送之后 拉到四角之后",
+      "time": "02:46:11",
+      "t_start": 9971,
+      "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "表现就是如果我用酒神的猫向上诱导几帧 他在一个向上多少偏移量的位置",
+      "time": "02:36:28",
+      "t_start": 9388,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "根本不是一套体系的 就是挤这个东西",
+      "time": "13:51",
+      "t_start": 831,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog12:BV1tp8Sz1ELy_p1_31409438863:vod_wo_20261226_backlog12_031:c01",
+   "text": "涉及对象：安洁莉娜的三技能\n触发条件：不计集成战略（肉鸽）里藏品等额外效果\n机制：安洁莉娜的三技能没有浮空效果，对敌人的作用只有攻击伤害、停顿和失重（重量减一）。",
+   "metadata": {
+    "claim": "安洁莉娜的三技能没有浮空效果，对敌人的作用只有攻击伤害、停顿和失重（重量减一）。",
+    "subject": "安洁莉娜的三技能",
+    "condition": "不计集成战略（肉鸽）里藏品等额外效果",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-01",
+    "source_url": "https://www.bilibili.com/video/BV1tp8Sz1ELy?p=1&t=2201",
+    "quotes": [
+     {
+      "text": "杰哥没有浮空啊 你肉鸽打多了 杰哥没有浮空",
+      "time": "36:41",
+      "t_start": 2201,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力 重力减一 重力减一",
+      "time": "37:25",
+      "t_start": 2245,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "相信博士们都还记得 安洁莉娜标志性的反重力能力吧",
+      "time": "18:18",
+      "t_start": 1098,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

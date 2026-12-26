@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_004",
+  "batch": "20261226_backlog12",
+  "stem": "BV1fM8gzQEbo_p1_31319392314",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "ce702a2e38a63a2d485c6607c6d890e5a08d712ffe213d5874cf6fcfccd92970",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播认为「落地隐」的叫法不是很准确，应该叫「出生状态机」",
+      "verdict": "reject",
+      "reason": "只是术语叫法，且后来改口：vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_115:c01（2025-08-02）说更严谨的叫法是「落地保护」，同场 12:37 又说落地隐是「出生状态机拥有的东西」，即两者不是同一概念。以较晚的说法为准。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

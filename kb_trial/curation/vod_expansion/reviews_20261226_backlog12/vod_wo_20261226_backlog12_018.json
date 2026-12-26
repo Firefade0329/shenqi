@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_018",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p2_31284528171",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "973576c87168042ab0d384811ead4e2803307cfcb94569f7a01242664f4cca7c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播这次在为崖作伥挤车入坑，车里爆出来的怪全都下坑了。",
+      "verdict": "reject",
+      "reason": "主播当场是在质疑：「按照这个概率应该一个50%啊」「他怎么能全下去呢」，没有得出结论，是一次性的实战现象（闸门 4）。落点机制以 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01 和 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_003:c01 为准。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播见过为崖作伥的车爆出来的怪不在坑里、活下来的情况，认为落坑一定有偏移。",
+      "verdict": "reject",
+      "reason": "「落坑一定有半径」是弹幕的话，主播跟着念，并以「我记着」补充，语气不确定。能成立的部分（乘客随机落在以车为中心、边长 0.4 格的正方形里，可能不在坑里）已在 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01、vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_003:c01。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

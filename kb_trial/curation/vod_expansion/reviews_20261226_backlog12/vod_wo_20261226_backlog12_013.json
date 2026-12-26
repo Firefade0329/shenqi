@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_013",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "aec672c4d29037ba1f631c7f3acee3af8f8702390379a3dfb24b4ddd1b822bb4",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "碎角有一个没吃减伤的bug：主播打无藏时做伤害计算，复盘后发现当时一点减伤都没吃。",
+      "verdict": "pending",
+      "reason": "主播说是复盘无藏录像时严谨算过伤害才发现的，有机制价值，但主体不清。缺：「碎角」的官方敌人名（全部录播和实体表里对不上；第七批工单 131 c01 也因此 pending）、「他居然一点减伤没吃」是碎角自己的减伤没生效还是我方的减伤对碎角的攻击没生效、是哪一种减伤、计算用的数值、后来是否修复。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

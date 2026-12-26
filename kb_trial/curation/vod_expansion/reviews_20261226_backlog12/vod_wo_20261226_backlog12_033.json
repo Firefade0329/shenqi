@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_033",
+  "batch": "20261226_backlog12",
+  "stem": "BV1tp8Sz1ELy_p1_31409438863",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "2d840b272631d6ea4abeba8151e6f3f67d270bbb0f8d67fa0407f166998f4691",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "单纯靠挤人把敌人挤下坑，角度精度要求很高（主播报的量级字幕写作「十的四次方」弧度），要详细计算，否则纯看运气",
+      "verdict": "pending",
+      "reason": "「精度要求很高」本身已有 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_077:c04（要落进一个非常窄的扇形区间），新的信息只有角度量级。53:37 字幕写「十的四次方还是五次方来着 对大概四次方这个量极的角度弧度制」，没有负号；弧度夹角不可能是一万，按意思应是10的负4次方，BV1N58nzbE8x_p4 [12:03]「角度在3×10的四次方 大概这个量级」也缺负号，但文本里没有直接证据，主播自己也在四次方和五次方之间回想。缺：核听 53:26 至 53:37 有没有「负」字。确认后可收「挤人入坑的夹角精度约为10的负4次方弧度量级」。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "萨卡兹开局能秒挤人，是因为路径直接往上走、很直，对夹角的要求低",
+      "verdict": "reject",
+      "reason": "现象由弹幕提出，「萨卡兹开局」是哪个肉鸽、哪一关、哪种敌人都没有说（闸门1、3）；「夹角要求低的话」后面接的是设计师设计路径，句子没有说完。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

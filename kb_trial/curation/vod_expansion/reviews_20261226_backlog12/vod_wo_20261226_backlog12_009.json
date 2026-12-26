@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_009",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "632a1e17fa5298a9bfb97a9dd3c06102e1fca5ac461098172618e12d376dc866",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "为崖作伥里的酒鬼有九个会下坑，九个不下坑。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_010:c01（九个会自己入坑）和 vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_038:c01（九个不会自己下坑，并给出波次分布）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "为崖作伥里九个不下坑的酒鬼如果纯靠被车带下去，每个下坑的概率是50%，九个全部下坑的概率只有1/512，主播认为不可行。",
+      "verdict": "reject",
+      "reason": "每个乘客 50% 与 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_003:c01 重复；1/512 只是 0.5 的九次方，是针对这一关全员入坑的概率估算，没有新机制。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

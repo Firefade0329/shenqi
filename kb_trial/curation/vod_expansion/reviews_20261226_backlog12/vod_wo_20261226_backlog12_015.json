@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_015",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "c51a388c1aae9e864e1ac1bf2bf991945173e382c0b71ec0b732000e529783eb",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播说在为崖作伥坐标四一的位置挤车是「上级入坑」（疑为上挤入坑）。",
+      "verdict": "reject",
+      "reason": "「上级入坑」是哪个词只能按同音猜；这几句是在和弹幕核对各自的挤车站位，只对这一关的具体打法有用。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}
