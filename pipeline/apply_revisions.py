@@ -17,8 +17,10 @@ append_vod_expansion.py 每次都会从批次清单重新生成 vod_expansion:* 
      "reason": "<依据，写明 BV、分P 和时间>"}]}
 
 规则：
-  - 可以改的字段见 FIELDS。原有引文一个字都不改；需要新依据时用 add_quotes 补成佐证引文（role=corroboration）。
-  - 修订后不再是用户确认过的文字，所以 user_verified 必须同时改成 agent_verified，不允许反过来。
+  - 可以改的字段见 FIELDS。attribution（引文出自别人的视频）和 conflict（矛盾已定取舍）是新加的说明，
+    第一次写时 from 为 null，含义见 LEGENDS；conflict 必须两边的卡片都写，一边 adopted，一边 not_adopted。
+  - 原有引文一个字都不改；需要新依据时用 add_quotes 补成佐证引文（role=corroboration）。
+  - 改了文字就不再是用户确认过的内容，所以 user_verified 必须同时改成 agent_verified，不允许反过来。
   - 每次先按条目上的记录还原到修订之前，再从头应用全部清单；还原后的值必须等于清单里的 from，
     否则说明条目被别的改动碰过，整体中止、不写盘。
   - 每张改过的卡片带 revisions 字段：批次、日期、改动前后和原因。
@@ -39,10 +41,19 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FIELDS = ('claim', 'subject', 'condition', 'scope', 'review.status')
+TEXT_FIELDS = ('claim', 'subject', 'condition', 'scope')
+FIELDS = TEXT_FIELDS + ('review.status', 'attribution', 'conflict')
+STANCES = {'not_stated': '主播没有就这一条表态', 'agrees': '主播说了同样的意思', 'disputes': '主播有不同看法'}
+DECISIONS = {'adopted': '采用', 'not_adopted': '不采用'}
 MANIFEST_KEY = 'revision_manifest_'
-LEGEND = ('修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。'
-          'review 与 evidence_review 里的理由写于修订之前，说法不同时以这里为准')
+LEGENDS = {
+    'revisions': '修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。'
+                 'review 与 evidence_review 里的理由写于修订之前，说法不同时以这里为准',
+    'attribution': '只在说话人不是主播时出现：引文是主播在直播里播放的别人视频的旁白。speaker/work 为视频作者和名称；'
+                   'host_stance 为主播在同场的态度，not_stated=没有表态、agrees=说了同样的意思、disputes=有不同看法，细节在 host_note',
+    'conflict': '与 with 里的卡片说法矛盾，已由项目负责人定了取舍，两边都保留。decision 为 adopted=采用、not_adopted=不采用；'
+                'needs_test=true 表示还要在游戏里实测',
+}
 
 
 class RevisionError(Exception):
@@ -84,6 +95,22 @@ def set_field(entry, field, value):
         entry.pop(last, None)
     else:
         entry[last] = value
+
+
+def check_notes(by_id):
+    """attribution 和 conflict 的内容是否完整、冲突两边是否对得上。"""
+    for eid, e in by_id.items():
+        a, c = e.get('attribution'), e.get('conflict')
+        if a and not (a.get('speaker') and a.get('work') and a.get('host_stance') in STANCES
+                      and (a['host_stance'] == 'not_stated' or a.get('host_note'))):
+            raise RevisionError(f'{eid}: attribution 不完整')
+        if c:
+            if not (c.get('with') and c.get('decided_by') and c.get('decided_at') and c.get('note')):
+                raise RevisionError(f'{eid}: conflict 不完整')
+            for other in c['with']:
+                back = by_id.get(other, {}).get('conflict') or {}
+                if eid not in back.get('with', []) or {c.get('decision'), back.get('decision')} != set(DECISIONS):
+                    raise RevisionError(f'{eid}: 冲突的另一边 {other} 没有对应的标记')
 
 
 def timed_lines(rel, cache):
@@ -175,9 +202,10 @@ def apply(payload):
         if get_field(by_id[eid], field) != chain[0]:
             raise RevisionError(f'{eid} 的 {field}: 当前文字和清单里的 from 不同，条目可能被别的改动碰过')
         set_field(by_id[eid], field, chain[-1])
-    for eid, _ in chains:
-        if by_id[eid]['review']['status'] == 'user_verified':
+    for eid, field in chains:
+        if field in TEXT_FIELDS and by_id[eid]['review']['status'] == 'user_verified':
             raise RevisionError(f'{eid}: 改了用户确认过的文字，必须同时把 review.status 改成 agent_verified')
+    check_notes(by_id)
 
     cache = {}
     for key in [k for k in payload if k.startswith(MANIFEST_KEY)]:
@@ -202,7 +230,7 @@ def apply(payload):
             'entry_ids': [r['id'] for r in m['revisions']],
             'note': m.get('note', ''),
         }
-        payload.setdefault('field_legend', {})['revisions'] = LEGEND
+        payload.setdefault('field_legend', {}).update(LEGENDS)
     payload['entries'] = payload.pop('entries')      # entries 固定放最后
     return {m['batch']: len(m['revisions']) for m in batches}
 
