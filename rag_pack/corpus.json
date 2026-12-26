@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2774,
+ "count": 2773,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -90935,11 +90935,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01",
-   "text": "涉及对象：敌人对先后部署的干员和召唤物的索敌\n触发条件：干员和召唤物都有落地隐，且先后部署（例如干员在三帧一组的第2帧、召唤物在第3帧）；用召唤物引敌人的第一次攻击\n机制：先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
+   "text": "涉及对象：敌人对先后部署的干员和召唤物的索敌\n触发条件：干员和召唤物都有落地隐，且先后部署；用召唤物引敌人的第一次攻击\n机制：先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
    "metadata": {
     "claim": "先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
     "subject": "敌人对先后部署的干员和召唤物的索敌",
-    "condition": "干员和召唤物都有落地隐，且先后部署（例如干员在三帧一组的第2帧、召唤物在第3帧）；用召唤物引敌人的第一次攻击",
+    "condition": "干员和召唤物都有落地隐，且先后部署；用召唤物引敌人的第一次攻击",
     "category": "索敌",
     "scope": "universal",
     "scope_zh": "通用",
@@ -90977,6 +90977,14 @@
       "citation_status": "resolved_atom"
      },
      {
+      "text": "是大盘鸡的出生帧决定的 索敌帧决定的 他第一次攻击不在那一帧",
+      "time": "15:02",
+      "t_start": 902,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p3_31365271408.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
       "text": "就是3+2帧的干员3+3帧的召唤物",
       "time": "13:29",
       "t_start": 809,
@@ -91009,11 +91017,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01",
-   "text": "涉及对象：电弧的召唤物数量\n触发条件：电弧带有增加召唤物数量的模组；刚落地时\n机制：带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
+   "text": "涉及对象：界园肉鸽里电弧的召唤物数量\n触发条件：界园肉鸽；电弧带有增加召唤物数量的模组；刚落地时\n机制：界园肉鸽里，带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
    "metadata": {
-    "claim": "带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
-    "subject": "电弧的召唤物数量",
-    "condition": "电弧带有增加召唤物数量的模组；刚落地时",
+    "claim": "界园肉鸽里，带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
+    "subject": "界园肉鸽里电弧的召唤物数量",
+    "condition": "界园肉鸽；电弧带有增加召唤物数量的模组；刚落地时",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -91074,6 +91082,24 @@
       "time": "44:59",
       "t_start": 2699,
       "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "说起来接元的N灵也和萨卡兹一样",
+      "time": "02:12",
+      "t_start": 132,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个图坑满75块钱 然后打电弧单人全入坑",
+      "time": "01:55:49",
+      "t_start": 6949,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -91344,71 +91370,6 @@
    }
   },
   {
-   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02",
-   "text": "涉及对象：同时受到多个诱导的敌人\n触发条件：敌人身上同时有多个诱导；2025年8月时的版本\n机制：按主播由恐惧所作的类推，敌人同时受到多个诱导时，这些诱导都存在、都在生效，但只有最后挂上的那个决定寻路方向。",
-   "metadata": {
-    "claim": "按主播由恐惧所作的类推，敌人同时受到多个诱导时，这些诱导都存在、都在生效，但只有最后挂上的那个决定寻路方向。",
-    "subject": "同时受到多个诱导的敌人",
-    "condition": "敌人身上同时有多个诱导；2025年8月时的版本",
-    "category": "寻路",
-    "scope": "universal",
-    "scope_zh": "通用",
-    "source_layer": "官方AI字幕",
-    "track": "vod_official",
-    "review_status": "agent_verified",
-    "review_zh": "代理核读",
-    "evidence_status": "supported",
-    "confidence": "text-source-supported",
-    "recorded_at": "2025-08-07",
-    "source_url": "https://www.bilibili.com/video/BV1CQtPz3Efy?p=2&t=3501",
-    "quotes": [
-     {
-      "text": "而且都是在生效的 只是只有最后一个挂上的 拥有资格去决定寻路的方向",
-      "time": "58:21",
-      "t_start": 3501,
-      "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "放到诱导上也是同理",
-      "time": "58:32",
-      "t_start": 3512,
-      "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "所以所有的恐惧Buff都是存在的",
-      "time": "58:08",
-      "t_start": 3488,
-      "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "按理来讲他们是同一套机制",
-      "time": "01:25:47",
-      "t_start": 5147,
-      "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "诱导和恐惧的逻辑不一样",
-      "time": "01:40:17",
-      "t_start": 6017,
-      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     }
-    ],
-    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
-   }
-  },
-  {
    "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01",
    "text": "涉及对象：同时受到恐惧和诱导的敌人\n触发条件：敌人身上同时有恐惧和诱导；2025年8月时的版本\n机制：敌人同时受到恐惧和诱导时，恐惧的优先级比诱导高：无论先挂上哪一个，都先按恐惧走。",
    "metadata": {
@@ -91457,8 +91418,7 @@
       "t_start": 4204,
       "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
       "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
+      "citation_status": "resolved_atom"
      },
      {
       "text": "先创建的先生效 先挂上的先生效",

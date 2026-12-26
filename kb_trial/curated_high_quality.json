@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2774,
+ "entry_count": 2773,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2774,
+  "released": 2773,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1386,
+  "vod_expansion_reverified": 1385,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -914,7 +914,7 @@
    "20261226_backlog10": 9,
    "20261226_backlog11": 28,
    "20261226_backlog12": 3,
-   "20261226_backlog13": 24,
+   "20261226_backlog13": 23,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1439,7 +1439,7 @@
  "vod_expansion_manifest_20261226_backlog13": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
   "manifest_status": "approved",
-  "appended": 24,
+  "appended": 23,
   "entry_ids": [
    "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_001:c01",
    "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_009:c01",
@@ -1450,7 +1450,6 @@
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_034:c01",
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01",
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01",
-   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02",
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01",
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01",
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_042:c01",
@@ -200685,14 +200684,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。",
+    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。 审核退回：补网页资料里同一难度的攻击力减成。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。",
+    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。 审核退回：补网页资料里同一难度的攻击力减成。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -200951,7 +200950,7 @@
    "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01",
    "claim": "先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
    "subject": "敌人对先后部署的干员和召唤物的索敌",
-   "condition": "干员和召唤物都有落地隐，且先后部署（例如干员在三帧一组的第2帧、召唤物在第3帧）；用召唤物引敌人的第一次攻击",
+   "condition": "干员和召唤物都有落地隐，且先后部署；用召唤物引敌人的第一次攻击",
    "scope": "universal",
    "category": "索敌",
    "recorded_ym": "2025-07",
@@ -200994,6 +200993,14 @@
        "t_start_upstream": 926,
        "t_start_line": 926,
        "t_line_label": "15:26"
+      },
+      {
+       "text": "是大盘鸡的出生帧决定的 索敌帧决定的 他第一次攻击不在那一帧",
+       "t_start": 902,
+       "t_end": 915,
+       "t_start_upstream": 902,
+       "t_start_line": 902,
+       "t_line_label": "15:02"
       }
      ],
      "_upstream_quote": "第一次攻击也稳定所召唤物吗 嗯不稳定啊 当然不稳定啦 看他的索敌帧呢"
@@ -201081,14 +201088,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。",
+    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。 审核退回：条件里的帧数口径和同批 020/c01 的待定理由对不上，删掉；补「大盘鸡」那句引文。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。",
+    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。 审核退回：条件里的帧数口径和同批 020/c01 的待定理由对不上，删掉；补「大盘鸡」那句引文。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -201101,9 +201108,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01",
-   "claim": "带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
-   "subject": "电弧的召唤物数量",
-   "condition": "电弧带有增加召唤物数量的模组；刚落地时",
+   "claim": "界园肉鸽里，带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
+   "subject": "界园肉鸽里电弧的召唤物数量",
+   "condition": "界园肉鸽；电弧带有增加召唤物数量的模组；刚落地时",
    "scope": "entity_mechanism",
    "category": "技能特例",
    "recorded_ym": "2025-07",
@@ -201229,11 +201236,56 @@
       }
      ],
      "_upstream_quote": "失之剑说我给你发了个电弧的特性"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "说起来接元的N灵也和萨卡兹一样",
+       "t_start": 132,
+       "t_end": null,
+       "t_start_upstream": 132,
+       "t_start_line": 132,
+       "t_line_label": "02:12"
+      }
+     ],
+     "_upstream_quote": "说起来接元的N灵也和萨卡兹一样"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "那个图坑满75块钱 然后打电弧单人全入坑",
+       "t_start": 6949,
+       "t_end": 6977,
+       "t_start_upstream": 6949,
+       "t_start_line": 6949,
+       "t_line_label": "01:55:49"
+      }
+     ],
+     "_upstream_quote": "那个图坑满75块钱 然后打电弧单人全入坑"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
-    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt"
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt"
    ],
    "origin": {
     "batch": "20261226_backlog13",
@@ -201247,14 +201299,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。",
+    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。 审核退回：增加召唤物的模组只在界园生效，主语、条件和结论都写明界园肉鸽，并补佐证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。",
+    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。 审核退回：增加召唤物的模组只在界园生效，主语、条件和结论都写明界园肉鸽，并补佐证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -201780,145 +201832,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。",
+    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。 审核退回：53:23 之后主播马上起疑，要补上；诱导「同理」没有单独查证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。",
-    "reviewer_type": "agent",
-    "confidence": "text-source-supported",
-    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
-    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
-    "supports": "vod_transcript_verbatim",
-    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_037.json",
-    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
-    "reviewer_model": "claude-opus-5-6"
-   }
-  },
-  {
-   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02",
-   "claim": "按主播由恐惧所作的类推，敌人同时受到多个诱导时，这些诱导都存在、都在生效，但只有最后挂上的那个决定寻路方向。",
-   "subject": "同时受到多个诱导的敌人",
-   "condition": "敌人身上同时有多个诱导；2025年8月时的版本",
-   "scope": "universal",
-   "category": "寻路",
-   "recorded_ym": "2025-08",
-   "source_layer": "官方AI字幕",
-   "source_layers": [
-    "official"
-   ],
-   "track": "vod_official",
-   "citations": [
-    {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02",
-     "status": "resolved_atom",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
-     "recorded_at": "2025-08-07",
-     "quotes": [
-      {
-       "text": "而且都是在生效的 只是只有最后一个挂上的 拥有资格去决定寻路的方向",
-       "t_start": 3501,
-       "t_end": 3512,
-       "t_start_upstream": 3501,
-       "t_start_line": 3501,
-       "t_line_label": "58:21"
-      },
-      {
-       "text": "放到诱导上也是同理",
-       "t_start": 3512,
-       "t_end": 3526,
-       "t_start_upstream": 3512,
-       "t_start_line": 3512,
-       "t_line_label": "58:32"
-      },
-      {
-       "text": "所以所有的恐惧Buff都是存在的",
-       "t_start": 3488,
-       "t_end": 3501,
-       "t_start_upstream": 3488,
-       "t_start_line": 3488,
-       "t_line_label": "58:08"
-      }
-     ],
-     "_upstream_quote": "而且都是在生效的 只是只有最后一个挂上的 拥有资格去决定寻路的方向"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02#corroboration1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
-     "bvid_stem": "BV1WKrFBCEQL_p1_35327705131",
-     "recorded_at": "2026-01-12",
-     "quotes": [
-      {
-       "text": "按理来讲他们是同一套机制",
-       "t_start": 5147,
-       "t_end": 5152,
-       "t_start_upstream": 5147,
-       "t_start_line": 5147,
-       "t_line_label": "01:25:47"
-      }
-     ],
-     "_upstream_quote": "按理来讲他们是同一套机制"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c02#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
-     "bvid_stem": "BV1cmaa6VEPR_p1_42251649424",
-     "recorded_at": "2026-09-27",
-     "quotes": [
-      {
-       "text": "诱导和恐惧的逻辑不一样",
-       "t_start": 6017,
-       "t_end": 6021,
-       "t_start_upstream": 6017,
-       "t_start_line": 6017,
-       "t_line_label": "01:40:17"
-      }
-     ],
-     "_upstream_quote": "诱导和恐惧的逻辑不一样"
-    }
-   ],
-   "source_files": [
-    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-    "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
-    "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt"
-   ],
-   "origin": {
-    "batch": "20261226_backlog13",
-    "stem": "BV1CQtPz3Efy_p2_31532647134",
-    "workorder_id": "vod_wo_20261226_backlog13_037",
-    "trial_doc_id": "vod_wo_20261226_backlog13_037",
-    "trial_rule_idx": "c02",
-    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
-    "card_section": "规则"
-   },
-   "review": {
-    "status": "agent_verified",
-    "reviewer_model": "claude-opus-5-6",
-    "reason": "主播讲完多个恐惧的规则后，明确说诱导同理。主体与 c01 不同，单独成条。 提交前自查：结论把类推写成了查证过的事实：原话只有一句「放到诱导上也是同理」。主播后来对恐惧和诱导是否同一套逻辑说法不一：2026年1月11日说「恐惧以前应该是和那个诱导不一样的」，接着又说「按理来讲他们是同一套机制」；2026年9月27日说「诱导和恐惧的逻辑不一样」（讲的是寻路距离计算）。这些都没有直接推翻本条，但类推的性质要写进结论。 交审前依据检查：「这些诱导都存在」是从恐惧的「都是存在的」类推来的，这句不在本卡引文里。另外诱导在2025年10月9日更新时改过，限制没有写。 跨录播核对：「2026年1月说」「2026年9月讲」「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。",
-    "not_authoritative": true
-   },
-   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
-   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
-   "evidence_review": {
-    "status": "supported",
-    "reason": "主播讲完多个恐惧的规则后，明确说诱导同理。主体与 c01 不同，单独成条。 提交前自查：结论把类推写成了查证过的事实：原话只有一句「放到诱导上也是同理」。主播后来对恐惧和诱导是否同一套逻辑说法不一：2026年1月11日说「恐惧以前应该是和那个诱导不一样的」，接着又说「按理来讲他们是同一套机制」；2026年9月27日说「诱导和恐惧的逻辑不一样」（讲的是寻路距离计算）。这些都没有直接推翻本条，但类推的性质要写进结论。 交审前依据检查：「这些诱导都存在」是从恐惧的「都是存在的」类推来的，这句不在本卡引文里。另外诱导在2025年10月9日更新时改过，限制没有写。 跨录播核对：「2026年1月说」「2026年9月讲」「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。",
+    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。 审核退回：53:23 之后主播马上起疑，要补上；诱导「同理」没有单独查证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -201976,21 +201897,7 @@
        "t_start_upstream": 4213,
        "t_start_line": 4213,
        "t_line_label": "01:10:13"
-      }
-     ],
-     "_upstream_quote": "你这意思不就是恐惧都先吗 无论是谁先谁后 都是恐惧先"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
-     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
-     "recorded_at": "2025-08-07",
-     "quotes": [
+      },
       {
        "text": "是解包是确定的唉 但是我没记住",
        "t_start": 4204,
@@ -202000,10 +201907,10 @@
        "t_line_label": "01:10:04"
       }
      ],
-     "_upstream_quote": "是解包是确定的唉 但是我没记住"
+     "_upstream_quote": "你这意思不就是恐惧都先吗 无论是谁先谁后 都是恐惧先"
     },
     {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration2",
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration1",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -202025,7 +201932,7 @@
      "_upstream_quote": "先创建的先生效 先挂上的先生效"
     },
     {
-     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration3",
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration2",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -202063,14 +201970,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。",
+    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。 审核退回：53:23 之后主播马上起疑，要补上；「弹幕测试不作为依据」与引文自相矛盾，改成如实说明；「是解包是确定的」从佐证移进引文。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。",
+    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。 审核退回：53:23 之后主播马上起疑，要补上；「弹幕测试不作为依据」与引文自相矛盾，改成如实说明；「是解包是确定的」从佐证移进引文。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -202750,14 +202657,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。 审核退回：「可以阻挡」是转述近期的发现，不是当场实测。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。 审核退回：「可以阻挡」是转述近期的发现，不是当场实测。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -203156,14 +203063,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。",
+    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。 审核退回：「只求大概时仍可以用」说的是量 PRTS map 的线条，不是量敌人贴图。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。",
+    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。 审核退回：「只求大概时仍可以用」说的是量 PRTS map 的线条，不是量敌人贴图。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
