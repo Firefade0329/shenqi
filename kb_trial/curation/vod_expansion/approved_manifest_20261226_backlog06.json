@@ -2,7 +2,7 @@
   "schema": "vod-expansion-approved-1.0",
   "batch": "20261226_backlog06",
   "status": "approved",
-  "entry_count": 99,
+  "entry_count": 102,
   "source": {
     "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/",
     "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog06/",
@@ -1965,6 +1965,47 @@
       ]
     },
     {
+      "workorder_id": "vod_wo_20261226_backlog06_069",
+      "batch": "20261226_backlog06",
+      "stem": "BV1Q1jo6dEG8_p5_39373637651",
+      "local_id": "c02",
+      "claim": "云中墨贼（飞贼）的重量虽然是0，但它属于飞行单位，不能被推动。",
+      "subject": "云中墨贼（飞贼）",
+      "condition": "对云中墨贼施加推力时",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-06-24",
+      "source_file": "transcripts_txt/BV1Q1jo6dEG8_p5_39373637651.txt",
+      "evidence": [
+        {
+          "text": "墨贼零中唉 可惜是飞贼 不能被推正经的飞行单位",
+          "t_start": 639,
+          "t_end": 656
+        }
+      ],
+      "evidence_sha256": "40d937ad93a1fc7fa94ec2eca7bd5edbb961d97d7ab59c25697f13d553fe149e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：「零中」是「零重」的听写错误。原文直接说不能被推。同场 P6 05:46 说飞机无法进行失衡移动、只能由寻路移动，07:24 又说飞机可以进入失衡状态，说明「能进入失衡」和「推不动」是两件事，与 w001757:c01 不矛盾。库内没有写明云中墨贼或一般飞行单位推不动的条目。官方名「云中墨贼」已在名称表核对，库内 w000939:c01 也这样对应飞贼。",
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p6_39373638146",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+          "recorded_at": "2026-06-24",
+          "text": "他自己无法进行失衡移动 但是可以由角色控制器移动 也就是飞机 它可以由寻路移动",
+          "t_start": 346,
+          "t_end": 356
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p6_39373638146",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+          "recorded_at": "2026-06-24",
+          "text": "飞机可以直接在墙体上进入失衡状态 不会被挤出来",
+          "t_start": 444,
+          "t_end": 456
+        }
+      ]
+    },
+    {
       "workorder_id": "vod_wo_20261226_backlog06_070",
       "batch": "20261226_backlog06",
       "stem": "BV1Q1jo6dEG8_p6_39373638146",
@@ -3726,6 +3767,127 @@
           "text": "额另外眩晕的时间他是加二帧",
           "t_start": 7971,
           "t_end": 7983
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog06_118",
+      "batch": "20261226_backlog06",
+      "stem": "BV1iFjS65EUs_p3_39344999227",
+      "local_id": "c02",
+      "claim": "红比敌人后创建时，在红的眩晕晕住敌人的那一帧（第0帧部署红，即第1帧），敌人还可以索敌；到眩晕的最后一帧（标称秒数之后的第3帧），敌人不可以索敌。",
+      "subject": "被红眩晕的敌人",
+      "condition": "施加眩晕的红比敌人后创建；第0帧部署红，敌人第1帧被晕住",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-06-23",
+      "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "evidence": [
+        {
+          "text": "一可以索敌三的话是就是0S1帧到5S3帧 其中0S1帧是可以索敌的 5S3帧是不可以索敌的",
+          "t_start": 4144,
+          "t_end": 4173
+        },
+        {
+          "text": "就是零部署红 然后一晕到三 它就会变成四索敌",
+          "t_start": 4266,
+          "t_end": 4280
+        }
+      ],
+      "evidence_sha256": "9a98ff503f56a3cd9d93cdd53ea88a33a3fbd1f7adbacb1976fe32c446cef092",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：眩晕从第1帧到标称秒数后的第3帧，下一帧（第4帧）就是醒来后的第一帧，正好是演示到的索敌帧，对得上。BV14gby6LEni P3 29:49 说「七帧晕是在七帧移动后晕」「红后创建」，与本场「晕住的当帧仍可索敌」是同一个道理；那一段后面主播反复疑惑的是黍的传送为什么在第8帧触发，没有收回这一句。库内 B010-event-order-exceptions#r0 说同帧事件按创建顺序更新，也与此一致。118/c01 只讲时长，不重复。",
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+          "recorded_at": "2026-06-23",
+          "text": "因为红是红 是一帧晕的",
+          "t_start": 4092,
+          "t_end": 4119
+        },
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+          "recorded_at": "2026-06-23",
+          "text": "他是从一晕到三",
+          "t_start": 4130,
+          "t_end": 4144
+        },
+        {
+          "stem": "BV14gby6LEni_p3_40944668620",
+          "source_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+          "recorded_at": "2026-08-15",
+          "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+          "t_start": 1789,
+          "t_end": 1802
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog06_119",
+      "batch": "20261226_backlog06",
+      "stem": "BV1iFjS65EUs_p3_39344999227",
+      "local_id": "c02",
+      "claim": "红比敌人后创建时，敌人被红晕住的那一帧，应该仍会消耗一帧避障冷却。例如第28帧部署红、第29帧晕住敌人：第29帧消耗一帧，眩晕期间不消耗，第29帧与醒来后的第2、3帧拼成三帧一组，敌人在第4帧判定避障、开始走。",
+      "subject": "被红眩晕的敌人的避障冷却",
+      "condition": "施加眩晕的红比敌人后创建；敌人被推进高台格，第29帧刚好轮到避障判定",
+      "scope": "entity_mechanism",
+      "category": "避障",
+      "recorded_at": "2026-06-23",
+      "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "evidence": [
+        {
+          "text": "我在28部署的红29帧 29帧晕掉它 他的臂章判定也在29帧",
+          "t_start": 4560,
+          "t_end": 4574
+        },
+        {
+          "text": "那一帧应该是消耗的 29帧 它消耗了一帧避障冷却 然后的话被红又晕了5S2帧 也就是29晕到一一是不消耗的",
+          "t_start": 4574,
+          "t_end": 4590
+        },
+        {
+          "text": "然后的话29拼接二和三 这三帧构成一组壁照 于是他从四判定到B站开始走",
+          "t_start": 4590,
+          "t_end": 4608
+        }
+      ],
+      "evidence_sha256": "841a44b9bcb3e1ed286afc0e9e2bba6a2a6d6d430f880c66d6bd975bd6b3a64b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：验算：第28帧部署比第0帧早两帧，眩晕从「第1帧到第3帧」整体提前两帧，成为第29帧到第1帧；第29、2、3帧是三个寻路帧，下一次判定在第4帧，与演示中第4帧开始走一致。对照组第0帧部署时，第29、0、1帧为一组，醒来后也是第4帧判定，与演示的「四帧离开墙」一致；如果晕住的那一帧不消耗，对照组应为第5帧才判定。「臂章」「壁照」「B站」都是「避障」的听写错误。BV1FLvSBFEeQ P1 41:51 的拼接说法与此相容。",
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+          "recorded_at": "2026-06-23",
+          "text": "个这个敌人毫无疑问在这个高台阁 在这个高台阁也就是几进墙了",
+          "t_start": 4416,
+          "t_end": 4426
+        },
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+          "recorded_at": "2026-06-23",
+          "text": "注意还是第四帧开始走对吧",
+          "t_start": 4539,
+          "t_end": 4560
+        },
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+          "recorded_at": "2026-06-23",
+          "text": "也就是说从29帧判定避障到四帧判定避障",
+          "t_start": 4625,
+          "t_end": 4638
+        },
+        {
+          "stem": "BV14gby6LEni_p3_40944668620",
+          "source_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+          "recorded_at": "2026-08-15",
+          "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+          "t_start": 1789,
+          "t_end": 1802
         }
       ]
     },

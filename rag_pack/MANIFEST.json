@@ -1,19 +1,19 @@
 {
  "schema_version": "rag-corpus-1.0",
- "document_count": 2918,
+ "document_count": 2922,
  "source_file": "kb_trial/curated_high_quality.json",
- "source_sha256": "4a7be8a256c7bd6a722338d9475b8630293e3a7082ff11954bed9d3d9b41c751",
- "corpus_jsonl_sha256": "a375f99147c9c4e40b74e3565d05f31360d515c1c29cf7d5889154c4226da0db",
+ "source_sha256": "8b6351e26fbf1a8fa29f56aa45267e9a33f342a9cab5f92fa3a760101677839e",
+ "corpus_jsonl_sha256": "c4def7c4b097f8bebb7203f8285355c62d96b3fbceae3ff18fa142392fe3be96",
  "by_category": {
   "帧时序与计时器": 77,
   "寻路": 405,
   "技能特例": 87,
-  "位移": 289,
+  "位移": 290,
   "状态效果": 158,
   "伤害结算": 255,
   "其他": 28,
   "索敌": 304,
-  "帧时序": 374,
+  "帧时序": 376,
   "拆包数据": 30,
   "干员机制": 40,
   "数值与读图": 13,
@@ -225,7 +225,7 @@
   "波次判定": 1,
   "合约tag": 2,
   "冷却": 1,
-  "避障": 8,
+  "避障": 9,
   "集成战略": 2,
   "打法": 1,
   "表现": 3,
@@ -443,13 +443,13 @@
   "费用条计时器": 1
  },
  "by_source_layer": {
-  "官方AI字幕": 2076,
+  "官方AI字幕": 2080,
   "云端ASR重转写(无官方字幕分P)": 28,
   "官方AI字幕+云端ASR重转写": 17,
   "QQ群聊": 797
  },
  "by_review_status": {
-  "agent_verified": 2902,
+  "agent_verified": 2906,
   "user_verified": 16
  },
  "confidence_ceiling": "text-source-supported",

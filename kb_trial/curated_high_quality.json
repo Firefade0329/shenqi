@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2918,
+ "entry_count": 2922,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2918,
+  "released": 2922,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,14 +900,14 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1530,
+  "vod_expansion_reverified": 1534,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
-   "20261225_backlog02": 36,
+   "20261225_backlog02": 37,
    "20261226_backlog03": 29,
    "20261226_backlog04": 38,
    "20261226_backlog05": 61,
-   "20261226_backlog06": 99,
+   "20261226_backlog06": 102,
    "20261226_backlog07": 55,
    "20261226_backlog08": 13,
    "20261226_backlog09": 25,
@@ -954,7 +954,7 @@
  "vod_expansion_manifest_20261225_backlog02": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog02.json",
   "manifest_status": "approved",
-  "appended": 36,
+  "appended": 37,
   "entry_ids": [
    "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_001:c01",
    "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_002:c01",
@@ -984,6 +984,7 @@
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_042:c02",
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_043:c03",
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_044:c02",
+   "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01",
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c01",
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c02",
    "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_050:c02",
@@ -1154,7 +1155,7 @@
  "vod_expansion_manifest_20261226_backlog06": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
   "manifest_status": "approved",
-  "appended": 99,
+  "appended": 102,
   "entry_ids": [
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_002:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_003:c01",
@@ -1197,6 +1198,7 @@
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p4_39373309748:vod_wo_20261226_backlog06_061:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p4_39373309748:vod_wo_20261226_backlog06_061:c02",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_064:c01",
+   "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p6_39373638146:vod_wo_20261226_backlog06_070:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p6_39373638146:vod_wo_20261226_backlog06_072:c01",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p10_39345194184:vod_wo_20261226_backlog06_074:c01",
@@ -1232,6 +1234,8 @@
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_114:c01",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_115:c01",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c01",
+   "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02",
+   "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_120:c01",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_121:c02",
    "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_122:c02",
@@ -149222,6 +149226,320 @@
    }
   },
   {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01",
+   "claim": "弧光中，M3（Mon3tr）跳回落地后在第297帧索敌的那次普攻，攻击间隔是91帧：前3帧还在落地后的前10秒内，冷却按0.67攻速消耗；之后的88帧按0.97攻速计算。",
+   "subject": "M3（Mon3tr）跨过落地后第10秒的那次普攻",
+   "condition": "弧光，算上合约tag，除M3自身外没有其他攻速加成；M3跳回落地后第32帧第一次索敌，第一口奶自己；攻速在第一口奶到之前是0.45，之后到落地后第10秒（300帧）为0.67，再往后为0.97；攻击冷却85.5",
+   "scope": "instance",
+   "category": "帧时序",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "这一下有三帧在前十秒 你看这一下的结束时间是297 有三帧是在这个0.67攻速 剩下的在0.97攻速 所以他才是91",
+       "t_start": 5746,
+       "t_end": 5761,
+       "t_start_upstream": 5746,
+       "t_start_line": 5746,
+       "t_line_label": "01:35:46"
+      },
+      {
+       "text": "91是前三帧在那个0.67攻速后 后面都是0.97攻速",
+       "t_start": 5870,
+       "t_end": 5882,
+       "t_start_upstream": 5870,
+       "t_start_line": 5870,
+       "t_line_label": "01:37:50"
+      },
+      {
+       "text": "所以的话三帧吃到了就是67攻速 后面的话有88帧吃到97攻速",
+       "t_start": 5899,
+       "t_end": 5911,
+       "t_start_upstream": 5899,
+       "t_start_line": 5899,
+       "t_line_label": "01:38:19"
+      },
+      {
+       "text": "分段计算的是冷却时间",
+       "t_start": 5947,
+       "t_end": 5952,
+       "t_start_upstream": 5947,
+       "t_start_line": 5947,
+       "t_line_label": "01:39:07"
+      }
+     ],
+     "_upstream_quote": "这一下有三帧在前十秒 你看这一下的结束时间是297 有三帧是在这个0.67攻速 剩下的在0.97攻速 所以他才是91"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "然后这一次他是在297帧索敌",
+       "t_start": 5556,
+       "t_end": 5565,
+       "t_start_upstream": 5556,
+       "t_start_line": 5556,
+       "t_line_label": "01:32:36"
+      }
+     ],
+     "_upstream_quote": "然后这一次他是在297帧索敌"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "M3跳回去之后多久能回到15季里来",
+       "t_start": 5210,
+       "t_end": 5235,
+       "t_start_upstream": 5210,
+       "t_start_line": 5210,
+       "t_line_label": "01:26:50"
+      }
+     ],
+     "_upstream_quote": "M3跳回去之后多久能回到15季里来"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "湖光吧就湖光吧",
+       "t_start": 5261,
+       "t_end": 5268,
+       "t_start_upstream": 5261,
+       "t_start_line": 5261,
+       "t_line_label": "01:27:41"
+      }
+     ],
+     "_upstream_quote": "湖光吧就湖光吧"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "对算上合约tag 不考虑其他任何加成 只有M3自己纯靠自己 然后的话假设他第一口是奶自己",
+       "t_start": 5268,
+       "t_end": 5286,
+       "t_start_upstream": 5268,
+       "t_start_line": 5268,
+       "t_line_label": "01:27:48"
+      }
+     ],
+     "_upstream_quote": "对算上合约tag 不考虑其他任何加成 只有M3自己纯靠自己 然后的话假设他第一口是奶自己"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "首先是常态 最高攻速有0.97攻速对吧 然后的话是前十秒有0.67攻速",
+       "t_start": 5286,
+       "t_end": 5311,
+       "t_start_upstream": 5286,
+       "t_start_line": 5286,
+       "t_line_label": "01:28:06"
+      }
+     ],
+     "_upstream_quote": "首先是常态 最高攻速有0.97攻速对吧 然后的话是前十秒有0.67攻速"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "然后是D1A之前有0.45445组吧",
+       "t_start": 5286,
+       "t_end": 5311,
+       "t_start_upstream": 5286,
+       "t_start_line": 5286,
+       "t_line_label": "01:28:06"
+      }
+     ],
+     "_upstream_quote": "然后是D1A之前有0.45445组吧"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "这是前摇落地32帧 第一次索敌 然后是D1AD1A的动画长度 毫无疑问是85帧 从冷却上计算的话是85.5",
+       "t_start": 5329,
+       "t_end": 5351,
+       "t_start_upstream": 5329,
+       "t_start_line": 5329,
+       "t_line_label": "01:28:49"
+      }
+     ],
+     "_upstream_quote": "这是前摇落地32帧 第一次索敌 然后是D1AD1A的动画长度 毫无疑问是85帧 从冷却上计算的话是85.5"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "然后奶自己是两帧20帧 20×0.45",
+       "t_start": 5351,
+       "t_end": 5366,
+       "t_start_upstream": 5351,
+       "t_start_line": 5351,
+       "t_line_label": "01:29:11"
+      }
+     ],
+     "_upstream_quote": "然后奶自己是两帧20帧 20×0.45"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "然后从这里开始 他越过300帧大关",
+       "t_start": 5483,
+       "t_end": 5489,
+       "t_start_upstream": 5483,
+       "t_start_line": 5483,
+       "t_line_label": "01:31:23"
+      }
+     ],
+     "_upstream_quote": "然后从这里开始 他越过300帧大关"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "但是冷却的流失是每帧实时的计算的",
+       "t_start": 6339,
+       "t_end": 6346,
+       "t_start_upstream": 6339,
+       "t_start_line": 6339,
+       "t_line_label": "01:45:39"
+      }
+     ],
+     "_upstream_quote": "但是冷却的流失是每帧实时的计算的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog02",
+    "stem": "BV1VBiNBbEsA_p1_35087188854",
+    "workorder_id": "vod_wo_20261225_backlog02_045",
+    "trial_doc_id": "vod_wo_20261225_backlog02_045",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：验算：冷却2.85×30=85.5；前3帧消耗3×0.67=2.01，剩83.49÷0.97≈86.07，向上取整87帧归零，再加1帧索敌为88帧，3+88=91。297帧也对得上：第一次索敌32帧，第一次间隔：前20帧消耗20×0.45=9，剩76.5÷0.67取整115帧，20+115+1=136帧；第二次间隔85.5÷0.67取整128帧，加1为129帧，32+136+129=297，离300帧正好3帧。冷却约88帧，长过85帧的最长动画，走冷却机制。原先缺的冲突裁决已有（w001186 的 conflict 字段为 not_adopted、needs_test）；另一场录播 BV1qReG6XE6W P3 01:45:39 也说冷却每帧实时计算。与 044/c02（全程0.97攻速为90帧）不重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：验算：冷却2.85×30=85.5；前3帧消耗3×0.67=2.01，剩83.49÷0.97≈86.07，向上取整87帧归零，再加1帧索敌为88帧，3+88=91。297帧也对得上：第一次索敌32帧，第一次间隔：前20帧消耗20×0.45=9，剩76.5÷0.67取整115帧，20+115+1=136帧；第二次间隔85.5÷0.67取整128帧，加1为129帧，32+136+129=297，离300帧正好3帧。冷却约88帧，长过85帧的最长动画，走冷却机制。原先缺的冲突裁决已有（w001186 的 conflict 字段为 not_adopted、needs_test）；另一场录播 BV1qReG6XE6W P3 01:45:39 也说冷却每帧实时计算。与 044/c02（全程0.97攻速为90帧）不重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog02/vod_wo_20261225_backlog02_045.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
    "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c01",
    "claim": "M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
    "subject": "M3（Mon3tr）和伊内丝的攻速加成",
@@ -173354,6 +173672,120 @@
    }
   },
   {
+   "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02",
+   "claim": "云中墨贼（飞贼）的重量虽然是0，但它属于飞行单位，不能被推动。",
+   "subject": "云中墨贼（飞贼）",
+   "condition": "对云中墨贼施加推力时",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p5_39373637651.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p5_39373637651",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "墨贼零中唉 可惜是飞贼 不能被推正经的飞行单位",
+       "t_start": 639,
+       "t_end": 656,
+       "t_start_upstream": 639,
+       "t_start_line": 639,
+       "t_line_label": "10:39"
+      }
+     ],
+     "_upstream_quote": "墨贼零中唉 可惜是飞贼 不能被推正经的飞行单位"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p6_39373638146",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "他自己无法进行失衡移动 但是可以由角色控制器移动 也就是飞机 它可以由寻路移动",
+       "t_start": 346,
+       "t_end": 356,
+       "t_start_upstream": 346,
+       "t_start_line": 346,
+       "t_line_label": "05:46"
+      }
+     ],
+     "_upstream_quote": "他自己无法进行失衡移动 但是可以由角色控制器移动 也就是飞机 它可以由寻路移动"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p6_39373638146",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "飞机可以直接在墙体上进入失衡状态 不会被挤出来",
+       "t_start": 444,
+       "t_end": 456,
+       "t_start_upstream": 444,
+       "t_start_line": 444,
+       "t_line_label": "07:24"
+      }
+     ],
+     "_upstream_quote": "飞机可以直接在墙体上进入失衡状态 不会被挤出来"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1Q1jo6dEG8_p5_39373637651.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog06",
+    "stem": "BV1Q1jo6dEG8_p5_39373637651",
+    "workorder_id": "vod_wo_20261226_backlog06_069",
+    "trial_doc_id": "vod_wo_20261226_backlog06_069",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：「零中」是「零重」的听写错误。原文直接说不能被推。同场 P6 05:46 说飞机无法进行失衡移动、只能由寻路移动，07:24 又说飞机可以进入失衡状态，说明「能进入失衡」和「推不动」是两件事，与 w001757:c01 不矛盾。库内没有写明云中墨贼或一般飞行单位推不动的条目。官方名「云中墨贼」已在名称表核对，库内 w000939:c01 也这样对应飞贼。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：「零中」是「零重」的听写错误。原文直接说不能被推。同场 P6 05:46 说飞机无法进行失衡移动、只能由寻路移动，07:24 又说飞机可以进入失衡状态，说明「能进入失衡」和「推不动」是两件事，与 w001757:c01 不矛盾。库内没有写明云中墨贼或一般飞行单位推不动的条目。官方名「云中墨贼」已在名称表核对，库内 w000939:c01 也这样对应飞贼。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_069.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
    "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p6_39373638146:vod_wo_20261226_backlog06_070:c01",
    "claim": "涤墨的操戈（兵字生成的小兵）给其他敌人的增益是加攻击力、防御力和法术抗性，不加生命值。",
    "subject": "操戈给其他敌人的增益",
@@ -177905,6 +178337,324 @@
     "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_118.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02",
+   "claim": "红比敌人后创建时，在红的眩晕晕住敌人的那一帧（第0帧部署红，即第1帧），敌人还可以索敌；到眩晕的最后一帧（标称秒数之后的第3帧），敌人不可以索敌。",
+   "subject": "被红眩晕的敌人",
+   "condition": "施加眩晕的红比敌人后创建；第0帧部署红，敌人第1帧被晕住",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "一可以索敌三的话是就是0S1帧到5S3帧 其中0S1帧是可以索敌的 5S3帧是不可以索敌的",
+       "t_start": 4144,
+       "t_end": 4173,
+       "t_start_upstream": 4144,
+       "t_start_line": 4144,
+       "t_line_label": "01:09:04"
+      },
+      {
+       "text": "就是零部署红 然后一晕到三 它就会变成四索敌",
+       "t_start": 4266,
+       "t_end": 4280,
+       "t_start_upstream": 4266,
+       "t_start_line": 4266,
+       "t_line_label": "01:11:06"
+      }
+     ],
+     "_upstream_quote": "一可以索敌三的话是就是0S1帧到5S3帧 其中0S1帧是可以索敌的 5S3帧是不可以索敌的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "因为红是红 是一帧晕的",
+       "t_start": 4092,
+       "t_end": 4119,
+       "t_start_upstream": 4092,
+       "t_start_line": 4092,
+       "t_line_label": "01:08:12"
+      }
+     ],
+     "_upstream_quote": "因为红是红 是一帧晕的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "他是从一晕到三",
+       "t_start": 4130,
+       "t_end": 4144,
+       "t_start_upstream": 4130,
+       "t_start_line": 4130,
+       "t_line_label": "01:08:50"
+      }
+     ],
+     "_upstream_quote": "他是从一晕到三"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+       "t_start": 1789,
+       "t_end": 1802,
+       "t_start_upstream": 1789,
+       "t_start_line": 1789,
+       "t_line_label": "29:49"
+      }
+     ],
+     "_upstream_quote": "你七帧晕是在七帧移动后晕啊 红红后创建"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog06",
+    "stem": "BV1iFjS65EUs_p3_39344999227",
+    "workorder_id": "vod_wo_20261226_backlog06_118",
+    "trial_doc_id": "vod_wo_20261226_backlog06_118",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：眩晕从第1帧到标称秒数后的第3帧，下一帧（第4帧）就是醒来后的第一帧，正好是演示到的索敌帧，对得上。BV14gby6LEni P3 29:49 说「七帧晕是在七帧移动后晕」「红后创建」，与本场「晕住的当帧仍可索敌」是同一个道理；那一段后面主播反复疑惑的是黍的传送为什么在第8帧触发，没有收回这一句。库内 B010-event-order-exceptions#r0 说同帧事件按创建顺序更新，也与此一致。118/c01 只讲时长，不重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：眩晕从第1帧到标称秒数后的第3帧，下一帧（第4帧）就是醒来后的第一帧，正好是演示到的索敌帧，对得上。BV14gby6LEni P3 29:49 说「七帧晕是在七帧移动后晕」「红后创建」，与本场「晕住的当帧仍可索敌」是同一个道理；那一段后面主播反复疑惑的是黍的传送为什么在第8帧触发，没有收回这一句。库内 B010-event-order-exceptions#r0 说同帧事件按创建顺序更新，也与此一致。118/c01 只讲时长，不重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_118.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02",
+   "claim": "红比敌人后创建时，敌人被红晕住的那一帧，应该仍会消耗一帧避障冷却。例如第28帧部署红、第29帧晕住敌人：第29帧消耗一帧，眩晕期间不消耗，第29帧与醒来后的第2、3帧拼成三帧一组，敌人在第4帧判定避障、开始走。",
+   "subject": "被红眩晕的敌人的避障冷却",
+   "condition": "施加眩晕的红比敌人后创建；敌人被推进高台格，第29帧刚好轮到避障判定",
+   "scope": "entity_mechanism",
+   "category": "避障",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "我在28部署的红29帧 29帧晕掉它 他的臂章判定也在29帧",
+       "t_start": 4560,
+       "t_end": 4574,
+       "t_start_upstream": 4560,
+       "t_start_line": 4560,
+       "t_line_label": "01:16:00"
+      },
+      {
+       "text": "那一帧应该是消耗的 29帧 它消耗了一帧避障冷却 然后的话被红又晕了5S2帧 也就是29晕到一一是不消耗的",
+       "t_start": 4574,
+       "t_end": 4590,
+       "t_start_upstream": 4574,
+       "t_start_line": 4574,
+       "t_line_label": "01:16:14"
+      },
+      {
+       "text": "然后的话29拼接二和三 这三帧构成一组壁照 于是他从四判定到B站开始走",
+       "t_start": 4590,
+       "t_end": 4608,
+       "t_start_upstream": 4590,
+       "t_start_line": 4590,
+       "t_line_label": "01:16:30"
+      }
+     ],
+     "_upstream_quote": "我在28部署的红29帧 29帧晕掉它 他的臂章判定也在29帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "个这个敌人毫无疑问在这个高台阁 在这个高台阁也就是几进墙了",
+       "t_start": 4416,
+       "t_end": 4426,
+       "t_start_upstream": 4416,
+       "t_start_line": 4416,
+       "t_line_label": "01:13:36"
+      }
+     ],
+     "_upstream_quote": "个这个敌人毫无疑问在这个高台阁 在这个高台阁也就是几进墙了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "注意还是第四帧开始走对吧",
+       "t_start": 4539,
+       "t_end": 4560,
+       "t_start_upstream": 4539,
+       "t_start_line": 4539,
+       "t_line_label": "01:15:39"
+      }
+     ],
+     "_upstream_quote": "注意还是第四帧开始走对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "也就是说从29帧判定避障到四帧判定避障",
+       "t_start": 4625,
+       "t_end": 4638,
+       "t_start_upstream": 4625,
+       "t_start_line": 4625,
+       "t_line_label": "01:17:05"
+      }
+     ],
+     "_upstream_quote": "也就是说从29帧判定避障到四帧判定避障"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+       "t_start": 1789,
+       "t_end": 1802,
+       "t_start_upstream": 1789,
+       "t_start_line": 1789,
+       "t_line_label": "29:49"
+      }
+     ],
+     "_upstream_quote": "你七帧晕是在七帧移动后晕啊 红红后创建"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog06",
+    "stem": "BV1iFjS65EUs_p3_39344999227",
+    "workorder_id": "vod_wo_20261226_backlog06_119",
+    "trial_doc_id": "vod_wo_20261226_backlog06_119",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：验算：第28帧部署比第0帧早两帧，眩晕从「第1帧到第3帧」整体提前两帧，成为第29帧到第1帧；第29、2、3帧是三个寻路帧，下一次判定在第4帧，与演示中第4帧开始走一致。对照组第0帧部署时，第29、0、1帧为一组，醒来后也是第4帧判定，与演示的「四帧离开墙」一致；如果晕住的那一帧不消耗，对照组应为第5帧才判定。「臂章」「壁照」「B站」都是「避障」的听写错误。BV1FLvSBFEeQ P1 41:51 的拼接说法与此相容。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：验算：第28帧部署比第0帧早两帧，眩晕从「第1帧到第3帧」整体提前两帧，成为第29帧到第1帧；第29、2、3帧是三个寻路帧，下一次判定在第4帧，与演示中第4帧开始走一致。对照组第0帧部署时，第29、0、1帧为一组，醒来后也是第4帧判定，与演示的「四帧离开墙」一致；如果晕住的那一帧不消耗，对照组应为第5帧才判定。「臂章」「壁照」「B站」都是「避障」的听写错误。BV1FLvSBFEeQ P1 41:51 的拼接说法与此相容。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_119.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
     "reviewer_model": "claude-opus-5-6"
    }
