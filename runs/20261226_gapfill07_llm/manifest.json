@@ -1,0 +1,70 @@
+{
+  "batch": "20261226_gapfill07",
+  "recordings": {
+    "BV1dVcbzFEdd": "【神奇】写文案辟谣仇恨与三帧索敌│20260211直播",
+    "BV1qReG6XE6W": "【神祇读神奇】上课回│20260912直播",
+    "BV1xRho6DEAQ": "【神祇读神奇】上课回,属性，伤害等│20260926直播"
+  },
+  "stems": [
+    "BV1dVcbzFEdd_p3_35992830013",
+    "BV1qReG6XE6W_p1_41897493495",
+    "BV1qReG6XE6W_p3_41897689954",
+    "BV1xRho6DEAQ_p2_42226486217"
+  ],
+  "purpose": "补抽漏段第七批：断攻击后的索敌帧、结城理二技能的出伤间隔",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 22,
+    "candidates": 33,
+    "verdicts": {
+      "reject": 26,
+      "keep": 4,
+      "pending": 3
+    },
+    "converge_errors": 0,
+    "approved_entries": 4,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 3 张，合并或撤下 0 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 3 张"
+  },
+  "counts": {
+    "BV1dVcbzFEdd_p3_35992830013": {
+      "chapters": 5,
+      "claims": 13,
+      "atoms": 20
+    },
+    "BV1qReG6XE6W_p1_41897493495": {
+      "chapters": 3,
+      "claims": 4,
+      "atoms": 9
+    },
+    "BV1qReG6XE6W_p3_41897689954": {
+      "chapters": 2,
+      "claims": 5,
+      "atoms": 9
+    },
+    "BV1xRho6DEAQ_p2_42226486217": {
+      "chapters": 3,
+      "claims": 3,
+      "atoms": 5
+    }
+  },
+  "notes": [
+    "补抽以前没有抽到的部分（旧版抽取脚本漏掉录播结尾，PR 14 已修）；这些录播的其他部分早已入库。本批工单覆盖的时间：BV1dVcbzFEdd P3 约 00:00:10–00:24:23；BV1qReG6XE6W P1 约 01:44:23–01:59:33；BV1qReG6XE6W P3 约 00:34:58–01:53:16；BV1xRho6DEAQ P2 约 00:40:09–00:43:35。"
+  ],
+  "followups": [
+    "014/c01、c02 说的是哪个干员，缺画面"
+  ]
+}

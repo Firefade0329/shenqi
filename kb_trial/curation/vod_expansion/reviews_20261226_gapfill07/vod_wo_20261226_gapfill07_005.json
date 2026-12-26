@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_005",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "c646a0c8f3c09a0ac4ec50a58659449e505e4f9368caf9d9a3eee1ac4299f175",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播文案里说索敌需要没有“异常状态”，这个说法有点宽泛，其实指的是眩晕一类的东西。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001342:c02 已写明「眩晕等不能索敌」，qq_expansion:w000458:c01 也列了索敌的状态条件。候选本身只是对直播文案措辞的说明。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

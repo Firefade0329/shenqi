@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_020",
+  "stem": "BV1xRho6DEAQ_p2_42226486217",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "4b42a6f5212ec508cc55785853d8592dd454f0c662fadbbaf572eeeed0e3c3d5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "鹰角的出怪配置规定的是间隔，即上一波怪出完之后多久出下一波怪，而不是在什么时间出什么怪。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_371:c01、vod_wo_vod_b2_373:c01，引用的是同一段。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "上一波怪的出怪时间被一帧一出怪等原因卡住时，后面的出怪会整体迁移。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_374:c01，同一段、同一结论。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

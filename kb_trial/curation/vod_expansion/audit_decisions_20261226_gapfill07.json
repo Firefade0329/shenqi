@@ -1,0 +1,294 @@
+{
+  "batch": "20261226_gapfill07",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 22,
+  "decisions_count": 33,
+  "keep_count": 4,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_gapfill07_001",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：索敌帧与抬手严格绑定（fc1:索敌-20-14#r0）、索敌成功则开始抬手（fc1:帧时序与计时器-30-3#r3）。「能马上抬手就说明马上是索敌帧」只是这两条的直接推论，没有新的数值或例外。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_001",
+      "local_id": "c02",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "只说「固定时间」，没有给出是第几帧，无法复用；「杰哥」是听写的外号，2026年2月这一场里没有能确认是哪位干员的线索。索敌帧随开技能帧而定这一层，已有 vod_wo_trial_e2e1_007:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_002",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：fc1:索敌-23-3#r5、#r7 已写明第二套技能会继承上一套技能的索敌冷却、开技能时延后索敌。候选只多了「哨兵碰到过、不容易触发」的回顾，没有触发条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_003",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：fc1:索敌-23-1#r4（三帧索敌冷却先归零，攻击冷却归零那一帧才抬手）、qq_expansion:w000458:c01（攻击冷却没转好不能索敌）、qq_expansion:w001342:c01（索敌触发后索敌冷却才重置为3）。合起来就是候选的全部内容。05:55 的「攻击冷却结束 重置索敌冷却」是复述提问，不是改口。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_004",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_trial_e2e1_011:c01（同一段录播，睡眠结束同一帧部署卡夫卡才能无缝控住，前一帧不行）和 011:c02（卡夫卡的睡眠结束后敌人不会立刻走）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_004",
+      "local_id": "c02",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_trial_e2e1_011:c02，同一段录播、同一结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_005",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001342:c02 已写明「眩晕等不能索敌」，qq_expansion:w000458:c01 也列了索敌的状态条件。候选本身只是对直播文案措辞的说明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_006",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_trial_e2e1_012:c02，引用的就是同一句。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_007",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "keep",
+      "claim": "战车的攻击前摇不稳定，会在一至两帧之间波动。",
+      "subject": "战车的攻击前摇",
+      "condition": "攻击动画压缩到下限时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话直接给出波动范围。本场前后都在讲动画压到最低还剩几帧（09:42 能天使「动画压到最低的时候 前摇还有两帧」），「压缩到下限」这个条件由 BV14VZCB1EJR P1 02:54 的同一说法补足，那里说的是「前摇一至两帧」，所以把候选含糊的「一至两帧的波动」写成在一至两帧之间波动。库内 qq_expansion:w000600:c02 只写了3帧动画的前摇播放值为1~2帧，没有指明战车，也没有说这是不稳定的波动；qq_expansion:w000118:c01 只是通则。 提交前自查：更正限制。 交审前依据检查：「动画压缩到下限时」本场引文没有说，只来自另一场录播的「战车有下限」，不能进结论，只留在条件里。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_008",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-32-6#r2（同一句「动画结束时清空剩余冷却」）、qq_expansion:w000078:c01 和 w000465:c01（动画结束时剩余冷却小于0.5就立刻抬手）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_009",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_557:c01 已写明酒神索敌2帧后第一次前摇5帧、第二次前摇6帧，其引文同样有第7帧命中、下一次在49帧之后。本场实测的第7帧、费用条26帧处（即第56帧）与之完全一致，没有新结论。主播在 BV1qReG6XE6W P3 01:47–01:50 又测了一遍，结果相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_010",
+      "local_id": "c01",
+      "stem": "BV1dVcbzFEdd_p3_35992830013",
+      "verdict": "reject",
+      "reason": "主播自己说「我也不太总结的好 是什么情况」，没有说出干员和条件，18:55 还不确定是波动还是稳定差一帧（闸门4）。已确定的部分在 vod_wo_vod_b2_557:c01、c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_011",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "pending",
+      "reason": "原文只有「逻各斯在传送落后 还是可以于场外生效的」和「在碰撞箱里面发生传送 没有去更新那个列表」两句。缺：被传送的是敌人还是逻各斯本人；在范围外继续生效的是逻各斯的哪个天赋或技能；「列表」指什么。话题来自弹幕或专栏标题「光环于范围外生效」，当场没有演示。相近条目 qq_expansion:w001821:c02（单位闪现出光环、离开事件被吞，光环效果会永续），两者是否同一回事也要确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_012",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "reject",
+      "reason": "重复：fc1:伤害结算-16-15#r2，引用的是同一句，主体已确认是夜魔二技能。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_012",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "reject",
+      "reason": "重复：fc1:伤害结算-16-15#r1（夜魔二技能的伤害间隔在4到6帧之间跳，对应的仍是五帧的位移）。多出来的只有当场那个敌人每次60点的读数，离开该敌人的移速无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_013",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_061:c01（物理碰撞箱距离小于0.01即判定碰撞）、qq_expansion:w001466:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_013",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_062:c01（0.005到0.01之间只拦停、不外挤）、062:c02（弹出到相距0.005）、qq_expansion:w001466:c01。01:55:35 的「0.105」是口误或听写错，后文多次说0.005，与库内一致。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_014",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "pending",
+      "reason": "「不看0.01、要碰撞箱真的重叠」说得明确，但主体对不上名：「杰哥」是听写的外号，可能是予愿安洁莉娜（「洁哥」是安洁莉娜的别名；BV1LU3u6DExt P1 02:07:49 讨论其天赋时叫杰哥，其二技能滑翔会让掠过的敌人浮空），也可能是同样会起飞的司霆惊蛰（2025年的录播里已经有「杰哥」）。缺：干员的正式名、「刮人起飞」是哪个技能、被刮的是敌人还是友方。主播同段还说「我现在也搞不懂到底谁算谁不算」。库内相关规则 qq_expansion:w000902:c01（多边形碰撞箱小于0.01就算相交），确认后这条是它的例外。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_014",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p1_41897493495",
+      "verdict": "pending",
+      "reason": "主播只说「棘刺的那个三技能的那个拉的那个线」。库内实体有棘刺和引星棘刺两名干员，拉线的说法更像引星棘刺，但逐字稿里没有别处能佐证，直接写「棘刺三技能」可能写错干员。缺：干员的正式名，以及不看0.01余量的实测。确认后这条是 qq_expansion:w000902:c01 的例外。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_015",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000459:c01（动画结束时抬手为动画制，其余为冷却制）、w000459:c02（落地后第一A属冷却制）、vod_wo_vod_b2_557:c03。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_015",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000459:c01、w000078:c01 已写明上一次动画结束就接着抬手属于动画制（连续攻击），「目标不断就一直是动画制」是同一回事，没有新的参数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_016",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "48是3的倍数，余数不变是算术结果；连续攻击时攻击间隔就是索敌间隔已有 qq_expansion:w000458:c04。波卜按48帧间隔只在断开后才平移已有 vod_wo_20261225_backlog01_008:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_016",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_20261225_backlog01_008:c01（平移3+1帧，三帧余数加一），该条目引用的就是本窗口 36:27 这一句；动画制切到冷却制间隔4帧另有 qq_expansion:w000459:c03。推广到其他干员的部分由本批 017 的 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_017",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "keep",
+      "claim": "计算断攻击之后的索敌帧时，动画和冷却匹配的干员按「索敌帧的三帧余数加一」计算，例如原来是3N+2，断开后变成3N+3；动画和冷却不匹配的干员（例如攻击间隔1.6秒但实际为49帧的干员）始终按冷却计算。",
+      "subject": "干员断攻击之后的索敌帧",
+      "condition": "干员攻击一段时间后，范围内没有目标而断开攻击；「加一」针对连续攻击时索敌帧三帧余数不变的情况，即攻击间隔帧数是3的倍数，例子是攻击间隔48帧、动画也播放48帧",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播的总结句，匹配和不匹配两种情况都说全。库内 vod_wo_20261225_backlog01_008:c01 只写了波卜一名干员在48帧间隔下余数加一，没有推广，也没有「不匹配按冷却算」这一半；qq_expansion:w000483:c01（20帧动画、30帧冷却时索敌帧为0、31、34、37）与不匹配的一半相符。「加以计算」是「加一计算」的听写错，下一句说的就是加一。 提交前自查：「按索敌帧加一计算」没说加在哪里，会读成索敌推迟一帧或间隔多一帧。原文[36:17]–[36:40]说的是三帧余数：断开前一直是3N+2，断开后「切到冷却制索敌就会变成四帧 所以就要加一」，变成3N+3。验算：48是3的倍数，余数不变；4帧比3帧多1，余数加一，相符。 交审前依据检查：例子「原来是3N+2，断开后变成3N+3」只在佐证里，出自本卡 STEM，加进引文；范围写 universal，而「加一」只就间隔为3的倍数（48帧）讲过，把这个前提移进条件。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_017",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "与同一工单的 c01 重复：49帧间隔的干员就是「动画和冷却不匹配」的例子，「另一套规则」即始终按冷却计算，已写进 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_018",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "keep",
+      "claim": "结城理二技能没有攻击动画但有前摇保底，攻击间隔为48帧时，第一次出伤到第二次出伤隔49帧，第二次到第三次出伤隔48帧；多出的一帧来自第一次和第二次攻击的前摇不同。",
+      "subject": "结城理二技能的出伤间隔",
+      "condition": "攻击间隔为48帧，二技能期间连续攻击",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "逐帧实测，数字自洽：27帧加49帧落在16帧（冒号帧），再加48帧落在4帧。「他的二技能」指结城理，由 P3 01:31 和 P4 02:41 确认。库内 vod_wo_vod_b2_557:c01 说的是酒神，结城理没有这一条；vod_wo_20261225_backlog01_012:c01 只有24帧理论间隔时的结果。 交审前依据检查：「没有攻击动画但有前摇保底」只有佐证支撑，引文只说「有前摇的无动画机制」。原话出自本卡 STEM，加进引文。 漏段第二批退回后自查：引语改成字幕原句并写时间。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_019",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "keep",
+      "claim": "结城理二技能在动画制抬手时前摇为25帧；理论攻击间隔小于25帧时，会以整个理论攻击间隔为前摇，再加一帧保底后摇，所以实际攻击间隔比理论值多一帧。",
+      "subject": "结城理二技能的前摇与攻击间隔",
+      "condition": "靠加攻速等手段把理论攻击间隔压到25帧以下",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "推导在本窗口，实测在 P3 01:56 之后和 P4 开头：理论间隔24帧（48÷1.97）时测得25帧，与推导一致。库内 vod_wo_20261225_backlog01_012:c01 只有24帧变25帧这一个结果，本条补上25帧前摇、适用门槛和原因；qq_expansion:w000030:c01 是未指明干员的通则，vod_wo_20261225_backlog01_014:c01 说的是暮落。 提交前自查：24帧的例子相符：48÷1.97＝24.37，理论24帧，P4实测出伤在19、14、9、4、29、24帧，每次都隔25帧。但限制「理论间隔恰好为25帧时是否多一帧，主播没有说」不完整：[1:52:57]他估门槛时用的是48÷25.5，得出要89攻速，而48÷1.89＝25.4，按四舍五入是25帧，也就是说他估算时把25帧也算在内，和口述的「小于25帧」差一档。 跨录播核对：库内 vod_wo_20261225_backlog01_012:c01「理论攻击间隔24帧时实测25帧」就是本卡的实测例子，限制没写关系。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_019",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p3_41897689954",
+      "verdict": "reject",
+      "reason": "一次凑攻速的临场估算，而且对不上：48÷1.89约为25.4帧，按帧取整仍是25帧，并不小于25帧；主播随后实际测试用的是+97攻速（48÷1.97约24帧）。实测结果已有 vod_wo_20261225_backlog01_012:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_020",
+      "local_id": "c01",
+      "stem": "BV1xRho6DEAQ_p2_42226486217",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_371:c01、vod_wo_vod_b2_373:c01，引用的是同一段。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_020",
+      "local_id": "c02",
+      "stem": "BV1xRho6DEAQ_p2_42226486217",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_374:c01，同一段、同一结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_021",
+      "local_id": "c01",
+      "stem": "BV1xRho6DEAQ_p2_42226486217",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_375:c01，同一段、同一结论。只多出界园「大角」这个例子，而「大脚/大角」是听写，具体指哪个敌人不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_021",
+      "local_id": "c02",
+      "stem": "BV1xRho6DEAQ_p2_42226486217",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b1_035:c01（被隐藏而不出现的敌人不占用出怪排程，等同于没写进出怪数据）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill07_022",
+      "local_id": "c01",
+      "stem": "BV1xRho6DEAQ_p2_42226486217",
+      "verdict": "reject",
+      "reason": "原话是预告第二天内容的设问，没有给出结论。内容已有 vod_wo_vod_b2_161:c01（多出一只碎角时，不只后面的怪顺延，理论同帧出生的怪也会乱序）和 vod_wo_vod_b1_029:c01（有碎角时出生帧为0、2、4）。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

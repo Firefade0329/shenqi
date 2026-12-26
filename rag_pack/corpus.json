@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2911,
+ "count": 2915,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -104673,6 +104673,369 @@
       "time": "16:50",
       "t_start": 1010,
       "transcript_file": "transcripts_txt/BV1iFjS65EUs_p4_39345128902.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01",
+   "text": "涉及对象：战车的攻击前摇\n触发条件：攻击动画压缩到下限时\n机制：战车的攻击前摇不稳定，会在一至两帧之间波动。",
+   "metadata": {
+    "claim": "战车的攻击前摇不稳定，会在一至两帧之间波动。",
+    "subject": "战车的攻击前摇",
+    "condition": "攻击动画压缩到下限时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://www.bilibili.com/video/BV1dVcbzFEdd?p=3&t=608",
+    "quotes": [
+     {
+      "text": "战车的动画 它的前摇还是著名的不稳定的那种 一至两帧波动",
+      "time": "10:08",
+      "t_start": 608,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "对战车有下限 战车的下限是什么",
+      "time": "02:54:10",
+      "t_start": 10450,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "战车是前摇一至两帧 它有前摇波动的严重影响",
+      "time": "02:54:18",
+      "t_start": 10458,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "战车前摇是一至两帧 连击间隔保底 一帧后摇保底 一帧加起来是3~4帧",
+      "time": "02:54:39",
+      "t_start": 10479,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01",
+   "text": "涉及对象：干员断攻击之后的索敌帧\n触发条件：干员攻击一段时间后，范围内没有目标而断开攻击；「加一」针对连续攻击时索敌帧三帧余数不变的情况，即攻击间隔帧数是3的倍数，例子是攻击间隔48帧、动画也播放48帧\n机制：计算断攻击之后的索敌帧时，动画和冷却匹配的干员按「索敌帧的三帧余数加一」计算，例如原来是3N+2，断开后变成3N+3；动画和冷却不匹配的干员（例如攻击间隔1.6秒但实际为49帧的干员）始终按冷却计算。",
+   "metadata": {
+    "claim": "计算断攻击之后的索敌帧时，动画和冷却匹配的干员按「索敌帧的三帧余数加一」计算，例如原来是3N+2，断开后变成3N+3；动画和冷却不匹配的干员（例如攻击间隔1.6秒但实际为49帧的干员）始终按冷却计算。",
+    "subject": "干员断攻击之后的索敌帧",
+    "condition": "干员攻击一段时间后，范围内没有目标而断开攻击；「加一」针对连续攻击时索敌帧三帧余数不变的情况，即攻击间隔帧数是3的倍数，例子是攻击间隔48帧、动画也播放48帧",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1qReG6XE6W?p=3&t=2214",
+    "quotes": [
+     {
+      "text": "如果你换了1.6攻击间隔 但是他攻击间隔是49帧的干员的时候 那你就要换另一套规则了",
+      "time": "36:54",
+      "t_start": 2214,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动画和冷却匹配的干员 要按照断攻击之后索敌帧加以计算",
+      "time": "37:16",
+      "t_start": 2236,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动画和冷却不匹配的干员始终按照冷却计算嗯 简记的话就这两句 动画和冷却匹配 按照断攻击后索敌帧加一计算 动画和冷却不匹配",
+      "time": "37:28",
+      "t_start": 2248,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "按照索敌帧按照冷却值计算",
+      "time": "37:46",
+      "t_start": 2266,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因又因为他攻击间隔是48帧 所以这里他索敌帧的三帧余数一直不会变 一开始是3N加二 始终就是3N加二",
+      "time": "36:17",
+      "t_start": 2177,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再 然后的话切到冷却制索敌就会变成四帧 所以就要加一",
+      "time": "36:27",
+      "t_start": 2187,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以的话就会变成3N加三这样一个逻辑",
+      "time": "36:40",
+      "t_start": 2200,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话在他的攻击间隔是48帧",
+      "time": "35:43",
+      "t_start": 2143,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会播放48帧的动画",
+      "time": "35:57",
+      "t_start": 2157,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是一旦断了的话 一旦范围内没有人了 动画结束时的那一次索敌 然后发现没有人",
+      "time": "36:27",
+      "t_start": 2187,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01",
+   "text": "涉及对象：结城理二技能的出伤间隔\n触发条件：攻击间隔为48帧，二技能期间连续攻击\n机制：结城理二技能没有攻击动画但有前摇保底，攻击间隔为48帧时，第一次出伤到第二次出伤隔49帧，第二次到第三次出伤隔48帧；多出的一帧来自第一次和第二次攻击的前摇不同。",
+   "metadata": {
+    "claim": "结城理二技能没有攻击动画但有前摇保底，攻击间隔为48帧时，第一次出伤到第二次出伤隔49帧，第二次到第三次出伤隔48帧；多出的一帧来自第一次和第二次攻击的前摇不同。",
+    "subject": "结城理二技能的出伤间隔",
+    "condition": "攻击间隔为48帧，二技能期间连续攻击",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1qReG6XE6W?p=3&t=6692",
+    "quotes": [
+     {
+      "text": "那然后123证明这是27帧 然后他虽然是48帧间隔 因为第一A和第2A的前摇不同 所以下一的话是要在49帧之后",
+      "time": "01:51:32",
+      "t_start": 6692,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "冒号帧出下一次伤 那再然后再加48的话 又是那个16+18是四帧",
+      "time": "01:51:52",
+      "t_start": 6712,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "下一帧除上 那他是就是这样有前摇的无动画机制",
+      "time": "01:52:06",
+      "t_start": 6726,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "结城理结城理二技能也是无动画",
+      "time": "01:31:18",
+      "t_start": 5478,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是一个没有攻击动画的技能 但是的话他是有前摇保底的",
+      "time": "01:33:00",
+      "t_start": 5580,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们再看一下那个他的二技能",
+      "time": "01:50:17",
+      "t_start": 6617,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为冷却制和动画质切换的问题 导致是多一帧间隔 实际上是前摇的改变",
+      "time": "01:50:04",
+      "t_start": 6604,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是结城理的二技能的表现",
+      "time": "02:41",
+      "t_start": 161,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01",
+   "text": "涉及对象：结城理二技能的前摇与攻击间隔\n触发条件：靠加攻速等手段把理论攻击间隔压到25帧以下\n机制：结城理二技能在动画制抬手时前摇为25帧；理论攻击间隔小于25帧时，会以整个理论攻击间隔为前摇，再加一帧保底后摇，所以实际攻击间隔比理论值多一帧。",
+   "metadata": {
+    "claim": "结城理二技能在动画制抬手时前摇为25帧；理论攻击间隔小于25帧时，会以整个理论攻击间隔为前摇，再加一帧保底后摇，所以实际攻击间隔比理论值多一帧。",
+    "subject": "结城理二技能的前摇与攻击间隔",
+    "condition": "靠加攻速等手段把理论攻击间隔压到25帧以下",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1qReG6XE6W?p=3&t=6726",
+    "quotes": [
+     {
+      "text": "他的前摇是在动画制下是25帧 这意味着什么呢",
+      "time": "01:52:06",
+      "t_start": 6726,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果攻击间隔小于25帧的话 他就不会再因为前后保底而服从于攻击间隔了 它会以整个攻击间隔为前摇 然后再加上一帧保底后摇",
+      "time": "01:52:22",
+      "t_start": 6742,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他如果攻击间隔小于25帧 他就没有办法走前摇保底",
+      "time": "01:52:34",
+      "t_start": 6754,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再绕后走一帧后摇 从而导致他攻击间隔多一帧",
+      "time": "01:52:45",
+      "t_start": 6765,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们再看一下那个他的二技能",
+      "time": "01:50:17",
+      "t_start": 6617,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为他前摇保底是25",
+      "time": "01:56:21",
+      "t_start": 6981,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这就证明他现在是一个25帧的 攻击间隔的状态 这是因为以整个攻击间隔为前摇 加一帧保底后摇",
+      "time": "02:28",
+      "t_start": 148,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是结城理的二技能的表现",
+      "time": "02:41",
+      "t_start": 161,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "25.5",
+      "time": "01:52:57",
+      "t_start": 6777,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们需要89的攻速",
+      "time": "01:53:03",
+      "t_start": 6783,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
