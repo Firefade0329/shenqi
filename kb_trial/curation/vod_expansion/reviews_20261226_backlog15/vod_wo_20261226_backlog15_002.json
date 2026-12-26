@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_002",
+  "stem": "BV1UnNSzSEvF_p2_30628448907",
+  "batch": "20261226_backlog15",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:53:07Z",
+  "source_sha256": "3c647b2b9f7458e374feff23fe9e3a633b5745664e04769e8bcd6abb4dcc587d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "本局普通神鬼里，魔王年代和子弹抵消后，敌人攻击约1800。",
+      "verdict": "reject",
+      "reason": "对一局比赛的敌人攻击估算，不收。没有点名敌人，先说1000多、看一眼后说1800差不多，别人无法复用；字幕不分说话人，分不出是不是主播说的。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

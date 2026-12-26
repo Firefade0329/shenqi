@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_018",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "e8fbc89cdcc48548f3d6832a40ffc925e5edb95edadbfdd464783364ccd832dd",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方节目火花进行曲录屏里，有敌人在抬手A塔但还是下坑了，说明珊比三技能便携传送带可以在非寻路状态造成位移。",
+      "verdict": "pending",
+      "reason": "主播说法前后相反：1:01:43 看录屏说敌人抬手时仍被带下坑，可以在非寻路状态造成位移；1:02:42–1:03:19 改口「不对 这个还是停了」「A完之后才走的」；1:11:05 又说敌人试图攻击、抬手没抬出去，更像和寻路独立的传送；上线后 BV14y8269EbS_p1 1:40:12–1:40:23 说当时断定是传送，理由正是改移速没有办法在抬手期间移动。缺上线后点名珊比三技能、敌人正在抬手时是否被拖动的实测原话。传送性质本身已见 qq_expansion:w001410:c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播再看官方节目火花进行曲录屏后改口：抬手A塔的敌人还是停了，血条中间停过；原本在一起的两个敌人里，中间停下的那个A完之后才被珊比三技能便携传送带带走。",
+      "verdict": "reject",
+      "reason": "只是对官方录屏里两个敌人血条的一次观察，不能复用；主播同场1:11:05 起和上线后（BV14y8269EbS_p1 1:40:12）的看法与它方向相反。问题本身留在 018:c01 的 pending 里。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

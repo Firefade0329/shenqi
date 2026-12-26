@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_026",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "be6571ce9ce2455a90f484076378b2eb50806bde9b9ac6e8ae7eff1d42048c07",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方节目珊比二技能介绍录屏里，强力胶中的怪每六次伤害走一整格，4.2秒走一整格，速度大概相当于0.24。",
+      "verdict": "reject",
+      "reason": "官方录屏里某一个敌人的行走读数，是推算0.7秒间隔的中间步骤（4.2秒÷6次），离开这个敌人的移速不能复用；结论已收在027:c01。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

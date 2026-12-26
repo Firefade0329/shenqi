@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_034",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "086482b27e96ae03cc75568748d245a30598f751d16f122bfced8b0b00366095",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方录屏里，雨愿安洁莉娜二技能滑翔时，血条和影子都被带着走，部署标还在原地。",
+      "verdict": "reject",
+      "reason": "上线前看官方录屏得到的画面观察。角色本体（spine、攻击点、受击点）跟着弹道走已见 qq_expansion:w001587:c01；多出的「部署标留在原地」只是画面表现，主播没有说判定位置，不能当机制用。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_003",
+  "stem": "BV1UnNSzSEvF_p2_30628448907",
+  "batch": "20261226_backlog15",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:53:07Z",
+  "source_sha256": "68d6bd7767af96b5b11cfe6cd51bb5aad37f4c49eebc6733ffa820686e614464",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "本局五层普通作战比四层普通作战多两点经验。",
+      "verdict": "reject",
+      "reason": "闸门4：字幕不分说话人，分不出是不是主播说的。前后说法不一：先问「是真的吗」，接着说「多两点经验」，下一句又说「不对 多一点经验 那不还减50%了吗」。勋章和减50%怎么影响读数没有说清，是一局里的临时读数，不能当成四层、五层作战经验的规则。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

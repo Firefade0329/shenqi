@@ -1,0 +1,379 @@
+{
+  "batch": "20261226_backlog15",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 36,
+  "decisions_count": 43,
+  "keep_count": 5,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_backlog15_001",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "闸门1、3：字幕不分说话人，分不出是不是主播说的。只说这一局里魔王年代被抵消，没有给出两边各加减多少，原话中间还夹着「为什么抵消了抵消是什么意思」的疑问。51:23 又说了一次抵消，也只是用来估这一局敌人的攻击，没有说成通用规则。1:13:03 另有「有圣城之拥的…多少攻2000多」，看上去圣城之拥是影响敌人攻击的藏品，抵消只是两个数值恰好相消。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_002",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "对一局比赛的敌人攻击估算，不收。没有点名敌人，先说1000多、看一眼后说1800差不多，别人无法复用；字幕不分说话人，分不出是不是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_003",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "闸门4：字幕不分说话人，分不出是不是主播说的。前后说法不一：先问「是真的吗」，接着说「多两点经验」，下一句又说「不对 多一点经验 那不还减50%了吗」。勋章和减50%怎么影响读数没有说清，是一局里的临时读数，不能当成四层、五层作战经验的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_004",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "对一局比赛里船的血量估算，不收。滚动层数和算式都没说清，后面 1:33:08 起又说「这个船对吗 不对呀」「这计算器怎么回事」，说话人自己也不认这个数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_004",
+      "local_id": "c02",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "讲计算器怎么勾选、一局的总伤估算，不收。73万是漏算和多算修正之前的数，没有修正后的结果，也没有说狙击神速为什么不该算进去。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_005",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "pending",
+      "reason": "「留在原位置的是召唤物」库内已有（qq_expansion:w000444:c01、vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01），不重复收；这里新的只有「它不能点选，但能触发荣耀套餐，能出二人套餐」，这句说得肯定。但它是不是召唤物，说话人最后说「我不确定我不知道」。缺：一、说话人是谁；二、听音确认「monster」是 Mon3tr；三、「荣耀套餐」「二人套餐」的正式名称和触发条件，再实测原位置的重构体能否触发。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_006",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p2_30628448907",
+      "verdict": "reject",
+      "reason": "闸门4：对一局路线的临时判断。先说「好像可以刷」，又说「不能刷…没结局了」，紧接着「不对不对」，1:51:56 又说「刷成普通」，没有定论。小鬼和结局的关系、是哪个结局都没说；字幕不分说话人，分不出是不是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_007",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "闸门1：专名听不清。「够」「go」和「树林谷」「树林鼓」都没有确切写法。上一个分P里「七够七够」「构想是够的」连着说，「够」有可能是构想的「构」，但没有把握；后面 03:49「可以当两层两层的树林鼓用」也没有点名说的是什么。字幕不分说话人，分不出是不是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_008",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "闸门1、3：字幕不分说话人，分不出是不是主播说的。只有「你这个祭坛是加防御啊 又不加血」一句随口的话，没有说给谁加、加多少，也没有查看或验证。前面「四层原石祭坛」的「四层」是叠了四层还是第四层也分不清。这类效果查游戏内说明即可。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_009",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog15_012 的 c01 是同一件事，那一条给出了原因（艺术装置）和例外（打混乱），合到那一条判 pending。这里只说「他的」这一把，「延伸」是什么也没有解释。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_010",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "只对这一次跳船操作有用的轴。22 和 0.65 各是什么没有说明，换一局无法套用；字幕不分说话人，分不出是不是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_011",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "pending",
+      "reason": "说得肯定，「某件藏品算局内还是局外」也有复用价值，库内没有这一条。但是：一、说话人分不清；二、「城墙」应是藏品「城墙之子」（05:04 有「城墙之子加子弹」），可同一行开头的「沉香之子加药香加美院加新王」像是又把它数在局外那组里，前后对不上；三、没有说是生命还是别的属性，也没有说局内加成多少。缺：听音确认 49:09 这一行的断句，并实测或查城墙之子的加成属于局内还是局外。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_011",
+      "local_id": "c02",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "对一局比赛的加成估算，不收。165% 是哪几件藏品合计、50% 是谁的、是哪项属性都没说清；其中「城墙算局内」由本单 c01 处理。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_012",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "pending",
+      "reason": "连麦提醒选手时连说几遍，并给了原因和例外，42:57 和 1:04:31 也有同样的说法（会回一血、立体艺术装置给他回血），值得核听；中间夹着一句「应该是没有延伸的」。缺：一、连麦时至少两人说话，要听音确认是谁说的；二、「延伸」「艺术装置」的正式名称和效果说明（上一个分P有「延伸很难触发」「眼神压到一血」，像是与压到一血有关的效果）；三、「打混乱」为什么例外；四、「不容拒绝」指关卡还是关底敌人。确认后还要实测艺术装置的回血是否会让延伸不触发。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_013",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog15_012 的 c01 是同一件事，合到那一条判 pending。这一句没有说「没生效」的是什么、「他」是谁，单独看不成命题。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_014",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "闸门1、3：字幕不分说话人，分不出是不是主播说的。只是评论选手没有合适的人骗激光，没有说是哪一关、哪个敌人的激光，也没有说柱子为什么能骗到，字幕本身也很乱（「骗骗情报 光的伤害」「云像柱子」）。属于随口的用法评价，没有可复用的条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_015",
+      "local_id": "c01",
+      "stem": "BV1UnNSzSEvF_p3_30628513718",
+      "verdict": "reject",
+      "reason": "闸门1：专名听不清。「离天」「离间」「离谦」指什么无法确定，原因也没有说；「没法」和「很难」两种说法并列。字幕不分说话人，分不出是不是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_016",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "keep",
+      "claim": "正常情况下，敌人的寻路不受重量影响；如果某个改写寻路的效果会受重量影响，只能是另外把重量条件强行写了进去。",
+      "subject": "敌人的寻路",
+      "condition": "正常情况下；只说寻路，不包括和寻路独立的传送一类效果；专门强行写入了重量条件的效果除外",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "27:22 主播听完官方介绍后插话：官方说便携传送带受重量影响，但寻路正常不可能受重量影响，要受影响只能是「抢血进去」。「抢血」按读音和上下文是「强写」的听写错字。原候选漏掉了这个例外，已补进命题和条件。库内没有同一结论。 提交前自查：后半句的主语写大了。「一个效果如果受重量影响，只能是另外把重量条件强行写了进去」会被读成所有效果，而推动、传送这类效果本来就有重量限制（同场节目介绍珊比三技能：「低于一定重量的未被阻挡的敌人」才会被传送带传送）。原话[27:22]「寻路不可能受重量影响 如果他受重量影响的话 只能是就是抢血进去的这种」，说的是寻路；「他」应是指节目刚介绍过的珊比三技能传送带，主播[25:34]猜它是设置临时路径点、改寻路的效果；后来[1:11:20]又改说它「不单纯是一个改写寻路目标的一个东西」，更像传送。 交审前依据检查：引文截掉了「但是正常来讲」，结论和条件里的「正常情况下」没有依据；条件里的「推拉」在引文和佐证里都看不到。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_017",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "keep",
+      "claim": "诱导过程中不会更新寻路地图：诱导开始之后才放下的障碍物，被诱导的敌人不会理会，不会因为多了这个障碍物而绕路。",
+      "subject": "被诱导的敌人",
+      "condition": "障碍物在诱导开始之后才放下；诱导开始之前就有的障碍物，被诱导的敌人仍会避开",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接陈述，前后语境是官方节目间隙的机制讲解，不是旁白。2026-07-12 录播 BV1g3NC6pEFt_p1 55:14–55:46 用实战例子讲过同一规则，并说明诱导那一帧之前已有的障碍物仍要避开，据此补了条件。qq_expansion:w001718:c01（隔箱放猫后撤箱，敌人仍会绕路）是同一原理的反方向，本条的「后放障碍物」情形库里没有。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_017",
+      "local_id": "c02",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "主播回应「诱导不是要计算障碍物的权重吗」时说「可以不计算啊」，紧接着解释的是诱导过程中不更新地图，即017:c01。单独写成「诱导不计算障碍物权重」是错的：BV1g3NC6pEFt_p1 55:14–55:26 说诱导也得避开已有的障碍物；库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_080:c01、同前缀的 vod_wo_vod_b1_096:c01 也说诱导的可达判定要算寻路距离。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_017",
+      "local_id": "c03",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-24-12#r1（障碍物等效很长的距离，所以会绕开）和 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c02 已有障碍物让敌人绕路的结论；这里只是拿来和诱导对照。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_018",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "pending",
+      "reason": "主播说法前后相反：1:01:43 看录屏说敌人抬手时仍被带下坑，可以在非寻路状态造成位移；1:02:42–1:03:19 改口「不对 这个还是停了」「A完之后才走的」；1:11:05 又说敌人试图攻击、抬手没抬出去，更像和寻路独立的传送；上线后 BV14y8269EbS_p1 1:40:12–1:40:23 说当时断定是传送，理由正是改移速没有办法在抬手期间移动。缺上线后点名珊比三技能、敌人正在抬手时是否被拖动的实测原话。传送性质本身已见 qq_expansion:w001410:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_018",
+      "local_id": "c02",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "只是对官方录屏里两个敌人血条的一次观察，不能复用；主播同场1:11:05 起和上线后（BV14y8269EbS_p1 1:40:12）的看法与它方向相反。问题本身留在 018:c01 的 pending 里。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_019",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "主播念怪物资料原文，不是主播的结论；「攻击半径2.5」是笼统说「这些怪」，1:10:42 又念出「2.52.75」，两种敌人各是多少对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_020",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "对官方录屏里几个敌人动画的一次观察，没有可复现的条件，不能复用；主播由此得出的「是传送」已见 qq_expansion:w001410:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_020",
+      "local_id": "c02",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001410:c01（珊比三技能传送带是每帧传送）、vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01（珊比的传送以格判为基础）已给出上线后的明确结论，比上线前「不单纯是改写寻路目标」更完整。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_021",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001360:c01（传送免疫只有免疫黍传和免疫余传，余会判定免疫黍传）；上线后的 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_710:c01 已更新为还有免疫克莱传，「只有两种」已过时。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_022",
+      "local_id": "c02",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "keep",
+      "claim": "用诱导控制敌人时，敌人如果要抬手攻击干员，仍然会停下来攻击，不会被强制继续往诱导的目标点走。",
+      "subject": "被诱导的敌人",
+      "condition": "敌人在诱导期间抬手攻击干员",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接陈述，并以「抬手期间不会寻路」作依据。库内 vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_110:c01 只讲了技能状态下不寻路、诱导拉不动；qq_expansion:w001356:c03 只讲抬手时不在寻路状态，都没有讲诱导期间抬手攻击会怎样。 交审前依据检查：结论前半句「用诱导控制敌人时」不在引文里，原话就在同一行开头，应延长引文。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_022",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001356:c03（抬手时不移动是因为不在寻路状态）、qq_expansion:w001358:c02（抬手不属于寻路状态）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_023",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "主播边念资料边回忆，自己说「活动机制都已经记不住了」；与刚念过的「失去隐匿时反击」也没有讲清关系，属于单张图的敌人资料。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_024",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "同批重复：027:c01 是主播算完后的最终结论，已含每0.7秒一次停顿。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_025",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "keep",
+      "claim": "我方干员造成的侵蚀损伤爆发时，敌人立刻减少120点防御力（直接加算）；这次爆发持续8秒。",
+      "subject": "我方干员造成的侵蚀损伤的爆发效果",
+      "condition": "敌人的侵蚀损伤爆发时；8秒是没有被珊比缩短时的时长",
+      "scope": "universal",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场查资料读出的机制数值，不是官方节目旁白。8秒这一项，2026年10月录播里主播实测计时和估算爆条冷却时用的也是8秒。库内只有敌方侵蚀损伤（河谷祭祈）的数值和减防与伤害的先后，没有我方侵蚀爆发的数值。 提交前自查：「侵蚀损伤爆发持续8秒：敌人立刻减少120点防御力……」用冒号连起来，会读成减防只有8秒。原文[90:22]是「8S持续立刻减少120点防御力 直接加算5000点 无来源元素普通伤害」，「8S持续」和「立刻减少」之间没有断句，定不了减防是8秒后恢复还是一直保留。别场能核实的只有三点：爆条时长8秒（BV1BCpw6cENH_p1 [1:55:53]、p4 [17:56]）；800防的敌人爆条后按「800-120」算（BV1BCpw6cENH_p1 [1:17:29]）；减防在当次伤害之后生效（同场[28:19]）。没有一处讲到8秒后防御是否恢复。另外漏了例外：珊比会缩短爆条时间，8秒是没有被缩短时的数。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 第十批退回后自查：「5000点无来源的元素伤害」是照念资料，主播没有实测，也没有在别处用过，移出结论；120点减防和8秒主播在别的录播里计算时用过，保留。 第十四批退回后自查：引了主播的「8-3.6」，补上主播接着算出并更正的结果。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_026",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "官方录屏里某一个敌人的行走读数，是推算0.7秒间隔的中间步骤（4.2秒÷6次），离开这个敌人的移速不能复用；结论已收在027:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_027",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "keep",
+      "claim": "珊比二技能的强力胶每0.7秒（21帧）对敌人造成一次伤害，每次伤害附带0.5秒的停顿。",
+      "subject": "珊比二技能的强力胶",
+      "condition": "敌人处于强力胶范围内",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看录屏，先数出六次伤害走一格、4.2秒一格，得0.7秒一次，再试算停顿时长，得0.5秒与录屏速度相符，最后陈述结论。「每0.71次伤害」是「每0.7秒一次伤害」的听写错字，下一句重复了正确说法。上线后的录播 BV1BCpw6cENH_p4 13:17 仍按0.7秒算珊比二技能；2026-08-16 录播 BV1kRbQ6tEG9_p2 38:10–39:04 讲覆盖率时用的也是0.7秒、0.5秒停顿、21帧，但没有点名珊比，只作旁证。合并了024、026的中间结果。 交审前依据检查：「强力胶」在 prts_entities.json 里查不到，限制没有注明来源。 最后一轮检查：数值是上线前按录屏测算。上线后 BV1kRbQ6tEG9_p2（2026-08-16）[38:10]、[39:04] 按同样的0.7秒、0.5秒计算，并在 [45:31] 说停顿实测是16帧、比理论多一帧；那几句没有点名珊比。与本条不冲突，但会影响实际覆盖率，限制里没有。 提交前自查：条件里的出处说明移到限制。 第九批退回后自查：补各技能等级是否相同。 第十四批退回后自查：16帧是逆推出来的，补上怎么得来。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_028",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "只对录屏里那一个敌人成立，前提「如果它是1.5速度」是假设。上线后主播用21帧里16帧停顿加起步过程重算，等效减速是69%（BV1kRbQ6tEG9_p2 38:10–44:00），68只是录屏上的粗略读数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_029",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "主播先说真正的传送速度比贴图快一点，1:58:04–1:59:01 又量出贴图0.5格每秒、比敌人快，前后相反；上线后已确定为每帧0.8÷30格（vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01，qq_expansion:w001410:c01），以上线后的为准。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_030",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "上线前看录屏估的0.4格每秒，是敌人边走边被传送的合成读数，不是传送速度；上线后已确定传送为每帧0.8÷30格（约0.8格每秒），见 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01、qq_expansion:w001410:c01、qq_expansion:w001424:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_031",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "贴图动画速度只是录屏上的视觉读数，与真正的传送速度无关；敌人0.4格每秒的问题同030:c01。上线后已有每帧0.8÷30格的结论（vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01、qq_expansion:w001410:c01）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_032",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001993:c01（起飞、隐匿、无敌都属于可选性）、qq_expansion:w001480:c01（起飞与隐匿同类），vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_112:c01 也已把起飞列入不可选中状态。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_033",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "官方旁白已说予愿安洁莉娜二技能「顶着折射带来的高法抗」，主播只是对照天赋介绍确认没有沉默，属于复述技能介绍，没有新的机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_034",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "上线前看官方录屏得到的画面观察。角色本体（spine、攻击点、受击点）跟着弹道走已见 qq_expansion:w001587:c01；多出的「部署标留在原地」只是画面表现，主播没有说判定位置，不能当机制用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_035",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001834:c01 已有关卡装置开局就摆在不可部署的 forbidden 地块上；酒神牢笼按坐标生成、不看部署位的例子见 qq_expansion:w001022:c01。其余是对鹰角做法的评论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog15_036",
+      "local_id": "c01",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "verdict": "reject",
+      "reason": "官方旁白：这句是主播回放珊比介绍时片中的话（23:45 首播的同一段是「珊比是重装中的本源 铁卫……」），不是主播的结论；残句的主语是珊比还是整个本源铁卫分支也看不出来。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

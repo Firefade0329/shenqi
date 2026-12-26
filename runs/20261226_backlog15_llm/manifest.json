@@ -1,0 +1,90 @@
+{
+  "batch": "20261226_backlog15",
+  "recordings": {
+    "BV1UnNSzSEvF": "【棋棋】神奇猫猫崽哪里│20250622直播",
+    "BV1LU3u6DExt": "【神祇读神奇】看鹰角直播-2026.07.25直播",
+    "BV1iq6GYqEHy": "【神奇】玩玩方舟明日矿工│20241229直播"
+  },
+  "stems": [
+    "BV1LU3u6DExt_p1_40291598797",
+    "BV1UnNSzSEvF_p2_30628448907",
+    "BV1UnNSzSEvF_p3_30628513718",
+    "BV1iq6GYqEHy_p1_27615429638",
+    "BV1iq6GYqEHy_p2_27615756838",
+    "BV1iq6GYqEHy_p3_27615822937",
+    "BV1iq6GYqEHy_p4_27615823205"
+  ],
+  "purpose": "旧录播积压第十五批：看官方节目时的插话（珊比上线前）、肉鸽比赛解说；另登记一部没有机制内容的录播",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 36,
+    "candidates": 43,
+    "verdicts": {
+      "reject": 34,
+      "pending": 4,
+      "keep": 5
+    },
+    "converge_errors": 0,
+    "approved_entries": 5,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 2 张，合并或撤下 0 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 3 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 1 张"
+  },
+  "counts": {
+    "BV1LU3u6DExt_p1_40291598797": {
+      "chapters": 16,
+      "claims": 24,
+      "atoms": 35
+    },
+    "BV1UnNSzSEvF_p2_30628448907": {
+      "chapters": 17,
+      "claims": 7,
+      "atoms": 10
+    },
+    "BV1UnNSzSEvF_p3_30628513718": {
+      "chapters": 12,
+      "claims": 10,
+      "atoms": 11
+    },
+    "BV1iq6GYqEHy_p1_27615429638": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iq6GYqEHy_p2_27615756838": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iq6GYqEHy_p3_27615822937": {
+      "chapters": 0,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iq6GYqEHy_p4_27615823205": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    }
+  },
+  "notes": [
+    "BV1LU3u6DExt P1 大部分是官方节目原声（00:01:34–00:32:10、00:33:24–00:53:03 等），没有收；珊比的数值是上线前按官方录屏测算。",
+    "BV1UnNSzSEvF 是多名解说看别人比赛，分不清说话人，没有卡片入库。",
+    "BV1iq6GYqEHy P1–P4 玩的是别的小游戏，抽取 0 条，登记为已处理。"
+  ],
+  "followups": [
+    "025/c01 侵蚀爆发的 120 点减防在 8 秒后是否恢复，缺实测"
+  ]
+}

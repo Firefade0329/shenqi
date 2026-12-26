@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_020",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "c57e559fe52a96e4750ace2c0dbb0a80b4dc2357c9e9d91b55e635c804bf1827",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方节目火花进行曲录屏里，被珊比三技能便携传送带带入坑的敌人，动画在入坑之前停了；敌人到范围内试图攻击，但抬手没抬出去。",
+      "verdict": "reject",
+      "reason": "对官方录屏里几个敌人动画的一次观察，没有可复现的条件，不能复用；主播由此得出的「是传送」已见 qq_expansion:w001410:c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "珊比三技能便携传送带和诱导不一样，不单纯是改写寻路目标。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001410:c01（珊比三技能传送带是每帧传送）、vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01（珊比的传送以格判为基础）已给出上线后的明确结论，比上线前「不单纯是改写寻路目标」更完整。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

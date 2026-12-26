@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_028",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "a17804e6b53f0af12ba7f90059935d9c90db3debc8bdc0883a94647403d6758a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方录屏里的怪按移速1.5、0.75格每秒算，在珊比二技能强力胶里的速度是0.238，0.238比0.75是0.317，相当于68的减速。",
+      "verdict": "reject",
+      "reason": "只对录屏里那一个敌人成立，前提「如果它是1.5速度」是假设。上线后主播用21帧里16帧停顿加起步过程重算，等效减速是69%（BV1kRbQ6tEG9_p2 38:10–44:00），68只是录屏上的粗略读数。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}
