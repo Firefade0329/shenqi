@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog11_080",
+  "stem": "BV1WKrFBCEQL_p1_35327705131",
+  "batch": "20261226_backlog11",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:16:05Z",
+  "source_sha256": "5d11946e1cf0fe00f8d915631ba8337eac9815bf4ca17c1cb8ac18fd133f39c7",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "诱导和恐惧不影响停驻（罚站）的执行，停驻时间不变；受影响的只是前往停驻点的那个移动类路径点，它在诱导和恐惧中完成不了。",
+      "subject": "诱导和恐惧中敌人的停驻",
+      "condition": "截至2026年1月的版本；敌人已经开始停驻",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "他没有影响罚站的 它没有影响罚站的执行 它影响的只是前往罚站那个路径点的执行",
+          "t_start": 6688,
+          "t_end": 6703
+        },
+        {
+          "text": "他只是移动类路径点完成不了",
+          "t_start": 6703,
+          "t_end": 6708
+        },
+        {
+          "text": "罚站没变",
+          "t_start": 6708,
+          "t_end": 6736
+        },
+        {
+          "text": "在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+          "t_start": 6458,
+          "t_end": 6481
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "text": "我直接用这个看吧 这也是17秒",
+          "t_start": 6612,
+          "t_end": 6635
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "text": "这里47开始停驻",
+          "t_start": 6668,
+          "t_end": 6681
+        }
+      ],
+      "reason": "主播先问「停驻怎么算呢」，随后进游戏实测：停驻17秒，47开始停驻，64开始走（先口误说62，当场改正），正好17秒，由此得出罚站没变。c02 的读数并入本条作依据。库内 qq_expansion:w001313:c02、fc1:寻路-2-6#r1 只说停驻是单纯计时，没有诱导、恐惧下的结果。 交审前依据检查：引文里只有「他」「它」，没有出现诱导和恐惧；佐证里本场主播自己点明了两者，加进引文。",
+      "limitations": [
+        "只测了一次，主播没有说这次用的是诱导还是恐惧，两者一并适用是按同一类「覆盖寻路」说的"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "主播测停驻是否受影响时，用的停驻是17秒，47开始停驻，64开始走，罚站时间没有变。",
+      "verdict": "reject",
+      "reason": "一次实测的读数，没有说用的是诱导还是恐惧，单独成条无法复用；17秒停驻、47到64的读数已作为 c01 的依据并入。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

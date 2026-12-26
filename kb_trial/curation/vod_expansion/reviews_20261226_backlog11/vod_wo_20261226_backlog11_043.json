@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_043",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "57ba565f6220f86a4b5c95e14e7e313081047a6836248b7f2680754b0f5b97b5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约上路，以牢笼消失为0帧，60帧酒神开技能，再过7帧第一次平A，再过96帧爆条；左上角的交通亭比中路早抬手，31帧开始走，扣掉令束缚的91帧还会走41帧，按0.4移速约0.5466格，位置太靠右时有很小一点概率走出牢笼0.7071的阻挡半径，最开始计算时没有考虑到",
+   "verdict": "reject",
+   "reason": "逐帧计算这套轴上路左上角交通亭的脱控距离，只对这一套轴有用。牢笼0.7071的阻挡半径和脱离距离库内已有（vod_wo_20261226_backlog03_026:c01）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "本次合约上路左上角交通亭走出牢笼的概率没有办法直接解决；有黍加攻速的波次就完全不担心",
+   "verdict": "reject",
+   "reason": "说明这套轴里哪些波次要靠黍加攻速补救，只对这一套轴有用。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

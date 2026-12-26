@@ -1,0 +1,43 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog11_045",
+  "stem": "BV1RopJzsEZn_p1_32365412486",
+  "batch": "20261226_backlog11",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:17:29Z",
+  "source_sha256": "817525e235dd20dd326f7de1a585b1ba78787a83069bd89450d905e59f92ab5d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "交通亭占用4点阻挡数。",
+      "subject": "交通亭",
+      "condition": "本场复盘的弧光合约里的交通亭",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "evidence": [
+        {
+          "text": "交通亭是挡四",
+          "t_start": 11722,
+          "t_end": 11734
+        }
+      ],
+      "reason": "原话直接给出，语气确定。原候选「没法保证鱼挡到需要的交通亭」只用于这次尾杀的分工，已去掉。库内 vod_wo_20261226_backlog06_022:c01 只讲模型上的数字代表占用几点阻挡数，没有点名交通亭。 交审前依据检查：条件写「全域通用」，但主播是在复盘合约时顺口报的数，限制里又写着没有区分试做型和量产型，条件应收到本场说的这个范围。",
+      "limitations": [
+        "没有区分“交通亭”试做型和“交通亭”量产型",
+        "口头报出的敌人属性，可用敌人数据核对"
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "可惜一这次合约忙着打 胡光没有时间分心",
+          "t_start": 12461,
+          "t_end": 12475
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

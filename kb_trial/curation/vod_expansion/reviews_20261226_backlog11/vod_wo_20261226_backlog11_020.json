@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_020",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "2a82b7495790abf5459d3ec74ed82891a50543360228db5ff2a6415ad87d7b24",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "酒神牢笼的阻挡半径是0.7071：敌人就算走出牢笼所在的格子，只要没出0.7071的阻挡半径，就仍然在牢笼的阻挡半径之内",
+   "verdict": "reject",
+   "reason": "牢笼阻挡半径0.7071库内已有（qq_expansion:w001461:c01 角色类单位普遍为0.7071；vod_wo_20261226_backlog03_026:c01 已用本场这句原话作佐证）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "只要在阻挡半径之内判定了阻挡，就都可以发生阻挡偏移",
+   "verdict": "reject",
+   "reason": "与库内 vod_wo_vod_b2_088:c01（敌人处于阻挡半径之内即触发阻挡偏移，另有0.00001的排除范围）相同，库内更完整。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

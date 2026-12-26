@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_070",
+ "stem": "BV1WKrFBCEQL_p1_35327705131",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "e443dda2ecbae4108aab0225e4791c1b8e1cb3424719bcb8c0a181c7e4661a5c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "7月14日的卢工支援队（原文写法）录像里，敌人在下猫之后已经踩到了路径点，之后从那里开始走是因为罚站时间已经过去了；主播判断7月14日是正常的。",
+   "verdict": "reject",
+   "reason": "找改动日期过程中的中间观察（7月14日的录像正常），已被10月9日这一最后结论覆盖，不单收。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

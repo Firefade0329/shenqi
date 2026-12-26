@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_011",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "43f12c4689ed75a89b27ed7abf1f8a616a28ad70f134f10c936340810b088b89",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "正常干员的普通索敌，仇恨精度是0.1，0.1以后全部舍掉：同一个0.1区间内是同一个仇恨值，只有落在不同的0.1分组，仇恨值才有区别",
+   "verdict": "reject",
+   "reason": "与库内 vod_wo_vod_b2_174:c01、fc1:索敌-11-9#r1、qq_expansion:w001711:c01 相同（仇恨按0.1取整，同一档视为同值）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "普通索敌里仇恨值相同时，打先创建的敌人",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w001711:c02、vod_wo_vod_b2_180:c01、fc1:索敌-11-9#r9 相同（同仇恨打先创建的）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

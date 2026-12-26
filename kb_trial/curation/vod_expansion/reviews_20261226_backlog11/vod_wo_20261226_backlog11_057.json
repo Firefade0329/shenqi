@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_057",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "b20d14d8d2426b52c59bb90e3e3385a161f192d859a6fdc97f9accbc03148adf",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "缇缇的沉睡传播比沉睡解除早一帧",
+   "verdict": "pending",
+   "reason": "同一段里前后说法对不上：1:29:46 说「传播比解除早一帧」；1:30:46 至 1:31:03 又说 dot 的下一帧出现施暴、「这次是解除」，而「施暴同帧会立马的给别人挂上」，按这句传播与解除是同一帧。主播最后还说「dot的时间仍然存疑」。缺：上线后逐帧确认传播、施暴、解除沉睡各在哪一帧，或看原画面核对帧号。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "视频里缇缇的沉睡在两个敌人之间传播时，两个敌人差了一帧，说明沉睡传播是有时间的",
+   "verdict": "reject",
+   "reason": "只是逐帧看一处视频的读数，「他俩」指哪两个敌人、差的是入睡还是解除都没说清；1:33:22 又把这一帧解释为 dot 的帧。传播与解除的先后已在本单 c01 按 pending 处理。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

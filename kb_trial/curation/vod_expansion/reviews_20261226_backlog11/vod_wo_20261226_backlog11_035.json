@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_035",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "8f8bb22730ed9ba7476afc371a5863d57a25fc11be3cfd3667193e8c9961e258",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约没有铃兰的酒神永控轴是闭合的真循环，不是伪循环；交通亭会脱控是因为自爆跑了出去，如果交通亭血量无限，就可以一直控制住",
+   "verdict": "reject",
+   "reason": "争论这套八人轴算不算真循环，只对这一套轴成立。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "本次合约的交通亭真正难控的原因是控着控着就炸了，排好的永控轴里突然多出一个不在循环之中的单位，轴就乱了",
+   "verdict": "reject",
+   "reason": "说明交通亭自爆会打乱这套永控轴，属于对这次打法难点的评价，不是可复用的机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

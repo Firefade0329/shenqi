@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_047",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "90788885cadd83c7b618cc1a7082d859f1f40304a9a98bd5f21123cd8c69a527",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "近战索敌之后就一定会攻击出去，和目标有多少帧不可选中没有关系",
+   "verdict": "pending",
+   "reason": "与 fc1:索敌-16-10#r2 疑似矛盾。本条原文（BV1RopJzsEZn_p1 03:50:31）：「那是因为近战索敌之后 他就一定会攻击出去啊」；该条出处 BV1j4KC6KEse_p1 01:05:18：「事件帧会检测一下敌人有没有死掉丢掉。如果丢掉的话，就会重新抬手」，条件写的是全体，没有排除近战。库内 vod_wo_20261226_backlog04_048:c01（近战攻击不涉及可选性）与本条方向一致。缺：主播当时回的是哪条评论、「近战」是否只指敌人；目标在抬手后变成不可选中时，近战攻击在事件帧是否仍会命中。需要回看原片 03:50:08 到 03:50:45，并实测一次。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

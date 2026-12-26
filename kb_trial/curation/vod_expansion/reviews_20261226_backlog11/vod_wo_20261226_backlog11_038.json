@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_038",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "6f7e05e777bfd45b9d9ee7cc7ca747f05a0a42169657924a77fd0d7629e3cfe7",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约上路靠令二技能补控制时，只有两个交通亭不需要什么轴，三个刚好是一个令二技能可以捆住的数量；四个就捆不动，没有被定在原地的交通亭，所有交通亭都会走0.48离开本格，牢笼都生成在右边，就失败了",
+   "verdict": "reject",
+   "reason": "令二技能能捆住几个交通亭，取决于这套轴的站位、抬手时刻和0.48格的行走距离，只对这套上路方案有用。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

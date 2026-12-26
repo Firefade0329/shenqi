@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_023",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "7d1e9c695d460efc9c2e18fe5f5246581d9b4e8a0180b7bdb50e0de813d94516",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "酒神每一次把敌人拉回去都是随机的，仇恨也是随机的，所以有可能出现爆条间隔太密、干员资源交不过来而处理不了的情况",
+   "verdict": "reject",
+   "reason": "拉回位置随机、连带改变目标顺序，库内已有（vod_wo_20261226_backlog05_018:c01、qq_expansion:w001235:c01）；其余是本轴处理不过来的感想。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

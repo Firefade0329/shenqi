@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_049",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "4372619f43348aa784ff9f5650fa5b56717ccb75abe1056ebf0f2e1ddc6b2d0d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "缇缇三技能25秒内敌人不可能起五次床，主播估算总伤时起床按四次、dot按24次、攻击按19A算",
+   "verdict": "reject",
+   "reason": "上线前按视频推算起床四次；上线后实测是五次（BV1qArGBPEQ8_p1 3:10:06「起床这一下炸实际上有五下」），以实测为准。dot 24次、攻击19次与实测一致，但只是估总伤用的次数，不单独成条。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "缇缇三技能让敌人最后一次起床时，技能已经结束，最后一次起床的伤害肯定吃不到",
+   "verdict": "reject",
+   "reason": "与上线后的实测不符。这里说最后一次起床的伤害肯定吃不到；上线后测得技能结束时仍会造成一次，只是吃不到技能加攻（BV1qArGBPEQ8_p1 2:58:05「确实在技能结束的时候 他会瞬间轰炸一次」，BV1qArGBPEQ8_p2 25:43「沉睡敌人在技能结束时会造成一次施暴伤害 但是吃不到技能加攻」）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

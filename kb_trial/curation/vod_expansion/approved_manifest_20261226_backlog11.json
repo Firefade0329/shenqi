@@ -1,0 +1,1512 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_backlog11",
+  "status": "approved",
+  "entry_count": 28,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog11/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog11/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog11.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_002",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "酒神在技能期间会给范围内的敌人挂上一个Buff；带有这个Buff的敌人检测到自己爆条时，会在自己脚下的那一格生成一个牢笼。",
+      "subject": "酒神的牢笼",
+      "condition": "酒神三技能期间；敌人在范围内被挂上Buff，之后爆条",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "给范围内的敌人挂上一个Buff 然后持有这个Buff的人检测到爆条 就会在脚底下 在本格生成一个牢笼",
+          "t_start": 1125,
+          "t_end": 1150
+        },
+        {
+          "text": "其实不同于他那个在技能期间给敌人挂Buff 生成的牢笼",
+          "t_start": 1363,
+          "t_end": 1379
+        }
+      ],
+      "evidence_sha256": "2360006c94c38695fa3d9900c1a5a118b8b0af51886b3f717126d2284d79733d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以「牢笼是怎么生成的」起头作完整讲解，无猜测语气。库内 qq_expansion:w001022:c01 只讲生成位置看坐标，没有讲「先挂Buff、爆条时触发」这一流程。「技能期间」和「酒神」由佐证引文补出。 提交前自查：少一个例外，同批 021/c02 的限制里已经提到：同一格同一帧有两个敌人爆条时，第二次是刷新已有牢笼，不再生成新的（BV14VZCB1EJR_p2 34:13「第一个是生成 第二个是刷新」）。与 006/c01 是两套流程，互为补充，不重复。 交审前依据检查：结论写「在技能期间」，现有引文只说「给范围内的敌人挂上一个Buff」，技能期间只在佐证里。佐证是本场主播自己的话，加进引文。 跨录播核对：条件只写「技能期间」，没写是哪个技能，会读成酒神任一技能都能挂牢笼。牢笼是三技能的：BV1TomVBBEK1_p2 [1:10:29]「什么酒神山 他那个牢笼的位移是自己的随机」，库内 qq_expansion:w001168:c01 也写「酒神3牢笼」。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "对酒神那个隐藏机制 就是他在开技能的时候是一个特殊的情况",
+          "t_start": 1351,
+          "t_end": 1363
+        },
+        {
+          "stem": "BV14VZCB1EJR_p2_36120103154",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+          "recorded_at": "2026-02-17",
+          "text": "因为如果同帧报两个条的话 就是第一个是生成 第二个是刷新 刷新的话是同帧阻挡",
+          "t_start": 2053,
+          "t_end": 2066
+        },
+        {
+          "stem": "BV1TomVBBEK1_p2_34675362379",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+          "recorded_at": "2025-12-12",
+          "text": "什么酒神山 他那个牢笼的位移是自己的随机",
+          "t_start": 4229,
+          "t_end": 4239
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_002",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c02",
+      "claim": "酒神给敌人挂牢笼Buff时，范围按碰撞箱判定：只要敌人站着不动时酒神能打到它，就可以给它挂上。",
+      "subject": "酒神的牢笼Buff",
+      "condition": "酒神三技能期间给敌人挂Buff时",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "只能在碰撞箱范围内生额挂挂敌人",
+          "t_start": 1043,
+          "t_end": 1052
+        },
+        {
+          "text": "你就理解为他所有 如果这个敌人站着不动 他能打到的话 那么就可以给他挂上牢笼",
+          "t_start": 1092,
+          "t_end": 1107
+        }
+      ],
+      "evidence_sha256": "c52375dd09896733c8f6847ac9adce8f94aa3559cc37ec7e92c018ff6e5652f3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说只能在碰撞箱范围内挂，再给出可操作的判断口径，两处一致。库内没有这一条。酒神溅射按坐标判定（qq_expansion:w000901:c01）说的是另一种判定，不矛盾。 提交前自查：碰撞箱口径只适用于挂牢笼Buff。同场 31:58、29:10 说酒神的溅射损伤是中点判定、不看碰撞箱，不写明容易被推广到酒神的全部判定。 跨录播核对：条件只写「技能期间」，没写是哪个技能，会读成酒神任一技能都能挂牢笼。牢笼是三技能的：BV1TomVBBEK1_p2 [1:10:29]「什么酒神山 他那个牢笼的位移是自己的随机」，库内 qq_expansion:w001168:c01 也写「酒神3牢笼」。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "对酒神那个隐藏机制 就是他在开技能的时候是一个特殊的情况",
+          "t_start": 1351,
+          "t_end": 1363
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "其实不同于他那个在技能期间给敌人挂Buff 生成的牢笼",
+          "t_start": 1363,
+          "t_end": 1379
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "首先敌人的碰撞箱是0.1 再其次的话那个呃酒神的建设不看碰撞箱",
+          "t_start": 1750,
+          "t_end": 1760
+        },
+        {
+          "stem": "BV1TomVBBEK1_p2_34675362379",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+          "recorded_at": "2025-12-12",
+          "text": "什么酒神山 他那个牢笼的位移是自己的随机",
+          "t_start": 4229,
+          "t_end": 4239
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_005",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "敌人正在损伤爆条时处于元素免疫，酒神这时打它不会造成损伤。",
+      "subject": "正在损伤爆条的敌人",
+      "condition": "敌人正在爆条，爆条尚未结束",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "他还在暴条的那个冷却中 就是正在爆条 正在爆条的话 他打一下就不会出损伤 因为还在元素免疫嘛",
+          "t_start": 1283,
+          "t_end": 1296
+        }
+      ],
+      "evidence_sha256": "21e1d3b587442584abf9da5d2c214eabb261c9aabddb5a61cf0c72c684a47ebb",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原因和结果在同一句。库内 vod_wo_vod_b2_376:c02 只在讲黑键、逻各斯模组时顺带提到「爆条无法积累损伤期间」，没有单独的条目，也没有元素免疫这一原因。候选后半的「A了十次还没爆条」是这套轴里的推论，已去掉。「暴条」即「爆条」，「建设」即「溅射」。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "酒神A求一下平A的建设是100伤100",
+          "t_start": 1218,
+          "t_end": 1230
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_006",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "酒神开技能的瞬间，会对所有已经爆条的敌人完成一次索敌，进行一次类似普通攻击的判定，由此生成牢笼；这和技能期间给敌人挂Buff生成的牢笼不同。",
+      "subject": "酒神开技能时生成的牢笼",
+      "condition": "酒神开三技能的瞬间；敌人在范围内且已经爆条",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "因为开技能生成的牢笼",
+          "t_start": 1351,
+          "t_end": 1363
+        },
+        {
+          "text": "其实不同于他那个在技能期间给敌人挂Buff 生成的牢笼 开技能这个牢笼是在开技能的时候 对所有已经爆条的单位完成一次索敌",
+          "t_start": 1363,
+          "t_end": 1379
+        },
+        {
+          "text": "进行一次类似普通攻击的判定",
+          "t_start": 1379,
+          "t_end": 1392
+        }
+      ],
+      "evidence_sha256": "5765ab5ab528377620b23bef47b83787538b0408c316dc329e676fae7b39a0b5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 qq_expansion:w001236:c01 只有「开技能时已爆条单位对 1.3 半径造成一次群体溅射」，本条只保留新的部分：牢笼由一次索敌加伪普攻生成，与技能期间的Buff流程不同。后来的录播 BV14VZCB1EJR_p1 [33:06] 说法一致，并补出「范围内」。 提交前自查：「所有已经爆条的单位」没写范围，单看结论像是全场。BV14VZCB1EJR_p1 33:06 原话是「给范围内所有的以暴条的怪生成牢笼」，条件里有，结论里补上。 交审前依据检查：①「范围内」只有另一场录播 BV14VZCB1EJR_p1 说过，移出结论（条件里已有）。②「和技能期间挂Buff生成的牢笼不同」只在佐证里，原话就在引文同一行前半，把引文向前延长。③「等敌人爆条再生成」引文没有，删掉。 跨录播核对：条件只写「开技能的瞬间」，没写是哪个技能；本条讲的是开技能生成牢笼，牢笼是三技能的，依据同 002/c01（BV1TomVBBEK1_p2 [1:10:29]、库内 qq_expansion:w001168:c01）。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "对酒神那个隐藏机制 就是他在开技能的时候是一个特殊的情况",
+          "t_start": 1351,
+          "t_end": 1363
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "就是酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻",
+          "t_start": 1986,
+          "t_end": 2001
+        },
+        {
+          "stem": "BV1TomVBBEK1_p2_34675362379",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+          "recorded_at": "2025-12-12",
+          "text": "什么酒神山 他那个牢笼的位移是自己的随机",
+          "t_start": 4229,
+          "t_end": 4239
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_009",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "交通亭的受击位置就是它的坐标。",
+      "subject": "交通亭",
+      "condition": "交通亭被攻击时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "交通亭的受机就是坐标啊 就是坐标坐标是什么 坐标就是最普通的敌人记录的位置啊",
+          "t_start": 1902,
+          "t_end": 1918
+        }
+      ],
+      "evidence_sha256": "f4dc06f95b863974780ef4783ebd2055d216557a4661d70e56d602ae442c7089",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播回答弹幕时连说两遍，语气肯定。「受机」是「受击」的误听。库内 qq_expansion:w000105:c01 讲受击区域可以相对坐标偏移，fc1:伤害结算-13-7#r2 讲无偏移时碰撞箱以坐标为中心，都没有落到交通亭；交通亭的爆炸范围是有偏移的（vod_wo_20261226_backlog03_001:c01），所以受击位置单独成条有用。 提交前自查：漏了主播紧接着的补充。31:42 说完「交通亭的受机就是坐标啊」，31:58 马上说「判定是酒神的建设损伤是终点 判定正常的建设其实都应该是碰撞箱 酒神这个东西有点特殊」（建设＝溅射，终点＝中点）。原条件「判定交通亭受击时」会让人以为所有攻击打交通亭都只看坐标点，与正常溅射按碰撞箱判定矛盾。 交审前依据检查：名称表里只有“交通亭”试做型和“交通亭”量产型，没有单独的「交通亭」；同批 018、045 都注明了没有区分，本卡漏写。 最后一轮检查：条件后半句「具体按坐标点还是按碰撞箱判定命中，要看攻击本身的判定方式」是对结论的补充说明，不是适用范围或前提，而且限制第三条已经讲了同一件事（31:58 酒神溅射按中点、正常溅射按碰撞箱）。移到限制并合成一条。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "额不是建设是终点 判定是酒神的建设损伤是终点 判定正常的建设其实都应该是碰撞箱 酒神这个东西有点特殊",
+          "t_start": 1918,
+          "t_end": 1937
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "首先敌人的碰撞箱是0.1 再其次的话那个呃酒神的建设不看碰撞箱",
+          "t_start": 1750,
+          "t_end": 1760
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_014",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "令开启二技能束缚敌人的前摇是24帧。",
+      "subject": "令的二技能",
+      "condition": "开启二技能束缚敌人时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "而令的前摇是多少 当时我们的测试是22帧 实际上这个数据还是错误的",
+          "t_start": 2682,
+          "t_end": 2694
+        },
+        {
+          "text": "实际结果是24帧",
+          "t_start": 2694,
+          "t_end": 2708
+        },
+        {
+          "text": "最开始思考的肯定也是令的二束缚",
+          "t_start": 2202,
+          "t_end": 2234
+        }
+      ],
+      "evidence_sha256": "a5a1d8ca909a22cca8f3c4e99c96f66b47709208473912bb2c380eb3624a58ec",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确否定早先测得的22帧，更正为24帧。库内没有令的前摇数据。这是干员自身的帧数，换别的轴同样用得上。二技能由佐证引文补出。 交审前依据检查：引文只说「令的前摇」，「二技能束缚」只在佐证里；佐证是本场主播自己的话，加进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "主要就是他有这个二技能的束缚",
+          "t_start": 12739,
+          "t_end": 12751
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_018",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "交通亭的攻击前摇约36帧，即1.2秒。",
+      "subject": "交通亭",
+      "condition": "交通亭抬手攻击时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "对齐所有交通亭在牢笼消失的前瞬间 抬手抬手的前摇是1.2秒 36帧",
+          "t_start": 3036,
+          "t_end": 3054
+        }
+      ],
+      "evidence_sha256": "846ae12347336da0df02bda23b40f9e22effbcf900f197f1b752bc50e7597057",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "只保留交通亭自身的前摇数据，用惊蛰补1.2秒、还剩4.2秒这些是这套轴的算术，已去掉。36÷30=1.2，验算相符。2026-01-01 的录播 BV1RuiiBUEfT_p1 进游戏逐个测这张图的敌人，[52:29] 起报交通亭前摇36、37，所以写作「约36帧」。库内没有这一数据。 跨录播核对：「后来的实测」没有写是哪一场。原话：BV1RuiiBUEfT_p1 [46:26]「刚才这一把前摇是37 我记着这里是概率的 前腰是36~37」、[47:28]「那这里暂定前腰是37」、[52:29]至[52:42]「交通亭」「前摇36」「37」。",
+      "corroboration": [
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "交通亭",
+          "t_start": 3149,
+          "t_end": 3158
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "前摇36",
+          "t_start": 3158,
+          "t_end": 3162
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "刚才这一把前摇是37 我记着这里是概率的 前腰是36~37",
+          "t_start": 2786,
+          "t_end": 2829
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_018",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c02",
+      "claim": "没有攻速加成时，交通亭抬手攻击一次共77帧（约2.6秒）。",
+      "subject": "交通亭",
+      "condition": "没有攻速加成，也没有被减攻速；交通亭抬手攻击时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "一次抬手是多少少 77帧我可以算2.5",
+          "t_start": 3054,
+          "t_end": 3069
+        },
+        {
+          "text": "也可以算2.6吧 实际上如果没有攻速加成的话 骗抬手这个行为也会让敌人走1.6秒",
+          "t_start": 3069,
+          "t_end": 3079
+        }
+      ],
+      "evidence_sha256": "d0c5b2830938d922a8a3c314a3e985bdbc05c71444ffd6b8462a760fb4f17f66",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "候选里「还剩4.2秒、敌人还会走1.6秒」是这套轴的算术，已去掉，只保留交通亭一次抬手的总长。77÷30≈2.57，与原话「2.5、也可以算2.6」相符；4.2-2.6=1.6 也说明这段时间敌人不走。2026-01-01 的实测录播 BV1RuiiBUEfT_p1 [52:29] 起报的也是交通亭「罚站」77帧。 交审前依据检查：「这段时间里它停在原地不走」在引文里没有，只来自另一场录播 BV1RuiiBUEfT_p1 的「罚站」「77」，移到限制。 第九批退回后自查：「被减攻速时不适用」原来只在限制里，写进条件。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "对齐所有交通亭在牢笼消失的前瞬间 抬手抬手的前摇是1.2秒 36帧",
+          "t_start": 3036,
+          "t_end": 3054
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "交通亭",
+          "t_start": 3149,
+          "t_end": 3158
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "罚站",
+          "t_start": 3166,
+          "t_end": 3169
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "77",
+          "t_start": 3169,
+          "t_end": 3172
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "爆条之后 他减攻速不就乱了",
+          "t_start": 9376,
+          "t_end": 9389
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "爆条的减攻速可以延后交通亭的抬手3.2秒",
+          "t_start": 4698,
+          "t_end": 4706
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_019",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "令的二技能阻回是36帧（1.2秒），所以连续两次开二技能束缚，至少要间隔1.2秒。",
+      "subject": "令的二技能",
+      "condition": "连续两次开启二技能时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "令的阻回是36帧",
+          "t_start": 3119,
+          "t_end": 3133
+        },
+        {
+          "text": "也是1.2秒 他至少间隔1.2秒去开束缚",
+          "t_start": 3133,
+          "t_end": 3145
+        },
+        {
+          "text": "最开始思考的肯定也是令的二束缚",
+          "t_start": 2202,
+          "t_end": 2234
+        }
+      ],
+      "evidence_sha256": "37206154e04a565e44d3048e339f7af7295cecec41e69ef520ce3b377f342e6b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "只保留阻回时长和由此得到的最短间隔。阻回是社区固定用语，指开技能后暂时不能回技力的时间，不是听写错字，别的录播也这样用。「对两个单位三秒、对一个单位4.2秒」是这套轴的控制分配，原句又有口误，已去掉。36÷30=1.2，验算相符。 交审前依据检查：引文只说「令的阻回」「开束缚」，「二技能」只在佐证里；佐证是本场主播自己的话，加进引文。"
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_021",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "我方单位部署时就能阻挡到敌人的话，以部署为第0帧，第1帧判定阻挡，敌人在第2帧抬手。",
+      "subject": "被刚部署的我方单位阻挡的敌人",
+      "condition": "我方单位部署时敌人已在其阻挡半径内；我方单位没有在判定阻挡的同一帧（部署后一帧）撤退",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "我方单位在零帧部署的时候 一帧判定阻挡二帧敌人抬手",
+          "t_start": 3179,
+          "t_end": 3196
+        }
+      ],
+      "evidence_sha256": "6e6cbda13e429fd914dda6f41b4879cb58432a78b11cb44a87ba90c6e21eca81",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "第1帧判定阻挡库内已有（vod_wo_vod_b2_079:c02），新的部分是敌人在第2帧抬手，前半句留作计帧口径。另一场录播 BV14gby6LEni_p3 [08:54] 说法相同。 提交前自查：少一个例外：BV14gby6LEni_p3 08:54 说完「零帧部署一帧阻挡两帧抬手」后接着说，与阻挡同帧撤退的话敌人不会抬手。另外，本卡这条佐证的结束时间写的是 548 秒，下一行其实从 543 秒开始。 交审前依据检查：范围写 universal，限制里却写部署后一帧撤退时敌人不会抬手（库内 B085-same-frame-unblock#r0 也是这个说法），这个前提要写进条件。另外「在其阻挡半径内」没有引文或佐证，补本场原话。 最后一轮检查：佐证 BV14gby6LEni_p3「我们知道零帧部署一帧阻挡两帧抬手」的结束时间写成548秒，下一行从543秒开始（同一行的另一段佐证写的就是543秒）。只改时间，删掉后按正确时间重加。",
+      "corroboration": [
+        {
+          "stem": "BV14gby6LEni_p3_40944668620",
+          "source_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+          "recorded_at": "2026-08-15",
+          "text": "如果阻部署后一帧撤的话 阻挡同帧撤的话 敌人是不会抬手的",
+          "t_start": 534,
+          "t_end": 543
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "只要在阻挡半径之内判定了阻挡 就都可以发生阻挡偏移",
+          "t_start": 3229,
+          "t_end": 3239
+        },
+        {
+          "stem": "BV14gby6LEni_p3_40944668620",
+          "source_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+          "recorded_at": "2026-08-15",
+          "text": "我们知道零帧部署一帧阻挡两帧抬手",
+          "t_start": 534,
+          "t_end": 543
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_021",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c02",
+      "claim": "左右相邻两格同时生成酒神牢笼时，在牢笼生成的同一帧撤掉右边的，就只由左边的牢笼阻挡所有敌人；已经走到右边格子的敌人，只要没走出左边牢笼0.7071的阻挡半径，仍会被它阻挡。",
+      "subject": "酒神的牢笼",
+      "condition": "左右相邻两格各生成一个牢笼；在生成的同一帧撤掉右边的；敌人没有走出左边牢笼的阻挡半径",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "只要我在部署的同帧 也就是牢笼生成的同帧 把牢笼给撤了",
+          "t_start": 3179,
+          "t_end": 3196
+        },
+        {
+          "text": "把右边这个牢笼给撤了 那么就只有左边这个牢笼可以阻挡所有的单位 而这样的话 即使他出了格子",
+          "t_start": 3196,
+          "t_end": 3210
+        },
+        {
+          "text": "也就是说在爆条的时候 左右两个格子都可以生成牢笼",
+          "t_start": 3145,
+          "t_end": 3157
+        },
+        {
+          "text": "而牢笼的阻挡半径是0.7071 我不需要纠结他是否出了这个格子 他只要没出0.7071的阻挡半径 就仍然在左牢笼的阻挡半径之内",
+          "t_start": 3157,
+          "t_end": 3171
+        }
+      ],
+      "evidence_sha256": "5796fbb8f6aa6c18e69c0cef077bce8aaf3e03a619c883b482bdc6496f3c9376",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「生成当帧撤退则不阻挡」库内已有（qq_expansion:w001023:c01），本条只保留新的部分：两格都有牢笼时用它选定由哪一个来阻挡。BV14VZCB1EJR_p1 [01:55:56] 在另一套轴里用的是同一做法，说明不限于本轴。「零帧彻牢笼」「零帧车牢笼」即「零帧撤牢笼」。 交审前依据检查：「左右相邻两格同时生成牢笼」和「没走出左边牢笼0.7071的阻挡半径仍会被阻挡」（含数字0.7071）都不在引文里，后者只在佐证里。两处都是本场主播自己的话，加进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "像这个酒神阻挡牢笼的阻挡半径 0.7071是吧 然后还有那个零帧车牢笼 可以不让这个牢笼阻挡",
+          "t_start": 9911,
+          "t_end": 9931
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "零帧生成牢笼一帧阻挡 所以在牢笼生成帧直接撤掉这个阻挡 就可以保证是左边那个牢笼是阻挡的啊",
+          "t_start": 6956,
+          "t_end": 6969
+        },
+        {
+          "stem": "BV14VZCB1EJR_p2_36120103154",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+          "recorded_at": "2026-02-17",
+          "text": "所以如果一个格子里边同时爆了两个条 那这个牢笼即使撤了 你也撤不掉他的阻挡偏移",
+          "t_start": 2076,
+          "t_end": 2088
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_032",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "黍部署落地后，在出生状态机期间不会被晕，出生状态机结束了才会晕；部署后直接开技能才可以打断。",
+      "subject": "黍的落地眩晕",
+      "condition": "弧光合约，带有让重装干员眩晕的减益；黍刚部署落地",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "黍最后落地直接挡不晕 在出生状态机的时候是不会晕的 他是出生状态机结束了才会晕 所以那个部署直接开技能才可以打断",
+          "t_start": 7047,
+          "t_end": 7065
+        }
+      ],
+      "evidence_sha256": "2636928afd15c8519ecab9b52cc453635b767ba305cdbce161c4cbc017f6d95c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话语气确定，眩晕时机和开技能的解法都在同一句。眩晕来源取自 BV1Q1jo6dEG8_p4 念的弧光tag表（黍是重装）；「打断」的对象是出生状态机，取自同一场对落地扣血减益的同类解法。库内 vod_wo_20261226_backlog06_040:c01 只列出减益名称，qq_expansion:w001576:c02 只说部署状态机能否被技能打断因单位而异，都没有眩晕在出生状态机结束后才生效这一点。 交审前依据检查：「就能避开这次眩晕」引文没有，只说「部署直接开技能才可以打断」；「打断自己的出生状态机就可以解」出自另一场录播，而且那句讲的是先锋扣血的减益，不是重装眩晕。「弧光合约中」引文也没有，条件里已写，移出结论。 最后一轮检查：「出生状态机结束了才会晕」只靠一行有错字的弹幕回答。更早一场复盘同一合约的组会 BV1oUYLz6Ek4_p1 1:26:51 有同样说法：「然后落地动画结束了以后 然后才会眩晕」，补作佐证（那句开头的主语字幕听写不清，只能证明晕在落地动画之后，不能单独证明说的是黍）。 跨录播核对：「另一场录播的tag表」没有写是哪一场。是 BV1Q1jo6dEG8_p4 [1:23:09]「看一下他弧光的tag表」、[1:25:55]「重装要眩晕」。",
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+          "recorded_at": "2026-06-24",
+          "text": "重装要眩晕",
+          "t_start": 5155,
+          "t_end": 5165
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+          "recorded_at": "2026-06-24",
+          "text": "看一下他弧光的tag表",
+          "t_start": 4989,
+          "t_end": 5005
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+          "recorded_at": "2026-06-24",
+          "text": "只要落地能够立即开技能 打断自己的出生状态机就可以解",
+          "t_start": 5652,
+          "t_end": 5669
+        },
+        {
+          "stem": "BV1oUYLz6Ek4_p1_32230737921",
+          "source_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+          "recorded_at": "2025-09-08",
+          "text": "然后落地动画结束了以后 然后才会眩晕",
+          "t_start": 5211,
+          "t_end": 5223
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_036",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "让我方地面单位生命减少50%的减益，对酒神的牢笼也生效。",
+      "subject": "酒神的牢笼",
+      "condition": "弧光合约，带有我方地面单位生命-50%的减益",
+      "scope": "instance",
+      "category": "状态效果",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "如果后面有三减血 对酒神笼子影响很大 我们有三减血啊 不是地面简写吗 50%减血对牢笼生效的",
+          "t_start": 8794,
+          "t_end": 8809
+        }
+      ],
+      "evidence_sha256": "3ad9e200c0104bce4ad21fd5b8778c474c6a3f4b6493d04291d41c451b1e37ec",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕提到减血会影响酒神的笼子，主播当场确认50%减血对牢笼生效，随后反问「你不知道吗」，语气确定。「地面简写」是「地面减血」的听写错字，依据是同一句的「50%减血」和另一场弧光录播的「这个地面还扣50%血」。库内没有减血减益作用于牢笼的条目。 提交前自查：「地面单位」没写是哪一方。主播讲的是我方地面单位被扣血（BV14VZCB1EJR_p1 15:36 讲我方麦哲伦无人机存活时说「这个地面还扣50%血」）。 交审前依据检查：引文截短：同一行前面就有「对酒神笼子影响很大」，延长后牢笼的归属在引文里就看得到。「弧光合约中」引文没有，条件里已写，移出结论。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "胡光还是得酒神",
+          "t_start": 7159,
+          "t_end": 7176
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "然后这个地面还扣50%血",
+          "t_start": 936,
+          "t_end": 946
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_039",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "交通亭的自爆有偏移，偏移量是（0.533，-0.2）。",
+      "subject": "交通亭的自爆偏移",
+      "condition": "交通亭自爆时没有处在攻击抬手状态；0.533指右偏、-0.2指下偏，从交通亭自身坐标算到爆炸点",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "然后还有什么交通亭的自爆偏移是0.533 -0.2",
+          "t_start": 9945,
+          "t_end": 9960
+        }
+      ],
+      "evidence_sha256": "bac2d3c2303c2a4a218b9d79eb2d80ac3295f5da904bfea357db9e7c78a87d3d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两场录播数值一致；方向和单位取自 BV14VZCB1EJR_p1，那场也说明了数值是用炸死、炸不死的临界点画圆测出来的。「下篇」是「下偏」的听写错字。库内 vod_wo_20261226_backlog03_001:c01 只说爆炸范围有偏移，没有收数值；这里只保留新增的数值和抬手状态下不适用的限制。 交审前依据检查：引文只报了「0.533 -0.2」，「右偏」「下偏」「爆炸中心相对自身坐标」都只在另一场录播 BV14VZCB1EJR_p1 里，方向移到条件，结论照引文写数值。",
+      "corroboration": [
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "我们知道交通亭的偏移是右偏0.53 右偏0.533 下篇0.2",
+          "t_start": 1323,
+          "t_end": 1338
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "也就是右偏0.53下偏0.2的位置去炸",
+          "t_start": 1503,
+          "t_end": 1515
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "如果那个交通亭正处在攻击抬手状态之中 他的那个偏移就不是静态的 0.53了",
+          "t_start": 5849,
+          "t_end": 5866
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "炸死炸不死的临界值 然后找三个点 三点画圆 就找到了交通亭的爆炸源",
+          "t_start": 9441,
+          "t_end": 9453
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_042",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "司霆惊蛰踩一脚时，两格远的目标要5帧才进入战栗，三格远的目标要9帧，相差4帧；三格远的目标战栗也晚结束，之后抬手也晚。",
+      "subject": "司霆惊蛰的战栗",
+      "condition": "同一脚踩到距离司霆惊蛰两格和三格的目标",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "惊蛰他踩两格远的单位",
+          "t_start": 10323,
+          "t_end": 10337
+        },
+        {
+          "text": "和采三格远的单位的站立时间是不一样的 两格远是五帧 三格远是九帧 这导致什么呢 这导致晚踩的站立晚结束 晚抬手",
+          "t_start": 10337,
+          "t_end": 10351
+        },
+        {
+          "text": "因为中路比左上角晚了四帧的战力",
+          "t_start": 10542,
+          "t_end": 10558
+        }
+      ],
+      "evidence_sha256": "e963b07fa278d0e95f77eace4c8a044b48de145625cf6b7b060fc5a6f6bb3499",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「站立」「战力」是「战栗」的听写错字，依据是 BV14VZCB1EJR_p1 对同一合约的惊蛰写作「五次战栗」，库内 vod_wo_20261226_backlog03_027:c01 也这样订正。该条只说距离不同则开始时间不同、差几帧，这里补上具体帧数。同场后面的计算也按相差4帧处理，前后一致。 提交前自查：按主播同类录播的说法和实体表，这里的「惊蛰」是近卫干员司霆惊蛰（会起飞、踩一脚让敌人战栗）；实体表里「惊蛰」是另一名干员。 跨录播核对：库内 qq_expansion:w000597:c03 写「开技能后第3帧出战栗」，和本条的5帧、9帧数值不同。那条已注明第3帧不适用于两格、三格，本条限制没有反过来提到它。",
+      "corroboration": [
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "后呢惊蛰有五次战栗",
+          "t_start": 4750,
+          "t_end": 4769
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "惊蛰就是一格 两格和三格的站立时间是不同的",
+          "t_start": 7632,
+          "t_end": 7647
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_045",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "交通亭占用4点阻挡数。",
+      "subject": "交通亭",
+      "condition": "本场复盘的弧光合约里的交通亭",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "交通亭是挡四",
+          "t_start": 11722,
+          "t_end": 11734
+        }
+      ],
+      "evidence_sha256": "8fe4a29daf14ead14447d1eaa6a39159ee6bd218e579804b37e039d4753a38e2",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话直接给出，语气确定。原候选「没法保证鱼挡到需要的交通亭」只用于这次尾杀的分工，已去掉。库内 vod_wo_20261226_backlog06_022:c01 只讲模型上的数字代表占用几点阻挡数，没有点名交通亭。 交审前依据检查：条件写「全域通用」，但主播是在复盘合约时顺口报的数，限制里又写着没有区分试做型和量产型，条件应收到本场说的这个范围。",
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "可惜一这次合约忙着打 胡光没有时间分心",
+          "t_start": 12461,
+          "t_end": 12475
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_046",
+      "batch": "20261226_backlog11",
+      "stem": "BV1RopJzsEZn_p1_32365412486",
+      "local_id": "c01",
+      "claim": "司霆惊蛰起落时有1.5秒可以被索敌，不是只有几帧。",
+      "subject": "司霆惊蛰的起落",
+      "condition": "司霆惊蛰没开技能时处于起飞、不能被选中；开技能只踩一脚，没有紧接着再开一次技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2025-09-14",
+      "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "evidence": [
+        {
+          "text": "惊蛰起落时1.5秒可以被缩低",
+          "t_start": 13784,
+          "t_end": 13795
+        },
+        {
+          "text": "惊蛰起落是1.5秒可以被锁定 并不是几帧",
+          "t_start": 13795,
+          "t_end": 13808
+        }
+      ],
+      "evidence_sha256": "6daea40592dc46829ec368c288c0caa5b4d8a9df83193d77376fdbe83e3aff7c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「缩低」是「索敌」的听写错字。字幕没有漏否定字：BV14VZCB1EJR_p1 单独研究过这个机制，说惊蛰踩一脚后没有起飞、可以被索敌，只踩一脚时解除起飞45帧，正好是1.5秒，和肯定的说法吻合。库内没有惊蛰解除起飞时长的条目。 提交前自查：按主播同类录播的说法和实体表，这里的「惊蛰」是近卫干员司霆惊蛰（会起飞、踩一脚让敌人战栗）；实体表里「惊蛰」是另一名干员。 交审前依据检查：「开技能踩一脚」引文没有，只来自另一场录播 BV14VZCB1EJR_p1；条件里已写「只踩一脚」，从结论移出。 跨录播核对：条件没写「平时处于起飞、不能被选中」这个前提，只看结论不知道为什么「可以被索敌」值得一提；「另一场录播」没有写是哪一场。原话：BV14VZCB1EJR_p1 [18:14]「这意味着他处于一个非技能状态 他有起飞的不可选中」、[19:39]「如果只踩一脚的话 他那个解除起飞的时间就是45帧」。 提交前自查：「字幕是否漏字」一句读不懂，改写清楚。",
+      "corroboration": [
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "注意他的阻挡数变成三了 这种情况下他是可以被索敌的 也就是无起飞",
+          "t_start": 1107,
+          "t_end": 1120
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "但是如果只踩一脚的话 他那个解除起飞的时间就是45帧",
+          "t_start": 1179,
+          "t_end": 1194
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "惊蛰如果连踩两脚的话 就可以把这个解除起飞的时间缩短到两次 开技能的间隔之内",
+          "t_start": 1163,
+          "t_end": 1179
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "这意味着他处于一个非技能状态 他有起飞的不可选中",
+          "t_start": 1094,
+          "t_end": 1107
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_050",
+      "batch": "20261226_backlog11",
+      "stem": "BV17WquBEEdX_p2_35235760100",
+      "local_id": "c01",
+      "claim": "缇缇三技能施加的一次沉睡，正常会持续5秒。",
+      "subject": "缇缇三技能的沉睡时长",
+      "condition": "沉睡没有被再次施加而续上",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-01-07",
+      "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "evidence": [
+        {
+          "text": "是啊他睡了五秒啊 睡了五秒 正常睡睡就会睡五秒",
+          "t_start": 252,
+          "t_end": 258
+        }
+      ],
+      "evidence_sha256": "009e2ad700c090f0b9c50de3e3a7b792168015d8a0301c2350c178067266a8dc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲三技能起床次数时确定地说正常睡五秒。库内没有三技能沉睡时长的条目（qq_expansion:w001044:c01 讲的是二技能）。上线后的录播 BV1qArGBPEQ8_p1 念三技能「旧日绽放」的说明时也是「沉睡五秒」，3:07:16 实测后说「基本上应该认定为五秒」，两边一致。原候选后半句「醒来时是满倍率」原话是「肯定是满倍率吧」，属于推断，没有收进命题。 交审前依据检查：条件「沉睡没有被再次施加而续上」没有引文或佐证，补本场原话。 最后一轮检查：结论是上线前看前瞻说的，卡片只补了上线后念技能描述的「沉睡五秒」，没有写实测是否一致。上线后测三技能时（BV1qArGBPEQ8_p1 2:48:58 起测三技能），3:07:16 说「那基本上应该认定为五秒」，与结论一致，补佐证和限制。 第六批退回后按同一标准自查：条件里的出处说明移到限制。",
+      "corroboration": [
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "三技能旧日绽放",
+          "t_start": 693,
+          "t_end": 698
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "旧日绽放37技力",
+          "t_start": 981,
+          "t_end": 986
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "沉睡五秒",
+          "t_start": 992,
+          "t_end": 1026
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "先解沉睡的那个 会把那个后解沉睡的那个给睡了 后解沉睡的那个就不会解沉睡",
+          "t_start": 3870,
+          "t_end": 3884
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "那基本上应该认定为五秒",
+          "t_start": 11236,
+          "t_end": 11270
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_051",
+      "batch": "20261226_backlog11",
+      "stem": "BV17WquBEEdX_p2_35235760100",
+      "local_id": "c01",
+      "claim": "缇缇的第一天赋不管有没有开技能都生效；敌人醒来时的那次伤害（起床气）则是技能的效果。",
+      "subject": "缇缇第一天赋的每秒伤害与三技能的起床伤害",
+      "condition": "缇缇在场；第一天赋指全场沉睡敌人每秒受到法术伤害，起床气指三技能期间敌人从沉睡状态醒来时受到的一次法术伤害",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-01-07",
+      "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "evidence": [
+        {
+          "text": "对这个天赋一是不管技能的 但是那个起床气是技能",
+          "t_start": 310,
+          "t_end": 318
+        }
+      ],
+      "evidence_sha256": "4edf876ee21bcf4ca941cd3ac1e31feb02d775f570775bf8c9c76cb48a481d46",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看完天赋说明后确定地说出。天赋和技能的内容由他随后念的描述补足；上线后的录播 BV1qArGBPEQ8_p1 3:23:32 看到技能结束后仍在出 dot，与此一致。库内没有相同条目。 提交前自查：主语偏大。结论只写「技能的效果」，但「醒来时受到一次法术伤害」是三技能旧日绽放的描述（37:51、38:16），缇缇别的技能也会让单位睡眠，读者会以为开任何技能都有起床气。 交审前依据检查：引文只有「天赋一是不管技能的 但是那个起床气是技能」。「对沉睡敌人的每秒法术伤害」「三技能期间醒来」只来自佐证里的技能描述文字，不是主播的结论，移到条件。「不在技能期间醒来吃不到」本场主播自己说过，加进引文。 最后一轮检查：后半句「不在技能期间醒来就吃不到」是上线前的推断（BV17WquBEEdX_p2 04:38「肯定吃不到」、04:50「按照他的描述来看 根本不可能吃的伤害」）。上线后实测推翻了它的前提：BV1qArGBPEQ8_p2 25:43「沉睡敌人在技能结束时会造成一次施暴伤害 但是吃不到技能加攻 也不能传染」，2:45:13 又说「技能结束的时候 全场沉睡的敌人会吃到一次这个」。技能结束时还没醒的敌人仍会挨一次，不是完全吃不到。库内 vod_wo_20261226_gapfill03_043:c01 已收实测结果，两条并列会互相打架。前半句（第一天赋不管有没有开技能都生效）与上线后一致：BV1qArGBPEQ8_p1 3:23:32 技能结束后仍有 dot。删掉后半句和只支持它的两段引文。 第六批退回后按同一标准自查：条件里的出处说明移到限制。",
+      "corroboration": [
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "而且自身在场时 全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+          "t_start": 2721,
+          "t_end": 2737
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "技能期间 全场敌人从沉睡状态醒来时 受到一次",
+          "t_start": 1257,
+          "t_end": 1270
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "技能结束前和技能结束后不是一个dot时间",
+          "t_start": 12212,
+          "t_end": 12229
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "三技能一提升 同时攻击两名敌人 并使非沉睡",
+          "t_start": 2271,
+          "t_end": 2285
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "期间 全场敌人从沉睡状态醒来时受到一次法术伤害",
+          "t_start": 2296,
+          "t_end": 2309
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "沉睡敌人在技能结束时会造成一次施暴伤害 但是吃不到技能加攻 也不能传染",
+          "t_start": 1543,
+          "t_end": 1563
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_059",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "在旧版本里，敌人在酒神的诱导过程中踩到一个路径点，这个路径点就算完成，敌人接着往下一个路径点走，不会再回来踩它。",
+      "subject": "被酒神诱导的敌人（旧版本）",
+      "condition": "2025年10月9日真言版本更新之前；诱导过程中确实踩到了路径点",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "假设说他在诱导过程中踩了一个路径点 那在以前的话这个路径点踩了就踩了",
+          "t_start": 702,
+          "t_end": 716
+        },
+        {
+          "text": "他就会这个就算完成了 往下一个走",
+          "t_start": 716,
+          "t_end": 727
+        },
+        {
+          "text": "以前会在诱导过程中踩了这个路径点 然后就直接过去了",
+          "t_start": 1679,
+          "t_end": 1685
+        }
+      ],
+      "evidence_sha256": "8376e654dcb5b5cc604424350bdd28fb25ea3023b23d3c9299463282363b520c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 qq_expansion:w001316:c01 只说恐惧和诱导「不再可以踩路径点」，没有旧版本的具体表现，也没有改动时间，本条补这两点。改动日期是主播逐个看录像后在同场 1:27:44 给出的最后结论（此前猜过初雪版本，后来否定）。录播日期是2026年1月，「10月9号」指2025年。「采路径点」是「踩路径点」的误识。 交审前依据检查：「在诱导过程中踩到路径点」引文里没有，原话就在引文同一行前半，把引文向前延长；「不会再回来踩」补本场「然后就直接过去了」。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "以前的话酒神的诱导是可以采路径点的 现在也采不了了",
+          "t_start": 579,
+          "t_end": 586
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "嘿嘿那就确定了 就是10月9号版本更新",
+          "t_start": 5264,
+          "t_end": 5306
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "10月9真言大更改的",
+          "t_start": 5306,
+          "t_end": 5315
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_062",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "敌人能不能进蓝门，只看有没有一帧处在蓝门中心0.05格的判定圆内，和已经踩完几个路径点没有关系。",
+      "subject": "敌人的进蓝门判定",
+      "condition": "敌人没有启用「所有路径点踩完之前不能进门」的配置（绝大多数敌人都没有启用）",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "蓝门里恐惧能进门 只取决于他有没有进入蓝门中心内 0.05格的判定圆和他踩没踩完路径点 对于绝大多数怪没有关系",
+          "t_start": 1082,
+          "t_end": 1098
+        },
+        {
+          "text": "无论他完成了几个路径点 只要有一帧处在蓝门内0.05格圆之内 他就可以进门",
+          "t_start": 1113,
+          "t_end": 1124
+        }
+      ],
+      "evidence_sha256": "18f5e07a06bedb30c9daee82fe495a2e193dbdee9169824fddbf6db074526503",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "0.05格的到达判定库内已有（vod_wo_20261226_backlog06_079:c01），本条的新内容是进蓝门不要求踩完路径点，恐惧中也一样。主播在同场 1:56:57 实测恐惧进门，结果一致。 最后一轮检查：后半句「恐惧中的敌人也是这样」和同批 082/c02（诱导或恐惧中的敌人进入0.05格判定圆仍可进蓝门）重复，082/c02 有当场测试，更完整。删掉这半句和只支持它的佐证（1:56:57）。 跨录播核对：「同批 082/c02」入库后查不到是哪条，改成库内条目 id。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "对于99.9%以上的怪 他们都不启动一个配置 这个配置可以让那个所有路径点踩完之前 敌人都不能进门",
+          "t_start": 1098,
+          "t_end": 1113
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_062",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c02",
+      "claim": "敌人有一个配置，启用后在踩完所有路径点之前不能进门；99.9%以上的敌人都没有启用，只有一些出生在终点上的敌人比较特殊。",
+      "subject": "敌人「踩完所有路径点之前不能进门」的配置",
+      "condition": "全域通用",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "对于99.9%以上的怪 他们都不启动一个配置 这个配置可以让那个所有路径点踩完之前 敌人都不能进门 只有小特一些出生在终点上的怪",
+          "t_start": 1098,
+          "t_end": 1113
+        },
+        {
+          "text": "是这种比较特殊的",
+          "t_start": 1113,
+          "t_end": 1124
+        }
+      ],
+      "evidence_sha256": "ffc8af46fbe95ed75469a5d17b79d115995b227c2da8daa417c6a2b7d0d86048",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播连续讲解，语气确定；库内没有这个配置的条目。「小特一些」是误识，按上下文是「一些」的意思，不影响结论。"
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_063",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "酒神的诱导结束后，敌人会按诱导前的顺序继续挨个踩路径点；诱导途中经过的路径点不算踩过，敌人还要往回走去踩。",
+      "subject": "被酒神诱导过的敌人",
+      "condition": "2025年10月9日真言版本更新之后；诱导途中经过了还没完成的路径点",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "现在版本的意思是就是即使在诱导的过程中 他把路径点踩了啊 他也是踩不了的 私信我的死 他诱导结束之后",
+          "t_start": 1206,
+          "t_end": 1219
+        },
+        {
+          "text": "就得按照自己诱导前的顺序去挨个的踩路径点",
+          "t_start": 1219,
+          "t_end": 1234
+        },
+        {
+          "text": "但是现在的话这个就完成不了了 如果你踩过去之后的话 他还会往回走",
+          "t_start": 716,
+          "t_end": 727
+        },
+        {
+          "text": "那酒神诱导之后 他还得回去踩这个路径点",
+          "t_start": 1668,
+          "t_end": 1679
+        }
+      ],
+      "evidence_sha256": "33184390d3a32f4f9a563d6a3901d61a6a4636041a37624ef95f99a6032a628c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「诱导中不能踩路径点」库内已有 qq_expansion:w001316:c01，本条保留的是诱导结束之后的走法。主播在 9:39、11:42、20:06、27:48 反复说同一结论，059 号 c02 和 065 号 c01 并入本条。改动日期取同场最后结论（1:27:44、1:28:26）。 提交前自查：结论本身与原文一致；与 059/c01（旧版本）、075/c01（改动日期）互补，不重复。 交审前依据检查：「诱导结束后」「还要往回走去踩」「酒神」只在佐证里，都是本场主播自己的话：引文向后延长到「他诱导结束之后」，另两句加进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "以前的话酒神的诱导是可以采路径点的 现在也采不了了",
+          "t_start": 579,
+          "t_end": 586
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "如果红门一格有一个路径点 他在这里放一个猫 那酒神诱导之后 他还得回去踩这个路径点",
+          "t_start": 1668,
+          "t_end": 1679
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "10月9真言大更改的",
+          "t_start": 5306,
+          "t_end": 5315
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "他还真的好像是踩不了路径点的样子",
+          "t_start": 6021,
+          "t_end": 6033
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "看起来是踩不了",
+          "t_start": 6033,
+          "t_end": 6038
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_075",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "敌人在酒神的诱导过程中不再能完成路径点，这个改动来自2025年10月9日的真言版本大更新，不是「初雪版本」改的。",
+      "subject": "酒神的诱导",
+      "condition": "2025年10月9日版本更新前后对比",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "嘿嘿那就确定了 就是10月9号版本更新",
+          "t_start": 5264,
+          "t_end": 5306
+        },
+        {
+          "text": "10月9真言大更改的",
+          "t_start": 5306,
+          "t_end": 5315
+        },
+        {
+          "text": "他居然不是初雪版本 改的是真言版本改的",
+          "t_start": 5345,
+          "t_end": 5379
+        },
+        {
+          "text": "以前的话酒神的诱导是可以采路径点的 现在也采不了了",
+          "t_start": 579,
+          "t_end": 586
+        }
+      ],
+      "evidence_sha256": "1e6f727e213e676e11b2b67acbf477433fb753d9a86c82a8dea8059a6bf5a8f3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先由录像确定2025年9月17日还没改、10月18日已经改了，再看到一段10月初的录像里萨卡兹狙击手被诱导后不往回走，当场说「确定」是10月9日的版本更新，此后1:29:05、1:57:14两次重申。这是全场查证的最后结论，10月18日、9月17日两处只是缩小范围的中间步骤。字幕「采路径点」是「踩路径点」。库内 qq_expansion:w001316:c01 只说后来改了，没有日期，本条只补日期和版本。年份按录播日期（2026年1月）与酒神上线月份推得，原话只说月日。 提交前自查：「初雪版本」是主播的叫法，加引号。 交审前依据检查：现有三条引文只讲改动日期，「敌人在酒神的诱导过程中不再能完成路径点」只在佐证里；佐证是本场主播自己的话，加进引文。「不是主播说的『初雪版本』」会读成主播主张是初雪版本，原话是主播否定它，一并改顺。 最后一轮检查：①限制写「指哪次更新原文没有点明」，但同场 BV1WKrFBCEQL_p1 47:24「初雪版本初雪什么时间来着」、47:34「11月1日 那不是出血的事」（「出血」是「初雪」的误听），主播给了时间。②限制写「主播没有引用官方公告」不准确：1:07:04 起主播翻动态和公告查更新日期，1:11:01 念到「10月9日真言…公告」，只是没有念出公告提到这项改动。③条件里「依据是逐个查看旧录像，加上这段时间内只有这一次大更新」是出处说明，不是条件，移到限制。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "9月17号是正常",
+          "t_start": 3953,
+          "t_end": 3957
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "10月18号已经改了",
+          "t_start": 2813,
+          "t_end": 2827
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "一般来讲机制更新应该是大更 而不是闪断 中间的大更就只有这一次了",
+          "t_start": 4272,
+          "t_end": 4299
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_079",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "敌人在恐惧或诱导中不能进传送门，因为这时不能完成走到传送门的那个路径点。",
+      "subject": "恐惧或诱导中的敌人",
+      "condition": "截至2026年1月的版本；诱导是2025年10月9日更新之后；敌人还没有完成走到传送门的那个路径点",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "对现在是无法进传送门 现在恐惧诱导都不能进传送门",
+          "t_start": 6497,
+          "t_end": 6506
+        },
+        {
+          "text": "不能完成路径点 因为进传送门本质上也是两个指令 一个是到达传送门那个点的指令 它是一个单纯的路径点指令",
+          "t_start": 6506,
+          "t_end": 6518
+        }
+      ],
+      "evidence_sha256": "9a947857417cd8b675169ba324be95d39aa31901c7dd41700e777669679f5c5f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在传送门图里测过恐惧之后给出的明确结论，并说明了原因。库内 qq_expansion:w001316:c01 只到「不再可以踩路径点」，没有传送门这一后果。工单 060 c01 讲的是旧版本能这样进门、现在做不到，结论被本条覆盖。 提交前自查：主播给的原因只是「到达传送门」这个移动类路径点完成不了；079/c02 又说消失是另一个指令、不管在哪。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "10月9真言大更改的",
+          "t_start": 5306,
+          "t_end": 5315
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_079",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c02",
+      "claim": "敌人进传送门本质上是两个指令：走到传送门那个点靠的是一个单纯的路径点指令；让敌人消失的是另一个指令，它只管消失，不管敌人在哪。",
+      "subject": "敌人进传送门的指令",
+      "condition": "敌人进入传送门时（不含从传送门出来的部分）",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "因为进传送门本质上也是两个指令 一个是到达传送门那个点的指令 它是一个单纯的路径点指令 然后另一个是消失的指令",
+          "t_start": 6506,
+          "t_end": 6518
+        },
+        {
+          "text": "这个指令也只管消失 不管在哪",
+          "t_start": 6518,
+          "t_end": 6541
+        }
+      ],
+      "evidence_sha256": "468745f0b31d4d46ea8ffff198d49ceab86d00b6cfab3e30cd2bb640beaf19fa",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接陈述，2026年8月的讲课里说法一致。库内 fc1:寻路-2-4#r1 已有「传送门指令由消失、罚站、移动到某点拼接」，说的是进门之后的部分；本条只保留新增的两点：走到传送门由单独的移动类路径点负责，消失指令不看位置。 交审前依据检查：①条件写 universal，限制里却写只讲进入传送门，把前提写进条件。②「移动类」只来自另一场录播 BV14y8269EbS_p1，本场引文是「单纯的路径点指令」，结论照引文写。 跨录播核对：本条说进传送门是「两个指令」，库内 fc1:寻路-2-4#r1 说传送门指令由「消失、罚站、移动到某某点三个指令」拼成，数目不同，限制只写了「见库内」。按 BV14y8269EbS_p1 [1:16:18]、[1:16:35]，三个指令里的移动是移到传送门出口，不是走到入口。",
+      "corroboration": [
+        {
+          "stem": "BV14y8269EbS_p1_41164079923",
+          "source_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+          "recorded_at": "2026-08-22",
+          "text": "那个OK是移动类路径点 让他走向十一二格 然后在完成这个移动类路径点之后 他开始执行原地消失的指令",
+          "t_start": 4578,
+          "t_end": 4595
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_080",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c01",
+      "claim": "诱导和恐惧不影响停驻（罚站）的执行，停驻时间不变；受影响的只是前往停驻点的那个移动类路径点，它在诱导和恐惧中完成不了。",
+      "subject": "诱导和恐惧中敌人的停驻",
+      "condition": "截至2026年1月的版本；敌人已经开始停驻",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "他没有影响罚站的 它没有影响罚站的执行 它影响的只是前往罚站那个路径点的执行",
+          "t_start": 6688,
+          "t_end": 6703
+        },
+        {
+          "text": "他只是移动类路径点完成不了",
+          "t_start": 6703,
+          "t_end": 6708
+        },
+        {
+          "text": "罚站没变",
+          "t_start": 6708,
+          "t_end": 6736
+        },
+        {
+          "text": "在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+          "t_start": 6458,
+          "t_end": 6481
+        }
+      ],
+      "evidence_sha256": "cf2ed206f06e5d375bd53da8b5bf36adeafcd553e5f6d9cd7bf07c4699854cc8",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先问「停驻怎么算呢」，随后进游戏实测：停驻17秒，47开始停驻，64开始走（先口误说62，当场改正），正好17秒，由此得出罚站没变。c02 的读数并入本条作依据。库内 qq_expansion:w001313:c02、fc1:寻路-2-6#r1 只说停驻是单纯计时，没有诱导、恐惧下的结果。 交审前依据检查：引文里只有「他」「它」，没有出现诱导和恐惧；佐证里本场主播自己点明了两者，加进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "我直接用这个看吧 这也是17秒",
+          "t_start": 6612,
+          "t_end": 6635
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "这里47开始停驻",
+          "t_start": 6668,
+          "t_end": 6681
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog11_082",
+      "batch": "20261226_backlog11",
+      "stem": "BV1WKrFBCEQL_p1_35327705131",
+      "local_id": "c02",
+      "claim": "敌人在诱导或恐惧中虽然不能完成路径点，但只要进入蓝门中心0.05格的判定圆，仍然可以进蓝门，两者在进门上表现一样。",
+      "subject": "诱导或恐惧中的敌人",
+      "condition": "截至2026年1月的版本；诱导是2025年10月9日更新之后；敌人没有启用「所有路径点踩完之前不能进门」的配置（绝大多数敌人都没有启用）",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-01-12",
+      "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+      "evidence": [
+        {
+          "text": "这是12月的",
+          "t_start": 6777,
+          "t_end": 6785
+        },
+        {
+          "text": "我靠勾进门了 对",
+          "t_start": 6785,
+          "t_end": 6791
+        },
+        {
+          "text": "然后恐惧进门这个东西",
+          "t_start": 6795,
+          "t_end": 6800
+        },
+        {
+          "text": "哎进去了没有问题没有问题 恐惧诱导还是没有什么问题 他们还是一样的",
+          "t_start": 7017,
+          "t_end": 7034
+        },
+        {
+          "text": "在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+          "t_start": 6458,
+          "t_end": 6481
+        },
+        {
+          "text": "蓝门里恐惧能进门 只取决于他有没有进入蓝门中心内 0.05格的判定圆",
+          "t_start": 1082,
+          "t_end": 1098
+        },
+        {
+          "text": "只要有一帧处在蓝门内0.05格圆之内 他就可以进门",
+          "t_start": 1113,
+          "t_end": 1124
+        },
+        {
+          "text": "诱导进门这个东西我记着最近萧然才翻了",
+          "t_start": 6752,
+          "t_end": 6767
+        }
+      ],
+      "evidence_sha256": "4a0dc19c7ddd5944a8ec335bbe1b7e708d95b5206d8f48dab2cb268ea6fd424e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "诱导以改动之后的12月录像为证（1:53:05 勾进门），恐惧由主播当场进游戏实测（1:56:57 进去了），主播总结两者一样。这是工单 081 所说「以防万一测一遍」的结果，合并了 c01。库内 vod_b1_090:c02 只讲恐惧能把敌人赶进门，本条新增的是诱导，以及改动之后进门不受影响。 提交前自查：和 062/c01 部分重叠：062/c01 讲进门的判定条件并顺带提到恐惧，本卡讲诱导和恐惧各自的验证，可以都留，但本卡没写进门仍要落在0.05格圆内。另外「恐惧中可以进蓝门」容易读成恐惧会把蓝门选作目标，主播在 BV1cmaa6VEPR_p1 01:35:09 说过「不是不能进去 而是不能以蓝门作为终点」。 交审前依据检查：①「不能完成路径点」「进入蓝门中心0.05格的判定圆」（含数字0.05）只在佐证里，都是本场主播自己的话，加进引文；诱导进门也补上点明「诱导进门」的那句。②范围是 universal，限制里却写启用了特殊配置的敌人不适用，把前提移进条件（和 062/c01 一致）。",
+      "corroboration": [
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "蓝门不属于路径点指令呀 但是以防万一 我们还是应该测一遍是吧",
+          "t_start": 6557,
+          "t_end": 6588
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "10月9真言大更改的",
+          "t_start": 5306,
+          "t_end": 5315
+        },
+        {
+          "stem": "BV1cmaa6VEPR_p1_42251649424",
+          "source_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+          "recorded_at": "2026-09-27",
+          "text": "这里说的不能进门 说的不是不能进去 而是不能以蓝门作为终点",
+          "t_start": 5709,
+          "t_end": 5723
+        },
+        {
+          "stem": "BV1WKrFBCEQL_p1_35327705131",
+          "source_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+          "recorded_at": "2026-01-12",
+          "text": "对于99.9%以上的怪 他们都不启动一个配置 这个配置可以让那个所有路径点踩完之前 敌人都不能进门",
+          "t_start": 1098,
+          "t_end": 1113
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_027",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "e2537cfc2bbaed4bdc53e1d80c35129ed9d3c07f60afac9a1d655db991b26e58",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约里酒神每一轮都把敌人拉回去，仇恨会有一点乱；不同的仇恨组合会有不同的伤害分布，让交通亭在不同的时间爆炸，总有一些情况没法解决",
+   "verdict": "reject",
+   "reason": "牢笼拉回位置随机、使主副目标随机，库内已有 vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_018:c01。其余是这套轴里交通亭爆炸时间不固定的现象描述。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

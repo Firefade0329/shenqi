@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_029",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "a4d0dcd2b3c935ccfdba4aa2de7856eaeefcda5a0c8d83e164450eda2d203204",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播推算时，交通亭爆条之后按6.6的爆条CD算：-8.4爆条的单位过了CD，在酒神技能快结束之前还有A一下的机会，会出损伤，应该会很早再次爆条",
+   "verdict": "reject",
+   "reason": "整段用「应该」推演这套轴里某个单位的爆条时间，不是定论。其中的6.6与库内 vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_016:c01（酒神技能期间一条约6.6秒）重复。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

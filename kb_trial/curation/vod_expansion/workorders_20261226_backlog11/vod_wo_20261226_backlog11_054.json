@@ -1,0 +1,136 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog11_054",
+  "batch": "20261226_backlog11",
+  "stem": "BV17WquBEEdX_p2_35235760100",
+  "bvid": "BV17WquBEEdX",
+  "recorded_at": "2026-01-07",
+  "parent_idx": 6,
+  "parent_topic": "由视频比对得出缇缇相关的攻速提升是20",
+  "chapter": {
+    "title": "对比位置算攻速：就是40，就是20攻速",
+    "kind": "lecture",
+    "start": 3303,
+    "end": 3853
+  },
+  "window": {
+    "start": 3273,
+    "end": 3883
+  },
+  "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV17WquBEEdX_p2_35235760100:p6:a0:0645f052",
+      "proposition": "主播比对缇缇视频里的位置得到数值40，按1.15算得到的42差太远，判断攻速提升是20",
+      "claim_type": "derivation",
+      "category": "帧时序",
+      "conditions": [
+        "主播没有说明40、42、48的单位，也没有说明比对的是哪个单位"
+      ],
+      "applies_to": "缇缇（视频中的一次比对）",
+      "parameters": [
+        {
+          "name": "比对得到的数值",
+          "value_raw": "40",
+          "value_norm": "40",
+          "unit": "无",
+          "source_span": "就是40就是20攻速"
+        },
+        {
+          "name": "按1.15算的数值",
+          "value_raw": "42",
+          "value_norm": "42",
+          "unit": "无",
+          "source_span": "42差太远"
+        },
+        {
+          "name": "攻速提升",
+          "value_raw": "20",
+          "value_norm": "20",
+          "unit": "无",
+          "source_span": "就是40就是20攻速"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3556,
+          "end": 3563,
+          "quote": "48比1.15的话"
+        },
+        {
+          "start": 3563,
+          "end": 3568,
+          "quote": "42差太远"
+        },
+        {
+          "start": 3568,
+          "end": 3636,
+          "quote": "就是40就是20攻速"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3303,
+      "time": "55:03",
+      "text": "光速可以再移动过一次"
+    },
+    {
+      "t": 3366,
+      "time": "56:06",
+      "text": "就是四次"
+    },
+    {
+      "t": 3395,
+      "time": "56:35",
+      "text": "买了四次"
+    },
+    {
+      "t": 3523,
+      "time": "58:43",
+      "text": "比一下这个位置"
+    },
+    {
+      "t": 3546,
+      "time": "59:06",
+      "text": "这就是40整五的电吗"
+    },
+    {
+      "t": 3549,
+      "time": "59:09",
+      "text": "就是40"
+    },
+    {
+      "t": 3556,
+      "time": "59:16",
+      "text": "48比1.15的话"
+    },
+    {
+      "t": 3563,
+      "time": "59:23",
+      "text": "42差太远"
+    },
+    {
+      "t": 3568,
+      "time": "59:28",
+      "text": "就是40就是20攻速"
+    },
+    {
+      "t": 3636,
+      "time": "01:00:36",
+      "text": "忘了他也在哪发来着"
+    },
+    {
+      "t": 3853,
+      "time": "01:04:13",
+      "text": "对二的情况下能互相传播永控吗 不可能不可能"
+    },
+    {
+      "t": 3870,
+      "time": "01:04:30",
+      "text": "先解沉睡的那个 会把那个后解沉睡的那个给睡了 后解沉睡的那个就不会解沉睡 所以他俩不可能相互传播 永空"
+    }
+  ],
+  "source_sha256": "37108313061b087994bedf07afc20b09a439a2d2b8d9677149142f40a401e33c"
+}

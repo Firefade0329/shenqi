@@ -1,0 +1,55 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_005",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "b17204480fdc2e5918cacc8b0d7b132ea7ac937a64304223950230e7e04b7d4c",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "敌人正在损伤爆条时处于元素免疫，酒神这时打它不会造成损伤。",
+   "subject": "正在损伤爆条的敌人",
+   "condition": "敌人正在爆条，爆条尚未结束",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "evidence": [
+    {
+     "text": "他还在暴条的那个冷却中 就是正在爆条 正在爆条的话 他打一下就不会出损伤 因为还在元素免疫嘛",
+     "t_start": 1283,
+     "t_end": 1296
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1RopJzsEZn_p1_32365412486",
+     "text": "酒神A求一下平A的建设是100伤100",
+     "t_start": 1218,
+     "t_end": 1230
+    }
+   ],
+   "reason": "原因和结果在同一句。库内 vod_wo_vod_b2_376:c02 只在讲黑键、逻各斯模组时顺带提到「爆条无法积累损伤期间」，没有单独的条目，也没有元素免疫这一原因。候选后半的「A了十次还没爆条」是这套轴里的推论，已去掉。「暴条」即「爆条」，「建设」即「溅射」。",
+   "limitations": [
+    "主播只就酒神的攻击举例，没有说明其他元素损伤来源是否相同。"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "local_id": "c02",
+   "topic": "酒神技能结束时如果交通亭身上还有一些损伤，交通亭会提前爆条，有可能在酒神下次开技能之前爆条就已经结束",
+   "verdict": "reject",
+   "reason": "这套轴里爆条时机的推演，原话是「有可能」，没有可复用的数值。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "下路爆条时机对不上时，可以开黍去调整酒神的攻速，保证酒神开技能时下路有一个单位处于爆条",
+   "verdict": "reject",
+   "reason": "这套轴下路的临场调整办法，只对本轴有用。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

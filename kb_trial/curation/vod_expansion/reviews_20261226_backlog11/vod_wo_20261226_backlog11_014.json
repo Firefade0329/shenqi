@@ -1,0 +1,52 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog11_014",
+  "stem": "BV1RopJzsEZn_p1_32365412486",
+  "batch": "20261226_backlog11",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:18:49Z",
+  "source_sha256": "07028808233fdf3fb3d0362b21e7e3cbc4993a9428f985cf59ac1c9770494c64",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "令开启二技能束缚敌人的前摇是24帧。",
+      "subject": "令的二技能",
+      "condition": "开启二技能束缚敌人时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "而令的前摇是多少 当时我们的测试是22帧 实际上这个数据还是错误的",
+          "t_start": 2682,
+          "t_end": 2694
+        },
+        {
+          "text": "实际结果是24帧",
+          "t_start": 2694,
+          "t_end": 2708
+        },
+        {
+          "text": "最开始思考的肯定也是令的二束缚",
+          "t_start": 2202,
+          "t_end": 2234
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "主要就是他有这个二技能的束缚",
+          "t_start": 12739,
+          "t_end": 12751
+        }
+      ],
+      "reason": "主播明确否定早先测得的22帧，更正为24帧。库内没有令的前摇数据。这是干员自身的帧数，换别的轴同样用得上。二技能由佐证引文补出。 交审前依据检查：引文只说「令的前摇」，「二技能束缚」只在佐证里；佐证是本场主播自己的话，加进引文。",
+      "limitations": [
+        "没有说明24帧的起止口径，也没有说明是否受攻速影响。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
