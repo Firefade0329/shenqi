@@ -106,13 +106,19 @@ def pass1_chapters(stem, items):
             problems.append(f"空章: ch{i-1}")
     if chapters and chapters[0]["start"] != valid_ts[0]:
         chapters[0]["start"] = valid_ts[0]
+    if chapters and chapters[-1]["end"] != valid_ts[-1]:
+        problems.append(f"末章没有到结尾: {base.fmt_ts(chapters[-1]['end'])}")
+        chapters[-1]["end"] = valid_ts[-1]
     chapters = [c for c in chapters if c["end"] > c["start"]]
     return chapters, problems, usage
 
 
 def chapter_subwindows(ch, items):
-    """章节内按 SUB_WIN/SUB_OVERLAP 切子窗, 返回 [(start,end,text)]。"""
-    core = [it for it in items if ch["start"] <= it[0] < ch["end"]]
+    """章节内按 SUB_WIN/SUB_OVERLAP 切子窗, 返回 [(start,end,text)]。
+
+    右端不含, 只有末章的右端就是最后一行, 要把这一行算进来。"""
+    stop = ch["end"] + 1 if ch["end"] >= items[-1][0] else ch["end"]
+    core = [it for it in items if ch["start"] <= it[0] < stop]
     if not core:
         return []
     if ch["end"] - ch["start"] <= SUB_WIN:
@@ -121,7 +127,7 @@ def chapter_subwindows(ch, items):
     wins, s = [], ch["start"]
     while s < ch["end"]:
         e = min(s + SUB_WIN, ch["end"])
-        part = [it for it in core if s <= it[0] < e]
+        part = [it for it in core if s <= it[0] < (stop if e >= ch["end"] else e)]
         if part:
             wins.append((s, e, "\n".join(
                 f"[{base.fmt_ts(t)}] {x}" for t, x in part)))
