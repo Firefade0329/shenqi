@@ -68715,6 +68715,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "后来更新加了无敌",
+      "time": "02:49:42",
+      "t_start": 10182,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -69080,7 +69089,7 @@
       "citation_status": "resolved_atom"
      },
      {
-      "text": "那他就是只能阻挡一个",
+      "text": "首次升级 阻挡一名敌人 那他就是只能阻挡一个",
       "time": "03:09:57",
       "t_start": 11397,
       "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
@@ -69305,11 +69314,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
-   "text": "涉及对象：敌人的近战攻击与远程索敌\n触发条件：universal\n机制：单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
+   "text": "涉及对象：敌人的近战攻击与远程索敌\n触发条件：「近战攻击」指敌人被阻挡后对阻挡者的攻击\n机制：单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
    "metadata": {
     "claim": "单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
     "subject": "敌人的近战攻击与远程索敌",
-    "condition": "universal",
+    "condition": "「近战攻击」指敌人被阻挡后对阻挡者的攻击",
     "category": "索敌",
     "scope": "universal",
     "scope_zh": "通用",
@@ -69522,11 +69531,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
-   "text": "涉及对象：娜斯提二技能的装置\n触发条件：上线前按宣传视频测算；回血间隔只适用于装置未激活时\n机制：娜斯提二技能的装置在未激活时约每5秒回复1点生命值；激活后不再回复生命值。",
+   "text": "涉及对象：娜斯提二技能的装置\n触发条件：上线前按宣传视频测算；装置未激活时，激活的装置不再回复生命值\n机制：娜斯提二技能的装置约每5秒回复1点生命值。",
    "metadata": {
-    "claim": "娜斯提二技能的装置在未激活时约每5秒回复1点生命值；激活后不再回复生命值。",
+    "claim": "娜斯提二技能的装置约每5秒回复1点生命值。",
     "subject": "娜斯提二技能的装置",
-    "condition": "上线前按宣传视频测算；回血间隔只适用于装置未激活时",
+    "condition": "上线前按宣传视频测算；装置未激活时，激活的装置不再回复生命值",
     "category": "技力",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",

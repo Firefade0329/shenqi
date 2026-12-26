@@ -153081,6 +153081,28 @@
       }
      ],
      "_upstream_quote": "对升息那一套是有孤立来着 他们回不了血"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "后来更新加了无敌",
+       "t_start": 10182,
+       "t_end": 10187,
+       "t_start_upstream": 10182,
+       "t_start_line": 10182,
+       "t_line_label": "02:49:42"
+      }
+     ],
+     "_upstream_quote": "后来更新加了无敌"
     }
    ],
    "source_files": [
@@ -153251,14 +153273,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。",
+    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。 审核意见：注明名称未核对。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。",
+    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。 审核意见：注明名称未核对。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -153842,7 +153864,7 @@
        "t_line_label": "03:09:49"
       },
       {
-       "text": "那他就是只能阻挡一个",
+       "text": "首次升级 阻挡一名敌人 那他就是只能阻挡一个",
        "t_start": 11397,
        "t_end": 11409,
        "t_start_upstream": 11397,
@@ -153912,14 +153934,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。",
+    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。 审核意见：引文向前延长到「首次升级」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。",
+    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。 审核意见：引文向前延长到「首次升级」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -154358,7 +154380,7 @@
    "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
    "claim": "单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
    "subject": "敌人的近战攻击与远程索敌",
-   "condition": "universal",
+   "condition": "「近战攻击」指敌人被阻挡后对阻挡者的攻击",
    "scope": "universal",
    "category": "索敌",
    "recorded_ym": "2025-12",
@@ -154435,14 +154457,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。",
+    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。 审核意见：近战攻击的前提写进条件。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。",
+    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。 审核意见：近战攻击的前提写进条件。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -154512,14 +154534,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。",
+    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。 审核意见：注明例子来源。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。",
+    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。 审核意见：注明例子来源。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -154790,9 +154812,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
-   "claim": "娜斯提二技能的装置在未激活时约每5秒回复1点生命值；激活后不再回复生命值。",
+   "claim": "娜斯提二技能的装置约每5秒回复1点生命值。",
    "subject": "娜斯提二技能的装置",
-   "condition": "上线前按宣传视频测算；回血间隔只适用于装置未激活时",
+   "condition": "上线前按宣传视频测算；装置未激活时，激活的装置不再回复生命值",
    "scope": "entity_mechanism",
    "category": "技力",
    "recorded_ym": "2025-12",
@@ -155205,14 +155227,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。",
+    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。 审核意见：注明讨论对象。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。",
+    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。 审核意见：注明讨论对象。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
