@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_014",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "3ab2932dce6424d0d13035ea2160253fb3a74c441ae6d4cb2d8e4c20c72cfba3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "为崖作伥的教练出生之后，在自身所在格子的中心往下零点几格处有一个路径点，所以开局会往下走两步，因此能被挤下坑。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_093:c01（冲浪教练出生位置下方 0.06 格处有路径点，刚好超出 0.05 格的到达判定，所以开局会往下走，可以直接挤下坑）。本场「0.60.06格」是口误后改口，与 0.06 一致，没有矛盾。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

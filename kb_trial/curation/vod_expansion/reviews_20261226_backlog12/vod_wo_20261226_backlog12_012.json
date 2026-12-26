@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_012",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "4b5f366d2ea0e6260e7ea4a11ab5493b00e060c29c12ad93b35dfd023748d3a5",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "电弧的战斗精通二在某一关不生效之后，剩下的图好像就一直不触发；弹幕确认遇到的是同样的现象。",
+      "verdict": "pending",
+      "reason": "与第七批工单 138 c01、第八批工单 015 c01（均为 pending）是同一个 bug：电弧在肉鸽里会丢失战斗精通。本场主播只是「我记得好像是」，由弹幕附和，并说「我确实也不能解释」。本条多出的线索是丢失后本局剩下的图一直不恢复，且不限于五层。缺：触发条件、是否只限借助战或临时招募的电弧（BV1hL8SznEag_p2 与 BV1rchxziEgz_p5 说法不一）、「一直不触发」的实测、后来是否修复。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_032",
+  "batch": "20261226_backlog12",
+  "stem": "BV1tp8Sz1ELy_p1_31409438863",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "048190e930492d261710bfccbf25da6cb66f668ef9f11ee401c8114646eda8f1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "车放乘客时以车的死亡位置为中心，在0.4边长正方形内随机下人，落在坑里才会下去",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01，数值和范围完全相同。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "车下坑后，车上放出的人50%概率跟着下去、50%不下去",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_003:c01，那条还写明了50%成立的条件是车正好在坑的边缘入坑，本条缺这个条件。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

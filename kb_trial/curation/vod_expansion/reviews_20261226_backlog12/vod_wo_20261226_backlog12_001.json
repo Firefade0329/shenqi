@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_001",
+  "batch": "20261226_backlog12",
+  "stem": "BV1fM8gzQEbo_p1_31319392314",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "85f497bf0c4151231a375eca614b2aa66f85a268097fa771f7fdb140c608bc57",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播当场打的关卡（同场后文逐字稿写作「维崖作娼」「维牙座舱」）里，有九个怪会自己下坑，但一旦上了车就不行",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_010:c01（为崖有九个酒鬼会自己走进坑，条件是没有被车装走）已含「九个会自己下坑」和「不能上车」两点，且给出了各波数量。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

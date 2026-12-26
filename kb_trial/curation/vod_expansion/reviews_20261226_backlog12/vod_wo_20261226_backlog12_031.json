@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_031",
+  "batch": "20261226_backlog12",
+  "stem": "BV1tp8Sz1ELy_p1_31409438863",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "262cc95defef123a6578b0d7d67633c941089e7505f4a5986afbabfe99c1abc3",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "安洁莉娜的三技能没有浮空效果，对敌人的作用只有攻击伤害、停顿和失重（重量减一）。",
+      "subject": "安洁莉娜的三技能",
+      "condition": "不计集成战略（肉鸽）里藏品等额外效果",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "杰哥没有浮空啊 你肉鸽打多了 杰哥没有浮空",
+          "t_start": 2201,
+          "t_end": 2221
+        },
+        {
+          "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力 重力减一 重力减一",
+          "t_start": 2245,
+          "t_end": 2263
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "text": "相信博士们都还记得 安洁莉娜标志性的反重力能力吧",
+          "t_start": 1098,
+          "t_end": 1108
+        }
+      ],
+      "reason": "弹幕以为她能浮空，主播当场否定并说明三技能的实际效果，属于闭合的勘误。「杰哥」是「洁哥」的听写，实体表里「洁哥」是安洁莉娜的别名；录播在2025年8月1日，予愿安洁莉娜到2026年7月25日的官方直播才介绍，这里不会混淆。「杰哥三」即三技能。「重力减一」指重量等级减一，即失重。库内没有安洁莉娜三技能效果的条目，也没有与之矛盾的条目。 第九批退回后自查：「只有攻击、停顿和失重」脱离语境会读成技能不改变攻击力和范围，改成只说对敌人的作用。",
+      "limitations": [
+        "「重力减一」是主播原话，命题按游戏用语写成重量减一",
+        "没有说肉鸽里的浮空来自哪件藏品",
+        "不适用于予愿安洁莉娜"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

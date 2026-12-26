@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_021",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p3_31284528562",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "e56adf9e75d04cae8929eff9357f947548d80cdb72cd3ed9df5f085d5e692235",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在选定的点给车挤一帧位移，可以调控车在哪个点触发避障判定，从而改变避障轴；可控，不是概率",
+      "verdict": "reject",
+      "reason": "重复：要换避障线必须让敌人坐标实际变化、使判定避障的坐标点改变，已有 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_121:c02；多挤一帧距离就多调一帧避障已有 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_124:c01。「可控，不是概率」是这两条的直接推论，后半句「可能只有我可以控到这种程度」是自评。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "三条避障轴里只有一个能往上挤入坑的点；每辆车要先在右上角挤一下，再到左下角找正中的帧挤上去",
+      "verdict": "reject",
+      "reason": "前半句与 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_112:c02（三条避障线里只有一条能进坑）重复；后半句是这张图这套轴的站位，而且主播后来的说法是只有左下、左上两辆车要调避障线，其余车不用（vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_123:c01），以后来的为准。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

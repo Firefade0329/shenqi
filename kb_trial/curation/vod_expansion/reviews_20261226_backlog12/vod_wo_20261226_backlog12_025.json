@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_025",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p3_31284528562",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "da83e3b86becd69848c8f3d1894514a8690824ac8ebcde17deabbd401489452d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "车入坑后原地投放的乘客初始帧就在坑里，出来时已经入坑，还没有移动",
+      "verdict": "reject",
+      "reason": "前提「车非正常死亡就把乘客投在原地」来自弹幕（15:50、17:53、23:50 都是在念弹幕或复述弹幕），主播当场没有验证，还反问「为什么还是会有没死的」。主播之后在7月28日、7月31日、8月1日、8月3日的录播里都改回「以车的死亡位置为中心、0.4边长正方形内随机放人」，已收 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01。以后来的说法为准。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

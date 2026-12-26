@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_002",
+  "batch": "20261226_backlog12",
+  "stem": "BV1fM8gzQEbo_p1_31319392314",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "6209d60e74b818f4e01440844f968a4bde0924c8418fd6c1ea55cc50bf25c0f7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播给当场打的关卡（同场逐字稿写作「维崖作娼」「维牙座舱」）排轴时，把二车的时间拆成：出生55×30，加出生延迟21帧（第一个车的出生延迟是11帧），再走673帧，之后再走881帧",
+      "verdict": "reject",
+      "reason": "只对为崖这一套轴有用的出生与行走帧数；主播凭记忆复盘（「我记着」「应该没有错」），行走的起止点也没有交代，脱离这套轴不能复用。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

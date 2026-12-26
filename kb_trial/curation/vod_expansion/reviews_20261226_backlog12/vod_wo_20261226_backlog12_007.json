@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_007",
+  "batch": "20261226_backlog12",
+  "stem": "BV1fM8gzQEbo_p1_31319392314",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "1d2ffce8c5709c7923426ae8cc0cb3ac110a9d7f5ea5bcdbeb9317536c0da70a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "界园「卯」岁时的1%眩晕是在我方单位造成伤害后触发：造成伤害后有1%概率眩晕1秒。",
+      "verdict": "reject",
+      "reason": "跨录播核对：整条重复。库内 backlog07_104:c03 的结论是「持有界园「卯」岁时，我方单位自己有1%的概率晕1秒」，条件已经是「界园肉鸽，持有「卯」岁时；我方单位造成伤害后」，佐证也已含本卡的 BV1fM8gzQEbo_p1 [49:32]「我方单位造成伤害后有1%概率眩晕一秒」和 [1:00:39]。本卡限制说的「本条补充触发时机」已经过时，结论没有新增内容。本卡限制里「没有实测」「多段伤害是否每段判定没有交代」「是否造成伤害的那个单位自己晕没有写明」三点，那条若没有，可以并过去。",
+      "duplicate_of": [
+        "vod_expansion:20261226_backlog07:BV1rchxziEgz_p2_31429887457:vod_wo_20261226_backlog07_104:c03"
+      ]
+    }
+  ],
+  "review_note": "保留 1 条，排除 0 条；已看引文前后语境并查重。"
+}

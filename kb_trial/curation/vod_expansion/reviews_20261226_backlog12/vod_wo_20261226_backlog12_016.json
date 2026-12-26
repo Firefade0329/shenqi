@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_016",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "ca1f8153ca5b02d7cd2d8646c7cfdaf36e6d8e0d3596ef284534da23ef72d22e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "为崖作伥的第一辆车在开局五秒出生。",
+      "verdict": "reject",
+      "reason": "单个关卡一辆车的出生时间，查地图数据可得，只对这套轴有用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播给为崖作伥挤第一辆车算的轴是：车出生之后673帧下部署，约22.4秒。",
+      "verdict": "reject",
+      "reason": "只对为崖这一套轴有用的部署帧数；主播凭记忆说出，说的时候还没有试成，也没有说部署哪个干员。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

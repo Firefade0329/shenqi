@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_011",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p1_31284463292",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "499f26c5be38fa72bd0b5c9ad0cabbcdd6eec5d882a644997d18e09d7dec25f2",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "为崖作伥挤车入坑的操作精度要求很高，要按帧操作，不好复刻；主播算下来基本上都要两次才能挤下去。",
+      "verdict": "reject",
+      "reason": "前半句是对操作难度的感想；「都要两次挤下去」是还没有试成功时的计算，也没有说是哪辆车，后来的打法是各车分别处理（库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_114:c01）。只对这一关有用。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

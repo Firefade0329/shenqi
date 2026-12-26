@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_024",
+  "batch": "20261226_backlog12",
+  "stem": "BV1JX8WzFEUU_p3_31284528562",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:29Z",
+  "source_sha256": "df02398b9b2e66234d02651e7ffcb45cf6f0b580fb571919e044a434996809c8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播感觉只坑了两车人，六个怪就全部下坑，觉得没道理",
+      "verdict": "reject",
+      "reason": "一次对局的观感（「我感觉」），没有得出机制结论（闸门4）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播记得有视频里同一张图、同一辆车被挤下坑后车里的人没有下去",
+      "verdict": "reject",
+      "reason": "凭记忆转述别的视频，不是当场验证（闸门4）；乘客可能不下坑的机制已有 vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

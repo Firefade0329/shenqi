@@ -1,0 +1,89 @@
+{
+  "batch": "20261226_backlog12",
+  "recordings": {
+    "BV1fM8gzQEbo": "【神奇】凹一下电弧全员界园入坑奖励图│20250727直播",
+    "BV1JX8WzFEUU": "【神奇】凹一下电弧全员界园入坑奖励图│20250725直播",
+    "BV1tp8Sz1ELy": "【神奇】凹一下电弧全员界园入坑奖励图│20250730直播"
+  },
+  "stems": [
+    "BV1JX8WzFEUU_p1_31284463292",
+    "BV1JX8WzFEUU_p2_31284528171",
+    "BV1JX8WzFEUU_p3_31284528562",
+    "BV1fM8gzQEbo_p1_31319392314",
+    "BV1tp8Sz1ELy_p1_31409438863",
+    "BV1tp8Sz1ELy_p2_31409441610",
+    "BV1tp8Sz1ELy_p3_31409442602"
+  ],
+  "purpose": "旧录播积压第十二批：界园「为崖」全员入坑的三场实战",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 38,
+    "candidates": 50,
+    "verdicts": {
+      "reject": 42,
+      "pending": 5,
+      "keep": 3
+    },
+    "converge_errors": 0,
+    "approved_entries": 3,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 3 张，合并或撤下 0 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 2 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 2 张"
+  },
+  "counts": {
+    "BV1JX8WzFEUU_p1_31284463292": {
+      "chapters": 17,
+      "claims": 12,
+      "atoms": 17
+    },
+    "BV1JX8WzFEUU_p2_31284528171": {
+      "chapters": 4,
+      "claims": 2,
+      "atoms": 8
+    },
+    "BV1JX8WzFEUU_p3_31284528562": {
+      "chapters": 8,
+      "claims": 8,
+      "atoms": 16
+    },
+    "BV1fM8gzQEbo_p1_31319392314": {
+      "chapters": 8,
+      "claims": 11,
+      "atoms": 13
+    },
+    "BV1tp8Sz1ELy_p1_31409438863": {
+      "chapters": 8,
+      "claims": 13,
+      "atoms": 19
+    },
+    "BV1tp8Sz1ELy_p2_31409441610": {
+      "chapters": 5,
+      "claims": 2,
+      "atoms": 4
+    },
+    "BV1tp8Sz1ELy_p3_31409442602": {
+      "chapters": 2,
+      "claims": 0,
+      "atoms": 0
+    }
+  },
+  "notes": [
+    "三场都是反复凹同一关的实战，绝大多数是当局的轴和读数，没有收。",
+    "BV1tp8Sz1ELy P3 没有抽到机制内容，0 张卡。"
+  ],
+  "followups": [
+    "017/c01 费用条读数 2N+1 是回费减半还是显示帧率造成，缺对照"
+  ]
+}

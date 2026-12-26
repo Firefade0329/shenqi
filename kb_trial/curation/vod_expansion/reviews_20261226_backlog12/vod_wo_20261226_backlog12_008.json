@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog12_008",
+  "batch": "20261226_backlog12",
+  "stem": "BV1fM8gzQEbo_p1_31319392314",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:30:17Z",
+  "source_sha256": "3066825acd287759234aa419ab4f788dfd44576aef2f95536ef109814f1bc3af",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播第二把带着「我方单位造成伤害后有1%概率眩晕一秒」的四层效果，用召唤物（原文写作「戴吾」）挡车时看到戴吾晕了，主播归到1%眩晕上",
+      "verdict": "reject",
+      "reason": "单次观察，原话是问句「是不是晕了」。「1%眩晕会让电弧的召唤物中招」已在 vod_expansion:20261226_backlog07:BV1rchxziEgz_p2_31429887457:vod_wo_20261226_backlog07_104:c03；触发时机已在本批工单 007 c01 保留。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}
