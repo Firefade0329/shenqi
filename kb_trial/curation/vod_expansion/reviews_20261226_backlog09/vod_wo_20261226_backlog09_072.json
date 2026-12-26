@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_072",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "44f18b7c376eabf99a5e0d843b89c773f5b3b6da25e91d2302ba6eaf272bbb2d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "数12个攻击间隔得7.5、再乘四得30，判断三技能加60攻速",
+   "verdict": "reject",
+   "reason": "说话人是主播。12 个间隔平均 7.5 帧（四倍速画面），乘四还原为 30 帧，正好等于 48÷1.6，推算能对上；但这是一次对视频的读数过程，结论「应该就是加60攻速」与工单 081 c01（主播小结「挂攻速确定是60」）相同，只留 081，本条的推算写进 081 的理由。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

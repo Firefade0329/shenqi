@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_036",
+ "stem": "BV1UVeV66E7p_p3_41896971328",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "55b98d6c3d8c4125790948b820a1d5fd8ff8ee7dfef408e0758709874cf6c181",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "犬之江的效果在结城理切形态时会被清掉，随后又会重新挂上。",
+   "verdict": "reject",
+   "reason": "与工单 039 c02 是同一现象，约17分钟后主播又测了一次并放宽了说法（「可以保留 至少可以被清了 重上」），以后测的为准，合并到 039 c02 待定。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

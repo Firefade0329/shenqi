@@ -1,0 +1,62 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog09_098",
+  "stem": "BV1iHtR69E7E_p3_41551136503",
+  "batch": "20261226_backlog09",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:05:44Z",
+  "source_sha256": "2c5bc8fb5919cc9d70b1596e625b377607cd52f77597060168bb9df746765c97",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "结城理的三技能相当于有两条命，第一条命被打死后，切换到第二条命的过程中约有0.7秒无敌。",
+      "subject": "结城理三技能的两段替身切换",
+      "condition": "结城理使用三技能，第一条命被打死时",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "而且是两条命 两条命 两条命中间还有0.7秒的无敌 第一条命打死了之后",
+          "t_start": 1819,
+          "t_end": 1831
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iHtR69E7E_p3_41551136503",
+          "text": "带三技能是很难死的",
+          "t_start": 1774,
+          "t_end": 1783
+        },
+        {
+          "stem": "BV1iHtR69E7E_p2_41550219361",
+          "text": "转阶段动画持续约0.6到0.7S",
+          "t_start": 2208,
+          "t_end": 2223
+        },
+        {
+          "stem": "BV1iHtR69E7E_p2_41550219361",
+          "text": "这里才正式开始 这中间还是无敌的",
+          "t_start": 6004,
+          "t_end": 6014
+        }
+      ],
+      "reason": "主播答弹幕时的自己说法。0.7 秒来自第二P对宣传视频逐帧读出的「约0.6到0.7S」，不是进游戏实测，所以命题写「约」，来源写进条件。工单 074 只说动画时长，本条新增的是中间无敌。 第六批退回后按同一标准自查：条件里的出处说明移到限制。",
+      "limitations": [
+        "上线前看宣传视频估的，后来的录播里没有找到复测",
+        "「两条命」是主播的说法，指前后两段替身"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "肉鸽里结城理三技能的第二条命有约700的hps。",
+      "verdict": "reject",
+      "reason": "700 是由宣传视频的 586 乘肉鸽加成口算的数，练度不明，属于单纯的数值估算。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

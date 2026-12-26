@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_018",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "a1c0fd0a9688e651930440cd2a4036a893e680d1b47e6aa879ec72bf91f5e7f3",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "集成战略中防御力+8%的藏品与科技树的防御力+20%处在同一个局外区间：结城理面板防御253，两者同区相加后进图取整得324，局内实测324吻合，说明这个藏品是局外加成。",
+   "verdict": "reject",
+   "reason": "结论已被库内条目覆盖：vod_wo_vod_b2_303:c01（藏品「所有防御加6%」这类基础效果是局外、进藏品加算区间）和 vod_wo_vod_b2_300:c01（局外藏品与科技树同区加算）。本条是同一规则的一次验算（253×1.28＝323.84，进图取整324），数值吻合，但没有新增规则，藏品名也没有念出。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "集成战略中与科技树同一区间的藏品加成是局外加成，不在重生清Buff能清掉的范围内。",
+   "verdict": "reject",
+   "reason": "与库内 fc1:状态效果-21-3#r0 完全重复，连引文都是同一行（第二P 01:25:44）；局外藏品与科技树同区见 vod_wo_vod_b2_300:c01。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

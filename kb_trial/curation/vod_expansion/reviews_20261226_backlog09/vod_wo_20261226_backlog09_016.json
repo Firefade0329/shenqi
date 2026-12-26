@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_016",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "e8ec0406e75095b4b4bf3f200bc7cf0cadb0bb0777d672e92cd2817136c759e8",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "刷材料掉落、抽卡这类概率结果由服务端运算好再下发给客户端，本地解包得不到这些数据，只能靠MAA上报结果之类的样本统计来测概率。",
+   "verdict": "reject",
+   "reason": "讲的是服务端与解包、数据统计的情况，不是战斗机制，属于不收的内容。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

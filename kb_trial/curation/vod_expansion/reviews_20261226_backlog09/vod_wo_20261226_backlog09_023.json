@@ -1,0 +1,22 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog09_023",
+  "stem": "BV1UVeV66E7p_p2_41896773967",
+  "batch": "20261226_backlog09",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:05:27Z",
+  "source_sha256": "f235a067c3ec23860593e97c09452cdad547485a875b4dec1c2facc09438ea7b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "结城理切形态后，藏品「疗养卡」给的攻速+40仍然生效，不会因切形态丢失。",
+      "verdict": "reject",
+      "reason": "疗养卡在干员重生（切形态）后同样触发，库里已有；这里只多一个 +40 的面板数值。",
+      "duplicate_of": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_294:c01"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

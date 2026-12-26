@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_001",
+ "stem": "BV1UVeV66E7p_p1_41896578635",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "4e42e512c7af1e338cc4a349d9abc4b0da4a6c1e54ea45fcdabbd700ace251d9",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理重生清Buff时，属于局外加成的肉鸽藏品不会被清掉，也不会失效。",
+   "verdict": "reject",
+   "reason": "与库内 fc1:状态效果-21-3#r0（重生清Buff能清的东西不包括局外）结论相同；局外 Buff 在局内不变化另见 vod_wo_vod_b2_291:c01。本段是主播翻图鉴时的口头判断，没有新增信息。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "肉鸽藏品袖刃突破、袖刃研磨属于局外加成。",
+   "verdict": "reject",
+   "reason": "主播翻图鉴时逐个口头归类，没有实测；「袖刃突破」「袖刃可视精密」「袖刃研磨」是听写结果，实体表里查不到，藏品名无法确认。局外加成不被清的通则库内已有（fc1:状态效果-21-3#r0）。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "肉鸽藏品湖中神盾属于局内效果，结城理重生时会不会被清需要实测。",
+   "verdict": "reject",
+   "reason": "命题后半句是「需要实测」，不是结论。前半句依据是「我不确定这个是局内还是局外 但是得看一下湖中神盾 这个肯定是局内的」，指代含混且未实测；后来 01:32:16 主播说「我神盾破了 看个屁呀」，这项测试没有得出结果。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

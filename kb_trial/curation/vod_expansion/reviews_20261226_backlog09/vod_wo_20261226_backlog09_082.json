@@ -1,0 +1,64 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog09_082",
+  "stem": "BV1iHtR69E7E_p2_41550219361",
+  "batch": "20261226_backlog09",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:05:03Z",
+  "source_sha256": "4d94d2b303c6759c251b0f0cf2ce11815821c4b3353e6cc2eeaf17475159a20c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "结城理二技能的恐惧持续1.5秒。",
+      "subject": "结城理二技能的恐惧",
+      "condition": "二技能攻击触发恐惧时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "另外恐惧是1.5秒 可以确定",
+          "t_start": 5092,
+          "t_end": 5104
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iHtR69E7E_p2_41550219361",
+          "text": "二技能斩杀线完事了 恐惧概率时长 这些完事了",
+          "t_start": 5826,
+          "t_end": 5845
+        },
+        {
+          "stem": "BV1iHtR69E7E_p3_41551136503",
+          "text": "很难想象什么时候会用上二",
+          "t_start": 263,
+          "t_end": 267
+        },
+        {
+          "stem": "BV1iHtR69E7E_p3_41551136503",
+          "text": "1.5秒的恐惧并不是一个好东西",
+          "t_start": 267,
+          "t_end": 274
+        }
+      ],
+      "reason": "说话人是主播，「可以确定」是他自己的话。01:17:25 第一次量时只说「一秒到1.5秒之间」，继续看完视频后才定为 1.5 秒；P3 算总伤时仍用 1.5 秒，后面几天的录播没有改口。「二技能」由佐证补上。候选条件里的读数来源改写为「按技能介绍视频测算」。库内没有相同条目。 第六批退回后按同一标准自查：条件里的出处说明移到限制。",
+      "limitations": [
+        "从技能介绍视频量帧得出，不是进游戏实测；P1 01:45:17 主播说过二技能演示视频速度不均匀，不适合度量时间。",
+        "只收时长。恐惧概率视频里数出约 50%，2026-09-05 录播 BV1kqt26rEGB_p1 02:35 又说「这个恐惧也是35概率」，两者不一致，没有写进命题。",
+        "技能等级没有交代。",
+        "上线前测算。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "统计恐惧概率时，直接被打死的敌人不算样本",
+      "verdict": "reject",
+      "reason": "讲的是主播数视频时的统计方法，不是游戏机制。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

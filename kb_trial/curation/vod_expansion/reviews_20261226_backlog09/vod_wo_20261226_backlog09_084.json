@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_084",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "b330b18f29c217e3b76f424ae12a775c7735c02db54d57a1b56cb3972668331c",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "二技能斩杀线在2.16到4.66之间",
+   "verdict": "pending",
+   "reason": "说话人是主播，由介绍视频推算。上下限的来历能还原：大盾 12000 血，挨两下 4188 后剩 3624，恐惧即被斩杀；挨一下后剩 7812，恐惧却没死；分别除以演示攻击力 1675 得 2.16 和 4.66，即斩杀线在攻击力的 2.16 倍到 4.66 倍之间。但主播自己说「这范围也太宽了」，01:36:16 又说「250~450之间」，01:36:55 说「这个斩杀线太模糊了」，后面几天的录播也没有给出准确值。缺：二技能斩杀线的准确攻击力倍率（游戏内技能描述或实测）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

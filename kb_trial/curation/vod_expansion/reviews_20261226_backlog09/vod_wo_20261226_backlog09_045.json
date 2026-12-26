@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_045",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "d9f486f4b6af12d00faab7dca044eebd5f02ea2a8f07de84498327d8b4770a55",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的停顿在开替身时触发。",
+   "verdict": "reject",
+   "reason": "主播照着官方介绍记笔记，内容是官方文案「每次进入替身状态时停顿周围敌人」的转述，没有验证。主播在 P2 看视频时又认为三技能只有第一次切换有停顿、之后切替身不停顿（工单 085，未定论），与「每次」不同；开技能时停顿的范围见工单 086。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "结城理替身时攻击间隔增大、攻击力提升、生命值提升。",
+   "verdict": "reject",
+   "reason": "只有方向没有数值，主播当时还不知道具体数字。有数值的版本已写进 059/c01（攻击力、生命值）和 067/c01（攻击间隔）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

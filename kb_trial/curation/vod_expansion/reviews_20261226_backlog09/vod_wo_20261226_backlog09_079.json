@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_079",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "de806ebd0750dd7b5821627683a9f34eb0e254d7e2e399526fbccc94aeee1ac5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "按无动画逻辑推俄尔普斯治疗：前摇超过0.8秒就必定烫两下才抬手",
+   "verdict": "reject",
+   "reason": "整条推演建立在「如果是无动画逻辑」上，主播没有证实，视频表现也与推演不符。BV1qReG6XE6W_p3 01:32:23 主播看动画列表时说三技能有攻击动画，前提大概率不成立。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "俄尔普斯治疗前摇一处小于0.8、一处看起来是一",
+   "verdict": "reject",
+   "reason": "只是对介绍视频的两处矛盾读数，主播没有得出前摇是多少，58:08 也说「总感觉视频并不稳定」。没有可复用的结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

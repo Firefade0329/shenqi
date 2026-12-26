@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_066",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "0167b1833f32a1d5f6035f6c21ce2fff6b3e732a5119b54c00da087b59c97732",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "技能演示视频里结城理的3853、1005、4188、586四个数字，与主播推出的攻击力和倍率都能合上。",
+   "verdict": "reject",
+   "reason": "主播对自己反推结果的一次核对，没有独立结论；已作为佐证用在 062/c01。引文里数字是连在一起的听写错字。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

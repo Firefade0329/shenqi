@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_054",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "2c61b4aebfd6e9ac33cf99b914fdd2a7b759ba88d1595ed6f02f3549339a8ab5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "反推两个伤害或治疗数字的倍率比例时，先把显示的整数放回取整前的上下限（如1005取1004.5到1005.5，586取585.5到586.5），再用两个数的上下限交叉相除；算出的上下限之间有整数的候选保留，没有整数的不保留。",
+   "verdict": "reject",
+   "reason": "讲的是在表格里反推倍率的计算方法，不是游戏机制；也依赖「倍率是整百分比」这个没有验证的前提。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

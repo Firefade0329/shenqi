@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_068",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "b1239af8b0a792c35a6834c39eddc985734d94d94aeda9b0dcc2772d668ef8ce",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "鹰角的结城理二技能演示视频是二倍速：移动速度0.8的血翼在画面里一秒走了1.6格。主播自己又以二倍速播放，叠起来是四倍速。",
+   "verdict": "reject",
+   "reason": "只说明这一段演示视频的倍速，是量视频时的中间步骤，不是游戏机制；主播随后在 [01:45:17] 又说这个视频各处速度不均匀、不只是二倍速的问题。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
