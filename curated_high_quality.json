@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2519,
+ "entry_count": 2518,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2519,
+  "released": 2518,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,13 +900,13 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1131,
+  "vod_expansion_reverified": 1130,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
    "20261226_backlog03": 29,
    "20261226_backlog04": 38,
-   "20261226_backlog05": 62,
+   "20261226_backlog05": 61,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1066,12 +1066,11 @@
  "vod_expansion_manifest_20261226_backlog05": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog05.json",
   "manifest_status": "approved",
-  "appended": 62,
+  "appended": 61,
   "entry_ids": [
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_004:c01",
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_006:c01",
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_007:c01",
-   "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01",
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_010:c01",
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_016:c01",
    "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_017:c02",
@@ -155659,7 +155658,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_007:c01",
-   "claim": "望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；开技能时获得八枚棋子；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+   "claim": "望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
    "subject": "望三技能",
    "condition": "上线前按公布的技能文案",
    "scope": "entity_mechanism",
@@ -155688,14 +155687,6 @@
        "t_start_upstream": 1264,
        "t_start_line": 1264,
        "t_line_label": "21:04"
-      },
-      {
-       "text": "就是开技能是先获得八枚",
-       "t_start": 1394,
-       "t_end": 1411,
-       "t_start_upstream": 1394,
-       "t_start_line": 1394,
-       "t_line_label": "23:14"
       },
       {
        "text": "你每你在技能期间下一个 他周围会跟一个",
@@ -155844,165 +155835,20 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播逐项核对公布文案后说「这都没问题」。「法伤停止」按「法伤，停止攻击」理解。超出持有上限的棋子会被放出去，库内已有（qq_expansion:w001181:c04），不再写入。 提交前自查：「一天赋额外部署至多三枚」漏写触发前提：要在手动部署棋子时才会额外部署（S2 [1452]「手动部署棋子时……第一天赋额外至多部署」）。原句也没有写受跟棋同时在场上限限制，085/c01 给出了这个例外。 交审前依据检查：「技能期间手动部署棋子时」才额外部署，这半句只在另一场录播的佐证里；本场主播自己也讲过，补为引文。",
+    "reason": "主播逐项核对公布文案后说「这都没问题」。「法伤停止」按「法伤，停止攻击」理解。超出持有上限的棋子会被放出去，库内已有（qq_expansion:w001181:c04），不再写入。 提交前自查：「一天赋额外部署至多三枚」漏写触发前提：要在手动部署棋子时才会额外部署（S2 [1452]「手动部署棋子时……第一天赋额外至多部署」）。原句也没有写受跟棋同时在场上限限制，085/c01 给出了这个例外。 交审前依据检查：「技能期间手动部署棋子时」才额外部署，这半句只在另一场录播的佐证里；本场主播自己也讲过，补为引文。 审核退回后修改：八枚与 143/c01 重复，从这张去掉。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播逐项核对公布文案后说「这都没问题」。「法伤停止」按「法伤，停止攻击」理解。超出持有上限的棋子会被放出去，库内已有（qq_expansion:w001181:c04），不再写入。 提交前自查：「一天赋额外部署至多三枚」漏写触发前提：要在手动部署棋子时才会额外部署（S2 [1452]「手动部署棋子时……第一天赋额外至多部署」）。原句也没有写受跟棋同时在场上限限制，085/c01 给出了这个例外。 交审前依据检查：「技能期间手动部署棋子时」才额外部署，这半句只在另一场录播的佐证里；本场主播自己也讲过，补为引文。",
+    "reason": "主播逐项核对公布文案后说「这都没问题」。「法伤停止」按「法伤，停止攻击」理解。超出持有上限的棋子会被放出去，库内已有（qq_expansion:w001181:c04），不再写入。 提交前自查：「一天赋额外部署至多三枚」漏写触发前提：要在手动部署棋子时才会额外部署（S2 [1452]「手动部署棋子时……第一天赋额外至多部署」）。原句也没有写受跟棋同时在场上限限制，085/c01 给出了这个例外。 交审前依据检查：「技能期间手动部署棋子时」才额外部署，这半句只在另一场录播的佐证里；本场主播自己也讲过，补为引文。 审核退回后修改：八枚与 143/c01 重复，从这张去掉。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
     "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog05/vod_wo_20261226_backlog05_007.json",
-    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog05.json",
-    "reviewer_model": "claude-opus-5-6"
-   }
-  },
-  {
-   "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01",
-   "claim": "望三技能期间没有一天赋跟棋时，手动下一枚棋子只会额外带出三枚；如果直接下在敌人脚下落地就炸，会有一枚棋子只吃到两层增伤、叠不满。想让棋子都叠满，要提前在旁边埋好棋子。",
-   "subject": "望三技能期间手动部署的棋子",
-   "condition": "没有一天赋的跟棋；棋子落地立刻触发；周围没有提前埋好的棋子",
-   "scope": "entity_mechanism",
-   "category": "技能机制",
-   "recorded_ym": "2026-02",
-   "source_layer": "官方AI字幕",
-   "source_layers": [
-    "official"
-   ],
-   "track": "vod_official",
-   "citations": [
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01",
-     "status": "resolved_atom",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "因为只有三枚棋子",
-       "t_start": 1290,
-       "t_end": 1306,
-       "t_start_upstream": 1290,
-       "t_start_line": 1290,
-       "t_line_label": "21:30"
-      },
-      {
-       "text": "这三枚可以吃满 但是这一枚的话他这样直接炸 这枚将直接炸的话 他只能吃两层 他的层数吃的不满 所以正常使用的话还是得埋雷",
-       "t_start": 1306,
-       "t_end": 1319,
-       "t_start_upstream": 1306,
-       "t_start_line": 1306,
-       "t_line_label": "21:46"
-      },
-      {
-       "text": "就是说我在这里也下一个对吧 这样的话他们所有人就都能吃满了",
-       "t_start": 1319,
-       "t_end": 1334,
-       "t_start_upstream": 1319,
-       "t_start_line": 1319,
-       "t_line_label": "21:59"
-      },
-      {
-       "text": "但是如果在消耗完之后 你下一个只能跟三个 然后就会有一个吃不满层",
-       "t_start": 12273,
-       "t_end": 12285,
-       "t_start_upstream": 12273,
-       "t_start_line": 12273,
-       "t_line_label": "03:24:33"
-      },
-      {
-       "text": "肯定是希望这些直接下在敌人脚下 落地就炸对吧",
-       "t_start": 12285,
-       "t_end": 12293,
-       "t_start_upstream": 12285,
-       "t_start_line": 12285,
-       "t_line_label": "03:24:45"
-      }
-     ],
-     "_upstream_quote": "因为只有三枚棋子"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01#corroboration1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "望总伤少了5万 为什么少5万 是因为那个我们不算42雷 我们算28雷了",
-       "t_start": 3002,
-       "t_end": 3018,
-       "t_start_upstream": 3002,
-       "t_start_line": 3002,
-       "t_line_label": "50:02"
-      }
-     ],
-     "_upstream_quote": "望总伤少了5万 为什么少5万 是因为那个我们不算42雷 我们算28雷了"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "而在三技能期间 望可以额外部署至多四枚棋子",
-       "t_start": 10552,
-       "t_end": 10558,
-       "t_start_upstream": 10552,
-       "t_start_line": 10552,
-       "t_line_label": "02:55:52"
-      }
-     ],
-     "_upstream_quote": "而在三技能期间 望可以额外部署至多四枚棋子"
-    }
-   ],
-   "source_files": [
-    "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt"
-   ],
-   "origin": {
-    "batch": "20261226_backlog05",
-    "stem": "BV1yaFXz3EYN_p1_35969370675",
-    "workorder_id": "vod_wo_20261226_backlog05_009",
-    "trial_doc_id": "vod_wo_20261226_backlog05_009",
-    "trial_rule_idx": "c01",
-    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog05.json",
-    "card_section": "规则"
-   },
-   "review": {
-    "status": "agent_verified",
-    "reviewer_model": "claude-opus-5-6",
-    "reason": "原候选把吃不满的那枚写成手动下的那枚，原文「这一枚」指着画面说，看不出是哪枚，因此改写成「有一枚」，与 [03:24:33] 的说法一致。 交审前依据检查：「没有跟棋时只带出三枚」「直接下在敌人脚下」在引文里看不到，只有佐证支撑；本场主播自己说过，提为引文。",
-    "not_authoritative": true
-   },
-   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
-   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
-   "evidence_review": {
-    "status": "supported",
-    "reason": "原候选把吃不满的那枚写成手动下的那枚，原文「这一枚」指着画面说，看不出是哪枚，因此改写成「有一枚」，与 [03:24:33] 的说法一致。 交审前依据检查：「没有跟棋时只带出三枚」「直接下在敌人脚下」在引文里看不到，只有佐证支撑；本场主播自己说过，提为引文。",
-    "reviewer_type": "agent",
-    "confidence": "text-source-supported",
-    "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
-    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
-    "supports": "vod_transcript_verbatim",
-    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog05/vod_wo_20261226_backlog05_009.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog05.json",
     "reviewer_model": "claude-opus-5-6"
    }
@@ -156826,7 +156672,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_019:c01",
    "claim": "赤刃明霄陈三技能期间，普攻最多攻击四名敌人，对每名敌人造成三次攻击力210%的法术伤害；攻击间隔为30帧，按20秒打20次计算，对单个敌人的普攻总伤约12.5万。",
    "subject": "赤刃明霄陈三技能的普攻",
-   "condition": "上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速加16；不计剑气伤害和敌人法抗",
+   "condition": "上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速共加24（37.5÷1.24≈30帧）；不计剑气伤害和敌人法抗",
    "scope": "entity_mechanism",
    "category": "伤害结算",
    "recorded_ym": "2026-02",
@@ -156982,6 +156828,50 @@
       }
      ],
      "_upstream_quote": "858×1.16是这样的东西"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_019:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "这是30帧",
+       "t_start": 121,
+       "t_end": 124,
+       "t_start_upstream": 121,
+       "t_start_line": 115,
+       "t_line_label": "01:55"
+      }
+     ],
+     "_upstream_quote": "这是30帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_019:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "这个模组阻挡加八的攻速",
+       "t_start": 495,
+       "t_end": 507,
+       "t_start_upstream": 495,
+       "t_start_line": 495,
+       "t_line_label": "08:15"
+      }
+     ],
+     "_upstream_quote": "这个模组阻挡加八的攻速"
     }
    ],
    "source_files": [
@@ -156999,14 +156889,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "验算：37.5÷1.24≈30帧；858×1.16×2.1×3×20≈12.5万，是单个目标的数值，没有乘四。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：条件里「计入模组」的攻击力来源没有引文；「对单个敌人」是核算得出，要写明；限制引用的 130/c01 不在库里，改写成出处时间。",
+    "reason": "验算：37.5÷1.24≈30帧；858×1.16×2.1×3×20≈12.5万，是单个目标的数值，没有乘四。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：条件里「计入模组」的攻击力来源没有引文；「对单个敌人」是核算得出，要写明；限制引用的 130/c01 不在库里，改写成出处时间。 审核退回后修改：条件里只写攻速加16，算不出30帧一次；补全攻速前提。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "验算：37.5÷1.24≈30帧；858×1.16×2.1×3×20≈12.5万，是单个目标的数值，没有乘四。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：条件里「计入模组」的攻击力来源没有引文；「对单个敌人」是核算得出，要写明；限制引用的 130/c01 不在库里，改写成出处时间。",
+    "reason": "验算：37.5÷1.24≈30帧；858×1.16×2.1×3×20≈12.5万，是单个目标的数值，没有乘四。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：条件里「计入模组」的攻击力来源没有引文；「对单个敌人」是核算得出，要写明；限制引用的 130/c01 不在库里，改写成出处时间。 审核退回后修改：条件里只写攻速加16，算不出30帧一次；补全攻速前提。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -157558,12 +157448,35 @@
       }
      ],
      "_upstream_quote": "三技能赤霄天葵 这是一个打多的这个游龙"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_031:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p3_41896116862",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "因为那个boss全程都是飞天的 那个火陈只有那个龙可以撞",
+       "t_start": 5858,
+       "t_end": 5872,
+       "t_start_upstream": 5858,
+       "t_start_line": 5858,
+       "t_line_label": "01:37:38"
+      }
+     ],
+     "_upstream_quote": "因为那个boss全程都是飞天的 那个火陈只有那个龙可以撞"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
     "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
-    "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt"
+    "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+    "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt"
    ],
    "origin": {
     "batch": "20261226_backlog05",
@@ -157577,14 +157490,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播先说「不好说」，看到剑气卷到飞机后改为「很明显」，P2 再次确认「对空是视频可以看出来的」，以后说的为准。主播口中的「龙」就是剑气。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+    "reason": "主播先说「不好说」，看到剑气卷到飞机后改为「很明显」，P2 再次确认「对空是视频可以看出来的」，以后说的为准。主播口中的「龙」就是剑气。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 审核退回后修改：补上线后佐证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播先说「不好说」，看到剑气卷到飞机后改为「很明显」，P2 再次确认「对空是视频可以看出来的」，以后说的为准。主播口中的「龙」就是剑气。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+    "reason": "主播先说「不好说」，看到剑气卷到飞机后改为「很明显」，P2 再次确认「对空是视频可以看出来的」，以后说的为准。主播口中的「龙」就是剑气。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 审核退回后修改：补上线后佐证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -158149,9 +158062,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_044:c02",
-   "claim": "多萝西的陷阱部署费用是3，艾拉的陷阱部署费用是5。",
-   "subject": "多萝西的陷阱与艾拉的陷阱",
-   "condition": "按主播当场口述",
+   "claim": "艾拉的陷阱（雷）部署费用是5。",
+   "subject": "艾拉的陷阱",
+   "condition": "2026年2月直播时的版本",
    "scope": "entity_mechanism",
    "category": "部署",
    "recorded_ym": "2026-02",
@@ -158172,23 +158085,23 @@
      "recorded_at": "2026-02-11",
      "quotes": [
       {
-       "text": "如果是多萝西的话 他就是三对吧 多萝西是三",
-       "t_start": 12862,
-       "t_end": 12874,
-       "t_start_upstream": 12862,
-       "t_start_line": 12862,
-       "t_line_label": "03:34:22"
-      },
-      {
        "text": "艾拉就是五 他们的费用都不一样",
        "t_start": 12874,
        "t_end": 12890,
        "t_start_upstream": 12874,
        "t_start_line": 12874,
        "t_line_label": "03:34:34"
+      },
+      {
+       "text": "因为你想下艾拉的雷艾拉的雷五费一个",
+       "t_start": 7967,
+       "t_end": 7979,
+       "t_start_upstream": 7967,
+       "t_start_line": 7967,
+       "t_line_label": "02:12:47"
       }
      ],
-     "_upstream_quote": "如果是多萝西的话 他就是三对吧 多萝西是三"
+     "_upstream_quote": "艾拉就是五 他们的费用都不一样"
     },
     {
      "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_044:c02#corroboration1",
@@ -158202,15 +158115,15 @@
      "recorded_at": "2026-02-11",
      "quotes": [
       {
-       "text": "因为你想下艾拉的雷艾拉的雷五费一个",
-       "t_start": 7967,
-       "t_end": 7979,
-       "t_start_upstream": 7967,
-       "t_start_line": 7967,
-       "t_line_label": "02:12:47"
+       "text": "因为你想下艾拉的雷阿拉德雷五费一个",
+       "t_start": 8347,
+       "t_end": 8359,
+       "t_start_upstream": 8347,
+       "t_start_line": 8347,
+       "t_line_label": "02:19:07"
       }
      ],
-     "_upstream_quote": "因为你想下艾拉的雷艾拉的雷五费一个"
+     "_upstream_quote": "因为你想下艾拉的雷阿拉德雷五费一个"
     }
    ],
    "source_files": [
@@ -158228,14 +158141,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。",
+    "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。 审核退回后修改：多萝西的3费原话带「对吧」，也不知是否含减费，只留说过三次的艾拉。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。",
+    "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。 审核退回后修改：多萝西的3费原话带「对吧」，也不知是否含减费，只留说过三次的艾拉。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -158894,7 +158807,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_055:c01",
    "claim": "火陈（赤刃明霄陈）三技能的游龙造成目标血量6%的伤害，保底为自身攻击力的5.8倍；攻击力为995.28时，目标血量要达到约9万6000，百分比伤害才会超过保底。",
    "subject": "火陈三技能的游龙",
-   "condition": "攻击力按858×1.16=995.28计算；血量指目标当前生命值，伤害类型为法术伤害（据另外两场录播里念的技能文案）",
+   "condition": "上线前按公布数值计算；攻击力按858×1.16=995.28（858为满潜能并计入模组，天赋1.16倍）；血量指目标当前生命值，伤害类型为法术伤害",
    "scope": "entity_mechanism",
    "category": "伤害结算",
    "recorded_ym": "2026-02",
@@ -159070,14 +158983,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "公式和数值自洽：995.28×5.8÷0.06≈96210。「当前生命值」「法术伤害」由 p3 读技能说明的一行佐证，995.28 的来历由 p1 佐证。保底倍率在四天前的直播和本场 p1 08:55 曾作 5.7，主播随后改用 5.8 并在 p1 02:24:15 说「5.8倍率没有问题」，以 5.8 为准。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「当前生命值」「法术伤害」在本场没有说，只来自别的录播里照念的技能文案，不能进结论；移到条件，结论改用本场原话的「血量」。",
+    "reason": "公式和数值自洽：995.28×5.8÷0.06≈96210。「当前生命值」「法术伤害」由 p3 读技能说明的一行佐证，995.28 的来历由 p1 佐证。保底倍率在四天前的直播和本场 p1 08:55 曾作 5.7，主播随后改用 5.8 并在 p1 02:24:15 说「5.8倍率没有问题」，以 5.8 为准。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「当前生命值」「法术伤害」在本场没有说，只来自别的录播里照念的技能文案，不能进结论；移到条件，结论改用本场原话的「血量」。 审核退回后修改：条件里的出处说明移到限制，补上数值前提。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "公式和数值自洽：995.28×5.8÷0.06≈96210。「当前生命值」「法术伤害」由 p3 读技能说明的一行佐证，995.28 的来历由 p1 佐证。保底倍率在四天前的直播和本场 p1 08:55 曾作 5.7，主播随后改用 5.8 并在 p1 02:24:15 说「5.8倍率没有问题」，以 5.8 为准。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「当前生命值」「法术伤害」在本场没有说，只来自别的录播里照念的技能文案，不能进结论；移到条件，结论改用本场原话的「血量」。",
+    "reason": "公式和数值自洽：995.28×5.8÷0.06≈96210。「当前生命值」「法术伤害」由 p3 读技能说明的一行佐证，995.28 的来历由 p1 佐证。保底倍率在四天前的直播和本场 p1 08:55 曾作 5.7，主播随后改用 5.8 并在 p1 02:24:15 说「5.8倍率没有问题」，以 5.8 为准。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「当前生命值」「法术伤害」在本场没有说，只来自别的录播里照念的技能文案，不能进结论；移到条件，结论改用本场原话的「血量」。 审核退回后修改：条件里的出处说明移到限制，补上数值前提。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -159998,7 +159911,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_068:c01",
    "claim": "弧光合约中，开局罚站的那名敌人行进时一点点往右偏，原因是地图文件给它设了一个右偏0.02、下偏0.14的路径点，不是触发了避障力。",
    "subject": "弧光合约中开局罚站的敌人",
-   "condition": "弧光合约；路径点数据取自地图文件",
+   "condition": "弧光合约",
    "scope": "instance",
    "category": "寻路",
    "recorded_ym": "2026-02",
@@ -160149,14 +160062,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "偏移数值读自地图文件，主播重复了三遍；敌人身份由 01:14:14 佐证，数据出处由 01:20:51、01:21:20 佐证。库内 fc1:寻路-21-5#r0 只有「路径偏移会让敌人一直歪着走」的通则，本条是具体关卡的数据。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。）",
+    "reason": "偏移数值读自地图文件，主播重复了三遍；敌人身份由 01:14:14 佐证，数据出处由 01:20:51、01:21:20 佐证。库内 fc1:寻路-21-5#r0 只有「路径偏移会让敌人一直歪着走」的通则，本条是具体关卡的数据。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。） 审核退回后修改：条件只留适用范围。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "偏移数值读自地图文件，主播重复了三遍；敌人身份由 01:14:14 佐证，数据出处由 01:20:51、01:21:20 佐证。库内 fc1:寻路-21-5#r0 只有「路径偏移会让敌人一直歪着走」的通则，本条是具体关卡的数据。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。）",
+    "reason": "偏移数值读自地图文件，主播重复了三遍；敌人身份由 01:14:14 佐证，数据出处由 01:20:51、01:21:20 佐证。库内 fc1:寻路-21-5#r0 只有「路径偏移会让敌人一直歪着走」的通则，本条是具体关卡的数据。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。） 审核退回后修改：条件只留适用范围。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -161620,7 +161533,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01",
    "claim": "按理想情况推算，望从落地到第一套三技能结束的极限伤害按48枚棋子计算，约20万：落地后第2、4、6、8、10秒各部署1枚并各带出1枚跟棋，共10枚；开技能时自动部署2枚；技能阶段28枚，另加8枚跟棋。关技能后还能再部署的棋子不计在内。",
    "subject": "望三技能",
-   "condition": "按技能数值推算；从落地计到第一套三技能结束，每次手动部署都带出跟棋",
+   "condition": "按技能数值推算：望满潜能并计入模组（攻击力756），每枚棋子都叠满三层（伤害1.45倍），不计敌人法抗；从落地计到第一套三技能结束，每次手动部署都带出跟棋",
    "scope": "entity_mechanism",
    "category": "伤害结算",
    "recorded_ym": "2026-02",
@@ -161756,6 +161669,94 @@
       }
      ],
      "_upstream_quote": "而在三技能期间 望可以额外部署至多四枚棋子"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "嗯729+27 730+26 756",
+       "t_start": 780,
+       "t_end": 791,
+       "t_start_upstream": 780,
+       "t_start_line": 780,
+       "t_line_label": "13:00"
+      }
+     ],
+     "_upstream_quote": "嗯729+27 730+26 756"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "我们看一下756×1.45",
+       "t_start": 1432,
+       "t_end": 1446,
+       "t_start_upstream": 1432,
+       "t_start_line": 1432,
+       "t_line_label": "23:52"
+      }
+     ],
+     "_upstream_quote": "我们看一下756×1.45"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "还有3.8",
+       "t_start": 1453,
+       "t_end": 1458,
+       "t_start_upstream": 1453,
+       "t_start_line": 1453,
+       "t_line_label": "24:13"
+      }
+     ],
+     "_upstream_quote": "还有3.8"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p2_35969567370",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "这个1.45我们要改一下零 潜的话是1.39",
+       "t_start": 1166,
+       "t_end": 1178,
+       "t_start_upstream": 1166,
+       "t_start_line": 1166,
+       "t_line_label": "19:26"
+      }
+     ],
+     "_upstream_quote": "这个1.45我们要改一下零 潜的话是1.39"
     }
    ],
    "source_files": [
@@ -161775,14 +161776,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播逐项列出数量，5+5+2+28+8=48，与 P2 03:46:31 至 03:47:22 的算法一致。 交审前依据检查：「关技能后还能再部署的棋子不计在内」只在佐证里；是本场主播自己说的，提为引文，同时补上完整的「48个」。",
+    "reason": "主播逐项列出数量，5+5+2+28+8=48，与 P2 03:46:31 至 03:47:22 的算法一致。 交审前依据检查：「关技能后还能再部署的棋子不计在内」只在佐证里；是本场主播自己说的，提为引文，同时补上完整的「48个」。 审核退回后修改：补上算出20万所需的攻击力、叠层和法抗前提。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播逐项列出数量，5+5+2+28+8=48，与 P2 03:46:31 至 03:47:22 的算法一致。 交审前依据检查：「关技能后还能再部署的棋子不计在内」只在佐证里；是本场主播自己说的，提为引文，同时补上完整的「48个」。",
+    "reason": "主播逐项列出数量，5+5+2+28+8=48，与 P2 03:46:31 至 03:47:22 的算法一致。 交审前依据检查：「关技能后还能再部署的棋子不计在内」只在佐证里；是本场主播自己说的，提为引文，同时补上完整的「48个」。 审核退回后修改：补上算出20万所需的攻击力、叠层和法抗前提。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -162729,7 +162730,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_122:c02",
    "claim": "赤刃明霄陈的二技能“赤霄绝影驰”中，若目标未被击倒，且目标所在的位置可以移动过去，陈会重新部署到该位置。",
    "subject": "赤刃明霄陈·二技能",
-   "condition": "目标未被击倒；上线前依据官方介绍视频的文案",
+   "condition": "斩击结束后，目标未被击倒；上线前依据官方介绍视频的文案",
    "scope": "entity_mechanism",
    "category": "位移",
    "recorded_ym": "2026-02",
@@ -162825,6 +162826,28 @@
       }
      ],
      "_upstream_quote": "而且他这个再部署很容易吃亏"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_122:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+     "bvid_stem": "BV1s5FHzpEXE_p1_35876507292",
+     "recorded_at": "2026-02-07",
+     "quotes": [
+      {
+       "text": "博士们可以看到斩击结束后的智人民消沉 还可以进行移动",
+       "t_start": 4906,
+       "t_end": 4920,
+       "t_start_upstream": 4906,
+       "t_start_line": 4906,
+       "t_line_label": "01:21:46"
+      }
+     ],
+     "_upstream_quote": "博士们可以看到斩击结束后的智人民消沉 还可以进行移动"
     }
    ],
    "source_files": [
@@ -162843,14 +162866,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播念文案后用自己的话复述“未被击倒 再部署过来”。公布数值后读到的说明同样是移动至该位置，主播并指出这会触发再部署。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：「位置可以移动」会被读成目标能移动。原文 [4829]「若目标未被击倒 且位置可移 动 部署至该位置」，P1 [440] 读作「移动至该位置」，指的是那个位置可以移动过去。 交审前依据检查：技能名在实体表里查不到，要注明。",
+    "reason": "主播念文案后用自己的话复述“未被击倒 再部署过来”。公布数值后读到的说明同样是移动至该位置，主播并指出这会触发再部署。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：「位置可以移动」会被读成目标能移动。原文 [4829]「若目标未被击倒 且位置可移 动 部署至该位置」，P1 [440] 读作「移动至该位置」，指的是那个位置可以移动过去。 交审前依据检查：技能名在实体表里查不到，要注明。 审核退回后修改：补上时点。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播念文案后用自己的话复述“未被击倒 再部署过来”。公布数值后读到的说明同样是移动至该位置，主播并指出这会触发再部署。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：「位置可以移动」会被读成目标能移动。原文 [4829]「若目标未被击倒 且位置可移 动 部署至该位置」，P1 [440] 读作「移动至该位置」，指的是那个位置可以移动过去。 交审前依据检查：技能名在实体表里查不到，要注明。",
+    "reason": "主播念文案后用自己的话复述“未被击倒 再部署过来”。公布数值后读到的说明同样是移动至该位置，主播并指出这会触发再部署。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：「位置可以移动」会被读成目标能移动。原文 [4829]「若目标未被击倒 且位置可移 动 部署至该位置」，P1 [440] 读作「移动至该位置」，指的是那个位置可以移动过去。 交审前依据检查：技能名在实体表里查不到，要注明。 审核退回后修改：补上时点。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -163267,14 +163290,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "官方解说列出三种转向条件，主播逐项解释它们对应的地块。“切入点”是“侵入点”，“顺帧转向”是“顺时针转向”的听写错误，主播四天后也说龙固定往这个方向转。库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_609:c01 只说红蓝门碰撞是火陈自己的判定，没有列出全部条件，也没有排除空袭侵入点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：转向地点漏了地图边缘。现有限制说主播认为还会判断地图边界但没有收入；后来主播逐帧看过，BV1cmaa6VEPR_p2 [407]「说明他正确的判断地图边界了」、[424] 说与真高台的判定没有区别。只列三种会被读成仅此三种。 交审前依据检查：引文没有「碰到」，同一行前面就有，向前延长。",
+    "reason": "官方解说列出三种转向条件，主播逐项解释它们对应的地块。“切入点”是“侵入点”，“顺帧转向”是“顺时针转向”的听写错误，主播四天后也说龙固定往这个方向转。库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_609:c01 只说红蓝门碰撞是火陈自己的判定，没有列出全部条件，也没有排除空袭侵入点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：转向地点漏了地图边缘。现有限制说主播认为还会判断地图边界但没有收入；后来主播逐帧看过，BV1cmaa6VEPR_p2 [407]「说明他正确的判断地图边界了」、[424] 说与真高台的判定没有区别。只列三种会被读成仅此三种。 交审前依据检查：引文没有「碰到」，同一行前面就有，向前延长。 审核退回后修改：两条限制互相矛盾，删去旧的一条。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "官方解说列出三种转向条件，主播逐项解释它们对应的地块。“切入点”是“侵入点”，“顺帧转向”是“顺时针转向”的听写错误，主播四天后也说龙固定往这个方向转。库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_609:c01 只说红蓝门碰撞是火陈自己的判定，没有列出全部条件，也没有排除空袭侵入点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：转向地点漏了地图边缘。现有限制说主播认为还会判断地图边界但没有收入；后来主播逐帧看过，BV1cmaa6VEPR_p2 [407]「说明他正确的判断地图边界了」、[424] 说与真高台的判定没有区别。只列三种会被读成仅此三种。 交审前依据检查：引文没有「碰到」，同一行前面就有，向前延长。",
+    "reason": "官方解说列出三种转向条件，主播逐项解释它们对应的地块。“切入点”是“侵入点”，“顺帧转向”是“顺时针转向”的听写错误，主播四天后也说龙固定往这个方向转。库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_609:c01 只说红蓝门碰撞是火陈自己的判定，没有列出全部条件，也没有排除空袭侵入点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：转向地点漏了地图边缘。现有限制说主播认为还会判断地图边界但没有收入；后来主播逐帧看过，BV1cmaa6VEPR_p2 [407]「说明他正确的判断地图边界了」、[424] 说与真高台的判定没有区别。只列三种会被读成仅此三种。 交审前依据检查：引文没有「碰到」，同一行前面就有，向前延长。 审核退回后修改：两条限制互相矛盾，删去旧的一条。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -163623,7 +163646,7 @@
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02",
    "claim": "赤刃明霄陈的二技能“赤霄绝影驰”提供300%的攻击力提升，与13%的攻击力提升相加计算，合计为基础攻击力的4.13倍。",
    "subject": "赤刃明霄陈·二技能",
-   "condition": "上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）",
+   "condition": "上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）；在十次斩击并移动到目标位置之后",
    "scope": "entity_mechanism",
    "category": "伤害结算",
    "recorded_ym": "2026-02",
@@ -163718,28 +163741,6 @@
      "recorded_at": "2026-02-11",
      "quotes": [
       {
-       "text": "接下来攻击力加300",
-       "t_start": 440,
-       "t_end": 454,
-       "t_start_upstream": 440,
-       "t_start_line": 440,
-       "t_line_label": "07:20"
-      }
-     ],
-     "_upstream_quote": "接下来攻击力加300"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration4",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
        "text": "攻击力加300%没有问题",
        "t_start": 485,
        "t_end": 495,
@@ -163751,7 +163752,7 @@
      "_upstream_quote": "攻击力加300%没有问题"
     },
     {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration5",
+     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration4",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -163773,7 +163774,7 @@
      "_upstream_quote": "二技能赤霄绝影驰是个对单的爆发技能"
     },
     {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration6",
+     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration5",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -163795,7 +163796,7 @@
      "_upstream_quote": "这是858的攻击力 1.16倍的天赋"
     },
     {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration7",
+     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration6",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -163815,6 +163816,28 @@
       }
      ],
      "_upstream_quote": "770830之前是没有潜能 有模组"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "对最近一名敌人发动十次斩击 480伤害 这里都算对了 剩余次数加一移动至该位置 接下来攻击力加300",
+       "t_start": 440,
+       "t_end": 454,
+       "t_start_upstream": 440,
+       "t_start_line": 440,
+       "t_line_label": "07:20"
+      }
+     ],
+     "_upstream_quote": "对最近一名敌人发动十次斩击 480伤害 这里都算对了 剩余次数加一移动至该位置 接下来攻击力加300"
     }
    ],
    "source_files": [
@@ -163833,14 +163856,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "演示视频对 800 防御敌人的 2628 加回防御得 3428，830×4.13=3427.9，已复算；4.13 等于 1+13%+300%。推算时主播说的是“很合理”，公布数值后确认“攻击力加300%没有问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：4.13倍只在天赋加成为13%时成立。134/c01 写明这是有模组、无潜能的数值，P1 [6347] 计入潜能后天赋为1.16倍，条件里要写上。 交审前依据检查：条件「有模组，无潜能」在引文和佐证里看不到，补佐证；「天赋加成为13%」本场没有明说是天赋，改写。技能名未核对，要注明。",
+    "reason": "演示视频对 800 防御敌人的 2628 加回防御得 3428，830×4.13=3427.9，已复算；4.13 等于 1+13%+300%。推算时主播说的是“很合理”，公布数值后确认“攻击力加300%没有问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：4.13倍只在天赋加成为13%时成立。134/c01 写明这是有模组、无潜能的数值，P1 [6347] 计入潜能后天赋为1.16倍，条件里要写上。 交审前依据检查：条件「有模组，无潜能」在引文和佐证里看不到，补佐证；「天赋加成为13%」本场没有明说是天赋，改写。技能名未核对，要注明。 审核退回后修改：补上300%生效的先后。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "演示视频对 800 防御敌人的 2628 加回防御得 3428，830×4.13=3427.9，已复算；4.13 等于 1+13%+300%。推算时主播说的是“很合理”，公布数值后确认“攻击力加300%没有问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：4.13倍只在天赋加成为13%时成立。134/c01 写明这是有模组、无潜能的数值，P1 [6347] 计入潜能后天赋为1.16倍，条件里要写上。 交审前依据检查：条件「有模组，无潜能」在引文和佐证里看不到，补佐证；「天赋加成为13%」本场没有明说是天赋，改写。技能名未核对，要注明。",
+    "reason": "演示视频对 800 防御敌人的 2628 加回防御得 3428，830×4.13=3427.9，已复算；4.13 等于 1+13%+300%。推算时主播说的是“很合理”，公布数值后确认“攻击力加300%没有问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：4.13倍只在天赋加成为13%时成立。134/c01 写明这是有模组、无潜能的数值，P1 [6347] 计入潜能后天赋为1.16倍，条件里要写上。 交审前依据检查：条件「有模组，无潜能」在引文和佐证里看不到，补佐证；「天赋加成为13%」本场没有明说是天赋，改写。技能名未核对，要注明。 审核退回后修改：补上300%生效的先后。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -164286,7 +164309,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02",
-   "claim": "望三技能期间，手动部署的棋子可以放在敌人所在的位置，第一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+   "claim": "望三技能期间，手动部署的棋子可以放在敌人所在的位置。",
    "subject": "望·三技能",
    "condition": "三技能持续期间；上线前按宣传视频测算",
    "scope": "entity_mechanism",
@@ -164315,14 +164338,6 @@
        "t_start_upstream": 1452,
        "t_start_line": 1452,
        "t_line_label": "24:12"
-      },
-      {
-       "text": "三枚棋子并消耗等量弹药",
-       "t_start": 1459,
-       "t_end": 1465,
-       "t_start_upstream": 1459,
-       "t_start_line": 1459,
-       "t_line_label": "24:19"
       }
      ],
      "_upstream_quote": "手动部署棋子时 可部署在敌人所在位置 第一天赋额外至多部署"
@@ -164348,101 +164363,11 @@
       }
      ],
      "_upstream_quote": "也可以被博士们直接部署在攻击范围内的敌人 脚下了"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
-     "bvid_stem": "BV1s5FHzpEXE_p1_35876507292",
-     "recorded_at": "2026-02-07",
-     "quotes": [
-      {
-       "text": "在三技能期间 望可以额外部署至多四枚",
-       "t_start": 1479,
-       "t_end": 1489,
-       "t_start_upstream": 1479,
-       "t_start_line": 1479,
-       "t_line_label": "24:39"
-      }
-     ],
-     "_upstream_quote": "在三技能期间 望可以额外部署至多四枚"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02#corroboration3",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "第一天赋额外部署至多三枚棋子 并消耗等量弹药 这都没问题",
-       "t_start": 1264,
-       "t_end": 1285,
-       "t_start_upstream": 1264,
-       "t_start_line": 1264,
-       "t_line_label": "21:04"
-      }
-     ],
-     "_upstream_quote": "第一天赋额外部署至多三枚棋子 并消耗等量弹药 这都没问题"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02#corroboration4",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p3_35969827661",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "确实他只跟了一个 没有跟其他几个",
-       "t_start": 1456,
-       "t_end": 1466,
-       "t_start_upstream": 1456,
-       "t_start_line": 1456,
-       "t_line_label": "24:16"
-      }
-     ],
-     "_upstream_quote": "确实他只跟了一个 没有跟其他几个"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02#corroboration5",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
-     "bvid_stem": "BV1yaFXz3EYN_p3_35969827661",
-     "recorded_at": "2026-02-11",
-     "quotes": [
-      {
-       "text": "根子的上限会决定他能不能下去这个雷",
-       "t_start": 1466,
-       "t_end": 1504,
-       "t_start_upstream": 1466,
-       "t_start_line": 1466,
-       "t_line_label": "24:26"
-      }
-     ],
-     "_upstream_quote": "根子的上限会决定他能不能下去这个雷"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
-    "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
-    "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-    "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt"
+    "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt"
    ],
    "origin": {
     "batch": "20261226_backlog05",
@@ -164456,14 +164381,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播边看演示边补全文案里隐去的数字：官方解说说额外部署第二、三、四枚时消耗等量弹药，演示中数出三枚。公布数值后主播读到的也是至多三枚，说“这都没问题”。 提交前自查：现有限制只说天赋原本跟出的那一枚要看跟棋上限，会让人以为额外的三枚不受限。开服后实测（085/c01）P3 [1456]「确实他只跟了一个 没有跟其他几个」、[1466]「根子的上限会决定他能不能下去这个雷」，额外三枚同样受限。 交审前依据检查：引文是主播照念技能文案，条件只写「按宣传视频测算」，出处不全。",
+    "reason": "主播边看演示边补全文案里隐去的数字：官方解说说额外部署第二、三、四枚时消耗等量弹药，演示中数出三枚。公布数值后主播读到的也是至多三枚，说“这都没问题”。 提交前自查：现有限制只说天赋原本跟出的那一枚要看跟棋上限，会让人以为额外的三枚不受限。开服后实测（085/c01）P3 [1456]「确实他只跟了一个 没有跟其他几个」、[1466]「根子的上限会决定他能不能下去这个雷」，额外三枚同样受限。 交审前依据检查：引文是主播照念技能文案，条件只写「按宣传视频测算」，出处不全。 审核退回后修改：额外部署三枚与 007/c01 重复，只留落点。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播边看演示边补全文案里隐去的数字：官方解说说额外部署第二、三、四枚时消耗等量弹药，演示中数出三枚。公布数值后主播读到的也是至多三枚，说“这都没问题”。 提交前自查：现有限制只说天赋原本跟出的那一枚要看跟棋上限，会让人以为额外的三枚不受限。开服后实测（085/c01）P3 [1456]「确实他只跟了一个 没有跟其他几个」、[1466]「根子的上限会决定他能不能下去这个雷」，额外三枚同样受限。 交审前依据检查：引文是主播照念技能文案，条件只写「按宣传视频测算」，出处不全。",
+    "reason": "主播边看演示边补全文案里隐去的数字：官方解说说额外部署第二、三、四枚时消耗等量弹药，演示中数出三枚。公布数值后主播读到的也是至多三枚，说“这都没问题”。 提交前自查：现有限制只说天赋原本跟出的那一枚要看跟棋上限，会让人以为额外的三枚不受限。开服后实测（085/c01）P3 [1456]「确实他只跟了一个 没有跟其他几个」、[1466]「根子的上限会决定他能不能下去这个雷」，额外三枚同样受限。 交审前依据检查：引文是主播照念技能文案，条件只写「按宣传视频测算」，出处不全。 审核退回后修改：额外部署三枚与 007/c01 重复，只留落点。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",

@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2519,
+ "count": 2518,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -69910,9 +69910,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_007:c01",
-   "text": "涉及对象：望三技能\n触发条件：上线前按公布的技能文案\n机制：望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；开技能时获得八枚棋子；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+   "text": "涉及对象：望三技能\n触发条件：上线前按公布的技能文案\n机制：望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
    "metadata": {
-    "claim": "望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；开技能时获得八枚棋子；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+    "claim": "望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
     "subject": "望三技能",
     "condition": "上线前按公布的技能文案",
     "category": "技能数值",
@@ -69931,14 +69931,6 @@
       "text": "攻击力3.8倍 法伤停止 攻击范围扩大 八枚棋子超出在这里 第一天赋额外部署至多三枚棋子 并消耗等量弹药 这都没问题",
       "time": "21:04",
       "t_start": 1264,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "就是开技能是先获得八枚",
-      "time": "23:14",
-      "t_start": 1394,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
@@ -70000,87 +69992,6 @@
       "time": "24:16",
       "t_start": 1456,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     }
-    ],
-    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
-   }
-  },
-  {
-   "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_009:c01",
-   "text": "涉及对象：望三技能期间手动部署的棋子\n触发条件：没有一天赋的跟棋；棋子落地立刻触发；周围没有提前埋好的棋子\n机制：望三技能期间没有一天赋跟棋时，手动下一枚棋子只会额外带出三枚；如果直接下在敌人脚下落地就炸，会有一枚棋子只吃到两层增伤、叠不满。想让棋子都叠满，要提前在旁边埋好棋子。",
-   "metadata": {
-    "claim": "望三技能期间没有一天赋跟棋时，手动下一枚棋子只会额外带出三枚；如果直接下在敌人脚下落地就炸，会有一枚棋子只吃到两层增伤、叠不满。想让棋子都叠满，要提前在旁边埋好棋子。",
-    "subject": "望三技能期间手动部署的棋子",
-    "condition": "没有一天赋的跟棋；棋子落地立刻触发；周围没有提前埋好的棋子",
-    "category": "技能机制",
-    "scope": "entity_mechanism",
-    "scope_zh": "entity_mechanism",
-    "source_layer": "官方AI字幕",
-    "track": "vod_official",
-    "review_status": "agent_verified",
-    "review_zh": "代理核读",
-    "evidence_status": "supported",
-    "confidence": "text-source-supported",
-    "recorded_at": "2026-02-11",
-    "source_url": "https://www.bilibili.com/video/BV1yaFXz3EYN?p=1&t=1290",
-    "quotes": [
-     {
-      "text": "因为只有三枚棋子",
-      "time": "21:30",
-      "t_start": 1290,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "这三枚可以吃满 但是这一枚的话他这样直接炸 这枚将直接炸的话 他只能吃两层 他的层数吃的不满 所以正常使用的话还是得埋雷",
-      "time": "21:46",
-      "t_start": 1306,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "就是说我在这里也下一个对吧 这样的话他们所有人就都能吃满了",
-      "time": "21:59",
-      "t_start": 1319,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "但是如果在消耗完之后 你下一个只能跟三个 然后就会有一个吃不满层",
-      "time": "03:24:33",
-      "t_start": 12273,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "肯定是希望这些直接下在敌人脚下 落地就炸对吧",
-      "time": "03:24:45",
-      "t_start": 12285,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "望总伤少了5万 为什么少5万 是因为那个我们不算42雷 我们算28雷了",
-      "time": "50:02",
-      "t_start": 3002,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "而在三技能期间 望可以额外部署至多四枚棋子",
-      "time": "02:55:52",
-      "t_start": 10552,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -70465,11 +70376,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_019:c01",
-   "text": "涉及对象：赤刃明霄陈三技能的普攻\n触发条件：上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速加16；不计剑气伤害和敌人法抗\n机制：赤刃明霄陈三技能期间，普攻最多攻击四名敌人，对每名敌人造成三次攻击力210%的法术伤害；攻击间隔为30帧，按20秒打20次计算，对单个敌人的普攻总伤约12.5万。",
+   "text": "涉及对象：赤刃明霄陈三技能的普攻\n触发条件：上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速共加24（37.5÷1.24≈30帧）；不计剑气伤害和敌人法抗\n机制：赤刃明霄陈三技能期间，普攻最多攻击四名敌人，对每名敌人造成三次攻击力210%的法术伤害；攻击间隔为30帧，按20秒打20次计算，对单个敌人的普攻总伤约12.5万。",
    "metadata": {
     "claim": "赤刃明霄陈三技能期间，普攻最多攻击四名敌人，对每名敌人造成三次攻击力210%的法术伤害；攻击间隔为30帧，按20秒打20次计算，对单个敌人的普攻总伤约12.5万。",
     "subject": "赤刃明霄陈三技能的普攻",
-    "condition": "上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速加16；不计剑气伤害和敌人法抗",
+    "condition": "上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速共加24（37.5÷1.24≈30帧）；不计剑气伤害和敌人法抗",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -70546,6 +70457,24 @@
       "text": "858×1.16是这样的东西",
       "time": "03:48",
       "t_start": 228,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是30帧",
+      "time": "01:55",
+      "t_start": 121,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个模组阻挡加八的攻速",
+      "time": "08:15",
+      "t_start": 495,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
@@ -70814,6 +70743,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "因为那个boss全程都是飞天的 那个火陈只有那个龙可以撞",
+      "time": "01:37:38",
+      "t_start": 5858,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71076,11 +71014,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_044:c02",
-   "text": "涉及对象：多萝西的陷阱与艾拉的陷阱\n触发条件：按主播当场口述\n机制：多萝西的陷阱部署费用是3，艾拉的陷阱部署费用是5。",
+   "text": "涉及对象：艾拉的陷阱\n触发条件：2026年2月直播时的版本\n机制：艾拉的陷阱（雷）部署费用是5。",
    "metadata": {
-    "claim": "多萝西的陷阱部署费用是3，艾拉的陷阱部署费用是5。",
-    "subject": "多萝西的陷阱与艾拉的陷阱",
-    "condition": "按主播当场口述",
+    "claim": "艾拉的陷阱（雷）部署费用是5。",
+    "subject": "艾拉的陷阱",
+    "condition": "2026年2月直播时的版本",
     "category": "部署",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -71091,16 +71029,8 @@
     "evidence_status": "supported",
     "confidence": "text-source-supported",
     "recorded_at": "2026-02-11",
-    "source_url": "https://www.bilibili.com/video/BV1yaFXz3EYN?p=1&t=12862",
+    "source_url": "https://www.bilibili.com/video/BV1yaFXz3EYN?p=1&t=12874",
     "quotes": [
-     {
-      "text": "如果是多萝西的话 他就是三对吧 多萝西是三",
-      "time": "03:34:22",
-      "t_start": 12862,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
      {
       "text": "艾拉就是五 他们的费用都不一样",
       "time": "03:34:34",
@@ -71113,6 +71043,14 @@
       "text": "因为你想下艾拉的雷艾拉的雷五费一个",
       "time": "02:12:47",
       "t_start": 7967,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为你想下艾拉的雷阿拉德雷五费一个",
+      "time": "02:19:07",
+      "t_start": 8347,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
@@ -71415,11 +71353,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_055:c01",
-   "text": "涉及对象：火陈三技能的游龙\n触发条件：攻击力按858×1.16=995.28计算；血量指目标当前生命值，伤害类型为法术伤害（据另外两场录播里念的技能文案）\n机制：火陈（赤刃明霄陈）三技能的游龙造成目标血量6%的伤害，保底为自身攻击力的5.8倍；攻击力为995.28时，目标血量要达到约9万6000，百分比伤害才会超过保底。",
+   "text": "涉及对象：火陈三技能的游龙\n触发条件：上线前按公布数值计算；攻击力按858×1.16=995.28（858为满潜能并计入模组，天赋1.16倍）；血量指目标当前生命值，伤害类型为法术伤害\n机制：火陈（赤刃明霄陈）三技能的游龙造成目标血量6%的伤害，保底为自身攻击力的5.8倍；攻击力为995.28时，目标血量要达到约9万6000，百分比伤害才会超过保底。",
    "metadata": {
     "claim": "火陈（赤刃明霄陈）三技能的游龙造成目标血量6%的伤害，保底为自身攻击力的5.8倍；攻击力为995.28时，目标血量要达到约9万6000，百分比伤害才会超过保底。",
     "subject": "火陈三技能的游龙",
-    "condition": "攻击力按858×1.16=995.28计算；血量指目标当前生命值，伤害类型为法术伤害（据另外两场录播里念的技能文案）",
+    "condition": "上线前按公布数值计算；攻击力按858×1.16=995.28（858为满潜能并计入模组，天赋1.16倍）；血量指目标当前生命值，伤害类型为法术伤害",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -71928,11 +71866,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_068:c01",
-   "text": "涉及对象：弧光合约中开局罚站的敌人\n触发条件：弧光合约；路径点数据取自地图文件\n机制：弧光合约中，开局罚站的那名敌人行进时一点点往右偏，原因是地图文件给它设了一个右偏0.02、下偏0.14的路径点，不是触发了避障力。",
+   "text": "涉及对象：弧光合约中开局罚站的敌人\n触发条件：弧光合约\n机制：弧光合约中，开局罚站的那名敌人行进时一点点往右偏，原因是地图文件给它设了一个右偏0.02、下偏0.14的路径点，不是触发了避障力。",
    "metadata": {
     "claim": "弧光合约中，开局罚站的那名敌人行进时一点点往右偏，原因是地图文件给它设了一个右偏0.02、下偏0.14的路径点，不是触发了避障力。",
     "subject": "弧光合约中开局罚站的敌人",
-    "condition": "弧光合约；路径点数据取自地图文件",
+    "condition": "弧光合约",
     "category": "寻路",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -72709,11 +72647,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p3_35969827661:vod_wo_20261226_backlog05_097:c01",
-   "text": "涉及对象：望三技能\n触发条件：按技能数值推算；从落地计到第一套三技能结束，每次手动部署都带出跟棋\n机制：按理想情况推算，望从落地到第一套三技能结束的极限伤害按48枚棋子计算，约20万：落地后第2、4、6、8、10秒各部署1枚并各带出1枚跟棋，共10枚；开技能时自动部署2枚；技能阶段28枚，另加8枚跟棋。关技能后还能再部署的棋子不计在内。",
+   "text": "涉及对象：望三技能\n触发条件：按技能数值推算：望满潜能并计入模组（攻击力756），每枚棋子都叠满三层（伤害1.45倍），不计敌人法抗；从落地计到第一套三技能结束，每次手动部署都带出跟棋\n机制：按理想情况推算，望从落地到第一套三技能结束的极限伤害按48枚棋子计算，约20万：落地后第2、4、6、8、10秒各部署1枚并各带出1枚跟棋，共10枚；开技能时自动部署2枚；技能阶段28枚，另加8枚跟棋。关技能后还能再部署的棋子不计在内。",
    "metadata": {
     "claim": "按理想情况推算，望从落地到第一套三技能结束的极限伤害按48枚棋子计算，约20万：落地后第2、4、6、8、10秒各部署1枚并各带出1枚跟棋，共10枚；开技能时自动部署2枚；技能阶段28枚，另加8枚跟棋。关技能后还能再部署的棋子不计在内。",
     "subject": "望三技能",
-    "condition": "按技能数值推算；从落地计到第一套三技能结束，每次手动部署都带出跟棋",
+    "condition": "按技能数值推算：望满潜能并计入模组（攻击力756），每枚棋子都叠满三层（伤害1.45倍），不计敌人法抗；从落地计到第一套三技能结束，每次手动部署都带出跟棋",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -72797,6 +72735,42 @@
       "time": "02:55:52",
       "t_start": 10552,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯729+27 730+26 756",
+      "time": "13:00",
+      "t_start": 780,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们看一下756×1.45",
+      "time": "23:52",
+      "t_start": 1432,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "还有3.8",
+      "time": "24:13",
+      "t_start": 1453,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个1.45我们要改一下零 潜的话是1.39",
+      "time": "19:26",
+      "t_start": 1166,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -73230,11 +73204,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_122:c02",
-   "text": "涉及对象：赤刃明霄陈·二技能\n触发条件：目标未被击倒；上线前依据官方介绍视频的文案\n机制：赤刃明霄陈的二技能“赤霄绝影驰”中，若目标未被击倒，且目标所在的位置可以移动过去，陈会重新部署到该位置。",
+   "text": "涉及对象：赤刃明霄陈·二技能\n触发条件：斩击结束后，目标未被击倒；上线前依据官方介绍视频的文案\n机制：赤刃明霄陈的二技能“赤霄绝影驰”中，若目标未被击倒，且目标所在的位置可以移动过去，陈会重新部署到该位置。",
    "metadata": {
     "claim": "赤刃明霄陈的二技能“赤霄绝影驰”中，若目标未被击倒，且目标所在的位置可以移动过去，陈会重新部署到该位置。",
     "subject": "赤刃明霄陈·二技能",
-    "condition": "目标未被击倒；上线前依据官方介绍视频的文案",
+    "condition": "斩击结束后，目标未被击倒；上线前依据官方介绍视频的文案",
     "category": "位移",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -73278,6 +73252,15 @@
       "time": "08:15",
       "t_start": 495,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "博士们可以看到斩击结束后的智人民消沉 还可以进行移动",
+      "time": "01:21:46",
+      "t_start": 4906,
+      "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -73643,11 +73626,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p1_35876507292:vod_wo_20261226_backlog05_134:c02",
-   "text": "涉及对象：赤刃明霄陈·二技能\n触发条件：上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）\n机制：赤刃明霄陈的二技能“赤霄绝影驰”提供300%的攻击力提升，与13%的攻击力提升相加计算，合计为基础攻击力的4.13倍。",
+   "text": "涉及对象：赤刃明霄陈·二技能\n触发条件：上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）；在十次斩击并移动到目标位置之后\n机制：赤刃明霄陈的二技能“赤霄绝影驰”提供300%的攻击力提升，与13%的攻击力提升相加计算，合计为基础攻击力的4.13倍。",
    "metadata": {
     "claim": "赤刃明霄陈的二技能“赤霄绝影驰”提供300%的攻击力提升，与13%的攻击力提升相加计算，合计为基础攻击力的4.13倍。",
     "subject": "赤刃明霄陈·二技能",
-    "condition": "上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）",
+    "condition": "上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）；在十次斩击并移动到目标位置之后",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -73695,15 +73678,6 @@
       "role": "corroboration"
      },
      {
-      "text": "接下来攻击力加300",
-      "time": "07:20",
-      "t_start": 440,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
       "text": "攻击力加300%没有问题",
       "time": "08:05",
       "t_start": 485,
@@ -73734,6 +73708,15 @@
       "text": "770830之前是没有潜能 有模组",
       "time": "03:32",
       "t_start": 212,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对最近一名敌人发动十次斩击 480伤害 这里都算对了 剩余次数加一移动至该位置 接下来攻击力加300",
+      "time": "07:20",
+      "t_start": 440,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
@@ -73943,9 +73926,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog05:BV1s5FHzpEXE_p2_35876572843:vod_wo_20261226_backlog05_143:c02",
-   "text": "涉及对象：望·三技能\n触发条件：三技能持续期间；上线前按宣传视频测算\n机制：望三技能期间，手动部署的棋子可以放在敌人所在的位置，第一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+   "text": "涉及对象：望·三技能\n触发条件：三技能持续期间；上线前按宣传视频测算\n机制：望三技能期间，手动部署的棋子可以放在敌人所在的位置。",
    "metadata": {
-    "claim": "望三技能期间，手动部署的棋子可以放在敌人所在的位置，第一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+    "claim": "望三技能期间，手动部署的棋子可以放在敌人所在的位置。",
     "subject": "望·三技能",
     "condition": "三技能持续期间；上线前按宣传视频测算",
     "category": "技能特例",
@@ -73969,54 +73952,10 @@
       "citation_status": "resolved_atom"
      },
      {
-      "text": "三枚棋子并消耗等量弹药",
-      "time": "24:19",
-      "t_start": 1459,
-      "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
       "text": "也可以被博士们直接部署在攻击范围内的敌人 脚下了",
       "time": "23:20",
       "t_start": 1400,
       "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "在三技能期间 望可以额外部署至多四枚",
-      "time": "24:39",
-      "t_start": 1479,
-      "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "第一天赋额外部署至多三枚棋子 并消耗等量弹药 这都没问题",
-      "time": "21:04",
-      "t_start": 1264,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "确实他只跟了一个 没有跟其他几个",
-      "time": "24:16",
-      "t_start": 1456,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "根子的上限会决定他能不能下去这个雷",
-      "time": "24:26",
-      "t_start": 1466,
-      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

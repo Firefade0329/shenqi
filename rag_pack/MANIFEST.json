@@ -1,9 +1,9 @@
 {
  "schema_version": "rag-corpus-1.0",
- "document_count": 2519,
+ "document_count": 2518,
  "source_file": "kb_trial/curated_high_quality.json",
- "source_sha256": "7a18111346b5461a0c9b40d226e9d7133159a6dd10657361c0d1edc61c232521",
- "corpus_jsonl_sha256": "1ba0c51e066ed06671f2ec28935ca6f7991fc543b5b89b55af9027441246c6f9",
+ "source_sha256": "90c34d849a3c38a9d13c6402d9ab090d70dda9d26712884a5dfba5afc181e80b",
+ "corpus_jsonl_sha256": "cb06e56a56232efbc33e3edafca2e07c8ab3801da540933a2c2c4b9de811cead",
  "by_category": {
   "帧时序与计时器": 77,
   "寻路": 320,
@@ -215,8 +215,8 @@
   "部署": 10,
   "费用": 2,
   "技能数值": 2,
-  "技能机制": 2,
   "技能回转": 2,
+  "技能机制": 1,
   "地块判定": 9,
   "关卡出怪": 4,
   "关卡配置参数": 2,
@@ -431,13 +431,13 @@
   "费用条计时器": 1
  },
  "by_source_layer": {
-  "官方AI字幕": 1677,
+  "官方AI字幕": 1676,
   "云端ASR重转写(无官方字幕分P)": 28,
   "官方AI字幕+云端ASR重转写": 17,
   "QQ群聊": 797
  },
  "by_review_status": {
-  "agent_verified": 2503,
+  "agent_verified": 2502,
   "user_verified": 16
  },
  "confidence_ceiling": "text-source-supported",
