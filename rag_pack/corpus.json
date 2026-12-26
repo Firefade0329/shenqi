@@ -85821,9 +85821,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01",
-   "text": "涉及对象：珊比的传送\n触发条件：敌人原来所在的那一格在珊比的传送带上；敌人在当前帧刚从这一格走到下一格、格判尚未更新\n机制：同一帧内敌人先移动，珊比再按敌人的格判归属执行传送，之后敌人的格判才更新；因此敌人这一帧已经走进下一格时，格判仍属于原来那一格，珊比还能继续把它往下拉入坑。",
+   "text": "涉及对象：珊比的传送\n触发条件：敌人原来所在的那一格在珊比的传送带上；敌人在当前帧刚从这一格走到下一格、格判尚未更新\n机制：同一帧内敌人先移动，珊比再按敌人的格判归属执行传送，之后敌人的格判才更新；因此敌人这一帧已经走进下一格时，格判仍属于原来那一格，珊比还会沿传送方向再拉它一次，拉动后的落点如果在坑格，就会入坑。",
    "metadata": {
-    "claim": "同一帧内敌人先移动，珊比再按敌人的格判归属执行传送，之后敌人的格判才更新；因此敌人这一帧已经走进下一格时，格判仍属于原来那一格，珊比还能继续把它往下拉入坑。",
+    "claim": "同一帧内敌人先移动，珊比再按敌人的格判归属执行传送，之后敌人的格判才更新；因此敌人这一帧已经走进下一格时，格判仍属于原来那一格，珊比还会沿传送方向再拉它一次，拉动后的落点如果在坑格，就会入坑。",
     "subject": "珊比的传送",
     "condition": "敌人原来所在的那一格在珊比的传送带上；敌人在当前帧刚从这一格走到下一格、格判尚未更新",
     "category": "帧时序",
@@ -85893,6 +85893,24 @@
       "text": "虽然坐标出去了 但是判定没出去",
       "time": "01:56:13",
       "t_start": 6973,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果这个格子是坑 就可以入坑",
+      "time": "01:56:36",
+      "t_start": 6996,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这和居民据点那个树人可以入坑是一个道理",
+      "time": "01:56:51",
+      "t_start": 7011,
       "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
@@ -86035,11 +86053,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_026:c02",
-   "text": "涉及对象：藏品「阻挡敌人时攻击力提升」的加成；结城理\n触发条件：集成战略；结城理带有该藏品，正在阻挡敌人并切换形态时\n机制：藏品「阻挡敌人时攻击力提升」的加成按每0.25秒一次的检测获得；结城理切形态清掉这份加成后，要到下一次检测才会重新获得。",
+   "text": "涉及对象：藏品「阻挡敌人时攻击力提升」的加成；结城理\n触发条件：集成战略；结城理带有该藏品，切换形态前后都在阻挡敌人\n机制：藏品「阻挡敌人时攻击力提升」的加成按每0.25秒一次的检测获得；结城理切形态清掉这份加成后，要到下一次检测才会重新获得。",
    "metadata": {
     "claim": "藏品「阻挡敌人时攻击力提升」的加成按每0.25秒一次的检测获得；结城理切形态清掉这份加成后，要到下一次检测才会重新获得。",
     "subject": "藏品「阻挡敌人时攻击力提升」的加成；结城理",
-    "condition": "集成战略；结城理带有该藏品，正在阻挡敌人并切换形态时",
+    "condition": "集成战略；结城理带有该藏品，切换形态前后都在阻挡敌人",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -86249,11 +86267,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1UVeV66E7p_p3_41896971328:vod_wo_20261226_backlog09_030:c01",
-   "text": "涉及对象：结城理切换形态时的阻挡加攻效果\n触发条件：集成战略；结城理带有「阻挡敌人时提升攻击力」的藏品，切换形态时正在阻挡敌人\n机制：结城理每次切换形态都有两段动画：阻挡敌人获得的攻击力加成在第一段动画里被清掉，到第二段动画才重新加上；加成丢失期间，结城理仍然处在阻挡状态。",
+   "text": "涉及对象：结城理切换形态时的阻挡加攻效果\n触发条件：集成战略；结城理带有「阻挡敌人时提升攻击力」的藏品，切换形态前后都在阻挡敌人\n机制：结城理每次切换形态都有两段动画。切换后仍能阻挡敌人时，阻挡敌人获得的攻击力加成在第一段动画里被清掉，到第二段动画才重新加上；加成丢失期间，结城理仍然处在阻挡状态。",
    "metadata": {
-    "claim": "结城理每次切换形态都有两段动画：阻挡敌人获得的攻击力加成在第一段动画里被清掉，到第二段动画才重新加上；加成丢失期间，结城理仍然处在阻挡状态。",
+    "claim": "结城理每次切换形态都有两段动画。切换后仍能阻挡敌人时，阻挡敌人获得的攻击力加成在第一段动画里被清掉，到第二段动画才重新加上；加成丢失期间，结城理仍然处在阻挡状态。",
     "subject": "结城理切换形态时的阻挡加攻效果",
-    "condition": "集成战略；结城理带有「阻挡敌人时提升攻击力」的藏品，切换形态时正在阻挡敌人",
+    "condition": "集成战略；结城理带有「阻挡敌人时提升攻击力」的藏品，切换形态前后都在阻挡敌人",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -86329,6 +86347,15 @@
       "time": "40:59",
       "t_start": 2459,
       "transcript_file": "transcripts_txt/BV1UVeV66E7p_p3_41896971328.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为他有输出的状态都没有阻挡",
+      "time": "29:04",
+      "t_start": 1744,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -86438,11 +86465,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1UVeV66E7p_p3_41896971328:vod_wo_20261226_backlog09_035:c01",
-   "text": "涉及对象：结城理开技能时清Buff与回血的先后顺序\n触发条件：结城理开技能前已靠扣血叠加了攻击力\n机制：结城理开技能时先清Buff、后回血：靠扣血叠加的攻击力先变回去，此时血量还没有回复，从清Buff那一帧起再过两帧才回血。",
+   "text": "涉及对象：结城理开技能时清Buff与回血的先后顺序\n触发条件：集成战略；结城理开技能前已靠扣血叠加了攻击力\n机制：结城理开技能时先清Buff、后回血：靠扣血叠加的攻击力先变回去，此时血量还没有回复，从清Buff那一帧起再过两帧才回血。",
    "metadata": {
     "claim": "结城理开技能时先清Buff、后回血：靠扣血叠加的攻击力先变回去，此时血量还没有回复，从清Buff那一帧起再过两帧才回血。",
     "subject": "结城理开技能时清Buff与回血的先后顺序",
-    "condition": "结城理开技能前已靠扣血叠加了攻击力",
+    "condition": "集成战略；结城理开技能前已靠扣血叠加了攻击力",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -87275,11 +87302,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1iHtR69E7E_p1_41546746106:vod_wo_20261226_backlog09_067:c01",
-   "text": "涉及对象：结城理的攻击间隔\n触发条件：技能期间指处于替身状态时；没有攻速加成\n机制：结城理的攻击间隔平时为1.2秒，技能期间变为48帧（1.6秒）。",
+   "text": "涉及对象：结城理的攻击间隔\n触发条件：没有攻速加成\n机制：结城理的攻击间隔平时为1.2秒，处于替身状态时变为1.6秒（48帧）。",
    "metadata": {
-    "claim": "结城理的攻击间隔平时为1.2秒，技能期间变为48帧（1.6秒）。",
+    "claim": "结城理的攻击间隔平时为1.2秒，处于替身状态时变为1.6秒（48帧）。",
     "subject": "结城理的攻击间隔",
-    "condition": "技能期间指处于替身状态时；没有攻速加成",
+    "condition": "没有攻速加成",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -87368,6 +87395,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "攻击间隔变成48帧",
+      "time": "01:34:59",
+      "t_start": 5699,
+      "transcript_file": "transcripts_txt/BV1UVeV66E7p_p2_41896773967.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -87442,11 +87478,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1iHtR69E7E_p2_41550219361:vod_wo_20261226_backlog09_080:c01",
-   "text": "涉及对象：结城理替身的生命值提升\n触发条件：结城理带有提升替身生命值的模组，天赋按提升到40%计算（基础为35%），处于替身状态\n机制：结城理带模组时，替身的生命值提升由模组特性的20%和天赋的40%加算，合计60%，即1.6倍。",
+   "text": "涉及对象：结城理替身的生命值提升\n触发条件：结城理带有提升替身生命值的模组，处于替身状态（天赋基础为35%，40%是提升后的数值）\n机制：结城理替身的生命值提升中，模组特性的20%和天赋的生命值加成是加算；天赋加成为40%时合计60%，即1.6倍。",
    "metadata": {
-    "claim": "结城理带模组时，替身的生命值提升由模组特性的20%和天赋的40%加算，合计60%，即1.6倍。",
+    "claim": "结城理替身的生命值提升中，模组特性的20%和天赋的生命值加成是加算；天赋加成为40%时合计60%，即1.6倍。",
     "subject": "结城理替身的生命值提升",
-    "condition": "结城理带有提升替身生命值的模组，天赋按提升到40%计算（基础为35%），处于替身状态",
+    "condition": "结城理带有提升替身生命值的模组，处于替身状态（天赋基础为35%，40%是提升后的数值）",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -87739,9 +87775,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog09:BV1iHtR69E7E_p2_41550219361:vod_wo_20261226_backlog09_086:c01",
-   "text": "涉及对象：结城理开技能时附带的停顿\n触发条件：结城理从本体主动开启技能、进入替身状态时\n机制：结城理开技能时的停顿只对开技能那一刻在范围内的敌人生效，开技能之后才进入范围的敌人不会被停顿；三技能中途从第一段替身切到第二段时没有停顿。",
+   "text": "涉及对象：结城理开技能时附带的停顿\n触发条件：结城理从本体主动开启技能、进入替身状态时\n机制：结城理开技能时的停顿只对开技能那一刻在范围内的敌人生效，开技能之后才进入范围的敌人不会被停顿。",
    "metadata": {
-    "claim": "结城理开技能时的停顿只对开技能那一刻在范围内的敌人生效，开技能之后才进入范围的敌人不会被停顿；三技能中途从第一段替身切到第二段时没有停顿。",
+    "claim": "结城理开技能时的停顿只对开技能那一刻在范围内的敌人生效，开技能之后才进入范围的敌人不会被停顿。",
     "subject": "结城理开技能时附带的停顿",
     "condition": "结城理从本体主动开启技能、进入替身状态时",
     "category": "状态效果",
@@ -87760,30 +87796,6 @@
       "text": "他是开技能停顿 不是那个进范围持持续到某一个时间 它不是持续到某一个时间 只有开技能在范围内的可以停顿",
       "time": "01:47:05",
       "t_start": 6425,
-      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "替身切换时的停顿在这里是没有的 只有第一次切换有停顿",
-      "time": "01:43:20",
-      "t_start": 6200,
-      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "从零转一才有停顿",
-      "time": "01:43:29",
-      "t_start": 6209,
-      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "切替身不停",
-      "time": "01:43:34",
-      "t_start": 6214,
       "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
@@ -87847,6 +87859,42 @@
       "time": "03:26",
       "t_start": 206,
       "transcript_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "替身切换时的停顿在这里是没有的 只有第一次切换有停顿",
+      "time": "01:43:20",
+      "t_start": 6200,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "从零转一才有停顿",
+      "time": "01:43:29",
+      "t_start": 6209,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "切替身不停",
+      "time": "01:43:34",
+      "t_start": 6214,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是有停顿的诶",
+      "time": "01:39:05",
+      "t_start": 5945,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
