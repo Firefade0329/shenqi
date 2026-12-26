@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_017",
+ "stem": "BV1uLE86JEi1_p1_38942018351",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "aa57d3b23d445f8ddb9bfa25967959698c786c7f3c25ad0ac2c6d0be905d4fb0",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "梓兰3技能判定的上偏值应取0.232，不是0.233，所以0.1加上偏值并不刚好等于三分之一；0.333减去0.232差的是0.101，不是0.1。",
+   "verdict": "reject",
+   "reason": "偏移约0.2323格已有 qq_expansion:w000511:c01（0.232322–0.232326）；这里只是纠正别人四舍五入写成0.233，原话也没有说出是谁的偏移。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

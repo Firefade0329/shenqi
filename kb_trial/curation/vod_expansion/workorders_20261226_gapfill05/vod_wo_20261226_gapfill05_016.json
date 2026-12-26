@@ -1,0 +1,102 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill05_016",
+  "batch": "20261226_gapfill05",
+  "stem": "BV1uLE86JEi1_p1_38942018351",
+  "bvid": "BV1uLE86JEi1",
+  "recorded_at": "2026-06-08",
+  "parent_idx": 4,
+  "parent_topic": "梓兰3技能横着打不动的小怪只能打三判",
+  "chapter": {
+    "title": "纵打不整所以打满，横着打太对称",
+    "kind": "lecture",
+    "start": 11800,
+    "end": 12438
+  },
+  "window": {
+    "start": 11770,
+    "end": 12430
+  },
+  "source_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1uLE86JEi1_p1_38942018351:p4:a0:f570c4cd",
+      "proposition": "梓兰3技能横着打不动的怪时，因为位置太对称，判定数只可能是一判、三判或五判；小怪半径0.1、合起来范围1.2，只能打三判。",
+      "claim_type": "derivation",
+      "category": "伤害结算",
+      "conditions": [
+        "怪不移动",
+        "小怪半径0.1"
+      ],
+      "applies_to": "梓兰3技能",
+      "parameters": [
+        {
+          "name": "小怪半径",
+          "value_raw": "0.1",
+          "value_norm": "0.1",
+          "unit": "格",
+          "source_span": "那这个小怪的半径0.1 他1.2的范围"
+        },
+        {
+          "name": "合起来的范围",
+          "value_raw": "1.2",
+          "value_norm": "1.2",
+          "unit": "格",
+          "source_span": "那这个小怪的半径0.1 他1.2的范围"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 11826,
+          "end": 11846,
+          "quote": "横着打 因为太对称了 要么打一判 要么打三判 要么打五盘 没有办法嘛 假设怪不动的话 那这个小怪的半径0.1 他1.2的范围 他又不可能打五盘 他只能打三盘"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1uLE86JEi1_p1_38942018351:p4:a1:296858b7",
+      "proposition": "梓兰3技能纵着打时位置不整，所以能打满判定数；横着打太正、两边对称，所以打不满。",
+      "claim_type": "derivation",
+      "category": "伤害结算",
+      "conditions": [],
+      "applies_to": "梓兰3技能",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 11800,
+          "end": 11826,
+          "quote": "纵打对啊 纵打不整 纵打因为不整 所以就打满了 因为横着打的话他太正了 他在两边的话就因为太对称了呀 因为太对称"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 11800,
+      "time": "03:16:40",
+      "text": "纵打对啊 纵打不整 纵打因为不整 所以就打满了 因为横着打的话他太正了"
+    },
+    {
+      "t": 11810,
+      "time": "03:16:50",
+      "text": "他在两边的话就因为太对称了呀 因为太对称"
+    },
+    {
+      "t": 11826,
+      "time": "03:17:06",
+      "text": "横着打 因为太对称了 要么打一判 要么打三判 要么打五盘 没有办法嘛 假设怪不动的话 那这个小怪的半径0.1 他1.2的范围"
+    },
+    {
+      "t": 11838,
+      "time": "03:17:18",
+      "text": "他又不可能打五盘 他只能打三盘"
+    },
+    {
+      "t": 11846,
+      "time": "03:17:26",
+      "text": "就是太整了"
+    }
+  ],
+  "source_sha256": "e7ea9d9e79777180cb21924649dc46643bb37fa759f581e37886d652fcb044b2"
+}

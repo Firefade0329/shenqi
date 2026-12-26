@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_015",
+ "stem": "BV1uLE86JEi1_p1_38942018351",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "652e1f15141ac93cd664dff6d9541af0d7860f6880bba96f6b34ae3658065fb5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "梓兰3技能打巨型boss横纵判定数不一样，是因为弹道是十速度、每三帧刚好走一格，横向发射又正对格子中心，巨型boss两边差的0.05格就让判定刚好碰撞不到；如果是七速度这种不能整除的速度，横向和纵向的判定数就不会差一判。",
+   "verdict": "reject",
+   "reason": "与工单 013 的 c02 是同一个原因，「每秒10格、每三帧走一格、横向太正」已并入该条。「换成七速度」是假设，原话是「不会说横向和纵向就如此的不一样」，候选写成「不会差一判」说重了。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

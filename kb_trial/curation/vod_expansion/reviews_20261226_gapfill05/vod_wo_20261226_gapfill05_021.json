@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_021",
+ "stem": "BV1zAimBpEc4_p1_35250375861",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "2d0b407a942f42dc508ad8d2ba634c1fcd0419051ec687687a007fd18572d0c5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "再部署倒计时每帧减0.0333，界面显示保留小数点后一位、四舍五入。",
+   "verdict": "reject",
+   "reason": "与 fc1:帧时序与计时器-76-7#r2 相同，引文也是同一段（44:53）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "再部署时间70秒的干员撤退后，过一帧实际是69.966、仍显示70，过两帧是69.933、显示69.9；倒计时显示最开始过两帧跳一次数，之后每过三帧跳一次数。",
+   "verdict": "reject",
+   "reason": "70→69.966→69.933 的例子已在 fc1:帧时序与计时器-76-7#r2；撤退后先过两帧变数已有 vod_wo_vod_b2_572:c01，之后每三帧变一次已有 qq_expansion:w001648:c02。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

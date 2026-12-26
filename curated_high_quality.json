@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2881,
+ "entry_count": 2900,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2881,
+  "released": 2900,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1493,
+  "vod_expansion_reverified": 1512,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -921,6 +921,7 @@
    "20261226_gapfill02": 17,
    "20261226_gapfill03": 27,
    "20261226_gapfill04": 7,
+   "20261226_gapfill05": 19,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1634,6 +1635,34 @@
    "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_gapfill04 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_gapfill05": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+  "manifest_status": "approved",
+  "appended": 19,
+  "entry_ids": [
+   "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01",
+   "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01",
+   "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01",
+   "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c01",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c02",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01",
+   "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01",
+   "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_gapfill05 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -222481,6 +222510,4589 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_025.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01",
+   "claim": "颂水贤者（主播叫「羊」）闪现时，方向大体按它的目标方向来算，往目标方向的反方向闪；和打它的干员的攻击方向没有关系。",
+   "subject": "颂水贤者（主播叫「羊」）",
+   "condition": "集成战略「沉沦者的黑流树海」里的颂水贤者；受到伤害触发闪现时；目标方向指它当前寻路要去的方向",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "闪现怎么算的 大体上来讲是目标方向肯定是目标方向没有错",
+       "t_start": 3862,
+       "t_end": 3880,
+       "t_start_upstream": 3862,
+       "t_start_line": 3862,
+       "t_line_label": "01:04:22"
+      },
+      {
+       "text": "自身移动方向的反方向 移动方向指的是目标方向对吧",
+       "t_start": 3948,
+       "t_end": 3960,
+       "t_start_upstream": 3948,
+       "t_start_line": 3948,
+       "t_line_label": "01:05:48"
+      },
+      {
+       "text": "跟干员攻击方向没有关系",
+       "t_start": 4259,
+       "t_end": 4274,
+       "t_start_upstream": 4259,
+       "t_start_line": 4259,
+       "t_line_label": "01:10:59"
+      },
+      {
+       "text": "闪现羊的机制怎么说",
+       "t_start": 3850,
+       "t_end": 3862,
+       "t_start_upstream": 3850,
+       "t_start_line": 3850,
+       "t_line_label": "01:04:10"
+      }
+     ],
+     "_upstream_quote": "闪现怎么算的 大体上来讲是目标方向肯定是目标方向没有错"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+     "bvid_stem": "BV14y8269EbS_p1_41164079923",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "比如说羊的话 我们就可以用知识分析出 他实际上判定的是那个目标方向 而不是实际速度的方向",
+       "t_start": 6253,
+       "t_end": 6265,
+       "t_start_upstream": 6253,
+       "t_start_line": 6253,
+       "t_line_label": "01:44:13"
+      }
+     ],
+     "_upstream_quote": "比如说羊的话 我们就可以用知识分析出 他实际上判定的是那个目标方向 而不是实际速度的方向"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "目标方向反向两格或者一格 说是这样说是这样",
+       "t_start": 692,
+       "t_end": 709,
+       "t_start_upstream": 692,
+       "t_start_line": 692,
+       "t_line_label": "11:32"
+      }
+     ],
+     "_upstream_quote": "目标方向反向两格或者一格 说是这样说是这样"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "在攻击了 然后的话A中 然后的话起跳哎",
+       "t_start": 6578,
+       "t_end": 6596,
+       "t_start_upstream": 6578,
+       "t_start_line": 6578,
+       "t_line_label": "01:49:38"
+      }
+     ],
+     "_upstream_quote": "在攻击了 然后的话A中 然后的话起跳哎"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "冷却受到伤害时 依次寻找自身移动方向的反方向",
+       "t_start": 3926,
+       "t_end": 3944,
+       "t_start_upstream": 3926,
+       "t_start_line": 3926,
+       "t_line_label": "01:05:26"
+      }
+     ],
+     "_upstream_quote": "冷却受到伤害时 依次寻找自身移动方向的反方向"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_004:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里",
+       "t_start": 47,
+       "t_end": 58,
+       "t_start_upstream": 47,
+       "t_start_line": 47,
+       "t_line_label": "00:47"
+      }
+     ],
+     "_upstream_quote": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+    "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+    "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+    "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1aTeV6yENP_p4_41898281814",
+    "workorder_id": "vod_wo_20261226_gapfill05_004",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播对「目标方向」这一点语气肯定，另一场录播（BV14y8269EbS P1 01:44:13）也说判定的是目标方向而不是实际速度方向。工单 005 的「跟干员攻击方向没有关系」是同一结论的另一半，并入本条。引文没有取 01:05:26–01:05:44、01:06:41–01:08:43 主播念别人文字的部分；01:05:48 是念完后主播自己的解读。库内没有同类条目（qq_expansion:w001779:c03 讲的是另一种往路径点闪的闪现）。 交审前依据检查：结论里的「受到伤害」在引文和佐证里都看不到，它来自主播照念的技能描述（01:05:26），不能写进结论；引文里也没有出现「羊」。把「受到伤害」只留在条件，用佐证支撑，并补上点名「闪现羊」的引文。 最后一轮检查：条件把目标方向写成「当前寻路要去的方向」，但 BV1aTeV6yENP P4 01:05:48 主播说「移动方向指的是目标方向对吧 自身的寻坐标 自身的或者寻路光标呃 这里我们先不区分了 我们也不知道」，具体按哪个量算他明说不知道，限制没有写。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播对「目标方向」这一点语气肯定，另一场录播（BV14y8269EbS P1 01:44:13）也说判定的是目标方向而不是实际速度方向。工单 005 的「跟干员攻击方向没有关系」是同一结论的另一半，并入本条。引文没有取 01:05:26–01:05:44、01:06:41–01:08:43 主播念别人文字的部分；01:05:48 是念完后主播自己的解读。库内没有同类条目（qq_expansion:w001779:c03 讲的是另一种往路径点闪的闪现）。 交审前依据检查：结论里的「受到伤害」在引文和佐证里都看不到，它来自主播照念的技能描述（01:05:26），不能写进结论；引文里也没有出现「羊」。把「受到伤害」只留在条件，用佐证支撑，并补上点名「闪现羊」的引文。 最后一轮检查：条件把目标方向写成「当前寻路要去的方向」，但 BV1aTeV6yENP P4 01:05:48 主播说「移动方向指的是目标方向对吧 自身的寻坐标 自身的或者寻路光标呃 这里我们先不区分了 我们也不知道」，具体按哪个量算他明说不知道，限制没有写。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01",
+   "claim": "远北猎场里的颂水贤者（主播叫「羊」，会闪现）每秒走0.4格。",
+   "subject": "远北猎场的颂水贤者（主播叫「羊」）",
+   "condition": "集成战略「沉沦者的黑流树海」的远北猎场",
+   "scope": "entity_mechanism",
+   "category": "寻路",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们已知他那个一格距离是 一秒钟是可以走0.4格",
+       "t_start": 4868,
+       "t_end": 4886,
+       "t_start_upstream": 4868,
+       "t_start_line": 4868,
+       "t_line_label": "01:21:08"
+      }
+     ],
+     "_upstream_quote": "我们已知他那个一格距离是 一秒钟是可以走0.4格"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "0.8的移速",
+       "t_start": 257,
+       "t_end": 263,
+       "t_start_upstream": 257,
+       "t_start_line": 257,
+       "t_line_label": "04:17"
+      }
+     ],
+     "_upstream_quote": "0.8的移速"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "啊只有远北猎场有斜走的羊嘛",
+       "t_start": 5447,
+       "t_end": 5465,
+       "t_start_upstream": 5447,
+       "t_start_line": 5447,
+       "t_line_label": "01:30:47"
+      }
+     ],
+     "_upstream_quote": "啊只有远北猎场有斜走的羊嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "还有些时间我就给你凹一把吧",
+       "t_start": 4829,
+       "t_end": 4856,
+       "t_start_upstream": 4829,
+       "t_start_line": 4829,
+       "t_line_label": "01:20:29"
+      }
+     ],
+     "_upstream_quote": "还有些时间我就给你凹一把吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_007:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里",
+       "t_start": 47,
+       "t_end": 58,
+       "t_start_upstream": 47,
+       "t_start_line": 47,
+       "t_line_label": "00:47"
+      }
+     ],
+     "_upstream_quote": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+    "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1aTeV6yENP_p4_41898281814",
+    "workorder_id": "vod_wo_20261226_gapfill05_007",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当作已知数据使用；同一录播 P1 给同一张图的羊算时间时写的是移速 0.8，按全局 0.5 倍换算正好是每秒 0.4 格，两处对得上。候选里「拐角到格子左上角是0.3格」依赖画面上的具体位置，删去。 交审前依据检查：条件「没有移速加成或减速时」在引文、佐证和前后原文里都找不到，移到限制；佐证里的0.8和结论的0.4看上去对不上，要写明换算。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当作已知数据使用；同一录播 P1 给同一张图的羊算时间时写的是移速 0.8，按全局 0.5 倍换算正好是每秒 0.4 格，两处对得上。候选里「拐角到格子左上角是0.3格」依赖画面上的具体位置，删去。 交审前依据检查：条件「没有移速加成或减速时」在引文、佐证和前后原文里都找不到，移到限制；佐证里的0.8和结论的0.4看上去对不上，要写明换算。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01",
+   "claim": "远北猎场里，颂水贤者（主播叫「羊」）转身后还没走进下一格就被打中，不会往自己所在的这一格闪现；要真正走进下一格之后被打中才会闪现。",
+   "subject": "远北猎场的颂水贤者（主播叫「羊」）",
+   "condition": "集成战略「沉沦者的黑流树海」的远北猎场；只限颂水贤者在右下角检查点拐弯、斜着往下一格走的这一处；途中受到攻击",
+   "scope": "instance",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他这里还没有到那个格子左边去 按照那个谁的理论啊 他就应该传送回二一格 也就是本格传送",
+       "t_start": 6383,
+       "t_end": 6395,
+       "t_start_upstream": 6383,
+       "t_start_line": 6383,
+       "t_line_label": "01:46:23"
+      },
+      {
+       "text": "但是实际上他是不啊梓兰打到了 但是实际上他是不会传送的 只有在他真正进入到这一格的时候才会传送",
+       "t_start": 6400,
+       "t_end": 6410,
+       "t_start_upstream": 6400,
+       "t_start_line": 6400,
+       "t_line_label": "01:46:40"
+      },
+      {
+       "text": "我们在转身的时候放他",
+       "t_start": 6330,
+       "t_end": 6338,
+       "t_start_upstream": 6330,
+       "t_start_line": 6330,
+       "t_line_label": "01:45:30"
+      },
+      {
+       "text": "我已经在一个非常极限的位置打了一下",
+       "t_start": 6443,
+       "t_end": 6455,
+       "t_start_upstream": 6443,
+       "t_start_line": 6443,
+       "t_line_label": "01:47:23"
+      }
+     ],
+     "_upstream_quote": "他这里还没有到那个格子左边去 按照那个谁的理论啊 他就应该传送回二一格 也就是本格传送"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我已经在一个非常极限的位置打了一下 这个位置 甚至都已经接近 那个都已经可以被上一格的梓兰锁到了",
+       "t_start": 6443,
+       "t_end": 6455,
+       "t_start_upstream": 6443,
+       "t_start_line": 6443,
+       "t_line_label": "01:47:23"
+      }
+     ],
+     "_upstream_quote": "我已经在一个非常极限的位置打了一下 这个位置 甚至都已经接近 那个都已经可以被上一格的梓兰锁到了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "对你计算出来会闪现到本格 这就是一个错误",
+       "t_start": 5141,
+       "t_end": 5151,
+       "t_start_upstream": 5141,
+       "t_start_line": 5141,
+       "t_line_label": "01:25:41"
+      }
+     ],
+     "_upstream_quote": "对你计算出来会闪现到本格 这就是一个错误"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "16帧撤退17帧才检查点 然后的话向上拐",
+       "t_start": 625,
+       "t_end": 635,
+       "t_start_upstream": 625,
+       "t_start_line": 625,
+       "t_line_label": "10:25"
+      }
+     ],
+     "_upstream_quote": "16帧撤退17帧才检查点 然后的话向上拐"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这里中间倒腾了好几下 一直没有触发传送 说明传送的目标格一直是这一格 然后的话传不过去",
+       "t_start": 635,
+       "t_end": 647,
+       "t_start_upstream": 635,
+       "t_start_line": 635,
+       "t_line_label": "10:35"
+      }
+     ],
+     "_upstream_quote": "这里中间倒腾了好几下 一直没有触发传送 说明传送的目标格一直是这一格 然后的话传不过去"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "但是再往上走一走就可以了",
+       "t_start": 647,
+       "t_end": 654,
+       "t_start_upstream": 647,
+       "t_start_line": 647,
+       "t_line_label": "10:47"
+      }
+     ],
+     "_upstream_quote": "但是再往上走一走就可以了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "还要再往前走一点才可以到右下角检查点",
+       "t_start": 551,
+       "t_end": 565,
+       "t_start_upstream": 551,
+       "t_start_line": 551,
+       "t_line_label": "09:11"
+      }
+     ],
+     "_upstream_quote": "还要再往前走一点才可以到右下角检查点"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "啊只有远北猎场有斜走的羊嘛",
+       "t_start": 5447,
+       "t_end": 5465,
+       "t_start_upstream": 5447,
+       "t_start_line": 5447,
+       "t_line_label": "01:30:47"
+      }
+     ],
+     "_upstream_quote": "啊只有远北猎场有斜走的羊嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_009:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里",
+       "t_start": 47,
+       "t_end": 58,
+       "t_start_upstream": 47,
+       "t_start_line": 47,
+       "t_line_label": "00:47"
+      }
+     ],
+     "_upstream_quote": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+    "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+    "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1aTeV6yENP_p4_41898281814",
+    "workorder_id": "vod_wo_20261226_gapfill05_009",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播进游戏实测，用来否定弹幕模型算出的「本格传送」：羊已经被打中，但没有闪现。「这一格」原话指着画面说，按上下文（还在二一格里、接近上一格边界）理解为拐弯后要走进的下一格。 提交前自查：方向和先后没写反，但整条只来自远北猎场的一个拐角，结论里看不出来。[1:46:23]说的「二一格」是主播和弹幕讨论的那个坐标：羊从零一走到二一，再斜着拐向一二（[1:11:59]、[1:12:27]）。主播在[1:49:56]说「能够符合所有实测案例的理论 至少我这边是没有的」。P3 [10:25]–[10:47]测紧急远北猎场时，羊踩了右下角检查点向上拐，也说目标格「一直是这一格 然后的话传不过去」「再往上走一走就可以了」，看描述是同一处，可以作第二处依据。 交审前依据检查：「右下角检查点拐弯、斜着」在引文里没有，现有佐证里也看不到「右下角检查点」和「斜」；「被打中」「转身」只在佐证里。把位置移到条件并补佐证，「转身」「打中」补进引文。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。 漏段第二批退回后自查：「只测了这一个位置」写明是两次测试；补主播说的另一种可能和另一张图的表现。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播进游戏实测，用来否定弹幕模型算出的「本格传送」：羊已经被打中，但没有闪现。「这一格」原话指着画面说，按上下文（还在二一格里、接近上一格边界）理解为拐弯后要走进的下一格。 提交前自查：方向和先后没写反，但整条只来自远北猎场的一个拐角，结论里看不出来。[1:46:23]说的「二一格」是主播和弹幕讨论的那个坐标：羊从零一走到二一，再斜着拐向一二（[1:11:59]、[1:12:27]）。主播在[1:49:56]说「能够符合所有实测案例的理论 至少我这边是没有的」。P3 [10:25]–[10:47]测紧急远北猎场时，羊踩了右下角检查点向上拐，也说目标格「一直是这一格 然后的话传不过去」「再往上走一走就可以了」，看描述是同一处，可以作第二处依据。 交审前依据检查：「右下角检查点拐弯、斜着」在引文里没有，现有佐证里也看不到「右下角检查点」和「斜」；「被打中」「转身」只在佐证里。把位置移到条件并补佐证，「转身」「打中」补进引文。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。 漏段第二批退回后自查：「只测了这一个位置」写明是两次测试；补主播说的另一种可能和另一张图的表现。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01",
+   "claim": "干员的攻击打中颂水贤者（主播叫「羊」），可以触发它的闪现，但不是每次打中都会闪现。",
+   "subject": "颂水贤者（主播叫「羊」）",
+   "condition": "集成战略「沉沦者的黑流树海」里的颂水贤者；干员的攻击命中它时",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "看啊我放下去 然后过一秒",
+       "t_start": 6569,
+       "t_end": 6578,
+       "t_start_upstream": 6569,
+       "t_start_line": 6569,
+       "t_line_label": "01:49:29"
+      },
+      {
+       "text": "在攻击了 然后的话A中 然后的话起跳哎 看见了吗",
+       "t_start": 6578,
+       "t_end": 6596,
+       "t_start_upstream": 6578,
+       "t_start_line": 6578,
+       "t_line_label": "01:49:38"
+      },
+      {
+       "text": "梓兰打到了 但是实际上他是不会传送的 只有在他真正进入到这一格的时候才会传送",
+       "t_start": 6400,
+       "t_end": 6410,
+       "t_start_upstream": 6400,
+       "t_start_line": 6400,
+       "t_line_label": "01:46:40"
+      }
+     ],
+     "_upstream_quote": "看啊我放下去 然后过一秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "攻击不能触发技能吗",
+       "t_start": 6470,
+       "t_end": 6473,
+       "t_start_upstream": 6470,
+       "t_start_line": 6470,
+       "t_line_label": "01:47:50"
+      }
+     ],
+     "_upstream_quote": "攻击不能触发技能吗"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "初始不具有闪现 冷却受到伤害时 依次寻找自身移动方向的反方向 距离自身所在地块两格或者一格的 自身可抵达的可通行地块",
+       "t_start": 3926,
+       "t_end": 3944,
+       "t_start_upstream": 3926,
+       "t_start_line": 3926,
+       "t_line_label": "01:05:26"
+      }
+     ],
+     "_upstream_quote": "初始不具有闪现 冷却受到伤害时 依次寻找自身移动方向的反方向 距离自身所在地块两格或者一格的 自身可抵达的可通行地块"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1aTeV6yENP_p4_41898281814:vod_wo_20261226_gapfill05_010:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里",
+       "t_start": 47,
+       "t_end": 58,
+       "t_start_upstream": 47,
+       "t_start_line": 47,
+       "t_line_label": "00:47"
+      }
+     ],
+     "_upstream_quote": "今天的话是研究一下紧急远北猎场的轴 这里有一个羊可以走到这里"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+    "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1aTeV6yENP_p4_41898281814",
+    "workorder_id": "vod_wo_20261226_gapfill05_010",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_010",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "有人质疑干员的攻击能不能触发羊的技能，主播当场部署干员，攻击命中后羊立刻起跳，直接否定了这个质疑。命题只写「攻击命中能触发」，不写具体帧数。 提交前自查：主播这里是反驳弹幕「攻击不能触发技能」，说的是攻击可以触发；「打中……就能触发」会读成每次打中都闪现。同场[1:05:26]念的技能描述提到冷却，还要求反方向两格或一格处有可抵达的可通行地块；[1:46:40]也有打中却不闪现的例子。 交审前依据检查：「不是每次打中都会闪现」只有佐证支撑。那句出自本卡 STEM，也是主播自己的实测结论，加进引文。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。「同批工单 009」单看也不知道指哪条。 漏段第二批退回后自查：「只在远北猎场实测」限定为本场；主播提到另一张图也有记录。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "有人质疑干员的攻击能不能触发羊的技能，主播当场部署干员，攻击命中后羊立刻起跳，直接否定了这个质疑。命题只写「攻击命中能触发」，不写具体帧数。 提交前自查：主播这里是反驳弹幕「攻击不能触发技能」，说的是攻击可以触发；「打中……就能触发」会读成每次打中都闪现。同场[1:05:26]念的技能描述提到冷却，还要求反方向两格或一格处有可抵达的可通行地块；[1:46:40]也有打中却不闪现的例子。 交审前依据检查：「不是每次打中都会闪现」只有佐证支撑。那句出自本卡 STEM，也是主播自己的实测结论，加进引文。 跨录播核对：「羊」是什么敌人、在哪个模式都没写，读者会当成某个普通敌人。查 PRTS：「颂水贤者」移速0.8，天赋是受到伤害时依次寻找移动方向反方向2格、1格的可通行地块，与 BV1aTeV6yENP P4 01:05:26 主播照念的描述和 P1 04:17「0.8的移速」一致；远北猎场是集成战略「沉沦者的黑流树海」的作战节点，出场敌人里就有它。「同批工单 009」单看也不知道指哪条。 漏段第二批退回后自查：「只在远北猎场实测」限定为本场；主播提到另一张图也有记录。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_010.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01",
+   "claim": "焰狐龙梓兰三技能的箭打N格的巨型boss，纵向射打3×(N+1)判：三格12判，四格15判，五格18判；横向射比纵向少一判，分别是11、14、17判。判定数是固定的，没有概率浮动。",
+   "subject": "焰狐龙梓兰的三技能",
+   "condition": "目标是N格的巨型boss",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "比如说三格的boss是34 是3×4 四格的boss是35 五格的boss是36",
+       "t_start": 10877,
+       "t_end": 10889,
+       "t_start_upstream": 10877,
+       "t_start_line": 10877,
+       "t_line_label": "03:01:17"
+      },
+      {
+       "text": "是三乘N加一 然后的话如果是纵 如果是横向打的话 少一判",
+       "t_start": 10889,
+       "t_end": 10910,
+       "t_start_upstream": 10889,
+       "t_start_line": 10889,
+       "t_line_label": "03:01:29"
+      },
+      {
+       "text": "没有什么浮动 这个",
+       "t_start": 10851,
+       "t_end": 10857,
+       "t_start_upstream": 10851,
+       "t_start_line": 10851,
+       "t_line_label": "03:00:51"
+      },
+      {
+       "text": "我讲浮动的时候 都说这里有概率 没有概率的时候是多少 就说是多少",
+       "t_start": 10857,
+       "t_end": 10877,
+       "t_start_upstream": 10857,
+       "t_start_line": 10857,
+       "t_line_label": "03:00:57"
+      }
+     ],
+     "_upstream_quote": "比如说三格的boss是34 是3×4 四格的boss是35 五格的boss是36"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "今天这个视频想和你们大家讨论一下梓兰三技能的",
+       "t_start": 14282,
+       "t_end": 14296,
+       "t_start_upstream": 14282,
+       "t_start_line": 14282,
+       "t_line_label": "03:58:02"
+      }
+     ],
+     "_upstream_quote": "今天这个视频想和你们大家讨论一下梓兰三技能的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "贝罗内焰狐龙 梓兰加灵芝的两整套",
+       "t_start": 11604,
+       "t_end": 11619,
+       "t_start_upstream": 11604,
+       "t_start_line": 11604,
+       "t_line_label": "03:13:24"
+      }
+     ],
+     "_upstream_quote": "贝罗内焰狐龙 梓兰加灵芝的两整套"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "这些都能碰到 这是17了 第18就在这里 他就碰不到 就是因为少着一点缝隙",
+       "t_start": 11225,
+       "t_end": 11236,
+       "t_start_upstream": 11225,
+       "t_start_line": 11225,
+       "t_line_label": "03:07:05"
+      }
+     ],
+     "_upstream_quote": "这些都能碰到 这是17了 第18就在这里 他就碰不到 就是因为少着一点缝隙"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "那个就是夜刀实际上就是这样的 它是大于0.25格距离才能够一次判定 但问题是一帧走0.333 他怎么着也是一帧一判",
+       "t_start": 14011,
+       "t_end": 14023,
+       "t_start_upstream": 14011,
+       "t_start_line": 14011,
+       "t_line_label": "03:53:31"
+      }
+     ],
+     "_upstream_quote": "那个就是夜刀实际上就是这样的 它是大于0.25格距离才能够一次判定 但问题是一帧走0.333 他怎么着也是一帧一判"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_012:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p4_39373309748",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "这样横着砍都是11刀 如果竖着砍三的话 是12刀",
+       "t_start": 1391,
+       "t_end": 1406,
+       "t_start_upstream": 1391,
+       "t_start_line": 1391,
+       "t_line_label": "23:11"
+      }
+     ],
+     "_upstream_quote": "这样横着砍都是11刀 如果竖着砍三的话 是12刀"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_012",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「3N加一」有两种读法，按主播自己举的例子判断：三格 3×4、四格 3×5、五格 3×6，所以是 3×(N+1)；若读成 3N+1，五格纵向只有16判，和主播随后推出的五格横向17判矛盾。用每帧1/3格、判定半径0.5、boss横宽比整格少0.05、纵向偏移0.232自行核算，三到五格纵向得12、15、18，横向得11、14、17，全部吻合。03:00:20–03:00:41 是念别人的文案，没有当作依据。库内 vod_wo_20261226_backlog06_032:c02 只有「龙尾横着11次、竖着占三格12次」一个例子，与本条一致，本条补上通式和四格、五格。工单 012 的 c02（没有浮动）、016 的 c02（纵着打满、横着打不满）并入本条。 提交前自查：数字和原话一致（[3:01:17]、[3:01:29]）。重算：箭每帧走1/3格、判定半径0.5格、boss两侧各缩0.025格（三格、四格按同样缝隙假设），横向射得11、14、17判，相符。纵向要分方向：箭起点偏上约0.23格，朝下射得12、15、18判；朝上射移动后只有11、14、17判，把刚射出还没移动的那一帧也算进去才是12、15、18判。主播只说「纵」，没有分朝上朝下，而库内 w000530:c01、w000533:c01 又说朝下射第一帧打不到，所以纵向的满判数还有方向问题没有解决。 交审前依据检查：引文只有3×(N+1)、「3×4」和「横向少一判」，12、15、18和11、14、17都是换算出来的，限制里没有写明。 最后一轮检查：结论验算无误（横向11/14/17，纵向朝下12/15/18），6月23日的录播也对得上：BV1Q1jo6dEG8 P4 00:23:11「这样横着砍都是11刀 如果竖着砍三的话 是12刀」。但同场 00:20:40「就是横的话345是12」、「纵的话是十一十四」和 03:00:20「竖设3N减一」「横设3N」横纵正好相反，卡片没有交代，审核方查到会当成自相矛盾。 跨录播核对：限制里「2026年6月23日的录播」没写是哪一场，应写 BV1Q1jo6dEG8 P4（00:23:11「这样横着砍都是11刀 如果竖着砍三的话 是12刀」）。 第十三批退回后自查：佐证那句字幕说的是「夜刀」，同批 019/c01 因此判待定；这里要写明按指梓兰理解的依据。 漏段第三批退回后自查：去掉限制里的内部写法「佐证[03:53:31]」，改成分P和时间。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「3N加一」有两种读法，按主播自己举的例子判断：三格 3×4、四格 3×5、五格 3×6，所以是 3×(N+1)；若读成 3N+1，五格纵向只有16判，和主播随后推出的五格横向17判矛盾。用每帧1/3格、判定半径0.5、boss横宽比整格少0.05、纵向偏移0.232自行核算，三到五格纵向得12、15、18，横向得11、14、17，全部吻合。03:00:20–03:00:41 是念别人的文案，没有当作依据。库内 vod_wo_20261226_backlog06_032:c02 只有「龙尾横着11次、竖着占三格12次」一个例子，与本条一致，本条补上通式和四格、五格。工单 012 的 c02（没有浮动）、016 的 c02（纵着打满、横着打不满）并入本条。 提交前自查：数字和原话一致（[3:01:17]、[3:01:29]）。重算：箭每帧走1/3格、判定半径0.5格、boss两侧各缩0.025格（三格、四格按同样缝隙假设），横向射得11、14、17判，相符。纵向要分方向：箭起点偏上约0.23格，朝下射得12、15、18判；朝上射移动后只有11、14、17判，把刚射出还没移动的那一帧也算进去才是12、15、18判。主播只说「纵」，没有分朝上朝下，而库内 w000530:c01、w000533:c01 又说朝下射第一帧打不到，所以纵向的满判数还有方向问题没有解决。 交审前依据检查：引文只有3×(N+1)、「3×4」和「横向少一判」，12、15、18和11、14、17都是换算出来的，限制里没有写明。 最后一轮检查：结论验算无误（横向11/14/17，纵向朝下12/15/18），6月23日的录播也对得上：BV1Q1jo6dEG8 P4 00:23:11「这样横着砍都是11刀 如果竖着砍三的话 是12刀」。但同场 00:20:40「就是横的话345是12」、「纵的话是十一十四」和 03:00:20「竖设3N减一」「横设3N」横纵正好相反，卡片没有交代，审核方查到会当成自相矛盾。 跨录播核对：限制里「2026年6月23日的录播」没写是哪一场，应写 BV1Q1jo6dEG8 P4（00:23:11「这样横着砍都是11刀 如果竖着砍三的话 是12刀」）。 第十三批退回后自查：佐证那句字幕说的是「夜刀」，同批 019/c01 因此判待定；这里要写明按指梓兰理解的依据。 漏段第三批退回后自查：去掉限制里的内部写法「佐证[03:53:31]」，改成分P和时间。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c01",
+   "claim": "五格的巨型boss，碰撞横宽是4.95格，没有铺满五格，边缘和格子边界之间留有一点缝隙。",
+   "subject": "五格的巨型boss",
+   "condition": "五格的巨型boss",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "如果是一个五格的巨型boss 横宽是4.95 就是他这里 像这种地方它会有一点小缝隙",
+       "t_start": 11163,
+       "t_end": 11181,
+       "t_start_upstream": 11163,
+       "t_start_line": 11163,
+       "t_line_label": "03:06:03"
+      },
+      {
+       "text": "因为他这个巨型boss4.95嘛 它不是五",
+       "t_start": 11316,
+       "t_end": 11325,
+       "t_start_upstream": 11316,
+       "t_start_line": 11316,
+       "t_line_label": "03:08:36"
+      }
+     ],
+     "_upstream_quote": "如果是一个五格的巨型boss 横宽是4.95 就是他这里 像这种地方它会有一点小缝隙"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_013",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播以「众所周知」引出，随后两次用这个数推判定次数，结果自洽。库内没有巨型boss碰撞横宽的条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播以「众所周知」引出，随后两次用这个数推判定次数，结果自洽。库内没有巨型boss碰撞横宽的条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c02",
+   "claim": "焰狐龙梓兰三技能横向射五格的巨型boss只打17判：箭每秒走10格，正好每三帧走一格，又从格子中心正着射出，所以第1帧到第17帧都碰得到；第18帧时箭又到格子中心，它0.5格的判定边界正好落在boss边缘的小缝隙里，碰不到。",
+   "subject": "焰狐龙梓兰的三技能",
+   "condition": "从紧邻boss的格子横向射；目标是五格的巨型boss（横宽4.95格）",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "这些都能碰到 这是17了 第18就在这里 他就碰不到 就是因为少着一点缝隙",
+       "t_start": 11225,
+       "t_end": 11236,
+       "t_start_upstream": 11225,
+       "t_start_line": 11225,
+       "t_line_label": "03:07:05"
+      },
+      {
+       "text": "在这个位置也能碰到巨型boss 走18的话就不能为什么不能因为他这个巨型boss4.95嘛 它不是五",
+       "t_start": 11316,
+       "t_end": 11325,
+       "t_start_upstream": 11316,
+       "t_start_line": 11316,
+       "t_line_label": "03:08:36"
+      },
+      {
+       "text": "它和这个边缘是有一点小缝隙的 这点小缝隙的话就让他走到这个横向在格子中心的位置 用0.5边界 他就打不到这里",
+       "t_start": 11325,
+       "t_end": 11343,
+       "t_start_upstream": 11325,
+       "t_start_line": 11325,
+       "t_line_label": "03:08:45"
+      },
+      {
+       "text": "但是这一点缝加上梓兰在横向上发射的又太正了 就导致然后再加上他那个位移也太整了 他是十速度 每三帧就走一格",
+       "t_start": 11412,
+       "t_end": 11425,
+       "t_start_upstream": 11412,
+       "t_start_line": 11412,
+       "t_line_label": "03:10:12"
+      },
+      {
+       "text": "他这个梓兰不是在格子中心发射吗 并且每三帧走一整格",
+       "t_start": 11265,
+       "t_end": 11279,
+       "t_start_upstream": 11265,
+       "t_start_line": 11265,
+       "t_line_label": "03:07:45"
+      },
+      {
+       "text": "然后他走一帧的话就可以碰撞到这个剧情boss 但是他走17帧的话",
+       "t_start": 11301,
+       "t_end": 11316,
+       "t_start_upstream": 11301,
+       "t_start_line": 11301,
+       "t_line_label": "03:08:21"
+      }
+     ],
+     "_upstream_quote": "这些都能碰到 这是17了 第18就在这里 他就碰不到 就是因为少着一点缝隙"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "今天这个视频想和你们大家讨论一下梓兰三技能的",
+       "t_start": 14282,
+       "t_end": 14296,
+       "t_start_upstream": 14282,
+       "t_start_line": 14282,
+       "t_line_label": "03:58:02"
+      }
+     ],
+     "_upstream_quote": "今天这个视频想和你们大家讨论一下梓兰三技能的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_013:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "贝罗内焰狐龙 梓兰加灵芝的两整套",
+       "t_start": 11604,
+       "t_end": 11619,
+       "t_start_upstream": 11604,
+       "t_start_line": 11604,
+       "t_line_label": "03:13:24"
+      }
+     ],
+     "_upstream_quote": "贝罗内焰狐龙 梓兰加灵芝的两整套"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_013",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_013",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播画图逐帧推的，解释了横向为什么比纵向少一判。自行核算：箭在第k帧位于k/3格，离boss中心小于2.475+0.5=2.975格才碰得到，成立的是k=1到17，共17帧，吻合。工单 015 的「速度太整、横向太正」是同一个原因，并入本条。 交审前依据检查：「第1帧就碰得到」「从格子中心射出」的直接说法只在佐证里或没有引，都出自本卡 STEM，加进引文；条件「紧邻boss」是由帧数推出的，限制里写明。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播画图逐帧推的，解释了横向为什么比纵向少一判。自行核算：箭在第k帧位于k/3格，离boss中心小于2.475+0.5=2.975格才碰得到，成立的是k=1到17，共17帧，吻合。工单 015 的「速度太整、横向太正」是同一个原因，并入本条。 交审前依据检查：「第1帧就碰得到」「从格子中心射出」的直接说法只在佐证里或没有引，都出自本卡 STEM，加进引文；条件「紧邻boss」是由帧数推出的，限制里写明。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01",
+   "claim": "焰狐龙梓兰三技能横向射站着不动的小型敌人（受击半径0.1格）打三判：箭和敌人都对着格子中心，前后对称，判定数只能是一、三、五这样的单数，而两者合起来的范围只有1.2格，打不到五判。",
+   "subject": "焰狐龙梓兰的三技能",
+   "condition": "横向射；敌人受击半径0.1格，站在格子中心、不会被推动",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "横着打 因为太对称了 要么打一判 要么打三判 要么打五盘 没有办法嘛 假设怪不动的话 那这个小怪的半径0.1 他1.2的范围",
+       "t_start": 11826,
+       "t_end": 11838,
+       "t_start_upstream": 11826,
+       "t_start_line": 11826,
+       "t_line_label": "03:17:06"
+      },
+      {
+       "text": "他又不可能打五盘 他只能打三盘",
+       "t_start": 11838,
+       "t_end": 11846,
+       "t_start_upstream": 11838,
+       "t_start_line": 11838,
+       "t_line_label": "03:17:18"
+      },
+      {
+       "text": "面对无无法推格子中心横射 每个敌人三次判定",
+       "t_start": 10781,
+       "t_end": 10805,
+       "t_start_upstream": 10781,
+       "t_start_line": 10781,
+       "t_line_label": "02:59:41"
+      },
+      {
+       "text": "他这个梓兰不是在格子中心发射吗 并且每三帧走一整格",
+       "t_start": 11265,
+       "t_end": 11279,
+       "t_start_upstream": 11265,
+       "t_start_line": 11265,
+       "t_line_label": "03:07:45"
+      }
+     ],
+     "_upstream_quote": "横着打 因为太对称了 要么打一判 要么打三判 要么打五盘 没有办法嘛 假设怪不动的话 那这个小怪的半径0.1 他1.2的范围"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "今天这个视频想和你们大家讨论一下梓兰三技能的",
+       "t_start": 14282,
+       "t_end": 14296,
+       "t_start_upstream": 14282,
+       "t_start_line": 14282,
+       "t_line_label": "03:58:02"
+      }
+     ],
+     "_upstream_quote": "今天这个视频想和你们大家讨论一下梓兰三技能的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "贝罗内焰狐龙 梓兰加灵芝的两整套",
+       "t_start": 11604,
+       "t_end": 11619,
+       "t_start_upstream": 11604,
+       "t_start_line": 11604,
+       "t_line_label": "03:13:24"
+      }
+     ],
+     "_upstream_quote": "贝罗内焰狐龙 梓兰加灵芝的两整套"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_016:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "该技能面对无法推动的正常敌人横射 每个敌人三次判定竖射 这话说的很不好 这个是格子中心啊",
+       "t_start": 10769,
+       "t_end": 10781,
+       "t_start_upstream": 10769,
+       "t_start_line": 10769,
+       "t_line_label": "02:59:29"
+      }
+     ],
+     "_upstream_quote": "该技能面对无法推动的正常敌人横射 每个敌人三次判定竖射 这话说的很不好 这个是格子中心啊"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_016",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_016",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「盘」是「判」的误识别。主播自己推的，自行核算一致：每帧1/3格，合计半径0.6格，横向射只有前一帧、正中、后一帧三个位置碰得到。 交审前依据检查：「箭和敌人都对着格子中心」在引文里没有，敌人那一半只在佐证里，箭那一半没有引。两句都是主播在本卡 STEM 里自己说的，加进引文。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「盘」是「判」的误识别。主播自己推的，自行核算一致：每帧1/3格，合计半径0.6格，横向射只有前一帧、正中、后一帧三个位置碰得到。 交审前依据检查：「箭和敌人都对着格子中心」在引文里没有，敌人那一半只在佐证里，箭那一半没有引。两句都是主播在本卡 STEM 里自己说的，加进引文。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_016.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01",
+   "claim": "焰狐龙梓兰的三技能打同一个敌人能打几判，会随敌人的重量改变。",
+   "subject": "焰狐龙梓兰的三技能",
+   "condition": "敌人会被箭推动时",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "如果三技能大家算的不一样 其实还挺合理的 因为三技能的话吃重量改变判数",
+       "t_start": 13966,
+       "t_end": 13991,
+       "t_start_upstream": 13966,
+       "t_start_line": 13966,
+       "t_line_label": "03:52:46"
+      }
+     ],
+     "_upstream_quote": "如果三技能大家算的不一样 其实还挺合理的 因为三技能的话吃重量改变判数"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "梓兰这个很复杂吗",
+       "t_start": 13928,
+       "t_end": 13942,
+       "t_start_upstream": 13928,
+       "t_start_line": 13928,
+       "t_line_label": "03:52:08"
+      }
+     ],
+     "_upstream_quote": "梓兰这个很复杂吗"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "贝罗内焰狐龙 梓兰加灵芝的两整套",
+       "t_start": 11604,
+       "t_end": 11619,
+       "t_start_upstream": 11604,
+       "t_start_line": 11604,
+       "t_line_label": "03:13:24"
+      }
+     ],
+     "_upstream_quote": "贝罗内焰狐龙 梓兰加灵芝的两整套"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "施加较大力的推击 推动效果美哒",
+       "t_start": 10769,
+       "t_end": 10781,
+       "t_start_upstream": 10769,
+       "t_start_line": 10769,
+       "t_line_label": "02:59:29"
+      }
+     ],
+     "_upstream_quote": "施加较大力的推击 推动效果美哒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_018:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "假设怪不动的话 那这个小怪的半径0.1 他1.2的范围",
+       "t_start": 11826,
+       "t_end": 11838,
+       "t_start_upstream": 11826,
+       "t_start_line": 11826,
+       "t_line_label": "03:17:06"
+      }
+     ],
+     "_upstream_quote": "假设怪不动的话 那这个小怪的半径0.1 他1.2的范围"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_018",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_018",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播直接给出的原因，语气确定。道理是箭有推力，敌人被推动后和箭接触的时间就变了，所以同批工单 016 的「三判」要限定敌人不动。命题去掉了「各人算出的总伤不一样」。库内没有重量影响判定数的条目。 提交前自查：直接说到重量的只有[3:52:46]这一句，但说得很肯定（「因为三技能的话吃重量改变判数」）。同场[3:17:06]算横射三判时特意加了「假设怪不动的话」，[2:59:41]也限定「无法推」的敌人，都说明判数以敌人不被推动为前提，和这句互相支持，依据够收成定性结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播直接给出的原因，语气确定。道理是箭有推力，敌人被推动后和箭接触的时间就变了，所以同批工单 016 的「三判」要限定敌人不动。命题去掉了「各人算出的总伤不一样」。库内没有重量影响判定数的条目。 提交前自查：直接说到重量的只有[3:52:46]这一句，但说得很肯定（「因为三技能的话吃重量改变判数」）。同场[3:17:06]算横射三判时特意加了「假设怪不动的话」，[2:59:41]也限定「无法推」的敌人，都说明判数以敌人不被推动为前提，和这句互相支持，依据够收成定性结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01",
+   "claim": "焰狐龙梓兰站在巨型boss下面一行时，三技能的箭也能打到上面的巨型boss，因为箭的位置比格子中心偏上约0.23格。",
+   "subject": "焰狐龙梓兰的三技能",
+   "condition": "梓兰在紧挨着巨型boss的下面一行，横向射",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "相信很多人都已经见过这种现象 明明子兰在",
+       "t_start": 14313,
+       "t_end": 14319,
+       "t_start_upstream": 14313,
+       "t_start_line": 14313,
+       "t_line_label": "03:58:33"
+      },
+      {
+       "text": "剧情boss下面一个号 但是能打到上面的巨型boss",
+       "t_start": 14319,
+       "t_end": 14382,
+       "t_start_upstream": 14319,
+       "t_start_line": 14319,
+       "t_line_label": "03:58:39"
+      },
+      {
+       "text": "因为实际上大家关心的东西 这个0.23就已经可以解释了",
+       "t_start": 1106,
+       "t_end": 1200,
+       "t_start_upstream": 1106,
+       "t_start_line": 1106,
+       "t_line_label": "18:26"
+      },
+      {
+       "text": "就算它那个发射点是在格子中心上偏0.23",
+       "t_start": 11279,
+       "t_end": 11289,
+       "t_start_upstream": 11279,
+       "t_start_line": 11279,
+       "t_line_label": "03:07:59"
+      },
+      {
+       "text": "它在横向发射的时候也一直都是上偏",
+       "t_start": 11289,
+       "t_end": 11301,
+       "t_start_upstream": 11289,
+       "t_start_line": 11289,
+       "t_line_label": "03:08:09"
+      },
+      {
+       "text": "0.23是偏的不少是偏的不少 偏的太多了 直接让他可以打到上一排",
+       "t_start": 5117,
+       "t_end": 5127,
+       "t_start_upstream": 5117,
+       "t_start_line": 5117,
+       "t_line_label": "01:25:17"
+      }
+     ],
+     "_upstream_quote": "相信很多人都已经见过这种现象 明明子兰在"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "今天这个视频想和你们大家讨论一下梓兰三技能的",
+       "t_start": 14282,
+       "t_end": 14296,
+       "t_start_upstream": 14282,
+       "t_start_line": 14282,
+       "t_line_label": "03:58:02"
+      }
+     ],
+     "_upstream_quote": "今天这个视频想和你们大家讨论一下梓兰三技能的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "贝罗内焰狐龙 梓兰加灵芝的两整套",
+       "t_start": 11604,
+       "t_end": 11619,
+       "t_start_upstream": 11604,
+       "t_start_line": 11604,
+       "t_line_label": "03:13:24"
+      }
+     ],
+     "_upstream_quote": "贝罗内焰狐龙 梓兰加灵芝的两整套"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "在巨型boss下一行也与梓兰判定同行一样",
+       "t_start": 1090,
+       "t_end": 1106,
+       "t_start_upstream": 1090,
+       "t_start_line": 1090,
+       "t_line_label": "18:10"
+      }
+     ],
+     "_upstream_quote": "在巨型boss下一行也与梓兰判定同行一样"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1uLE86JEi1_p1_38942018351:vod_wo_20261226_gapfill05_020:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "对龙剑偏移问题",
+       "t_start": 14296,
+       "t_end": 14313,
+       "t_start_upstream": 14296,
+       "t_start_line": 14296,
+       "t_line_label": "03:58:16"
+      }
+     ],
+     "_upstream_quote": "对龙剑偏移问题"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1uLE86JEi1_p1_38942018351",
+    "workorder_id": "vod_wo_20261226_gapfill05_020",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_020",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "是主播念自己写的视频开头，不是别人的文案。「剧情boss」「一个号」是「巨型boss」「一格」的误识别。和库内 qq_expansion:w000511:c01 的上偏约0.2323格对得上：箭向上偏0.232格、判定半径0.5格，上边界到0.732格，超过了boss下边缘。库内只有偏移数值，没有这个结果。 提交前自查：没写射击方向，会读成朝上射打到上面的boss（那是理所当然的）。原话是视频开头举的「箭偏移」现象（[3:58:16]「剑偏移问题」），「下面一个号」应为「下面一行」；同场[18:10]说「在巨型boss下一行也与梓兰判定同行一样」，紧接着[18:26]说「这个0.23就已经可以解释了」。所以说的是在下面一行横着射。验算：偏上0.23加判定半径0.5共约0.73格，大于到boss下沿的0.525格，成立。 交审前依据检查：原因「箭比格子中心偏上约0.23格」引文里没有，只有佐证的一句「0.23就已经可以解释」。补本场的原话作引文；「横着射」举例那句没有说，只留在条件里。 最后一轮检查：结论后半句「因为箭偏上约0.23格」现在只靠「大家关心的东西 这个0.23就已经可以解释了」，没有点明解释的是什么。同场 01:25:17 有直接的因果原话，补进引文。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "是主播念自己写的视频开头，不是别人的文案。「剧情boss」「一个号」是「巨型boss」「一格」的误识别。和库内 qq_expansion:w000511:c01 的上偏约0.2323格对得上：箭向上偏0.232格、判定半径0.5格，上边界到0.732格，超过了boss下边缘。库内只有偏移数值，没有这个结果。 提交前自查：没写射击方向，会读成朝上射打到上面的boss（那是理所当然的）。原话是视频开头举的「箭偏移」现象（[3:58:16]「剑偏移问题」），「下面一个号」应为「下面一行」；同场[18:10]说「在巨型boss下一行也与梓兰判定同行一样」，紧接着[18:26]说「这个0.23就已经可以解释了」。所以说的是在下面一行横着射。验算：偏上0.23加判定半径0.5共约0.73格，大于到boss下沿的0.525格，成立。 交审前依据检查：原因「箭比格子中心偏上约0.23格」引文里没有，只有佐证的一句「0.23就已经可以解释」。补本场的原话作引文；「横着射」举例那句没有说，只留在条件里。 最后一轮检查：结论后半句「因为箭偏上约0.23格」现在只靠「大家关心的东西 这个0.23就已经可以解释了」，没有点明解释的是什么。同场 01:25:17 有直接的因果原话，补进引文。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_020.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01",
+   "claim": "M3跳船时，落地最早只能落在碰撞帧；比碰撞帧早一帧落地就跳早了。",
+   "subject": "M3（Mon3tr）开技能跳上「托生莲座」（主播叫「跳船」）",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；碰撞帧指船和M3的距离刚进到0.55格以内的那一帧；这里的「跳」按落地那一帧算，开技能要再提前22帧",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "我认为这是碰撞帧",
+       "t_start": 5278,
+       "t_end": 5283,
+       "t_start_upstream": 5278,
+       "t_start_line": 5278,
+       "t_line_label": "01:27:58"
+      },
+      {
+       "text": "我要证明更早一帧不对",
+       "t_start": 5283,
+       "t_end": 5287,
+       "t_start_upstream": 5283,
+       "t_start_line": 5283,
+       "t_line_label": "01:28:03"
+      },
+      {
+       "text": "嗯理论上来讲 这一帧是跳早了",
+       "t_start": 5431,
+       "t_end": 5445,
+       "t_start_upstream": 5431,
+       "t_start_line": 5431,
+       "t_line_label": "01:30:31"
+      },
+      {
+       "text": "是跳早了 我算的很准吗",
+       "t_start": 5445,
+       "t_end": 5473,
+       "t_start_upstream": 5445,
+       "t_start_line": 5445,
+       "t_line_label": "01:30:45"
+      },
+      {
+       "text": "刚到0.55距离内 就是碰撞的帧也是可以跳船的",
+       "t_start": 5654,
+       "t_end": 5678,
+       "t_start_upstream": 5654,
+       "t_start_line": 5654,
+       "t_line_label": "01:34:14"
+      },
+      {
+       "text": "更早一帧不对",
+       "t_start": 5287,
+       "t_end": 5304,
+       "t_start_upstream": 5287,
+       "t_start_line": 5287,
+       "t_line_label": "01:28:07"
+      }
+     ],
+     "_upstream_quote": "我认为这是碰撞帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "即使我先创建 也不能先跳",
+       "t_start": 1171,
+       "t_end": 1181,
+       "t_start_upstream": 1171,
+       "t_start_line": 1171,
+       "t_line_label": "19:31"
+      }
+     ],
+     "_upstream_quote": "即使我先创建 也不能先跳"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "上船了",
+       "t_start": 837,
+       "t_end": 854,
+       "t_start_upstream": 837,
+       "t_start_line": 837,
+       "t_line_label": "13:57"
+      }
+     ],
+     "_upstream_quote": "上船了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "900-22",
+       "t_start": 4853,
+       "t_end": 4857,
+       "t_start_upstream": 4853,
+       "t_start_line": 4853,
+       "t_line_label": "01:20:53"
+      }
+     ],
+     "_upstream_quote": "900-22"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "26就是碰撞帧",
+       "t_start": 772,
+       "t_end": 779,
+       "t_start_upstream": 772,
+       "t_start_line": 772,
+       "t_line_label": "12:52"
+      }
+     ],
+     "_upstream_quote": "26就是碰撞帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "不过四阵开技能",
+       "t_start": 787,
+       "t_end": 797,
+       "t_start_upstream": 787,
+       "t_start_line": 787,
+       "t_line_label": "13:07"
+      }
+     ],
+     "_upstream_quote": "不过四阵开技能"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_024:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_024",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_024",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先算出碰撞帧，再专门用早一帧的操作去验证，结果是跳早了。去掉了只对那一局有用的再部署读数。与工单 025 的 c02 互补：碰撞帧可以，早一帧不行。 提交前自查：「跳」没说是开技能还是落地，两者差22帧；照字面在碰撞帧才开技能，一定跳不上。原文能定：[13:07]「四阵开技能」、[13:57]「26上船了」、[12:52]「26就是碰撞帧」，差22帧；这次验证里[1:20:53]「900-22」也是先扣22帧再定开技能的帧。所以「最早只能在碰撞帧」指落地。 交审前依据检查：「最早能落在碰撞帧」需要「碰撞帧可以上船」这一半，现在只在佐证里，加进引文；条件里的「提前22帧」靠第4帧开技能推出，佐证里缺「四帧开技能」。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先算出碰撞帧，再专门用早一帧的操作去验证，结果是跳早了。去掉了只对那一局有用的再部署读数。与工单 025 的 c02 互补：碰撞帧可以，早一帧不行。 提交前自查：「跳」没说是开技能还是落地，两者差22帧；照字面在碰撞帧才开技能，一定跳不上。原文能定：[13:07]「四阵开技能」、[13:57]「26上船了」、[12:52]「26就是碰撞帧」，差22帧；这次验证里[1:20:53]「900-22」也是先扣22帧再定开技能的帧。所以「最早只能在碰撞帧」指落地。 交审前依据检查：「最早能落在碰撞帧」需要「碰撞帧可以上船」这一半，现在只在佐证里，加进引文；条件里的「提前22帧」靠第4帧开技能推出，佐证里缺「四帧开技能」。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_024.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01",
+   "claim": "M3跳船的碰撞判定距离是0.55格：船的判定半径0.3格，加上干员的受击半径0.25格。",
+   "subject": "跳船时船（敌人「托生莲座」）和M3（Mon3tr）的碰撞判定",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；计算船什么时候碰到M3时",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "就是船有0.35的额 0.3的范围 然后干员有0.25的受击碰撞箱 合起来的话是0.55的距离",
+       "t_start": 5638,
+       "t_end": 5654,
+       "t_start_upstream": 5638,
+       "t_start_line": 5638,
+       "t_line_label": "01:33:58"
+      }
+     ],
+     "_upstream_quote": "就是船有0.35的额 0.3的范围 然后干员有0.25的受击碰撞箱 合起来的话是0.55的距离"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "0.55的碰撞半径 3.45",
+       "t_start": 414,
+       "t_end": 430,
+       "t_start_upstream": 414,
+       "t_start_line": 414,
+       "t_line_label": "06:54"
+      }
+     ],
+     "_upstream_quote": "0.55的碰撞半径 3.45"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "上船了 就是这一阵",
+       "t_start": 515,
+       "t_end": 520,
+       "t_start_upstream": 515,
+       "t_start_line": 515,
+       "t_line_label": "08:35"
+      }
+     ],
+     "_upstream_quote": "上船了 就是这一阵"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "计算是没有问题的",
+       "t_start": 520,
+       "t_end": 535,
+       "t_start_upstream": 520,
+       "t_start_line": 520,
+       "t_line_label": "08:40"
+      }
+     ],
+     "_upstream_quote": "计算是没有问题的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_025",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_025",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "数据引自PRTS，主播整场都按0.55格计算，开头按它算出碰撞帧后实际跳上了船，说计算没有问题。「0.35的额」是口误，当场改成0.3，0.3+0.25=0.55也对得上。干员受击半径0.25已有 vod_wo_vod_b2_149:c01，船的0.3格和合计0.55格库内没有。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "数据引自PRTS，主播整场都按0.55格计算，开头按它算出碰撞帧后实际跳上了船，说计算没有问题。「0.35的额」是口误，当场改成0.3，0.3+0.25=0.55也对得上。干员受击半径0.25已有 vod_wo_vod_b2_149:c01，船的0.3格和合计0.55格库内没有。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_025.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02",
+   "claim": "M3跳船时，落地落在碰撞帧（船和M3的距离刚进到0.55格以内的那一帧）或之后两帧，这三帧都可以跳上船。",
+   "subject": "M3（Mon3tr）开技能跳上「托生莲座」（主播叫「跳船」）",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；按落地那一帧算，开技能要再提前22帧",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "刚到0.55距离内 就是碰撞的帧也是可以跳船的",
+       "t_start": 5654,
+       "t_end": 5678,
+       "t_start_upstream": 5654,
+       "t_start_line": 5654,
+       "t_line_label": "01:34:14"
+      },
+      {
+       "text": "也就是碰撞帧M3帧和碰撞帧和碰撞帧之后 两帧是可以的",
+       "t_start": 1385,
+       "t_end": 1408,
+       "t_start_upstream": 1385,
+       "t_start_line": 1385,
+       "t_line_label": "23:05"
+      },
+      {
+       "text": "是这三帧可以",
+       "t_start": 1994,
+       "t_end": 1998,
+       "t_start_upstream": 1994,
+       "t_start_line": 1994,
+       "t_line_label": "33:14"
+      }
+     ],
+     "_upstream_quote": "刚到0.55距离内 就是碰撞的帧也是可以跳船的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算",
+       "t_start": 1375,
+       "t_end": 1385,
+       "t_start_upstream": 1375,
+       "t_start_line": 1375,
+       "t_line_label": "22:55"
+      }
+     ],
+     "_upstream_quote": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "减0.7 又过一帧是点七 第一帧 第二帧和第三帧 其中点七第一帧为碰撞帧",
+       "t_start": 1998,
+       "t_end": 2011,
+       "t_start_upstream": 1998,
+       "t_start_line": 1998,
+       "t_line_label": "33:18"
+      }
+     ],
+     "_upstream_quote": "减0.7 又过一帧是点七 第一帧 第二帧和第三帧 其中点七第一帧为碰撞帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "不过四阵开技能",
+       "t_start": 787,
+       "t_end": 797,
+       "t_start_upstream": 787,
+       "t_start_line": 787,
+       "t_line_label": "13:07"
+      }
+     ],
+     "_upstream_quote": "不过四阵开技能"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "26就是碰撞帧",
+       "t_start": 772,
+       "t_end": 779,
+       "t_start_upstream": 772,
+       "t_start_line": 772,
+       "t_line_label": "12:52"
+      }
+     ],
+     "_upstream_quote": "26就是碰撞帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "二十二二十3242526上船了",
+       "t_start": 837,
+       "t_end": 854,
+       "t_start_upstream": 837,
+       "t_start_line": 837,
+       "t_line_label": "13:57"
+      }
+     ],
+     "_upstream_quote": "二十二二十3242526上船了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "900-22",
+       "t_start": 4853,
+       "t_end": 4857,
+       "t_start_upstream": 4853,
+       "t_start_line": 4853,
+       "t_line_label": "01:20:53"
+      }
+     ],
+     "_upstream_quote": "900-22"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_025:c02#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_025",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_025",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "结论明确，同场前面还专门测过：船固定先移动、先结算，M3后结算，所以碰撞帧当帧就能跳上去。早一帧不行见工单 024 的 c01。 提交前自查：两处问题。一是「可以跳上船」同样没说是落地，会读成碰撞帧才开技能（见024/c01）。二是漏了同场给出的完整窗口：[23:05]「碰撞帧和碰撞帧之后 两帧是可以的」，[33:14]「是这三帧可以」，[33:18]「其中点七第一帧为碰撞帧」。照原样和024/c01只是同一条边界的两种说法；补上窗口后，两张各说一头，不再重复。条件写「universal」也不对。 交审前依据检查：「之后两帧、这三帧都可以」只有佐证支撑，引文只说到碰撞帧。这几句都是主播在本卡 STEM 里自己说的，加进引文。条件「开技能提前22帧」在本卡引文和佐证里看不到，补佐证。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "结论明确，同场前面还专门测过：船固定先移动、先结算，M3后结算，所以碰撞帧当帧就能跳上去。早一帧不行见工单 024 的 c01。 提交前自查：两处问题。一是「可以跳上船」同样没说是落地，会读成碰撞帧才开技能（见024/c01）。二是漏了同场给出的完整窗口：[23:05]「碰撞帧和碰撞帧之后 两帧是可以的」，[33:14]「是这三帧可以」，[33:18]「其中点七第一帧为碰撞帧」。照原样和024/c01只是同一条边界的两种说法；补上窗口后，两张各说一头，不再重复。条件写「universal」也不对。 交审前依据检查：「之后两帧、这三帧都可以」只有佐证支撑，引文只说到碰撞帧。这几句都是主播在本卡 STEM 里自己说的，加进引文。条件「开技能提前22帧」在本卡引文和佐证里看不到，补佐证。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_025.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01",
+   "claim": "算船要走多少帧才碰到M3时，移动距离要先减去0.55格的碰撞半径，再除以船的原初移速0.4，除以移速倍率，乘30换成帧。",
+   "subject": "M3（Mon3tr）跳船时船（敌人「托生莲座」）的移动帧数",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；船从出生到M3走同一条直线，途中没有先装载别的干员；只算船走动的部分；船起步要另加2.75帧，加完之后再向上取整；船途中停驻的帧数（跳船这条路线是1帧）另外再加",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "假设移动距离是六格 然后碰撞半径是0.55 然后他的移动总时间其实应该是六减",
+       "t_start": 6279,
+       "t_end": 6303,
+       "t_start_upstream": 6279,
+       "t_start_line": 6279,
+       "t_line_label": "01:44:39"
+      },
+      {
+       "text": "比0.4",
+       "t_start": 6303,
+       "t_end": 6311,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      },
+      {
+       "text": "比移速倍率",
+       "t_start": 6311,
+       "t_end": 6318,
+       "t_start_upstream": 6311,
+       "t_start_line": 6311,
+       "t_line_label": "01:45:11"
+      },
+      {
+       "text": "乘以30",
+       "t_start": 6337,
+       "t_end": 6344,
+       "t_start_upstream": 6337,
+       "t_start_line": 6337,
+       "t_line_label": "01:45:37"
+      },
+      {
+       "text": "这个数要向上取整",
+       "t_start": 6344,
+       "t_end": 6351,
+       "t_start_upstream": 6344,
+       "t_start_line": 6344,
+       "t_line_label": "01:45:44"
+      },
+      {
+       "text": "怪不得这里还要比个0.4 这才是原初移速",
+       "t_start": 6660,
+       "t_end": 6670,
+       "t_start_upstream": 6660,
+       "t_start_line": 6660,
+       "t_line_label": "01:51:00"
+      },
+      {
+       "text": "5.45 比0.4×30",
+       "t_start": 7053,
+       "t_end": 7081,
+       "t_start_upstream": 7053,
+       "t_start_line": 7053,
+       "t_line_label": "01:57:33"
+      }
+     ],
+     "_upstream_quote": "假设移动距离是六格 然后碰撞半径是0.55 然后他的移动总时间其实应该是六减"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "6.45",
+       "t_start": 713,
+       "t_end": 718,
+       "t_start_upstream": 713,
+       "t_start_line": 713,
+       "t_line_label": "11:53"
+      }
+     ],
+     "_upstream_quote": "6.45"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "比0.4×30加2.75",
+       "t_start": 718,
+       "t_end": 729,
+       "t_start_upstream": 718,
+       "t_start_line": 718,
+       "t_line_label": "11:58"
+      }
+     ],
+     "_upstream_quote": "比0.4×30加2.75"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个也向上取整487",
+       "t_start": 729,
+       "t_end": 738,
+       "t_start_upstream": 729,
+       "t_start_line": 729,
+       "t_line_label": "12:09"
+      }
+     ],
+     "_upstream_quote": "这个也向上取整487"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "加上这一帧是加这一帧是停驻的 一帧没有什么问题",
+       "t_start": 6491,
+       "t_end": 6505,
+       "t_start_upstream": 6491,
+       "t_start_line": 6491,
+       "t_line_label": "01:48:11"
+      }
+     ],
+     "_upstream_quote": "加上这一帧是加这一帧是停驻的 一帧没有什么问题"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "我想下停驻 一帧2.75式刹车 起步距离",
+       "t_start": 743,
+       "t_end": 758,
+       "t_start_upstream": 743,
+       "t_start_line": 743,
+       "t_line_label": "12:23"
+      }
+     ],
+     "_upstream_quote": "我想下停驻 一帧2.75式刹车 起步距离"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "一边是六格 一边是七格",
+       "t_start": 651,
+       "t_end": 664,
+       "t_start_upstream": 651,
+       "t_start_line": 651,
+       "t_line_label": "10:51"
+      }
+     ],
+     "_upstream_quote": "一边是六格 一边是七格"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "5.95笔 0.4×30加",
+       "t_start": 664,
+       "t_end": 690,
+       "t_start_upstream": 664,
+       "t_start_line": 664,
+       "t_line_label": "11:04"
+      }
+     ],
+     "_upstream_quote": "5.95笔 0.4×30加"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "从我撤退到那个碰撞是938帧",
+       "t_start": 1901,
+       "t_end": 1908,
+       "t_start_upstream": 1901,
+       "t_start_line": 1901,
+       "t_line_label": "31:41"
+      }
+     ],
+     "_upstream_quote": "从我撤退到那个碰撞是938帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration11",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration12",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration13",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "参照我们介绍下提前位干员情况下",
+       "t_start": 3609,
+       "t_end": 3619,
+       "t_start_upstream": 3609,
+       "t_start_line": 3609,
+       "t_line_label": "01:00:09"
+      }
+     ],
+     "_upstream_quote": "参照我们介绍下提前位干员情况下"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_027:c01#corroboration14",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "monster跳船时机计算 在部署干员后 我们需要记录船出现装载标志的具体帧数",
+       "t_start": 3619,
+       "t_end": 3628,
+       "t_start_upstream": 3619,
+       "t_start_line": 3619,
+       "t_line_label": "01:00:19"
+      }
+     ],
+     "_upstream_quote": "monster跳船时机计算 在部署干员后 我们需要记录船出现装载标志的具体帧数"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+    "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_027",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_027",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「比」是「除以」。用同场能自洽的例子核对：七格路程减0.55得6.45，除以0.4乘30再加2.75得486.5，向上取整487，与主播念的一致，按它推的碰撞帧也实际上了船；六格时5.45÷0.4×30=408.75，与 BV1FLvSBFEeQ P1 58:26 跳船公式里的408.75一致。工单 029 的「0.4才是原初移速，移速倍率要另外乘」并入本条。 提交前自查：公式没有错，漏了一个例外：船途中停驻的那一帧要另加。另一例6.45÷0.4×30＋2.75＝486.5，取整487，也相符。 交审前依据检查：「原初移速0.4」只有佐证支撑；引文「应该是六减」在减号后断开，没有说出减0.55之后的算式。两句都在本卡 STEM 里，加进引文。 最后一轮检查：公式只减一次0.55、起步只加一次2.75，前提是船一直走直线到M3，条件没写。同一场 BV1zAimBpEc4 P1 00:10:51 起算的另一条路线要拐弯（「一边是六格 一边是七格」，01:07:25 又说「第一个阶段是376帧 然后横着走的话是478帧」），主播分两段算：拐弯前5.95格得450帧，加停驻1帧，再加6.45格得487帧，合计938帧。照本卡把13格一次减0.55去算得937帧（933.75＋2.75＝936.5取整，再加停驻1帧），少一帧。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。另外，船先装载了别的干员时算法不同：BV1FLvSBFEeQ P1（2025-12-31）01:00:09–01:00:19 说这种情况要从船出现装载标志那一帧开始计，条件里要写明船途中没有先装载别的干员。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「比」是「除以」。用同场能自洽的例子核对：七格路程减0.55得6.45，除以0.4乘30再加2.75得486.5，向上取整487，与主播念的一致，按它推的碰撞帧也实际上了船；六格时5.45÷0.4×30=408.75，与 BV1FLvSBFEeQ P1 58:26 跳船公式里的408.75一致。工单 029 的「0.4才是原初移速，移速倍率要另外乘」并入本条。 提交前自查：公式没有错，漏了一个例外：船途中停驻的那一帧要另加。另一例6.45÷0.4×30＋2.75＝486.5，取整487，也相符。 交审前依据检查：「原初移速0.4」只有佐证支撑；引文「应该是六减」在减号后断开，没有说出减0.55之后的算式。两句都在本卡 STEM 里，加进引文。 最后一轮检查：公式只减一次0.55、起步只加一次2.75，前提是船一直走直线到M3，条件没写。同一场 BV1zAimBpEc4 P1 00:10:51 起算的另一条路线要拐弯（「一边是六格 一边是七格」，01:07:25 又说「第一个阶段是376帧 然后横着走的话是478帧」），主播分两段算：拐弯前5.95格得450帧，加停驻1帧，再加6.45格得487帧，合计938帧。照本卡把13格一次减0.55去算得937帧（933.75＋2.75＝936.5取整，再加停驻1帧），少一帧。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。另外，船先装载了别的干员时算法不同：BV1FLvSBFEeQ P1（2025-12-31）01:00:09–01:00:19 说这种情况要从船出现装载标志那一帧开始计，条件里要写明船途中没有先装载别的干员。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_027.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01",
+   "claim": "用停驻帧给M3跳船对轴时，如果只看得出再部署读数停在哪个0.1秒、分不清是其中的第几帧，推出来的跳船时机就有两帧的误差；这时要选几种情况下都能跳的那一帧，也就是推算范围里最晚的那一帧，才最保险。",
+   "subject": "M3（Mon3tr）跳上「托生莲座」（主播叫「跳船」）的对轴",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；停驻帧是从录像里的再部署读数看出来的，只能精确到0.1秒",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "当然也有可能再晚两帧 他这里的误差是有两帧的 也就是说最晚可能到40.9",
+       "t_start": 6560,
+       "t_end": 6573,
+       "t_start_upstream": 6560,
+       "t_start_line": 6560,
+       "t_line_label": "01:49:20"
+      },
+      {
+       "text": "如果按照我的方法的话 我会取公约数 也就是40.9 第二帧这一帧跳保证不会有问题",
+       "t_start": 6580,
+       "t_end": 6597,
+       "t_start_upstream": 6580,
+       "t_start_line": 6580,
+       "t_line_label": "01:49:40"
+      },
+      {
+       "text": "42.5的第一帧 第二帧或者第三帧",
+       "t_start": 6705,
+       "t_end": 6712,
+       "t_start_upstream": 6705,
+       "t_start_line": 6705,
+       "t_line_label": "01:51:45"
+      },
+      {
+       "text": "42.5的第三帧是最保险的",
+       "t_start": 6712,
+       "t_end": 6721,
+       "t_start_upstream": 6712,
+       "t_start_line": 6712,
+       "t_line_label": "01:51:52"
+      },
+      {
+       "text": "这实在看不出来是第一帧 第二帧还是第三帧",
+       "t_start": 6237,
+       "t_end": 6261,
+       "t_start_upstream": 6237,
+       "t_start_line": 6237,
+       "t_line_label": "01:43:57"
+      }
+     ],
+     "_upstream_quote": "当然也有可能再晚两帧 他这里的误差是有两帧的 也就是说最晚可能到40.9"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "加上这一帧是加这一帧是停驻的",
+       "t_start": 6491,
+       "t_end": 6505,
+       "t_start_upstream": 6491,
+       "t_start_line": 6491,
+       "t_line_label": "01:48:11"
+      }
+     ],
+     "_upstream_quote": "加上这一帧是加这一帧是停驻的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "也就是碰撞帧M3帧和碰撞帧和碰撞帧之后 两帧是可以的",
+       "t_start": 1385,
+       "t_end": 1408,
+       "t_start_upstream": 1385,
+       "t_start_line": 1385,
+       "t_line_label": "23:05"
+      }
+     ],
+     "_upstream_quote": "也就是碰撞帧M3帧和碰撞帧和碰撞帧之后 两帧是可以的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "也就是说我到这个银灰的再部署的 点五的第三帧",
+       "t_start": 2016,
+       "t_end": 2061,
+       "t_start_upstream": 2016,
+       "t_start_line": 2016,
+       "t_line_label": "33:36"
+      }
+     ],
+     "_upstream_quote": "也就是说我到这个银灰的再部署的 点五的第三帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "所以我现在想用这个停驻帧来去顶",
+       "t_start": 3875,
+       "t_end": 3887,
+       "t_start_upstream": 3875,
+       "t_start_line": 3875,
+       "t_line_label": "01:04:35"
+      }
+     ],
+     "_upstream_quote": "所以我现在想用这个停驻帧来去顶"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_028:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_028",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_028",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "每0.1秒对应三帧，分不清第几帧就差出两帧；而从碰撞帧起有三帧可以跳，三种情况的可跳范围只有最晚的那一帧重合，道理自洽。主播两次举例（40.9的第二帧、42.5的第三帧）取的都是最晚那一帧。 交审前依据检查：「分不清是其中的第几帧」只在佐证里，加进引文；「选几种情况下都能跳的那一帧」的引文截短了，同一行后面有「保证不会有问题」；「再部署读数」在引文和佐证里都看不到，补佐证。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "每0.1秒对应三帧，分不清第几帧就差出两帧；而从碰撞帧起有三帧可以跳，三种情况的可跳范围只有最晚的那一帧重合，道理自洽。主播两次举例（40.9的第二帧、42.5的第三帧）取的都是最晚那一帧。 交审前依据检查：「分不清是其中的第几帧」只在佐证里，加进引文；「选几种情况下都能跳的那一帧」的引文截短了，同一行后面有「保证不会有问题」；「再部署读数」在引文和佐证里都看不到，补佐证。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_028.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01",
+   "claim": "用停驻帧推M3跳船的开技能时机时，先把「船从出生走到碰撞点」的帧数减去21，再向上取整；「船从出生到停驻」的帧数单独向上取整；两个整数相减，再除以30，就是从停驻开始到开技能要等的秒数。不能先把两个数相减再一起取整。",
+   "subject": "M3（Mon3tr）跳上「托生莲座」（主播叫「跳船」）的开技能时机计算",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；以船的停驻帧为起点计时；船从出生到M3走同一条直线，途中只停驻1帧，也没有先装载别的干员；两个帧数都已加上起步的2.75帧",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "向上取整 这两个数分别相减",
+       "t_start": 7115,
+       "t_end": 7132,
+       "t_start_upstream": 7115,
+       "t_start_line": 7115,
+       "t_line_label": "01:58:35"
+      },
+      {
+       "text": "那就是非必然",
+       "t_start": 7202,
+       "t_end": 7205,
+       "t_start_upstream": 7202,
+       "t_start_line": 7202,
+       "t_line_label": "02:00:02"
+      },
+      {
+       "text": "这里不能删",
+       "t_start": 7205,
+       "t_end": 7210,
+       "t_start_upstream": 7205,
+       "t_start_line": 7205,
+       "t_line_label": "02:00:05"
+      },
+      {
+       "text": "向上取整 向上取整 然后它减它",
+       "t_start": 7210,
+       "t_end": 7218,
+       "t_start_upstream": 7210,
+       "t_start_line": 7210,
+       "t_line_label": "02:00:10"
+      },
+      {
+       "text": "再除以30",
+       "t_start": 7218,
+       "t_end": 7221,
+       "t_start_upstream": 7218,
+       "t_start_line": 7218,
+       "t_line_label": "02:00:18"
+      },
+      {
+       "text": "嗯这俩分别向上取整之后",
+       "t_start": 7355,
+       "t_end": 7362,
+       "t_start_upstream": 7355,
+       "t_start_line": 7355,
+       "t_line_label": "02:02:35"
+      },
+      {
+       "text": "5.45 比0.4×30",
+       "t_start": 7053,
+       "t_end": 7081,
+       "t_start_upstream": 7053,
+       "t_start_line": 7053,
+       "t_line_label": "01:57:33"
+      },
+      {
+       "text": "减21 这里直接一体化 减21",
+       "t_start": 7108,
+       "t_end": 7115,
+       "t_start_upstream": 7108,
+       "t_start_line": 7108,
+       "t_line_label": "01:58:28"
+      },
+      {
+       "text": "它们两个之间相隔整数是否为必然",
+       "t_start": 7132,
+       "t_end": 7142,
+       "t_start_upstream": 7132,
+       "t_start_line": 7132,
+       "t_line_label": "01:58:52"
+      },
+      {
+       "text": "然后第二个量是",
+       "t_start": 6369,
+       "t_end": 6373,
+       "t_start_upstream": 6369,
+       "t_start_line": 6369,
+       "t_line_label": "01:46:09"
+      },
+      {
+       "text": "0.95",
+       "t_start": 6373,
+       "t_end": 6392,
+       "t_start_upstream": 6373,
+       "t_start_line": 6373,
+       "t_line_label": "01:46:13"
+      },
+      {
+       "text": "乘以30+2.75",
+       "t_start": 6392,
+       "t_end": 6399,
+       "t_start_upstream": 6392,
+       "t_start_line": 6392,
+       "t_line_label": "01:46:32"
+      },
+      {
+       "text": "还是向上取整",
+       "t_start": 6399,
+       "t_end": 6406,
+       "t_start_upstream": 6399,
+       "t_start_line": 6399,
+       "t_line_label": "01:46:39"
+      },
+      {
+       "text": "这就是帧数 帧数比30",
+       "t_start": 7362,
+       "t_end": 7418,
+       "t_start_upstream": 7362,
+       "t_start_line": 7362,
+       "t_line_label": "02:02:42"
+      }
+     ],
+     "_upstream_quote": "向上取整 这两个数分别相减"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "假设移动距离是六格 然后碰撞半径是0.55 然后他的移动总时间其实应该是六减",
+       "t_start": 6279,
+       "t_end": 6303,
+       "t_start_upstream": 6279,
+       "t_start_line": 6279,
+       "t_line_label": "01:44:39"
+      }
+     ],
+     "_upstream_quote": "假设移动距离是六格 然后碰撞半径是0.55 然后他的移动总时间其实应该是六减"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "18+7数对是75 如果我用938-75",
+       "t_start": 3680,
+       "t_end": 3690,
+       "t_start_upstream": 3680,
+       "t_start_line": 3680,
+       "t_line_label": "01:01:20"
+      }
+     ],
+     "_upstream_quote": "18+7数对是75 如果我用938-75"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "加这一帧是停驻的",
+       "t_start": 6491,
+       "t_end": 6505,
+       "t_start_upstream": 6491,
+       "t_start_line": 6491,
+       "t_line_label": "01:48:11"
+      }
+     ],
+     "_upstream_quote": "加这一帧是停驻的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "对应该减二再减22 再向上取整",
+       "t_start": 6358,
+       "t_end": 6365,
+       "t_start_upstream": 6358,
+       "t_start_line": 6358,
+       "t_line_label": "01:45:58"
+      }
+     ],
+     "_upstream_quote": "对应该减二再减22 再向上取整"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "436帧",
+       "t_start": 6365,
+       "t_end": 6369,
+       "t_start_upstream": 6365,
+       "t_start_line": 6365,
+       "t_line_label": "01:46:05"
+      }
+     ],
+     "_upstream_quote": "436帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "354正好是11.8秒",
+       "t_start": 6689,
+       "t_end": 6697,
+       "t_start_upstream": 6689,
+       "t_start_line": 6689,
+       "t_line_label": "01:51:29"
+      }
+     ],
+     "_upstream_quote": "354正好是11.8秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "七十四七十五七十五帧 踩到路径点 然后他是18出生的",
+       "t_start": 3608,
+       "t_end": 3622,
+       "t_start_upstream": 3608,
+       "t_start_line": 3608,
+       "t_line_label": "01:00:08"
+      }
+     ],
+     "_upstream_quote": "七十四七十五七十五帧 踩到路径点 然后他是18出生的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "如果我用停驻对轴呢",
+       "t_start": 3473,
+       "t_end": 3483,
+       "t_start_upstream": 3473,
+       "t_start_line": 3473,
+       "t_line_label": "57:53"
+      }
+     ],
+     "_upstream_quote": "如果我用停驻对轴呢"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "一边是六格 一边是七格",
+       "t_start": 651,
+       "t_end": 664,
+       "t_start_upstream": 651,
+       "t_start_line": 651,
+       "t_line_label": "10:51"
+      }
+     ],
+     "_upstream_quote": "一边是六格 一边是七格"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration11",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration12",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration13",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration14",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "参照我们介绍下提前位干员情况下",
+       "t_start": 3609,
+       "t_end": 3619,
+       "t_start_upstream": 3609,
+       "t_start_line": 3609,
+       "t_line_label": "01:00:09"
+      }
+     ],
+     "_upstream_quote": "参照我们介绍下提前位干员情况下"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_030:c01#corroboration15",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "monster跳船时机计算 在部署干员后 我们需要记录船出现装载标志的具体帧数",
+       "t_start": 3619,
+       "t_end": 3628,
+       "t_start_upstream": 3619,
+       "t_start_line": 3619,
+       "t_line_label": "01:00:19"
+      }
+     ],
+     "_upstream_quote": "monster跳船时机计算 在部署干员后 我们需要记录船出现装载标志的具体帧数"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+    "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_030",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_030",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播专门检查能不能省掉各自的取整：只有两个数恰好相差整数时省掉才没影响，而这不是必然的，所以不能省。核对：移速倍率0.9时两个数相差(408.75−71.25)÷0.9=375，正好是整数，所以这个例子看不出区别；354帧÷30=11.8秒，与主播念的一致。 提交前自查：照结论直接用两个数相减，会得到「等到碰撞帧才开技能」，落地晚22帧，跳不上；扣除落地帧数只写在限制里。原话[1:45:58]「再减22 再向上取整」、[1:58:28]「减21 这里直接一体化」，这一步就在公式里。21和22也不矛盾：458−22＝436，与456.92−21取整得436是同一个数，21＝22帧落地减去停驻的1帧。 交审前依据检查：结论里的「减去21」只在佐证里；「不能先相减再一起取整」的理由和「从出生到停驻」那个量在引文里也没有。都是本卡 STEM 里主播自己算的，加进引文。 最后一轮检查：「减去21」是22帧减去停驻的1帧，只在船途中停驻1帧时成立；第一个量按5.45格一次算完、只加一次2.75，前提是走直线。两个前提都是算式用到的，条件里没有（1帧只在限制里）。同场 BV1zAimBpEc4 P1 00:10:51–00:12:18 拐弯的路线是分两段算、分别取整的，不能套「减21再取整」。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。另外，船先装载了别的干员时算法不同：BV1FLvSBFEeQ P1（2025-12-31）01:00:09–01:00:19 说这种情况要从船出现装载标志那一帧开始计，条件里要写明船途中没有先装载别的干员。 漏段第一批退回后自查：同场更早说的是减22，那句同批 027/c02 待定，这里要写明两种说法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播专门检查能不能省掉各自的取整：只有两个数恰好相差整数时省掉才没影响，而这不是必然的，所以不能省。核对：移速倍率0.9时两个数相差(408.75−71.25)÷0.9=375，正好是整数，所以这个例子看不出区别；354帧÷30=11.8秒，与主播念的一致。 提交前自查：照结论直接用两个数相减，会得到「等到碰撞帧才开技能」，落地晚22帧，跳不上；扣除落地帧数只写在限制里。原话[1:45:58]「再减22 再向上取整」、[1:58:28]「减21 这里直接一体化」，这一步就在公式里。21和22也不矛盾：458−22＝436，与456.92−21取整得436是同一个数，21＝22帧落地减去停驻的1帧。 交审前依据检查：结论里的「减去21」只在佐证里；「不能先相减再一起取整」的理由和「从出生到停驻」那个量在引文里也没有。都是本卡 STEM 里主播自己算的，加进引文。 最后一轮检查：「减去21」是22帧减去停驻的1帧，只在船途中停驻1帧时成立；第一个量按5.45格一次算完、只加一次2.75，前提是走直线。两个前提都是算式用到的，条件里没有（1帧只在限制里）。同场 BV1zAimBpEc4 P1 00:10:51–00:12:18 拐弯的路线是分两段算、分别取整的，不能套「减21再取整」。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。另外，船先装载了别的干员时算法不同：BV1FLvSBFEeQ P1（2025-12-31）01:00:09–01:00:19 说这种情况要从船出现装载标志那一帧开始计，条件里要写明船途中没有先装载别的干员。 漏段第一批退回后自查：同场更早说的是减22，那句同批 027/c02 待定，这里要写明两种说法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_030.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01",
+   "claim": "算跳船的帧数时，如果结果刚好是整数，也要再往上进一帧，不能直接用这个整数。",
+   "subject": "M3（Mon3tr）跳上「托生莲座」（主播叫「跳船」）的帧数计算",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；对跳船帧数向上取整时",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个刚好得整数向上取整 我再加0.0001",
+       "t_start": 7738,
+       "t_end": 7752,
+       "t_start_upstream": 7738,
+       "t_start_line": 7738,
+       "t_line_label": "02:08:58"
+      }
+     ],
+     "_upstream_quote": "这个刚好得整数向上取整 我再加0.0001"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "再测试一下 刚好等于向上取整的必要性",
+       "t_start": 5070,
+       "t_end": 5075,
+       "t_start_upstream": 5070,
+       "t_start_line": 5070,
+       "t_line_label": "01:24:30"
+      }
+     ],
+     "_upstream_quote": "再测试一下 刚好等于向上取整的必要性"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "N好等于整数向上取整",
+       "t_start": 9893,
+       "t_end": 9973,
+       "t_start_upstream": 9893,
+       "t_start_line": 9893,
+       "t_line_label": "02:44:53"
+      }
+     ],
+     "_upstream_quote": "N好等于整数向上取整"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "七十四七十五七十五帧 踩到路径点",
+       "t_start": 3608,
+       "t_end": 3622,
+       "t_start_upstream": 3608,
+       "t_start_line": 3608,
+       "t_line_label": "01:00:08"
+      }
+     ],
+     "_upstream_quote": "七十四七十五七十五帧 踩到路径点"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "5.95笔 0.4×30加",
+       "t_start": 664,
+       "t_end": 690,
+       "t_start_upstream": 664,
+       "t_start_line": 664,
+       "t_line_label": "11:04"
+      }
+     ],
+     "_upstream_quote": "5.95笔 0.4×30加"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "应该向上取整450亿",
+       "t_start": 690,
+       "t_end": 696,
+       "t_start_upstream": 690,
+       "t_start_line": 690,
+       "t_line_label": "11:30"
+      }
+     ],
+     "_upstream_quote": "应该向上取整450亿"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "向上取整82整数也向上取整",
+       "t_start": 7038,
+       "t_end": 7053,
+       "t_start_upstream": 7038,
+       "t_start_line": 7038,
+       "t_line_label": "01:57:18"
+      }
+     ],
+     "_upstream_quote": "向上取整82整数也向上取整"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_031:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_031",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_031",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播在表格里加0.0001再向上取整，就是为了让整数也进一帧，之前还专门开了一局测试。能用同场数据核对：移速倍率为一时，出生到停驻算出来正好是74帧，主播逐帧数到的是75帧。 提交前自查：说法正确，同场还有两处依据可补：5.95÷0.4×30＋2.75正好是449，主播取450（[11:04]、[11:30]）；[1:57:18]又说「整数也向上取整」。本条已被032/c01的括号包含，作为通则单独保留可以。 最后一轮检查：更晚的 BV14y8269EbS P1（2026-08-22）00:17:32 讲踩路径点的通式时说「N大于等于它的最小正整数解 就是那个踩到路径点的真」，按这个写法刚好是整数时不用再进一帧，和本条不同。那里没有专门讨论整数；本条的74取75在跳船录播 01:00:08 是数帧看到的（「七十五帧 踩到路径点」），所以结论保留，只把不同说法写进限制。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播在表格里加0.0001再向上取整，就是为了让整数也进一帧，之前还专门开了一局测试。能用同场数据核对：移速倍率为一时，出生到停驻算出来正好是74帧，主播逐帧数到的是75帧。 提交前自查：说法正确，同场还有两处依据可补：5.95÷0.4×30＋2.75正好是449，主播取450（[11:04]、[11:30]）；[1:57:18]又说「整数也向上取整」。本条已被032/c01的括号包含，作为通则单独保留可以。 最后一轮检查：更晚的 BV14y8269EbS P1（2026-08-22）00:17:32 讲踩路径点的通式时说「N大于等于它的最小正整数解 就是那个踩到路径点的真」，按这个写法刚好是整数时不用再进一帧，和本条不同。那里没有专门讨论整数；本条的74取75在跳船录播 01:00:08 是数帧看到的（「七十五帧 踩到路径点」），所以结论保留，只把不同说法写进限制。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_031.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01",
+   "claim": "跳船的船从出生到停驻的帧数＝0.95×30÷0.4÷移速倍率＋2.75，再向上取整（刚好是整数也要再进一帧）；移速倍率为一时是75帧。",
+   "subject": "M3（Mon3tr）跳船时的船（敌人「托生莲座」）",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；计算船从出生到第一次停驻的帧数时",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "0.95",
+       "t_start": 7807,
+       "t_end": 7811,
+       "t_start_upstream": 7807,
+       "t_start_line": 7807,
+       "t_line_label": "02:10:07"
+      },
+      {
+       "text": "这个是常数",
+       "t_start": 7811,
+       "t_end": 7814,
+       "t_start_upstream": 7811,
+       "t_start_line": 7811,
+       "t_line_label": "02:10:11"
+      },
+      {
+       "text": "乘以30比0.4比移速倍率",
+       "t_start": 7814,
+       "t_end": 7826,
+       "t_start_upstream": 7814,
+       "t_start_line": 7814,
+       "t_line_label": "02:10:14"
+      },
+      {
+       "text": "加2.75",
+       "t_start": 7826,
+       "t_end": 7838,
+       "t_start_upstream": 7826,
+       "t_start_line": 7826,
+       "t_line_label": "02:10:26"
+      },
+      {
+       "text": "一个是75",
+       "t_start": 7866,
+       "t_end": 7870,
+       "t_start_upstream": 7866,
+       "t_start_line": 7866,
+       "t_line_label": "02:11:06"
+      },
+      {
+       "text": "这个刚好得整数向上取整 我再加0.0001",
+       "t_start": 7738,
+       "t_end": 7752,
+       "t_start_upstream": 7738,
+       "t_start_line": 7738,
+       "t_line_label": "02:08:58"
+      },
+      {
+       "text": "七十四七十五七十五帧 踩到路径点 然后他是18出生的",
+       "t_start": 3608,
+       "t_end": 3622,
+       "t_start_upstream": 3608,
+       "t_start_line": 3608,
+       "t_line_label": "01:00:08"
+      }
+     ],
+     "_upstream_quote": "0.95"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "嗯船传承出生OK",
+       "t_start": 7793,
+       "t_end": 7801,
+       "t_start_upstream": 7793,
+       "t_start_line": 7793,
+       "t_line_label": "02:09:53"
+      }
+     ],
+     "_upstream_quote": "嗯船传承出生OK"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "踩到路径点的同帧是消失",
+       "t_start": 3622,
+       "t_end": 3628,
+       "t_start_upstream": 3622,
+       "t_start_line": 3622,
+       "t_line_label": "01:00:22"
+      }
+     ],
+     "_upstream_quote": "踩到路径点的同帧是消失"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "所以这个是82",
+       "t_start": 6680,
+       "t_end": 6686,
+       "t_start_upstream": 6680,
+       "t_start_line": 6680,
+       "t_line_label": "01:51:20"
+      }
+     ],
+     "_upstream_quote": "所以这个是82"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_032:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_032",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_032",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "数字自洽：0.95×30÷0.4+2.75=74，整数再进一帧得75，与主播逐帧数到的75帧相同；移速倍率0.9时得81.9，进到82，与 01:51:20 改正后的82帧相同。算的是什么由表格里的「出生」和前面「75帧踩到路径点」对应出来。 提交前自查：验算：倍率一时71.25＋2.75＝74，刚好是整数，进一帧得75；倍率0.9时79.17＋2.75＝81.92，取整82，与[1:51:20]念的82相符。可以把第二个例子补上，方便读者核对。 交审前依据检查：引文只有算式和「一个是75」，没有说明75帧是从出生到停驻。佐证里「七十五帧 踩到路径点 然后他是18出生的」是主播在本卡 STEM 里自己说的，加进引文。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "数字自洽：0.95×30÷0.4+2.75=74，整数再进一帧得75，与主播逐帧数到的75帧相同；移速倍率0.9时得81.9，进到82，与 01:51:20 改正后的82帧相同。算的是什么由表格里的「出生」和前面「75帧踩到路径点」对应出来。 提交前自查：验算：倍率一时71.25＋2.75＝74，刚好是整数，进一帧得75；倍率0.9时79.17＋2.75＝81.92，取整82，与[1:51:20]念的82相符。可以把第二个例子补上，方便读者核对。 交审前依据检查：引文只有算式和「一个是75」，没有说明75帧是从出生到停驻。佐证里「七十五帧 踩到路径点 然后他是18出生的」是主播在本卡 STEM 里自己说的，加进引文。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_032.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01",
+   "claim": "给M3跳船对轴时，用船的停驻帧比用船的出生帧方便：船快走到格子中心时逐帧看，船的波纹消失的那一帧就是停驻帧；出生帧没有预兆，很容易盯过头。",
+   "subject": "M3（Mon3tr）跳上「托生莲座」（主播叫「跳船」）的对轴",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；逐帧暂停看画面时",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "因为船出现的一瞬的帧数比较麻烦 因为一不小心就盯过了",
+       "t_start": 8890,
+       "t_end": 8901,
+       "t_start_upstream": 8890,
+       "t_start_line": 8890,
+       "t_line_label": "02:28:10"
+      },
+      {
+       "text": "但是你想船的停驻帧就很鲜明了 基本上就是快走到格子中心的时候",
+       "t_start": 8936,
+       "t_end": 8947,
+       "t_start_upstream": 8936,
+       "t_start_line": 8936,
+       "t_line_label": "02:28:56"
+      },
+      {
+       "text": "你在卡帧嘛对吧 一帧一帧卡 然后再看哪一帧那个船的波纹消失了",
+       "t_start": 8936,
+       "t_end": 8947,
+       "t_start_upstream": 8936,
+       "t_start_line": 8936,
+       "t_line_label": "02:28:56"
+      },
+      {
+       "text": "这是不是就相对来讲方便很多了",
+       "t_start": 8947,
+       "t_end": 8954,
+       "t_start_upstream": 8947,
+       "t_start_line": 8947,
+       "t_line_label": "02:29:07"
+      },
+      {
+       "text": "就是你在船没有出现的时候 不知道他什么时候出现对吧",
+       "t_start": 8901,
+       "t_end": 8915,
+       "t_start_upstream": 8901,
+       "t_start_line": 8901,
+       "t_line_label": "02:28:21"
+      }
+     ],
+     "_upstream_quote": "因为船出现的一瞬的帧数比较麻烦 因为一不小心就盯过了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "踩到路径点的同帧是消失",
+       "t_start": 3622,
+       "t_end": 3628,
+       "t_start_upstream": 3622,
+       "t_start_line": 3622,
+       "t_line_label": "01:00:22"
+      }
+     ],
+     "_upstream_quote": "踩到路径点的同帧是消失"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "就是三帧踩到路径点的同帧 这些特效都没了",
+       "t_start": 3628,
+       "t_end": 3637,
+       "t_start_upstream": 3628,
+       "t_start_line": 3628,
+       "t_line_label": "01:00:28"
+      }
+     ],
+     "_upstream_quote": "就是三帧踩到路径点的同帧 这些特效都没了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill05:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill05_033:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill05",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill05_033",
+    "trial_doc_id": "vod_wo_20261226_gapfill05_033",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill05.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧确认过：踩到路径点的同一帧停驻特效消失，之后就按这个方法对轴。工单 022 的观察并入本条作佐证。 交审前依据检查：「出生帧没有预兆」在引文和佐证里都看不到，原话在下一行；「逐帧看」在同一行里被截掉了。补引文。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧确认过：踩到路径点的同一帧停驻特效消失，之后就按这个方法对轴。工单 022 的观察并入本条作佐证。 交审前依据检查：「出生帧没有预兆」在引文和佐证里都看不到，原话在下一行；「逐帧看」在同一行里被截掉了。补引文。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill05：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill05/vod_wo_20261226_gapfill05_033.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill05.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

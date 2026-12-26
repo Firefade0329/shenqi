@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_029",
+ "stem": "BV1zAimBpEc4_p1_35250375861",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "1096ec61a165faa96ad2be58c6ffd1c216af9cdb8b6adb61bed0ede0434c4845",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "跳船的船原初移速是0.4，移速倍率要另外乘；跳船公式里船从出生到停驻的帧数也要除以0.4，主播一开始漏除，改正后移速倍率0.9时是82帧。",
+   "verdict": "reject",
+   "reason": "与同批重复：0.4是原初移速、移速倍率另外算，已并入工单 027 的 c01；出生到停驻的公式见工单 032 的 c01，移速倍率0.9时得82帧已作为该条的核对。其余是主播改自己的计算错误。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
