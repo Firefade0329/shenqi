@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_035",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:54Z",
+ "source_sha256": "2325f630ed79d9cbab25d03b3ac254079dbba0dd25570ebc77358b9d9d448652",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "部署等玩家操作不在逻辑帧之内, 是在一帧的运算都结算完成之后进行的, 所以依赖逻辑帧结算的事件再早也只能等到下一个逻辑帧。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w000658:c01（手操不在逻辑帧上结算，走逻辑帧的效果要再等一帧）、vod_b2 554:c03、qq_expansion:w000489:c01 重复。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "部署同帧撤退之类的bug, 基本上都来源于部署不属于逻辑帧之内。",
+   "verdict": "reject",
+   "reason": "核心是「部署不属于逻辑帧」，已有 qq_expansion:w000658:c01、w000489:c01；「之类的bug基本上都来源于」是笼统归因，没有可复用的对象和条件。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

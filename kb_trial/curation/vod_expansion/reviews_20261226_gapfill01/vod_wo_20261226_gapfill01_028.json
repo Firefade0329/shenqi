@@ -1,0 +1,32 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_028",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:54Z",
+  "source_sha256": "9f3e97ce2caad704de5057c9add24dc60e839f0bbf646c9eebc0abfcf435a641",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "鱼入水之后每四秒检测一次自己头顶上有没有鱼字, 有就动, 没有就不动; 每条鱼都按自己的入水时间算, 鱼字和鱼是分开的。",
+      "verdict": "reject",
+      "reason": "审读时因为库内两条旧卡片写每15帧检测一次，与本场的四秒对不上，判待定。那两条已由 PR 22 改正：fc1:状态效果-10-6#r1 现在写每隔120帧（4秒）检测一次脚下有没有「鱼」字，有就动、没有就不动；按各自的入水时间检测见 fc1:寻路-20-5#r1，鱼字和鱼不绑定见 fc1:状态效果-10-6#r0。没有新增事实。",
+      "duplicate_of": [
+        "fc1:状态效果-10-6#r1",
+        "fc1:寻路-20-5#r1",
+        "fc1:状态效果-10-6#r0"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "鱼所在的字格上不一定有「鱼」字，也可以是空的，或者是「山」「财」等别的字；只要检测时头顶不是「鱼」字，鱼就不会游出这一格。",
+      "verdict": "reject",
+      "reason": "提交前自查：和 001/c01 说同一件事（检测时头顶没有「鱼」字就游不走），只多出「可以是空的，也可以是山、财等任何字」。并入 001/c01，内容、限制和两条引文已补在那里。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

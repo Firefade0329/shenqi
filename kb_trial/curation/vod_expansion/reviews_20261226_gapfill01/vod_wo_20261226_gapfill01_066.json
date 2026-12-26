@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_066",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:19:48Z",
+ "source_sha256": "3395df37f6137a5a17290ce5357491c9799c54c1fe2e7232e738f9b67548cf54",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "同帧结算顺序不仅仅局限于敌我的创建, 还有弹道的创建。",
+   "verdict": "reject",
+   "reason": "与库内 fc1:帧时序与计时器-70-7#r3（创建顺序规则也适用于部分非实体对象）、vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_056:c01（弹道按创建顺序结算）重复。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "维什戴尔31帧会不会被打到, 要看敌人的创建时间、维什戴尔的创建时间、攻击维什戴尔的弹道时间和祖宗的生成时间。",
+   "verdict": "pending",
+   "reason": "只列出了四个影响因素。敌人、维什戴尔和召唤物的部分已由同批 065 c01、c02 讲清；新增的「攻击维什戴尔的弹道」只在画面里演示（02:35:13–02:36:38），文字里没有结论。缺：弹道在维什戴尔之前还是之后创建时，第31帧能不能命中维什戴尔，需要看画面。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了文字稿，未核听音频、未看画面。"
+}

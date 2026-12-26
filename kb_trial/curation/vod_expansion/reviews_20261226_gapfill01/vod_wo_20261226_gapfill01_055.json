@@ -1,0 +1,40 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_055",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:48Z",
+  "source_sha256": "babc42b517ed400427c5541161d5c468e1a7c3bcefa14787023d4e7ed19e0fb0",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "逻各斯的二技能刚上线时以整个攻击间隔为前摇、再加一帧保底后摇；后来的版本改成了14帧的保底前摇。",
+      "subject": "逻各斯的二技能",
+      "condition": "二技能的攻击；14帧保底前摇适用于改动之后的版本",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "逻各斯的二技能在刚更新的版本刚出的时候 版刚出的时候也是以整个攻击间隔为前摇 再加一帧保底后摇",
+          "t_start": 7975,
+          "t_end": 7987
+        },
+        {
+          "text": "但是现在就改版了 他在那个那个版本有人反馈之后 就变成了14帧的保底前摇",
+          "t_start": 7987,
+          "t_end": 8000
+        }
+      ],
+      "reason": "原文前后两句说清了改动前后的两种流程。库内搜「逻各斯」「保底前摇」没有相同结论。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。",
+      "limitations": [
+        "只核对了文字稿，未核听音频、未看画面。",
+        "主播口头陈述，没有当场实测，也没有说是哪个版本改的。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

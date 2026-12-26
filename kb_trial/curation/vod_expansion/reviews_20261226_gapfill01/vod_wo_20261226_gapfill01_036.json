@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_036",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:54Z",
+  "source_sha256": "34df95aeac9a03f018c33f6aaf6375bec4f43574c9ed3553983c321a6ab61d34",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "单位的处理顺序由创建顺序决定, 刚部署的单位必须同帧后结算。",
+      "verdict": "reject",
+      "reason": "与库内 fc1:帧时序与计时器-70-7#r0、B010-event-order-exceptions#r0（实体按创建顺序更新）重复；「刚部署的单位同帧后结算」并入同批 036/c02。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "上一帧放下的装置出生比鱼晚, 鱼结算时装置还没有结算, 字还没有更改, 所以鱼照常移动、入水并在同帧完成所有的判定。",
+      "verdict": "reject",
+      "reason": "与同批 036/c02、031/c01 重复：装置比鱼晚创建、要等下一逻辑帧后结算才改字，鱼照常游进来就是它的直接结果。原文已作为 032/c01 的佐证。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "放字改字比部署晚一帧：放字是放下一个装置，由装置在逻辑帧上执行改字，所以要等到部署后的下一个逻辑帧；装置又是刚部署的，在那一帧里后结算。",
+      "verdict": "reject",
+      "reason": "提交前自查：和 031/c01 都在说「放下的字是装置，下一个逻辑帧同帧后结算改字」，只多出两个原因（操作排在当帧运算之后；装置刚创建）。并入 031/c01，内容、限制和引文已补在那里。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

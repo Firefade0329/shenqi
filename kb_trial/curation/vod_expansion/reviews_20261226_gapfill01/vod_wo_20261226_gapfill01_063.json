@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_063",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:19:48Z",
+ "source_sha256": "e7fb5b88a31b2cd022a75668b9e4d5048f4ebabe9ffd8ed9ccebd829cbe5fca5",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "酒神第一次平A的索敌由自己的部署时间决定, 第二次平A的索敌由自己上一次平A的动画的创建决定。",
+   "verdict": "pending",
+   "reason": "原文「第一A的索敌是由自己的部署时间决定」「第2A……由自己上1A的动画的创建决定」，后面又接「细节的创建顺序」，分不清说的是索敌发生在哪一帧，还是同一帧里排在第几个结算。缺：主播指的是时间还是同帧顺序。相关条目为库内 fc1:帧时序与计时器-70-7#r2（连续攻击中抬手有关的部分事件单独处理）、qq_expansion:w000459:c02（落地后第一a属冷却制）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了文字稿，未核听音频、未看画面。"
+}

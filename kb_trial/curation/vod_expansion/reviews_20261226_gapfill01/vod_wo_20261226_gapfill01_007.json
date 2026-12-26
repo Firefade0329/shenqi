@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_007",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "4bec26bf508d2247745ed14fef7e446a6f2dbab192baea632497237da5f0bb43",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "诱导会无视山的阻挡，但山有寻路权重，所以不在山的格内的单位被诱导时仍会避开山这个障碍物。",
+      "verdict": "reject",
+      "reason": "重复：backlog15 回执 vod_wo_20261226_backlog15_017:c01 的条件已写明「诱导开始之前就有的障碍物，被诱导的敌人仍会避开」，并引用了本场 55:14；vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_080:c01 也已有酒神的诱导不能穿过障碍物。「无视阻挡」一句前后改口两次（先说不是无视，再说当然无视），不单独收。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

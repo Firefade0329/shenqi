@@ -1,0 +1,41 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_051",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:48Z",
+  "source_sha256": "3ae721e659c1678cb933e2dd4a2294c7d81e2af2eade88d4403494bed8673713",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "回环射手的前摇到发射弹道为止；弹道发射之后收回来的那一段已经属于后摇。",
+      "subject": "回环射手的攻击前摇与后摇",
+      "condition": "回环射手普通攻击发射弹道、弹道再收回时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "那个回环射手的前摇是回环 射手的前摇是发射弹道",
+          "t_start": 7469,
+          "t_end": 7478
+        },
+        {
+          "text": "发射弹道之后再收回来 这个其实已经进入后摇阶段 后摇阶段都在卡攻击持续之内",
+          "t_start": 7478,
+          "t_end": 7488
+        }
+      ],
+      "reason": "原文明确以发射弹道为界划分前摇和后摇。库内搜「回环」「回旋」没有相关条目。 交审前依据检查：「回环射手」在 prts_entities.json 里查不到，限制没有注明。 跨录播核对：旧限制说「回环射手」未核对；PRTS 娜仁图亚页的分支就写「回环射手」，是官方狙击分支名。",
+      "limitations": [
+        "原文最后一句「后摇阶段都在卡攻击持续之内」听写不顺，没有写进命题。",
+        "只核对了文字稿，未核听音频、未看画面。",
+        "「回环射手」是狙击干员的官方分支名（PRTS，例如娜仁图亚）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

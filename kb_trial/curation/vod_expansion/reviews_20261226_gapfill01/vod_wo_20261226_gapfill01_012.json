@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_012",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "389d358a72eebc8016111be42f3360b8a0b2b751287da1070e6033445009f516",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "从蓝门推寻路代价，左右两条路径的代价都是八；从格子上按上右下左推地块，从右边开始推，所以还在右边那一格的鱼走右边的路线。",
+      "verdict": "reject",
+      "reason": "通用部分重复：fc1:寻路-32-11#r0、fc1:寻路-27-4#r1（按上右下左推地块）和 vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_006:c01（多个可选方向时上、右、下、左优先）。剩下的「这个地方」「这一格子」指画面上的具体格子，只对这张图有用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "要让鱼走左边，鱼必须在山破之前就进入左边的格子；山破得太早，还在右边的鱼就会往右边绕回去。",
+      "verdict": "reject",
+      "reason": "只对这张图的一次站位有用，「在这里也可以」「不能是在这里」只能靠画面分辨。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

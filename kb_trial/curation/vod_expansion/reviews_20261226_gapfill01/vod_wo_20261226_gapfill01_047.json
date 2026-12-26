@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_047",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:19:48Z",
+ "source_sha256": "8a8519ec7890bac53fbdd2a7ba66e69b53c198f1a1c4cf59b30dd564858aa2e8",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "部分出伤由纯逻辑帧控制, 所以不会波动, 比如酒神三技能。",
+   "verdict": "reject",
+   "reason": "与库内 vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_557:c01（酒神的前摇由逻辑帧控制，不受前摇波动影响）结论相同；「部分出伤不会波动」也已见于 vod_b2_558:c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_053",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:19:48Z",
+ "source_sha256": "9f5f956b34da3704bac3278e5f827ae2c3b98665f6c485da7b54c2427e2ea46f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "动画波动普遍存在, 即使子弹时间也不能规避, 从根本上来讲解决不了。",
+   "verdict": "reject",
+   "reason": "与同批 046 c02（子弹时间也不能消除前摇波动）是同一个结论，只留那一条，本段「即使子弹时间也不能规避」已作为它的佐证。「从根本上解决不了」是对游戏架构的评价，不是机制。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "如果改用逻辑帧控制出伤时间, 会产生视觉错位: 动画已经把法杖挥出去, 逻辑帧却可能判定时间不到而不出弹道。",
+   "verdict": "reject",
+   "reason": "讲的是假设鹰角改用逻辑帧控制出伤会有什么副作用，是对改法的设想，不是游戏现有的机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_018",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "e5ecd0705cfd221cf6a6a7daac5d9b05c49c33afde02340f10185a3e4b433d95",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "飞贼对我方的索敌帧和我方可以索敌飞贼的帧差一帧，所以真言再晚一帧也可以，可行的区间算到80秒13帧。",
+      "verdict": "pending",
+      "reason": "「差一帧」本身有机制价值，但原话没说谁早谁晚，也没说「可以索敌飞贼的帧」从哪一帧算。同段数字也对不上：79秒27帧加17帧是80秒14帧，这里却说再多一帧后的可行区间是80秒13帧。缺：敌人出生后，敌方首次索敌和我方可以索敌到它分别是第几帧的实测，以及先后方向。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。"
+}
