@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2419,
+ "count": 2457,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -67685,6 +67685,2040 @@
       "time": "14:26",
       "t_start": 866,
       "transcript_file": "transcripts_txt/BV1d12nBNEwc_p2_34534199096.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01",
+   "text": "涉及对象：娜斯提三技能的小工程师装置\n触发条件：上线前按宣传视频测算\n机制：娜斯提三技能的小工程师装置在部署后一秒开始给前方高台加技力。",
+   "metadata": {
+    "claim": "娜斯提三技能的小工程师装置在部署后一秒开始给前方高台加技力。",
+    "subject": "娜斯提三技能的小工程师装置",
+    "condition": "上线前按宣传视频测算",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=1129",
+    "quotes": [
+     {
+      "text": "应该就是部署后一秒加几里",
+      "time": "18:49",
+      "t_start": 1129,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "是了就是部署后一秒加技力",
+      "time": "19:00",
+      "t_start": 1140,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小工程师形态 每秒使前方高台获得一记力",
+      "time": "17:36",
+      "t_start": 1056,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+      "time": "14:46",
+      "t_start": 886,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实我觉得这个三技能的高台是一个加高台",
+      "time": "04:20:35",
+      "t_start": 15635,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01",
+   "text": "涉及对象：娜斯提三技能的高台装置\n触发条件：上线前按宣传视频测算，由视频中的回技力次数反推\n机制：娜斯提三技能的高台装置每升级一次需要50技力。",
+   "metadata": {
+    "claim": "娜斯提三技能的高台装置每升级一次需要50技力。",
+    "subject": "娜斯提三技能的高台装置",
+    "condition": "上线前按宣传视频测算，由视频中的回技力次数反推",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=2190",
+    "quotes": [
+     {
+      "text": "咦好像差不多没有问题哦 那就是50G力了 50G里",
+      "time": "36:30",
+      "t_start": 2190,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能还有什么问题吗",
+      "time": "53:33",
+      "t_start": 3213,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯高泰升级",
+      "time": "37:22",
+      "t_start": 2242,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是这个高台150SP啊 三次升级加起来150SP",
+      "time": "03:21:58",
+      "t_start": 12118,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01",
+   "text": "涉及对象：娜斯提三技能的小工程师装置\n触发条件：上线前按宣传视频测算\n机制：娜斯提三技能未开启时，每个小工程师装置每次给高台回复1技力；开启三技能后仍是一秒回复一次，每次改为回复2技力。",
+   "metadata": {
+    "claim": "娜斯提三技能未开启时，每个小工程师装置每次给高台回复1技力；开启三技能后仍是一秒回复一次，每次改为回复2技力。",
+    "subject": "娜斯提三技能的小工程师装置",
+    "condition": "上线前按宣传视频测算",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=2205",
+    "quotes": [
+     {
+      "text": "平时是一 然后",
+      "time": "36:45",
+      "t_start": 2205,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "开技能后仍然以S1次技力回复一次加2SP",
+      "time": "37:06",
+      "t_start": 2226,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的回复间隔没有缩短 如果没有回复间隔没有缩短的话 就只能是回复量提升",
+      "time": "29:00",
+      "t_start": 1740,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "15秒一次回2SP 然后是两个装置 是60",
+      "time": "50:47",
+      "t_start": 3047,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+      "time": "14:46",
+      "t_start": 886,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三技能还有什么问题吗",
+      "time": "53:33",
+      "t_start": 3213,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02",
+   "text": "涉及对象：娜斯提三技能的小工程师装置\n触发条件：上线前按宣传视频测算\n机制：开启娜斯提三技能不会刷新小工程师装置给高台回复技力的时间点，回复仍按原来的节奏进行。",
+   "metadata": {
+    "claim": "开启娜斯提三技能不会刷新小工程师装置给高台回复技力的时间点，回复仍按原来的节奏进行。",
+    "subject": "娜斯提三技能的小工程师装置",
+    "condition": "上线前按宣传视频测算",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=2226",
+    "quotes": [
+     {
+      "text": "开技能后仍然以S1次技力回复一次加2SP",
+      "time": "37:06",
+      "t_start": 2226,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不更新回复时间点",
+      "time": "37:16",
+      "t_start": 2236,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+      "time": "14:46",
+      "t_start": 886,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三技能还有什么问题吗",
+      "time": "53:33",
+      "t_start": 3213,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_006:c01",
+   "text": "涉及对象：娜斯提三技能\n触发条件：上线前按宣传视频测算\n机制：娜斯提三技能的持续时间为15秒。",
+   "metadata": {
+    "claim": "娜斯提三技能的持续时间为15秒。",
+    "subject": "娜斯提三技能",
+    "condition": "上线前按宣传视频测算",
+    "category": "技能时长",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=2679",
+    "quotes": [
+     {
+      "text": "8~23还是15秒",
+      "time": "44:39",
+      "t_start": 2679,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "11次非技能加上技能期间15秒",
+      "time": "50:47",
+      "t_start": 3047,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能还有什么问题吗",
+      "time": "53:33",
+      "t_start": 3213,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01",
+   "text": "涉及对象：娜斯提二技能的装置\n触发条件：上线前按宣传视频画面判断\n机制：娜斯提二技能的装置有自己的技力条，装置回血是一个技能，靠技力条触发。",
+   "metadata": {
+    "claim": "娜斯提二技能的装置有自己的技力条，装置回血是一个技能，靠技力条触发。",
+    "subject": "娜斯提二技能的装置",
+    "condition": "上线前按宣传视频画面判断",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=3622",
+    "quotes": [
+     {
+      "text": "哦他这里有个祭礼条 是通过祭礼条会写的",
+      "time": "01:00:22",
+      "t_start": 3622,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "回血是个技能",
+      "time": "01:00:29",
+      "t_start": 3629,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "按下二技能吧",
+      "time": "59:02",
+      "t_start": 3542,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "装置仅可通过自身技能回复生命值",
+      "time": "16:09",
+      "t_start": 969,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力",
+      "time": "14:04",
+      "t_start": 844,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01",
+   "text": "涉及对象：娜斯提二技能的装置\n触发条件：上线前按宣传视频测算\n机制：开启娜斯提二技能后3帧，装置第一次扣血并回复技力，不用先等满0.5秒。",
+   "metadata": {
+    "claim": "开启娜斯提二技能后3帧，装置第一次扣血并回复技力，不用先等满0.5秒。",
+    "subject": "娜斯提二技能的装置",
+    "condition": "上线前按宣传视频测算",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=3889",
+    "quotes": [
+     {
+      "text": "这个出动不是不是0.5秒之后才回",
+      "time": "01:04:49",
+      "t_start": 3889,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "开机能后三帧第一次扣血并回击礼",
+      "time": "01:06:43",
+      "t_start": 4003,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "按下二技能吧",
+      "time": "59:02",
+      "t_start": 3542,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力",
+      "time": "14:04",
+      "t_start": 844,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01",
+   "text": "涉及对象：娜斯提的二天赋\n触发条件：上线前按宣传视频测算；场上出现过远程敌人\n机制：远程敌人出现后，娜斯提的二天赋每6秒回复1技力，第一次回复在远程敌人出现后约6秒。",
+   "metadata": {
+    "claim": "远程敌人出现后，娜斯提的二天赋每6秒回复1技力，第一次回复在远程敌人出现后约6秒。",
+    "subject": "娜斯提的二天赋",
+    "condition": "上线前按宣传视频测算；场上出现过远程敌人",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=6879",
+    "quotes": [
+     {
+      "text": "壁虎每数秒每六秒获得一点祭礼",
+      "time": "01:54:39",
+      "t_start": 6879,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "失误就是六秒 出怪之后六秒",
+      "time": "01:55:50",
+      "t_start": 6950,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二天赋是每六秒esp",
+      "time": "01:56:29",
+      "t_start": 6989,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+      "time": "13:37",
+      "t_start": 817,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "看啊九秒的炮车",
+      "time": "01:55:35",
+      "t_start": 6935,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提第二天赋那个充六秒的电",
+      "time": "29:43",
+      "t_start": 1783,
+      "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_018:c02",
+   "text": "涉及对象：敌人的远程单位判定\n触发条件：判断以“远程敌人”为条件的效果是否生效时，例如娜斯提的二天赋\n机制：敌人算不算远程单位看的是一项单独的属性，不等于它有没有远程攻击的能力；看上去是术士的敌人也可能不算远程单位。",
+   "metadata": {
+    "claim": "敌人算不算远程单位看的是一项单独的属性，不等于它有没有远程攻击的能力；看上去是术士的敌人也可能不算远程单位。",
+    "subject": "敌人的远程单位判定",
+    "condition": "判断以“远程敌人”为条件的效果是否生效时，例如娜斯提的二天赋",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=6847",
+    "quotes": [
+     {
+      "text": "是远程是一个属性 不是单纯攻击 远程拥有远程攻击这个能力 不是远程的术士还是很合理的",
+      "time": "01:54:07",
+      "t_start": 6847,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+      "time": "13:37",
+      "t_start": 817,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_021:c01",
+   "text": "涉及对象：被狗攻击的单位\n触发条件：狗从贴近该单位的位置经过\n机制：单位会不会被经过的狗咬，和它挡不挡路没有关系：箱子贴脸放下会被狗咬，生息演算的高台位置放得不好也会被啃。",
+   "metadata": {
+    "claim": "单位会不会被经过的狗咬，和它挡不挡路没有关系：箱子贴脸放下会被狗咬，生息演算的高台位置放得不好也会被啃。",
+    "subject": "被狗攻击的单位",
+    "condition": "狗从贴近该单位的位置经过",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=8364",
+    "quotes": [
+     {
+      "text": "其实很多人不知道一个事儿 挡不挡路和被不被狗咬",
+      "time": "02:19:24",
+      "t_start": 8364,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它是没有关系的",
+      "time": "02:19:31",
+      "t_start": 8371,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你像箱子直接贴脸下 他还是会被狗咬对吧 你升息的话 如果你放的不好 他还是会被啃到的",
+      "time": "02:19:35",
+      "t_start": 8375,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "稍息的人造高台是不阻挡路径的",
+      "time": "02:46:56",
+      "t_start": 10016,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01",
+   "text": "涉及对象：娜斯提三技能的高台装置\n触发条件：上线前按宣传视频读数\n机制：娜斯提三技能的高台给台上干员的攻击力加成，一级时为20%，三级时为60%。",
+   "metadata": {
+    "claim": "娜斯提三技能的高台给台上干员的攻击力加成，一级时为20%，三级时为60%。",
+    "subject": "娜斯提三技能的高台装置",
+    "condition": "上线前按宣传视频读数",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=8673",
+    "quotes": [
+     {
+      "text": "一级高台也有20攻击力呀",
+      "time": "02:24:33",
+      "t_start": 8673,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "60攻击力啊",
+      "time": "02:28:52",
+      "t_start": 8932,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三级的",
+      "time": "02:29:01",
+      "t_start": 8941,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "60%的攻击拐强不强",
+      "time": "03:21:07",
+      "t_start": 12067,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "60%攻击力的永续",
+      "time": "04:19:25",
+      "t_start": 15565,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "且每次升级都提供一层 提升生命上限与攻击力的增益",
+      "time": "14:41",
+      "t_start": 881,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+      "time": "14:46",
+      "t_start": 886,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实我觉得这个三技能的高台是一个加高台",
+      "time": "04:20:35",
+      "t_start": 15635,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01",
+   "text": "涉及对象：Mon3tr（M3）用来确定跳回位置的召唤物\n触发条件：Mon3tr跳走时，原来的位置放不下这个召唤物\n机制：Mon3tr（M3）跳走时会在自己原来的位置放一个召唤物，用来确定跳回的位置；如果这个召唤物放不下去，Mon3tr就跳不回来。",
+   "metadata": {
+    "claim": "Mon3tr（M3）跳走时会在自己原来的位置放一个召唤物，用来确定跳回的位置；如果这个召唤物放不下去，Mon3tr就跳不回来。",
+    "subject": "Mon3tr（M3）用来确定跳回位置的召唤物",
+    "condition": "Mon3tr跳走时，原来的位置放不下这个召唤物",
+    "category": "召唤物",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=9111",
+    "quotes": [
+     {
+      "text": "M3会在那个自己的位置上放个召唤物啊 就是这个召唤物会规定他跳回来的时候的位置",
+      "time": "02:31:51",
+      "t_start": 9111,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果他放不下去 这个召唤物他就回不来啊",
+      "time": "02:32:03",
+      "t_start": 9123,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3跳下去之后留在高台上 这个就是道标形态",
+      "time": "51:32",
+      "t_start": 3092,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01",
+   "text": "涉及对象：生路的人造高台与生息演算的人造高台\n触发条件：远程敌人索敌时\n机制：生路的人造高台不会被远程敌人索敌，生息演算的人造高台会被远程敌人索敌。",
+   "metadata": {
+    "claim": "生路的人造高台不会被远程敌人索敌，生息演算的人造高台会被远程敌人索敌。",
+    "subject": "生路的人造高台与生息演算的人造高台",
+    "condition": "远程敌人索敌时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=9418",
+    "quotes": [
+     {
+      "text": "生录 那个就不会 但是因为升息那个会的话",
+      "time": "02:36:58",
+      "t_start": 9418,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们现在完全不知道这个高台 会不会被远程索敌",
+      "time": "02:36:58",
+      "t_start": 9418,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我觉得他可能是生息那种不阻挡路径的 但是是生路那种不会挨打的高台",
+      "time": "03:34:43",
+      "t_start": 12883,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+      "time": "03:36:34",
+      "t_start": 12994,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c01",
+   "text": "涉及对象：溟痕\n触发条件：universal\n机制：溟痕本身不是装置，而是由一个装置控制，会给所在地块上的单位挂Buff。",
+   "metadata": {
+    "claim": "溟痕本身不是装置，而是由一个装置控制，会给所在地块上的单位挂Buff。",
+    "subject": "溟痕",
+    "condition": "universal",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=9892",
+    "quotes": [
+     {
+      "text": "明痕是由一个装置控制的 但是铭痕本身不是装置",
+      "time": "02:44:52",
+      "t_start": 9892,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "宁恒给这个地块上的单位挂Buff",
+      "time": "02:45:02",
+      "t_start": 9902,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "吃不吃铭痕和祭礼芦苇丛之类的效果",
+      "time": "02:44:20",
+      "t_start": 9860,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c02",
+   "text": "涉及对象：射击台\n触发条件：universal\n机制：射击台自带每0.5秒清除所在地块溟痕的能力。",
+   "metadata": {
+    "claim": "射击台自带每0.5秒清除所在地块溟痕的能力。",
+    "subject": "射击台",
+    "condition": "universal",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=9937",
+    "quotes": [
+     {
+      "text": "射击台的能力是每0.5秒 清除所在地块铭痕啊",
+      "time": "02:45:37",
+      "t_start": 9937,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "兄弟这不是他自己的能力吗",
+      "time": "02:45:44",
+      "t_start": 9944,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我我查一下吧 设计台",
+      "time": "02:45:20",
+      "t_start": 9920,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02",
+   "text": "涉及对象：生息演算的人造高台\n触发条件：universal\n机制：生息演算的人造高台不阻挡敌人的寻路路径。",
+   "metadata": {
+    "claim": "生息演算的人造高台不阻挡敌人的寻路路径。",
+    "subject": "生息演算的人造高台",
+    "condition": "universal",
+    "category": "寻路",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10016",
+    "quotes": [
+     {
+      "text": "稍息的人造高台是不阻挡路径的",
+      "time": "02:46:56",
+      "t_start": 10016,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你是说最开始升息的那个人造高台",
+      "time": "02:47:28",
+      "t_start": 10048,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我觉得他可能是生息那种不阻挡路径的",
+      "time": "03:34:43",
+      "t_start": 12883,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_032:c01",
+   "text": "涉及对象：娜斯提上线前已有的人造高台及其上的干员\n触发条件：人造高台消失时上面部署着干员\n机制：娜斯提上线前已有的人造高台消失后，部署在上面的干员会直接死亡。",
+   "metadata": {
+    "claim": "娜斯提上线前已有的人造高台消失后，部署在上面的干员会直接死亡。",
+    "subject": "娜斯提上线前已有的人造高台及其上的干员",
+    "condition": "人造高台消失时上面部署着干员",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10154",
+    "quotes": [
+     {
+      "text": "正常来讲 干员都应该是直接死吧 目前的人造高台都是这样的",
+      "time": "02:49:14",
+      "t_start": 10154,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01",
+   "text": "涉及对象：最初版本的人造高台上的干员\n触发条件：人造高台的最初版本，后续已有更新\n机制：最初版本的人造高台会让部署在上面的干员带有孤立和禁疗，不能被治疗。",
+   "metadata": {
+    "claim": "最初版本的人造高台会让部署在上面的干员带有孤立和禁疗，不能被治疗。",
+    "subject": "最初版本的人造高台上的干员",
+    "condition": "人造高台的最初版本，后续已有更新",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10166",
+    "quotes": [
+     {
+      "text": "高台上干员获得了孤立",
+      "time": "02:49:26",
+      "t_start": 10166,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "最开始那个人造刚还不是特别缺德嘛 就是有孤立 有禁疗 又不能奶",
+      "time": "02:49:57",
+      "t_start": 10197,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "最开始的人造高台 超级缺德的人造高台",
+      "time": "02:49:52",
+      "t_start": 10192,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对升息那一套是有孤立来着 他们回不了血",
+      "time": "03:29:13",
+      "t_start": 12553,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01",
+   "text": "涉及对象：娜斯提三技能的装置「应急承重小组」\n触发条件：universal\n机制：娜斯提三技能的装置「应急承重小组」有小工程师形态和高台形态，两者是同一个召唤物的两种形态，高台不是新的召唤物。",
+   "metadata": {
+    "claim": "娜斯提三技能的装置「应急承重小组」有小工程师形态和高台形态，两者是同一个召唤物的两种形态，高台不是新的召唤物。",
+    "subject": "娜斯提三技能的装置「应急承重小组」",
+    "condition": "universal",
+    "category": "召唤物",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10481",
+    "quotes": [
+     {
+      "text": "这个东西本身是应急承重小组的高台形态 它不是一个新的召唤物",
+      "time": "02:54:41",
+      "t_start": 10481,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你看看就是这个应急承重小组 他有小工程师形态和这个高台形态",
+      "time": "02:55:08",
+      "t_start": 10508,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是一个召唤物两个形态 所以它从根本上就不是两个东西",
+      "time": "02:55:20",
+      "t_start": 10520,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这玩意算不算干员单位纳提斯的召唤物算呢",
+      "time": "02:54:07",
+      "t_start": 10447,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "首先我们要知道高台属于召唤物 召唤物能吃的都能吃",
+      "time": "03:18:59",
+      "t_start": 11939,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实我觉得这个三技能的高台是一个加高台",
+      "time": "04:20:35",
+      "t_start": 15635,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_035:c01",
+   "text": "涉及对象：干员的召唤物\n触发条件：召唤物的本体离场时\n机制：本体离场后召唤物直接死亡不是写死的通用规则，夜莺的召唤物就可以在本体离场后留场。",
+   "metadata": {
+    "claim": "本体离场后召唤物直接死亡不是写死的通用规则，夜莺的召唤物就可以在本体离场后留场。",
+    "subject": "干员的召唤物",
+    "condition": "召唤物的本体离场时",
+    "category": "召唤物",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10481",
+    "quotes": [
+     {
+      "text": "文体离场召唤物是直接死 是写死的 哪死啊 哪死啊",
+      "time": "02:54:41",
+      "t_start": 10481,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "夜莺还有什么的都是可以离场的 对啊",
+      "time": "02:54:53",
+      "t_start": 10493,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这哪里是写死的呀",
+      "time": "02:55:00",
+      "t_start": 10500,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01",
+   "text": "涉及对象：敌人的寻路\n触发条件：两格对角相邻，且拐角处的格子是障碍物\n机制：两个对角相邻的格子，拐角处有障碍物时在寻路上不连通，敌人不会斜穿，会先走到相邻格再走向目标格。",
+   "metadata": {
+    "claim": "两个对角相邻的格子，拐角处有障碍物时在寻路上不连通，敌人不会斜穿，会先走到相邻格再走向目标格。",
+    "subject": "敌人的寻路",
+    "condition": "两格对角相邻，且拐角处的格子是障碍物",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=10705",
+    "quotes": [
+     {
+      "text": "如果这里是一个障碍物的话",
+      "time": "02:58:25",
+      "t_start": 10705,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么这里实际上在寻路上对角格是不连通的 这里是有一个障碍的 最后他的选择会是先往这个格子走 再往这个格子走",
+      "time": "02:58:40",
+      "t_start": 10720,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "条件是要判断 如果链接的两个地块行差列差为一",
+      "time": "25:03",
+      "t_start": 1503,
+      "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "要判断2×X长方形内所有地块",
+      "time": "25:17",
+      "t_start": 1517,
+      "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_038:c01",
+   "text": "涉及对象：娜斯提二技能的循环\n触发条件：上线前按宣传视频的技能说明和画面分析\n机制：娜斯提二技能的循环同时受本体技力和装置回血速度限制：装置在技能真空期回血，下次开技能时才有血可用，因此本体技力回复再快，仍受限于装置暖机。",
+   "metadata": {
+    "claim": "娜斯提二技能的循环同时受本体技力和装置回血速度限制：装置在技能真空期回血，下次开技能时才有血可用，因此本体技力回复再快，仍受限于装置暖机。",
+    "subject": "娜斯提二技能的循环",
+    "condition": "上线前按宣传视频的技能说明和画面分析",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=11122",
+    "quotes": [
+     {
+      "text": "然后技能的真空期他回血 然后的话下次开技能的时候有写去开技能的 所以从某种程度上来讲 他是通过记忆力和回血速度双重锁死了他的",
+      "time": "03:05:22",
+      "t_start": 11122,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他自己本体的技力回复速度再快 它仍然受限于这个装置 要暖机的问题 对",
+      "time": "03:06:01",
+      "t_start": 11161,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二技能装置要暖机",
+      "time": "03:04:03",
+      "t_start": 11043,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02",
+   "text": "涉及对象：娜斯提三技能的高台\n触发条件：上线前按宣传视频和技能说明判断；干员部署在高台上\n机制：娜斯提三技能高台给上面干员的攻击力加成是永续的直接乘算。",
+   "metadata": {
+    "claim": "娜斯提三技能高台给上面干员的攻击力加成是永续的直接乘算。",
+    "subject": "娜斯提三技能的高台",
+    "condition": "上线前按宣传视频和技能说明判断；干员部署在高台上",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=11256",
+    "quotes": [
+     {
+      "text": "这种永续的直接乘算拐对初雪来讲是很合适的",
+      "time": "03:07:36",
+      "t_start": 11256,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "其实我觉得这个三技能萧然可以用啊 挂个高台",
+      "time": "03:06:24",
+      "t_start": 11184,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "60%的攻击拐强不强",
+      "time": "03:21:07",
+      "t_start": 12067,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01",
+   "text": "涉及对象：凛御银灰的「风雪之眼」与保全派驻的水泥\n触发条件：保全派驻中对「风雪之眼」使用水泥\n机制：凛御银灰的「风雪之眼」虽然写明把部署费用强制为固定值，保全派驻的水泥仍然可以给它加费。",
+   "metadata": {
+    "claim": "凛御银灰的「风雪之眼」虽然写明把部署费用强制为固定值，保全派驻的水泥仍然可以给它加费。",
+    "subject": "凛御银灰的「风雪之眼」与保全派驻的水泥",
+    "condition": "保全派驻中对「风雪之眼」使用水泥",
+    "category": "费用",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=11310",
+    "quotes": [
+     {
+      "text": "但是最后落到纸面上 结果水泥可以给他加费",
+      "time": "03:08:30",
+      "t_start": 11310,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "水泥就是保存的水泥 保全的三费水泥还是两费水泥来着哦 是的 水泥可以给风雪之眼加费",
+      "time": "03:08:56",
+      "t_start": 11336,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰也说自己强制十四十五",
+      "time": "03:08:16",
+      "t_start": 11296,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "无非就是结算顺序嘛",
+      "time": "03:09:15",
+      "t_start": 11355,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01",
+   "text": "涉及对象：娜斯提三技能的高台\n触发条件：高台完成首次升级后；依据上线前宣传视频中的技能说明\n机制：娜斯提三技能的高台首次升级后可以阻挡一名敌人，且只能阻挡一名。",
+   "metadata": {
+    "claim": "娜斯提三技能的高台首次升级后可以阻挡一名敌人，且只能阻挡一名。",
+    "subject": "娜斯提三技能的高台",
+    "condition": "高台完成首次升级后；依据上线前宣传视频中的技能说明",
+    "category": "阻挡",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=11389",
+    "quotes": [
+     {
+      "text": "升级后阻挡一名敌人",
+      "time": "03:09:49",
+      "t_start": 11389,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那他就是只能阻挡一个",
+      "time": "03:09:57",
+      "t_start": 11397,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "高台阻挡位是多少 这个高台他是怎么说的来着",
+      "time": "03:09:26",
+      "t_start": 11366,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实我觉得这个三技能的高台是一个加高台",
+      "time": "04:20:35",
+      "t_start": 15635,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_043:c02",
+   "text": "涉及对象：伊内丝的束缚\n触发条件：universal\n机制：伊内丝要造成伤害后才能施加束缚，因此她的束缚晚于伤害结算。",
+   "metadata": {
+    "claim": "伊内丝要造成伤害后才能施加束缚，因此她的束缚晚于伤害结算。",
+    "subject": "伊内丝的束缚",
+    "condition": "universal",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=11784",
+    "quotes": [
+     {
+      "text": "比如说伊内丝 伊内丝要出伤害才能束缚 所以束缚比伤害厚",
+      "time": "03:16:24",
+      "t_start": 11784,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "只有屈指可数的几种是后结算的",
+      "time": "03:16:12",
+      "t_start": 11772,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01",
+   "text": "涉及对象：娜斯提三技能的高台\n触发条件：依据上线前宣传视频中的撤退按钮；高台上没有部署干员时\n机制：娜斯提三技能的高台可以由玩家主动撤退，之后可以再建一个，不是一局只能建一次。",
+   "metadata": {
+    "claim": "娜斯提三技能的高台可以由玩家主动撤退，之后可以再建一个，不是一局只能建一次。",
+    "subject": "娜斯提三技能的高台",
+    "condition": "依据上线前宣传视频中的撤退按钮；高台上没有部署干员时",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=12118",
+    "quotes": [
+     {
+      "text": "你可以把这个高台撤了 再做一个呀",
+      "time": "03:21:58",
+      "t_start": 12118,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是你可以自己撤的",
+      "time": "03:22:18",
+      "t_start": 12138,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "高台是一局内只有一个吗",
+      "time": "03:21:58",
+      "t_start": 12118,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他上面部署人根本就点不到",
+      "time": "03:23:15",
+      "t_start": 12195,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实我觉得这个三技能的高台是一个加高台",
+      "time": "04:20:35",
+      "t_start": 15635,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c01",
+   "text": "涉及对象：上面部署了干员的人造高台\n触发条件：截至2025年12月；高台上已部署干员\n机制：人造高台上部署了干员后，点不到下面的高台，因此无法手动撤退高台。",
+   "metadata": {
+    "claim": "人造高台上部署了干员后，点不到下面的高台，因此无法手动撤退高台。",
+    "subject": "上面部署了干员的人造高台",
+    "condition": "截至2025年12月；高台上已部署干员",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=12179",
+    "quotes": [
+     {
+      "text": "手动撤队 已重叠部署的人造高台 那你需要鹰角更新一下 现在肯定是做不到",
+      "time": "03:22:59",
+      "t_start": 12179,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他上面部署人根本就点不到",
+      "time": "03:23:15",
+      "t_start": 12195,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02",
+   "text": "涉及对象：战斗中的点选操作\n触发条件：universal\n机制：方舟的点选精度完全按格子计算。",
+   "metadata": {
+    "claim": "方舟的点选精度完全按格子计算。",
+    "subject": "战斗中的点选操作",
+    "condition": "universal",
+    "category": "部署",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=12242",
+    "quotes": [
+     {
+      "text": "方舟这个精度就完全按格了",
+      "time": "03:24:02",
+      "t_start": 12242,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "已重叠部署的人造高台",
+      "time": "03:22:59",
+      "t_start": 12179,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他上面部署人根本就点不到",
+      "time": "03:23:15",
+      "t_start": 12195,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
+   "text": "涉及对象：敌人的近战攻击与远程索敌\n触发条件：universal\n机制：单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
+   "metadata": {
+    "claim": "单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
+    "subject": "敌人的近战攻击与远程索敌",
+    "condition": "universal",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=12971",
+    "quotes": [
+     {
+      "text": "可被近战攻击和可被远程攻击是两回事啊 说可选性肯定说的是远程近战 根本不涉及可选性的问题",
+      "time": "03:36:11",
+      "t_start": 12971,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+      "time": "03:36:34",
+      "t_start": 12994,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "近战阻挡有强制攻击",
+      "time": "03:36:52",
+      "t_start": 13012,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c02",
+   "text": "涉及对象：被带有无敌的单位阻挡的敌人\n触发条件：敌人处于被阻挡状态，进行近战攻击\n机制：阻挡敌人的单位即使带有无敌，被它阻挡的敌人仍会照常对它进行近战攻击。",
+   "metadata": {
+    "claim": "阻挡敌人的单位即使带有无敌，被它阻挡的敌人仍会照常对它进行近战攻击。",
+    "subject": "被带有无敌的单位阻挡的敌人",
+    "condition": "敌人处于被阻挡状态，进行近战攻击",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=12984",
+    "quotes": [
+     {
+      "text": "就是他即使有无敌 他近战该打还是打",
+      "time": "03:36:24",
+      "t_start": 12984,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "近战阻挡有强制攻击",
+      "time": "03:36:52",
+      "t_start": 13012,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_050:c01",
+   "text": "涉及对象：干员的攻击力、防御力、生命值加成与减益\n触发条件：截至2025年12月的干员效果\n机制：干员的攻击力、防御力、生命值加成都没有最终乘算；减益则有最终乘算，例如山自身的减防。",
+   "metadata": {
+    "claim": "干员的攻击力、防御力、生命值加成都没有最终乘算；减益则有最终乘算，例如山自身的减防。",
+    "subject": "干员的攻击力、防御力、生命值加成与减益",
+    "condition": "截至2025年12月的干员效果",
+    "category": "伤害结算",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=13647",
+    "quotes": [
+     {
+      "text": "干员根本没有攻防血的 最终成算的Buff 就目前为止干员都没有 一个也没有 就是加乘加乘",
+      "time": "03:47:27",
+      "t_start": 13647,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "对没有没有最终成的加成 但是有最终成的简易",
+      "time": "03:48:21",
+      "t_start": 13701,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "删的减防是最终",
+      "time": "03:48:02",
+      "t_start": 13682,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01",
+   "text": "涉及对象：受娜斯提一技能加成的山\n触发条件：上线前按宣传视频测算；娜斯提一技能开启，两个装置同时加成；山已处于开技能状态，基础防御力按422计\n机制：宣传视频中山在娜斯提一技能两个装置加成下的防御力743，等于422×0.8×2.2，其中0.8是山自身减防的最终乘算。",
+   "metadata": {
+    "claim": "宣传视频中山在娜斯提一技能两个装置加成下的防御力743，等于422×0.8×2.2，其中0.8是山自身减防的最终乘算。",
+    "subject": "受娜斯提一技能加成的山",
+    "condition": "上线前按宣传视频测算；娜斯提一技能开启，两个装置同时加成；山已处于开技能状态，基础防御力按422计",
+    "category": "伤害结算",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=13639",
+    "quotes": [
+     {
+      "text": "他是加了两个装置 然后最后是743",
+      "time": "03:47:19",
+      "t_start": 13639,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "删的减防是最终",
+      "time": "03:48:02",
+      "t_start": 13682,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "422×0.8 再乘以2.2",
+      "time": "03:48:44",
+      "t_start": 13724,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "743没有问题 那这里我得改一下 这里这边是我这边写错了",
+      "time": "03:48:52",
+      "t_start": 13732,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "2901百 潜能六四百二十二 防御力",
+      "time": "01:58:13",
+      "t_start": 7093,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个山是已经开技能的状态",
+      "time": "01:59:22",
+      "t_start": 7162,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "一技能拱卫娜斯提携带此技能时 装置可以使前方干员防御力提升一定比例",
+      "time": "02:04:06",
+      "t_start": 12746,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
+   "text": "涉及对象：娜斯提二技能的装置\n触发条件：上线前按宣传视频测算；回血间隔只适用于装置未激活时\n机制：娜斯提二技能的装置在未激活时约每5秒回复1点生命值；激活后不再回复生命值。",
+   "metadata": {
+    "claim": "娜斯提二技能的装置在未激活时约每5秒回复1点生命值；激活后不再回复生命值。",
+    "subject": "娜斯提二技能的装置",
+    "condition": "上线前按宣传视频测算；回血间隔只适用于装置未激活时",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=14265",
+    "quotes": [
+     {
+      "text": "他这个血回的太慢了 五秒回一个",
+      "time": "03:57:45",
+      "t_start": 14265,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我感觉是差不多在中间五秒一回血",
+      "time": "01:02:39",
+      "t_start": 3759,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个二技能最大的问题在什么",
+      "time": "03:57:45",
+      "t_start": 14265,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "激活的装置不再回复生命值",
+      "time": "14:10",
+      "t_start": 850,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_055:c01",
+   "text": "涉及对象：接受充能的干员\n触发条件：充能的时刻落在该干员的阻回期间\n机制：给处于阻回期间的干员充技力时充不上，这次充能会被吞掉。",
+   "metadata": {
+    "claim": "给处于阻回期间的干员充技力时充不上，这次充能会被吞掉。",
+    "subject": "接受充能的干员",
+    "condition": "充能的时刻落在该干员的阻回期间",
+    "category": "技力",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=14939",
+    "quotes": [
+     {
+      "text": "那个时间是阻回就冲不上去 就这样冲到左回上就被吞",
+      "time": "04:08:59",
+      "t_start": 14939,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c01",
+   "text": "涉及对象：部署费用（cost）\n触发条件：截至2025年12月的游戏逻辑\n机制：部署费用没有小数。",
+   "metadata": {
+    "claim": "部署费用没有小数。",
+    "subject": "部署费用（cost）",
+    "condition": "截至2025年12月的游戏逻辑",
+    "category": "费用",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=16954",
+    "quotes": [
+     {
+      "text": "但是SP根本就没有小数 cost也没有小数",
+      "time": "04:42:34",
+      "t_start": 16954,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为目前的逻辑下 无论是纪律还是冷还是费用 他都是真的没有小数 都是真的没有小数",
+      "time": "04:43:57",
+      "t_start": 17037,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c02",
+   "text": "涉及对象：忍冬的费用回复与白面鸮的技力回复\n触发条件：universal\n机制：忍冬加的是费用的回复冷却，白面鸮每秒加的0.35是技力的回复冷却，都不是直接回复带小数的费用或技力。",
+   "metadata": {
+    "claim": "忍冬加的是费用的回复冷却，白面鸮每秒加的0.35是技力的回复冷却，都不是直接回复带小数的费用或技力。",
+    "subject": "忍冬的费用回复与白面鸮的技力回复",
+    "condition": "universal",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=17006",
+    "quotes": [
+     {
+      "text": "忍冬那个东西只能叫冷却 忍冬那个东西加的只是计费用的冷却",
+      "time": "04:43:26",
+      "t_start": 17006,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你就像白面一秒回了0.35的祭礼的冷却 但是他没有回小数的记里",
+      "time": "04:43:44",
+      "t_start": 17024,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_059:c01",
+   "text": "涉及对象：单位的技力\n触发条件：截至2025年12月\n机制：目前一个单位只有一条技力，没有办法拥有多条技力。",
+   "metadata": {
+    "claim": "目前一个单位只有一条技力，没有办法拥有多条技力。",
+    "subject": "单位的技力",
+    "condition": "截至2025年12月",
+    "category": "技力",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-04",
+    "source_url": "https://www.bilibili.com/video/BV19N28BWEcV?p=1&t=17283",
+    "quotes": [
+     {
+      "text": "目前一个单位就一管纪理",
+      "time": "04:48:03",
+      "t_start": 17283,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "目前一个单位确实没有办法做到 说拥有多个记忆力的方法",
+      "time": "04:48:07",
+      "t_start": 17287,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
      }

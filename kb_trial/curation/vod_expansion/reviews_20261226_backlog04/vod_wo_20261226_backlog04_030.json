@@ -1,0 +1,81 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_030",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "44fdd95b17a06c9536c760551d8b9017bebff1509b96aca38166b405265ea0a5",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "溟痕本身不是装置，而是由一个装置控制，会给所在地块上的单位挂Buff。",
+      "subject": "溟痕",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "明痕是由一个装置控制的 但是铭痕本身不是装置",
+          "t_start": 9892,
+          "t_end": 9902
+        },
+        {
+          "text": "宁恒给这个地块上的单位挂Buff",
+          "t_start": 9902,
+          "t_end": 9906
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "吃不吃铭痕和祭礼芦苇丛之类的效果",
+          "t_start": 9860,
+          "t_end": 9867
+        }
+      ],
+      "reason": "主播连续两句直接说明铭痕的性质，语气确定。库内没有铭痕的条目。逐字稿把铭痕写作「明痕」「宁痕」「宁恒」，同一句里另有正确写法「铭痕」。同段「最后还是得测」说的是娜斯提高台吃不吃铭痕，不影响这条。 提交前自查：「铭痕」是字幕同音错字，名单正式写法为「溟痕」（引文 [9892] 明痕／铭痕、[9902] 宁恒）。 「铭痕」是「溟痕」的听写错字。",
+      "limitations": [
+        "没有说明是哪个装置控制溟痕，也没有说明Buff的内容。",
+        "主播口头说明，没有当场实测。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "射击台自带每0.5秒清除所在地块溟痕的能力。",
+      "subject": "射击台",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "射击台的能力是每0.5秒 清除所在地块铭痕啊",
+          "t_start": 9937,
+          "t_end": 9944
+        },
+        {
+          "text": "兄弟这不是他自己的能力吗",
+          "t_start": 9944,
+          "t_end": 9964
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "我我查一下吧 设计台",
+          "t_start": 9920,
+          "t_end": 9937
+        }
+      ],
+      "reason": "主播说「我查一下吧」之后念出射击台的能力，并强调这是射击台自己的能力。随后讨论的是娜斯提的新高台会不会照搬这项能力，没有推翻射击台的部分。库内无重复。 提交前自查：「铭痕」是字幕同音错字，正式写法为「溟痕」（引文 [9937]「清除所在地块铭痕啊」）。",
+      "limitations": [
+        "来自主播查到的能力说明，没有当场实测。",
+        "不能推到其他人造高台：主播说生息的人造高台没有这项能力。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_036",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "50b1dea906c32d0b9af67c55840f76e9fc98e52ebf41c50f49b400652aa989b8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提三技能的高台没有障碍物属性，因此不能堵死敌人的路。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_124:c01 已收「从宣传视频的走位看，娜斯提的装置不能改变敌人路径」，依据是同一段画面、同一个论证。「不能堵死路」是同一结论的另一种说法。"
+    }
+  ],
+  "review_note": "排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

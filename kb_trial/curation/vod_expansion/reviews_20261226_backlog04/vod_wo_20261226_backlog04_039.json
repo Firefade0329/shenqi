@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_039",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "9bf5a2c27f546372cc09694b8e03b63d5925f28fca0bfb5261ac2f4b5204fda4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "娜斯提三技能高台给上面干员的攻击力加成是永续的直接乘算。",
+      "subject": "娜斯提三技能的高台",
+      "condition": "上线前按宣传视频和技能说明判断；干员部署在高台上",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "这种永续的直接乘算拐对初雪来讲是很合适的",
+          "t_start": 11256,
+          "t_end": 11268
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "其实我觉得这个三技能萧然可以用啊 挂个高台",
+          "t_start": 11184,
+          "t_end": 11197
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "60%的攻击拐强不强",
+          "t_start": 12067,
+          "t_end": 12073
+        }
+      ],
+      "reason": "主播把它与红蒂的鼓舞对比，直接归为直接乘算。同场13647秒又说干员的攻防血加成都没有最终乘算，前后不矛盾。加成数值不在本条内。",
+      "limitations": [
+        "没有进游戏实测乘区。",
+        "「永续」指不像限时技能那样到时间结束，没有讨论高台被打掉或撤退后的情况。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "红蒂的鼓舞是直接加算，与被加成干员自身的攻击力无关。",
+      "verdict": "pending",
+      "reason": "录播之间说法矛盾。本条原话（BV19N28BWEcV_p1 @11256）：「他是那个红帝的鼓舞 是直接加算 和自身攻击力无关」；后来的 BV1xRho6DEAQ_p1_42224124252 @6219：「他应该是在对他是在这个环节 是在那个呃局内的直接乘区哦 不是最终乘区计算的」，前一行说的正是鼓舞。后者带「应该」，不能算明确改口。缺：鼓舞属于直接加算还是直接乘算的实测或数据依据。库内没有鼓舞的条目。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

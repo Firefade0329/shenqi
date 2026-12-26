@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_017",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "0d9493a9eca6473d9939ba379b524af214bd1f00041b60e3abc47bfa03b39371",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "远程敌人出现后，娜斯提的二天赋每6秒回复1技力，第一次回复在远程敌人出现后约6秒。",
+      "subject": "娜斯提的二天赋",
+      "condition": "上线前按宣传视频测算；场上出现过远程敌人",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "壁虎每数秒每六秒获得一点祭礼",
+          "t_start": 6879,
+          "t_end": 6885
+        },
+        {
+          "text": "失误就是六秒 出怪之后六秒",
+          "t_start": 6950,
+          "t_end": 6968
+        },
+        {
+          "text": "二天赋是每六秒esp",
+          "t_start": 6989,
+          "t_end": 7000
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+          "t_start": 817,
+          "t_end": 824
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "看啊九秒的炮车",
+          "t_start": 6935,
+          "t_end": 6950
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "text": "娜斯提第二天赋那个充六秒的电",
+          "t_start": 1783,
+          "t_end": 1788
+        }
+      ],
+      "reason": "主播用出怪时间和两处画面交叉核对后确定为 6 秒。“壁虎”是“庇护”，“祭礼”是“技力”，“esp”是“1SP”。上线后的录播同样称二天赋是六秒充一次。库内只有触发条件和触发后不失效的条目，没有回复间隔。",
+      "limitations": [
+        "间隔从宣传视频的出怪时间反推；上线后的佐证是主播在复盘中提到的，不是专门的计时。",
+        "技力回给娜斯提自己还是也回给高台干员，这里没有说清。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_029",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "ea5e7ffc85fe36cf132c80028b1a26c1cd957ba3f385a02fae63e4d477125e0a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提PV中建出三技能高台的位置是普通的可部署、可通行地面，画面上的其他东西都是装置自己的动画贴图，不是特殊地块。",
+      "verdict": "reject",
+      "reason": "只说明宣传视频里那一处地块是普通地面、画面上的东西是装置贴图，属于对单个画面的描述，不能复用；“在前方可部署地面生成高台”就是技能说明原文。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

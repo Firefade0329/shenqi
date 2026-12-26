@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_045",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "12edbe9c78c3d6a4549ffaf1531efb0e984937cbf392329886d7a6f365664dc4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提三技能的高台可以由玩家主动撤退，之后可以再建一个，不是一局只能建一次。",
+      "subject": "娜斯提三技能的高台",
+      "condition": "依据上线前宣传视频中的撤退按钮；高台上没有部署干员时",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "你可以把这个高台撤了 再做一个呀",
+          "t_start": 12118,
+          "t_end": 12138
+        },
+        {
+          "text": "这是你可以自己撤的",
+          "t_start": 12138,
+          "t_end": 12169
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "高台是一局内只有一个吗",
+          "t_start": 12118,
+          "t_end": 12138
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "他上面部署人根本就点不到",
+          "t_start": 12195,
+          "t_end": 12203
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "其实我觉得这个三技能的高台是一个加高台",
+          "t_start": 15635,
+          "t_end": 15644
+        }
+      ],
+      "reason": "主播回答「一局内只有一个吗」，指着画面里的撤退按钮说明可以自己撤。同场12179秒说明高台上部署了干员就无法手动撤退，已写进条件。",
+      "limitations": [
+        "没有进游戏实测。",
+        "全场最多同时存在一个高台，这是技能说明的限制，与能否重建不同。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "娜斯提三技能的高台升满三次共需150技力。",
+      "verdict": "reject",
+      "reason": "与同批 004/c01（每次升级 50 技力）互为推论，004 已把 150 技力写进佐证，只留一条。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog04_004/c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c01、c02。只核对了逐字稿文本，未核听音频、未看画面。"
+}

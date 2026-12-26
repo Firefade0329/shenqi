@@ -1,0 +1,53 @@
+{
+  "batch": "20261226_backlog04",
+  "recordings": {
+    "BV19N28BWEcV": "【神奇】研究下新干员的机制│20251203直播（P1）"
+  },
+  "stems": [
+    "BV19N28BWEcV_p1_34484781137"
+  ],
+  "purpose": "旧录播积压第四批：娜斯提上线前的宣传视频分析和人造高台机制",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 59,
+    "candidates": 74,
+    "verdicts": {
+      "reject": 25,
+      "keep": 38,
+      "pending": 11
+    },
+    "converge_errors": 0,
+    "approved_entries": 38,
+    "post_review": "收尾时又剔除 5 条（001/c01、047/c01、045/c02、007/c01 同批重复，044/c01 属强度比较），023/c01、027/c01 改判 pending；提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 7 张"
+  },
+  "counts": {
+    "BV19N28BWEcV_p1_34484781137": {
+      "chapters": 21,
+      "claims": 75,
+      "atoms": 101
+    }
+  },
+  "notes": [
+    "这场直播在娜斯提上线前看官方宣传视频测算，相关数值的条件都写了「上线前按宣传视频测算」。",
+    "00:00:33–00:16:16、02:03:50–02:14:01、03:32:17–03:33:35 等段落是宣传视频旁白，没有收。"
+  ],
+  "followups": [
+    "红蒂鼓舞的乘区：本场 03:07:36 说是直接加算，BV1xRho6DEAQ P1 01:43:39 说是局内直接乘区，等实测",
+    "库内 vod_b1_124:c01 疑似写错主体（斜着走的是狗，不是装置），vod_b1_134:c01 疑似写错主体（装置高台是娜斯提的技能说明，涤墨只是举例的地图），留给修订旧条目",
+    "用上线后的 BV1d12nBNEwc P1 复核本批的娜斯提数值"
+  ]
+}

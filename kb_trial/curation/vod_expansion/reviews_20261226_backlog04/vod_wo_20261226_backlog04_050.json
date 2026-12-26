@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_050",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "9e98822bf135e69442c5d2926dde2f119587844bfbbdba1161a586d5682acffb",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "干员的攻击力、防御力、生命值加成都没有最终乘算；减益则有最终乘算，例如山自身的减防。",
+      "subject": "干员的攻击力、防御力、生命值加成与减益",
+      "condition": "截至2025年12月的干员效果",
+      "scope": "universal",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "干员根本没有攻防血的 最终成算的Buff 就目前为止干员都没有 一个也没有 就是加乘加乘",
+          "t_start": 13647,
+          "t_end": 13661
+        },
+        {
+          "text": "对没有没有最终成的加成 但是有最终成的简易",
+          "t_start": 13701,
+          "t_end": 13710
+        }
+      ],
+      "reason": "主播先断言，经评论提醒更正减防部分后，仍确认加成没有最终乘算，因此加成部分成立。减益属于最终乘算的部分，库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_305:c01 已有，不重复收。 提交前自查：同段紧接着给出了相反的另一半：[13701]「没有最终成的加成 但是有最终成的简易（减益）」，[13682]「删的减防是最终」，同批 051/c01 用的就是山减防的最终乘算。只写「没有最终乘算」容易被推广到减益。",
+      "limitations": [
+        "只指干员效果，不含关卡和集成战略藏品。",
+        "之后新出的干员不在范围内。"
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "删的减防是最终",
+          "t_start": 13682,
+          "t_end": 13686
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

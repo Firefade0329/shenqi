@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_033",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "929ef5055f89a88bd95f935041e7f6d5838fc5e83f33caf625fa4a95f31f1e58",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "最初版本的人造高台会让部署在上面的干员带有孤立和禁疗，不能被治疗。",
+      "subject": "最初版本的人造高台上的干员",
+      "condition": "人造高台的最初版本，后续已有更新",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "高台上干员获得了孤立",
+          "t_start": 10166,
+          "t_end": 10182
+        },
+        {
+          "text": "最开始那个人造刚还不是特别缺德嘛 就是有孤立 有禁疗 又不能奶",
+          "t_start": 10197,
+          "t_end": 10209
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "最开始的人造高台 超级缺德的人造高台",
+          "t_start": 10192,
+          "t_end": 10197
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "对升息那一套是有孤立来着 他们回不了血",
+          "t_start": 12553,
+          "t_end": 12561
+        }
+      ],
+      "reason": "主播前后两次说到孤立和不能奶，两天后的直播又说生息那一套高台「有孤立」「回不了血」，说法一致。「人造刚还」是「人造高台」的误识，前一行有「最开始的人造高台」。",
+      "limitations": [
+        "主播凭回忆讲述旧版本，没有实测。",
+        "「后来更新加了无敌」没说加在高台还是干员身上，不收。",
+        "「不能加Buff，各种各样的东西」范围不清，不收。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_054",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "7ebd86ad74862139f6887d5d76d0af91ef764549f3d4a0ac7dc511402b11a61e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播估算，娜斯提二技能用插拔打法每轮技能可以充16SP，循环打永控则每轮技能充8SP。",
+      "verdict": "reject",
+      "reason": "整句以「我们可以认为」开头，是上线前的估算，不是定论（闸门4）。上线后的 BV1d12nBNEwc_p1_34534195877 实测，单个装置充7还是8技力与部署顺序有关，每轮固定16或8的说法不能直接用。"
+    }
+  ],
+  "review_note": "排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

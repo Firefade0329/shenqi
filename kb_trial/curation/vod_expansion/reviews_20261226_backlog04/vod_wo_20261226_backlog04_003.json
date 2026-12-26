@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_003",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "1729a46f9f10e5adcca8e1cea321b0c0fe769cd6f63705b5afa2d1b60e78efc8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提三技能开启后，工程师装置给高台回技力的间隔仍是一秒一次，没有缩短；因此技能期间「回复技力效果提升」只能是单次回复量提升。",
+      "verdict": "reject",
+      "reason": "同批重复：开启后仍是一秒一次、改为单次回复量提升，已由 005 c01 完整给出（含 1 与 2SP 的数值）。这里的 29:00 原文已作为 005 c01 的佐证引文。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

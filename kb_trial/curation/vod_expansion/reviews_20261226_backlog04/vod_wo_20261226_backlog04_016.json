@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_016",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "334c670128000057e8d30fc141d09e57a5d09104a49bbf17e0c47c2fef0b6c4e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "近卫银灰的模组造成法术伤害，并且先于其本体的物理伤害生效。",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000259:c02 重复：该条已写明附属事件大多先于主事件触发，并以领主模组的 10% 法伤为例，近卫银灰的模组就是这一例。这里还是从画面反推的个例。一般性的说法在同批 043 c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

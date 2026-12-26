@@ -1,0 +1,35 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_055",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "eebe27932934dacf033cd22b7d5dc868fec521b38af891e74f31681ebd3159ef",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "给处于阻回期间的干员充技力时充不上，这次充能会被吞掉。",
+      "subject": "接受充能的干员",
+      "condition": "充能的时刻落在该干员的阻回期间",
+      "scope": "universal",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "那个时间是阻回就冲不上去 就这样冲到左回上就被吞",
+          "t_start": 14939,
+          "t_end": 14950
+        }
+      ],
+      "reason": "主播在讨论娜斯提二技能给短技力干员充能时说明，语气确定。「冲」是「充」、「左回」是「阻回」的误识，同一句里有正确写法「阻回」。库内 qq_expansion:w001464:c02 只讲诗怀雅的技力封闭，不重复。",
+      "limitations": [
+        "主播口头说明，没有当场实测。",
+        "只谈到娜斯提二技能这类直接充能，没有逐一讨论其他回技力方式。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

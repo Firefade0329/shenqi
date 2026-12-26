@@ -1,0 +1,39 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_059",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "257dc2359d246cb6661c203e51469a954404e6cd4fb937273e68f89d039e684c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "目前一个单位只有一条技力，没有办法拥有多条技力。",
+      "subject": "单位的技力",
+      "condition": "截至2025年12月",
+      "scope": "universal",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "目前一个单位就一管纪理",
+          "t_start": 17283,
+          "t_end": 17287
+        },
+        {
+          "text": "目前一个单位确实没有办法做到 说拥有多个记忆力的方法",
+          "t_start": 17287,
+          "t_end": 17295
+        }
+      ],
+      "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。",
+      "limitations": [
+        "主播说这使同时携带多个技能上场「目前不太支撑」，措辞不确定，不写入命题。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}
