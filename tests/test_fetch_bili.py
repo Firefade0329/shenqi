@@ -423,6 +423,17 @@ class RegisterTest(RepoCase):
         self.assertEqual(self.fetch('list', '--write'), 0)
         self.assertEqual(self.tree(), before)
 
+    def test_list_finds_a_video_missed_between_registered_ones(self):
+        """手动登记的可能漏掉中间某一部：投稿列表恢复后，不能因为连续遇到它们就停。"""
+        known = [dict(video(f'BVr{i}', 1796000000 - i), registered_from='pagelist') for i in range(12)]
+        old = [video(f'BVo{i}', 1793000000 - i) for i in range(60)]
+        self.repo(known + old, [])
+        missed = video('BVmissed', 1795000000)
+        self.bili.listing = known + [missed] + old
+        self.assertEqual(self.fetch('list', '--write'), 0)
+        self.assertIn('BVmissed', self.listed())
+        self.assertEqual(self.bili.count(ARC), 1)                    # 遇到足够多从列表登记的，照样提前停
+
     def test_other_rooms_need_a_checked_title(self):
         """分P名里没有直播间号，看不出是谁的录播：不登记，也不影响同一次的其他视频。"""
         self.assertEqual(self.fetch('register', 'BV1who', 'BV1mid'), 1)

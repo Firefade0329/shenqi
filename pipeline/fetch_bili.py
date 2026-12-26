@@ -203,13 +203,13 @@ def paths(out):
 
 
 def existing_bvids(out):
-    """投稿清单已登记的 BV：优先读 --out 下文件，缺失时回退仓库根（便于临时目录验证）。
-    只看投稿清单；是否抓过字幕由 pending_videos 按 inventory 判断。"""
+    """投稿清单已登记的 BV，返回 (全部, 其中从投稿列表登记的)：优先读 --out 下文件，缺失时回退仓库根
+    （便于临时目录验证）。只看投稿清单；是否抓过字幕由 pending_videos 按 inventory 判断。"""
     for base in dict.fromkeys([out, ROOT]):
-        seen = {v["bvid"] for v in load_json(paths(base)["search"], {}).get("videos", [])}
-        if seen:
-            return seen
-    return set()
+        videos = load_json(paths(base)["search"], {}).get("videos", [])
+        if videos:
+            return {v["bvid"] for v in videos}, {v["bvid"] for v in videos if not v.get("registered_from")}
+    return set(), set()
 
 
 # ---------------------------------------------------------------- list
@@ -218,7 +218,8 @@ STOP_AFTER_SEEN = 8  # 连续遇到这么多已覆盖 BV 才停（接口顺序�
 
 def fetch_list(cli, stop_at=None):
     """返回投稿记录（arc/search 原始字段，接口顺序）。
-    stop_at: 已覆盖 BV 集合；连续 STOP_AFTER_SEEN 个已覆盖即停（增量），已覆盖条目不返回。"""
+    stop_at: 从投稿列表登记过的 BV；连续遇到 STOP_AFTER_SEEN 个即停（增量），这些条目不返回。
+    用 register 登记的不算在内：它们之间可能漏了没人发来的，要接着往下翻。"""
     out, pn, run = [], 1, 0
     while True:
         d = cli.get_json(EP_ARC, {"mid": MID, "ps": 50, "pn": pn, "keyword": KEYWORD,
@@ -242,8 +243,8 @@ def fetch_list(cli, stop_at=None):
 
 
 def cmd_list(cli, args):
-    seen = existing_bvids(args.out)
-    new = fetch_list(cli, stop_at=None if args.full else seen)
+    seen, from_list = existing_bvids(args.out)
+    new = fetch_list(cli, stop_at=None if args.full else from_list)
     new = [v for v in new if v["bvid"] not in seen and KEYWORD in v.get("title", "")]
     print(f"已覆盖 {len(seen)} 个 BV；新增 {len(new)} 个")
     for v in new:
