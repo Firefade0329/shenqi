@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_026",
+  "stem": "BV1CZ8t6wEyr_p1_41192326752",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "5818724a405f6aebabb0d4e57b1f35aa9ae596afef584437c4676ca9844e5d5c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人罚站被避障力推动时，移速降得更低，其实可以跑得更快。",
+      "verdict": "reject",
+      "reason": "主播正要进图验证，逐字稿里没有结果；由公式得到的部分已在 025 工单 c01。原话也没有给出范围：按公式只有属性移速在0.125到0.25之间才更快，低于0.125反而更慢。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "「盐省」的速度属性是0.8，主播估算要把它降到0.25以下大概需要60的减速。",
+      "verdict": "reject",
+      "reason": "一次性的口算，而且算错：0.25÷0.8=0.3125，要降到0.25以下需要减速超过68.75%；减速60%后是0.32，仍高于0.25。敌人名称也只有听写。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

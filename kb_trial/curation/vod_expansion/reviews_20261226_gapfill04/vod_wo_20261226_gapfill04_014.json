@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_014",
+  "stem": "BV14y8269EbS_p3_41169782383",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "c286017a44d45935891889144aed55ea672843b2623bdddbc2fdb2d5931d99d3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "潮汐打法里的老头是55法抗、5600防御。",
+      "verdict": "reject",
+      "reason": "主播凭印象报数，抗性在50与55之间犹豫，没有核对；原话也没有给出敌人的正式名称。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

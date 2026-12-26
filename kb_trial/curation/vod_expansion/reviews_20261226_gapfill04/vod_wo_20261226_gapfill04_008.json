@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_008",
+  "stem": "BV14gby6LEni_p3_40944668620",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "75e7d9062b21025d92417e0e899e669f818c0c32a6c0af4ff6f2112545ef4c7e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "判断黍在哪一帧触发传送，看黍的音效和特效是准的。",
+      "verdict": "reject",
+      "reason": "说的是逐帧观察时以什么为准，属于观测方法；没有说明音效、特效对应触发的哪一帧，同场据此读出的第八帧主播自己也解释不了。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

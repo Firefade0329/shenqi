@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_020",
+  "stem": "BV1CZ8t6wEyr_p1_41192326752",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "09cd581a3caab50266e53544793ef04798768f29c3b64604c595371ecb5fa538",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人罚站时目标移速为零；计算罚站敌人被避障力推动的0.0625这个匀速速度时，避障力大小取0.5。",
+      "verdict": "reject",
+      "reason": "同批重复：罚站时目标移速为零、避障力取0.5是 021 工单 c01 的前提，已包含在内；目标移速为零的判定另见库内 fc1:状态效果-9-4#r0。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_005",
+  "stem": "BV14gby6LEni_p3_40944668620",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "aeb0fae71a448355e1c6b955dd9054382a1a73f53ff802c06c83c658aaf8b95c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "黍的传送距离坑三格、敌人要走进坑里时，离开黍的标记格两格的情况可以入坑，因为黍的传送在格判之后，格判更新就可以入坑。",
+      "verdict": "pending",
+      "reason": "「距离坑三格」「离开黍的标记格两格」指的是标记格、坑和敌人之间的哪几段距离，原话说不清，也没有当场实测，只是由传送晚于格判更新推出。缺：标记格、坑格与敌人的具体位置关系，以及一次入坑实测。其中的先后顺序已由 003 工单 c01 保留；格判决定入坑见库内 qq_expansion:w001580:c03。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

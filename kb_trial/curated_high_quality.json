@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2874,
+ "entry_count": 2881,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2874,
+  "released": 2881,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1486,
+  "vod_expansion_reverified": 1493,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -920,6 +920,7 @@
    "20261226_gapfill01": 38,
    "20261226_gapfill02": 17,
    "20261226_gapfill03": 27,
+   "20261226_gapfill04": 7,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1617,6 +1618,22 @@
    "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_062:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_gapfill03 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_gapfill04": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+  "manifest_status": "approved",
+  "appended": 7,
+  "entry_ids": [
+   "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01",
+   "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_004:c01",
+   "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02",
+   "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03",
+   "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01",
+   "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01",
+   "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_gapfill04 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -221132,6 +221149,1338 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill03/vod_wo_20261226_gapfill03_062.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill03.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01",
+   "claim": "敌人切换格子触发黍的传送时，黍的传送在同一帧的格判更新之后进行。",
+   "subject": "黍的传送",
+   "condition": "敌人在寻路中自己走进新格子、触发黍的传送的那一帧；敌人处于阻挡偏移中的情况不在内",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "注意格判还在这里 在这一帧格判还在上面 而不在下面",
+       "t_start": 1496,
+       "t_end": 1520,
+       "t_start_upstream": 1496,
+       "t_start_line": 1496,
+       "t_line_label": "24:56"
+      },
+      {
+       "text": "这是黍的传送特性 黍在格判更新之后传送 同样的阻挡偏移也在格判更新之后便移 同帧的顺序应该是那个额 同帧的顺序应该是移动",
+       "t_start": 1522,
+       "t_end": 1540,
+       "t_start_upstream": 1522,
+       "t_start_line": 1522,
+       "t_line_label": "25:22"
+      },
+      {
+       "text": "然后是格判 然后是那个什么来着 然后是黍传",
+       "t_start": 1540,
+       "t_end": 1552,
+       "t_start_upstream": 1540,
+       "t_start_line": 1540,
+       "t_line_label": "25:40"
+      }
+     ],
+     "_upstream_quote": "注意格判还在这里 在这一帧格判还在上面 而不在下面"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "切格子",
+       "t_start": 1457,
+       "t_end": 1461,
+       "t_start_upstream": 1457,
+       "t_start_line": 1457,
+       "t_line_label": "24:17"
+      }
+     ],
+     "_upstream_quote": "切格子"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "传送帧",
+       "t_start": 1487,
+       "t_end": 1496,
+       "t_start_upstream": 1487,
+       "t_start_line": 1487,
+       "t_line_label": "24:47"
+      }
+     ],
+     "_upstream_quote": "传送帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "感觉阻挡和非阻挡的事件流程不一样 具体细节我也搞不懂了",
+       "t_start": 2485,
+       "t_end": 2501,
+       "t_start_upstream": 2485,
+       "t_start_line": 2485,
+       "t_line_label": "41:25"
+      }
+     ],
+     "_upstream_quote": "感觉阻挡和非阻挡的事件流程不一样 具体细节我也搞不懂了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "这个能不能入坑 可以入坑 是因为黍的传送在格判之后 格判更新就可以入坑",
+       "t_start": 1631,
+       "t_end": 1649,
+       "t_start_upstream": 1631,
+       "t_start_line": 1631,
+       "t_line_label": "27:11"
+      }
+     ],
+     "_upstream_quote": "这个能不能入坑 可以入坑 是因为黍的传送在格判之后 格判更新就可以入坑"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "那个黍是在格判改写之后进行的",
+       "t_start": 2142,
+       "t_end": 2168,
+       "t_start_upstream": 2142,
+       "t_start_line": 2142,
+       "t_line_label": "35:42"
+      }
+     ],
+     "_upstream_quote": "那个黍是在格判改写之后进行的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_003:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "属盘传送的时点如果比格判更晚的话 就无法解释 寻路过程中会会可以处罚",
+       "t_start": 2467,
+       "t_end": 2481,
+       "t_start_upstream": 2467,
+       "t_start_line": 2467,
+       "t_line_label": "41:07"
+      }
+     ],
+     "_upstream_quote": "属盘传送的时点如果比格判更晚的话 就无法解释 寻路过程中会会可以处罚"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV14gby6LEni_p3_40944668620",
+    "workorder_id": "vod_wo_20261226_gapfill04_003",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_003",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧看传送帧，指出那一帧的格判还没有跟着传送走，再给出结论，35:42 又重复了一次。库内 vod_b2_140:c01 只说传送在格判开始改变时触发，没有说明与格判更新的先后；backlog09_019:c01 说的是珊比的传送排在格判更新之前，两者正好相反、互不矛盾。40:53–41:41 主播发现阻挡偏移中的敌人要多等一帧才传送，认为阻挡与非阻挡的流程不同，所以把阻挡偏移的情况排除在条件之外。 提交前自查：不用改 pending。[40:53]–[41:21]不是整体改口：主播当时在解释另一种情形（阻挡偏移第7帧格判已更新，黍第8帧才传送），先试着用「黍的判定时点比格判更晚」解释这多出来的一帧，又说「如果比格判更晚的话 就无法解释 寻路过程中会会可以处罚（触发）」，随即归因为「阻挡和非阻挡的事件流程不一样」。寻路中同帧、格判之后传送的说法没有撤回，此前[27:11]、[35:42]还说了两遍。卡片限制没有写出这段动摇，条件也没有写明是敌人自己走过去的情形。 交审前依据检查：「同一帧」引文里没有；[1522秒]同一行后面和[1540秒]主播逐项说了同帧顺序（格判之后是黍传），延长并补引文。 交审前检查：与另一干员的相反顺序补到限制。 跨录播核对：限制里「同一系列的 backlog09_019:c01」不是完整条目 id，读者找不到。 漏段第一批退回后自查：阻挡偏移中的触发帧在同批 009/c01、009/c02 待定，限制不能写成定论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧看传送帧，指出那一帧的格判还没有跟着传送走，再给出结论，35:42 又重复了一次。库内 vod_b2_140:c01 只说传送在格判开始改变时触发，没有说明与格判更新的先后；backlog09_019:c01 说的是珊比的传送排在格判更新之前，两者正好相反、互不矛盾。40:53–41:41 主播发现阻挡偏移中的敌人要多等一帧才传送，认为阻挡与非阻挡的流程不同，所以把阻挡偏移的情况排除在条件之外。 提交前自查：不用改 pending。[40:53]–[41:21]不是整体改口：主播当时在解释另一种情形（阻挡偏移第7帧格判已更新，黍第8帧才传送），先试着用「黍的判定时点比格判更晚」解释这多出来的一帧，又说「如果比格判更晚的话 就无法解释 寻路过程中会会可以处罚（触发）」，随即归因为「阻挡和非阻挡的事件流程不一样」。寻路中同帧、格判之后传送的说法没有撤回，此前[27:11]、[35:42]还说了两遍。卡片限制没有写出这段动摇，条件也没有写明是敌人自己走过去的情形。 交审前依据检查：「同一帧」引文里没有；[1522秒]同一行后面和[1540秒]主播逐项说了同帧顺序（格判之后是黍传），延长并补引文。 交审前检查：与另一干员的相反顺序补到限制。 跨录播核对：限制里「同一系列的 backlog09_019:c01」不是完整条目 id，读者找不到。 漏段第一批退回后自查：阻挡偏移中的触发帧在同批 009/c01、009/c02 待定，限制不能写成定论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_003.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_004:c01",
+   "claim": "同一帧内，失衡移动在格判更新之后进行；失衡移动把敌人推出格子的那一帧，敌人的格判还没有切换到新格子。",
+   "subject": "失衡移动",
+   "condition": "敌人处于失衡状态并产生位移的那一帧",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "那个失衡也是在那个格判更新之后的",
+       "t_start": 1552,
+       "t_end": 1563,
+       "t_start_upstream": 1552,
+       "t_start_line": 1552,
+       "t_line_label": "25:52"
+      },
+      {
+       "text": "移动也是在格判更新之后的",
+       "t_start": 1567,
+       "t_end": 1578,
+       "t_start_upstream": 1567,
+       "t_start_line": 1567,
+       "t_line_label": "26:07"
+      },
+      {
+       "text": "所以的实际上推一下之后 再加上第二下推的第一帧移动就已经切格子了 但是他第一帧移动没有切 不是因为他没出去 是因为延迟 是因为格判",
+       "t_start": 1604,
+       "t_end": 1615,
+       "t_start_upstream": 1604,
+       "t_start_line": 1604,
+       "t_line_label": "26:44"
+      }
+     ],
+     "_upstream_quote": "那个失衡也是在那个格判更新之后的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_004:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "那个推一下是0.4403 然后的话一帧第一帧移动是二比30 是0.0666",
+       "t_start": 1592,
+       "t_end": 1604,
+       "t_start_upstream": 1592,
+       "t_start_line": 1592,
+       "t_line_label": "26:32"
+      }
+     ],
+     "_upstream_quote": "那个推一下是0.4403 然后的话一帧第一帧移动是二比30 是0.0666"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV14gby6LEni_p3_40944668620",
+    "workorder_id": "vod_wo_20261226_gapfill04_004",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播两次明确说失衡移动在格判更新之后，并用连续推两下的位移核对：0.4403+2/30≈0.507，已超过格子中心到边界的0.5格，但那一帧格判没有切换。库内只有失衡在干员与弹道结算之后（fc1:帧时序与计时器-70-6#r2）和失衡内部的顺序（fc1:帧时序与计时器-37-1#r1、r2），没有失衡与格判更新的先后。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播两次明确说失衡移动在格判更新之后，并用连续推两下的位移核对：0.4403+2/30≈0.507，已超过格子中心到边界的0.5格，但那一帧格判没有切换。库内只有失衡在干员与弹道结算之后（fc1:帧时序与计时器-70-6#r2）和失衡内部的顺序（fc1:帧时序与计时器-37-1#r1、r2），没有失衡与格判更新的先后。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02",
+   "claim": "珊比三技能的便携传送带不会拉动正处于被阻挡状态的敌人。",
+   "subject": "珊比三技能「不准走」的便携传送带",
+   "condition": "敌人正被干员阻挡",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "珊比是直接不拉阻挡",
+       "t_start": 1675,
+       "t_end": 1692,
+       "t_start_upstream": 1675,
+       "t_start_line": 1675,
+       "t_line_label": "27:55"
+      }
+     ],
+     "_upstream_quote": "珊比是直接不拉阻挡"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+     "bvid_stem": "BV1LU3u6DExt_p1_40291598797",
+     "recorded_at": "2026-07-25",
+     "quotes": [
+      {
+       "text": "低于一定重量的未被阻挡的敌人 踩在便携传送带上时 将会以一定速度向珊比传送",
+       "t_start": 1523,
+       "t_end": 1534,
+       "t_start_upstream": 1523,
+       "t_start_line": 1523,
+       "t_line_label": "25:23"
+      }
+     ],
+     "_upstream_quote": "低于一定重量的未被阻挡的敌人 踩在便携传送带上时 将会以一定速度向珊比传送"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+     "bvid_stem": "BV1LU3u6DExt_p1_40291598797",
+     "recorded_at": "2026-07-25",
+     "quotes": [
+      {
+       "text": "三技能不准走 珊比同时攻击所有阻挡的敌人",
+       "t_start": 1498,
+       "t_end": 1511,
+       "t_start_upstream": 1498,
+       "t_start_line": 1498,
+       "t_line_label": "24:58"
+      }
+     ],
+     "_upstream_quote": "三技能不准走 珊比同时攻击所有阻挡的敌人"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+     "bvid_stem": "BV1LU3u6DExt_p1_40291598797",
+     "recorded_at": "2026-07-25",
+     "quotes": [
+      {
+       "text": "而且珊比的盾牌将会变形展开 化为一条向前延伸四格的便携传送带",
+       "t_start": 1511,
+       "t_end": 1523,
+       "t_start_upstream": 1511,
+       "t_start_line": 1511,
+       "t_line_label": "25:11"
+      }
+     ],
+     "_upstream_quote": "而且珊比的盾牌将会变形展开 化为一条向前延伸四格的便携传送带"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+    "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV14gby6LEni_p3_40944668620",
+    "workorder_id": "vod_wo_20261226_gapfill04_006",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_006",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播拿珊比与黍对比，直接说珊比不拉阻挡；官方介绍里的传送对象也限定为「未被阻挡的敌人」，两者一致。库内有珊比传送带的位移量和传送时点（qq_expansion:w001410:c01、vod_wo_vod_b2_142:c01、backlog09_019:c01），没有对被阻挡敌人无效这一点。 提交前自查：依据够：主播的话只有一句，但官方节目写明便携传送带只作用于「未被阻挡的敌人」。没有写是哪个技能，官方节目说便携传送带来自三技能「不准走」。 交审前依据检查：引文只说「珊比是直接不拉阻挡」，「三技能」「便携传送带」来自官方节目旁白；现有限制说旁白「只用来说明阻挡」，不完整。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播拿珊比与黍对比，直接说珊比不拉阻挡；官方介绍里的传送对象也限定为「未被阻挡的敌人」，两者一致。库内有珊比传送带的位移量和传送时点（qq_expansion:w001410:c01、vod_wo_vod_b2_142:c01、backlog09_019:c01），没有对被阻挡敌人无效这一点。 提交前自查：依据够：主播的话只有一句，但官方节目写明便携传送带只作用于「未被阻挡的敌人」。没有写是哪个技能，官方节目说便携传送带来自三技能「不准走」。 交审前依据检查：引文只说「珊比是直接不拉阻挡」，「三技能」「便携传送带」来自官方节目旁白；现有限制说旁白「只用来说明阻挡」，不完整。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_006.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03",
+   "claim": "余的传送会直接打断敌人与干员之间的阻挡状态。",
+   "subject": "余的传送",
+   "condition": "被传送的敌人正被干员阻挡，且没有带「免疫黍传」或「免疫余传」",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "然后鱼的话就是直接打断阻挡 直鱼直接打断敌人的呃 呃打断敌人和干员之间的阻挡状态",
+       "t_start": 1675,
+       "t_end": 1692,
+       "t_start_upstream": 1675,
+       "t_start_line": 1675,
+       "t_line_label": "27:55"
+      }
+     ],
+     "_upstream_quote": "然后鱼的话就是直接打断阻挡 直鱼直接打断敌人的呃 呃打断敌人和干员之间的阻挡状态"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+     "bvid_stem": "BV14gby6LEni_p3_40944668620",
+     "recorded_at": "2026-08-15",
+     "quotes": [
+      {
+       "text": "阻挡偏移期间被传送就会直接回来 这是没有办法的事情 因为黍的传送一帧也只有一次",
+       "t_start": 1653,
+       "t_end": 1675,
+       "t_start_upstream": 1653,
+       "t_start_line": 1653,
+       "t_line_label": "27:33"
+      }
+     ],
+     "_upstream_quote": "阻挡偏移期间被传送就会直接回来 这是没有办法的事情 因为黍的传送一帧也只有一次"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+     "bvid_stem": "BV1LU3u6DExt_p1_40291598797",
+     "recorded_at": "2026-07-25",
+     "quotes": [
+      {
+       "text": "只要目前的传送免疫有两种 免疫黍传和免疫余传",
+       "t_start": 4319,
+       "t_end": 4333,
+       "t_start_upstream": 4319,
+       "t_start_line": 4319,
+       "t_line_label": "01:11:59"
+      }
+     ],
+     "_upstream_quote": "只要目前的传送免疫有两种 免疫黍传和免疫余传"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14gby6LEni_p3_40944668620:vod_wo_20261226_gapfill04_006:c03#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+     "bvid_stem": "BV1LU3u6DExt_p1_40291598797",
+     "recorded_at": "2026-07-25",
+     "quotes": [
+      {
+       "text": "现在的话免疫黍传是对黍和鱼都生效的",
+       "t_start": 4333,
+       "t_end": 4345,
+       "t_start_upstream": 4333,
+       "t_start_line": 4333,
+       "t_line_label": "01:12:13"
+      }
+     ],
+     "_upstream_quote": "现在的话免疫黍传是对黍和鱼都生效的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+    "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV14gby6LEni_p3_40944668620",
+    "workorder_id": "vod_wo_20261226_gapfill04_006",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_006",
+    "trial_rule_idx": "c03",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播把余、珊比与黍的传送对比，明确说余会打断阻挡状态，没有猜测语气。字幕的「鱼」是干员余：主播在别的录播里把「免疫黍传和免疫余传」与「对黍和鱼都生效」连着说，指同一干员。库内没有余的传送与阻挡关系的条目。 提交前自查：依据够：主播当句重复了两遍，说得肯定；「鱼」指余，由「免疫余传」佐证。哪个技能原话和全库逐字稿都没有说，限制已写明。只是条件没排除带传送免疫的敌人，佐证里已有「免疫黍传是对黍和鱼都生效的」。 跨录播核对：条件只写「没有免疫余的传送」，读者会以为只有「免疫余传」才挡得住；本卡佐证 BV1LU3u6DExt P1 01:12:13「现在的话免疫黍传是对黍和鱼都生效的」，库内 qq_expansion:w001360:c01 也说余会判定免疫黍传。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播把余、珊比与黍的传送对比，明确说余会打断阻挡状态，没有猜测语气。字幕的「鱼」是干员余：主播在别的录播里把「免疫黍传和免疫余传」与「对黍和鱼都生效」连着说，指同一干员。库内没有余的传送与阻挡关系的条目。 提交前自查：依据够：主播当句重复了两遍，说得肯定；「鱼」指余，由「免疫余传」佐证。哪个技能原话和全库逐字稿都没有说，限制已写明。只是条件没排除带传送免疫的敌人，佐证里已有「免疫黍传是对黍和鱼都生效的」。 跨录播核对：条件只写「没有免疫余的传送」，读者会以为只有「免疫余传」才挡得住；本卡佐证 BV1LU3u6DExt P1 01:12:13「现在的话免疫黍传是对黍和鱼都生效的」，库内 qq_expansion:w001360:c01 也说余会判定免疫黍传。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_006.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01",
+   "claim": "塑心每打出一次爆条，共造成1万2伤害，不是立刻打完，而是在15秒内持续打完。",
+   "subject": "塑心的爆条伤害",
+   "condition": "塑心触发敌人的爆条",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+     "bvid_stem": "BV14y8269EbS_p3_41169782383",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "他因为报两条 他那个爆条不是立刻打1万2 他是要拖个15秒才12秒才打1万2 唉15秒才打1万2对吧",
+       "t_start": 5059,
+       "t_end": 5072,
+       "t_start_upstream": 5059,
+       "t_start_line": 5059,
+       "t_line_label": "01:24:19"
+      },
+      {
+       "text": "吃满这个塑心的dot",
+       "t_start": 5154,
+       "t_end": 5166,
+       "t_start_upstream": 5154,
+       "t_start_line": 5154,
+       "t_line_label": "01:25:54"
+      }
+     ],
+     "_upstream_quote": "他因为报两条 他那个爆条不是立刻打1万2 他是要拖个15秒才12秒才打1万2 唉15秒才打1万2对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+     "bvid_stem": "BV14y8269EbS_p3_41169782383",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "就是如果我那个就是就是塑心报呃",
+       "t_start": 5021,
+       "t_end": 5035,
+       "t_start_upstream": 5021,
+       "t_start_line": 5021,
+       "t_line_label": "01:23:41"
+      }
+     ],
+     "_upstream_quote": "就是如果我那个就是就是塑心报呃"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+     "bvid_stem": "BV14y8269EbS_p3_41169782383",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "每个老头2万4000条对吧",
+       "t_start": 5035,
+       "t_end": 5044,
+       "t_start_upstream": 5035,
+       "t_start_line": 5035,
+       "t_line_label": "01:23:55"
+      }
+     ],
+     "_upstream_quote": "每个老头2万4000条对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+     "bvid_stem": "BV14y8269EbS_p3_41169782383",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "然后的话再走15秒极限",
+       "t_start": 5166,
+       "t_end": 5173,
+       "t_start_upstream": 5166,
+       "t_start_line": 5166,
+       "t_line_label": "01:26:06"
+      }
+     ],
+     "_upstream_quote": "然后的话再走15秒极限"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV14y8269EbS_p3_41169782383:vod_wo_20261226_gapfill04_013:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+     "bvid_stem": "BV14y8269EbS_p3_41169782383",
+     "recorded_at": "2026-08-22",
+     "quotes": [
+      {
+       "text": "我这个老头如果他在那个报一条之报两条 两条打满之前",
+       "t_start": 5044,
+       "t_end": 5059,
+       "t_start_upstream": 5044,
+       "t_start_line": 5044,
+       "t_line_label": "01:24:04"
+      }
+     ],
+     "_upstream_quote": "我这个老头如果他在那个报一条之报两条 两条打满之前"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV14y8269EbS_p3_41169782383.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV14y8269EbS_p3_41169782383",
+    "workorder_id": "vod_wo_20261226_gapfill04_013",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播中途把15秒说成12秒，随即改回15秒，后文也按15秒计算；两条爆条合计2万4，与单条1万2一致。库内 qq_expansion:w001039:c01 说的是敌方对干员的爆条，backlog15_025:c01 说的是侵蚀损伤爆发，都不是塑心这一种，不重复。 交审前依据检查：「元素损伤爆发」是编者加的解释，引文和佐证都没有，从结论移到限制；引文没有说出塑心，补同场一句。 最后一轮检查：「总计1万2」会读成所有爆条加起来。BV14y8269EbS P3 01:24:19 原话是「他因为报两条 他那个爆条不是立刻打1万2」，01:23:55 说「每个老头2万4000」、01:24:04 说「报两条」：2万4÷2＝1万2，所以1万2是一次爆条的量。另外库内 qq_expansion:w000254:c01 写「元素爆条固定6000」（语境是酒神爆条），两个数并存而卡片没有交代。 漏段第一批退回后自查：「剩余部分打不出来」写明是主播说的、在哪里说的。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播中途把15秒说成12秒，随即改回15秒，后文也按15秒计算；两条爆条合计2万4，与单条1万2一致。库内 qq_expansion:w001039:c01 说的是敌方对干员的爆条，backlog15_025:c01 说的是侵蚀损伤爆发，都不是塑心这一种，不重复。 交审前依据检查：「元素损伤爆发」是编者加的解释，引文和佐证都没有，从结论移到限制；引文没有说出塑心，补同场一句。 最后一轮检查：「总计1万2」会读成所有爆条加起来。BV14y8269EbS P3 01:24:19 原话是「他因为报两条 他那个爆条不是立刻打1万2」，01:23:55 说「每个老头2万4000」、01:24:04 说「报两条」：2万4÷2＝1万2，所以1万2是一次爆条的量。另外库内 qq_expansion:w000254:c01 写「元素爆条固定6000」（语境是酒神爆条），两个数并存而卡片没有交代。 漏段第一批退回后自查：「剩余部分打不出来」写明是主播说的、在哪里说的。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01",
+   "claim": "罚站的敌人被避障力推动时，避障力大小为0.5，寻路力与移动方向相反、大小为实际移速的8倍；两力平衡时，敌人以0.0625格/秒匀速移动。",
+   "subject": "罚站时被避障力推动的敌人",
+   "condition": "寻路力系数为8倍的敌人（多数地面敌人和不少飞行敌人，要看具体敌人）；敌人罚站、目标移速为零，且处于避障判定区内；属性移速大于0.25（理论移速大于0.125）",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "首先是这个问题 0.0625是怎么来的 我们按照初中物理学知道 如果一个物体想匀速移动的话",
+       "t_start": 6256,
+       "t_end": 6270,
+       "t_start_upstream": 6256,
+       "t_start_line": 6256,
+       "t_line_label": "01:44:16"
+      },
+      {
+       "text": "必须二力平衡 二力是哪二力 一个是避障力 避障力0.5 然后寻路力得是-0.5才行对吧 寻路力是是等于什么呢 等于八倍的实际速度对吧",
+       "t_start": 6270,
+       "t_end": 6286,
+       "t_start_upstream": 6270,
+       "t_start_line": 6270,
+       "t_line_label": "01:44:30"
+      },
+      {
+       "text": "八倍的实际速度 所以解得V等于0.0625啊",
+       "t_start": 6286,
+       "t_end": 6292,
+       "t_start_upstream": 6286,
+       "t_start_line": 6286,
+       "t_line_label": "01:44:46"
+      },
+      {
+       "text": "0.125的 但是这个指的是理论移速 不是属性移速 属性移速的V是大于0.25的 这部分没有问题",
+       "t_start": 6333,
+       "t_end": 6342,
+       "t_start_upstream": 6333,
+       "t_start_line": 6333,
+       "t_line_label": "01:45:33"
+      },
+      {
+       "text": "然后寻路指令是罚站 在这个情况下 它会因为避障力的推动而匀速移动对吧 这个匀速移动的数值是0.0625",
+       "t_start": 5124,
+       "t_end": 5134,
+       "t_start_upstream": 5124,
+       "t_start_line": 5124,
+       "t_line_label": "01:25:24"
+      }
+     ],
+     "_upstream_quote": "首先是这个问题 0.0625是怎么来的 我们按照初中物理学知道 如果一个物体想匀速移动的话"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "那个敌人在那个避障判定区内",
+       "t_start": 5110,
+       "t_end": 5124,
+       "t_start_upstream": 5110,
+       "t_start_line": 5110,
+       "t_line_label": "01:25:10"
+      }
+     ],
+     "_upstream_quote": "那个敌人在那个避障判定区内"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "目标移速为零",
+       "t_start": 5957,
+       "t_end": 5965,
+       "t_start_upstream": 5957,
+       "t_start_line": 5957,
+       "t_line_label": "01:39:17"
+      }
+     ],
+     "_upstream_quote": "目标移速为零"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "移速属性下限是0.1 对应着0.05格每秒",
+       "t_start": 5358,
+       "t_end": 5366,
+       "t_start_upstream": 5358,
+       "t_start_line": 5358,
+       "t_line_label": "01:29:18"
+      }
+     ],
+     "_upstream_quote": "移速属性下限是0.1 对应着0.05格每秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+     "bvid_stem": "BV1TomVBBEK1_p1_34675165371",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "所以最后的速度是多少 是0.5-8V减8V等于零",
+       "t_start": 9771,
+       "t_end": 9780,
+       "t_start_upstream": 9771,
+       "t_start_line": 9771,
+       "t_line_label": "02:42:51"
+      }
+     ],
+     "_upstream_quote": "所以最后的速度是多少 是0.5-8V减8V等于零"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "地面是八倍速度差 然后上限是十 然后飞行是20倍速度差",
+       "t_start": 2185,
+       "t_end": 2201,
+       "t_start_upstream": 2185,
+       "t_start_line": 2185,
+       "t_line_label": "36:25"
+      }
+     ],
+     "_upstream_quote": "地面是八倍速度差 然后上限是十 然后飞行是20倍速度差"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "bvid_stem": "BV1kRbQ6tEG9_p1_40968521557",
+     "recorded_at": "2026-08-16",
+     "quotes": [
+      {
+       "text": "现在很多的飞行敌人 他其实也是八 比如说托生莲座是吧",
+       "t_start": 4288,
+       "t_end": 4302,
+       "t_start_upstream": 4288,
+       "t_start_line": 4288,
+       "t_line_label": "01:11:28"
+      }
+     ],
+     "_upstream_quote": "现在很多的飞行敌人 他其实也是八 比如说托生莲座是吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_021:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "bvid_stem": "BV1kRbQ6tEG9_p1_40968521557",
+     "recorded_at": "2026-08-16",
+     "quotes": [
+      {
+       "text": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20",
+       "t_start": 4324,
+       "t_end": 4338,
+       "t_start_upstream": 4324,
+       "t_start_line": 4324,
+       "t_line_label": "01:12:04"
+      }
+     ],
+     "_upstream_quote": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+    "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+    "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV1CZ8t6wEyr_p1_41192326752",
+    "workorder_id": "vod_wo_20261226_gapfill04_021",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_021",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "复算：0.5−8v=0，v=0.0625，此时实际移速不超过理论移速的一半，避障力系数确实取0.5，要求理论移速不低于0.125，即属性移速不低于0.25，与主播所说一致。主播在更早的寻路课（BV1TomVBBEK1 P1）推出同一数值。库内 fc1:寻路-14-16#r8 只说寻路断绝时二力平衡、缓慢匀速，没有数值和成立条件。 交审前依据检查：「罚站、被避障力推动、匀速移动0.0625」这半句只在佐证里，补进引文；限制说系数8只是地面敌人的数值，条件却没写，前提移进条件（库内 fc1:寻路-28-5#r0 写明飞行敌人普遍20倍）。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "复算：0.5−8v=0，v=0.0625，此时实际移速不超过理论移速的一半，避障力系数确实取0.5，要求理论移速不低于0.125，即属性移速不低于0.25，与主播所说一致。主播在更早的寻路课（BV1TomVBBEK1 P1）推出同一数值。库内 fc1:寻路-14-16#r8 只说寻路断绝时二力平衡、缓慢匀速，没有数值和成立条件。 交审前依据检查：「罚站、被避障力推动、匀速移动0.0625」这半句只在佐证里，补进引文；限制说系数8只是地面敌人的数值，条件却没写，前提移进条件（库内 fc1:寻路-28-5#r0 写明飞行敌人普遍20倍）。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_021.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01",
+   "claim": "罚站的敌人被避障力推动时，最终的实际移速按属性移速分三段：大于0.25时是0.0625格/秒；正好等于0.25时，0.0625到0.125格/秒之间都会保持不变，从零开始加速会停在0.0625，从更高的速度降下来会停在0.125；小于0.25时两力之和始终大于零，会一直加速到自己的理论移速，即属性移速的一半。",
+   "subject": "罚站时被避障力推动的敌人的实际移速",
+   "condition": "寻路力系数为8倍的敌人（多数地面敌人和不少飞行敌人，要看具体敌人）；敌人罚站、目标移速为零，且处于避障判定区内；速度已稳定下来",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2026-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "就是V大于0.25的时候是0.0625",
+       "t_start": 7017,
+       "t_end": 7028,
+       "t_start_upstream": 7017,
+       "t_start_line": 7017,
+       "t_line_label": "01:56:57"
+      },
+      {
+       "text": "V1等于0.25的时候",
+       "t_start": 7028,
+       "t_end": 7032,
+       "t_start_upstream": 7028,
+       "t_start_line": 7028,
+       "t_line_label": "01:57:08"
+      },
+      {
+       "text": "是0.0625至0.125之间均可 V小于0.25的时候",
+       "t_start": 7032,
+       "t_end": 7044,
+       "t_start_upstream": 7032,
+       "t_start_line": 7032,
+       "t_line_label": "01:57:12"
+      },
+      {
+       "text": "是v max",
+       "t_start": 7044,
+       "t_end": 7048,
+       "t_start_upstream": 7044,
+       "t_start_line": 7044,
+       "t_line_label": "01:57:24"
+      },
+      {
+       "text": "两边都大于零的结果是A恒大于零",
+       "t_start": 6516,
+       "t_end": 6528,
+       "t_start_upstream": 6516,
+       "t_start_line": 6516,
+       "t_line_label": "01:48:36"
+      },
+      {
+       "text": "在游戏中的话 它加速到V的时候 他就因为速度上限的限制直接等于V了",
+       "t_start": 6551,
+       "t_end": 6564,
+       "t_start_upstream": 6551,
+       "t_start_line": 6551,
+       "t_line_label": "01:49:11"
+      },
+      {
+       "text": "它都会保持这个速度不变 假设说你是从零 从罚站开始往上就是出的速度",
+       "t_start": 6904,
+       "t_end": 6918,
+       "t_start_upstream": 6904,
+       "t_start_line": 6904,
+       "t_line_label": "01:55:04"
+      },
+      {
+       "text": "那他就会卡在0.0625这个速度不变 假设你是从一个一的速度往下降 降到这个0.125 也会卡在这个0.125不变",
+       "t_start": 6918,
+       "t_end": 6948,
+       "t_start_upstream": 6918,
+       "t_start_line": 6918,
+       "t_line_label": "01:55:18"
+      },
+      {
+       "text": "0.125 分之1-8 也可以得到绝对的帧零 也可以真的得到零",
+       "t_start": 6977,
+       "t_end": 6989,
+       "t_start_upstream": 6977,
+       "t_start_line": 6977,
+       "t_line_label": "01:56:17"
+      },
+      {
+       "text": "然后寻路指令是罚站 在这个情况下 它会因为避障力的推动而匀速移动对吧 这个匀速移动的数值是0.0625",
+       "t_start": 5124,
+       "t_end": 5134,
+       "t_start_upstream": 5124,
+       "t_start_line": 5124,
+       "t_line_label": "01:25:24"
+      },
+      {
+       "text": "理论移速V要等于理论移速",
+       "t_start": 6594,
+       "t_end": 6605,
+       "t_start_upstream": 6594,
+       "t_start_line": 6594,
+       "t_line_label": "01:49:54"
+      },
+      {
+       "text": "就是说属性移速对应着属性移速 一对应着0.5的这个实际移速",
+       "t_start": 6635,
+       "t_end": 6650,
+       "t_start_upstream": 6635,
+       "t_start_line": 6635,
+       "t_line_label": "01:50:35"
+      }
+     ],
+     "_upstream_quote": "就是V大于0.25的时候是0.0625"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "但是如果我改写敌人的移速属性 那么这个匀速移动的值会发生什么样的变化 它理论上来讲应该是一个分段函数",
+       "t_start": 5134,
+       "t_end": 5143,
+       "t_start_upstream": 5134,
+       "t_start_line": 5134,
+       "t_line_label": "01:25:34"
+      }
+     ],
+     "_upstream_quote": "但是如果我改写敌人的移速属性 那么这个匀速移动的值会发生什么样的变化 它理论上来讲应该是一个分段函数"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "那个敌人在那个避障判定区内",
+       "t_start": 5110,
+       "t_end": 5124,
+       "t_start_upstream": 5110,
+       "t_start_line": 5110,
+       "t_line_label": "01:25:10"
+      }
+     ],
+     "_upstream_quote": "那个敌人在那个避障判定区内"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "目标移速为零",
+       "t_start": 5957,
+       "t_end": 5965,
+       "t_start_upstream": 5957,
+       "t_start_line": 5957,
+       "t_line_label": "01:39:17"
+      }
+     ],
+     "_upstream_quote": "目标移速为零"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "bvid_stem": "BV1CZ8t6wEyr_p1_41192326752",
+     "recorded_at": "2026-08-23",
+     "quotes": [
+      {
+       "text": "移速属性下限是0.1 对应着0.05格每秒",
+       "t_start": 5358,
+       "t_end": 5366,
+       "t_start_upstream": 5358,
+       "t_start_line": 5358,
+       "t_line_label": "01:29:18"
+      }
+     ],
+     "_upstream_quote": "移速属性下限是0.1 对应着0.05格每秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "地面是八倍速度差 然后上限是十 然后飞行是20倍速度差",
+       "t_start": 2185,
+       "t_end": 2201,
+       "t_start_upstream": 2185,
+       "t_start_line": 2185,
+       "t_line_label": "36:25"
+      }
+     ],
+     "_upstream_quote": "地面是八倍速度差 然后上限是十 然后飞行是20倍速度差"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "bvid_stem": "BV1kRbQ6tEG9_p1_40968521557",
+     "recorded_at": "2026-08-16",
+     "quotes": [
+      {
+       "text": "现在很多的飞行敌人 他其实也是八 比如说托生莲座是吧",
+       "t_start": 4288,
+       "t_end": 4302,
+       "t_start_upstream": 4288,
+       "t_start_line": 4288,
+       "t_line_label": "01:11:28"
+      }
+     ],
+     "_upstream_quote": "现在很多的飞行敌人 他其实也是八 比如说托生莲座是吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill04:BV1CZ8t6wEyr_p1_41192326752:vod_wo_20261226_gapfill04_025:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "bvid_stem": "BV1kRbQ6tEG9_p1_40968521557",
+     "recorded_at": "2026-08-16",
+     "quotes": [
+      {
+       "text": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20",
+       "t_start": 4324,
+       "t_end": 4338,
+       "t_start_upstream": 4324,
+       "t_start_line": 4324,
+       "t_line_label": "01:12:04"
+      }
+     ],
+     "_upstream_quote": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+    "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill04",
+    "stem": "BV1CZ8t6wEyr_p1_41192326752",
+    "workorder_id": "vod_wo_20261226_gapfill04_025",
+    "trial_doc_id": "vod_wo_20261226_gapfill04_025",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "这是主播全部推导后的总结，按加速度=避障力×max(0.5, 实际移速/理论移速)−8×实际移速重新计算，三段都成立。更早的寻路课（BV1TomVBBEK1 P1，02:51:38–02:51:41）给出相同的曲线。三段各自的原因分别见 021、022、024 工单的 c01。 提交前自查：三段的数值复算无误。建议四张只留021（0.0625的推导）和025（完整分段）。合并后要补两点，否则丢信息：等于0.25时停在哪里取决于从哪边过来；小于0.25时是合力始终为正、加速到上限。 交审前依据检查：「罚站时被避障力推动」和「自己的理论移速，即属性移速的一半」只在佐证里，补进引文；三个数值都用了系数8，只适用于地面敌人，与021/c01一样把前提写进条件。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "这是主播全部推导后的总结，按加速度=避障力×max(0.5, 实际移速/理论移速)−8×实际移速重新计算，三段都成立。更早的寻路课（BV1TomVBBEK1 P1，02:51:38–02:51:41）给出相同的曲线。三段各自的原因分别见 021、022、024 工单的 c01。 提交前自查：三段的数值复算无误。建议四张只留021（0.0625的推导）和025（完整分段）。合并后要补两点，否则丢信息：等于0.25时停在哪里取决于从哪边过来；小于0.25时是合力始终为正、加速到上限。 交审前依据检查：「罚站时被避障力推动」和「自己的理论移速，即属性移速的一半」只在佐证里，补进引文；三个数值都用了系数8，只适用于地面敌人，与021/c01一样把前提写进条件。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill04/vod_wo_20261226_gapfill04_025.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill04.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

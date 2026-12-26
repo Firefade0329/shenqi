@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_011",
+  "stem": "BV14y8269EbS_p3_41169782383",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "117245d75270b769f22a1d8d2ea17ab4a263a3f0a0add2e41d06407575c68e7b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "寻路加减速的等效计算里，正常情况下直接用2.75帧就可以覆盖绝大部分情况；特殊情况下需要精算时，就要卡干员的开技能帧和部署帧。",
+      "verdict": "reject",
+      "reason": "讲什么时候粗算、什么时候精算，属于方法论；2.75帧等效本身库内已有（qq_expansion:w000549:c03、w000550:c02、w000282:c01）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "寻路加减速等效用的2.75帧不是很严格的数，要很严格地算就需要考虑加速时长和浮点数精度；用2.75帧是兼顾计算精度和计算速度。",
+      "verdict": "reject",
+      "reason": "讲计算精度与速度的取舍，属于方法论；2.75由加速段折算而来，库内已有 qq_expansion:w000549:c03。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
