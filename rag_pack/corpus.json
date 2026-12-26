@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2923,
+ "count": 2924,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -72226,6 +72226,71 @@
       "time": "02:19:07",
       "t_start": 8347,
       "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_046:c02",
+   "text": "涉及对象：画面帧率120帧设置\n触发条件：游戏内把画面帧率设置为120帧时\n机制：游戏的画面帧率设成120帧时，提高的只是画面的显示帧率；动画帧率不会跟着提高，仍是60，逻辑帧也不变，仍是一秒30（二倍速时一秒60）。",
+   "metadata": {
+    "claim": "游戏的画面帧率设成120帧时，提高的只是画面的显示帧率；动画帧率不会跟着提高，仍是60，逻辑帧也不变，仍是一秒30（二倍速时一秒60）。",
+    "subject": "画面帧率120帧设置",
+    "condition": "游戏内把画面帧率设置为120帧时",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-11",
+    "source_url": "https://www.bilibili.com/video/BV1yaFXz3EYN?p=1&t=13121",
+    "quotes": [
+     {
+      "text": "它120帧甚至改的也不是动画 只改的只是画面播放的这个流畅度 对它只是显示的120帧",
+      "time": "03:38:41",
+      "t_start": 13121,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "游戏内的画面帧率 设置动画帧率仍然是60 然后的话他那个逻辑帧的话仍然是30改的",
+      "time": "03:38:52",
+      "t_start": 13132,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你的逻辑帧率还是一秒30 逻辑帧是一秒30 二倍速 一秒60",
+      "time": "03:39:15",
+      "t_start": 13155,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他开的120帧是单纯画面 既不动动画帧 也不动逻辑帧",
+      "time": "35:08",
+      "t_start": 2108,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "PC端120帧 它是显示帧率 它是显示帧率 它不是动画帧 它不是动画帧",
+      "time": "02:57:03",
+      "t_start": 10623,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
