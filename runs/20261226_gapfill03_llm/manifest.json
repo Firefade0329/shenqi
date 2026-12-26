@@ -1,0 +1,73 @@
+{
+  "batch": "20261226_gapfill03",
+  "recordings": {
+    "BV1qArGBPEQ8": "【神奇】看看缇缇│20260109直播（部分）",
+    "BV1wPuG6aEyY": "【神祇读神奇】今天习题课│20260808直播"
+  },
+  "stems": [
+    "BV1qArGBPEQ8_p1_35288975300",
+    "BV1qArGBPEQ8_p2_35297037660",
+    "BV1wPuG6aEyY_p2_40722629133",
+    "BV1wPuG6aEyY_p3_40728658768"
+  ],
+  "purpose": "补抽漏段第三批：缇缇上线后实测、塞雷娅与汲营枯枝的索敌帧、珊比传送带",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 65,
+    "candidates": 85,
+    "verdicts": {
+      "reject": 48,
+      "pending": 10,
+      "keep": 27
+    },
+    "converge_errors": 0,
+    "approved_entries": 27,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 13 张，合并或撤下 4 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 20 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 7 张"
+  },
+  "counts": {
+    "BV1qArGBPEQ8_p1_35288975300": {
+      "chapters": 14,
+      "claims": 26,
+      "atoms": 30
+    },
+    "BV1qArGBPEQ8_p2_35297037660": {
+      "chapters": 13,
+      "claims": 27,
+      "atoms": 41
+    },
+    "BV1wPuG6aEyY_p2_40722629133": {
+      "chapters": 6,
+      "claims": 14,
+      "atoms": 23
+    },
+    "BV1wPuG6aEyY_p3_40728658768": {
+      "chapters": 11,
+      "claims": 3,
+      "atoms": 7
+    }
+  },
+  "notes": [
+    "补抽以前没有抽到的部分（旧版抽取脚本漏掉录播结尾，PR 14 已修）；这些录播的其他部分早已入库。本批工单覆盖的时间：BV1qArGBPEQ8 P1 约 02:05:39–03:40:04；BV1qArGBPEQ8 P2 约 00:25:23–02:59:39；BV1wPuG6aEyY P2 约 00:21:27–01:05:37；BV1wPuG6aEyY P3 约 01:42:08–01:58:33。",
+    "BV1qArGBPEQ8 P1 02:30:42–02:42:07 是主播离开时挂着的别人直播，P2 01:55:30–02:03:17、02:13:35–02:16:09 是 PV 旁白，没有收。"
+  ],
+  "followups": [
+    "027/c01 两个敌人互相续睡的次数：推算与同场实测相反，等重测",
+    "013/c01 三技能周期加 11 帧只有一句话，等看结束帧",
+    "库内第十一批 051/c01（上线前）可补「技能结束时仍沉睡的敌人也受一次伤害」",
+    "qq_expansion:w001356:c01 与 w001789:c02 珊比传送遇到不可通行地块的说法，前者没分方向"
+  ]
+}

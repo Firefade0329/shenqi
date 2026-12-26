@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_012",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "0e235c32dbb7602f74438ff3ae3f10d838790cf980d32857fc79b4a031d18046",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇三技能结束时会轰炸一次，吃不到攻击力加成",
+      "verdict": "reject",
+      "reason": "同批重复。P2 02:45:13–02:45:26（工单043:c01；25:43 的工单024:c01 同义）是同场后来的总结，内容相同，还多了「不会使周围敌人沉睡5秒」，应以那边为准，只留一条。结论本身没有问题。如果043最后没有收，应把本条改为保留。库内 vod_wo_20261226_backlog11_051:c01 是上线前按描述判断「要在三技能期间醒来才有」，没有提到技能结束时的这次爆炸，上线后实测应作为补充。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "缇缇三技能结束时，沉睡敌人受到的那次爆炸伤害，倍率也按敌人已沉睡的时长算：没睡满5秒，倍率就达不到最高值。",
+      "verdict": "reject",
+      "reason": "提交前自查：并入 043/c01：两张讲的是三技能结束时的同一次伤害，043 的限制里已经写了「倍率同样随沉睡时长变化」。倍率这一点要提到 043 的结论里，改动已写在 043/c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

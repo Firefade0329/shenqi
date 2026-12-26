@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_018",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "5af89c723fcff8cc0a2f631e7e39521efe7c801333b74f86dac4659563fbfbd6",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "带模组时缇缇一天赋dot按0.42算，对非移动敌人额外造成31%",
+      "verdict": "pending",
+      "reason": "主播照文字念的模组数值，前后对不上：03:09:01 说「应该改成1.32」，03:15:07 说额外31%（即1.31倍），P2 30:32 说0.31和0.42。也没说是哪个模组、几级。需要对照模组原文，确认模组名、等级和倍率是31%还是32%。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_036",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "e1bec8195f906aa18d1eb1f379916b14b0c76e13d7c0e1898e94295544ccd559",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "行星碎屑「开始移动0.2秒内获得无敌且移动速度+100%」的效果，指的是受到20点充能或被推力推动时开始的那次移动，不是随重力改变方向的移动。",
+      "subject": "行星碎屑",
+      "condition": "孤星的重力机制下",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "这里有一个开始移动0.2S内获得无敌 且移动速度加百分百 我拿这玩意算算的不对",
+          "t_start": 8588,
+          "t_end": 8601
+        },
+        {
+          "text": "这是受到20点充能或者被推力移动时 开始的移动 不是随着重力更改方向那个移动",
+          "t_start": 8608,
+          "t_end": 8623
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "那个孤星的重力球 它叫什么来着 行星碎屑",
+          "t_start": 8555,
+          "t_end": 8576
+        }
+      ],
+      "reason": "主播先按这条效果计算随重力的移动，结果对不上，再细看条目后确定它的适用范围，属于自己核对过的澄清。库内没有行星碎屑移动规则的条目，backlog14_002:c01 只讲它算敌方单位。 最后一轮检查：条件「效果文字出自 PRTS 条目」是出处说明，移到限制。",
+      "limitations": [
+        "适用范围是主播读 PRTS 条目并对照计算得出，没有单独做实测",
+        "随重力改变方向时的加速规则另有条目，主播在这里没有说清",
+        "「开始移动0.2秒内获得无敌且移动速度+100%」是主播照念的 PRTS 条目文字"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

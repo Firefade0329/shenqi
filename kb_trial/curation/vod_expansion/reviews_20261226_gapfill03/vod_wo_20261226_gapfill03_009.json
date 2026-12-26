@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_009",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "76ab7a3aee9ba81a5dbcd1f55e62687462c478b10a9cce1fad51856634155fa8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "卡夫卡的睡眠可以无缝接自己",
+      "verdict": "reject",
+      "reason": "重复。vod_wo_20261226_backlog05_049:c02 已写明每隔5秒2帧部署一次卡夫卡可以让敌人一帧都不移动，vod_wo_trial_e2e1_011:c01 写明了接续的时点。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

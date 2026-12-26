@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_065",
+ "stem": "BV1wPuG6aEyY_p3_40728658768",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "153550f0f9f5dee9e7c9b919743b10b8e08f098af18f227816163e5b8f10eb74",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "当晚重测时，被珊比传送的敌人没有那么抖动，变得很平滑。",
+   "verdict": "reject",
+   "reason": "前后矛盾且未闭合：1:55:12 说变平滑了，1:55:17 接着说「好像还是说不通 因为刚才那个图的话还是感觉在抖」。前面的「抗抖动」写法也是猜测。8 月 22 日录播（BV14y8269EbS P2，1:58:14）仍说坐标会上下抖动。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

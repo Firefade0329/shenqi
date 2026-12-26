@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_022",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "7e43344a864edd0cd9cadc7091c33772e2b08522e957be5bd305de478777703d",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇三技能同帧命中两个敌人时，两个敌人没有相互续上睡眠",
+      "verdict": "pending",
+      "reason": "与同场 P2 说法矛盾，无法判断。P1 03:39:21 依据两个敌人都把自己炸死，说没有相互续上；P2 01:34:27–01:36:08 推演两个敌人同时睡着、距离小于1.5时，先醒的会把后醒的续上（工单027）。P1 的测试里两个敌人都在第一次起床伤害中死亡（03:38:59 主播自己说「血还是不够厚」），P2 20:20 又看到过敌人爆炸后没有传染的情况，不能排除是因为死亡才没有传染。缺：两个敌人血量足够、起床后都存活的同帧命中实测。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

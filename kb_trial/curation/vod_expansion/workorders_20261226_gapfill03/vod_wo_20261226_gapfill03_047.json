@@ -1,0 +1,77 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_047",
+  "batch": "20261226_gapfill03",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "bvid": "BV1qArGBPEQ8",
+  "recorded_at": "2026-01-10",
+  "parent_idx": 25,
+  "parent_topic": "开技能时场上有没有怪决定缇缇的伤害时间",
+  "chapter": {
+    "title": "开技能时场上有没有怪，两次dot的间隔能不能低于30",
+    "kind": "qa",
+    "start": 10539,
+    "end": 10779
+  },
+  "window": {
+    "start": 10509,
+    "end": 10809
+  },
+  "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1qArGBPEQ8_p2_35297037660:p25:a0:50a56351",
+      "proposition": "缇缇开技能的时候场上已经有的怪，伤害时间是固定的；场上还没有的怪，伤害时间和开技能时间无关，它本身是固定的",
+      "claim_type": "conclusion",
+      "category": "帧时序",
+      "conditions": [],
+      "applies_to": "缇缇",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 10539,
+          "end": 10703,
+          "quote": "如果是开技能的时候 场上都有的怪的话 那伤害时间是固定的 如果是开技能的时候 场上还没有的怪的话 那就和开技能时间无关了 它本身是固定的"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 10539,
+      "time": "02:55:39",
+      "text": "嗯看情况啊 看情况啊 如果是开技能的时候 场上都有的怪的话 那伤害时间是固定的 如果是开技能的时候 场上还没有的怪的话"
+    },
+    {
+      "t": 10551,
+      "time": "02:55:51",
+      "text": "那就和开技能时间无关了 它本身是固定的"
+    },
+    {
+      "t": 10703,
+      "time": "02:58:23",
+      "text": "先卡夫卡睡一下 然后再开技能 能不能让两次dot的间隔低于30 可以可以"
+    },
+    {
+      "t": 10744,
+      "time": "02:59:04",
+      "text": "0.1做碎了什么 0.1"
+    },
+    {
+      "t": 10754,
+      "time": "02:59:14",
+      "text": "哪个呀 这个这我知道啊"
+    },
+    {
+      "t": 10762,
+      "time": "02:59:22",
+      "text": "但是这个不影响"
+    },
+    {
+      "t": 10779,
+      "time": "02:59:39",
+      "text": "这个那这也太逆天了 哎我先下了 我先下了 睡了睡了 那这个有点逆天了"
+    }
+  ],
+  "source_sha256": "932c7d3accccce27c2ad20188045e8daf591c54c9eff244e9fbdb28f0d3d73aa"
+}

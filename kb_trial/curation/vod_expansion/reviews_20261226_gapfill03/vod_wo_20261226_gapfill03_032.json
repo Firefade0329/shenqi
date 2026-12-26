@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_032",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "a681962fb3e10f76c5fcbe12b14a5acb35b50b2ec3d35a0698a4624b396addff",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3展示PV里，史都华德从62S15帧到66S18帧间隔三次攻击，共123帧，攻击间隔是41帧",
+      "verdict": "reject",
+      "reason": "从宣传视频逐帧估出来的读数，主播自己说视频糊、「没有太高的说服力」「我那个也不是很严格」，只用来猜测 PV 之后改过数值；不是游戏内实测。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

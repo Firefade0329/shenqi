@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_057",
+ "stem": "BV1wPuG6aEyY_p2_40722629133",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "e126d3c849699e5a06b634872ec5dd701fa1fd44634e948db4c41a77ac0be160",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "实测塞雷娅在桃子部署后99帧开技能，中间有一次在下一秒的九帧就直接出奶，说明卡到了塞雷娅的索敌帧；这是唯一一个例外，之后仍是两秒奶一次。",
+   "verdict": "reject",
+   "reason": "是 vod_wo_20261226_gapfill03_053:c01 那个推导的实测结果，结论相同；第 99 帧开技能、只提前一口、之后仍两秒一口，都已写进那一条的条件和佐证引文。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "实测塞雷娅在桃子部署后99帧开技能，回血先按十、八、九帧循环，每两秒一次；树的出伤帧延后一帧之后，循环变成十、十一、九帧。",
+   "verdict": "reject",
+   "reason": "只是这一次测试里逐口读到的回血帧个位（十、八、九变成十、十一、九），换部署帧就不同，别人无法直接用。背后的规律（第 11 次烫伤起出伤帧延后一帧）已由 vod_wo_20261226_gapfill03_051:c01 收录。读数本身与推导吻合，没有矛盾。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

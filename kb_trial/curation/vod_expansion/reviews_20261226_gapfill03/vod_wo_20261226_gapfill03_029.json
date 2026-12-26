@@ -1,0 +1,52 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_029",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "e0aee39b11cd7b8924f566a72712e3f46113bfb4646849ac0760ec37c88a88f1",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "缇缇三技能没有「每一次攻击都优先攻击未沉睡的目标」这种特殊索敌，不会因此每次攻击都转火。",
+      "subject": "缇缇三技能的索敌",
+      "condition": "缇缇三技能期间攻击敌人时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "每一次攻击都优先攻击未沉睡的目标",
+          "t_start": 6000,
+          "t_end": 6006
+        },
+        {
+          "text": "可惜了啊 这个技能并没有这种特殊索敌",
+          "t_start": 6006,
+          "t_end": 6019
+        },
+        {
+          "text": "总伤最高的理想 其实每一其实是每1A都转火对吧",
+          "t_start": 5994,
+          "t_end": 6000
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "三技能主要是控奶",
+          "t_start": 6019,
+          "t_end": 6024
+        }
+      ],
+      "reason": "主播明确否定三技能有这种索敌，「转火」来自上一句。库内没有缇缇三技能本体攻击索敌的条目（fc1:索敌-28-6 讲的是传染的索敌）。 交审前依据检查：「为了让更多敌人入睡」原话没有；「转火」只在佐证里。按原话改写并把转火一句放进引文。",
+      "limitations": [
+        "主播没说这一条是实测还是看技能描述得出"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

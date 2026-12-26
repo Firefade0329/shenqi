@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_063",
+ "stem": "BV1wPuG6aEyY_p3_40728658768",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "96fa5edcdce34458d2b27e3db6ab3a4bd5dea0d06c2185d98014cfc6c5ff12ef",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "当晚重测珊比左右拉，停的距离很明显不对：敌人到距离格子还有0.1距离的时候就停了。",
+   "verdict": "reject",
+   "reason": "0.1 格是当场目测，已被后来的说法取代：9 月 12 日录播（BV1qReG6XE6W P3，59:42 到 59:51）回顾时改说「左右拉的时候 还差0.2的时候」「额就已经停了」，并说有一个半身宽数据，调零查过确实有。库内 qq_expansion:w001789:c02（水平方向落点不可通行时停在地块边缘外 0.2 格）和 qq_expansion:w001585:c01（落点设为格子边缘加半身宽）已经收录更准确的结论。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "当晚重测珊比向上拉，九帧出伤、12帧进范围、13帧往上动，和当天九点直播在七杠18测的相比都没有变。",
+   "verdict": "reject",
+   "reason": "只是与当天早些时候的测试对照后说「没变」。第 9 帧出伤、第 12 帧进范围、第 13 帧往上动，对应的结论已由 vod_wo_20261226_gapfill03_060:c01 和 062:c01 收录，本句已用作 062 的佐证。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "珊比传送测试中，敌人到位之后，下一帧才可以切格子。",
+   "verdict": "reject",
+   "reason": "「到位之后」指什么只能看画面，单凭原话补不全主体；格判更新的先后已有 vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

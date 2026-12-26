@@ -1,0 +1,57 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_005",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "3f397b028362cce06d4cd8304940ccc3e3c56e5f5dda6d0dce465ec5fa313e18",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "缇缇的二技能不能无视可选性：敌人处于隐匿时，二技能的睡眠挂不上。",
+      "subject": "缇缇二技能的睡眠",
+      "condition": "敌人处于隐匿",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "不能无视隐匿 漏怪了哈 那就是不能无视可选性",
+          "t_start": 9834,
+          "t_end": 9857
+        },
+        {
+          "text": "嗯没有不能无视可选性",
+          "t_start": 9890,
+          "t_end": 9904
+        },
+        {
+          "text": "你们说这个二技能他有没有无视可选性呢",
+          "t_start": 9732,
+          "t_end": 9750
+        },
+        {
+          "text": "比如无视隐匿无敌之类的 挂上睡眠的能力",
+          "t_start": 9750,
+          "t_end": 9757
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "若缇缇已不处于二技能状态时",
+          "t_start": 8850,
+          "t_end": 8865
+        }
+      ],
+      "reason": "主播当场进关实测：隐匿的敌人没有被睡住、漏了过去，随后重复确认「没有不能无视可选性」。库内缇缇二技能的条目（qq_expansion:w001044:c01、fc1:索敌-27-6#r0、qq_expansion:w001237:c02）只讲格判和施加间隔，没有涉及可选性；backlog12–15 的回执里也没有。 交审前依据检查：引文没有「二技能」「睡眠」，后半句「睡眠挂不上」只靠佐证；佐证同属本场，改放引文。",
+      "limitations": [
+        "实测的只有隐匿这一种；对无敌、起飞等其他不可选中状态，是主播由此推出的，没有逐一测试"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

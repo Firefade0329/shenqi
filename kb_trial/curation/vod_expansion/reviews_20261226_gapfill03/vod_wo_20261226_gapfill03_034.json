@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_034",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "b5a8959b4700bab09f6267373d9de114f85b463b086fc00cdbf8915dadeac1d7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇的PV里，三技能醒来的敌人是一个传染俩",
+      "verdict": "reject",
+      "reason": "说的是上线前宣传视频里的画面，主播正是拿它说明实装后改过；实装描述写的是「周围一名其他敌人」（02:14:06、24:06–24:13），主播后面的推演也按每次传一个算，收进来会误导。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

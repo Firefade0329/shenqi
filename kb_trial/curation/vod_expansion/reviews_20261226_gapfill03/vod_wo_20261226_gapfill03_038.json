@@ -1,0 +1,108 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_038",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "1c663caf92f11a775a0b3bfc72dce29ce503de4b08784842f3671ab0e1928534",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "缇缇二技能的攻击力加成从开技能后0S11帧持续到15S12帧；15S12帧之后技能结束、可以开始回技力，所以算技能周期时要在标称的时长上再加12帧。",
+      "subject": "缇缇二技能的技能周期",
+      "condition": "从开技能起算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "技能的攻击加成从",
+          "t_start": 8878,
+          "t_end": 8884
+        },
+        {
+          "text": "从11帧0S11帧到15S12帧",
+          "t_start": 8884,
+          "t_end": 8899
+        },
+        {
+          "text": "15S12帧之后 他是可以回技力的 它的周期是",
+          "t_start": 8903,
+          "t_end": 8911
+        },
+        {
+          "text": "加12帧对15S12帧就是结束了",
+          "t_start": 8911,
+          "t_end": 8927
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "若缇缇已不处于二技能状态时",
+          "t_start": 8850,
+          "t_end": 8865
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "我的测试结果就完全不认同这个结论",
+          "t_start": 8865,
+          "t_end": 8878
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "就是他的技能大概在那个15S12帧结束",
+          "t_start": 10092,
+          "t_end": 10120
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "text": "技能周期",
+          "t_start": 3031,
+          "t_end": 3040
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "text": "对加12G",
+          "t_start": 3040,
+          "t_end": 3054
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "text": "20秒15秒的话 每35秒",
+          "t_start": 959,
+          "t_end": 981
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "text": "开技能后",
+          "t_start": 7381,
+          "t_end": 7397
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "text": "15S19帧和15S23帧",
+          "t_start": 7397,
+          "t_end": 7416
+        }
+      ],
+      "reason": "主播说明是自己的测试结果，P1 00:50:31–00:50:40 测二技能时记下的周期也是加12帧，两处一致。二技能标称20秒回转、15秒持续来自 P1 15:59。库内没有缇缇技能周期的条目。三技能是加11帧，见同批 P1 vod_wo_20261226_gapfill03_013/c01。 交审前依据检查：条件「从开技能起算」在引文、佐证里看不到，补 P1 佐证。 提交前自查：条件里的出处说明移到限制。",
+      "limitations": [
+        "主播后来说技能结束的时间时用了「大概」（02:48:12）",
+        "15S12帧只是技能结束的时间，敌人的睡眠会更晚才结束",
+        "依据是主播在缇缇上线后的实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇二技能的攻击加成从0S11帧到15S12帧，但是睡眠可以持续到15S19帧到15S23帧，与PRTS写的不处于二技能状态时取消此技能施加的全部沉睡不符",
+      "verdict": "reject",
+      "reason": "睡眠在技能结束后还持续的部分与同批 vod_wo_20261226_gapfill03_045/c01 是同一件事，保留那边；攻击力加成的起止帧并入 vod_wo_20261226_gapfill03_038/c02。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

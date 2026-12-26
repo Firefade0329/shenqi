@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_002",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "83151d3fb5f69f11262feaef01ea6804186fb7b9283f2bd11f3374f538652ad0",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇二技能开技能后13帧出睡，14帧出dot",
+      "verdict": "pending",
+      "reason": "参数对不上。(1) 出睡帧：同一行先说「11帧出睡」又说「13帧出睡」；前面 09:35 说「12帧出睡不对 13帧出睡」，02:08:40 又说「一帧开技能12帧停」（隔11帧）。主播在 BV1iFjS65EUs_p9 12:02 说过对自己和对队友的睡眠开始时间不同，11和13可能分属不同对象，但这里没说。(2) dot：「在14帧出dot」很可能是「再14帧出dot」，即13+14=27帧，与 09:54「27帧出生是同一帧」、01:02:27「三帧开27帧之后」一致，按候选写成第14帧出 dot 会是错的。需要核听 02:15:19，确认11帧和13帧各指谁，以及是「在」还是「再」。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "缇缇二技能首次出睡后每三帧索敌一次，按3N加2帧出睡",
+      "verdict": "pending",
+      "reason": "「每三帧索敌一次」与库内 qq_expansion:w001044:c01（每0.1秒挂一次睡眠、格判）重复。新增的只有「3N加二」，但字幕是「3N加二乘」「3+2帧」，也没说 N 从哪一帧算起（开技能帧还是首次出睡帧），而且11=3×3+2合得上、13合不上。需要核听 02:15:39 和 02:16:01 并看主播写下的文字。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

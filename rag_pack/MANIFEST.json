@@ -1,20 +1,20 @@
 {
  "schema_version": "rag-corpus-1.0",
- "document_count": 2847,
+ "document_count": 2874,
  "source_file": "kb_trial/curated_high_quality.json",
- "source_sha256": "3b944470b9a2745a25d94b6e516637e8d7e6d257559e490f48af36a2cd2bd49a",
- "corpus_jsonl_sha256": "b646e1214707089e71ec19034f80f279cfb785ac0ac0d4dcd0e0bbd38394bc20",
+ "source_sha256": "1026591dc3aff59c0c6e99b7a47b7b92ab75264b61b48e1e22cdb5b80a4df21f",
+ "corpus_jsonl_sha256": "9ba27a85f0eaeee1e553b7a2adbb4c5f55937c330b860b4e81fc5e2ece6c2cf3",
  "by_category": {
   "帧时序与计时器": 77,
   "寻路": 395,
   "技能特例": 86,
-  "位移": 278,
-  "状态效果": 156,
-  "伤害结算": 245,
+  "位移": 280,
+  "状态效果": 158,
+  "伤害结算": 251,
   "其他": 28,
-  "索敌": 293,
-  "帧时序": 349,
-  "拆包数据": 29,
+  "索敌": 299,
+  "帧时序": 359,
+  "拆包数据": 30,
   "干员机制": 40,
   "数值与读图": 13,
   "索敌/隐匿": 7,
@@ -443,13 +443,13 @@
   "费用条计时器": 1
  },
  "by_source_layer": {
-  "官方AI字幕": 2005,
+  "官方AI字幕": 2032,
   "云端ASR重转写(无官方字幕分P)": 28,
   "官方AI字幕+云端ASR重转写": 17,
   "QQ群聊": 797
  },
  "by_review_status": {
-  "agent_verified": 2831,
+  "agent_verified": 2858,
   "user_verified": 16
  },
  "confidence_ceiling": "text-source-supported",
