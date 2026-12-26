@@ -18,6 +18,7 @@
 export BILI_SESSDATA=...            # 只从环境变量读取，绝不写盘/打印
 python pipeline/fetch_bili.py --dry-run list              # 报告新增 BV（只读）
 python pipeline/fetch_bili.py list --write                # 并入 all_search_videos.json
+python pipeline/fetch_bili.py register BV17rp16HECP       # 投稿列表被拦时，凭已知的 BV 号或视频链接登记
 python pipeline/fetch_bili.py subtitles --new             # 已登记、尚未抓取的 BV：字幕 + 更新 inventory
 python pipeline/fetch_bili.py subtitles --new --limit 3   # 分批：本次最多 3 个 BV，余下的下次继续
 python pipeline/fetch_bili.py subtitles --recheck --limit 5  # 补查还有分P没有字幕的旧录播，从未查过的在前
@@ -27,7 +28,10 @@ python pipeline/fetch_bili.py check --recent 10           # 核对最近 10 个�
 ```
 
 - **列表**：UP 主 Lapis___（mid 592610）是多位主播共用的录播号，按关键词「神奇」走 WBI 签名的 `arc/search`。
-- **分P**：`x/player/pagelist`；标题和发布时间取自投稿清单，所以指定的 BV 须先由 `list --write` 登记。
+- **按 BV 号登记**：`register` 只请求 `x/player/pagelist`，不需要投稿列表，也不需要登录。标题由分P名里的直播标题和日期拼成，发布时间取最早一个分P的上传时间，条目带 `registered_from: "pagelist"`，没有播放量之类的字段。
+  - 分P名里要有直播间号 31229274，否则不登记；人工核对过是神奇的录播，用 `--title` 给出标题再登记。
+  - 2026-12-26 核对：4 部已登记的录播，这样推出的发布时间和投稿列表最多差 1 秒；补登记的 11 部，标题和时长与 UP 主空间页全部一致。UP 主事后改过标题的，推出来的会和页面不同。
+- **分P**：`x/player/pagelist`；标题和发布时间取自投稿清单，所以指定的 BV 须先由 `list --write` 或 `register` 登记。
 - **字幕**：`x/player/wbi/v2`（ai-zh 需登录）。无字幕的分P记 `has_subtitle: false`，留待 ASR。
   未登录时该接口返回空列表并带 `need_login_subtitle: true`，这表示「需登录」，不是「无字幕」：`subtitles` 写入前先用 `nav` 的 `isLogin` 确认登录，未登录直接停止（退出码 3，不写文件）；`--dry-run` 只显示「字幕状态未知」。
 - **观众昵称**：有的直播开着读弹幕的工具，AI 字幕会把「某某进入直播间」听写进来。落盘前由根目录的 `viewer_names.py` 把昵称逐字换成 ＊，字数和时间不变；`clean_transcripts.py` 会再遮一次，`tests/test_viewer_names.py` 检查仓库里有没有漏遮。

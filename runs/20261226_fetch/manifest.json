@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-26",
+  "runs": [
+    {
+      "tool": "pipeline/fetch_bili.py",
+      "command": "register",
+      "started_at": "2026-12-26T18:35:35+00:00",
+      "finished_at": "2026-12-26T18:36:05+00:00",
+      "args": {
+        "out": ".",
+        "dry_run": false,
+        "sleep": 3.0,
+        "cmd": "register",
+        "videos": [
+          "BV1jwU9zHE9E",
+          "BV1FmkCzEE1V",
+          "BV1FG1RzXEkg",
+          "BV1AoxW6kEbn",
+          "BV1m4xp6VEnL",
+          "BV1FBxC64ER4",
+          "BV1zTxi6eETX",
+          "BV1mmxc6JE53",
+          "BV1gCsQ6wErS",
+          "BV1UExu6GE6i",
+          "BV1cZno6pEQ2"
+        ],
+        "title": null
+      },
+      "logged_in": null,
+      "endpoints": [
+        "https://api.bilibili.com/x/player/pagelist"
+      ],
+      "requests": 11,
+      "result": {
+        "new": [
+          "BV1jwU9zHE9E",
+          "BV1FmkCzEE1V",
+          "BV1FG1RzXEkg",
+          "BV1AoxW6kEbn",
+          "BV1m4xp6VEnL",
+          "BV1FBxC64ER4",
+          "BV1zTxi6eETX",
+          "BV1mmxc6JE53",
+          "BV1gCsQ6wErS",
+          "BV1UExu6GE6i",
+          "BV1cZno6pEQ2"
+        ],
+        "known": []
+      },
+      "outputs": {
+        "all_search_videos.json": "f775f0dc79d9620868a3c9ddb369fd210d37b36501f31881399c0b55a4a46d0a"
+      }
+    },
+    {
+      "tool": "pipeline/fetch_bili.py",
+      "command": "subtitles",
+      "started_at": "2026-12-26T18:36:09+00:00",
+      "finished_at": "2026-12-26T18:40:25+00:00",
+      "args": {
+        "out": ".",
+        "dry_run": false,
+        "sleep": 3.0,
+        "cmd": "subtitles",
+        "bvids": [],
+        "new": true,
+        "recheck": false,
+        "limit": 0
+      },
+      "logged_in": true,
+      "endpoints": [
+        "aisubtitle.hdslb.com (subtitle_url)",
+        "https://api.bilibili.com/x/player/pagelist",
+        "https://api.bilibili.com/x/player/wbi/v2",
+        "https://api.bilibili.com/x/web-interface/nav"
+      ],
+      "requests": 86,
+      "result": {
+        "bvids": [
+          "BV1jwU9zHE9E",
+          "BV1FmkCzEE1V",
+          "BV1FG1RzXEkg",
+          "BV1AoxW6kEbn",
+          "BV1m4xp6VEnL",
+          "BV1FBxC64ER4",
+          "BV1zTxi6eETX",
+          "BV1mmxc6JE53",
+          "BV1gCsQ6wErS",
+          "BV1UExu6GE6i",
+          "BV1cZno6pEQ2"
+        ],
+        "unchanged": []
+      },
+      "outputs": {
+        "subtitle_inventory.json": "1369a789a16e9ff7ebefda145621700ebe076ec22a9ae36673b751fa688ff2a2",
+        "subtitles/BV1AoxW6kEbn_p1_43234361528.json": "e858769a8f13dfa980dc3fbb613b542dcd3aed1cbe97d5f8f76f6ad9fc7de023",
+        "subtitles/BV1AoxW6kEbn_p2_43236066321.json": "0dfa6aae4687eedc370f761bb46314101e8de246fd4c0d2aad73767bbbf7d9cd",
+        "subtitles/BV1FBxC64ER4_p1_43202970651.json": "1c7f141c76b9583a30b7d331948a088410260f5d27d45d886b6bbf9e3c26b66b",
+        "subtitles/BV1FBxC64ER4_p2_43205986835.json": "d2e7fa63e8bcb839ac228766623fc921a3a4cd87bd8217f0e0c934d246cc5626",
+        "subtitles/BV1FBxC64ER4_p4_43211820325.json": "2cbe4d58a1a075819929331087f4a20df0902779ca8e5fd80ca55488f30541dc",
+        "subtitles/BV1FBxC64ER4_p5_43214964930.json": "0326af7ae6515ffd9940036c0b043f8853b3b5e66e0b8fa293e97c432111caf4",
+        "subtitles/BV1FBxC64ER4_p6_43218045622.json": "18ec03fd7eefda1f3cc78d3934bf6f44465a89efe3e37ae450d23da9b860f254",
+        "subtitles/BV1FBxC64ER4_p7_43218503371.json": "9bf73734e4c1e8a249e9d0a6356a112404d02b5fbc033179c0b5d79bfbbff39a",
+        "subtitles/BV1FG1RzXEkg_p1_44057691545.json": "2d353d07a129cd91170ac467ea4f203d4d856be468304ef1dc47e71370e53384",
+        "subtitles/BV1FG1RzXEkg_p2_44058544626.json": "31612f523695621a0dea340532b00570b730877085ca4fbe60ad2ba6650129e3",
+        "subtitles/BV1FmkCzEE1V_p1_44136468106.json": "2d29857a220396db6e88388c4d29f453897270e1912101ae2fa1b7fd092bdd75",
+        "subtitles/BV1FmkCzEE1V_p2_44137057714.json": "c06468f26e146c8f3f617b9475c589b318f16cfebe8224fd7ce1f5d8169b7ae9",
+        "subtitles/BV1FmkCzEE1V_p3_44137122044.json": "a215f9b6dd7868ab4f2f058a52f2f6c014bab3e57def0eaf27e3107b22c84277",
+        "subtitles/BV1FmkCzEE1V_p4_44137447894.json": "c1168a12c522f85b383e6175bd7f238ac869a75aa89eeadc06fc8014cb208419",
+        "subtitles/BV1FmkCzEE1V_p5_44140596305.json": "9f757f7dcdbf3f63b2f1ab400c713927df5908cb197ee74cb528edc9878f41e0",
+        "subtitles/BV1FmkCzEE1V_p6_44143411982.json": "db68fdd7fd62c73be936ad1ecb05e5c945b2c4c3a31ecd3e1e196c70bf03c9e3",
+        "subtitles/BV1UExu6GE6i_p1_43104601696.json": "30f9f2fb1d2be3be73cce5566842d13c60422d56c8a06133f1c496aaf42b2a82",
+        "subtitles/BV1UExu6GE6i_p2_43106829180.json": "88c81fae19a8e5b1397e3c1f17578c71245b9eff577b758aeee98f86d4f5d831",
+        "subtitles/BV1cZno6pEQ2_p1_43077665203.json": "6391903c605a77d7c12669a3a2db570679f7aa3227d276f5dc15246fb70d7445",
+        "subtitles/BV1cZno6pEQ2_p2_43078451414.json": "c0630aedf8f99bc009a9f82b35747d8261f61560b68066a4ae8c2c878a40ba9d",
+        "subtitles/BV1cZno6pEQ2_p3_43079043024.json": "b824470f1411427586c79022cb5e798b872a24ed77adb4cb060e9e3386a00e80",
+        "subtitles/BV1cZno6pEQ2_p4_43080944192.json": "542849cdd34f232f0a04130d7db41aac3eca929099d168a429848529b0ccdb54",
+        "subtitles/BV1cZno6pEQ2_p5_43081206551.json": "9dc8d205279deb2a0e3e0994696aa9f78d650173b61fc50c1cae29a20c866946",
+        "subtitles/BV1gCsQ6wErS_p1_43133960970.json": "e55936441f6cf630e1a164640fa01e7f731cbf29be313a4be614d87c539e5243",
+        "subtitles/BV1gCsQ6wErS_p2_43134355226.json": "80531a9b706b53f674809abff825a7cc54a808bfb7d15f638df68ef966ee3eea",
+        "subtitles/BV1jwU9zHE9E_p1_44708399811.json": "4a139c2c39ebeabf50322cd746b1354e42580f3629a3b2d035a3d27082f264ea",
+        "subtitles/BV1m4xp6VEnL_p2_43225907623.json": "39c5738866f021d5601cbdddae8ff3276de448e300b2acf84d91cc43ff3b109f",
+        "subtitles/BV1mmxc6JE53_p1_43157882264.json": "afa6cdde062ffd4d2984e32d52b06d1b587073a37dab4244955381a1f15df451",
+        "subtitles/BV1mmxc6JE53_p2_43160375191.json": "5085a2887077f18ea02bdec15cb5aa7a946e3902ee3c64f3ee2aede405192083",
+        "subtitles/BV1mmxc6JE53_p3_43161159644.json": "8541d9d4f0c1b74476d0679cab43a8242bfbf16f04ba5a4e443993e24ad3dcb0",
+        "subtitles/BV1zTxi6eETX_p1_43186586537.json": "34a7667adae960302bd5ced8d5fed0fa361af450ce1cea2b201d6e2cd917dada",
+        "subtitles/BV1zTxi6eETX_p2_43187110999.json": "9780573f17b5eab5d8c747c529deee37c93e185889f0b9af83a9a67707ad2915",
+        "subtitles/BV1zTxi6eETX_p3_43189342092.json": "96d5fc75816de74a898ab08ce04ae7c4ee3d904f284f27d864d56d19b8a767bc",
+        "subtitles/BV1zTxi6eETX_p4_43190389426.json": "22d80667b13872c3da47059363195bdfa651f2cd07d48008b58bf5e09d50362f"
+      }
+    }
+  ]
+}

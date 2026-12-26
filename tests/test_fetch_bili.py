@@ -246,7 +246,7 @@ class RiskControlTest(ThreePendingVideos):
     def test_every_block_signal_stops_at_once(self):
         for argv, endpoint in ((['subtitles', '--new'], NAV), (['subtitles', '--new'], PAGELIST),
                                (['subtitles', '--new'], PLAYER), (['list', '--write'], ARC),
-                               (['check', 'BVaaa', 'BVbbb'], PAGELIST)):
+                               (['register', 'BVzzz'], PAGELIST), (['check', 'BVaaa', 'BVbbb'], PAGELIST)):
             for answer in BLOCKS:
                 with self.subTest(argv=argv, endpoint=endpoint, answer=answer):
                     self.reset()
@@ -379,7 +379,77 @@ class SingleFailureTest(RepoCase):
         self.bili.pages = {'BVzzz': [page(1, 1)]}
         before = self.tree()
         self.assertEqual(self.fetch('subtitles', 'BVzzz'), 1)
-        self.assertIn('先运行 list --write', self.err)
+        self.assertIn('先运行 list --write 或 register', self.err)
+        self.assertEqual(self.tree(), before)
+
+
+class RegisterTest(RepoCase):
+    """投稿列表被拦时，凭已知的 BV 号登记：只请求分P接口。"""
+
+    def setUp(self):
+        super().setUp()
+        self.old = video('BV1old', 1793000000)
+        self.repo([self.old], [entry(self.old, no_sub(page(1, 1)))])
+        self.bili.pages = {
+            'BV1new': [dict(page(1, 11, '31229274-20261130-190000-001-看看新干员', 7201), ctime=1796036401),
+                       dict(page(2, 12, '31229274-20261130-210000-001-看看新干员', 59), ctime=1796043600)],
+            'BV1mid': [dict(page(1, 21, '录制-31229274-20261101-190000-001-打活动'), ctime=1793530800)],
+            'BV1who': [dict(page(1, 31, '第一期'), ctime=1796036401)]}
+        self.bili.subs = {11: '字幕', 12: '字幕', 21: '字幕'}
+
+    def entries(self):
+        return json.loads((self.root / 'all_search_videos.json').read_text(encoding='utf-8'))
+
+    def test_registers_from_bv_or_link_then_fetches_without_the_list(self):
+        self.assertEqual(self.fetch('register', 'BV1mid', 'https://www.bilibili.com/video/BV1new/?p=2&vd_source=x'), 0)
+        self.assertEqual({e for e, _ in self.bili.calls}, {PAGELIST})
+        doc = self.entries()
+        self.assertEqual([v['bvid'] for v in doc['videos']], ['BV1new', 'BV1mid', 'BV1old'])   # 新→旧
+        self.assertEqual(doc['total_count'], 3)
+        self.assertEqual(doc['videos'][0], {
+            'bvid': 'BV1new', 'title': '【神祇读神奇】看看新干员│20261130直播', 'created': 1796036401,
+            'length': '121:00', 'registered_from': 'pagelist'})
+        self.assertEqual(self.fetch('subtitles', '--new'), 0)
+        self.assertEqual(self.bili.count(ARC), 0)
+        self.assertEqual([v['bvid'] for v in self.inventory()], ['BV1new', 'BV1mid', 'BV1old'])
+        self.assertEqual(self.inventory()[0]['pubdate'], 1796036401)
+
+    def test_registered_video_is_left_alone(self):
+        self.assertEqual(self.fetch('register', 'BV1new'), 0)
+        before = self.tree()
+        self.assertEqual(self.fetch('register', 'BV1new', 'BV1old'), 0)
+        self.assertEqual((self.bili.calls, self.tree()), ([], before))
+        self.bili.listing = [video('BV1new', 1796036401), self.old]
+        self.assertEqual(self.fetch('list', '--write'), 0)
+        self.assertEqual(self.tree(), before)
+
+    def test_other_rooms_need_a_checked_title(self):
+        """分P名里没有直播间号，看不出是谁的录播：不登记，也不影响同一次的其他视频。"""
+        self.assertEqual(self.fetch('register', 'BV1who', 'BV1mid'), 1)
+        self.assertIn('--title', self.err)
+        self.assertEqual(self.listed(), ['BV1mid', 'BV1old'])
+        self.assertEqual(self.fetch('register', 'BV1who', '--title', '【神祇读神奇】核对过'), 0)
+        self.assertEqual(self.entries()['videos'][0]['title'], '【神祇读神奇】核对过')
+
+    def test_bad_answers_and_input_register_nothing(self):
+        before = self.tree()
+        self.bili.pages['BV1new'][1].pop('ctime')                    # 发布时间不能猜
+        for argv in (['BV1new'], ['BV1gone'], ['https://b23.tv/abc']):
+            with self.subTest(argv=argv):
+                self.assertEqual(self.fetch('register', *argv), 1)
+                self.assertEqual(self.tree(), before)
+        with self.assertRaises(SystemExit):                          # 一个标题不能给两部录播
+            self.fetch('register', 'BV1new', 'BV1mid', '--title', 'x')
+
+    def test_blocked_midway_keeps_what_is_registered(self):
+        self.bili.rule(PAGELIST, http_error(412), bvid='BV1mid')
+        self.assertEqual(self.fetch('register', 'BV1new', 'BV1mid', 'BV1who'), 2)
+        self.assertEqual([p['bvid'] for _, p in self.bili.calls], ['BV1new', 'BV1mid'])
+        self.assertEqual(self.listed(), ['BV1new', 'BV1old'])
+
+    def test_dry_run_writes_nothing(self):
+        before = self.tree()
+        self.assertEqual(self.fetch('--dry-run', 'register', 'BV1new'), 0)
         self.assertEqual(self.tree(), before)
 
 
