@@ -19,7 +19,8 @@ append_vod_expansion.py 每次都会从批次清单重新生成 vod_expansion:* 
 规则：
   - 可以改的字段见 FIELDS。原有引文一个字都不改；需要新依据时用 add_quotes 补成佐证引文（role=corroboration）。
   - 修订后不再是用户确认过的文字，所以 user_verified 必须同时改成 agent_verified，不允许反过来。
-  - 条目当前的值必须等于清单里的 from（或已经是某一步的 to），否则说明条目被别的改动碰过，整体中止、不写盘。
+  - 每次先按条目上的记录还原到修订之前，再从头应用全部清单；还原后的值必须等于清单里的 from，
+    否则说明条目被别的改动碰过，整体中止、不写盘。
   - 每张改过的卡片带 revisions 字段：批次、日期、改动前后和原因。
 
 用法（仓库根目录）：
@@ -79,7 +80,10 @@ def set_field(entry, field, value):
     *parents, last = field.split('.')
     for key in parents:
         entry = entry[key]
-    entry[last] = value
+    if value is None:
+        entry.pop(last, None)
+    else:
+        entry[last] = value
 
 
 def timed_lines(rel, cache):
@@ -129,8 +133,11 @@ def entry_citation(quote, by_id):
 
 
 def strip(entry):
-    """去掉以前应用时加上的记录和佐证引文；改过的字段留给 apply 核对。"""
-    for rec in entry.pop('revisions', []):
+    """按记录把条目还原到修订之前。字段已经不是当时改成的文字时不动它，留给 apply 报错。"""
+    for rec in reversed(entry.pop('revisions', [])):
+        for c in rec['changes']:
+            if get_field(entry, c['field']) == c['to']:
+                set_field(entry, c['field'], c['from'])
         entry['citations'] = [c for c in entry['citations'] if not c['id'].startswith(f"{entry['id']}#revision:{rec['batch']}:")]
         entry['source_files'] = [f for f in entry['source_files'] if f not in rec.get('source_files_added', [])]
 
@@ -165,7 +172,7 @@ def apply(payload):
                     raise RevisionError(f'{where}: {m["batch"]} 的 from 与上一批改完的文字不同')
                 chain.append(c['to'])
     for (eid, field), chain in chains.items():
-        if get_field(by_id[eid], field) not in chain:
+        if get_field(by_id[eid], field) != chain[0]:
             raise RevisionError(f'{eid} 的 {field}: 当前文字和清单里的 from 不同，条目可能被别的改动碰过')
         set_field(by_id[eid], field, chain[-1])
     for eid, _ in chains:
@@ -195,7 +202,6 @@ def apply(payload):
             'entry_ids': [r['id'] for r in m['revisions']],
             'note': m.get('note', ''),
         }
-    if batches:
         payload.setdefault('field_legend', {})['revisions'] = LEGEND
     payload['entries'] = payload.pop('entries')      # entries 固定放最后
     return {m['batch']: len(m['revisions']) for m in batches}

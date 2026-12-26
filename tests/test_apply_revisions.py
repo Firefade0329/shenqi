@@ -132,6 +132,26 @@ class ApplyRevisionsTest(unittest.TestCase):
         c = self.entry('a')['citations'][1]
         self.assertEqual((c['from_entry'], c['transcript_file'], c['role']), ('c', OTHER, 'corroboration'))
 
+    def test_quote_cannot_come_from_corroboration(self):
+        self.cards[2]['citations'].append({'id': 'c#1', 'status': 'resolved_atom', 'role': 'corroboration',
+                                           'transcript_file': OTHER, 'quotes': [{'text': '佐证的话'}]})
+        self.save_cards(self.cards)
+        self.batch('r1', revision('a', change('claim', '甲', '甲1'), add_quotes=[{'from_entry': 'c', 'text': '佐证的话'}]))
+        self.assert_refused('里没有这句引文')
+
+    def test_withdrawn_or_edited_manifest_restores_original_text(self):
+        original = json.loads(self.text())['entries']
+        self.batch('r1', revision('a', change('claim', '甲', '甲1'), add_quotes=[{'transcript_file': OTHER, 't': 3723, 'text': '依据'}]))
+        self.batch('r2', revision('a', change('claim', '甲1', '甲2')), revision('c', change('claim', '丙', '丙1')))
+        self.run_main()
+        self.batch('r2', revision('a', change('claim', '甲1', '甲3')))
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual((self.entry('a')['claim'], self.entry('c')), ('甲3', self.cards[2]))
+        for name in ('r1', 'r2'):
+            (self.root / f'kb_trial/curation/revisions/{name}.json').unlink()
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual(json.loads(self.text())['entries'], original)
+
     def test_check_reports_unapplied_manifest(self):
         self.assertEqual(self.run_main('--check'), 0)
         self.batch('r1', revision('a', change('claim', '甲', '甲1')))
@@ -150,6 +170,22 @@ class ApplyRevisionsTest(unittest.TestCase):
         self.batch('r1', revision('a', change('claim', '甲', '甲1')))
         self.batch('r2', revision('a', change('claim', '甲', '甲2')))
         self.assert_refused('与上一批改完的文字不同')
+
+    def test_refuses_hand_edit_after_revision(self):
+        self.batch('r1', revision('a', change('claim', '甲', '甲1')))
+        self.run_main()
+        payload = json.loads(self.text())
+        payload['entries'][0]['claim'] = '手改的文字'
+        self.write('kb_trial/curated_high_quality.json', apply_revisions.dump(payload))
+        self.assert_refused('当前文字和清单里的 from 不同')
+
+    def test_refuses_malformed_batch(self):
+        self.batch('r1', revision('a', change('claim', '甲', '甲1')), revision('a', change('scope', 'universal', 'instance')))
+        self.assert_refused('同一条目在一个批次里出现两次')
+        self.batch('r1', revision('a', change('claim', '甲', '甲1')))
+        path = self.root / 'kb_trial/curation/revisions/r1.json'
+        path.rename(path.with_name('r9.json'))
+        self.assert_refused('batch 与文件名不同')
 
     def test_refuses_quote_not_on_that_line(self):
         for quote in ({'t': 9, 'text': '要侧面阻挡才行'}, {'t': 5, 'text': '编出来的话'}, {'t': 12, 'text': '重复的话'}):

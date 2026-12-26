@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->fadbe4ffc2ac5f2785edabed41bce990096fd61970b9c90048cfc1d32e0355f6<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->b207b1568f1f262a261adfec321a7ad87ad247053e0a797fb1c587b90db7416f<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -94,7 +94,7 @@
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
 | `review.status` | agent_verified 2338、user_verified 16 |
 | `evidence_review.status` | supported 2314、inherited_verified 40 |
-| `scope` | universal 1163、general_mechanism 590、entity_mechanism 518、instance 82、未标注 1 |
+| `scope` | universal 1162、general_mechanism 590、entity_mechanism 519、instance 82、未标注 1 |
 | 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 256、位移 247、索敌 242、伤害结算 204、状态效果 107、帧时序与计时器 77、技能特例 45、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 修订过的条目（`revisions`） | 74 |
@@ -102,8 +102,8 @@
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `fadbe4ffc2ac5f2785edabed41bce990096fd61970b9c90048cfc1d32e0355f6` |
-| 同上（CRLF 工作区口径） | `2b807351da58dbf0291b7cfc9de257264901076f3a05b3ba35f95540bceed14d` |
+| `curated_high_quality.json` sha256（LF） | `b207b1568f1f262a261adfec321a7ad87ad247053e0a797fb1c587b90db7416f` |
+| 同上（CRLF 工作区口径） | `d26a3e9c3f931f19fcb7115db84e933dd2cc9f296f9a949f2660f3e7704cd4d7` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
