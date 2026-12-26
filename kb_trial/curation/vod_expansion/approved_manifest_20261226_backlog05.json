@@ -2,7 +2,7 @@
   "schema": "vod-expansion-approved-1.0",
   "batch": "20261226_backlog05",
   "status": "approved",
-  "entry_count": 61,
+  "entry_count": 62,
   "source": {
     "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog05/",
     "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog05/",
@@ -1085,6 +1085,57 @@
           "text": "因为你想下艾拉的雷阿拉德雷五费一个",
           "t_start": 8347,
           "t_end": 8359
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_046",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "游戏的画面帧率设成120帧时，提高的只是画面的显示帧率；动画帧率不会跟着提高，仍是60，逻辑帧也不变，仍是一秒30（二倍速时一秒60）。",
+      "subject": "画面帧率120帧设置",
+      "condition": "游戏内把画面帧率设置为120帧时",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "它120帧甚至改的也不是动画 只改的只是画面播放的这个流畅度 对它只是显示的120帧",
+          "t_start": 13121,
+          "t_end": 13132
+        },
+        {
+          "text": "游戏内的画面帧率 设置动画帧率仍然是60 然后的话他那个逻辑帧的话仍然是30改的",
+          "t_start": 13132,
+          "t_end": 13145
+        },
+        {
+          "text": "你的逻辑帧率还是一秒30 逻辑帧是一秒30 二倍速 一秒60",
+          "t_start": 13155,
+          "t_end": 13168
+        }
+      ],
+      "evidence_sha256": "68a50ad76a3992ed92ca704929fc30f3eeba8b68f63bc49b87748230a8611fcf",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26）：主播在 03:38:32 到 03:39:28 回答 120 帧和索敌的关系，连说几遍只改显示，动画帧率仍是 60、逻辑帧仍是一秒 30；另两场说法相同。原来判 pending 是因为和库内群聊条目说法不同，等项目负责人定取舍；2026-12-26 已定以直播为准、标待实测，两边的 conflict 标记由下一个修订 PR 加。w000578:c01 说高帧率不改逻辑帧，没有讲动画帧，不重复。",
+      "corroboration": [
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "source_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+          "recorded_at": "2026-02-11",
+          "text": "他开的120帧是单纯画面 既不动动画帧 也不动逻辑帧",
+          "t_start": 2108,
+          "t_end": 2120
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "PC端120帧 它是显示帧率 它是显示帧率 它不是动画帧 它不是动画帧",
+          "t_start": 10623,
+          "t_end": 10638
         }
       ]
     },
