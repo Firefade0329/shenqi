@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_017",
+ "stem": "BV1kRbQ6tEG9_p1_40968521557",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "e5f2dd1a978bde9f174e695967fb622e3ff30a3d065848690515cd6dfbcc623f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "敌人的实际移速由加速度逐帧生成，避障力也是加速度的一部分，所以避障力会影响敌人的实际移速，包括实际移速的模长。",
+   "verdict": "reject",
+   "reason": "重复：fc1:寻路-7-0#r0（加速度＝寻路力＋避障力）、fc1:寻路-16-3#r10（两者综合作用才是实际移动）、fc1:寻路-14-16#r5 已涵盖。「包括模长」只是答弹幕时的一句延伸，举的例子就是 017/c02 的停驻敌人。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "停驻中的敌人也可以由避障力生成实际移速。",
+   "verdict": "reject",
+   "reason": "重复：fc1:寻路-15-4#r3 已写明罚站（停驻）状态下的敌人会由避障力驱动缓慢移动，fc1:寻路-16-3#r6 给出了目标方向为零时避障力的算法。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

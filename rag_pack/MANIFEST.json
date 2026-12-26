@@ -1,18 +1,18 @@
 {
  "schema_version": "rag-corpus-1.0",
- "document_count": 2900,
+ "document_count": 2911,
  "source_file": "kb_trial/curated_high_quality.json",
- "source_sha256": "9c3d1d46cdf05fea5318f1149ebaebb97c902c85f583fe71bdf4f7ba78cdef95",
- "corpus_jsonl_sha256": "1252336e0078f4aede758123dc98d765e5f01226ee70b269579ca694a2e9b466",
+ "source_sha256": "c218f4a82b64f2c1a3eb4c31e0f1821f960922aa494efb72e31cad2031bb0b08",
+ "corpus_jsonl_sha256": "79c683d92eb6731316aea504417ee122fd900efeeb14cd8e54b0f11757639651",
  "by_category": {
   "帧时序与计时器": 77,
-  "寻路": 398,
+  "寻路": 405,
   "技能特例": 87,
-  "位移": 286,
+  "位移": 289,
   "状态效果": 158,
   "伤害结算": 255,
   "其他": 28,
-  "索敌": 302,
+  "索敌": 303,
   "帧时序": 368,
   "拆包数据": 30,
   "干员机制": 40,
@@ -443,13 +443,13 @@
   "费用条计时器": 1
  },
  "by_source_layer": {
-  "官方AI字幕": 2058,
+  "官方AI字幕": 2069,
   "云端ASR重转写(无官方字幕分P)": 28,
   "官方AI字幕+云端ASR重转写": 17,
   "QQ群聊": 797
  },
  "by_review_status": {
-  "agent_verified": 2884,
+  "agent_verified": 2895,
   "user_verified": 16
  },
  "confidence_ceiling": "text-source-supported",

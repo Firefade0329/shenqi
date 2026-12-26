@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_019",
+ "stem": "BV1kRbQ6tEG9_p1_40968521557",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "2bfc4522b6f4ab1179325bde140814b17a4135bde66016db8414cd1ab574226b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "陷阱师的陷阱判定敌人用的是格判：敌人的坐标唯一归属于一个格子，没有要额外加上的敌人半径。",
+   "verdict": "reject",
+   "reason": "重复：qq_expansion:w000901:c01（格判看敌人所属格，举例就是陷阱师）、w000480:c02（陷阱师地雷按判定格）、w001018:c01 和 fc1:其他-3-19#r0 已涵盖；「没有半径」是格判定义的推论。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

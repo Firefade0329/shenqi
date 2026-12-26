@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_025",
+ "stem": "BV1kRbQ6tEG9_p2_40971603028",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "72e947f4a582c2399b0448f8ba1595dd23de09a47a3dd33a80f9363a7db2ae36",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "物理碰撞箱在上下方向上是不对称的，这种上下不对称比较普遍，并且按照不同的设置去确定。",
+   "verdict": "reject",
+   "reason": "重复：qq_expansion:w001364:c02 已给出物理碰撞箱下侧0.3、上侧0.1的不对称；「B让力」即避障力，其判定区上侧0.05、其余三侧0.45见 vod_expansion:20261226_backlog06 的 133/c01。「上下不对称比较普遍」只是概括，没有新参数。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

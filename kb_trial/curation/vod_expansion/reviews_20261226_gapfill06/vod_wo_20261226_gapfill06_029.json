@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_029",
+ "stem": "BV1kRbQ6tEG9_p3_40974353533",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "610145480a050a9334037d541dadc5e8c6354ad5d7c8459cf7042243efd45c6f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "法伤零血不死不只发生在敌人身上，干员也可以刚好不死。",
+   "verdict": "reject",
+   "reason": "重复：fc1:伤害结算-14-7#r1 来自同一段原文，已写明敌人和干员都会发生。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

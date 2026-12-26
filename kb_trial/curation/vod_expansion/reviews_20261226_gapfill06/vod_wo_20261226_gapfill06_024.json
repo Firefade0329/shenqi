@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill06_024",
+  "stem": "BV1kRbQ6tEG9_p2_40971603028",
+  "batch": "20261226_gapfill06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:21:37Z",
+  "source_sha256": "3766fa8c3458131897dee50966dd633ad20941694fd01440f9eefd7b9ee8fafb",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "只看影子判断敌人在上下方向属于哪一格会看错：敌人的影子比实际坐标低0.2格，影子看上去已经在下面一格时，敌人实际可能还在上面那一格。",
+      "subject": "敌人的影子与所属格",
+      "condition": "判断敌人在上下方向上属于哪一格；影子的偏移按一般敌人计",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "就是说这个影子比自己的实际坐标是偏下 0.2格的",
+          "t_start": 5372,
+          "t_end": 5386
+        },
+        {
+          "text": "就是他影子就是比做自己坐标偏下0.2格的 所以在上下坐标的话就是没有经验 就是看不准他在哪一格的",
+          "t_start": 5432,
+          "t_end": 5447
+        },
+        {
+          "text": "你觉得这个小兵现在在哪个格子 在底下 这个格子还是顶上这个格子 他在顶上这个格子啊",
+          "t_start": 5362,
+          "t_end": 5372
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "text": "完全都是鹰角呃 手拉的东西真歪起来的话 那可以歪的毫无道理",
+          "t_start": 5414,
+          "t_end": 5432
+        },
+        {
+          "stem": "BV1iFjS65EUs_p4_39345128902",
+          "text": "但是的话他的影子要偏向0.2格",
+          "t_start": 1010,
+          "t_end": 1022
+        }
+      ],
+      "reason": "0.2格这个数库内已有（qq_expansion:w001022:c01 末尾「影子在坐标偏下0.2左右」，讲的是酒神牢笼），这里保留的新内容是由此造成的判格误差，主播用画面上的小兵当场举例。 交审前依据检查：「影子看上去在下面一格，敌人实际在上面那一格」只有佐证支撑。那是主播在本卡 STEM 里当场指着画面说的，加进引文。",
+      "limitations": [
+        "影子和贴图的偏移由官方逐个设置，个别敌人可能偏得更多或方向不同。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "敌人的影子不是投影，也不是光照模型生成的，本质上是个贴图；贴图和影子离自己的坐标多远完全由鹰角设置。",
+      "verdict": "reject",
+      "reason": "重复：fc1:其他-3-22#r1 来自同一段原文（影子不是投影、不是光照模型生成，本质是贴图）。偏移由官方逐个设置，见 vod_expansion:20261226_backlog06 的 139/c01，未入库的 backlog13 的 048/c01 也讲了。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

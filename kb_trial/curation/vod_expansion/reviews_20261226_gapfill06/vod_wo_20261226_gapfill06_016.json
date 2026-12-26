@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_016",
+ "stem": "BV1kRbQ6tEG9_p1_40968521557",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "450600a0dcaafd8cca31411e378593942f64057c8810402111edb2afd3cf1595",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "例题敌人的寻路帧是1333＋停驻61＝1394帧，即46秒14帧；从第三帧之后开始动，所以在46秒17帧进门，和主播的实测结果一致，主播中途算出的1334帧次是记错了。",
+   "verdict": "reject",
+   "reason": "同一道例题的最终答案（46秒17帧进门），只对这一条路线有用。「算出的结果和实测一致」已作为佐证引文写进 013/c01 和 020/c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
