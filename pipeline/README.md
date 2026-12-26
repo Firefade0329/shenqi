@@ -30,7 +30,9 @@ python pipeline/fetch_bili.py check --recent 10           # 核对最近 10 个�
 - **分P**：`x/player/pagelist`；标题和发布时间取自投稿清单，所以指定的 BV 须先由 `list --write` 登记。
 - **字幕**：`x/player/wbi/v2`（ai-zh 需登录）。无字幕的分P记 `has_subtitle: false`，留待 ASR。
   未登录时该接口返回空列表并带 `need_login_subtitle: true`，这表示「需登录」，不是「无字幕」：`subtitles` 写入前先用 `nav` 的 `isLogin` 确认登录，未登录直接停止（退出码 3，不写文件）；`--dry-run` 只显示「字幕状态未知」。
-- **观众昵称**：有的直播开着读弹幕的工具，AI 字幕会把「某某进入直播间」听写进来。落盘前由根目录的 `viewer_names.py` 把昵称逐字换成 ＊，字数和时间不变；`clean_transcripts.py` 会再遮一次，`tests/test_viewer_names.py` 检查仓库里有没有漏遮。读弹幕的「某某说」没有固定格式，脚本认不出来，提炼时发现了要手工遮。
+- **观众昵称**：有的直播开着读弹幕的工具，AI 字幕会把「某某进入直播间」听写进来。落盘前由根目录的 `viewer_names.py` 把昵称逐字换成 ＊，字数和时间不变；`clean_transcripts.py` 会再遮一次，`tests/test_viewer_names.py` 检查仓库里有没有漏遮。
+  - 遮到的分P和条数会打印，并记进运行记录的 `masked_viewer_names`。**条数大于 0 时，提交前先人工看这个分P里的「某某说」**：它没有固定格式，脚本认不出来，提交了就公开了。在 `subtitles/` 里把昵称逐字换成 ＊，再重跑 `clean_transcripts.py`。
+  - 自动遮会连带遮掉紧挨着的主播短句（报帧数、指位置之类），拿现有的四个分P比，自动比人工多遮了 128 条。提炼时遇到大片 ＊，可以把这个分P重新抓取到临时目录（`--out`）对照。
 - **字幕状态**：`has_subtitle: true` 为有字幕；`false` 且有 `subtitle_checked_at`（写下这条记录时在登录状态下查询的日期）为确认无字幕；`false` 且没有该字段为未检查。需要登录时整次运行停止，不改记录。各状态的数量由 `tools/stats.py` 写入文档。
 - **分批与续跑**：`list --write` 先登记全部新增 BV；`subtitles --new` 处理「投稿清单里有、`subtitle_inventory.json` 里没有」的 BV，本身不请求投稿列表，列表被拦截时也能继续抓已登记的。中断或分批后重跑即可续上，不重复已抓取的视频。每抓完一个 BV 就写一次字幕文件和 inventory，中途被拦截不会留下半成品。单个视频查询失败（已删除、不可见、网络错误、返回内容不完整）记入 `failed` 并跳过，不占 `--limit` 的名额。inventory 顺序始终跟投稿清单一致。
 - **只写有实质变化的**：新登记的视频、分P增减或换顺序、新字幕、未检查变成确认无字幕，才改数据文件。只有复查日期不同时不写（所以 `subtitle_checked_at` 不会因为空跑而更新）；唯一的例外是 `--recheck --limit N` 没查完全部时会写日期，因为下一批靠它接着查。没有改动数据文件的运行，运行记录只打印，不写入 `runs/`。

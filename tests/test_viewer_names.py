@@ -41,6 +41,14 @@ class MaskTest(unittest.TestCase):
         self.assertEqual(masked('先看费用条', '进入直播间', gap=0.5), ['先看费用条', UNNAMED])  # 中间有停顿
         self.assertEqual(masked('先看费用条', '直播间人不多'), ['先看费用条', '直播间人不多'])
 
+    def test_long_latin_name_in_the_previous_item(self):
+        name = 'made up viewer name of six'  # 26 个字符，外文昵称会被写成好几个单词
+        stars = '＊＊＊＊ ＊＊ ＊＊＊＊＊＊ ＊＊＊＊ ＊＊ ＊＊＊'
+        self.assertEqual(masked(name, '进入直播间'), [stars, UNNAMED])
+        # 后一条已经遮过、前一条漏了，也要报出来；主播的原话和数字不算
+        self.assertEqual(leaks(items(name, UNNAMED)), [0])
+        self.assertEqual(leaks(items('先看费用条', UNNAMED, '673', UNNAMED)), [])
+
     def test_length_and_input_are_unchanged(self):
         src = items('测试昵称', '进入直播间', '甲 乙进入直播间丙进入直播间')
         before = json.dumps(src)
@@ -67,6 +75,17 @@ class FetchTest(RepoCase):
         text = text.decode('utf-8') if isinstance(text, bytes) else text
         self.assertIn(MASK * 4 + ENTER, text)
         self.assertNotIn('测试昵称', text)
+        # 打印并记进运行记录，提醒提交前人工看「某某说」
+        self.assertIn('某某说', self.out)
+        self.assertEqual(self.runs()[-1]['result']['masked_viewer_names'], [{'file': 'BVaaa_p1_11.json', 'items': 1}])
+
+    def test_no_reminder_without_viewer_names(self):
+        self.repo([video('BVaaa', 300)], [])
+        self.bili.pages = {'BVaaa': [page(1, 11)]}
+        self.bili.subs = {11: '先看费用条'}
+        self.assertEqual(self.fetch('subtitles', '--new'), 0)
+        self.assertNotIn('某某说', self.out)
+        self.assertNotIn('masked_viewer_names', self.runs()[-1]['result'])
 
 
 class RepoTest(unittest.TestCase):

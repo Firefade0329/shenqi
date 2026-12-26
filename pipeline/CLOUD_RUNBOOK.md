@@ -61,6 +61,8 @@ python clean_transcripts.py && python build_glossary.py
 python tools/stats.py --write && python rag_pack/build_rag_pack.py
 ```
 
+抓取时打印了「遮掉了观众昵称」的分 P，先按 [README](README.md) 的「观众昵称」一条，把「某某说」里的昵称也遮掉，再运行上面的命令、提交。
+
 只有登记变化、没有新字幕时也要运行：统计表里有各种字幕状态的数量，不刷新 CI 会失败。
 
 已归档的字幕、逐字稿不得改写：甄选库的引文按它们逐字校验。`git diff --stat` 里出现既有的字幕或逐字稿文件时，先停下查原因。
