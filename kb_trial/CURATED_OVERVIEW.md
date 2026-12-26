@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->4819fae72eadacd5fb1782f29863550cec0994f2499d9903b13c3c1d620df7a5<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->534c431ccee01da5fca5182ff1e2deb3a6bd1659429da4df18dd7ddf67414fa6<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -92,17 +92,18 @@
 | 来源层 `source_layer` | 官方AI字幕 1512、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
 | 来源轨 `track` | vod_official 1512、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2337、user_verified 17 |
+| `review.status` | agent_verified 2338、user_verified 16 |
 | `evidence_review.status` | supported 2314、inherited_verified 40 |
-| `scope` | universal 1166、general_mechanism 590、entity_mechanism 517、instance 80、未标注 1 |
+| `scope` | universal 1162、general_mechanism 590、entity_mechanism 519、instance 82、未标注 1 |
 | 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 256、位移 247、索敌 242、伤害结算 204、状态效果 107、帧时序与计时器 77、技能特例 45、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
+| 修订过的条目（`revisions`） | 74 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `4819fae72eadacd5fb1782f29863550cec0994f2499d9903b13c3c1d620df7a5` |
-| 同上（CRLF 工作区口径） | `c0b79f0b088c47645732055252686517a70c59aa078cba26f665e4f52225ece1` |
+| `curated_high_quality.json` sha256（LF） | `534c431ccee01da5fca5182ff1e2deb3a6bd1659429da4df18dd7ddf67414fa6` |
+| 同上（CRLF 工作区口径） | `aec655ec14a232616134d7f7dbd41c8aae9c085160be3364b1c9ee44302a9796` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
@@ -155,6 +156,7 @@
 字幕本身有错字（例如把「寻路」转成「驯鹿」、「伤判」转成「商判」）。
 凡引文一律保持**原始逐字文本**、不做任何改写；能由同源上下文自证的确定讹写，
 只订正派生出的 `claim` / `subject` / `condition`，并在 `derived_text_repairs` 里记录 before/after。
+入库后又对照原文改正过的条目另有 `revisions` 字段，记录每次改动前后的全文和原因，清单在 `kb_trial/curation/revisions/`。
 
 ---
 
@@ -162,8 +164,8 @@
 
 | 状态 | 条数 | 含义 |
 | --- | --- | --- |
-| `agent_verified` | <!-- stat:agent_verified -->2337<!-- /stat --> | 代理逐条读源（文本层）后确认该句有出处支持。**不等于已证实** |
-| `user_verified` | <!-- stat:user_verified -->17<!-- /stat --> | 用户明确说过「优秀」的整卡，继承到其未被改写的规则句 |
+| `agent_verified` | <!-- stat:agent_verified -->2338<!-- /stat --> | 代理逐条读源（文本层）后确认该句有出处支持。**不等于已证实** |
+| `user_verified` | <!-- stat:user_verified -->16<!-- /stat --> | 用户明确说过「优秀」的整卡，继承到其未被改写的规则句 |
 | `auto_screened` | 0 | 本版交付集内为空；未过审的条目全部隔离在 `curated_staging.json` |
 
 `inherited_verified` 是 `evidence_review.status` 的取值，表示**本条本轮未被重读**：

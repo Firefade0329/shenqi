@@ -57,6 +57,8 @@ def collect_quotes(entry):
 def first_source_url(entry):
     """第一条录播引文的链接，带分P和秒数。分P取自逐字稿文件名 {BV}_p{分P}_{cid}。"""
     for cit in entry.get("citations", []):
+        if cit.get("role") == "corroboration":      # 佐证引文只补充依据，不是这张卡片的出处
+            continue
         m = re.match(r"(BV\w+?)_p(\d+)_", os.path.basename(cit.get("transcript_file") or ""))
         if not m:
             continue
@@ -91,11 +93,14 @@ def main():
                 "evidence_status": ev.get("status"),
                 "confidence": ev.get("confidence", "text-source-supported"),
                 "recorded_at": next(
-                    (c.get("recorded_at") for c in e.get("citations", []) if c.get("recorded_at")),
+                    (c["recorded_at"] for c in e.get("citations", [])
+                     if c.get("recorded_at") and c.get("role") != "corroboration"),
                     e.get("recorded_ym"),
                 ),
                 "source_url": first_source_url(e),
                 "quotes": collect_quotes(e),
+                **({"revisions": [{"date": r["date"], "reason": r["reason"]} for r in e["revisions"]]}
+                   if e.get("revisions") else {}),
                 "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。",
             },
         })

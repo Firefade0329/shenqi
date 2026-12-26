@@ -13,8 +13,9 @@ kb_trial/evidence.jsonl、kb_trial/docs.jsonl、kb_pilot_synth/** 等本地缓�
      任一条复核失败即整体中止，不强行并入；
   3. 按 kb_curation_build.py 相同的元数据格式写回 entry_count 与
      vod_expansion_manifest_{batch} 块，并刷新 curated_stats.json 中的计数字段；
-  4. 运行 kb_curation_quote_times.py 校准新增引文的行时间（幂等）；
-  5. 同步根目录副本 curated_high_quality.json（validate_release 要求字节一致）。
+  4. 重新应用 kb_trial/curation/revisions/ 里的修订清单（apply_revisions.py），旧卡片的改正不会丢；
+  5. 运行 kb_curation_quote_times.py 校准新增引文的行时间（幂等）；
+  6. 同步根目录副本 curated_high_quality.json（validate_release 要求字节一致）。
 
 不运行 kb_curation_evidence_apply.py（其 evidence_review_worklist.jsonl 未入库）；
 新增条目的审核状态为 loader 赋予的 review.status=agent_verified；本脚本按 QQ 扩展批次的同一口径
@@ -27,24 +28,18 @@ kb_trial/evidence.jsonl、kb_trial/docs.jsonl、kb_pilot_synth/** 等本地缓�
 之后：python tools/stats.py --write && python rag_pack/build_rag_pack.py && python tools/validate_release.py
 """
 import argparse
-import hashlib
 import json
-import subprocess
 import sys
-from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import kb_curation_vod_loader as VOD_LOADER  # noqa: E402
+sys.path.insert(0, str(ROOT / 'pipeline'))
+import apply_revisions as REVISIONS  # noqa: E402
 
 CURATED = ROOT / 'kb_trial' / 'curated_high_quality.json'
-STATS = ROOT / 'kb_trial' / 'curation' / 'curated_stats.json'
 PREFIX = 'vod_expansion:'
-
-
-def sha256(p):
-    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
 def main(argv=None):
@@ -115,32 +110,13 @@ def main(argv=None):
     payload = {k: v for k, v in cur.items() if k != 'entries'}
     payload.update(out)
     payload['entries'] = entries
-    CURATED.write_text(json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + '\n',
-                       encoding='utf-8')
-
-    rc = subprocess.run([sys.executable, 'kb_curation_quote_times.py'], cwd=ROOT,
-                        stdout=subprocess.DEVNULL).returncode
-    if rc != 0:
-        raise SystemExit('kb_curation_quote_times.py failed with code %d' % rc)
-
-    if STATS.exists():
-        entries = json.loads(CURATED.read_text(encoding='utf-8'))['entries']
-        st = json.loads(STATS.read_text(encoding='utf-8'))
-        st.update({
-            'entries': len(entries),
-            'by_review_status': dict(Counter(e['review']['status'] for e in entries)),
-            'by_source_layer': dict(Counter(e['source_layer'] for e in entries)),
-            'by_category': dict(Counter(e['category'] for e in entries).most_common()),
-            'by_scope': dict(Counter(str(e['scope']) for e in entries).most_common()),
-            'by_track': dict(Counter(e['track'] for e in entries).most_common()),
-            'source_docs': len({e['origin']['trial_doc_id'] for e in entries}),
-            'vod_expansion_appended': {b: r['loaded'] for b, r in sorted(reports.items())},
-            'output_sha256': sha256(CURATED),
-        })
-        STATS.write_text(json.dumps(st, ensure_ascii=False, indent=2, sort_keys=True), encoding='utf-8')
-    # validate_release.py requires the repo-root copy to be byte-identical
-    (ROOT / 'curated_high_quality.json').write_bytes(CURATED.read_bytes())
-    print('written: %d entries' % len(entries))
+    # vod_expansion:* 条目是从清单重新生成的，旧卡片的修订要在写盘前重新应用
+    try:
+        revised = REVISIONS.apply(payload)
+    except REVISIONS.RevisionError as err:
+        raise SystemExit('修订清单对不上，没有写盘：%s' % err)
+    written = REVISIONS.finish(payload, vod_expansion_appended={b: r['loaded'] for b, r in sorted(reports.items())})
+    print('written: %d entries, revisions re-applied: %s' % (written, json.dumps(revised)))
     return 0
 
 
