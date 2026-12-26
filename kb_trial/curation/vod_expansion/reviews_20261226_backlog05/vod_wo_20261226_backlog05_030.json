@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_030",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "1a48ef8672ed6c97b80df5cc026611c43dc345fad7f08556556577f167b44204",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望的棋子叠满三层时无视的法术抗性：有模组并满潜为39点，有模组但没有潜能为36点，没有模组也没有潜能为27点。",
+      "subject": "望的棋子（第二天赋）",
+      "condition": "棋子叠满三层",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "他这个法穿39法穿啊 当然萌新的话肯定享受不到39 最多开个模组能享受到36 甚至可能是没模组的 但是即使没有模组的话",
+          "t_start": 10037,
+          "t_end": 10049
+        },
+        {
+          "text": "享受个什么27法穿对吧",
+          "t_start": 10049,
+          "t_end": 10054
+        },
+        {
+          "text": "有的话就可以两个都吃到叠满三层",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "潜能挺厉害 这三法穿倒是还凑合",
+          "t_start": 10609,
+          "t_end": 10630
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "激活时没有一枚棋子 伤害提升10% 并且造成无视九点法考",
+          "t_start": 4206,
+          "t_end": 4257
+        }
+      ],
+      "reason": "三档数值自洽：潜能使叠满后多3点（39对36）；没有模组时每枚9点，三枚27点，与 P3 进游戏后读到的「无视九点法考（法抗）」一致。「法穿」即无视法抗。 交审前依据检查：结论和条件都写「叠满三层」，引文和佐证里都没有「三层」。",
+      "limitations": [
+        "发布当天开服前按公布的数值计算，没有进游戏实测。只有每枚9点一项后来在游戏内文案里读到。",
+        "27点原话带「什么……对吧」，语气较松，靠 P3 的每枚9点印证。",
+        "[03:30:31] 说无模组「只有30」，按每枚10点计，与27点相差的3点应是潜能，主播没有明说。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

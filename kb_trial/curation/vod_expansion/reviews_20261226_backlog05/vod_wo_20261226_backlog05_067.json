@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_067",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "a8d139aa3663dd41392a0dd90b76a60c51dda02b00b850dbca855a358a18538d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "湖光图合约里敌人的出生帧无法由玩家控制；卡路径点也不会让敌人换成别的路线，路线是绑定在敌人身上的。",
+      "verdict": "reject",
+      "reason": "「路线绑定在敌人身上」库内已有：vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_369:c01、c02（出怪配置用路线索引给敌人指定路线）。「出生帧控不了」只是反问式的一句答弹幕，没有说范围和依据，不能写成规则。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

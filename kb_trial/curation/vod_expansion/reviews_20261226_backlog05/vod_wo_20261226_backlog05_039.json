@@ -1,0 +1,72 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_039",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "2f3b3a7c2de2e3fc9e4b9345f53ce13bb5c65b55b3f1d839777a70fb3d60da34",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望三技能本身不直接造成伤害，伤害来自棋子；叠层相同时，技能期间和非技能期间部署的棋子伤害一样，总伤由触发的棋子总数决定。",
+      "subject": "望三技能",
+      "condition": "携带三技能；棋子叠层数相同",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "技能没有伤害啊 技能都是被动 是不是技能期间下和技能期间下 和非技能期间下都一样的",
+          "t_start": 11738,
+          "t_end": 11749
+        },
+        {
+          "text": "雷的总数决定总伤",
+          "t_start": 11749,
+          "t_end": 11757
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "一套技能11万",
+          "t_start": 1558,
+          "t_end": 1574
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "剩下的非技能期间下也一样",
+          "t_start": 1574,
+          "t_end": 1588
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "他只能吃两层 他的层数吃的不满",
+          "t_start": 1306,
+          "t_end": 1319
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "没有的话 那就少一个叠层的",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ],
+      "reason": "主播逐项看完技能说明后得出。跟棋上限改口后，P3 [01:14:03] 仍把非技能期部署的棋子按同样伤害计入总伤，这条没有被推翻。 交审前依据检查：「棋子叠层相同」这个前提在引文和佐证里都看不到；本场主播讲过叠层不满会影响伤害，补佐证。",
+      "limitations": [
+        "不计望自己的普攻。",
+        "依据技能说明，没有单独实测对比。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_090",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "3ca717f3cc52aaccbcfb87710cb07597b9a4c97874e1f9f0ff5ff0f3c7f1257d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望的跟棋可以放到有敌人的高台，但不优先放高台，要先把周围其他能放的格子都填满或封住才会放上去。",
+      "verdict": "reject",
+      "reason": "跟棋可以放到有敌人的高台、但排在地面格子之后，由同批 092/c01 的第一、第二优先级直接得出，不单独收。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_092/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

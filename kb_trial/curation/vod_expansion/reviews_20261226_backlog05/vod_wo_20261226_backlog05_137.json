@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_137",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "f763a99f0d29bab3316a9feea1b1f58dbf72247dd2ba7cc5cbb415d72a54f2ea",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”持续6秒。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "一共六秒钟 六秒持续的技能 六秒持续",
+          "t_start": 10899,
+          "t_end": 10919
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "持续时间六秒 这个没问题 对最近一名敌人发动十次斩击",
+          "t_start": 440,
+          "t_end": 454
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "但是可能有一秒的落地的不攻击",
+          "t_start": 10919,
+          "t_end": 10956
+        }
+      ],
+      "reason": "主播逐刀数出 6 秒。公布数值后读到持续时间六秒，说“这个没问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：漏了紧接着的保留：[10919]「但是可能有一秒的落地的不攻击」。 交审前依据检查：技能名在实体表里查不到，要注明。",
+      "limitations": [
+        "演示片段中目标没有被击倒；斩击次数增加时总时长是否变化没有说明。",
+        "主播紧接着说，六秒里可能有一秒是落地后不攻击的时间。",
+        "技能名取自官方介绍视频旁白的自动字幕，实体表没有收录技能名，写法未核对。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

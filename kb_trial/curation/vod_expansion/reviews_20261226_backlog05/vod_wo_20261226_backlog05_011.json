@@ -1,0 +1,25 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_011",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "55d659959e78dae3367bf39b13e0e5a6559c3cd9977ff7dd2a0782b6998b1a6b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望叠满39法穿时，即使敌人法抗达到100甚至无穷高，棋子也能打出0.39的伤害，一套三技能保底约4万5",
+      "verdict": "reject",
+      "reason": "「法抗先按上限100裁切、再算穿透」库内已有（vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_320:c02），0.39 只是用 004/c01 的39点代入。「保底4万5」按28枚棋子算，主播后来改为36枚，数值已过时。",
+      "duplicate_of": [
+        "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_320:c02",
+        "vod_wo_20261226_backlog05_004/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

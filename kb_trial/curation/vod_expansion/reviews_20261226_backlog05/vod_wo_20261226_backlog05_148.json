@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_148",
+  "stem": "BV1s5FHzpEXE_p2_35876572843",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "af1cd2414ab69a21539cceb755a44ce33d4110ebb386bb8d6d626e0e4283f0b5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望二技能官方演示视频中，有一个敌人确实吃到了减速，走到格子中心用了2.6秒。",
+      "verdict": "reject",
+      "reason": "宣传视频里单个敌人的一次读数，敌人没有点名。四天后实装实测减速正常生效，主播认为是宣传视频本身的问题。只描述宣传视频里的异常，不是机制。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_084/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

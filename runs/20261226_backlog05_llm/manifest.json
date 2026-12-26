@@ -1,0 +1,79 @@
+{
+  "batch": "20261226_backlog05",
+  "recordings": {
+    "BV1yaFXz3EYN": "【神奇】看看望和陈│20260210直播（P1–P3）",
+    "BV1s5FHzpEXE": "【神奇】合约结束了，看看望和陈│20260206直播（P1–P2）"
+  },
+  "stems": [
+    "BV1yaFXz3EYN_p1_35969370675",
+    "BV1yaFXz3EYN_p2_35969567370",
+    "BV1yaFXz3EYN_p3_35969827661",
+    "BV1s5FHzpEXE_p1_35876507292",
+    "BV1s5FHzpEXE_p2_35876572843"
+  ],
+  "purpose": "旧录播积压第五批：望和赤刃明霄陈上线前后的机制测算",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 149,
+    "candidates": 202,
+    "verdicts": {
+      "reject": 123,
+      "pending": 18,
+      "keep": 61
+    },
+    "converge_errors": 0,
+    "approved_entries": 61,
+    "post_review": "收尾时又剔除 21 条：16 条与同批重复，5 条是伤害估算或强度比较；提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 11 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 34 张；审核退回后删去 1 张（009/c01），改了 11 张"
+  },
+  "counts": {
+    "BV1yaFXz3EYN_p1_35969370675": {
+      "chapters": 32,
+      "claims": 56,
+      "atoms": 84
+    },
+    "BV1yaFXz3EYN_p2_35969567370": {
+      "chapters": 19,
+      "claims": 38,
+      "atoms": 48
+    },
+    "BV1yaFXz3EYN_p3_35969827661": {
+      "chapters": 16,
+      "claims": 28,
+      "atoms": 42
+    },
+    "BV1s5FHzpEXE_p1_35876507292": {
+      "chapters": 34,
+      "claims": 47,
+      "atoms": 65
+    },
+    "BV1s5FHzpEXE_p2_35876572843": {
+      "chapters": 12,
+      "claims": 20,
+      "atoms": 29
+    }
+  },
+  "notes": [
+    "BV1s5FHzpEXE 是上线前四天看宣传视频测算，BV1yaFXz3EYN 是上线当天，P1、P2 在开服前按公布数值算，P3 开服后实测；条件里分别写明。",
+    "官方介绍视频的旁白没有收，只在佐证里用来补主体。"
+  ],
+  "followups": [
+    "046/c02 动画帧率与 qq_expansion:w001984:c01 说法不同，等裁决",
+    "068/c02 避障力与 fc1:寻路-14-16#r5 说法不同，等裁决",
+    "073/c01 望的棋子伤害来源与 qq_expansion:w001983:c02 说法不同，等裁决",
+    "库内 vod_b2_562:c01 疑似写错主体和原因（858 是赤刃明霄陈满潜带模组的攻击力，与克罗希尔无关），留给修订旧条目"
+  ]
+}

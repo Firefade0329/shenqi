@@ -1,0 +1,125 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_078",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "bvid": "BV1yaFXz3EYN",
+  "recorded_at": "2026-02-11",
+  "parent_idx": 34,
+  "parent_topic": "望理想情况下总伤按44雷算",
+  "chapter": {
+    "title": "更正：跟棋上限是场上同时十个，重算望的总伤",
+    "kind": "lecture",
+    "start": 13092,
+    "end": 13841
+  },
+  "window": {
+    "start": 13602,
+    "end": 13871
+  },
+  "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1yaFXz3EYN_p2_35969567370:p34:a0:d1c9ede6",
+      "proposition": "理想情况下望的总伤应该可以按44个雷算，约18万3200。",
+      "claim_type": "derivation",
+      "category": "伤害结算",
+      "conditions": [
+        "理想情况",
+        "主播用「应该」表述"
+      ],
+      "applies_to": "望",
+      "parameters": [
+        {
+          "name": "总伤计入的雷数",
+          "value_raw": "44",
+          "value_norm": "44",
+          "unit": "无",
+          "source_span": "总商应该可以算44类"
+        },
+        {
+          "name": "总伤",
+          "value_raw": "18万3200",
+          "value_norm": null,
+          "unit": "无",
+          "source_span": "18万3200"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 13718,
+          "end": 13728,
+          "quote": "总商应该可以算44类 18万3200"
+        },
+        {
+          "start": 13756,
+          "end": 13841,
+          "quote": "嗯理想的话就是这么多了"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 13607,
+      "time": "03:46:47",
+      "text": "然后的话还剩两个雷开技能自动部署下去"
+    },
+    {
+      "t": 13615,
+      "time": "03:46:55",
+      "text": "开镜能自动部署下去 再绕后的话"
+    },
+    {
+      "t": 13622,
+      "time": "03:47:02",
+      "text": "手动部署20个"
+    },
+    {
+      "t": 13629,
+      "time": "03:47:09",
+      "text": "28加八三十六"
+    },
+    {
+      "t": 13642,
+      "time": "03:47:22",
+      "text": "应该是第一波爆发最多48雷"
+    },
+    {
+      "t": 13686,
+      "time": "03:48:06",
+      "text": "确实"
+    },
+    {
+      "t": 13718,
+      "time": "03:48:38",
+      "text": "总商应该可以算44类"
+    },
+    {
+      "t": 13722,
+      "time": "03:48:42",
+      "text": "18万3200"
+    },
+    {
+      "t": 13728,
+      "time": "03:48:48",
+      "text": "84.64"
+    },
+    {
+      "t": 13756,
+      "time": "03:49:16",
+      "text": "嗯理想的话就是这么多了"
+    },
+    {
+      "t": 13841,
+      "time": "03:50:41",
+      "text": "然后是测反伤不对 先测这个"
+    },
+    {
+      "t": 13852,
+      "time": "03:50:52",
+      "text": "他们说在这点上没法跟齐 可以啊"
+    }
+  ],
+  "source_sha256": "cbd5ca97203ea79668a50f2f6e1415c18bb9d659dd41c4b0bdd220228308cc56"
+}

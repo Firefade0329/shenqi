@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_081",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "215a34ddd98464647ccb52cac38a26fbfc9b6613e3f7d045e5875ac05d366768",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望的跟棋不影响部署：有跟棋的格子仍可以手动放雷，跟棋会被干员或召唤物顶掉。",
+      "verdict": "pending",
+      "reason": "前半句“有跟棋的格子仍可以手动放棋子”库里已有（vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c02：假棋所在位置可以放真棋），不再收。剩下的“跟棋会被干员或召唤物顶掉”出现在 05:22 行尾，紧接着主播说“是哦”“那确实”，像是读到别人的话后接受；01:06:33“牢笼生成也会把根子做掉”同样像读弹幕，前后都没有演示干员或召唤物落到跟棋格的结果。缺：核听 05:22 至 05:47 是谁的说法，以及干员或召唤物部署到跟棋所在格后跟棋是否消失的实测。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "望的跟棋和手动放的棋子特效好像不同，跟棋发黑，手动放的棋子发金。",
+      "verdict": "reject",
+      "reason": "主播原话是“好像是有区别的”，整句不确定，而且只是特效颜色的观感，不是机制规则（闸门四）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。"
+}

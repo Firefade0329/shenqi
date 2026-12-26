@@ -1,0 +1,82 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_092",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "c7f46fb4f0de7dde5ee02fd855bc7e8f9b5cb63e25c57c5f90980725ee1ad88c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望部署棋子后自动额外部署的跟棋按以下顺序选格：第一，优先地面；第二，同为地面或同为高台时，优先有敌人的格子；第三，前两项都相同时，优先不可部署的格子；第四，前三项都相同时，按上、右、下、左的顺序。不可部署的高台不会被选中。",
+      "subject": "望的跟棋",
+      "condition": "手动部署棋子后由第一天赋自动跟出的跟棋",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "第一要优先级相同地面 第二优先级如果都是地面或者都是高台 则优先有敌人的",
+          "t_start": 3727,
+          "t_end": 3740
+        },
+        {
+          "text": "如果都是高台或者都是地面 而且都有敌人或者都没有敌人 则优先不可部署的 但是不可部署的高台不可以选择",
+          "t_start": 3740,
+          "t_end": 3753
+        },
+        {
+          "text": "第四优先级 如果前三个都是一样的 那么就服从上右下左顺序优先",
+          "t_start": 3753,
+          "t_end": 3763
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "一切相同 上右下左 优先地面同地面优先 敌人同敌人优先不可部署",
+          "t_start": 2720,
+          "t_end": 2777
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "可以部署在有敌人的高台吗 不优先高台啊 你得把高台周围的所有格子封了",
+          "t_start": 3009,
+          "t_end": 3026
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "可以优先",
+          "t_start": 3603,
+          "t_end": 3610
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "第一优先级优先地面",
+          "t_start": 3840,
+          "t_end": 3855
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "庚子顺序上右下左不优先放高台",
+          "t_start": 14055,
+          "t_end": 14062
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "望在相邻部位置额外部署一枚",
+          "t_start": 12248,
+          "t_end": 12258
+        }
+      ],
+      "reason": "主播换了几张图实测后写成的完整结论，01:04:00 又按同一顺序回答了弹幕。同为高台时优先有敌人这一级在 59:48 至 01:00:03 单独补测过。原候选主体写“望的雷”，但手动棋子由玩家选格，这里说的是自动跟出的棋子，P2 的“庚子顺序”即跟棋顺序。 交审前依据检查：条件写 universal，限制却说开三技能溢出部署的棋子是否同一顺序没有说明，即只指一天赋的跟棋，把这个前提写进条件。",
+      "limitations": [
+        "开启三技能时溢出部署的棋子是否用同一顺序，原文没有单独说明。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

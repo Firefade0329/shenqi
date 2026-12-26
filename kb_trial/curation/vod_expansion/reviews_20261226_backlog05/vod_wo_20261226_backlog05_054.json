@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_054",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "dcd93b5d75f6d64f2311e087eed1d140d86a3ba7e7b5b46980c9ad0611eeb867",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "火陈（赤刃明霄陈）三技能的游龙没有碰撞次数上限和伤害触发次数上限，实际能打几次受飞行速度和碰撞条件限制，不会无限触发。",
+      "subject": "火陈三技能的游龙",
+      "condition": "技能持续期间",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "你是说伤害上限吗 碰撞次数和触发次数没有啊 没有啊",
+          "t_start": 572,
+          "t_end": 581
+        },
+        {
+          "text": "没有的话 但是再怎么样 它飞行速度在哪 碰撞的条件在哪里 再怎么样的话 他也不可能无限",
+          "t_start": 581,
+          "t_end": 591
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "龙是每拐每撞一次墙 可以打一次伤害",
+          "t_start": 532,
+          "t_end": 551
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "技能开始之前向前释放一道可转向的剑气 穿过敌人造成6%的生命值的伤害",
+          "t_start": 517,
+          "t_end": 535
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ],
+      "reason": "主播直接回答有没有上限，陈述明确。前文 08:52 说明讨论的是龙撞墙打伤害。原候选的「即使只隔一格」对应 10:01 的「异格」，字幕有误，且只是举例，未写入命题。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "limitations": [
+        "开服前按技能说明和前瞻演示回答，没有实测到某个次数来验证"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "陈的游龙不是只能打三次伤害，每撞一次墙拐弯就可以打一次伤害，地形越好打得越多。",
+      "verdict": "reject",
+      "reason": "同批重复：「每次转向判定一次伤害」由工单063 c01 更完整地表述，「不止三次、没有次数上限」由本工单 c02 表述。「地形越好打得越多」只是推论。"
+    }
+  ],
+  "review_note": "共2条候选，保留1条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

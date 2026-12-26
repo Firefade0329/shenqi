@@ -1,0 +1,64 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_063",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "7865438bc11e17dbb14aef9325a39e136c97280bccf822a3d021ba2f986125a0",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "火陈（赤刃明霄陈）三技能的游龙每转向一次，对同一个敌人只判定一次伤害；这和敌人体型无关，大体型 boss 不会被多判。",
+      "subject": "火陈三技能的游龙",
+      "condition": "游龙转向后穿过敌人时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "大体型boss是不是可以多判 不能啊",
+          "t_start": 2568,
+          "t_end": 2590
+        },
+        {
+          "text": "就是他对一个怪就只能在一次转之后 就只能判一下",
+          "t_start": 2568,
+          "t_end": 2590
+        },
+        {
+          "text": "就是他和体型大不大 其实没有关系 因为他都是一次转身撞一次嘛对吧",
+          "t_start": 2661,
+          "t_end": 2673
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "不就相当于惊蛰带了一个5000伤害的球吗 这个球在一直弹",
+          "t_start": 2542,
+          "t_end": 2550
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "转一次的话 更新一次判定的可行性",
+          "t_start": 7949,
+          "t_end": 7967
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ],
+      "reason": "主播两次明确回答，条件和结论都清楚，与 p1 02:12:29「转一次的话 更新一次判定的可行性」一致。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "limitations": [
+        "开服前按技能说明回答，没有对大体型敌人实测"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共1条候选，保留1条，排除0条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

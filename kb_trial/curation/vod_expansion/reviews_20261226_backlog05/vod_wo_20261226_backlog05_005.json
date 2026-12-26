@@ -1,0 +1,25 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_005",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "b77e336a5f144fbcd9f8f22f99eac2d8783ee2c0418874da2e189a934be69c74",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望一技能棋子使敌人停顿并每秒受到1.35倍率法术伤害、持续6.5秒，可视为跳6次伤害；攻击力756、叠满1.45倍时一颗棋子总伤约8000",
+      "verdict": "reject",
+      "reason": "6次是上线前的估算（「基本上可以视为6dot」）。同场上线后实测，P2 [03:56:49]「确实看起来是七次」、P3 [06:11]「七次伤害」，因此按6次算的「一颗约8000」也偏低，改口前的判 reject。改口后的结论在 080/c01、082/c01。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_080/c01",
+        "vod_wo_20261226_backlog05_082/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

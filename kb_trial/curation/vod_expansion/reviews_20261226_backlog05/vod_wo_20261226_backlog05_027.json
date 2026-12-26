@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_027",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "a508e4f0361cfcaa39b003afb9b7d9ace8fbb53bee2a84aad488d01e7e4eb163",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望的棋子再部署有两秒，在皮蛋哨兵的五秒窗口内充其量手动下三枚，而且棋子落下后还要间隔一段时间放出其他棋子、激活后才爆炸，因此望三技能在这五秒内输出有限",
+      "verdict": "reject",
+      "reason": "闸门4。开服前的估算，主播自己说「五秒之内能炸多少 不好说」「可能未必会特别好」，「充其量三个」只是手动部署的上限。再部署两秒这一条已在同批 006/c01。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_006/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

@@ -1,0 +1,83 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_049",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "07a6d1f941a4e1ec2822efcaa98d98535524f9c00eb577db45e01d48e08d9a27",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "卡夫卡的再部署时间为零时，每隔5秒2帧部署一次卡夫卡，可以让敌人一直处于睡眠控制中，期间一帧都不移动。",
+      "subject": "卡夫卡",
+      "condition": "卡夫卡再部署时间为零；睡眠持续5秒",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "你是零再部署的卡夫卡的话 是可以无限卡夫卡的",
+          "t_start": 13556,
+          "t_end": 13567
+        },
+        {
+          "text": "你每5S2帧放卡夫卡的话 它是可以不断控的",
+          "t_start": 13567,
+          "t_end": 13573
+        },
+        {
+          "text": "一帧都不会动 这是可以做到的",
+          "t_start": 13573,
+          "t_end": 13578
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "他的睡眠持续是从1~5S2帧",
+          "t_start": 2556,
+          "t_end": 2572
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "然后如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠",
+          "t_start": 2572,
+          "t_end": 2588
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "这一帧是他既不移动 又可以被索敌 又可以被睡眠的帧",
+          "t_start": 2588,
+          "t_end": 2595
+        }
+      ],
+      "reason": "与 BV1qArGBPEQ8_p2 的逐帧推导一致：部署后第1帧睡住，第5秒2帧睡眠结束，此时再部署，第5秒3帧再次睡住，而这一帧敌人本来就不移动。库内 trial_e2e1_011:c01 只说在睡眠结束的同一帧部署，本条补充具体间隔。",
+      "limitations": [
+        "间隔来自逐帧推导，没有看到连续循环的实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人状态机结束时有一帧不会移动，若能在索敌后立刻浮空（零帧浮空）接上，敌人就完全不会动",
+      "verdict": "reject",
+      "reason": "查重。常规控制（睡眠）结束后敌人有一帧不移动，库内已有，并注明夜半的睡眠是例外，所以不能写成所有状态机的通则。其余部分是对未上线干员的假设，主播自己补了「这个得看情况」。",
+      "duplicate_of": [
+        "vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_011:c02"
+      ]
+    },
+    {
+      "local_id": "c03",
+      "topic": "小鸟要用浮空无缝续控敌人，要么技能没有前摇，要么能索敌空中单位，再通过卡帧在敌人落地后马上再次浮空",
+      "verdict": "reject",
+      "reason": "闸门4。对未上线干员的条件式假设，有没有前摇、能不能索敌空中单位都未知。其中可复用的「浮空要等落地才能再接」已写进同批 048/c01。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_048/c01"
+      ]
+    }
+  ],
+  "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。"
+}

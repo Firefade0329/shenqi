@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_070",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "28b3c94ec653ca9c6c00a18ea9d2df8a1690245e339fff9e59bc144edf421798",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "关卡的地图数据文件里写着所有敌人路径，路径点的非整数偏移可以直接从地图文件读出，不需要靠实测。",
+      "verdict": "reject",
+      "reason": "讲的是从地图文件读取数据的办法；地图文件含路径点偏移量和敌人路线，库内已有 fc1:寻路-2-1#r0、fc1:寻路-2-1#r1、vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_369:c01。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

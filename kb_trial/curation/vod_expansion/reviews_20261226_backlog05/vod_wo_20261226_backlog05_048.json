@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_048",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "3c0b80ff672476b424bffabb7ab9a00acf1d2ba84ffdd88821f34999cad47752",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "空中单位免疫浮空，所以敌人处于浮空状态时不能再次被浮空，要等它落地后才能接下一次浮空。",
+      "subject": "浮空效果",
+      "condition": "敌人处于浮空状态",
+      "scope": "universal",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "浮空是接不了浮空 因为空中单位是免疫浮空的",
+          "t_start": 13469,
+          "t_end": 13483
+        },
+        {
+          "text": "续上落地之后马上浮空",
+          "t_start": 13600,
+          "t_end": 13615
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "让他可以那个浮空和浮空拼接起来",
+          "t_start": 13586,
+          "t_end": 13600
+        }
+      ],
+      "reason": "结论和原因都是肯定陈述。随后讨论续控时也按「落地之后马上浮空」来衔接，前后一致。库内没有相同条目。 交审前依据检查：「要等它落地后才能接下一次浮空」只在佐证里；是本场主播自己说的，提为引文。",
+      "limitations": [
+        "没有实测演示。",
+        "BV1cmaa6VEPR_p1 [01:06:10] 提到可以在龙门外环飞行兵坠落前把它浮空救下，那是出生状态机期间的情形，主播没有说明当时是否算空中单位。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

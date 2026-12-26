@@ -1,0 +1,3606 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_backlog05",
+  "status": "approved",
+  "entry_count": 61,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog05/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog05/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog05.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_004",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望二天赋的每层加成为棋子伤害提升15%、无视13点法抗；叠满三层时为1.45倍伤害、无视39点法抗。",
+      "subject": "望二天赋对棋子的加成",
+      "condition": "上线前按公布数值计算；满潜能并带模组",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "伤害提升15% 并且无视敌人13点法术抗性",
+          "t_start": 1489,
+          "t_end": 1497
+        },
+        {
+          "text": "他也就是叠层变成1.45",
+          "t_start": 972,
+          "t_end": 994
+        },
+        {
+          "text": "这个叠满变成1.45 这个叠满变成哎 他还要加呀 还要加的话 那就是39法穿",
+          "t_start": 994,
+          "t_end": 1010
+        },
+        {
+          "text": "有的话就可以两个都吃到叠满三层",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ],
+      "evidence_sha256": "aa45cb6cdda6e8e5b483510d57ff40e15403a96bc5df4bd4ee3b8e36e5715ad8",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "每层数值和叠满数值都在原文里。验算：15%×3=45%，13×3=39，相符。潜能和模组的条件由佐证引文补足：只开模组最多36，潜能再加3点法穿、把1.39提到1.45。 交审前依据检查：结论写「叠满三层」，引文里没有「三层」，只在佐证里；39点那句引文也截掉了「叠满」。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个望的36法穿倒确实很香啊 啊39了 这个39法穿确实很香啊",
+          "t_start": 4178,
+          "t_end": 4189
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "当然萌新的话肯定享受不到39 最多开个模组能享受到36",
+          "t_start": 10037,
+          "t_end": 10049
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这三法穿倒是还凑合 这个1.39到1.45 6%的增伤也还凑合",
+          "t_start": 10609,
+          "t_end": 10630
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "伤害和抗性是加在二天赋上的 不是一天赋上的",
+          "t_start": 11349,
+          "t_end": 11356
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_006",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望二技能的棋子造成攻击力5.8倍的法术伤害，并使敌人在六秒内移动速度降低50%。",
+      "subject": "望二技能的棋子",
+      "condition": "上线前按公布的技能数值",
+      "scope": "entity_mechanism",
+      "category": "技能数值",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "视频里这个580倒是对的 但是这个六秒内移动速度降低50%",
+          "t_start": 1078,
+          "t_end": 1089
+        },
+        {
+          "text": "这个5.8是对的",
+          "t_start": 1107,
+          "t_end": 1115
+        },
+        {
+          "text": "5.8减速50% 那也没什么别的了",
+          "t_start": 1178,
+          "t_end": 1190
+        },
+        {
+          "text": "主要是他是法伤 他不是物伤 他不像多萝西是物伤",
+          "t_start": 12752,
+          "t_end": 12776
+        }
+      ],
+      "evidence_sha256": "43965086429f1c54f9a93f295c3a84a8875df3a6138d51d6a3231d450311aac9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播念公布的数值，确认5.8倍与视频相符，并把50%减速写进表里。候选中的费用2和再部署2秒不并入：主播在 [03:34:08] 更正费用是模组减过的，见 044/c01。 交审前依据检查：结论写「法术伤害」，引文只有倍率，法伤只在佐证里；佐证是本场主播自己说的，提为引文。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "它乘以1.45×5.8",
+          "t_start": 1814,
+          "t_end": 1828
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "但是二技能的话是群体",
+          "t_start": 1856,
+          "t_end": 1870
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "就是这个望没有减费魔",
+          "t_start": 12790,
+          "t_end": 12805
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_007",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望三技能期间停止攻击、攻击范围扩大，棋子造成攻击力3.8倍的法术伤害；技能期间手动部署棋子时，一天赋额外部署至多三枚棋子，并消耗等量弹药。",
+      "subject": "望三技能",
+      "condition": "上线前按公布的技能文案",
+      "scope": "entity_mechanism",
+      "category": "技能数值",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "攻击力3.8倍 法伤停止 攻击范围扩大 八枚棋子超出在这里 第一天赋额外部署至多三枚棋子 并消耗等量弹药 这都没问题",
+          "t_start": 1264,
+          "t_end": 1285
+        },
+        {
+          "text": "你每你在技能期间下一个 他周围会跟一个",
+          "t_start": 12258,
+          "t_end": 12273
+        },
+        {
+          "text": "然后再跟三个 它会形成一个十字架嘛",
+          "t_start": 12273,
+          "t_end": 12285
+        }
+      ],
+      "evidence_sha256": "23b68275dc125f05d47c669b0f83c684af2992e2544c2041865b279f20d04bb3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐项核对公布文案后说「这都没问题」。「法伤停止」按「法伤，停止攻击」理解。超出持有上限的棋子会被放出去，库内已有（qq_expansion:w001181:c04），不再写入。 提交前自查：「一天赋额外部署至多三枚」漏写触发前提：要在手动部署棋子时才会额外部署（S2 [1452]「手动部署棋子时……第一天赋额外至多部署」）。原句也没有写受跟棋同时在场上限限制，085/c01 给出了这个例外。 交审前依据检查：「技能期间手动部署棋子时」才额外部署，这半句只在另一场录播的佐证里；本场主播自己也讲过，补为引文。 审核退回后修改：八枚与 143/c01 重复，从这张去掉。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望总伤少了5万 为什么少5万 是因为那个我们不算42雷 我们算28雷了",
+          "t_start": 3002,
+          "t_end": 3018
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望三技能棋子对空吗",
+          "t_start": 9881,
+          "t_end": 9895
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "手动部署棋子时 可部署在敌人所在位置 第一天赋额外至多部署",
+          "t_start": 1452,
+          "t_end": 1459
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三枚棋子并消耗等量弹药",
+          "t_start": 1459,
+          "t_end": 1465
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_010",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望三技能开启后手动下五枚棋子会消耗15个弹药，之后就可以关技能，剩下的棋子放到非技能期间下也一样；下五枚最快要8秒，因此理想情况下三技能的回转可以算作50+8=58秒。",
+      "subject": "望三技能的回转",
+      "condition": "上线前按公布数值计算；手动下的每枚棋子都额外带出三枚、消耗三个弹药（需要场上的跟棋被敌人及时触发，没有达到同时在场十枚的上限）；下完五枚就手动关技能",
+      "scope": "entity_mechanism",
+      "category": "技能回转",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "因为基本上下一个棋子消耗三个弹药 下五个棋子消耗15个弹药",
+          "t_start": 1558,
+          "t_end": 1574
+        },
+        {
+          "text": "那就可以关技能了 剩下的非技能期间下也一样 也就是说下五个棋子最快的速度是八秒 他的回转可以视为58秒",
+          "t_start": 1574,
+          "t_end": 1588
+        },
+        {
+          "text": "等于50+8回转",
+          "t_start": 1588,
+          "t_end": 1601
+        }
+      ],
+      "evidence_sha256": "7add50b96fe14fe0bfc9886fa443fe729e03bc4cb76f06f1998e9e83253a1e53",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "验算：棋子再部署2秒，五枚之间隔四次，共8秒；加上50技力，得58秒。主播在 [03:06:38] 又重复了一次。 提交前自查：漏了主播后来的改口。P3 [4553]「非要说有什么问题的话 就是这个58回转可能没有这么快」，接着 [4559] 说明原因是跟棋同时在场最多十枚。五枚手动棋子各带三枚就是十五枚，没有敌人及时触发时会顶到上限（见 085/c01、098/c02），弹药消耗不了这么快；照原样会被读成任何时候都能做到58秒。 交审前依据检查：最后半句「棋子没有被及时触发、跟棋顶到上限就没有这么快」只来自 P3 的佐证，不是本场所说，移出结论、写进条件；限制里已有 P3 的补充说明。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望总伤少了5万 为什么少5万 是因为那个我们不算42雷 我们算28雷了",
+          "t_start": 3002,
+          "t_end": 3018
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "纪利50这个盯的还算准",
+          "t_start": 1246,
+          "t_end": 1264
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "但是他本来就只有二 然后他这个再部署也只有二诶",
+          "t_start": 12805,
+          "t_end": 12818
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "非要说有什么问题的话 就是这个58回转可能没有这么快",
+          "t_start": 4553,
+          "t_end": 4559
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "跟其必须被消耗完之后 然后他才能去下新的跟旗 就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "所以如果场上没有敌人去迅速消耗跟旗的话 那么我这个弹药就没法迅速消耗到",
+          "t_start": 4573,
+          "t_end": 4590
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_016",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "酒神给敌人打出的神经损伤爆条，在酒神技能期间一条约6.6秒，非技能期间一条是10秒；非技能期间爆条更长，敌人被减攻速的时间也随之延长。",
+      "subject": "酒神的神经损伤爆条",
+      "condition": "整条爆条都处在酒神技能期间，或整条都处在非技能期间",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "就是他那个在在爆条期间的一条是6.6秒吧 但是如果是非技能期间的一条就是十秒",
+          "t_start": 2839,
+          "t_end": 2854
+        },
+        {
+          "text": "然后他就会延长这个减攻速就会多减",
+          "t_start": 2854,
+          "t_end": 2866
+        }
+      ],
+      "evidence_sha256": "bbeb76944ea839c8f151277b16fa819fd206d44655597ac6a70904cf669de2ca",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原句的6.6秒带「吧」，但另外两场录播分别给出「十秒、技能期间加速50%」和「6.6的爆条CD」，10÷1.5≈6.67，三处互相吻合。原文「在爆条期间」是口误，与后半句「非技能期间」对照应为技能期间。 提交前自查：「损伤爆条」没有写明是哪种元素损伤。同场 [3371]「他那个神经损伤会减攻速吗」，说的是神经损伤（实体表正式写法）。 交审前依据检查：条件写 universal，限制却说爆条中途技能开启或结束时时长介于两者之间，这个前提要写进条件；另外引文前半句原话是「爆条期间」，不是「技能期间」，要注明。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个酒神怎么说呢",
+          "t_start": 2810,
+          "t_end": 2814
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "不会因为什么技能结束而改变 不会因为开技能而改变",
+          "t_start": 2826,
+          "t_end": 2839
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "这个一次爆条是十秒乘以0.2 四的攻速是延后一个单位的抬手2.4秒 如果在技能期间的话 加速50%",
+          "t_start": 4670,
+          "t_end": 4686
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "那么经过6.6的爆条CD",
+          "t_start": 5519,
+          "t_end": 5532
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "因为他那个神经损伤会减攻速吗",
+          "t_start": 3371,
+          "t_end": 3381
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_017",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "望手动部署棋子时，额外跟着部署的那枚棋子来自一天赋，不是二天赋。",
+      "subject": "望的跟棋",
+      "condition": "手动部署棋子时",
+      "scope": "entity_mechanism",
+      "category": "技能机制",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "额外部署跟下去的雷是这一部分",
+          "t_start": 3163,
+          "t_end": 3178
+        },
+        {
+          "text": "是诶哦不不是二天赋 是一天赋 是这一部分一天赋的第二部分",
+          "t_start": 3178,
+          "t_end": 3190
+        },
+        {
+          "text": "这个跟其是手动部署 跟一个技能期间跟那三个不一样",
+          "t_start": 12300,
+          "t_end": 12308
+        }
+      ],
+      "evidence_sha256": "ea9c5a96a935f2f0c65a7373bd8b360ab028680225d5ecd47cde745b356abfd1",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场更正自己把一天赋写成二天赋。候选中的「最多十枚」不写入命题，主播后来更正了它的含义。 交审前依据检查：「手动部署棋子时」跟一枚，只在佐证里；是本场主播自己说的，提为引文。限制引用的 076/c01 不在库里，改指 098/c01。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望在相邻部位置额外部署一枚 最多十枚",
+          "t_start": 12248,
+          "t_end": 12258
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "不是不是这个跟其是手动部署 跟一个技能期间跟那三个不一样",
+          "t_start": 12300,
+          "t_end": 12308
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_018",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "多个敌人被酒神的牢笼拉回时，拉回后的位置带随机性，因此酒神攻击时哪个敌人是主目标、哪个是被溅射的副目标也会随机。",
+      "subject": "酒神攻击的主目标与副目标",
+      "condition": "多个敌人同时被酒神的牢笼拉回",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "他这个牢笼是有随机的 这个拉回这个拉回的距离是随机的",
+          "t_start": 3321,
+          "t_end": 3335
+        },
+        {
+          "text": "由于他距离随机 所以他的主副目标就会随机 就他他不是有建设嘛 所以就会有主目标和副目标",
+          "t_start": 3335,
+          "t_end": 3349
+        }
+      ],
+      "evidence_sha256": "df21b454f2021c3baf7e75687ab2f30013bcfff36e38ba319e29d9a9287a391f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "牢笼的随机偏移库内已有（qq_expansion:w001235:c01、w000075:c01），只保留新的部分：它会让主副目标随机。「建设」是「溅射」的误听，qq_expansion:w001236:c01 有同样的误写。这段前后以第一人称讲自己组的攻略过程（[54:27]「我和没有在这边反复的看视频」），是主播本人的话。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "他那个牢笼会拉回去吧 那个可能是一号是中标 可能是2号是中标",
+          "t_start": 2697,
+          "t_end": 2707
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_018",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "酒神攻击时，主目标受到的神经损伤更高，并且会受到法术伤害；被溅射到的副目标受到的神经损伤低一些。",
+      "subject": "酒神的攻击",
+      "condition": "一次攻击同时打到主目标和副目标",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "然后副目标受到的损伤会低一些 总目标不仅受到损伤高 而且还有法术伤害",
+          "t_start": 3349,
+          "t_end": 3363
+        }
+      ],
+      "evidence_sha256": "62c7a40ef1fef54cb4c7cfe229e9999cdc2f2f9a111df93d6d178f7c70011d43",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "只保留主副目标受到的效果不同这一结论，后面血量、攻速、打断时机的连锁影响是那一套合约轴的描述，不收。「总目标」是「主目标」的误听，与同句的「副目标」对照可知。 提交前自查：「损伤」与「法术伤害」并列，不写明是神经损伤容易被读成普通伤害。紧接着 [3371]「他损伤不同会导致他的攻速不同 因为他那个神经损伤会减攻速吗」。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "酒神这个机制真的真的很难控制酒神的操作",
+          "t_start": 3321,
+          "t_end": 3335
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "就他他不是有建设嘛 所以就会有主目标和副目标",
+          "t_start": 3335,
+          "t_end": 3349
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "然后酒神不以这个术士为主目标 他的损伤就会少",
+          "t_start": 2180,
+          "t_end": 2194
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后他损伤不同会导致他的攻速不同 因为他那个神经损伤会减攻速吗",
+          "t_start": 3371,
+          "t_end": 3381
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_019",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈三技能期间，普攻最多攻击四名敌人，对每名敌人造成三次攻击力210%的法术伤害；攻击间隔为30帧，按20秒打20次计算，对单个敌人的普攻总伤约12.5万。",
+      "subject": "赤刃明霄陈三技能的普攻",
+      "condition": "上线前按公布数值计算；攻击力858（满潜能并计入模组）、天赋1.16倍、攻速共加24（37.5÷1.24≈30帧）；不计剑气伤害和敌人法抗",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "攻击范围扩大 对四名敌人造成三次210倍率法术伤害 这都没有问题",
+          "t_start": 545,
+          "t_end": 555
+        },
+        {
+          "text": "这是858的攻击力 1.16倍的天赋 然后的话16的攻速 三技能的话 平A的伤害是12万 12万5000",
+          "t_start": 6347,
+          "t_end": 6360
+        },
+        {
+          "text": "攻击间隔是30帧 持续20秒内是20A20A的三连击打数四",
+          "t_start": 6365,
+          "t_end": 6379
+        }
+      ],
+      "evidence_sha256": "991c4463b9f28f7e0e6803772f929986a4ec26e5831dbd30094573d92670b46a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "验算：37.5÷1.24≈30帧；858×1.16×2.1×3×20≈12.5万，是单个目标的数值，没有乘四。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：条件里「计入模组」的攻击力来源没有引文；「对单个敌人」是核算得出，要写明；限制引用的 130/c01 不在库里，改写成出处时间。 审核退回后修改：条件里只写攻速加16，算不出30帧一次；补全攻速前提。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "炽刃明霄辰",
+          "t_start": 10193,
+          "t_end": 10203
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "攻击间隔是37.5比1.23",
+          "t_start": 97,
+          "t_end": 115
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "不是1.3 是1.24",
+          "t_start": 118,
+          "t_end": 121
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "770830之前是没有潜能 有模组 那么现在就是830+28是850",
+          "t_start": 212,
+          "t_end": 223
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "858×1.16是这样的东西",
+          "t_start": 228,
+          "t_end": 248
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这是30帧",
+          "t_start": 121,
+          "t_end": 124
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个模组阻挡加八的攻速",
+          "t_start": 495,
+          "t_end": 507
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_024",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "赤刃明霄陈三技能的剑气判定的是地块的高地属性；人造高台会把所在地块改写成高地，因此剑气碰到人造高台也会转向。",
+      "subject": "赤刃明霄陈三技能的剑气",
+      "condition": "上线前按地块属性推断",
+      "scope": "entity_mechanism",
+      "category": "地块判定",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "吃人造高台不这个东西判定的是高地",
+          "t_start": 7999,
+          "t_end": 8012
+        },
+        {
+          "text": "他是要把这个地块改写成高地的 它是吃的 它一定是吃的",
+          "t_start": 8012,
+          "t_end": 8028
+        }
+      ],
+      "evidence_sha256": "83b601a4193f47d6ec985ab8ce0cd2080c51f60d23e5a0f5a5ba236a6fd3b531",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「高低地属性参与火陈的龙的判定」库内已有（vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_605:c02），新的部分是它对人造高台同样生效。「这个东西」前后都在讲三技能剑气，P2 的佐证说明碰到高地后的表现是转向。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "炽刃明霄辰",
+          "t_start": 10193,
+          "t_end": 10203
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "转一次的话 更新一次判定的可行性",
+          "t_start": 7949,
+          "t_end": 7967
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "不是他是触碰到高地转圈",
+          "t_start": 2246,
+          "t_end": 2259
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_030",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望的棋子叠满三层时无视的法术抗性：有模组并满潜为39点，有模组但没有潜能为36点，没有模组也没有潜能为27点。",
+      "subject": "望的棋子（第二天赋）",
+      "condition": "棋子叠满三层",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "他这个法穿39法穿啊 当然萌新的话肯定享受不到39 最多开个模组能享受到36 甚至可能是没模组的 但是即使没有模组的话",
+          "t_start": 10037,
+          "t_end": 10049
+        },
+        {
+          "text": "享受个什么27法穿对吧",
+          "t_start": 10049,
+          "t_end": 10054
+        },
+        {
+          "text": "有的话就可以两个都吃到叠满三层",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ],
+      "evidence_sha256": "edb34edf22bb90ee96c952d9cdfca812ab42cbcf3b1566e4caaf4c8151e9b9b0",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "三档数值自洽：潜能使叠满后多3点（39对36）；没有模组时每枚9点，三枚27点，与 P3 进游戏后读到的「无视九点法考（法抗）」一致。「法穿」即无视法抗。 交审前依据检查：结论和条件都写「叠满三层」，引文和佐证里都没有「三层」。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "潜能挺厉害 这三法穿倒是还凑合",
+          "t_start": 10609,
+          "t_end": 10630
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "激活时没有一枚棋子 伤害提升10% 并且造成无视九点法考",
+          "t_start": 4206,
+          "t_end": 4257
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_031",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈三技能期间的普攻只攻击地面敌人，不能对空。",
+      "subject": "赤刃明霄陈三技能期间的普攻",
+      "condition": "上线前依据技能文案和宣传节目",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "龙对空直播说了 普攻不对空 这个直播也说了",
+          "t_start": 10335,
+          "t_end": 10344
+        },
+        {
+          "text": "这个是明确说了 就是攻击是对地的",
+          "t_start": 10360,
+          "t_end": 10373
+        }
+      ],
+      "evidence_sha256": "5a94fc8adce42c218da4297ad4e09c4166f9ee57f8c12106ea04a44846eef23d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看文案和宣传节目后当场确认，与宣传片「对数名地面敌人」的说明一致。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "技能开启后 炽刃鸣消沉会释放一道可以游走于战场的剑气",
+          "t_start": 10293,
+          "t_end": 10299
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "他的每次攻击都会对数名地面敌人造成三次",
+          "t_start": 10299,
+          "t_end": 10305
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_031",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "赤刃明霄陈三技能释放的剑气可以命中飞行单位。",
+      "subject": "赤刃明霄陈三技能的剑气",
+      "condition": "上线前依据宣传视频画面",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "但是这个这个东西很明显是对空的吧 这个龙呐 这个龙卷到了这个飞机",
+          "t_start": 10360,
+          "t_end": 10373
+        }
+      ],
+      "evidence_sha256": "efdd4353fcb6d5b6338113240c8497b65c9f5166aa57b5db753a1f9ed8d26d20",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说「不好说」，看到剑气卷到飞机后改为「很明显」，P2 再次确认「对空是视频可以看出来的」，以后说的为准。主播口中的「龙」就是剑气。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 审核退回后修改：补上线后佐证。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "技能开启后 炽刃鸣消沉会释放一道可以游走于战场的剑气",
+          "t_start": 10293,
+          "t_end": 10299
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "对空的龙 对空是视频可以看出来的",
+          "t_start": 2399,
+          "t_end": 2404
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        },
+        {
+          "stem": "BV1uQeV6yEQa_p3_41896116862",
+          "source_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+          "recorded_at": "2026-09-15",
+          "text": "因为那个boss全程都是飞天的 那个火陈只有那个龙可以撞",
+          "t_start": 5858,
+          "t_end": 5872
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_036",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "陷阱师的陷阱造成伤害时，伤害来源由官方逐个设定，可以是干员本人，也可以是陷阱自身，没有必须是哪一种的统一规则。",
+      "subject": "陷阱师的陷阱",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "鹰角是可以自由设置的 它可以设置伤害来源是望 也可以设置伤害来源是地雷",
+          "t_start": 11375,
+          "t_end": 11386
+        },
+        {
+          "text": "这个东西只有设置 只有选择",
+          "t_start": 11386,
+          "t_end": 11395
+        },
+        {
+          "text": "伤害来源只能看他怎么设置怎么写",
+          "t_start": 11409,
+          "t_end": 11420
+        }
+      ],
+      "evidence_sha256": "f19702d0c3908a8ecc694fd88c3ba5e651ab8f869c852932b7cd383d83b896a1",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播反复说明只能看实际怎么设置，P2 再次确认各个陷阱师都不一样。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "陷阱师的伤害来源",
+          "t_start": 7901,
+          "t_end": 7916
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "每个陷阱师都是不一样的",
+          "t_start": 7916,
+          "t_end": 7945
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_037",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "余的火墙附加的灼燃损伤不能由无来源伤害触发；伤害来源是召唤物的，不算无来源伤害。",
+      "subject": "余的火墙",
+      "condition": "友方的伤害穿过火墙时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "这样那就不是无来源的 你想啊 这里不是明确写了吗 那个无来源是无法触发灼燃损伤的 来源是召唤物",
+          "t_start": 11520,
+          "t_end": 11533
+        }
+      ],
+      "evidence_sha256": "830ebe8ed9b6b1c132ef9f80271febca166f13ca1c1ff33287bd117446609bde",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场读到明确写着的说明后下结论。「弟弟鱼」「鱼」指余。来源是召唤物时能否触发，主播当时不确定，P2 [32:16] 之后才肯定可以，不写进本条。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "需要吃弟弟鱼的天赋技能",
+          "t_start": 11427,
+          "t_end": 11441
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "友方单位穿过火墙 相当于5%的灼燃损伤",
+          "t_start": 11479,
+          "t_end": 11498
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "棋子能吃鱼的火枪",
+          "t_start": 1762,
+          "t_end": 1768
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_039",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望三技能本身不直接造成伤害，伤害来自棋子；叠层相同时，技能期间和非技能期间部署的棋子伤害一样，总伤由触发的棋子总数决定。",
+      "subject": "望三技能",
+      "condition": "携带三技能；棋子叠层数相同",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "技能没有伤害啊 技能都是被动 是不是技能期间下和技能期间下 和非技能期间下都一样的",
+          "t_start": 11738,
+          "t_end": 11749
+        },
+        {
+          "text": "雷的总数决定总伤",
+          "t_start": 11749,
+          "t_end": 11757
+        }
+      ],
+      "evidence_sha256": "8278306224b08d1c6e82907caf9f56d6f676063c85666ced469275d9afe31235",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐项看完技能说明后得出。跟棋上限改口后，P3 [01:14:03] 仍把非技能期部署的棋子按同样伤害计入总伤，这条没有被推翻。 交审前依据检查：「棋子叠层相同」这个前提在引文和佐证里都看不到；本场主播讲过叠层不满会影响伤害，补佐证。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "一套技能11万",
+          "t_start": 1558,
+          "t_end": 1574
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "剩下的非技能期间下也一样",
+          "t_start": 1574,
+          "t_end": 1588
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "他只能吃两层 他的层数吃的不满",
+          "t_start": 1306,
+          "t_end": 1319
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "没有的话 那就少一个叠层的",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_044",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "望的模组减少棋子的部署费用，但不减少棋子的再部署时间；棋子2秒的再部署时间是棋子自身的属性。",
+      "subject": "望的模组与棋子",
+      "condition": "上线前按公布的模组说明",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "哦这个模组是减费 但是这个模组没有减 再部署 这个再部署是他自己的 对的对的 我记错了一个东西 这个费用是减了 但是再部署是他自己的",
+          "t_start": 12848,
+          "t_end": 12862
+        },
+        {
+          "text": "他本来就只有二 然后他这个再部署也只有二诶",
+          "t_start": 12805,
+          "t_end": 12818
+        }
+      ],
+      "evidence_sha256": "f7f0acf53c8ab6847c27981ccb17f3271582ec25bb7e41c4da29ecbdc93ac449",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看模组说明后更正自己先前的「没有减费模组」，更正后的结论明确。 交审前依据检查：结论写再部署「2秒」，引文里没有数字，只在佐证里；提为引文。条件写 universal，但内容是上线前看模组说明得出的，写明。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个1.5回两个弹药再部署二 费用二没什么问题",
+          "t_start": 1107,
+          "t_end": 1115
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_044",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "艾拉的陷阱（雷）部署费用是5。",
+      "subject": "艾拉的陷阱",
+      "condition": "2026年2月直播时的版本",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "艾拉就是五 他们的费用都不一样",
+          "t_start": 12874,
+          "t_end": 12890
+        },
+        {
+          "text": "因为你想下艾拉的雷艾拉的雷五费一个",
+          "t_start": 7967,
+          "t_end": 7979
+        }
+      ],
+      "evidence_sha256": "67cafadb566d63d2cbba3f88e90ced99f2c0e991df03593291cf0f8929212f92",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。 审核退回后修改：多萝西的3费原话带「对吧」，也不知是否含减费，只留说过三次的艾拉。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "因为你想下艾拉的雷阿拉德雷五费一个",
+          "t_start": 8347,
+          "t_end": 8359
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_048",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c01",
+      "claim": "空中单位免疫浮空，所以敌人处于浮空状态时不能再次被浮空，要等它落地后才能接下一次浮空。",
+      "subject": "浮空效果",
+      "condition": "敌人处于浮空状态",
+      "scope": "universal",
+      "category": "状态效果",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "浮空是接不了浮空 因为空中单位是免疫浮空的",
+          "t_start": 13469,
+          "t_end": 13483
+        },
+        {
+          "text": "续上落地之后马上浮空",
+          "t_start": 13600,
+          "t_end": 13615
+        }
+      ],
+      "evidence_sha256": "e43096c55450b8f6f005ba41d7dd88643627bfb2ac8e309a9521156e1127c990",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "结论和原因都是肯定陈述。随后讨论续控时也按「落地之后马上浮空」来衔接，前后一致。库内没有相同条目。 交审前依据检查：「要等它落地后才能接下一次浮空」只在佐证里；是本场主播自己说的，提为引文。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "让他可以那个浮空和浮空拼接起来",
+          "t_start": 13586,
+          "t_end": 13600
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_049",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p1_35969370675",
+      "local_id": "c02",
+      "claim": "卡夫卡的再部署时间为零时，每隔5秒2帧部署一次卡夫卡，可以让敌人一直处于睡眠控制中，期间一帧都不移动。",
+      "subject": "卡夫卡",
+      "condition": "卡夫卡再部署时间为零；睡眠持续5秒",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "evidence": [
+        {
+          "text": "你是零再部署的卡夫卡的话 是可以无限卡夫卡的",
+          "t_start": 13556,
+          "t_end": 13567
+        },
+        {
+          "text": "你每5S2帧放卡夫卡的话 它是可以不断控的",
+          "t_start": 13567,
+          "t_end": 13573
+        },
+        {
+          "text": "一帧都不会动 这是可以做到的",
+          "t_start": 13573,
+          "t_end": 13578
+        }
+      ],
+      "evidence_sha256": "3b2a0829b05b9a461c1bf5d349b3e3fa7001048f2c521d1acafb7818d4d0dced",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "与 BV1qArGBPEQ8_p2 的逐帧推导一致：部署后第1帧睡住，第5秒2帧睡眠结束，此时再部署，第5秒3帧再次睡住，而这一帧敌人本来就不移动。库内 trial_e2e1_011:c01 只说在睡眠结束的同一帧部署，本条补充具体间隔。",
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "他的睡眠持续是从1~5S2帧",
+          "t_start": 2556,
+          "t_end": 2572
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "然后如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠",
+          "t_start": 2572,
+          "t_end": 2588
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "这一帧是他既不移动 又可以被索敌 又可以被睡眠的帧",
+          "t_start": 2588,
+          "t_end": 2595
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_052",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "望三技能期间，每手动部署一枚棋子会额外部署三枚，再加上一天赋本来就跟的一枚跟棋，手动棋子的周围四格会全部下满，形成十字并全部叠满层，与各枚棋子的落子顺序无关。",
+      "subject": "望三技能期间手动部署的棋子",
+      "condition": "望三技能期间；场上跟棋离同时十个的上限还有至少四个名额；弹药足够；周围四格都能放棋子",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "那我周围四个都必定下满吧对吧 我技能期间会额外下三个 我本来就能跟一个 那无论顺序如何 他都能下满 都是十字架 他就一定能打满",
+          "t_start": 504,
+          "t_end": 516
+        }
+      ],
+      "evidence_sha256": "93fbb7f6f97573c607b5acc4d2aaf377fd499e65390603b3f24a00d5deb895b4",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原句直接给出「额外三个＋本来跟一个＝周围四格下满」的结论，前一行说明前提是跟棋没到上限。「跟齐」「跟旗」是「跟棋」的同音错字。三枚额外棋子消耗弹药、四枚合成十字并叠满层，由 p1 的两段讲解佐证。跟棋上限的含义主播在同场 03:42:37 更正为场上同时最多十个；p3 24:16 起实测，接近上限时额外的几枚也跟不出来，因此条件写成要有足够名额。 交审前依据检查：「周围四格都能放棋子」没有引文或佐证，补上少一格时只多下两枚的佐证。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "是跟齐有十个上限 如果他那个跟旗的数量他永远会跟齐的话",
+          "t_start": 489,
+          "t_end": 504
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "你每你在技能期间下一个 他周围会跟一个",
+          "t_start": 12258,
+          "t_end": 12273
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后再跟三个 它会形成一个十字架嘛 然后这些都能叠满层伤害",
+          "t_start": 12273,
+          "t_end": 12285
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "第一天赋额外至多部署数枚棋子 并消耗等量弹药",
+          "t_start": 12312,
+          "t_end": 12328
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "他放在这一格少一格 这里只消耗了两枚弹药",
+          "t_start": 1221,
+          "t_end": 1234
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_054",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c02",
+      "claim": "火陈（赤刃明霄陈）三技能的游龙没有碰撞次数上限和伤害触发次数上限，实际能打几次受飞行速度和碰撞条件限制，不会无限触发。",
+      "subject": "火陈三技能的游龙",
+      "condition": "技能持续期间",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "你是说伤害上限吗 碰撞次数和触发次数没有啊 没有啊",
+          "t_start": 572,
+          "t_end": 581
+        },
+        {
+          "text": "没有的话 但是再怎么样 它飞行速度在哪 碰撞的条件在哪里 再怎么样的话 他也不可能无限",
+          "t_start": 581,
+          "t_end": 591
+        }
+      ],
+      "evidence_sha256": "92714776a5ebbd0a732be39128ea9c2bf4befaf07aa60baab537be580beec5e2",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接回答有没有上限，陈述明确。前文 08:52 说明讨论的是龙撞墙打伤害。原候选的「即使只隔一格」对应 10:01 的「异格」，字幕有误，且只是举例，未写入命题。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "龙是每拐每撞一次墙 可以打一次伤害",
+          "t_start": 532,
+          "t_end": 551
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "技能开始之前向前释放一道可转向的剑气 穿过敌人造成6%的生命值的伤害",
+          "t_start": 517,
+          "t_end": 535
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_055",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "火陈（赤刃明霄陈）三技能的游龙造成目标血量6%的伤害，保底为自身攻击力的5.8倍；攻击力为995.28时，目标血量要达到约9万6000，百分比伤害才会超过保底。",
+      "subject": "火陈三技能的游龙",
+      "condition": "上线前按公布数值计算；攻击力按858×1.16=995.28（858为满潜能并计入模组，天赋1.16倍）；血量指目标当前生命值，伤害类型为法术伤害",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "就是百分比伤害只对这个血量极高的人成立 血量低一些的话 你看这个陈呃乘6%的伤害 然后是最低是辰的5.8倍",
+          "t_start": 745,
+          "t_end": 760
+        },
+        {
+          "text": "我们可以想象一下是多少血量 可以触发这个数值 这里辰是995.28",
+          "t_start": 760,
+          "t_end": 771
+        },
+        {
+          "text": "它等于这个数乘以5.8 然后的话6%啊 9万6000血的人才可以说去触发这个",
+          "t_start": 771,
+          "t_end": 793
+        }
+      ],
+      "evidence_sha256": "97ad413319856b02a9cd8d8ea187007d7974ebc6f74bcd764e25d6fd196b5573",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "公式和数值自洽：995.28×5.8÷0.06≈96210。「当前生命值」「法术伤害」由 p3 读技能说明的一行佐证，995.28 的来历由 p1 佐证。保底倍率在四天前的直播和本场 p1 08:55 曾作 5.7，主播随后改用 5.8 并在 p1 02:24:15 说「5.8倍率没有问题」，以 5.8 为准。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「当前生命值」「法术伤害」在本场没有说，只来自别的录播里照念的技能文案，不能进结论；移到条件，结论改用本场原话的「血量」。 审核退回后修改：条件里的出处说明移到限制，补上数值前提。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "对穿过敌人 造成至少当前生命值6%法术伤害",
+          "t_start": 4905,
+          "t_end": 4917
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这是858的攻击力 1.16倍的天赋",
+          "t_start": 6347,
+          "t_end": 6360
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "5.8倍率没有问题",
+          "t_start": 8655,
+          "t_end": 8672
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "造成相当于当前生命值 6%比例的法术伤害",
+          "t_start": 10587,
+          "t_end": 10604
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_056",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "多个弹道在同一帧命中时，按弹道的创建顺序结算：先创建的先结算，后创建的后结算。火陈（赤刃明霄陈）三技能的游龙属于弹道，同样适用。",
+      "subject": "同一帧命中的多个弹道",
+      "condition": "多个弹道在同一帧命中",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "就是游龙是一个弹道 它会由弹道的创建顺序决定谁先结算",
+          "t_start": 915,
+          "t_end": 927
+        },
+        {
+          "text": "在不同的弹刀之间 一定是先创建的那个更早结算 后创建的那个更晚结算",
+          "t_start": 927,
+          "t_end": 937
+        },
+        {
+          "text": "他会按照那个呃发射的弹道的创建时间 去决定结算顺序",
+          "t_start": 1032,
+          "t_end": 1047
+        }
+      ],
+      "evidence_sha256": "4cf7a9d0cfdcb1741d427add65387379e22b794521455fd33f993b6077f25304",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用「一定」陈述，后文 17:12 复述一致。「弹刀」是「弹道」的同音错字，同段上一行即作「弹道」。库内 fc1:帧时序与计时器-70-7#r0、#r3 只说实体和部分非实体按创建顺序更新，没有点明弹道之间的先后，本条补上这一点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "同帧命中伤害的话是一个非常复杂的问题 要看他们能力之间的结算顺序",
+          "t_start": 902,
+          "t_end": 915
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_060",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "多萝西的地雷造成伤害时，伤害来源是地雷装置本身；反伤选不中装置，所以多萝西的地雷不吃反伤。",
+      "subject": "多萝西的地雷",
+      "condition": "地雷对带反伤的敌人造成伤害时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "多萝西那个来源是棋子 棋子身为装置 不被那个反伤选中",
+          "t_start": 1804,
+          "t_end": 1819
+        },
+        {
+          "text": "多萝西那个棋子不是那个伤害来源于雷 来源于地雷 所以不吃",
+          "t_start": 1925,
+          "t_end": 1936
+        }
+      ],
+      "evidence_sha256": "21ae0d107ee0a597f33ed50a25647a80ed6d52dd9ea1d924b0b28bd69bd28fcd",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两处陈述一致，原因和结论都有。原句的「棋子」指多萝西的地雷，32:05 自己改成了「地雷」。p1 03:09:55、03:12:13 说法相同。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "多洛西来源是地雷",
+          "t_start": 11395,
+          "t_end": 11409
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "召唤物就是多萝西那种召唤召唤物装置 它是不会被那个很多效果选中的 这个很多效果也就包含着反伤 他是不被选择 而不是不行",
+          "t_start": 11533,
+          "t_end": 11557
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_060",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c02",
+      "claim": "余的火墙可以选中属于装置的召唤物，而反伤不行；因此伤害来源是地雷的多萝西，仍然可以吃到火墙的效果。",
+      "subject": "余的火墙对装置类召唤物的选中",
+      "condition": "伤害来源是属于装置的召唤物",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "多萝西那种情况的话 因为它来源于地雷 所以还是可以吃火墙",
+          "t_start": 1936,
+          "t_end": 1946
+        },
+        {
+          "text": "火墙可以选中属于装置的召唤物 但是反伤不行 是这样的",
+          "t_start": 1946,
+          "t_end": 1956
+        }
+      ],
+      "evidence_sha256": "1d3078b8684c77ae2548cb7f8c40fc9afc7e21cc4ffe799e7727f6027996bb2e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以肯定句收束（「是这样的」），p1 03:11:14 也说「火墙来源是地雷也能吃」。火墙的归属由 29:22「鱼的火枪」（余的火墙，同音错字）和 p1 03:10:27「弟弟鱼的天赋技能」判断。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "棋子能吃鱼的火枪",
+          "t_start": 1762,
+          "t_end": 1768
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "火墙来源是地雷也能吃",
+          "t_start": 11474,
+          "t_end": 11479
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "友方单位穿过火墙 相当于5%的灼燃损伤",
+          "t_start": 11479,
+          "t_end": 11498
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_063",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "火陈（赤刃明霄陈）三技能的游龙每转向一次，对同一个敌人只判定一次伤害；这和敌人体型无关，大体型 boss 不会被多判。",
+      "subject": "火陈三技能的游龙",
+      "condition": "游龙转向后穿过敌人时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "大体型boss是不是可以多判 不能啊",
+          "t_start": 2568,
+          "t_end": 2590
+        },
+        {
+          "text": "就是他对一个怪就只能在一次转之后 就只能判一下",
+          "t_start": 2568,
+          "t_end": 2590
+        },
+        {
+          "text": "就是他和体型大不大 其实没有关系 因为他都是一次转身撞一次嘛对吧",
+          "t_start": 2661,
+          "t_end": 2673
+        }
+      ],
+      "evidence_sha256": "f6811500d375fa7973fd8387b0f83bca68cec8ad724afb51cf6ce9d1caa07b52",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播两次明确回答，条件和结论都清楚，与 p1 02:12:29「转一次的话 更新一次判定的可行性」一致。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "不就相当于惊蛰带了一个5000伤害的球吗 这个球在一直弹",
+          "t_start": 2542,
+          "t_end": 2550
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "转一次的话 更新一次判定的可行性",
+          "t_start": 7949,
+          "t_end": 7967
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_065",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "弧光7880合约中，上路的大盾免疫眩晕，艾拉二技能的晕雷对它无效；艾拉三技能不会降低命中，也处理不了它。因此用艾拉处理上路大盾时只能带一技能。",
+      "subject": "弧光7880合约的上路大盾与艾拉",
+      "condition": "弧光7880合约；用艾拉处理上路大盾",
+      "scope": "instance",
+      "category": "状态效果",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "只有艾拉一能处理他爱拉二的晕雷 是他是免疫眩晕的 艾拉三没有什么意义 没有减命中 只有一可以处理它",
+          "t_start": 4155,
+          "t_end": 4169
+        },
+        {
+          "text": "所以带艾拉就只能是一带 别的人的话也可能可以",
+          "t_start": 4169,
+          "t_end": 4181
+        }
+      ],
+      "evidence_sha256": "a1974679cccb90f09a8e5a105d4953d4ead604767af51af1c7c5faf427c91fbd",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播作为该合约的攻略者说明选技能的原因，理由完整，01:10:03 再次重复。「上路大盾」「7880」由佐证引文给出；艾拉一技能降低大盾命中，由几天后（2026-02-16）的合约复盘佐证。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。） 提交前自查：「大盾」是主播的口头叫法，实体表里没有这个名字，逐字稿也没有给出正式敌人名，应写明。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "过很多的处理这个上路大盾的方法",
+          "t_start": 4181,
+          "t_end": 4189
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "能讲讲7880吗",
+          "t_start": 2963,
+          "t_end": 2980
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "艾拉这个一技能在湖光中这个发挥",
+          "t_start": 12508,
+          "t_end": 12520
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "这颗是减那个大盾命中率的",
+          "t_start": 430,
+          "t_end": 445
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "大盾有眩晕抗性",
+          "t_start": 12822,
+          "t_end": 12830
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_066",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "弧光地图有重力加速机制，按敌人的面向判定，每三帧判定一次。",
+      "subject": "弧光地图的重力加速机制",
+      "condition": "弧光地图",
+      "scope": "instance",
+      "category": "位移",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "因为做个重力加速 三帧一判定他的机制有一点麻烦",
+          "t_start": 4368,
+          "t_end": 4383
+        },
+        {
+          "text": "三帧一判的这个重重力面相",
+          "t_start": 4437,
+          "t_end": 4448
+        }
+      ],
+      "evidence_sha256": "f172f928b23bfbd41764280b6b25271dd8dc93a467e4fecbdf1c0aefd9915eac",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两处原文给出同一周期，「面相」即「面向」。主播在 BV14y8269EbS_p3 说孤星也是「每三帧判定一次重力面相」，机制一致。库内只有停驻时默认面向上、起步几帧吃到加速的条目，没有判定周期。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。） 提交前自查：只写「加速」和「按面向」，没有交代哪种面向加速、哪种减速，原句 [4368]、[4437] 也没有说。孤星测试录播里说，重力向下时面向上会吃减速；另一场讲孤星时说停驻默认面向上，所以横着走的敌人起步前几帧也会吃到加速。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "但是湖光这个图终究还是有点特殊",
+          "t_start": 4427,
+          "t_end": 4437
+        },
+        {
+          "stem": "BV14y8269EbS_p3_41169782383",
+          "source_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+          "recorded_at": "2026-08-22",
+          "text": "孤星的话 那个每三帧判定一次重力面相太逆天了",
+          "t_start": 65,
+          "t_end": 76
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "重力下如果面向上的话 他就会吃减速的",
+          "t_start": 8525,
+          "t_end": 8550
+        },
+        {
+          "stem": "BV1FLvSBFEeQ_p1_35120024376",
+          "source_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+          "recorded_at": "2026-01-01",
+          "text": "他的测试环境孤星实际上即使横着走 也是可以吃到向上和向下的重力Buff的对 因为在停驻的时候默认面向上",
+          "t_start": 376,
+          "t_end": 393
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_068",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "弧光合约中，开局罚站的那名敌人行进时一点点往右偏，原因是地图文件给它设了一个右偏0.02、下偏0.14的路径点，不是触发了避障力。",
+      "subject": "弧光合约中开局罚站的敌人",
+      "condition": "弧光合约",
+      "scope": "instance",
+      "category": "寻路",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "这个吗 这并非触发避障力了 避障力并不是一点点往右",
+          "t_start": 4647,
+          "t_end": 4654
+        },
+        {
+          "text": "鹰角设置了一个右偏0.02的路径点",
+          "t_start": 4673,
+          "t_end": 4682
+        },
+        {
+          "text": "右偏0.02 然后下偏0.14",
+          "t_start": 4701,
+          "t_end": 4709
+        }
+      ],
+      "evidence_sha256": "137fef775127352b6c7746ed3d696e93449401003df63093bec66cc41a8d780f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "偏移数值读自地图文件，主播重复了三遍；敌人身份由 01:14:14 佐证，数据出处由 01:20:51、01:21:20 佐证。库内 fc1:寻路-21-5#r0 只有「路径偏移会让敌人一直歪着走」的通则，本条是具体关卡的数据。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。） 审核退回后修改：条件只留适用范围。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "开局罚站那个 你看他是不是有点斜",
+          "t_start": 4454,
+          "t_end": 4474
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "但是湖光这个图终究还是有点特殊",
+          "t_start": 4427,
+          "t_end": 4437
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个是地图数据 地图数据里边会写着所有的路径",
+          "t_start": 4851,
+          "t_end": 4859
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "0.02的偏移",
+          "t_start": 4880,
+          "t_end": 4891
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_069",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "弧光合约中有一段路线呈波浪形：敌人朝一个右偏0.24、上偏0.36的路径点走，靠到右边的墙时被避障力推开，离开后又继续朝路径点走、再次靠墙，如此反复。",
+      "subject": "弧光合约中朝该偏移路径点行进的敌人",
+      "condition": "弧光合约；按地图文件的路径点推算路线",
+      "scope": "instance",
+      "category": "寻路",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "右偏0.24 然后的话上偏0.36这样一个路径点 右偏0.24 上偏0.36在这里 然后的话他就往这个方向寻路寻路到这里",
+          "t_start": 4771,
+          "t_end": 4787
+        },
+        {
+          "text": "巡逻到这里的时候 他碰到右边的墙了 强说你往里边点 你往外点 然后他往外了 出去之后钱我不管他了 他又开始往这边走",
+          "t_start": 4806,
+          "t_end": 4818
+        },
+        {
+          "text": "这边走之后他又碰到墙了 强说你往这边点 然后他又过去了 墙不管他了 然后他又往这边走 然后强又说你往外边点",
+          "t_start": 4818,
+          "t_end": 4829
+        },
+        {
+          "text": "然后他就走了这么一个波浪寻路哎",
+          "t_start": 4829,
+          "t_end": 4835
+        }
+      ],
+      "evidence_sha256": "1147b6b4fcf663d26588ac8cad4dd70a9487ea2d89caae9340b867bd45513d00",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "过程讲得完整，偏移数值读自地图文件。「强」「钱」是「墙」的同音错字，同一行即有「墙」。墙把敌人推开就是避障力，由紧接前文的 01:17:34 佐证。库内 qq_expansion:w001836:c01、w001122:c01 只说避障力会把敌人推正或推离墙，没有反复靠墙形成波浪的情形。 （「湖光」是字幕的听写错字，同期录播 BV1VBiNBbEsA 的标题写作「备战外服弧光」，活动名统一写「弧光」，引文保持原样。）",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "你看啊 这才是触发避障力了 避障力会很快过来",
+          "t_start": 4654,
+          "t_end": 4661
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "但是湖光这个图终究还是有点特殊",
+          "t_start": 4427,
+          "t_end": 4437
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "0.24是在这个文件里写着的 这是鹰角的 这是鹰角的地图文件",
+          "t_start": 4840,
+          "t_end": 4851
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_079",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p2_35969567370",
+      "local_id": "c01",
+      "claim": "望的跟棋无法被玩家选中。",
+      "subject": "望的跟棋",
+      "condition": "玩家在局内点选跟棋时",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "evidence": [
+        {
+          "text": "这什么鬼根子无法选中",
+          "t_start": 14315,
+          "t_end": 14324
+        },
+        {
+          "text": "根子选不中",
+          "t_start": 14324,
+          "t_end": 14334
+        }
+      ],
+      "evidence_sha256": "0ad3804c274522211afe5edc84cdd2f32f9b25569843734d12c77145b1638569",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测时连续两次确认。「根子」即跟子（跟棋）。p3 00:55「根子无法撤退」说明讲的是玩家点选操作。库内已有假棋是静止弹道的条目，没有选中方面的条目。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "又根子无法撤退",
+          "t_start": 55,
+          "t_end": 65
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_082",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望一技能的一枚棋子触发后，对敌人一共造成7次伤害。",
+      "subject": "望一技能的棋子",
+      "condition": "一技能棋子的持续伤害完整跳完",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "七次伤害",
+          "t_start": 371,
+          "t_end": 436
+        }
+      ],
+      "evidence_sha256": "f9db8394172828fd98e44d830c6469f1b2f35304aea189cb77fc790e769868e6",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在上线后的实测里两次数到七次：P2 03:56:49 先数到一次，P3 换图重测后 06:08 至 06:11 又数到七次。P3 开头念的“每秒受到……法术伤害”就是 P1 15:14 所念的一技能说明。P1 15:20“基本上可以视为6dot”是上线前按持续时间估的，以实测为准。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "每秒受到相当于120%的法术伤害",
+          "t_start": 1,
+          "t_end": 5
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "先看一技能",
+          "t_start": 14110,
+          "t_end": 14135
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "确实看起来是七次",
+          "t_start": 14209,
+          "t_end": 14217
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "持续6.5秒没有变",
+          "t_start": 14366,
+          "t_end": 14379
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "停顿每秒受到135法术伤害 持续6.5秒",
+          "t_start": 914,
+          "t_end": 920
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_084",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望二技能的棋子爆炸后能正常使敌人减速；棋子先横向连线、之后又同时满足纵向连线时，减速也照常生效，没有出现前瞻演示视频中敌人丢失减速的现象。",
+      "subject": "望二技能的棋子",
+      "condition": "2026-02-10上线后的实装版本",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "这没有什么问题呀 这不都减速了吗",
+          "t_start": 727,
+          "t_end": 738
+        },
+        {
+          "text": "这个棋子现在同时满足了纵向和横向连线 但是他先连的是横线",
+          "t_start": 826,
+          "t_end": 837
+        },
+        {
+          "text": "这也没什么区别啊 该减速还是减速了 那直播里头怎么回事 他直播里头有bug吗",
+          "t_start": 863,
+          "t_end": 871
+        },
+        {
+          "text": "直播的时候有时候会丢减速",
+          "t_start": 738,
+          "t_end": 746
+        },
+        {
+          "text": "但是为什么我不理解为什么为什么现在没有bug",
+          "t_start": 933,
+          "t_end": 949
+        }
+      ],
+      "evidence_sha256": "3243d3f907e96cb5fb4f4e44bcdb4751c3611fdf3c32e195644aec7051ad7e53",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上线后专门复现前瞻视频里的丢减速现象，分别测了普通爆炸和先横后纵的连线，两次都确认减速生效。附加减速的是二技能棋子，由 P1 念到的技能介绍确认。 交审前依据检查：「没有出现前瞻演示视频中丢失减速的现象」在引文里看不到，只在佐证里；是本场主播自己说的，提为引文并延长末句。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后PV里头的话 他那个看起来有些人没吃到减速",
+          "t_start": 1089,
+          "t_end": 1107
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "二技能 我也想要 棋子触发时会造成直线范围的防御伤害 并附加减速效果",
+          "t_start": 10413,
+          "t_end": 10420
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_085",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望三技能期间，手动部署棋子时能再跟出几枚跟棋，仍受跟棋同时在场上限的限制：场上跟棋接近上限时只跟出剩余名额的数量，满了就跟不出来；因此提前铺在场上的跟棋会占用名额。",
+      "subject": "望三技能期间额外部署的跟棋",
+      "condition": "场上已有较多跟棋",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "所以我现在就满了 我现在无论如何放雷 他都放不下去了",
+          "t_start": 1396,
+          "t_end": 1413
+        },
+        {
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        },
+        {
+          "text": "全是根子 根子的上限会决定他能不能下去这个雷 所以的话提前铺的是有数量的",
+          "t_start": 1466,
+          "t_end": 1504
+        }
+      ],
+      "evidence_sha256": "28628bd5b6097adc9e594deadd88e82a4af3abee0b535ec25d44be9e66db2342",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播开三技能后数着场上的跟棋实测：数到九枚后只再跟出一枚，与同时在场最多十枚吻合，随后给出“上限会决定他能不能下去这个雷”的结论。原候选写成“开天下劫时自动下的雷”，但原文说的是“跟四个”“只跟了一个”，指手动部署后跟出的棋子，已改正。“根子”“庚子”即跟棋。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "管他呢下先天下劫",
+          "t_start": 1274,
+          "t_end": 1279
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "1234567 那看他能不能跟四个第一个",
+          "t_start": 1320,
+          "t_end": 1355
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "123456789",
+          "t_start": 1439,
+          "t_end": 1456
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_086",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望三个技能的棋子都可以攻击空中单位，也都会被空中单位触发。",
+      "subject": "望的棋子",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "三个技能都可以对空和被空中触发",
+          "t_start": 1574,
+          "t_end": 1581
+        },
+        {
+          "text": "真的可以啊",
+          "t_start": 1621,
+          "t_end": 1627
+        }
+      ],
+      "evidence_sha256": "c8ef15e5fe31b9ab15f499a1c8557bc767e8eeae996f040b1bf09f378b10e4bb",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "26:14 是主播看到的说法，主播随即进图测试，27:01 确认“真的可以啊”，57:08 又把“所有雷可对空”写进自己的整理结论。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望所有雷可对空",
+          "t_start": 3428,
+          "t_end": 3440
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "你的地雷为什么可以对空啊",
+          "t_start": 1636,
+          "t_end": 1641
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "地雷可对空了",
+          "t_start": 1581,
+          "t_end": 1587
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_087",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "多萝西的地雷不对空，所以可以部署在空中敌人所在的格子。",
+      "subject": "多萝西的地雷",
+      "condition": "格子上只有空中敌人",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "多萝西他们的雷不对空 所以能放空中敌人脚下很合理对吧 毕竟在他们看来 这是没有敌人的",
+          "t_start": 1825,
+          "t_end": 1841
+        }
+      ],
+      "evidence_sha256": "c54ea5cea62bb0b4424b8533b878afe6bc4874c904fc7ea0773aacbd736cd393",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以陈述句说明规则和原因：陷阱不能放在已有敌人的格子，而不对空的雷不把空中单位算作敌人。库内没有相同条目。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "陷阱无法放置于敌人已在的格子中",
+          "t_start": 1796,
+          "t_end": 1817
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_091",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "格子上已有干员或装置这类角色类单位时，望的跟棋不能部署到该格。",
+      "subject": "望的跟棋",
+      "condition": "格子上已有干员或装置",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "装置是不能装置上有装置是不能放东西的",
+          "t_start": 3237,
+          "t_end": 3249
+        },
+        {
+          "text": "有角色类单位都不能放东西 装置也是角色类单位的一种",
+          "t_start": 3249,
+          "t_end": 3260
+        },
+        {
+          "text": "就他就好比你放个干员上去 然后他能在干员身上根子吗 不行的呀",
+          "t_start": 3260,
+          "t_end": 3271
+        }
+      ],
+      "evidence_sha256": "7d8d5031ab0f4c377a7b31bfbb8836f037950b2acbb07c88e489365b2e123ec9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播解释别人在 15-3 测试时跟棋放不下去的原因，三句连续、口径明确。“装置都是角色类单位”库里已有（fc1:索敌-9-15#r3），这里只收跟棋不能落在被占格子上这一条。“根子”即跟棋。"
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_092",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望部署棋子后自动额外部署的跟棋按以下顺序选格：第一，优先地面；第二，同为地面或同为高台时，优先有敌人的格子；第三，前两项都相同时，优先不可部署的格子；第四，前三项都相同时，按上、右、下、左的顺序。不可部署的高台不会被选中。",
+      "subject": "望的跟棋",
+      "condition": "手动部署棋子后由第一天赋自动跟出的跟棋",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "第一要优先级相同地面 第二优先级如果都是地面或者都是高台 则优先有敌人的",
+          "t_start": 3727,
+          "t_end": 3740
+        },
+        {
+          "text": "如果都是高台或者都是地面 而且都有敌人或者都没有敌人 则优先不可部署的 但是不可部署的高台不可以选择",
+          "t_start": 3740,
+          "t_end": 3753
+        },
+        {
+          "text": "第四优先级 如果前三个都是一样的 那么就服从上右下左顺序优先",
+          "t_start": 3753,
+          "t_end": 3763
+        }
+      ],
+      "evidence_sha256": "990067a07c3bf8fd991a54cc8c67584996694c254181047326703b27eacbb0b2",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播换了几张图实测后写成的完整结论，01:04:00 又按同一顺序回答了弹幕。同为高台时优先有敌人这一级在 59:48 至 01:00:03 单独补测过。原候选主体写“望的雷”，但手动棋子由玩家选格，这里说的是自动跟出的棋子，P2 的“庚子顺序”即跟棋顺序。 交审前依据检查：条件写 universal，限制却说开三技能溢出部署的棋子是否同一顺序没有说明，即只指一天赋的跟棋，把这个前提写进条件。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "一切相同 上右下左 优先地面同地面优先 敌人同敌人优先不可部署",
+          "t_start": 2720,
+          "t_end": 2777
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "可以部署在有敌人的高台吗 不优先高台啊 你得把高台周围的所有格子封了",
+          "t_start": 3009,
+          "t_end": 3026
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "可以优先",
+          "t_start": 3603,
+          "t_end": 3610
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "第一优先级优先地面",
+          "t_start": 3840,
+          "t_end": 3855
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "庚子顺序上右下左不优先放高台",
+          "t_start": 14055,
+          "t_end": 14062
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望在相邻部位置额外部署一枚",
+          "t_start": 12248,
+          "t_end": 12258
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_094",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望的棋子不需要模组就可以部署在可部署的高台上。",
+      "subject": "望的棋子",
+      "condition": "高台没有被设为不可部署",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "所有雷可对空可放高台部署优先级",
+          "t_start": 3727,
+          "t_end": 3740
+        },
+        {
+          "text": "没有模组 棋子为什么能放高台上呢",
+          "t_start": 1691,
+          "t_end": 1703
+        },
+        {
+          "text": "你这自带一个模组特性 自带一个一级模组好吧",
+          "t_start": 1731,
+          "t_end": 1751
+        }
+      ],
+      "evidence_sha256": "22d568ef6b8f1b1289585666aaf6d1ede745e48aa59861df4582f730c4e63318",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测后写进整理结论。候选里的“可以对空”与同批 086/c01 重复，这里只收高台部分。库里 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_132:c01 只说不可部署的高台不能放，没有说可部署的高台能放，两者不冲突。 交审前依据检查：「不需要模组」只在佐证里，引文只说可放高台；佐证是本场主播自己说的，提为引文。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "他不能放到封禁高台上",
+          "t_start": 2218,
+          "t_end": 2239
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "能放吗 能放啊 有什么问题呢",
+          "t_start": 3163,
+          "t_end": 3170
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_097",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "按理想情况推算，望从落地到第一套三技能结束的极限伤害按48枚棋子计算，约20万：落地后第2、4、6、8、10秒各部署1枚并各带出1枚跟棋，共10枚；开技能时自动部署2枚；技能阶段28枚，另加8枚跟棋。关技能后还能再部署的棋子不计在内。",
+      "subject": "望三技能",
+      "condition": "按技能数值推算：望满潜能并计入模组（攻击力756），每枚棋子都叠满三层（伤害1.45倍），不计敌人法抗；从落地计到第一套三技能结束，每次手动部署都带出跟棋",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "这个20万不是总伤 是落地之后第一套技能 就是如果我假设他落地零的时候 落地2468十",
+          "t_start": 4377,
+          "t_end": 4395
+        },
+        {
+          "text": "分别下去五个旗 并且跟了五个旗 这就是十个七对吧 然后的话开技能的时候会再放下去 两个自动放的对吧",
+          "t_start": 4395,
+          "t_end": 4413
+        },
+        {
+          "text": "这一时刻开始 我们有28个",
+          "t_start": 4419,
+          "t_end": 4425
+        },
+        {
+          "text": "棋 然后的话还有八个根起 对我想下 这就是12加三十六四十八",
+          "t_start": 4425,
+          "t_end": 4443
+        },
+        {
+          "text": "总伤就是48个起 当然如果我们还算那个关技能之后 还会有16个雷",
+          "t_start": 4443,
+          "t_end": 4458
+        },
+        {
+          "text": "其实还可以更高 但是我认为这样算不太合理",
+          "t_start": 4458,
+          "t_end": 4468
+        }
+      ],
+      "evidence_sha256": "b3bf797436b48639343ab7746ffda2143af555f00558fed9f5b3bf12bd5dc1a7",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐项列出数量，5+5+2+28+8=48，与 P2 03:46:31 至 03:47:22 的算法一致。 交审前依据检查：「关技能后还能再部署的棋子不计在内」只在佐证里；是本场主播自己说的，提为引文，同时补上完整的「48个」。 审核退回后修改：补上算出20万所需的攻击力、叠层和法抗前提。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "应该是第一波爆发最多48雷",
+          "t_start": 13642,
+          "t_end": 13686
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个20万算的是落地第一套技能 到第一套技能结束",
+          "t_start": 4472,
+          "t_end": 4487
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "嗯729+27 730+26 756",
+          "t_start": 780,
+          "t_end": 791
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "我们看一下756×1.45",
+          "t_start": 1432,
+          "t_end": 1446
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "还有3.8",
+          "t_start": 1453,
+          "t_end": 1458
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个1.45我们要改一下零 潜的话是1.39",
+          "t_start": 1166,
+          "t_end": 1178
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_098",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "望的跟棋同时在场最多十枚；达到上限后，要等在场的跟棋被消耗，才能再跟出新的跟棋。",
+      "subject": "望的跟棋",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "跟其必须被消耗完之后 然后他才能去下新的跟旗 就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        }
+      ],
+      "evidence_sha256": "5033b79ad3e55c72d4ac08f1867a685162f19d232c809ea48df2c6da6bf55935",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播 P1 曾把“最多十枚”理解成总共只能跟十次，P2 03:42:37 实测后改口为同时在场上限，P3 又用计数测试验证。以改口后的为准。“跟其”“跟旗”“根基”都是跟棋。 交审前依据检查：同一主播开服前在 P1 说过相反的话（总共只能跟十次，不是同时在场上限），后来在 P2 改正，限制里要写明。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "那就确实是场上最多十个根基",
+          "t_start": 13357,
+          "t_end": 13364
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_098",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c02",
+      "claim": "望三技能期间，如果场上没有足够敌人及时触发跟棋，跟棋达到同时在场上限后弹药就无法继续快速消耗，达不到按弹药全部打完推算的理论总伤。",
+      "subject": "望三技能的弹药",
+      "condition": "场上跟棋达到同时在场上限",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "所以如果场上没有敌人去迅速消耗跟旗的话 那么我这个弹药就没法迅速消耗到 我这个理论数值",
+          "t_start": 4573,
+          "t_end": 4590
+        },
+        {
+          "text": "跟其必须被消耗完之后 然后他才能去下新的跟旗 就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        }
+      ],
+      "evidence_sha256": "052ccb106b6de73e55c0d4b02d3571f1d7c3b44940a3ec0d6c9ec23f0b5acfcf",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "由跟棋上限直接推出的限制，主播明确说出。这是 096、097 理论总伤的前提。 交审前依据检查：「跟棋达到同时在场上限后」只在佐证里；是本场主播自己说的，提为引文。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个20万算的是落地第一套技能 到第一套技能结束",
+          "t_start": 4472,
+          "t_end": 4487
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_104",
+      "batch": "20261226_backlog05",
+      "stem": "BV1yaFXz3EYN_p3_35969827661",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈三技能放出的龙移速为每秒1.5格，即每20帧走一格。",
+      "subject": "赤刃明霄陈三技能的龙",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-02-11",
+      "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+      "evidence": [
+        {
+          "text": "如果他是非常严格的 20帧走一格的话 那确实很合理",
+          "t_start": 6462,
+          "t_end": 6482
+        },
+        {
+          "text": "那基本可以实锤了 他是1.5的移速",
+          "t_start": 6572,
+          "t_end": 6577
+        },
+        {
+          "text": "弹道移速1.5",
+          "t_start": 6580,
+          "t_end": 6586
+        }
+      ],
+      "evidence_sha256": "bfbd6abc42cdbb69325c7e136019840e0bef1b95fda528f2164b9e413f5454b9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上线后逐帧测首次转向，一格19帧、两格39帧、三格59帧、四格79帧，每多一格就多20帧。2026-08-16 直播又说每帧走0.05格，折算为30×0.05=1.5格每秒，两处一致。主播上线前按宣传视频估的1.6已被实测取代。“辰”即陈。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "39",
+          "t_start": 6331,
+          "t_end": 6339
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "转头了19帧",
+          "t_start": 6439,
+          "t_end": 6444
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "十九三秒钟的19也就是79",
+          "t_start": 6565,
+          "t_end": 6572
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这个技能最需要测的是弹道的速度",
+          "t_start": 4917,
+          "t_end": 4926
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "攻击间隔是30帧 持续20秒内是20A20A的三连击打数四 然后的话这个游龙的话是6%的血量 5.8倍下限",
+          "t_start": 6365,
+          "t_end": 6379
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "然后他从格子中心出发 一帧是可以走0.05",
+          "t_start": 4816,
+          "t_end": 4831
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "所以的话火陈的龙其实可以简记为 如果火陈在内圈",
+          "t_start": 4977,
+          "t_end": 4988
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_112",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "望三技能的弹药和开启技能时立刻获得的棋子，都可以当作棋子来计数。",
+      "subject": "望·三技能",
+      "condition": "上线前依据官方介绍视频的说明",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "就是说他的弹药和试图获得数枚棋子都是棋子",
+          "t_start": 1524,
+          "t_end": 1537
+        }
+      ],
+      "evidence_sha256": "5eca69b4732fb5322d5de989f3d4ce5a0a51a15e69d9e316b4d6195f423f699d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "官方解说先说明技能结束时剩余弹药会转成等量的待部署区棋子，主播据此归纳弹药和立刻获得的棋子都是棋子。上线公布数值后，主播仍按“20 个弹药各算 1 枚”计算总伤。“试图获得”是“立刻获得”的听写错误。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "其战斗时如果忘了还有剩余的弹药 那这些弹药呢也会被转换成等量的代步 主区的棋子",
+          "t_start": 1514,
+          "t_end": 1524
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后的话就是20个弹药也分别算20枚",
+          "t_start": 1411,
+          "t_end": 1428
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_119",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "望的第二天赋每层使棋子伤害提升13%，叠满三层为1.39倍。",
+      "subject": "望·第二天赋",
+      "condition": "上线前按宣传视频测算；有模组，不计潜能",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "这种是最接近的 也就是说一层的话是13%的",
+          "t_start": 4003,
+          "t_end": 4015
+        },
+        {
+          "text": "叠满1.39",
+          "t_start": 4029,
+          "t_end": 4036
+        },
+        {
+          "text": "叠满了就是三层",
+          "t_start": 2952,
+          "t_end": 2954
+        }
+      ],
+      "evidence_sha256": "a554c04dc7870af66876700a47a4d6d7d98924e32c896ab50ef86dae6a0af9ad",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "推算当时主播说“很有可能”，随后用 1.39 倍算出 3311、3697、2926、5054，与演示视频的四个伤害数字全部相符。公布数值后主播读到本体每层 10%、模组再加 3 点，合计 13%，得到印证。 交审前依据检查：结论写「叠满三层」，引文没有「三层」；条件「不计潜能」也没有引文或佐证。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "是模组效果",
+          "t_start": 958,
+          "t_end": 972
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "三点法穿和三点伤害没问题",
+          "t_start": 972,
+          "t_end": 994
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+          "recorded_at": "2026-02-11",
+          "text": "伤害提升10% 并且造成无视九点法考",
+          "t_start": 4206,
+          "t_end": 4257
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "潜能挺厉害 这三法穿倒是还凑合 这个1.39到1.45 6%的增伤也还凑合",
+          "t_start": 10609,
+          "t_end": 10630
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_122",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”击倒攻击目标后，会转移到已击倒目标周围或自身周围最近的新目标。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "攻击目标被击倒；上线前依据官方介绍视频的文案和解说",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "已击倒目标 周围或者自身周围的最近新目标对 是这么断句的",
+          "t_start": 4875,
+          "t_end": 4890
+        },
+        {
+          "text": "转移至已击倒敌人的周围 他们俩打一架吧",
+          "t_start": 4848,
+          "t_end": 4860
+        }
+      ],
+      "evidence_sha256": "a2afc025b7c1476d26998a289706242e91d76cebc6c0ba0f8b0eeb3d41e182d4",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播对照文案和解说，先误以为两者矛盾，听清后半句后确认了断句。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「转移」这个动作只在佐证的官方旁白里，引文只有落点；补主播自己念出的一句。解说和文案说法不一，要写进限制。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "攻击目标被击倒后 炽刃明霄城还会转移至已击倒敌人的周围",
+          "t_start": 4791,
+          "t_end": 4801
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_122",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c02",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”中，若目标未被击倒，且目标所在的位置可以移动过去，陈会重新部署到该位置。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "斩击结束后，目标未被击倒；上线前依据官方介绍视频的文案",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "若目标未被击倒 且位置可移 动 部署至该位置未被击倒 再部署过来",
+          "t_start": 4829,
+          "t_end": 4848
+        }
+      ],
+      "evidence_sha256": "6f85dd9b97470b5dd451d632f795f02cf0b6a62291f0deb88c304dbc15bab068",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播念文案后用自己的话复述“未被击倒 再部署过来”。公布数值后读到的说明同样是移动至该位置，主播并指出这会触发再部署。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：「位置可以移动」会被读成目标能移动。原文 [4829]「若目标未被击倒 且位置可移 动 部署至该位置」，P1 [440] 读作「移动至该位置」，指的是那个位置可以移动过去。 交审前依据检查：技能名在实体表里查不到，要注明。 审核退回后修改：补上时点。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "对最近一名敌人发动十次斩击 480伤害 这里都算对了 剩余次数加一移动至该位置",
+          "t_start": 440,
+          "t_end": 454
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而且他这个再部署很容易吃亏",
+          "t_start": 495,
+          "t_end": 507
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "博士们可以看到斩击结束后的智人民消沉 还可以进行移动",
+          "t_start": 4906,
+          "t_end": 4920
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_122",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c03",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”每击倒一个目标，剩余斩击次数加1。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "攻击目标被击倒；上线前依据官方介绍视频",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "剩余攻击次数加1K头 加伤害也可以转其他敌人",
+          "t_start": 4906,
+          "t_end": 4920
+        }
+      ],
+      "evidence_sha256": "f71b168d8ea90aeec64fc497edd26830b2bd66bac51e47f667ff622400c9a28f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "官方解说说目标被击倒时剩余斩击次数会增加，主播读出具体是加 1；公布数值后主播读到的也是“剩余次数加一”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：技能名在实体表里查不到，要注明；引文说的是「K头」，结论写「击倒」，注明理解。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "而在目标被击倒时 这是他的剩余斩击次数还会增加溢出",
+          "t_start": 4890,
+          "t_end": 4906
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "剩余次数加一移动至该位置",
+          "t_start": 440,
+          "t_end": 454
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_123",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "近卫干员陈（原版）的天赋提供13%的物理闪避和法术闪避。",
+      "subject": "陈（原版）的天赋",
+      "condition": "已达到13%闪避的练度",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "你都把他的天赋闪避算错了 他的天赋明明有13%的概率",
+          "t_start": 5034,
+          "t_end": 5047
+        },
+        {
+          "text": "13% 这个数 不就是辰之前的那个物理闪避和法术闪避吗",
+          "t_start": 10517,
+          "t_end": 10537
+        }
+      ],
+      "evidence_sha256": "b326dfc22bf7e3c007c33970c33a0660de9127b28f746805335d7e964c1037d5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确纠正 10% 的说法，并按连续闪避四次算出万分之 2.8（0.13 的四次方，已复算）。同场后面再次提到 13% 是陈之前的物理闪避和法术闪避。 交审前依据检查：「物理闪避和法术闪避」只在佐证里，引文只有13%；是本场主播自己说的，提为引文。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "陈是近卫",
+          "t_start": 4971,
+          "t_end": 4984
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_124",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈三技能的剑气碰到高地地块、目标点（蓝门）和侵入点时会顺时针转向，其中的侵入点不包括空袭侵入点。",
+      "subject": "赤刃明霄陈·三技能",
+      "condition": "上线前依据官方介绍视频的说明",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "释放的剑气则会在碰到高台 高台高台是高地hi光目标目标点是蓝门 地块叫什么来着",
+          "t_start": 5544,
+          "t_end": 5559
+        },
+        {
+          "text": "切入点是大型地块 不点时进行顺帧转向 不包括空袭侵入点",
+          "t_start": 5559,
+          "t_end": 5573
+        }
+      ],
+      "evidence_sha256": "d1fe860c468378cff97b76e91752228cc4210d823066b81962bf1b0d62d59136",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "官方解说列出三种转向条件，主播逐项解释它们对应的地块。“切入点”是“侵入点”，“顺帧转向”是“顺时针转向”的听写错误，主播四天后也说龙固定往这个方向转。库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_609:c01 只说红蓝门碰撞是火陈自己的判定，没有列出全部条件，也没有排除空袭侵入点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：转向地点漏了地图边缘。现有限制说主播认为还会判断地图边界但没有收入；后来主播逐帧看过，BV1cmaa6VEPR_p2 [407]「说明他正确的判断地图边界了」、[424] 说与真高台的判定没有区别。只列三种会被读成仅此三种。 交审前依据检查：引文没有「碰到」，同一行前面就有，向前延长。 审核退回后修改：两条限制互相矛盾，删去旧的一条。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "则会在碰到高台目标点和切入点时 进行顺帧转向",
+          "t_start": 5484,
+          "t_end": 5493
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "龙是固定顺帧转",
+          "t_start": 2358,
+          "t_end": 2365
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        },
+        {
+          "stem": "BV1cmaa6VEPR_p2_42252239801",
+          "source_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+          "recorded_at": "2026-09-27",
+          "text": "嗯他在19帧撞墙 20帧转头说明他正确的判断地图边界了",
+          "t_start": 407,
+          "t_end": 424
+        },
+        {
+          "stem": "BV1cmaa6VEPR_p2_42252239801",
+          "source_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+          "recorded_at": "2026-09-27",
+          "text": "对于不是对于地图边缘的判定 和对征高台的判定是没有区别的",
+          "t_start": 424,
+          "t_end": 437
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_125",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”共发动十次斩击，每次造成攻击力4.8倍的伤害。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "4502比938",
+          "t_start": 5752,
+          "t_end": 5757
+        },
+        {
+          "text": "4.8",
+          "t_start": 5757,
+          "t_end": 5766
+        },
+        {
+          "text": "每次4.8倍率十次攻击",
+          "t_start": 5766,
+          "t_end": 5779
+        }
+      ],
+      "evidence_sha256": "cd0237eb26c74f7782430a25600b7f883c6f69ec32bfd55c32851a0ad706772f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播按攻击力 938 反推，938×4.8≈4502。画面读数先念 4402，与 4502 减去敌人 100 防御相符。公布数值后主播读到十次斩击、480 伤害，说“这里都算对了”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：技能名在实体表里查不到，要注明。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "可以看到4402都会938",
+          "t_start": 5608,
+          "t_end": 5627
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "这图应该有这个魂灵涡流 100防御50法抗",
+          "t_start": 5703,
+          "t_end": 5716
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "对最近一名敌人发动十次斩击 480伤害 这里都算对了",
+          "t_start": 440,
+          "t_end": 454
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_134",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈有模组、无潜能时，基础攻击力是830，另有13%的攻击力提升，合计938。",
+      "subject": "赤刃明霄陈",
+      "condition": "上线前按宣传视频测算；有模组，无潜能",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "然后这个又是1.13 它们减完之后是一个很整的数",
+          "t_start": 10482,
+          "t_end": 10500
+        },
+        {
+          "text": "那就是830攻击力",
+          "t_start": 10510,
+          "t_end": 10517
+        },
+        {
+          "text": "830×1.13 这也很合理 13% 这个数",
+          "t_start": 10517,
+          "t_end": 10537
+        },
+        {
+          "text": "4502比938",
+          "t_start": 5752,
+          "t_end": 5757
+        }
+      ],
+      "evidence_sha256": "ee09d90870c3416fef80e67b91d5bdb1bebd93c5753c3228c7dc4cadebcf8b86",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播从多组候选里选出 830 和 1.13，同时满足 938 与 3428 两个读数（830×1.13=937.9，830×4.13=3427.9，已复算）。公布数值后主播读到 770 加模组 60 等于 830，并说明这是没有潜能、有模组的数值。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 交审前依据检查：「合计938」在引文里没有；「天赋提供」主播在本场没有说，只能由另一场录播推出，移出结论（限制里已写明）。",
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "770830之前是没有潜能 有模组 那么现在就是830+28是850",
+          "t_start": 212,
+          "t_end": 223
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "模组是加成二天赋 这个一天赋是加潜能",
+          "t_start": 97,
+          "t_end": 115
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "858×1.16是这样的东西",
+          "t_start": 228,
+          "t_end": 248
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_134",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c02",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”提供300%的攻击力提升，与13%的攻击力提升相加计算，合计为基础攻击力的4.13倍。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "上线前按宣传视频测算；有模组，无潜能（此时另有13%的攻击力提升）；在十次斩击并移动到目标位置之后",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "这个有可能这是4.13 然后这个又是1.13",
+          "t_start": 10482,
+          "t_end": 10500
+        },
+        {
+          "text": "对300%攻击力 这也是一个很合理的数值",
+          "t_start": 10537,
+          "t_end": 10550
+        }
+      ],
+      "evidence_sha256": "f44e922295eabac5aa8cd8eb589e008e1239f08dd3010a49d64ba6a0d6e75389",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "演示视频对 800 防御敌人的 2628 加回防御得 3428，830×4.13=3427.9，已复算；4.13 等于 1+13%+300%。推算时主播说的是“很合理”，公布数值后确认“攻击力加300%没有问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：4.13倍只在天赋加成为13%时成立。134/c01 写明这是有模组、无潜能的数值，P1 [6347] 计入潜能后天赋为1.16倍，条件里要写上。 交审前依据检查：条件「有模组，无潜能」在引文和佐证里看不到，补佐证；「天赋加成为13%」本场没有明说是天赋，改写。技能名未核对，要注明。 审核退回后修改：补上300%生效的先后。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "这个数肯定还是误伤 2628+800",
+          "t_start": 6080,
+          "t_end": 6099
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "3428",
+          "t_start": 6099,
+          "t_end": 6111
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "攻击力加300%没有问题",
+          "t_start": 485,
+          "t_end": 495
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "这是858的攻击力 1.16倍的天赋",
+          "t_start": 6347,
+          "t_end": 6360
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "770830之前是没有潜能 有模组",
+          "t_start": 212,
+          "t_end": 223
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "对最近一名敌人发动十次斩击 480伤害 这里都算对了 剩余次数加一移动至该位置 接下来攻击力加300",
+          "t_start": 440,
+          "t_end": 454
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_137",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p1_35876507292",
+      "local_id": "c01",
+      "claim": "赤刃明霄陈的二技能“赤霄绝影驰”持续6秒。",
+      "subject": "赤刃明霄陈·二技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "evidence": [
+        {
+          "text": "一共六秒钟 六秒持续的技能 六秒持续",
+          "t_start": 10899,
+          "t_end": 10919
+        }
+      ],
+      "evidence_sha256": "24965b188813ad8ac1c2e5de7425cf399cd08939f68383382048056410867fd3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐刀数出 6 秒。公布数值后读到持续时间六秒，说“这个没问题”。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。） 提交前自查：漏了紧接着的保留：[10919]「但是可能有一秒的落地的不攻击」。 交审前依据检查：技能名在实体表里查不到，要注明。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "二技能赤霄绝影驰是个对单的爆发技能",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "持续时间六秒 这个没问题 对最近一名敌人发动十次斩击",
+          "t_start": 440,
+          "t_end": 454
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "但是可能有一秒的落地的不攻击",
+          "t_start": 10919,
+          "t_end": 10956
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_139",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c01",
+      "claim": "萨卡兹哨兵的效果会使场上所有敌方单位的防御力提升50%。",
+      "subject": "萨卡兹哨兵",
+      "condition": "效果已生效",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "难道哨兵有加防吗",
+          "t_start": 1051,
+          "t_end": 1063
+        },
+        {
+          "text": "使场上所有敌方单位防御力加50%",
+          "t_start": 1063,
+          "t_end": 1069
+        },
+        {
+          "text": "还真有家访 那这块就是450",
+          "t_start": 1072,
+          "t_end": 1093
+        }
+      ],
+      "evidence_sha256": "159b2f714f61eae3c873aeff6531816c7832bd7f7d291f62c02c7bad1952319f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播查到效果说明，再用演示视频验证：300 防御按 450 算，望每次普攻是 279，四次普攻加两次 5054 正好打空 11000 血，之前按 300 防御怎么都合不上，已复算。“家访”是“加防”的听写错误。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "萨卡兹哨兵组长5000",
+          "t_start": 2456,
+          "t_end": 2460
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "大哥A1下就是729 再减150 279",
+          "t_start": 1072,
+          "t_end": 1093
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "这样就完全合上了",
+          "t_start": 1108,
+          "t_end": 1112
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_143",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c01",
+      "claim": "望开启三技能时立刻获得八枚棋子，超出持有上限的棋子会优先部署在攻击范围内。",
+      "subject": "望·三技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "开技能获得八个",
+          "t_start": 1397,
+          "t_end": 1412
+        },
+        {
+          "text": "立刻获得八枚棋子 然后将超出上限的棋子优先部署在范围内 所得额攻击范围内",
+          "t_start": 1436,
+          "t_end": 1452
+        }
+      ],
+      "evidence_sha256": "454b4fb1ef5c7368d0e82e95b16f2fff7747b15cf83bfe879ce5d434d98aa094",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "八枚由演示视频数出，公布数值后主播读到同样的八枚。库内 qq_expansion:w001181:c04 只说溢出的棋子会被扔出去、不算部署，没有数量；这里补上数量和放置范围。候选里的持有上限七枚与后一场读到的“可以使用七枚、最多拥有八枚”对不上，不收。 交审前依据检查：引文是「优先部署在范围内」，「自动」只在官方旁白里；这句是主播照念技能文案，限制里要写明。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "超出我们持有上限的棋子 则会被自动部署在望的攻击范围内",
+          "t_start": 1390,
+          "t_end": 1400
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "八枚棋子超出在这里",
+          "t_start": 1264,
+          "t_end": 1285
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_143",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c02",
+      "claim": "望三技能期间，手动部署的棋子可以放在敌人所在的位置。",
+      "subject": "望·三技能",
+      "condition": "三技能持续期间；上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "手动部署棋子时 可部署在敌人所在位置 第一天赋额外至多部署",
+          "t_start": 1452,
+          "t_end": 1459
+        }
+      ],
+      "evidence_sha256": "2b4b5809e45e1b8b6864b0243021a33b6e6b82f8a1551f5eb1375b23391aaedc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播边看演示边补全文案里隐去的数字：官方解说说额外部署第二、三、四枚时消耗等量弹药，演示中数出三枚。公布数值后主播读到的也是至多三枚，说“这都没问题”。 提交前自查：现有限制只说天赋原本跟出的那一枚要看跟棋上限，会让人以为额外的三枚不受限。开服后实测（085/c01）P3 [1456]「确实他只跟了一个 没有跟其他几个」、[1466]「根子的上限会决定他能不能下去这个雷」，额外三枚同样受限。 交审前依据检查：引文是主播照念技能文案，条件只写「按宣传视频测算」，出处不全。 审核退回后修改：额外部署三枚与 007/c01 重复，只留落点。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+          "recorded_at": "2026-02-07",
+          "text": "也可以被博士们直接部署在攻击范围内的敌人 脚下了",
+          "t_start": 1400,
+          "t_end": 1409
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_144",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c01",
+      "claim": "望的三技能“天下劫”有20发弹药。",
+      "subject": "望·三技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "十四十六 这就是20枚",
+          "t_start": 1255,
+          "t_end": 1274
+        },
+        {
+          "text": "但要数20",
+          "t_start": 1274,
+          "t_end": 1281
+        }
+      ],
+      "evidence_sha256": "dbe3ef5f4b5e21e73c38010f98872dec4f788e77ac87b4d7a5de64e251a888a4",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先前按每次消耗三枚数成 22，发现有两次部署只消耗两枚后更正为 20。公布数值后主播同样按 20 个弹药计算。 交审前依据检查：同场佐证里念成「22个弹药」，与结论的20不一致，限制里要说明；技能名未核对。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "三枚棋子 并消耗等量弹药 22个弹药",
+          "t_start": 1179,
+          "t_end": 1196
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "接下来是三技能天下劫",
+          "t_start": 1520,
+          "t_end": 1530
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后的话就是20个弹药也分别算20枚",
+          "t_start": 1411,
+          "t_end": 1428
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_144",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c02",
+      "claim": "望三技能期间，手动部署的棋子周围少一格可放时，额外部署的棋子少一枚，只消耗两发弹药。",
+      "subject": "望·三技能",
+      "condition": "三技能持续期间；手动棋子周围可放棋子的格子少一格；上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "他放在这一格少一格 这里只消耗了两枚弹药",
+          "t_start": 1221,
+          "t_end": 1234
+        }
+      ],
+      "evidence_sha256": "0b2bbcf8f20cbfe51993898407c48c732666213fe280a6bd48ab165f66aba5f9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播据此把弹药总数从 22 更正为 20，更正后的数字与后来公布的一致。这说明弹药按实际放下的棋子数扣，不是每次固定扣三发。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "且第一天赋额外者至多部署三名棋 三枚棋子 并消耗等量弹药",
+          "t_start": 1179,
+          "t_end": 1196
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "不又只消耗两枚",
+          "t_start": 1255,
+          "t_end": 1274
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog05_146",
+      "batch": "20261226_backlog05",
+      "stem": "BV1s5FHzpEXE_p2_35876572843",
+      "local_id": "c01",
+      "claim": "萨卡兹恶咒者的移速属性是0.4，实际每秒走0.2格；进入临战后移速提升200%，变成每秒0.6格。",
+      "subject": "萨卡兹恶咒者",
+      "condition": "每秒0.6格限于进入临战之后",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-02-07",
+      "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+      "evidence": [
+        {
+          "text": "恶咒者就是0.40.2格每秒",
+          "t_start": 2274,
+          "t_end": 2283
+        },
+        {
+          "text": "移速提升200% 这玩意儿0.2的速度提升200% 就是0.61秒钟走0.6走这个位置",
+          "t_start": 2322,
+          "t_end": 2334
+        },
+        {
+          "text": "他本来有0.4的速度 然后进入临战提升200%",
+          "t_start": 2438,
+          "t_end": 2457
+        },
+        {
+          "text": "就是0.2×3是0.6的速度 这个没有问题",
+          "t_start": 2457,
+          "t_end": 2467
+        }
+      ],
+      "evidence_sha256": "255b9c5f16c29a8cc5a21254ff89c9bd68ff375715ea7a53b44b61080b051ee9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播查到敌人面板，再用演示视频验证：3.4 秒走两格，约每秒 0.59 格，与 0.6 相符，已复算。",
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "source_file": "transcripts_txt/BV1s5FHzpEXE_p2_35876572843.txt",
+          "recorded_at": "2026-02-07",
+          "text": "也就是3.4秒 3.4秒两格",
+          "t_start": 2411,
+          "t_end": 2438
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}
