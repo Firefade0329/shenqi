@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_023",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "9855ac5f21ec9e6be2ed8c43ffc4e9b8fe61cf78b87135270dab0110fbf2e3b6",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "伤害转移里另一个单位受到的是伤害，不是真实生命流失。",
+      "verdict": "reject",
+      "reason": "“另一个单位受到的是伤害，不是真实生命流失”是 c01 里“造成一次真实伤害”的补充说明，已作为 c01 的佐证引文，不单列。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "所谓“伤害转移”并没有把伤害转走，实际是一个减伤加一个出伤：受保护的单位获得减伤Buff，效果记录下伤害，再对另一个单位造成一次真实伤害。",
+      "verdict": "pending",
+      "reason": "最后一轮检查：主播没有点名是哪个单位的分伤效果（原话只有「他也是一个减伤Buff」），主体定不下来。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

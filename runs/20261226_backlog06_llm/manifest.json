@@ -1,0 +1,160 @@
+{
+  "batch": "20261226_backlog06",
+  "recordings": {
+    "BV1iFjS65EUs": "【神奇】陪伴学习回，涤墨要开了，学学excel+先看仙术杯，结束讲为崖│20260622直播（P1–P12）",
+    "BV1Q1jo6dEG8": "【神奇】先看仙术杯，结束讲为崖+看仙术杯,完事复习涤墨│20260623直播（P1–P6）"
+  },
+  "stems": [
+    "BV1Q1jo6dEG8_p1_39372721895",
+    "BV1Q1jo6dEG8_p2_39372785252",
+    "BV1Q1jo6dEG8_p3_39373309080",
+    "BV1Q1jo6dEG8_p4_39373309748",
+    "BV1Q1jo6dEG8_p5_39373637651",
+    "BV1Q1jo6dEG8_p6_39373638146",
+    "BV1iFjS65EUs_p10_39345194184",
+    "BV1iFjS65EUs_p11_39345194461",
+    "BV1iFjS65EUs_p12_39345194549",
+    "BV1iFjS65EUs_p1_39344867117",
+    "BV1iFjS65EUs_p2_39344999214",
+    "BV1iFjS65EUs_p3_39344999227",
+    "BV1iFjS65EUs_p4_39345128902",
+    "BV1iFjS65EUs_p5_39345130171",
+    "BV1iFjS65EUs_p6_39345130273",
+    "BV1iFjS65EUs_p7_39345130840",
+    "BV1iFjS65EUs_p8_39345130981",
+    "BV1iFjS65EUs_p9_39345131450"
+  ],
+  "purpose": "旧录播积压第六批：边看仙术杯边讲的两场，主要是避障、挤半格和涤墨活动机制",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 154,
+    "candidates": 250,
+    "verdicts": {
+      "pending": 28,
+      "keep": 99,
+      "reject": 123
+    },
+    "converge_errors": 0,
+    "approved_entries": 99,
+    "post_review": "收尾时又剔除 5 条：2 条与同批重复，3 条讲客户端资源和解包，不是对局机制；提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 35 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 82 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 22 张，另有 2 张转待定或剔除；PR 18 审核退回后按意见改了 12 张"
+  },
+  "counts": {
+    "BV1Q1jo6dEG8_p1_39372721895": {
+      "chapters": 3,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1Q1jo6dEG8_p2_39372785252": {
+      "chapters": 29,
+      "claims": 34,
+      "atoms": 50
+    },
+    "BV1Q1jo6dEG8_p3_39373309080": {
+      "chapters": 1,
+      "claims": 2,
+      "atoms": 4
+    },
+    "BV1Q1jo6dEG8_p4_39373309748": {
+      "chapters": 21,
+      "claims": 40,
+      "atoms": 64
+    },
+    "BV1Q1jo6dEG8_p5_39373637651": {
+      "chapters": 3,
+      "claims": 10,
+      "atoms": 15
+    },
+    "BV1Q1jo6dEG8_p6_39373638146": {
+      "chapters": 2,
+      "claims": 4,
+      "atoms": 7
+    },
+    "BV1iFjS65EUs_p10_39345194184": {
+      "chapters": 1,
+      "claims": 2,
+      "atoms": 2
+    },
+    "BV1iFjS65EUs_p11_39345194461": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iFjS65EUs_p12_39345194549": {
+      "chapters": 9,
+      "claims": 31,
+      "atoms": 59
+    },
+    "BV1iFjS65EUs_p1_39344867117": {
+      "chapters": 10,
+      "claims": 2,
+      "atoms": 4
+    },
+    "BV1iFjS65EUs_p2_39344999214": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iFjS65EUs_p3_39344999227": {
+      "chapters": 9,
+      "claims": 20,
+      "atoms": 37
+    },
+    "BV1iFjS65EUs_p4_39345128902": {
+      "chapters": 3,
+      "claims": 9,
+      "atoms": 20
+    },
+    "BV1iFjS65EUs_p5_39345130171": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iFjS65EUs_p6_39345130273": {
+      "chapters": 2,
+      "claims": 2,
+      "atoms": 2
+    },
+    "BV1iFjS65EUs_p7_39345130840": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1iFjS65EUs_p8_39345130981": {
+      "chapters": 2,
+      "claims": 7,
+      "atoms": 11
+    },
+    "BV1iFjS65EUs_p9_39345131450": {
+      "chapters": 3,
+      "claims": 10,
+      "atoms": 19
+    }
+  },
+  "notes": [
+    "BV1Q1jo6dEG8 的 P1–P4 边看仙术杯比赛和攻略视频边聊，比赛解说和攻略作者的话没有收。",
+    "「为崖」是界园肉鸽的关卡，字幕写作「维亚」「围牙」，按录播标题统一。"
+  ],
+  "followups": [
+    "025/c01 默认卡不卡波次与 vod_wo_vod_b1_039:c01、c02 和 vod_wo_vod_b2_360:c02 说法不同，等裁决",
+    "118/c02、119/c02 眩晕施加当帧敌人是否还结算，与 qq_expansion:w001644:c01 说法不同，等实测",
+    "069/c02 飞行单位能不能被推，与 qq_expansion:w001757:c01 说法不同，等实测",
+    "148/c01 伊内丝三技能弹道看不看碰撞箱，与 qq_expansion:w000729:c02 说法不同",
+    "152/c01 缇缇二技能是光环还是格判，与 fc1:索敌-27-6#r0 说法不同",
+    "020/c01、037/c01 书刀费用 30 与攻略视频的 20 对不上，等核对面板",
+    "库内 fc1:状态效果-10-6#r1、#r5 写鱼每 15 帧检测一次，但原录播说每 120 帧一次，疑似写错，留给修订旧条目"
+  ]
+}

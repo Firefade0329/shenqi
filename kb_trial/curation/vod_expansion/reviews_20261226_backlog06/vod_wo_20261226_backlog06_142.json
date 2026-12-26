@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_142",
+  "stem": "BV1iFjS65EUs_p8_39345130981",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "65a154dcedd72b0de2006e1d6730366bb627c88e17b1a0663db4e110daff4a3a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "所有怪的贴图位置都和实际位置不同，贴图位置在实际位置下方0.2格",
+      "verdict": "reject",
+      "reason": "「所有的怪」说得太满：同一场 1:17 又说足坐标和贴图坐标因怪而异，BV1TomVBBEK1_p1 2:54:08 也说0.2只是标准值；「一般下偏0.2」库内已有 qq_expansion:w001753:c02。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "「维亚」图里车的避障判定比较标准，中心在自己坐标下方0.2格，判定范围是左右和上0.45格、下0.05格",
+      "verdict": "reject",
+      "reason": "就是一般敌人的避障判定范围，与 133 号 c01 重复。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

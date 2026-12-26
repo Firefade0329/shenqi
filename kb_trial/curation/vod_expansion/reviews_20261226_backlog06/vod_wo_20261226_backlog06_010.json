@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_010",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "d1dcd57fd457c4600763072a27e155fa54f4df8ed21b7f47389b9e29d9eeec80",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "山的阻挡半径是0.7071。",
+      "verdict": "pending",
+      "reason": "转写残缺：「一个船板60.7071的阻挡班级哦」，对象没有说清。后面接着念「高地部署 仅远程有障碍物属性」，像是山字生成的山脊装置，也可能是干员山。若是干员，与 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_076:c01（所有干员基础阻挡半径 0.7071）重复。缺：“山”指哪个单位，以及 PRTS 上该单位的阻挡半径。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

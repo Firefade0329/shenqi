@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_150",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "2915dbfe2b6e1b426105312985c12dd35eeb1c03c87bd44d703eb70409dc8f71",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕所说的「二」有1.2半径，指的是爆炸的半径，不是触发的半径；如果触发半径有1.2，演示中的雷早就炸了",
+      "verdict": "reject",
+      "reason": "1.2 的半径来自弹幕，主播没有核实；「二」指什么也没有说明。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

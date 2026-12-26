@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_101",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "7cb8b5d59a69fabf06ebdbcdf6572cb59562a3342872cb6fd9f8b01e2e898fbf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "海默图里海默自己有路径点，可以自己过去；一结局那种情况不会自己走，拉过去离目标不到0.5格就自己炸了，也不能趁横着走时拉，因为没有往前一步的速度，还要考虑三帧避障",
+      "verdict": "reject",
+      "reason": "主播口述混乱，“自己炸了”的对象、要拉到哪里、“不到0.5格”是离什么的距离都没有说清，无法写成自包含陈述（闸门1）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "一结局的「萨卡兹」一次拉没有解，拉两次再配合阻挡就可以",
+      "verdict": "reject",
+      "reason": "“一结局那个萨卡兹”没有说清是哪个敌人、哪个肉鸽，也没有说拉的技能和位置；只有“两次拉再阻挡就可以”的打法结论，主体不明（闸门1、3）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

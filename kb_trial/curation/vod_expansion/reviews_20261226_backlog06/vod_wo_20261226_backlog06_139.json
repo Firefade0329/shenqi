@@ -1,0 +1,58 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_139",
+  "stem": "BV1iFjS65EUs_p8_39345130981",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "f5712cf5e2253da0937e892f2537d840f7e988ee4cfcb250dce7931f4a6ad447",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "每种敌人的足坐标都可能不同，由各自的美术动画设置决定；贴图特别歪的敌人，避障判定区也跟着特别歪。",
+      "subject": "敌人的足坐标与避障判定区",
+      "condition": "比较不同敌人的避障判定区时",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "足坐标和贴图的坐标实际上是因每个怪而异的 受到他美术动画的设置影响",
+          "t_start": 77,
+          "t_end": 94
+        },
+        {
+          "text": "像这种特别歪的 那他最后的判定也就特别歪",
+          "t_start": 94,
+          "t_end": 105
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "text": "0.2不一定是-0.2",
+          "t_start": 10448,
+          "t_end": 10455
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "text": "零-0.2是标准值 但是可以大幅有偏差 这个东西",
+          "t_start": 10455,
+          "t_end": 10467
+        }
+      ],
+      "reason": "补充了一般值0.2之外的情况。BV1TomVBBEK1_p1 2:54:08 也说 -0.2 只是标准值，可以大幅有偏差。 最后一轮检查：条件只写了英文词 universal。",
+      "limitations": []
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "避障判定不是体积判定",
+      "verdict": "reject",
+      "reason": "只是在纠正弹幕的叫法，没有给出「体积判定」指什么；避障判定区的实际范围见 133 号 c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

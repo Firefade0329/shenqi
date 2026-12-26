@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_013",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "dfa723bd13e5069524d0caee3a53f61dd6847972a7c8efea6288b3aa03c9a807",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "大盘鸡的攻击半径2加干员受击半径0.25等于2.25，略大于1×2位置的距离2.24，所以刚好能打到1×2位置；大盘鸡只要稍微挪开一点，1×2位置的干员就打不到了。",
+      "verdict": "pending",
+      "reason": "说话人不明。前一句「你别看它就动了这么一丝啊」是比赛解说在讲选手操作，后面的 2+0.25=2.25 与 2.24 和它连成一段，分不清是解说还是主播。数值本身与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c02 的通用公式相符，BV1GVeb6dEVw_p3 31:09 也有先兆者攻击半径 2.0、根号五小于 2.25 的内容。缺：核听确认说话人。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

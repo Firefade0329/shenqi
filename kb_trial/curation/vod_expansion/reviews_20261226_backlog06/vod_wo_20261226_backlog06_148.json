@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_148",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "7f2e9556f0289e0c15e5680012f5241ad18d220dacd47f91156e596621d60905",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「意淫三」不是完全格子判定：攻击抬手的触发看碰撞箱，只有决定往哪个方向射的弹道不看碰撞箱",
+      "verdict": "pending",
+      "reason": "「意淫三」「一银三」应是伊内丝三技能。本条说抬手触发看碰撞箱、弹道不看；qq_expansion:w000729:c02 说「伊内斯不管是影哨，攻击范围，3技能弹道都是要看碰撞的」，两者相反。缺：实测三技能弹道能否打到碰撞箱相交、坐标不在格内的敌人。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_099",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "d8b61ff69064ec7d12e8cfce8c856bb763a3cc24075e19789236150dc2b4940a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕问在同一直线上用两次酒神的猫行不行，主播回答用猫就可以",
+      "verdict": "reject",
+      "reason": "弹幕提问里“同一支线三”听写不清，主播只答“可以啊 用猫的话就可以”，没有说能做到什么，不能成为自包含的机制陈述（闸门1）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

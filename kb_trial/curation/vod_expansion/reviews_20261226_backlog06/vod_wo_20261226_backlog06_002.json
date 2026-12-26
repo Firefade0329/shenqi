@@ -1,0 +1,52 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_002",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "0f8ee0708d6701f7c43de289984027a65c438fc978bc88586411716cbe9a4a1d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "干员起飞后仍然是地面单位，不会变成飞行单位；起飞不改变行动方式，“不会攻击飞行单位”这类限制与干员是否起飞无关。",
+      "subject": "起飞状态的干员",
+      "condition": "干员处于起飞状态",
+      "scope": "universal",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "起飞 不是飞行单位 起飞了之后 干员仍然是地面单位",
+          "t_start": 1109,
+          "t_end": 1120
+        },
+        {
+          "text": "这个不会攻击飞行单位和起不起飞没有关系",
+          "t_start": 1120,
+          "t_end": 1126
+        },
+        {
+          "text": "起飞 不会改变行动方式",
+          "t_start": 1126,
+          "t_end": 1136
+        }
+      ],
+      "reason": "主播回答弹幕“涤墨机制怎么补习”，举例说明怎样读 PRTS 的用语，语气确定，与比赛解说无关。c02「起飞不改变行动方式」是同一结论的另一半，并入本条。库内 qq_expansion:w001480:c01 讲起飞自带地面规避，没有直接给出“起飞不等于飞行单位”的结论，两者不矛盾。 交审前依据检查：「不会变成飞行单位」这半句的原话「不是飞行单位」在引文同一行里被截掉了；「敌人」二字原话没有。",
+      "limitations": [
+        "只说明单位类别，没有展开起飞自带的地面规避等其他效果。",
+        "主播按 PRTS 用语讲解，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "起飞状态不会改变单位的行动方式。",
+      "verdict": "reject",
+      "reason": "与同工单 c01 是同一结论（起飞后仍是地面单位，行动方式不变），已并入 c01，不单列。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

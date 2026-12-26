@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_039",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "3d0719de429bd252056f5acf0434d5a5fed7145a3465ab7dd9732f40d4fb1cda",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "鱼（浪里悬调）一直转圈不进门，是因为设计师设置的路径点就是一圈又一圈的。",
+      "verdict": "reject",
+      "reason": "等于说「路径点一直转圈所以一直转圈」，是对弹幕的调侃式回答，没有说明哪张图真有这种路径。主播后来在 BV1g3NC6pEFt_p1 讲清了鱼按固定周期检测脚下有没有「鱼」字、没有就不走，库内 qq_expansion:w000863:c01 也把来回跑归因于字格拦路，本句不能当作原因。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

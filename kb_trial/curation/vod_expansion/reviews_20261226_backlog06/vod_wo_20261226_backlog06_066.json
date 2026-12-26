@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog06_066",
+ "batch": "20261226_backlog06",
+ "stem": "BV1Q1jo6dEG8_p5_39373637651",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:08:37Z",
+ "reviewer_model": "claude-opus-5-6",
+ "source_sha256": "20aed72dfd629a734fc64c3ecd8d1524830d6f3b1061ffdcd087f3717cd02cae",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "操戈的数值：操戈攻击力的30%、操戈防御力的100%、操戈法抗的100%，自身半径0.8。",
+   "verdict": "pending",
+   "reason": "数值口径不清：第一项原文是「操哥防御攻击力的30%」，看不出30%对应攻击力还是防御力，也没有说加给谁、每层还是总计。同场 P6 07:50 又念作「血量攻击法抗0.8」。缺：操戈增益的游戏内描述或解包数值。增益包含哪几项属性见 070 c01。"
+  }
+ ],
+ "review_note": "共1条候选，保留0条，排除1条。说话人为主播本人。已对照同场分P和相关录播，并查过库内条目。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_149",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "0a870887239cf096d7ac8ca0d3c11735cc5d15191a31e48e036e43bc195af639",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按主播讲的旧机制，陷阱师的地雷按碰撞箱锁定敌人、按格子判定触发；已锁定一个敌人时，其他路过的敌人即使踩上去也不会爆炸",
+      "verdict": "pending",
+      "reason": "主播讲的是旧机制，当场复测没有复现，先说不确定是范围不对还是机制修了，后来说「这是修了」。缺：当前版本的复测，以及改动的时间；库内 qq_expansion:w000480:c02 只说放置和爆炸都按判定格。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播当场用多萝西的地雷复测，没有试出踩上去不爆炸的旧现象",
+      "verdict": "reject",
+      "reason": "单次演示没有试出旧现象，主播自己也不确定原因，并入 c01 的待查。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。"
+}

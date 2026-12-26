@@ -1,0 +1,53 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_059",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "9b90277073618bfe3597b9661f47560df625572da0d32b392f4fd0e23cf4196b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "辞岁行活动的书刀，再部署时间只有5秒。",
+      "subject": "书刀的再部署时间",
+      "condition": "没有合约tag加成",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "哦原来他只有五秒 但是tag可不可以再给他加个十秒 20秒的呢",
+          "t_start": 8914,
+          "t_end": 8927
+        },
+        {
+          "text": "书刀本身再不熟也不低的",
+          "t_start": 8887,
+          "t_end": 8902
+        },
+        {
+          "text": "合约所有单位加75的再部署太高 我很怀疑对书刀也是有效的哎",
+          "t_start": 8902,
+          "t_end": 8914
+        }
+      ],
+      "reason": "主播先以为书刀再部署不短，看到数据后当场改口，以改口后的为准。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「书刀」「再部署」都只在佐证里，引文只有「他只有五秒」，补进引文。",
+      "limitations": [
+        "合约「再部署提升」类tag对书刀是否有效，主播只是怀疑，不收。",
+        "「涤墨」按录播标题写，是合约名；活动本身叫「辞岁行」。"
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "你看慈随行这个活动最根本的还是还是踩地板",
+          "t_start": 8373,
+          "t_end": 8387
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_058",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "b6cf092daa7469bcbc82766cdc0d297202bf0c1921052e91c1baf442a1cbb94b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播播放的攻略视频那关里，鱼（浪里悬调）的寻路指令很简单，就是在两个格子之间来回走。",
+      "verdict": "reject",
+      "reason": "没有说是哪一关，只是对着攻略视频里某一关的观察，别人无法复用；「试了他们的寻路指令」一句又和作者旁白混在同一行，断句不清。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

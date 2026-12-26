@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_016",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "3ce0fe09927521b0b41e4ee9007c8410056ed6835cab34b59af8b66c6dcf9773",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "操戈增益的限制是只能叠三层，不是只能吃三口。",
+      "verdict": "pending",
+      "reason": "「只能叠三层 不是只能吃三口哎是吗」没有主语，要靠后面断断续续念的 PRTS 文字才能推到操戈增益；「吃三口」指谁吃谁也没有交代。缺：PRTS 操戈条目关于增益上限的原文。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "按主播读的PRTS条目，操戈增益低于三层时，触发的单位会敲到对方脸上使其获得操戈增益，然后自身立即退场。",
+      "verdict": "pending",
+      "reason": "主播在念 PRTS，转写错漏严重（「弱其持有的超额增益」「全全体开炮」「待宰的授权」），看不出判断的是谁的层数、获得增益和退场的各是哪个单位。缺：PRTS 操戈条目原文。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

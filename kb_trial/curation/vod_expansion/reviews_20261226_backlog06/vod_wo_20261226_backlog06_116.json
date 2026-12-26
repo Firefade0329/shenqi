@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_116",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "671cddbff5a5368a939872e474b2e841f61be9ccb2bef34230554203d67c4654",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "避障力每三个寻路帧判定一次，冷却会停转：避障冷却从三转到二时敌人被晕，醒来后仍从二开始继续",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000446:c02（每 3 个寻路帧一次，被眩晕断开后按寻路帧拼接）、fc1:帧时序与计时器-27-7#r5。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "停驻、阻挡等一切非寻路状态都会保留之前的避障冷却，阻挡时保留到撤退",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000521:c02（不处于移动状态机时不结算避障，冷却也不更新）。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "远程索敌是三帧一次，只能发生在移动状态；与避障不同，敌人醒来之后的第一帧就可以索敌",
+      "verdict": "reject",
+      "reason": "重复：fc1:索敌-20-3#r1、fc1:索敌-3-2#r1（只有寻路状态机下才能远程索敌）和 fc1:帧时序与计时器-27-7#r4（眩晕结束后立刻索敌）。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

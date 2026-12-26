@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_050",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "2c58358d4bc07292259c01ca5f8611649f2bdb2ee2058006ab4a0bf1e3e273e7",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "辞岁行活动的「兵」字生成的是操戈还是操戈·凌，由地图决定。",
+      "subject": "「兵」字的生成物",
+      "condition": "辞岁行活动",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "是生成操戈零还是操戈是怎么决定的",
+          "t_start": 7141,
+          "t_end": 7156
+        },
+        {
+          "text": "地图决定了",
+          "t_start": 7169,
+          "t_end": 7173
+        },
+        {
+          "text": "等一下那一个地图的冰是生成",
+          "t_start": 7133,
+          "t_end": 7141
+        }
+      ],
+      "reason": "主播自问，查过之后自答；两行都是独立短句，不在攻略旁白里。 提交前自查：专名写错：「操戈零」是字幕同音字，敌人表里的正式写法是「操戈·凌」。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「兵」字只在佐证里，是主播同一句话的前半，补进引文。",
+      "limitations": [
+        "没有列出哪些地图生成哪一种。",
+        "字幕作「操戈零」，按敌人表写作操戈·凌。",
+        "「涤墨」按录播标题写，是合约名；活动本身叫「辞岁行」。"
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "你看慈随行这个活动最根本的还是还是踩地板",
+          "t_start": 8373,
+          "t_end": 8387
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

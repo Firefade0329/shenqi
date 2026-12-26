@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_094",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "bf80c21f3ed8a9ee383453001ab7a74f85ce5c7e374a3045d52f8c244d254dc5",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "失衡时敌人没有寻路，不会按路径点指令走；但路径点的到达判定不会因为敌人失衡或眩晕而停止。",
+      "subject": "敌人的路径点到达判定",
+      "condition": "敌人处于失衡或眩晕状态",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "失衡状态不会有寻路 但是任何状态都会判定路径点",
+          "t_start": 2120,
+          "t_end": 2126
+        },
+        {
+          "text": "不会因为你失衡啊 眩晕啊什么的就不判定了",
+          "t_start": 2126,
+          "t_end": 2136
+        },
+        {
+          "text": "嗯只有寻路状态下 可以因为路径点的指令命令他走 但是路径点这些指令本身会在任意条件下判定 到达",
+          "t_start": 2136,
+          "t_end": 2153
+        }
+      ],
+      "reason": "主播连续三句说明，把“按指令走”和“到达判定”分开。库里没有眩晕、失衡时路径点判定是否继续的条目。",
+      "limitations": [
+        "主播原话是“任何状态”，这里只收他点名的失衡和眩晕。qq_expansion:w001316:c01（2026-07，晚于本场）称恐惧和诱导不再可以踩路径点。",
+        "主播口述，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

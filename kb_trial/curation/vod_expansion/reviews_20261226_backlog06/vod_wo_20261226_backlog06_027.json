@@ -1,0 +1,58 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_027",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "02e7b721635ddfc15232098c053e7a7c1ce1893bd72fcc4734e4acfb444d7bf4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "卡住下一波释放的条件不一定是前面的敌人死亡，也可以是boss重生等其他条件。",
+      "subject": "下一波敌人的释放条件",
+      "condition": "下一波设有释放条件（卡波次）",
+      "scope": "universal",
+      "category": "波次判定",
+      "evidence": [
+        {
+          "text": "但是不一定是怪死了",
+          "t_start": 14274,
+          "t_end": 14285
+        },
+        {
+          "text": "但是检查怪死了 或者是boss重生了 或者是其他条件",
+          "t_start": 14274,
+          "t_end": 14285
+        },
+        {
+          "text": "卡某个条件释放下一波次的时间点",
+          "t_start": 13365,
+          "t_end": 13377
+        },
+        {
+          "text": "他们看到的现象就是这里有一个判定内容 判定没过去的时候不能释放下一步",
+          "t_start": 13406,
+          "t_end": 13416
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p2_39372785252",
+          "text": "具体是包含哪些怪的死亡 以及某些boss的重生",
+          "t_start": 13392,
+          "t_end": 13406
+        }
+      ],
+      "reason": "主播在命名争论里主动补充，前面 3:43:12 也单独提过某些 boss 的重生。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_164:c02 只讲按条件解锁的额外出怪会占用出怪帧，没有列出条件种类。 交审前依据检查：引文只说「检查怪死了或者 boss 重生了」，看不出检查的是「下一波释放」；同场主播 03:42:45 有完整说法，补进引文。",
+      "limitations": [
+        "没有举出具体关卡或 boss，也没有演示。",
+        "哪些条件需要特殊配置没有说明；默认情况见 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_039:c02。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

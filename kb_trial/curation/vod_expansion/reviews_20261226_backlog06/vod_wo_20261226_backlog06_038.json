@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_038",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "8589e1b05d561aade4a7b7671ca1f592bac869ce846f5b23a637550f6294a405",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "鱼（浪里玄条）闪现到非字格地块时，会强制触发技能出水。",
+      "subject": "鱼（浪里玄条）",
+      "condition": "闪现的目的地是非字格地块",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "闪现至非字格地块时 强制触发技能出水",
+          "t_start": 4542,
+          "t_end": 4557
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "鱼什么情况下会一直转不进门",
+          "t_start": 4509,
+          "t_end": 4542
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "鱼的移速是多少",
+          "t_start": 7956,
+          "t_end": 7961
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "还叫浪里悬调",
+          "t_start": 7961,
+          "t_end": 7980
+        }
+      ],
+      "reason": "主播查「鱼什么情况下会一直转不进门」时念出的资料条目，前后都是主播单独说话，此时没有播放视频。「鱼」就是浪里悬调，见 [02:12:36] 到 [02:12:41]。库内有鱼的入水检测条目，没有这条出水条件。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。",
+      "limitations": [
+        "主播念资料得出，本场没有实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

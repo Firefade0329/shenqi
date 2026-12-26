@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_109",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "722b4f3b3ac7cd70ebbe1ad57ebd85b339f5920bc542f4f7a1385b25ee816635",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人接近墙或坑到一定范围、进入避障判定区时，会受到一个远离障碍地块的力，行进方向往更外侧偏移，直到离开避障判定区",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-16-3#r9、fc1:寻路-38-6#r2（横向远离障碍物的力）、fc1:寻路-16-0#r0（与不可通行地块重叠时进入判定）和 fc1:寻路-3-3#r3（坑、障碍物同样计算）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,164 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_069",
+  "batch": "20261226_backlog06",
+  "stem": "BV1Q1jo6dEG8_p5_39373637651",
+  "bvid": "BV1Q1jo6dEG8",
+  "recorded_at": "2026-06-24",
+  "parent_idx": 8,
+  "parent_topic": "涤墨活动几种怪的重量与飞贼能不能推",
+  "chapter": {
+    "title": "飞机单位的刚体类型是static还是kinematic",
+    "kind": "qa",
+    "start": 639,
+    "end": 782
+  },
+  "window": {
+    "start": 609,
+    "end": 812
+  },
+  "source_file": "transcripts_txt/BV1Q1jo6dEG8_p5_39373637651.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1Q1jo6dEG8_p5_39373637651:p8:a0:fe954bab",
+      "proposition": "涤墨活动怪物的重量：拔山三重，悬调（鱼）一重，斜潮、网工、操戈一重，墨贼零重。",
+      "claim_type": "observation",
+      "category": "位移",
+      "conditions": [
+        "原文作「三中」「一中」「一种」「零中」，应为几重",
+        "同一天录播的另一分P里主播说过「四重的鱼」「五重的拔山」，数值对不上，需核对"
+      ],
+      "applies_to": "涤墨活动敌人",
+      "parameters": [
+        {
+          "name": "拔山重量",
+          "value_raw": "三",
+          "value_norm": "3",
+          "unit": "无",
+          "source_span": "巴山三中悬调一中"
+        },
+        {
+          "name": "斜潮、网工、操戈重量",
+          "value_raw": "一",
+          "value_norm": "1",
+          "unit": "无",
+          "source_span": "斜朝和网工和操哥都是一种"
+        },
+        {
+          "name": "墨贼重量",
+          "value_raw": "零",
+          "value_norm": "0",
+          "unit": "无",
+          "source_span": "墨贼零中"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 639,
+          "end": 656,
+          "quote": "巴山三中悬调一中 斜朝和网工和操哥都是一种哎墨贼零中"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1Q1jo6dEG8_p5_39373637651:p8:a1:5e4eead9",
+      "proposition": "墨贼（飞贼）虽然是零重，但属于正经的飞行单位，不能被推。",
+      "claim_type": "conclusion",
+      "category": "位移",
+      "conditions": [],
+      "applies_to": "墨贼",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 639,
+          "end": 656,
+          "quote": "可惜是飞贼 不能被推正经的飞行单位"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 611,
+      "time": "10:11",
+      "text": "鱼确实很难"
+    },
+    {
+      "t": 613,
+      "time": "10:13",
+      "text": "鱼鱼的路径太不受控"
+    },
+    {
+      "t": 619,
+      "time": "10:19",
+      "text": "一旦兵不能被推走的话"
+    },
+    {
+      "t": 639,
+      "time": "10:39",
+      "text": "巴山三中悬调一中 斜朝和网工和操哥都是一种哎墨贼零中唉 可惜是飞贼 不能被推正经的飞行单位"
+    },
+    {
+      "t": 656,
+      "time": "10:56",
+      "text": "静态刚体好吧 已经看过了"
+    },
+    {
+      "t": 669,
+      "time": "11:09",
+      "text": "等一下调零 你真的确定是static 我怎么记着花佬说过 飞机的刚体微型是kinematic"
+    },
+    {
+      "t": 687,
+      "time": "11:27",
+      "text": "我想确定一下这个静态是你"
+    },
+    {
+      "t": 692,
+      "time": "11:32",
+      "text": "你没写过这个"
+    },
+    {
+      "t": 718,
+      "time": "11:58",
+      "text": "不对呀 这是在问号里面的"
+    },
+    {
+      "t": 722,
+      "time": "12:02",
+      "text": "这是在问号里面的是静态刚体"
+    },
+    {
+      "t": 729,
+      "time": "12:09",
+      "text": "这是写成术语的 需要去找这个术语"
+    },
+    {
+      "t": 734,
+      "time": "12:14",
+      "text": "感觉等花有时间得问下花 我记着不是static 不是你先不要修啊 兄弟 我能信吗 得问花呀 得问花呀"
+    },
+    {
+      "t": 749,
+      "time": "12:29",
+      "text": "我说我记着 难道我就真的要记对了吗 对不对"
+    },
+    {
+      "t": 755,
+      "time": "12:35",
+      "text": "我要是能够实际测试过的 我肯定直接和你说 信我的 比如说那个0.23232是吧 但这种东西"
+    },
+    {
+      "t": 767,
+      "time": "12:47",
+      "text": "哦你去看简报 那没事了"
+    },
+    {
+      "t": 782,
+      "time": "13:02",
+      "text": "这个立刻"
+    }
+  ],
+  "source_sha256": "0292f33bbdc626183d5c55db9440690fda44a46939a7647928eebe23ec1e3600"
+}

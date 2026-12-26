@@ -1,0 +1,40 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_003",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "b2dd7b9702bc06bc9c650fbe030e93da0995d9e0893ba8b22bf69efcc3e8241d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "使用忍冬后，费用条的推进速度会乘上1.1或1.2，按原有校对把费用条位置对应到帧数的费用尺会失准。",
+      "subject": "费用尺读帧",
+      "condition": "场上使用忍冬；费用尺只按常规回费速度做过基础校对",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "就是用了忍冬之后 那个费用条会看不清的 会看不准的",
+          "t_start": 1481,
+          "t_end": 1497
+        },
+        {
+          "text": "我们现在的费用尺的话 经过一个基础的校对 然后的话每个位置都代表着多少帧 但是一旦用忍冬的话 它可以乘个一点一或者1.2",
+          "t_start": 1497,
+          "t_end": 1509
+        }
+      ],
+      "reason": "主播回答不想用哪些干员时说明原因，倍率、原因和结果都有。行尾「锁了」是比赛画面的插话，不引。库内 qq_expansion:w000505:c01 只比较1.1倍率的两种模型，qq_expansion:w001127:c01 只说负费长度更改后操作记录会失效，都没有点明忍冬使费用尺失准。",
+      "limitations": [
+        "没有说明1.1和1.2分别对应什么养成或条件。",
+        "没有说重新校对后费用尺能否继续使用，只说“很难完全看不清”“非常的恶心”。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

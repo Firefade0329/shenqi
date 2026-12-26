@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_140",
+  "stem": "BV1iFjS65EUs_p8_39345130981",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "e3479b1fe75fffda2a2246098806b88964a90a48f6774f3b01a5957ef4555272",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「维亚」图右上角三辆车和左边中间那辆车不要动避障，只要不动避障怎么操作都行；眩晕、束缚不会动避障，内阻挡不行",
+      "verdict": "reject",
+      "reason": "哪些车不要动避障，已在 123 号 c01 和同批 114 号 c01；眩晕、不产生位移的阻挡不改变避障线，同批 121 号 c02 已收，束缚见 qq_expansion:w001730:c01。只剩「内阻挡不行」这一点，字幕「阻挡外阻挡内阻挡不行」没有断句，不单独收。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

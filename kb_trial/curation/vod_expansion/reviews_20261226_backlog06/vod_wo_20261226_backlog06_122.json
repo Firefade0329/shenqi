@@ -1,0 +1,51 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_122",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "2485091a159db86393b52e8cdfa0345268447bbf57fb6601252f5179663dec55",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "用阻挡偏移挤动敌人来调轴时，省略或增加的路程必须是三帧路程的整倍数，才不会改变敌人的避障线。",
+      "subject": "用阻挡偏移挤动敌人",
+      "condition": "想调整敌人到达时间，同时保持原有避障线",
+      "scope": "universal",
+      "category": "避障",
+      "evidence": [
+        {
+          "text": "就是说呃挤一下 必须要让他省略三帧的路程",
+          "t_start": 5177,
+          "t_end": 5191
+        },
+        {
+          "text": "三帧的整倍数的路程 或者增加三帧的整倍数的路程才可以进行一个 就是才可以在不更改它的避障线的情况下 进行一个 就是",
+          "t_start": 5191,
+          "t_end": 5206
+        },
+        {
+          "text": "调轴调轴嗯",
+          "t_start": 5206,
+          "t_end": 5223
+        }
+      ],
+      "reason": "主播改口后给出的完整条件，与避障每三个寻路帧判定一次（qq_expansion:w000521:c01）相符。库里没有这一调轴条件。 交审前依据检查：引文把「挤一下」截掉了，结论里「挤动敌人」看不到依据，向前延长。",
+      "limitations": [
+        "由避障周期推出，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "用阻挡偏移把敌人挤动一帧的路程，后续需要的避障判定就相应少一帧，避障判定点随之移动，从而换到另一条避障线",
+      "verdict": "reject",
+      "reason": "与 121 号 c02 和 qq_expansion:w000521:c03（改变阻挡时机使避障结算点移动一帧）重复。主播前一句说挤动后“走的帧更多”，例子里又说少一帧判定，增减方向没有讲清。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

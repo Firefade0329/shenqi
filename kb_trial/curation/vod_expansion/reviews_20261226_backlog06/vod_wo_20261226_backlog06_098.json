@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_098",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "b532377523cd092721fa9ad54fcf096fabdce4da8e61f41740df784387c8722b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "怪走出波浪形路线，是因为路径点设在靠墙的方向：怪往路径点走会接近墙，被避障力推开，离开后又往路径点走，如此反复",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p2_35969567370:vod_wo_20261226_backlog05_069:c01，已有同一现象（波浪形路线）和同一原因，且带路径点坐标。本场只多一次没有点名关卡的演示。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

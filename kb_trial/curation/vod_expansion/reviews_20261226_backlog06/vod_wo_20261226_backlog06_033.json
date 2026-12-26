@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_033",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "b12ac1567affb85a37801e1ae1aaa7918ed18ec57206d6354ee2b8b72f3fdba9",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "仙术杯当天比赛关卡里的大龙，爆炸技能要3000秒；就算按减20%算也有2400秒，约40分钟，不会很快爆炸。",
+      "verdict": "pending",
+      "reason": "「3000秒」「减20%也是2400秒」是主播看PRTS后说的，但「大龙」没有正式名称，原文只有「大龙」「天猫」等俗称。冷却缩短也没定论：主播先说另一张图是50%，又念出「冷却周期降低至80%」。缺：大龙的正式敌人名、爆炸技能的面板冷却、这一关是否带冷却缩短。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。"
+}

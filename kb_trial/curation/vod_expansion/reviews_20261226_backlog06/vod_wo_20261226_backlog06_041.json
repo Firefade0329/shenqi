@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_041",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "1ad2e0feba8b5064cb0e5cbe2cda841ea91e8e1615072c1ba74726b717d9c346",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "湖光合约的预告只露出了交通亭等一部分tag，地图初始、移速增加等tag没有露出来。",
+      "verdict": "reject",
+      "reason": "只是回看一支旧预告的观察，而且前后说法相反：[01:25:44] 说「藏了一个交通厅」，[01:26:14] 又说「只露出来了交通亭」。不是可复用的机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "合约预告会藏起很多tag，涤墨合约开启前只凭预告公布的部分推断全部tag没有什么意义。",
+      "verdict": "reject",
+      "reason": "「没有什么意义」是对猜预告的评价；「会藏很多」由湖光一次先例外推到涤墨，属于预测，Gate 4 不通过。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_025",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "5c2a6507350cdf7415144525111242c0245599ee719cc210d571c1fb4638530a",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "只有部分波次要求前置敌人全部击杀后才放下一波，其他波次出完怪就会接着出下一波。",
+      "verdict": "pending",
+      "reason": "与库内条目矛盾：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_039:c02 说没有特殊配置时，这一波次的怪没有死光，下一波次就不会出生；vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_039:c01、vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_360:c02 也说默认卡波次。本场原文是「只有部分波次要求前置全部击杀」，可能把波次和波次内的兵团混在一起说，也可能是在复述弹幕。缺：确认说的是波次（wave）还是兵团（fragment），以及这句是主播自己的结论还是复述弹幕。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

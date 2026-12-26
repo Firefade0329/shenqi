@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_126",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "0fb8087fd81ed01c33f8d282b69bad4c43b27df364401236dda5e999bc288933",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "矢量突破「一线生机」的四个决斗哥里，左上那个开局罚站的路径点向下偏0.01格；挤他之后这个坐标差被放大，他往左下偏，随后避障力又让他往上走了两步。",
+      "subject": "「一线生机」左上的决斗哥",
+      "condition": "矢量突破「一线生机」；挤左上的决斗哥时",
+      "scope": "instance",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "注意他这里挤完之后往上走了两步 为什么 因为开局这个路径点的话 它是设在格子下方偏0.01格的 它是向下偏0.01格的",
+          "t_start": 5423,
+          "t_end": 5439
+        },
+        {
+          "text": "挤下之后放大了这个坐标差 然后导致他左下去了 但是的话避障率又让他走一走往上去了",
+          "t_start": 5439,
+          "t_end": 5452
+        },
+        {
+          "text": "有一点微微不一样的是左上这个决斗哥 他的开局的罚站点是要偏下一点的",
+          "t_start": 5402,
+          "t_end": 5414
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p4_39345128902",
+          "text": "他因为触发了下侧的避障 所以的话他往上走了两步",
+          "t_start": 13,
+          "t_end": 23
+        },
+        {
+          "stem": "BV1iFjS65EUs_p4_39345128902",
+          "text": "那个是什么活动来着 矢量突破 然后是",
+          "t_start": 213,
+          "t_end": 220
+        },
+        {
+          "stem": "BV1iFjS65EUs_p4_39345128902",
+          "text": "一线生机",
+          "t_start": 220,
+          "t_end": 223
+        }
+      ],
+      "reason": "主播本人对照演示讲解；关卡名和「触发了下侧的避障」由 P4 开头的佐证引文补足。「避障率」是「避障力」的听错。 交审前依据检查：「左上那个」在引文里没有；「触发下侧的避障」只有 P4（另一分P）的佐证。前者补本卡原文，后者移到限制。 PR 18 审核意见：原话是「左下去了」。",
+      "limitations": [
+        "决斗哥是主播的叫法",
+        "挤的位置只在画面上演示",
+        "触发的是下侧的避障，出自 P4 00:13（见佐证）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}
