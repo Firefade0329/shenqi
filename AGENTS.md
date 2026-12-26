@@ -19,6 +19,7 @@ shenqi/
 ├── .gitignore              # 忽略音视频大文件、本地缓存与实验性ASR草稿
 ├── AGENTS.md               # [本文件] 项目规范与 Agent 行动指南
 ├── entity_corrector.py      # 机制专有名词与高频同音消歧纠错模块
+├── viewer_names.py         # 遮掉字幕里「某某进入直播间」的观众昵称（逐字换成 ＊，字数不变）；抓取和清洗时都会调用
 ├── all_search_videos.json  # 空间搜索全量录播视频元数据（当前61部）
 ├── all_videos_census.md    # 全量视频时长清单与分类报告
 ├── subtitle_inventory.json # 视频分P与字幕抓取状态清单

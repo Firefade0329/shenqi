@@ -5,7 +5,7 @@ clean_transcripts.py
 --------------------
 执行字幕清洗与逐字稿重构 Pipeline：
 1. 读取 subtitles/ 原始 JSON
-2. 调用 entity_corrector 进行专有名词消歧与纠错
+2. 遮掉「某某进入直播间」里的观众昵称（viewer_names），再调用 entity_corrector 进行专有名词消歧与纠错
 3. 生成规范化的 cleaned_subtitles/ JSON
 4. 生成带 [MM:SS] 或 [HH:MM:SS] 时间戳的自然断句逐字稿至 transcripts_txt/
 """
@@ -15,6 +15,7 @@ import sys
 import json
 from glob import glob
 from entity_corrector import clean_subtitle_items, build_natural_transcript
+from viewer_names import mask_items
 
 # 保证标准输出为 UTF-8
 if sys.stdout.encoding != 'utf-8':
@@ -57,8 +58,8 @@ def clean_file(raw_json_path):
     part = data.get("part", "")
     raw_body = data.get("body", [])
     
-    # 1. 实体纠错与清洗
-    cleaned_body = clean_subtitle_items(raw_body, base_id)
+    # 1. 遮观众昵称、实体纠错与清洗
+    cleaned_body = clean_subtitle_items(mask_items(raw_body), base_id)
     
     # 2. 保存清洗后的结构化 JSON
     cleaned_data = {

@@ -25,6 +25,8 @@
 退出码: 0 正常；1 有视频查询失败（其余照常处理）或程序出错；2 触发风控已停止；3 需要登录已停止。
 2 和 3 之前已抓完的视频会照常写入，重跑 subtitles --new 续抓余下的。
 
+字幕落盘前遮掉「某某进入直播间」里的观众昵称（viewer_names.py），字数不变。
+
 只在数据有实质变化时才写文件：新登记的视频、分P增减或顺序变化、新字幕、「未检查」变成「确认无字幕」。
 只有复查日期不同不算变化，这时连运行记录也只打印，工作区保持干净，跑完不需要清理。
 """
@@ -41,6 +43,8 @@ import urllib.request
 from functools import reduce
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from viewer_names import mask_items  # noqa: E402
 MID = 592610
 KEYWORD = "神奇"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -334,8 +338,8 @@ def fetch_entry(cli, args, bvid, meta, known):
             fn = f"{bvid}_p{pg['page']}_{pg['cid']}.json"
             docs[fn] = {"bvid": bvid, "title": v["title"], "page": pg["page"], "part": pg["part"],
                         "cid": pg["cid"], "lan": lan,
-                        "body": [{k: b.get(k) for k in ("from", "to", "sid", "location",
-                                                         "content", "music")} for b in body]}
+                        "body": mask_items([{k: b.get(k) for k in ("from", "to", "sid", "location",
+                                                                    "content", "music")} for b in body])}
             pg.update(has_subtitle=True, sub_type=lan, sub_file=fn, items_count=len(body),
                       total_chars=sum(len(b.get("content", "")) for b in body))
         else:
