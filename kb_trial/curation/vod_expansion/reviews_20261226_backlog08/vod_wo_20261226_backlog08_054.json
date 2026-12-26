@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_054",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "63eb8b44f2ddf761168a5146ea1b0c2c4b030912cfe314d462f3d25dc722eda7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播核对的这局录像里，居民已经被打倒过，之后打不了居民，所以藏品“厄运火干”（原文写法）无法触发，机械师没有吃到这件藏品的攻速。",
+      "verdict": "reject",
+      "reason": "只对这一局成立的排查结果：居民在这局里已被打倒，所以这件藏品没触发。藏品名（厄运火干／货运火干／活干／祸根）听写不一，触发条件也没有念全，只听到「作战胜利后所有干员攻速永久加十」，脱离这局写不成自包含规则（闸门 1、3）。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

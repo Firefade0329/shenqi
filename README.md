@@ -11,7 +11,7 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 
 | 文件/目录 | 说明 |
 |---|---|
-| `curated_high_quality.json` | **甄选知识库（<!-- stat:card_count -->2672<!-- /stat --> 条）**，每条含 `claim`/`subject`/`condition`/`category`/引文证据（逐字稿文件 + 秒数 / 已脱敏 QQ 窗口）/审核结论，可直接灌入向量库做 RAG。根目录这份是对外发布副本，规范源（所有构建/检索/校验脚本读写的）是 `kb_trial/curated_high_quality.json`，两者逐字节相同（`tools/validate_release.py` 在 CI 中校验） |
+| `curated_high_quality.json` | **甄选知识库（<!-- stat:card_count -->2685<!-- /stat --> 条）**，每条含 `claim`/`subject`/`condition`/`category`/引文证据（逐字稿文件 + 秒数 / 已脱敏 QQ 窗口）/审核结论，可直接灌入向量库做 RAG。根目录这份是对外发布副本，规范源（所有构建/检索/校验脚本读写的）是 `kb_trial/curated_high_quality.json`，两者逐字节相同（`tools/validate_release.py` 在 CI 中校验） |
 | `transcripts_txt/` | 带 `[HH:MM:SS]` 时间戳的逐字稿（官方 AI 字幕消歧清洗版） |
 | `cleaned_subtitles/` | 消歧后的结构化字幕 JSON（保留毫秒时间戳） |
 | `glossary.json` | **黑话/实体消歧清单（<!-- stat:glossary_count -->2100<!-- /stat --> 条）**：正词 → 社区别名 + 英文别名 + ASR 讹写变体，<!-- stat:glossary_mechanic_def -->50<!-- /stat --> 条核心机制词带机制定义；由 `build_glossary.py` 从实体索引+词表+消歧规则确定性合成，RAG 同义词扩展直用 |
@@ -63,14 +63,14 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 
 | 维度 | 实测值 |
 | --- | --- |
-| 甄选知识卡条数（`entries`） | **2672**（`entry_count` 字段 2672） |
-| 来源层 `source_layer` | 官方AI字幕 1830、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
-| 来源轨 `track` | vod_official 1830、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
+| 甄选知识卡条数（`entries`） | **2685**（`entry_count` 字段 2685） |
+| 来源层 `source_layer` | 官方AI字幕 1843、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
+| 来源轨 `track` | vod_official 1843、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2656、user_verified 16 |
-| `evidence_review.status` | supported 2632、inherited_verified 40 |
-| `scope` | universal 1233、entity_mechanism 732、general_mechanism 589、instance 117、未标注 1 |
-| 类别 `category` | 435 种（其中 259 种仅 1 条）；前 10：寻路 369、帧时序 304、索敌 278、位移 269、伤害结算 235、状态效果 132、帧时序与计时器 77、技能特例 70、干员机制 40、拆包数据 29 |
+| `review.status` | agent_verified 2669、user_verified 16 |
+| `evidence_review.status` | supported 2645、inherited_verified 40 |
+| `scope` | universal 1236、entity_mechanism 741、general_mechanism 589、instance 118、未标注 1 |
+| 类别 `category` | 436 种（其中 260 种仅 1 条）；前 10：寻路 372、帧时序 308、索敌 278、位移 269、伤害结算 237、状态效果 134、帧时序与计时器 77、技能特例 71、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 修订过的条目（`revisions`） | 339 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
@@ -79,8 +79,8 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `098d67e77e82e71dfc3da01e40f0838c96f483ba0045e31f9b506c0cfbc3524d` |
-| 同上（CRLF 工作区口径） | `b8b0ab02c9872c06cfc05622561a729cff17b12c115be19b8454686b86509ee0` |
+| `curated_high_quality.json` sha256（LF） | `87689f732f7316d8808121dfc4098210346599dd756975ae898451b0368409ee` |
+| 同上（CRLF 工作区口径） | `b75759970eab675b4395f5bf2e4c52a63e37f8aa24bf7b8969482994f83103db` |
 <!-- stats:end -->
 
 ## 许可（双协议）

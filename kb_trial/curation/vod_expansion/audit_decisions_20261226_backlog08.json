@@ -1,0 +1,931 @@
+{
+  "batch": "20261226_backlog08",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 77,
+  "decisions_count": 107,
+  "keep_count": 13,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_backlog08_001",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "pending",
+      "reason": "弹幕问、主播答「是啊 B站上不是有视频吗」「装置不会被撤退」，依据是别人的视频，主播没有自测。缺：「防爆装」对应的官方装置名（实体表里没有「防爆装置」，只有「防暴盾」「防爆货运帮手」）；「大脚」对应的官方敌人名（同段 16:50 念作「碎的大脚」，应是岁躯的脚，未能核实）；以及是否所有装置都不会被它撤退。库内没有相同条目。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_002",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "与库内重复：fc1:其他-3-19#r0（陷阱师严格定义怪的格判）、fc1:帧时序与计时器-17-3#r1（格判的根本是所属格切换的记录）；其余是用陷阱师校对自己计算的用法，第七批工单 050 c02 同样判 reject。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_002",
+      "local_id": "c02",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "弹幕问能不能用艾拉，主播只答「可以用艾拉呀 就是陷阱师」「只要在那个高台上部署下去就行」：高台指画面上的位置，没说是哪一格，也没有当场试，属于摸轴的阵容选择。另外 qq_expansion:w000480:c02 把艾拉列为陷阱师里设置特殊的例外，不能笼统说艾拉和其他陷阱师一样。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_003",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "同一批的工单 011 c01 是更完整的说法：主播随后（20:41）就补成「3~6层」，54:14 再次答「3~6都出」。只留 011 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_004",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "与第七批保留的工单 001 c01 重复（车死亡时在以自己为中心、边长0.4格的正方形内随机放下乘客，乘客下坑与车下坑相互独立）；乘客是否死亡取决于自己落点，见同批 001 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_004",
+      "local_id": "c02",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "与第七批保留的工单 003 c01 重复（每个乘客掉坑概率 50%，一半在坑这边、一半在坑外），「各自随机」也已包含在 001 c01、003 c01 中。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_005",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "keep",
+      "claim": "电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+      "subject": "电弧的召唤物",
+      "condition": "电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播：别人建议第一帧部署可以多得一个召唤物，主播当场照做，发现再部署没有减半，下一次部署要从 9 秒等到 29 秒（即 20 秒，其他录播里说召唤物约十秒一个，正好差一半），并给出原因「模组没生效」。相近日期的 BV1W38zzVEDX_p4 49:56 起，主播看别人发来的录像时也说落地先是五个、一帧后模组生效才变成十个。库内没有电弧模组延迟生效的条目。 交审前依据检查：「第一帧」只在佐证里；「电弧落地后」在本卡录播里没有原话。 跨录播核对：「第一帧」没写从哪里算起，会读成开局第一帧或任意第一帧。2026-07-29 BV1W38zzVEDX_p4 50:02 主播说「他落地不是五个吗 然后的话他那个是一帧后模组生效 然后才变成十个的」，第一帧指电弧落地后的第一帧。结论不改，只把条件写清。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_006",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "弹幕问「只要电弧就能全坑吗」，主播只答「哦是啊」，没有条件；全员入坑实际要靠乘客随机落点（第七批 003 c01），当场也没有全坑成功。属于打法可行性的口头附和，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_007",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "与第七批保留的工单 046 c01 重复：被车装走的酒鬼仍隐形留在原地，陷阱师看地块时原来的地块仍是黑的。这里「不能部署的 就是隐形的刁民」说的是同一现象。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_008",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "与第七批保留的工单 010 c02 重复（不让车把会自己下坑的酒鬼装走）；「概率会下降很多」只是同一结论的后果，没有新的参数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_009",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "pending",
+      "reason": "紧急作战加多少血，说法对不上：本条 45:46 说「紧急的两倍血呀」；第七批保留的工单 045 c01（BV1N58nzbE8x_p1 49:44）说「紧急加200%血」，按字面是三倍；本批工单 016 c01（BV1hL8SznEag_p2 01:23:58）又说「紧急1.5倍洗 1.5倍攻」。「两倍」也可能是「加两倍」的省略。缺：普通与紧急同层同难度下同一敌人的面板血量。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_010",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "主播对自己这套轴的练度要求（要三级模组），属于个人攻略配置；第七批工单 050 c01 同样判 reject。减再部署与模组的关系已写进本批工单 005 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_011",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "keep",
+      "claim": "界园肉鸽的为崖，在第三层到第六层的不期而遇里都有可能遇到。",
+      "subject": "为崖",
+      "condition": "界园肉鸽；不期而遇节点",
+      "scope": "instance",
+      "category": "关卡节点",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "问题「几层开始出来着」是弹幕念出来的，「3~6都出 但是六不要」是主播的回答。两天前的 BV1tp8Sz1ELy_p1 1:50:27 也说「不期理 3~6层都会出」。同一批工单 003 的「3~5层」由主播紧接着补成「3~6层」，并入本条。关卡名「VR」「维鸭做撑」按录播标题写作「为崖」，「不齐」「不期理」是「不期而遇」的听写。库内没有为崖出现层数的条目。 交审前依据检查：「不期而遇里」只由另一场录播的佐证支撑，本场 [20:25] 有主播原话；条件「界园肉鸽」在引文和佐证里都看不到。 跨录播核对：「都会出现」可能被读成每层必出。本卡 STEM 2:20 主播说「主要是维R出率不算很高」。另外关卡官方名可以在 PRTS 查到：为崖作伥（ISW-SP）。 审核退回：「凭见闻回答」不准，原话是「反正这是折三说的不对的话 找他去」；补上同场 P2 40:24 的弹幕说法。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_012",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "keep",
+      "claim": "为崖里的酒鬼只有开场20秒有闪避。",
+      "subject": "为崖里的酒鬼",
+      "condition": "界园肉鸽的为崖",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播自己说的，拿拳击手的半血闪避作对照，语气确定；几天后的 BV1JotVzfEko_p1 20:39 又提到酒鬼的「20秒闪避」。库内和第六、七批都没有酒鬼闪避的条目。 交审前依据检查：条件「界园肉鸽」在引文和佐证里都看不到，补佐证。 跨录播核对：酒鬼分三波出场，「开场20秒」会被读成只有第一波有闪避。所有录播里只有 BV1hL8SznEag_p1 57:00 和 BV1JotVzfEko_p1 20:39 两处提到，都没说起算点；PRTS 敌人页「酒类爱好者」写的是初始获得100%物理闪避、持续20秒，指每个敌人自己的初始状态。这不是录播原话，只建议写进限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_012",
+      "local_id": "c02",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "pending",
+      "reason": "主播只是拿「那些拳击手」作对照。缺：官方敌人名（实体表里有「拳手囚犯」「拳师囚犯」等，无法确定是哪一种），闪避的类型和概率也没有说。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_013",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "reject",
+      "reason": "实战中随口说的观察：「这个符一直在给他回血」没有说是哪种符、怎样回血、回多少，「他」是谁也要靠前文推断，不满足闸门1和闸门4。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_014",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p1_31409504545",
+      "verdict": "pending",
+      "reason": "引文和佐证都没有点名是哪个干员的召唤物，25% 来自天赋、技能还是模组也没说。缺主体和来源。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_015",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p2_31409506336",
+      "verdict": "pending",
+      "reason": "与第七批工单 138 c01（pending）是同一个 bug，范围说法互相矛盾：本条 01:22:57 说电弧在肉鸽里高频丢失战斗精通；次日的 BV1rchxziEgz_p5 1:31:37 主播改口「反正目前只发现借助站的这样 自己的电弧是不会的」，更早的 BV1JX8WzFEUU_p1 29:40 说「没有找到什么理由」。缺：触发条件、是否只限助战或临时招募的电弧、后来是否修复。「丢失后召唤物属性变低」这一点两场一致。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_015",
+      "local_id": "c02",
+      "stem": "BV1hL8SznEag_p2_31409506336",
+      "verdict": "reject",
+      "reason": "与第七批工单 012 c01、139 c01 同一内容（战斗精通加30%攻防血），前两处都因只是养成加成的文案数值判 reject，处理一致；「少了30%的血量加成」主播当场核算时也没有把 4281 这个数算平。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_015",
+      "local_id": "c03",
+      "stem": "BV1hL8SznEag_p2_31409506336",
+      "verdict": "reject",
+      "reason": "一次性的面板读数，「应该有5000血」是主播估的，别人无法复用；bug 本身见 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_016",
+      "local_id": "c01",
+      "stem": "BV1hL8SznEag_p2_31409506336",
+      "verdict": "pending",
+      "reason": "口头估算，参数对不上：这里说紧急是1.5倍血、1.5倍攻；第七批保留的工单 045 c01（BV1N58nzbE8x_p1 49:44）说三层紧急「加200%血」，本批工单 009 c01（BV1hL8SznEag_p1 45:46）说「紧急的两倍血呀」。「一层的话是1.15倍」指每层递增还是某一层，也没说清，所以推不出三层紧急一定高于五层普通。缺：紧急作战的血量、攻击倍率和各层倍率的面板或数据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_017",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "与库内重复：qq_expansion:w000225:c04（文本写成攻击目标数等同阻挡数时，打数等于阻挡数、最低打1）、qq_expansion:w000931:c01（打数等同阻挡的干员保底打1）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_018",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "只是复述技能描述的文字，不是机制。有价值的部分（斩业星熊三技能实际打数随阻挡数变化、上限三、下限一）来自弹幕的测试，主播最后说是设计还是 bug「就看他修不修吧」，没有结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_019",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "keep",
+      "claim": "敌人进入不可通行地块时，停驻、进入传送门、离开传送门这几类指令不会被跳过：排在前面的移动指令依次跳过后，敌人就直接开始执行这类指令。",
+      "subject": "进入不可通行地块的敌人",
+      "condition": "敌人进入不可通行地块（例如被拉进高台），后续指令里有停驻或进出传送门",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "问题「拉进高台会删掉路径点吗」是弹幕念出来的，回答全是主播的话，语气确定；另一场讲老鼠闪现的课上也说到了传送门的消失指令就能完成，原因是不需要去任何地方。库内 fc1:寻路-14-16#r1、第六批工单 008 c01 和 080 c01 只讲移动指令会被跳过，qq_expansion:w001557:c01 只是鼠鼠触发传送门传送的个例，本条只保留「哪些指令不会跳过」的新部分。 交审前依据检查：「敌人进入不可通行地块」「移动指令」两处只在佐证里，都是本场主播自己的话，移进引文。 跨录播核对：库内 fc1:寻路-2-6#r0 写「敌人按部就班执行传送指令时，会认为罚站指令可以直接完成」，和本条说停驻不会被跳过字面相反。查 BV14y8269EbS_p1 28:34、28:49 原文，那里说的是罚站只是计时器，「只是说到规定时间归零之后会执行下一个指令」，不是跳过。2026-08-23 BV1CZ8t6wEyr_p1 43:09 又有一句「几近不可通行地块 然后跳过传送指令」，也和本条字面相反，但 43:49 紧接着改称「跳过寻路指令」。另外 2025-12-11 BV1TomVBBEK1_p2 39:38、39:47 有更明确的说法，可以作佐证。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_019",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "与库内重复：fc1:寻路-14-16#r1（在不可通行地块不能执行「移动到当前路径点」，会直接跳过）、vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01 与 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_080:c01（路径点逐个依次判定完成）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_020",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "「每秒70点」没有练度、技能和加成，只是随口的伤害估算，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_020",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "主播当时阵容的强度判断（伊桑一捆就没了），「茶杯头」也是弹幕的俗称，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_021",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "pending",
+      "reason": "主播看数据后说「只有30%」，前面也说「不是1.3吗」；「1.58」很可能是弹幕「1.5巴」（1.5个巴尔萨狂言，每个20%）的听写，「不应该是1.58」不能成立。缺：「深祝」的官方名（字幕还写作深处、深注、申祝、身柱，实体表查不到）、加的是哪项属性（只有 01:10:41 说「攻击加成很高」）、对哪些敌人生效（BV1jNt5zWEua_p3 19:42 说不是化物的敌人吃不到）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_022",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "「不挨打就相当于没有」是打法上的俏皮话，不是机制；深祝的加成数值见工单 021 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_023",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "关卡没有说清，是单次实战观察；其中能用的结论（宝箱怪现在自动寻路到最近的蓝门）与库内 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_233:c01 重复。「鹰角改模式了」是主播凭印象说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_024",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "讲怎样读客户端地图文件、文件里能看出什么，属于资源和工具用法，不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_024",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "讲查地图工具（map）显示哪些路线，属于工具用法，而且只是当时的状态。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_025",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "pending",
+      "reason": "话是弹幕说的，主播答「是是我知道」，算明确认可。缺：藏品的官方名（「墨花残杯」只在这一处出现，查不到）和岁躯在什么情况下算死亡；主播同时说自己「太久没打 又忘」，没有当场验证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_025",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "与 c01 是同一件事的另一种说法（岁躯死后会多一件藏品），由弹幕提出，没有说是哪件藏品；合并到 c01 处理。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_026",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "与库内重复：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_002:c01、qq_expansion:w001028:c02。「一帧只生成一个」说成绝对规则还与 qq_expansion:w001181:c01、qq_expansion:w000317:c01 不符：那是一般关卡波次的表现，不是底层限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_026",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "与库内重复：vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_374:c01（一帧一出怪导致后续刷新整体后移）、qq_expansion:w000319:c01（多出的宝箱占用生成帧，后续敌人依次顺延）；轴因此要跟着改见 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_124:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_026",
+      "local_id": "c03",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "reject",
+      "reason": "一局回放的一次性读数，敌人没有点明，「正常11帧」是凭记忆说的；机制部分见 c02 列出的库内条目。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_027",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p1_31487627125",
+      "verdict": "keep",
+      "claim": "斩业星熊二技能的盾，公转半径是1.2。",
+      "subject": "斩业星熊二技能的盾",
+      "condition": "斩业星熊开启二技能",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「问你星熊二的盾是不是1.2」是主播念弹幕的问题，「公转半径是1.2」「这个之前是严格测过的」是主播的回答，明确说是测出来的。盾绕身旋转的是斩业星熊的二技能：前一天的 BV1JotVzfEko_p1 1:12:40 主播选了「展业英雄」（斩业星熊的误识），随即说「这个二技能我很喜欢这个大旋风」。库内没有这个数值。 交审前依据检查：引文截短，同一行前面就有「星熊二的盾」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_028",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "pending",
+      "reason": "说话人是主播，但敌人没认清。字幕先后写作「运弩」「运动」「重弩」「猎杀手」，画面里有两种弩手；官方敌人名里有重弩猎杀者和重弩突袭者，[07:21] 的「他」指哪一种看不出来。「它是一个直线」是边看画面边改口（[07:10]、[07:17] 刚说射程不远），没说是索敌范围还是弹道。缺：敌人官方名，直线是指攻击范围还是弹道。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_028",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "pending",
+      "reason": "与 c01 同一段，「他」指哪种弩手看不出来，只是看一次画面得出。缺：敌人官方名，以及被阻挡时是否也解除隐匿。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_029",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "reject",
+      "reason": "这是单电弧推车全入坑打法里的一句估计：「连续两次都是同一只，他也撑不到后面」没说清「他」和「撑不到后面」指什么；紧接着 [26:23] 主播还说概率「具体东西我没算」。没有可复用的条件和参数，不过闸门1、4。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_030",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "reject",
+      "reason": "「肌肉派不大可能靠偏移入坑吧」是弹幕，「可以呀」是主播回答。能坑下去四辆车这一结论库里已有：为崖六辆车里有四辆不改变避障线就能挤下坑。多出来的只是「看贴图也能估坐标」这句打法建议。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_030",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "reject",
+      "reason": "库里已有：为崖要调避障线的只有两辆车（左下和左上），被挤的时间和位置必须控制，其余四辆不用调帧。本条的四车、六车编号在本段没有交代对应哪两辆，没有新增可核对的信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_031",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "reject",
+      "reason": "「杜林随缘自己进几个」是弹幕，「杜林可以自己进九个」是主播回答。杜林指为崖里会自己下坑的敌人（BV1rchxziEgz_p5 [01:03:16]「六车18杜林九个会自呃 九个会自己下坑」），不是干员杜林。结论与第七批在审的 vod_wo_20261226_backlog07_010 c01（九个酒鬼会自己走进坑）和 vod_wo_20261226_backlog07_038 c01（18个里九个不会自己下坑）相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_032",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p2_31487823264",
+      "verdict": "pending",
+      "reason": "主播自问「存护是什么来着」后答「护盾加二」，没有说明是读游戏文字还是凭记忆；同期 BV1CQtPz3Efy_p2 [02:37] 也问过同一句，没有答案。缺：存护的官方效果文字，护盾是获得时给还是投出时给。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_033",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "reject",
+      "reason": "样本是弹幕报的，主播没有自己测；0.3 的概率和 300 的样本是口头假设，字幕里的算式也很碎（「372十一六十三」「886 14」）。结论是「不能断言有明显区别」，没有得出出率规律，只对这一批样本成立。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_034",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "reject",
+      "reason": "只说测了17次、出率下降太多，没有给出改动前后的出率或版本；对象前后说成「立钱」和「令的出率」，听不出是哪一个。属于主播的个人判断，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_035",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "reject",
+      "reason": "库里已有相同结论：同仇恨打先创建的目标（另见 fc1:索敌-11-8#r1、qq_expansion:w001711:c02）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_035",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "pending",
+      "reason": "问题和回答都是主播的话（弹幕只问了「是生成顺序的问题吗」，主播答「是啊」）。规则部分与库里「同仇恨打先创建」重复；多出来的是干员身上挂的目标都在终点出生、同为零仇恨。但全段没有说出这个目标叫什么，只说「电弧身上」「自己身上」；像是界园的受符，可第七批 vod_wo_20261226_backlog07_097 c02 说受符由便符攻击时在干员所在格中心召唤，与「在终点出生」对不上。缺：目标的官方名、所在关卡、出生位置。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_035",
+      "local_id": "c03",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "reject",
+      "reason": "主播只提了一句「什么迷迭香和冰箱的问题」，没有说是哪种情形，也没有论证。能独立成立的部分（同仇恨打先创建；三帧索敌这个说法被误用）库里已有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_036",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "keep",
+      "claim": "避障力只让敌人斜走：敌人走的距离会长一点，但不会因此走冤枉路，比如利用避障力把敌人往左下挤时，敌人不会先往右上走、再往左边走。",
+      "subject": "受避障力作用的敌人",
+      "condition": "敌人正常寻路途中触发避障力",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播本人的结论，用来纠正小飞机课里的说法，不是弹幕。「避障力垂直于寻路方向」「让敌人斜走」库里已有（fc1:寻路-38-3#r6、fc1:寻路-38-6#r1），只保留新的部分：路程变长一点但不折返。候选 c03 是同一结论的例子，并入本条。 提交前自查：例子的主语写错：原话 [789] 是「善用避障力往左下挤的话 他会先往右上走」，说的是玩家把敌人往左下挤，不是敌人自己想往左下走；「再折回左边」原话是「然后再往左边走」。 交审前依据检查：「往左下挤时不会先往右上走、再往左边走」这半句只在佐证里，是本场主播自己的否定，移进引文。 跨录播核对：库内有几条讲避障力把敌人推离、推回甚至反复循环，和「避障力只让敌人斜走、不会走冤枉路」放在一起会像矛盾，实际是停驻或被反复挤的情形。 审核退回：注明与 fc1:寻路-38-6#r1 部分重叠。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_036",
+      "local_id": "c02",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "keep",
+      "claim": "挤动敌人来触发避障力时，早挤敌人就早一点开始斜走，晚挤就晚一点；早挤晚挤都会触发避障力，只是时间、范围和幅度不太一样。",
+      "subject": "被挤动后触发避障力的敌人",
+      "condition": "敌人正在寻路行走，用挤动改变它的位置来触发避障力",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播本人的结论，语气确定。字幕「早几」「晚几」是「早挤」「晚挤」的听写错字，前文 [13:09]「往左下挤的话」可证。库里没有直接对比早挤和晚挤的条目。 跨录播核对：「早挤晚挤都会触发避障力」没有写前提，会读成怎么挤都触发。库内 vod_wo_20261226_backlog06_121:c02 说只让敌人原地停住、坐标没变就换不了避障线；fc1:位移-15-4#r5 有推到墙根却不触发的情形。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_036",
+      "local_id": "c03",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "reject",
+      "reason": "单独看是转述小飞机课的说法再否定，原课没有播放，情形也不完整。主播确认的结论「不会先往右上走再往左走」已并入 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_037",
+      "local_id": "c01",
+      "stem": "BV1jNt5zWEua_p3_31487888499",
+      "verdict": "pending",
+      "reason": "「深注」的官方名和效果没有核到（021/c01 讲同一对象，也判 pending）。缺官方名、加成的属性和生效对象。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_038",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "keep",
+      "claim": "维什戴尔的一次主攻带出四个余震时，余震分三批出伤：主攻命中后4帧出两个，再过10帧出一个，再过5帧出一个。",
+      "subject": "维什戴尔的余震",
+      "condition": "主攻带出四个余震时；主攻已命中目标，且目标没有飞天（浮空）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播本人在复盘录像时研究出的时序，语气确定，随后一直按「命中后四帧」「四帧十帧」去找余震红字（[01:27]、[05:23]）。EW 即维什戴尔。总数四个由 2+1+1 得出，与 [01:12]「直接乘四」相符。库里没有余震时序的条目。 提交前自查：同批 042/c02 给出了本卡的例外：敌人飞天后，即使主攻已命中，后续余震也炸不到（[1055]「他飞天之后的话 后续的余震没有炸到」）。条件里没有排除这种情况。 交审前依据检查：引文没有带上同一行里点名维什戴尔的「EWEW」。 跨录播核对：会读成维什戴尔每次攻击都有四个余震。主播（BV1uQeV6yEQa_p1 0:27、0:43）只是在复盘一局录像，没说是哪个技能、带没带模组。PRTS 上她的特性只有一次余震，一技能写「下次攻击额外造成2次余震」，余震个数随技能和练度变化。 审核退回：「逐帧看红字得来，不是专门测的」没有原话依据，主播只说「研究了一下」（0:27）；补上四次余震怎么凑出来，模组描述已在 PRTS 维什戴尔页核对。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_039",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "说的是这一局伤害核算时不能拿一个余震乘四。「两个吃三层、两个吃两层」是主播用「比如说」举的例子，取决于那一局娜仁图亚（俗称大姨）减防叠层的时间。可复用的部分是余震分批出伤，已由 vod_wo_20261226_backlog08_038 c01 收下。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_040",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "主播说自己通过这次复盘才知道「术士点讯」在撤退之后也可以生效，但只提了一句。缺：「点讯」的官方名和效果（别的录播里也有「特种新点讯」「支柱点讯」一类说法，都没有给全名和效果），撤退的是谁，撤退后生效的是哪一部分。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_041",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "主播本人的说法，但「贴地炸」没有说明是谁造成的；2026-09-05 的 BV1kqt26rEGB_p4 [01:48:10] 有解说把它和窜天源石虫连在一起，说话的不是本场复盘，也只是「应该是」。「一些加成」也没有说明是哪些。缺：伤害来源的官方名，不吃哪些加成。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_042",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "keep",
+      "claim": "主播的一次测试里，敌人已经浮空时，维什戴尔的主攻和余震都没有打到它。",
+      "subject": "维什戴尔的主攻与余震",
+      "condition": "敌人已经处于浮空状态；不适用于能对空的技能",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用自己的号在局内专门测试「浮空究竟会不会丢余震」，看到浮空后主攻和余震全没打到。字幕「余震拳」「余政权」是「余震全」的听写错字。EW 即维什戴尔。 提交前自查：同一次测试里有边界情况：[1016]「这个动画飞起来之后 主攻是打到了的」，飞起动画刚出现时主攻仍能命中（见 042/c02），本卡没有提。 交审前依据检查：「敌人已经浮空时」只在佐证里，是本场主播的原话，移进引文。 跨录播核对：写成了通则，但有反例：2026-02-10 BV1yaFXz3EYN_p2 28:52 说「EW不也对空了吗 EW应该对空吗 EW不应该对空」；同一分P 28:30 还有一句「而后一W1直在打上路飞行」，字幕含糊，只作旁证。PRTS 写三技能「爆裂黎明」的普通攻击、溅射均可对空。本条只是一次没有交代技能的测试。限制里的「042/c02」读者也查不到，改成库内 id。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_042",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "keep",
+      "claim": "敌人飞天后，维什戴尔主攻带出的后续余震炸不到它，即使这次主攻已经命中。",
+      "subject": "维什戴尔的余震",
+      "condition": "主攻命中时敌人的飞起动画已经出现，随后处于飞天状态；不适用于能对空的技能",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧核对录像后得出的结论：主攻出了1993的红字，四帧后该出的余震红字没有出现。「刺帧」是「四帧」的听写错字。与 c01 的区别是主攻已经命中，只丢余震。 跨录播核对：和 042/c01 同样的问题：BV1yaFXz3EYN_p2 28:52「EW不也对空了吗 EW应该对空吗 EW不应该对空」说明她有能对空的情况，本条没有写明只来自一次没有交代技能的攻击。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_043",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "主播的结论明确（「先出伤再减法抗」），但缺两样：一是没有说明阿米娅是哪个形态、哪个技能；二是算式没有念全。1182×2.44=2884.08，乘屏障1.4、减伤0.8 得3230.2，离6783还差约2.1倍；按 [44:02]「后面都没有这个三倍」补三倍，再乘0.7的法抗系数正好是6783，但0.7对应目标当时30点法抗，本段没有说出，「法伤的法脆」是多少也没有说。同场 p3 [01:49:50] 说「阿米娅这里减了20法抗」，方向一致。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_044",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "「第2A是普攻 第2A是最遵守逻辑的」没有说清遵守的是什么逻辑，普攻也没有交代会不会减法抗；只是核对这一局红字时的一句话。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_044",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "主播这里说第4A是真伤，同场 [01:19:08] 改口为第3A是真伤、第4A是奶，以改口后的为准。改口后的说法见 vod_wo_20261226_backlog08_052。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_045",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "逐帧看录像时的一次显示现象，主播当场也说「角度很诡异」「不知道为什么看起来只有两个红字」，[50:57] 又怀疑这个2268是不是阿米娅打的。没有说明什么条件下会从侧面出现，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_046",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "只对那一局那一段成立的攻击频率，主播用「应该没什么大问题」；没有说明娜仁图亚（俗称大姨）当时用什么技能、攻速多少。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_047",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "只针对那一局的1906红字。三个除数各代表什么没有说，合上的是哪个数也没有说，算式无法复核。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_048",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "大姨是娜仁图亚的俗称。主播看了她以前的攻击，说几个伤害「一般是一帧一出生」（听写错字，应是一帧一出伤）。缺：哪个技能；三段伤害错开是固定时序，还是「三个圈」（[47:50]）各自碰到目标的时间不同。[47:50] 主播还说只看到两个红字、不知道为什么，字幕也太碎，需要对照画面。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_049",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "库里已有：天猫（即凯尔希·思衡托）起飞的阻挡半径0.8944乘1.23，为1.1001。主播在 BV1GVeb6dEVw_p2 [38:08] 也说过「凯尔希的……1.23倍的起飞倍率」，这里的凯尔希与天猫是同一个单位，1.1 是约数。候选没有写明是凯尔希·思衡托起飞时，单写「凯尔希」还会与基础阻挡半径0.7071混淆。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_050",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "说的是那一局如果凯尔希撤退会怎样，是事后的假设，没有实测。boss 没有说名字，「打进词典」指什么、屏障是谁出的都不清楚。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_051",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "只由一局录像里的两个红字归纳，讲的是界面显示，没有在别的情形下验证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_052",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "主播在 [01:19:08] 改口后的说法（此前 [44:06] 说第4A是真伤）。缺：阿米娅是哪个形态、哪个技能；没有这一点，「第3A」「第4A」无法对应。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_053",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "pending",
+      "reason": "主播去11-15测试后的结论，语气确定，但没有说明阿米娅是哪个形态、哪个技能，只说「每打到一个敌人」。算出的攻击力也没有对上：[01:19:44] 说叠满4567，[01:22:04] 算出5493又说「感觉不对」。缺：技能名，以及叠层数值的核对结果。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_053",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p1_41895657757",
+      "verdict": "reject",
+      "reason": "同一次测试的中间判断：先说「不会吃加攻，就是以当时攻击力来算」，接着算出的数「感觉不对」，[01:24:06] 改成「叠完层之后才打伤害」，并说要再加1.5。以后面的说法为准，见本单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_054",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "reject",
+      "reason": "只对这一局成立的排查结果：居民在这局里已被打倒，所以这件藏品没触发。藏品名（厄运火干／货运火干／活干／祸根）听写不一，触发条件也没有念全，只听到「作战胜利后所有干员攻速永久加十」，脱离这局写不成自包含规则（闸门 1、3）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_055",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "keep",
+      "claim": "机械师的阻挡法伤（dot）由全图光环实现：在机械师自己创建时或敌人创建时，给敌人挂一个每秒检测一次的 Buff，检测敌人是否被机械师阻挡。",
+      "subject": "机械师的阻挡法伤（dot）",
+      "condition": "集成战略黑流树海；机械师在场，且具有阻挡法伤",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播。主播从 [13:56] 起查机械师的法伤在哪帧出，在游戏里改部署时间反复试，[19:28] 先猜「只和敌人的出生有关」，改晚三帧部署后推翻，[22:17] 得出全图光环的结论，[22:54] 再试一次后 [23:43] 说「确实是」。「阻等」按「阻挡」的听写错字理解，依据是 [21:04]、[21:57] 都在测阻挡，且 p3 [01:44:25] 称这项伤害为「阻挡法伤」。缇缇的 dot 也有「看敌人出生还是看开技能时间」的同类实测（BV1qArGBPEQ8_p2 [02:42:14]–[02:42:22]），口径一致。库中 B093-halo-needs-collider#r0、qq w001064:c01 讲全图光环的通用定义，没有机械师这一条。 最后一轮检查：限制说 BV1kqt26rEGB_p5 56:41「只含糊提到精一可能没有」，漏了同一行后面给的理由：「精一精英没有阻挡法伤是吧不对 阻挡法伤是啥来着 静音没有模组模组」。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。限制里推测它来自模组，与 PRTS 写在「战斗精通Ⅱ」里不符。引文里的「路」可以由别的录播补上：2026-09-05 BV1kqt26rEGB_p5 1:35:29「我都是路去赌 然后机械师在哄」、2026-09-13 BV1aTeV6yENP_p4 1:53:52「我总忘这个精一的路是会掉的」，指机械师的召唤物。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_056",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "keep",
+      "claim": "机械师的阻挡法伤（dot）在机械师部署后的第 30N+1 帧出伤：例如在某秒的第 23 帧部署，之后都在每秒的第 24 帧出伤；部署晚三帧，出伤也晚三帧。",
+      "subject": "机械师的阻挡法伤（dot）",
+      "condition": "集成战略黑流树海；检测 Buff 在机械师创建时挂上（敌人已经在场）；出伤帧敌人正被机械师阻挡",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，进游戏改部署帧实测后给出结论，[22:54] 再试一次、[23:43]「确实是」。数值自洽：第 23 帧部署，加 1 帧是第 24 帧，之后每 30 帧一次，仍落在第 24 帧。「put dot」按「出 dot」理解，同句后半「24帧出dot」可证。阻挡开始的帧没变而出伤帧跟着部署走，说明计时起点是部署，不是开始阻挡。c01 的内容已并入本条。库中 vod_b2_079:c02 的 3N+1 讲阻挡判定帧，是另一件事，两者不冲突。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_056",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "reject",
+      "reason": "与同工单 c02 是同一次测试、同一结论，「晚三帧部署，出伤也晚三帧」已并入 c02，不单独留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_057",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "reject",
+      "reason": "只对这一局成立的读数：67.8 阻挡、67.7 出 dot、65.7 出笼、一共两次。能复用的出伤帧规律已收在 056:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_058",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "keep",
+      "claim": "机械师开启技能不会重置阻挡法伤（dot）的计时：出 dot 的帧不变，对 dot 来说只是攻击力变了。",
+      "subject": "机械师的阻挡法伤（dot）与开技能",
+      "condition": "集成战略黑流树海；机械师已在场、dot 按固定帧出伤时开启技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播。[01:17:15] 提出要验证开技能会不会重置光环，随后进游戏测：dot 在第 3 帧出，第 16 帧开技能，之后出 dot 的帧不变。这是当场实测后的结论，不是前面的猜测。库里和第七批没有相同条目。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。 审核退回：「开技能只改变攻击力」脱离 dot 会读成技能的全部效果；三技能另有十字范围（BV1kRbQ6tEG9_p2 01:35:14）。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_059",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "pending",
+      "reason": "主播 [01:43:18] 说「终于想起来这是什么藏品了」，只念出效果（弹药类技能开启后 15 秒内加 100 攻速），没有说藏品名，[01:45:27] 又觉得攻速来自「杀人加攻速」。缺：藏品名和官方描述，以及「100 攻速」「15 秒」的核对。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_059",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p2_41895987638",
+      "verdict": "reject",
+      "reason": "由这一局的攻速加成推算这局每 2A 间隔，属于一次性流水账；「1.2」没有单位，中间还混着其他攻速来源（[01:45:13]–[01:45:27]），别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_060",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局的伤害算式，乘数来源没有说，[01:06:00] 前后物伤、法伤又改口「最后好像还是要走五伤」，算式主体也不清楚（闸门 1、4；单纯伤害估算不收）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_061",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "逐帧看这一局录像得到的一次性现象：这次龙没撞到第二下。没有可复现条件，「革新」「第二次draw」也听不清。游龙的通用判定已在库中（backlog05_063:c01）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_062",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "5026 是这一局带增益的读数。「1.5 的阻挡倍率」与 [01:20:29]「阻挡提升百分百」对不上，主播后来改了口；能复用的部分见 063:c01（pending）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_062",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "中途算式，随后被主播改写：[01:19:51]–[01:21:31] 重报为 5.06、阻挡提升百分百、技能提升 1.5、技能结束 2.56。按后面这组数，技能期间脱离阻挡应是 2.56+1.5=4.06，不是 3.5。且倍率含这一局的增益。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_063",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "pending",
+      "reason": "按 [01:20:29]，阻挡加 100% 攻击力、技能加 150% 攻击力；与 2.56（技能结束）→3.56→5.06 能对上（p2 [01:21:32] 念过「3.565.06」）。但 40 秒前说「阻挡加150」，[01:13:35] 又说「1.5 的阻挡倍率」，三处不一致，主播没有解释。缺：阻挡加成的准确数值和口径（加攻击力还是乘倍率）、来自哪个天赋或模组、技能编号；需对照官方描述或听审。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_063",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "2.56 是这一局的总倍率，含这局的藏品和其他增益，主播没有说由哪些项组成，换一局不成立。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_064",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "pending",
+      "reason": "「额外造成30%的法术伤害」出自 [01:27:48] 主播核对这局算式时的自言自语。缺：杰哥是哪名干员、这 30% 来自干员本身还是藏品；「摧残废弃」是否就是璀璨悲泣（同场 [01:49:15] 有这个名字，但讲的是机械师）。主体和来源没说清，不能写成机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_064",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局的伤害算式，倍率含本局增益；先报 2.44 后报 4.42，1.3 的脆弱说不准来源，主播自己也说「总感觉缺啥东西了」。单纯伤害估算不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_065",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "只对这一局成立的结果：boss 剩 3 万 7800 血，主播也承认可能有漏算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_065",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "两种估法在这一局里结果相近，是一次性核对，不是机制；主播在本场 [38:39] 还说量像素误差太大。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_066",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局结尾的推算（「应该是过不了的」），1A 是谁的也没有说，不能复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_067",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "300 万血和「一个像素 3 万多」只对这局 boss 和这段录像的画面大小成立，不是游戏机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_068",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算，没有实测；5A 和屏障 1.4 倍属于谁没有点名。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_068",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算，没有实测；「现在只打了5万」「多达13万」指哪段伤害都不清楚。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_069",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "能脱离这一局的部分（火陈的普攻打不到飞行敌人，只有龙能撞到）库中已有：vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_031:c01（三技能期间普攻不能对空）和同工单 c02（剑气可以命中飞行单位）。剩下的「这局 boss 全程飞天」是单局情况。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_069",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算：早开多撞一次 2 万 6，仍差 1 万 2，数值带本局增益，不能复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_070",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算，1000 多的伤害只对本局增益成立。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_071",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算，没有实测，依赖这局的站位、朝向和 boss 走位。反对的话（「朝上打鸟会吃激光」）是主播念的弹幕。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_072",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局带增益的红字读数，没有说是谁的炸弹。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_072",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算；「路」是哪个单位没有确认，结论依赖这局的站位和弹药数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_073",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局带增益的粗略 DPS 估算，不能复用。机械师阻挡法伤每秒一次的机制已收在 055:c01、056:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_074",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "对这一局输出来源的评论。主播没有说受伤加输出来自什么效果，对象「很多地方的输出」过于笼统，写不成自包含的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_074",
+      "local_id": "c02",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局的现象；「被烫」指什么、怎么加输出、加多少都没有说。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_075",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "主体归错：屏障 1.4 倍不是机械师自带的。同一主播在 BV1UVeV66E7p_p2 [51:18] 说这是「有盾会1.4倍增伤那个东西」，叫「战术背心还是什么」；p1 [41:21]、[01:08:31] 也把同一个 1.4 用在阿米娅和杰哥身上，是这局的藏品加成。屏障加伤类藏品的规则库中已有 qq_expansion:w001875:c01。剩下「法伤还可以吃璀璨悲泣」只有半句，没有说是阻挡法伤还是炸盾法伤，也没有验证，不单独收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_076",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "这一局的读数和评价。20 是这局里阿米娅打了几下之后的累计值（[01:50:36] 说再打出一A 就「减到第五次」），主播没有说阿米娅的形态、技能和每次减多少，不能当成固定效果。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog08_077",
+      "local_id": "c01",
+      "stem": "BV1uQeV6yEQa_p3_41896116862",
+      "verdict": "reject",
+      "reason": "「鸟」「老鼠」是俗称，没有说是哪种敌人，也没有数值；主播当场反问后查看改口，只能算这局的随口比较（闸门 1、3）。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

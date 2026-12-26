@@ -1,0 +1,35 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_035",
+  "batch": "20261226_backlog08",
+  "stem": "BV1jNt5zWEua_p3_31487888499",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "9f12ed9ddc3a50bab04a40ea3f82112fff244676c13adcc1701d1d910329538c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "索敌时，仇恨相同的多个目标之间，先打先创建的目标（同仇恨打先创建）。",
+      "verdict": "reject",
+      "reason": "库里已有相同结论：同仇恨打先创建的目标（另见 fc1:索敌-11-8#r1、qq_expansion:w001711:c02）。",
+      "duplicate_of": "fc1:索敌-11-9#r9"
+    },
+    {
+      "local_id": "c02",
+      "topic": "阿米娅先打电弧身上的目标、不打阿米娅自己身上的目标，是因为两边的目标都在终点出生、同样是零仇恨，而电弧先放下去，电弧身上的目标先挂上、更早出现。",
+      "verdict": "pending",
+      "reason": "问题和回答都是主播的话（弹幕只问了「是生成顺序的问题吗」，主播答「是啊」）。规则部分与库里「同仇恨打先创建」重复；多出来的是干员身上挂的目标都在终点出生、同为零仇恨。但全段没有说出这个目标叫什么，只说「电弧身上」「自己身上」；像是界园的受符，可第七批 vod_wo_20261226_backlog07_097 c02 说受符由便符攻击时在干员所在格中心召唤，与「在终点出生」对不上。缺：目标的官方名、所在关卡、出生位置。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "主播认为迷迭香和冰箱的问题属于同仇恨打先创建，很多人不明白同仇恨打先创建，总是解释成三帧索敌。",
+      "verdict": "reject",
+      "reason": "主播只提了一句「什么迷迭香和冰箱的问题」，没有说是哪种情形，也没有论证。能独立成立的部分（同仇恨打先创建；三帧索敌这个说法被误用）库里已有。",
+      "duplicate_of": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_026:c01"
+    }
+  ],
+  "review_note": "规则重复，应用实例的对象不明。"
+}

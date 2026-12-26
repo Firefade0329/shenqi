@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2672,
+ "entry_count": 2685,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2672,
+  "released": 2685,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1284,
+  "vod_expansion_reverified": 1297,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -909,6 +909,7 @@
    "20261226_backlog05": 61,
    "20261226_backlog06": 99,
    "20261226_backlog07": 55,
+   "20261226_backlog08": 13,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1305,6 +1306,28 @@
    "vod_expansion:20261226_backlog07:BV1rchxziEgz_p5_31430020042:vod_wo_20261226_backlog07_136:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_backlog07 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_backlog08": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+  "manifest_status": "approved",
+  "appended": 13,
+  "entry_ids": [
+   "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
+   "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01",
+   "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01",
+   "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02",
+   "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01",
+   "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c01",
+   "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c02",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02",
+   "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_backlog08 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -187467,6 +187490,2053 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog07/vod_wo_20261226_backlog07_136.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog07.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
+   "claim": "电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+   "subject": "电弧的召唤物",
+   "condition": "电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "这样没有触发减再部署",
+       "t_start": 1322,
+       "t_end": 1334,
+       "t_start_upstream": 1322,
+       "t_start_line": 1322,
+       "t_line_label": "22:02"
+      },
+      {
+       "text": "模组没生效的话 它就可以呃 就是生效之后下一帧才补到十 这样的话我就相当于多一个 但是我忘了模组没生效的话",
+       "t_start": 1377,
+       "t_end": 1389,
+       "t_start_upstream": 1377,
+       "t_start_line": 1377,
+       "t_line_label": "22:57"
+      },
+      {
+       "text": "他再部署也没减半哎",
+       "t_start": 1389,
+       "t_end": 1399,
+       "t_start_upstream": 1389,
+       "t_start_line": 1389,
+       "t_line_label": "23:09"
+      },
+      {
+       "text": "他可以直接省下一个召唤物 就是第一帧部署的话",
+       "t_start": 1362,
+       "t_end": 1377,
+       "t_start_upstream": 1362,
+       "t_start_line": 1362,
+       "t_line_label": "22:42"
+      }
+     ],
+     "_upstream_quote": "这样没有触发减再部署"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "就电弧专三一技能嗯",
+       "t_start": 207,
+       "t_end": 226,
+       "t_start_upstream": 207,
+       "t_start_line": 207,
+       "t_line_label": "03:27"
+      }
+     ],
+     "_upstream_quote": "就电弧专三一技能嗯"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+     "bvid_stem": "BV1JotVzfEko_p2_31488150995",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "不是那个再部署那个那个是模组",
+       "t_start": 2691,
+       "t_end": 2703,
+       "t_start_upstream": 2691,
+       "t_start_line": 2691,
+       "t_line_label": "44:51"
+      }
+     ],
+     "_upstream_quote": "不是那个再部署那个那个是模组"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+     "bvid_stem": "BV1W38zzVEDX_p4_31386832074",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "然后的话他那个是一帧后模组生效 然后才变成十个的",
+       "t_start": 3002,
+       "t_end": 3014,
+       "t_start_upstream": 3002,
+       "t_start_line": 3002,
+       "t_line_label": "50:02"
+      }
+     ],
+     "_upstream_quote": "然后的话他那个是一帧后模组生效 然后才变成十个的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+     "bvid_stem": "BV1W38zzVEDX_p4_31386832074",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "他落地不是五个吗",
+       "t_start": 3002,
+       "t_end": 3014,
+       "t_start_upstream": 3002,
+       "t_start_line": 3002,
+       "t_line_label": "50:02"
+      }
+     ],
+     "_upstream_quote": "他落地不是五个吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+    "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1hL8SznEag_p1_31409504545",
+    "workorder_id": "vod_wo_20261226_backlog08_005",
+    "trial_doc_id": "vod_wo_20261226_backlog08_005",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "说话人是主播：别人建议第一帧部署可以多得一个召唤物，主播当场照做，发现再部署没有减半，下一次部署要从 9 秒等到 29 秒（即 20 秒，其他录播里说召唤物约十秒一个，正好差一半），并给出原因「模组没生效」。相近日期的 BV1W38zzVEDX_p4 49:56 起，主播看别人发来的录像时也说落地先是五个、一帧后模组生效才变成十个。库内没有电弧模组延迟生效的条目。 交审前依据检查：「第一帧」只在佐证里；「电弧落地后」在本卡录播里没有原话。 跨录播核对：「第一帧」没写从哪里算起，会读成开局第一帧或任意第一帧。2026-07-29 BV1W38zzVEDX_p4 50:02 主播说「他落地不是五个吗 然后的话他那个是一帧后模组生效 然后才变成十个的」，第一帧指电弧落地后的第一帧。结论不改，只把条件写清。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "说话人是主播：别人建议第一帧部署可以多得一个召唤物，主播当场照做，发现再部署没有减半，下一次部署要从 9 秒等到 29 秒（即 20 秒，其他录播里说召唤物约十秒一个，正好差一半），并给出原因「模组没生效」。相近日期的 BV1W38zzVEDX_p4 49:56 起，主播看别人发来的录像时也说落地先是五个、一帧后模组生效才变成十个。库内没有电弧模组延迟生效的条目。 交审前依据检查：「第一帧」只在佐证里；「电弧落地后」在本卡录播里没有原话。 跨录播核对：「第一帧」没写从哪里算起，会读成开局第一帧或任意第一帧。2026-07-29 BV1W38zzVEDX_p4 50:02 主播说「他落地不是五个吗 然后的话他那个是一帧后模组生效 然后才变成十个的」，第一帧指电弧落地后的第一帧。结论不改，只把条件写清。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_005.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01",
+   "claim": "界园肉鸽的为崖，在第三层到第六层的不期而遇里都有可能遇到。",
+   "subject": "为崖",
+   "condition": "界园肉鸽；不期而遇节点",
+   "scope": "instance",
+   "category": "关卡节点",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "3~6都出 但是六不要",
+       "t_start": 3254,
+       "t_end": 3272,
+       "t_start_upstream": 3254,
+       "t_start_line": 3254,
+       "t_line_label": "54:14"
+      },
+      {
+       "text": "VR是3~5层都有 3~5层不齐都有啊",
+       "t_start": 1225,
+       "t_end": 1241,
+       "t_start_upstream": 1225,
+       "t_start_line": 1225,
+       "t_line_label": "20:25"
+      },
+      {
+       "text": "3~6层",
+       "t_start": 1241,
+       "t_end": 1254,
+       "t_start_upstream": 1241,
+       "t_start_line": 1241,
+       "t_line_label": "20:41"
+      }
+     ],
+     "_upstream_quote": "3~6都出 但是六不要"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "来咯维鸭做撑",
+       "t_start": 1275,
+       "t_end": 1281,
+       "t_start_upstream": 1275,
+       "t_start_line": 1275,
+       "t_line_label": "21:15"
+      }
+     ],
+     "_upstream_quote": "来咯维鸭做撑"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+     "bvid_stem": "BV1tp8Sz1ELy_p1_31409438863",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "就是不期理 3~6层都会出 不过不要六层的",
+       "t_start": 6627,
+       "t_end": 6638,
+       "t_start_upstream": 6627,
+       "t_start_line": 6627,
+       "t_line_label": "01:50:27"
+      }
+     ],
+     "_upstream_quote": "就是不期理 3~6层都会出 不过不要六层的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "而且会让你这个真正体验一下这个戒园的乐趣",
+       "t_start": 177,
+       "t_end": 202,
+       "t_start_upstream": 177,
+       "t_start_line": 177,
+       "t_line_label": "02:57"
+      }
+     ],
+     "_upstream_quote": "而且会让你这个真正体验一下这个戒园的乐趣"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "这是一个维亚的地图",
+       "t_start": 2059,
+       "t_end": 2087,
+       "t_start_upstream": 2059,
+       "t_start_line": 2059,
+       "t_line_label": "34:19"
+      }
+     ],
+     "_upstream_quote": "这是一个维亚的地图"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "主要是维R出率不算很高",
+       "t_start": 140,
+       "t_end": 152,
+       "t_start_upstream": 140,
+       "t_start_line": 140,
+       "t_line_label": "02:20"
+      }
+     ],
+     "_upstream_quote": "主要是维R出率不算很高"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+    "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1hL8SznEag_p1_31409504545",
+    "workorder_id": "vod_wo_20261226_backlog08_011",
+    "trial_doc_id": "vod_wo_20261226_backlog08_011",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "问题「几层开始出来着」是弹幕念出来的，「3~6都出 但是六不要」是主播的回答。两天前的 BV1tp8Sz1ELy_p1 1:50:27 也说「不期理 3~6层都会出」。同一批工单 003 的「3~5层」由主播紧接着补成「3~6层」，并入本条。关卡名「VR」「维鸭做撑」按录播标题写作「为崖」，「不齐」「不期理」是「不期而遇」的听写。库内没有为崖出现层数的条目。 交审前依据检查：「不期而遇里」只由另一场录播的佐证支撑，本场 [20:25] 有主播原话；条件「界园肉鸽」在引文和佐证里都看不到。 跨录播核对：「都会出现」可能被读成每层必出。本卡 STEM 2:20 主播说「主要是维R出率不算很高」。另外关卡官方名可以在 PRTS 查到：为崖作伥（ISW-SP）。 审核退回：「凭见闻回答」不准，原话是「反正这是折三说的不对的话 找他去」；补上同场 P2 40:24 的弹幕说法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "问题「几层开始出来着」是弹幕念出来的，「3~6都出 但是六不要」是主播的回答。两天前的 BV1tp8Sz1ELy_p1 1:50:27 也说「不期理 3~6层都会出」。同一批工单 003 的「3~5层」由主播紧接着补成「3~6层」，并入本条。关卡名「VR」「维鸭做撑」按录播标题写作「为崖」，「不齐」「不期理」是「不期而遇」的听写。库内没有为崖出现层数的条目。 交审前依据检查：「不期而遇里」只由另一场录播的佐证支撑，本场 [20:25] 有主播原话；条件「界园肉鸽」在引文和佐证里都看不到。 跨录播核对：「都会出现」可能被读成每层必出。本卡 STEM 2:20 主播说「主要是维R出率不算很高」。另外关卡官方名可以在 PRTS 查到：为崖作伥（ISW-SP）。 审核退回：「凭见闻回答」不准，原话是「反正这是折三说的不对的话 找他去」；补上同场 P2 40:24 的弹幕说法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01",
+   "claim": "为崖里的酒鬼只有开场20秒有闪避。",
+   "subject": "为崖里的酒鬼",
+   "condition": "界园肉鸽的为崖",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "这些酒鬼居然只有开场20秒有闪避",
+       "t_start": 3420,
+       "t_end": 3435,
+       "t_start_upstream": 3420,
+       "t_start_line": 3420,
+       "t_line_label": "57:00"
+      }
+     ],
+     "_upstream_quote": "这些酒鬼居然只有开场20秒有闪避"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "哎呀今天素all维亚",
+       "t_start": 39,
+       "t_end": 46,
+       "t_start_upstream": 39,
+       "t_start_line": 39,
+       "t_line_label": "00:39"
+      }
+     ],
+     "_upstream_quote": "哎呀今天素all维亚"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "否则他会迎头把这个酒鬼全装上去",
+       "t_start": 2349,
+       "t_end": 2360,
+       "t_start_upstream": 2349,
+       "t_start_line": 2349,
+       "t_line_label": "39:09"
+      }
+     ],
+     "_upstream_quote": "否则他会迎头把这个酒鬼全装上去"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+     "bvid_stem": "BV1JotVzfEko_p1_31488016775",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "现在我觉得酒鬼也是交 这怎么就是20秒闪避呢",
+       "t_start": 1239,
+       "t_end": 1256,
+       "t_start_upstream": 1239,
+       "t_start_line": 1239,
+       "t_line_label": "20:39"
+      }
+     ],
+     "_upstream_quote": "现在我觉得酒鬼也是交 这怎么就是20秒闪避呢"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "而且会让你这个真正体验一下这个戒园的乐趣",
+       "t_start": 177,
+       "t_end": 202,
+       "t_start_upstream": 177,
+       "t_start_line": 177,
+       "t_line_label": "02:57"
+      }
+     ],
+     "_upstream_quote": "而且会让你这个真正体验一下这个戒园的乐趣"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "这是一个维亚的地图",
+       "t_start": 2059,
+       "t_end": 2087,
+       "t_start_upstream": 2059,
+       "t_start_line": 2059,
+       "t_line_label": "34:19"
+      }
+     ],
+     "_upstream_quote": "这是一个维亚的地图"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+    "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1hL8SznEag_p1_31409504545",
+    "workorder_id": "vod_wo_20261226_backlog08_012",
+    "trial_doc_id": "vod_wo_20261226_backlog08_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播自己说的，拿拳击手的半血闪避作对照，语气确定；几天后的 BV1JotVzfEko_p1 20:39 又提到酒鬼的「20秒闪避」。库内和第六、七批都没有酒鬼闪避的条目。 交审前依据检查：条件「界园肉鸽」在引文和佐证里都看不到，补佐证。 跨录播核对：酒鬼分三波出场，「开场20秒」会被读成只有第一波有闪避。所有录播里只有 BV1hL8SznEag_p1 57:00 和 BV1JotVzfEko_p1 20:39 两处提到，都没说起算点；PRTS 敌人页「酒类爱好者」写的是初始获得100%物理闪避、持续20秒，指每个敌人自己的初始状态。这不是录播原话，只建议写进限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播自己说的，拿拳击手的半血闪避作对照，语气确定；几天后的 BV1JotVzfEko_p1 20:39 又提到酒鬼的「20秒闪避」。库内和第六、七批都没有酒鬼闪避的条目。 交审前依据检查：条件「界园肉鸽」在引文和佐证里都看不到，补佐证。 跨录播核对：酒鬼分三波出场，「开场20秒」会被读成只有第一波有闪避。所有录播里只有 BV1hL8SznEag_p1 57:00 和 BV1JotVzfEko_p1 20:39 两处提到，都没说起算点；PRTS 敌人页「酒类爱好者」写的是初始获得100%物理闪避、持续20秒，指每个敌人自己的初始状态。这不是录播原话，只建议写进限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02",
+   "claim": "敌人进入不可通行地块时，停驻、进入传送门、离开传送门这几类指令不会被跳过：排在前面的移动指令依次跳过后，敌人就直接开始执行这类指令。",
+   "subject": "进入不可通行地块的敌人",
+   "condition": "敌人进入不可通行地块（例如被拉进高台），后续指令里有停驻或进出传送门",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+     "bvid_stem": "BV1jNt5zWEua_p1_31487627125",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "类似于停驻 进入传送门和离开传送门 这些是不会被跳过的 所以他们会在前面的所有指令被跳过之后 直接开始执行这个",
+       "t_start": 1662,
+       "t_end": 1682,
+       "t_start_upstream": 1662,
+       "t_start_line": 1662,
+       "t_line_label": "27:42"
+      },
+      {
+       "text": "呃进入不可通行地块 会会直接判定当前的路径指令为完成",
+       "t_start": 1621,
+       "t_end": 1638,
+       "t_start_upstream": 1621,
+       "t_start_line": 1621,
+       "t_line_label": "27:01"
+      },
+      {
+       "text": "当可以视为完成的是路径点 这种确切来讲是移动到某个路径点 这种寻路指令",
+       "t_start": 1651,
+       "t_end": 1662,
+       "t_start_upstream": 1651,
+       "t_start_line": 1651,
+       "t_line_label": "27:31"
+      }
+     ],
+     "_upstream_quote": "类似于停驻 进入传送门和离开传送门 这些是不会被跳过的 所以他们会在前面的所有指令被跳过之后 直接开始执行这个"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+     "bvid_stem": "BV1kRbQ6tEG9_p2_40971603028",
+     "recorded_at": "2026-08-16",
+     "quotes": [
+      {
+       "text": "消失指令可不可以完成 可以 因为它只需要隐身 不需要去任何地方 当然能完成对吧",
+       "t_start": 4218,
+       "t_end": 4227,
+       "t_start_upstream": 4218,
+       "t_start_line": 4218,
+       "t_line_label": "01:10:18"
+      }
+     ],
+     "_upstream_quote": "消失指令可不可以完成 可以 因为它只需要隐身 不需要去任何地方 当然能完成对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "进入不可通行地块 跳过所有的move指令之后的话 如果下一个是停驻 这个wait for seconds就会提前停驻",
+       "t_start": 2378,
+       "t_end": 2387,
+       "t_start_upstream": 2378,
+       "t_start_line": 2378,
+       "t_line_label": "39:38"
+      }
+     ],
+     "_upstream_quote": "进入不可通行地块 跳过所有的move指令之后的话 如果下一个是停驻 这个wait for seconds就会提前停驻"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "如果下一个是传送 就会提前传送",
+       "t_start": 2387,
+       "t_end": 2401,
+       "t_start_upstream": 2387,
+       "t_start_line": 2387,
+       "t_line_label": "39:47"
+      }
+     ],
+     "_upstream_quote": "如果下一个是传送 就会提前传送"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+    "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+    "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1jNt5zWEua_p1_31487627125",
+    "workorder_id": "vod_wo_20261226_backlog08_019",
+    "trial_doc_id": "vod_wo_20261226_backlog08_019",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "问题「拉进高台会删掉路径点吗」是弹幕念出来的，回答全是主播的话，语气确定；另一场讲老鼠闪现的课上也说到了传送门的消失指令就能完成，原因是不需要去任何地方。库内 fc1:寻路-14-16#r1、第六批工单 008 c01 和 080 c01 只讲移动指令会被跳过，qq_expansion:w001557:c01 只是鼠鼠触发传送门传送的个例，本条只保留「哪些指令不会跳过」的新部分。 交审前依据检查：「敌人进入不可通行地块」「移动指令」两处只在佐证里，都是本场主播自己的话，移进引文。 跨录播核对：库内 fc1:寻路-2-6#r0 写「敌人按部就班执行传送指令时，会认为罚站指令可以直接完成」，和本条说停驻不会被跳过字面相反。查 BV14y8269EbS_p1 28:34、28:49 原文，那里说的是罚站只是计时器，「只是说到规定时间归零之后会执行下一个指令」，不是跳过。2026-08-23 BV1CZ8t6wEyr_p1 43:09 又有一句「几近不可通行地块 然后跳过传送指令」，也和本条字面相反，但 43:49 紧接着改称「跳过寻路指令」。另外 2025-12-11 BV1TomVBBEK1_p2 39:38、39:47 有更明确的说法，可以作佐证。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "问题「拉进高台会删掉路径点吗」是弹幕念出来的，回答全是主播的话，语气确定；另一场讲老鼠闪现的课上也说到了传送门的消失指令就能完成，原因是不需要去任何地方。库内 fc1:寻路-14-16#r1、第六批工单 008 c01 和 080 c01 只讲移动指令会被跳过，qq_expansion:w001557:c01 只是鼠鼠触发传送门传送的个例，本条只保留「哪些指令不会跳过」的新部分。 交审前依据检查：「敌人进入不可通行地块」「移动指令」两处只在佐证里，都是本场主播自己的话，移进引文。 跨录播核对：库内 fc1:寻路-2-6#r0 写「敌人按部就班执行传送指令时，会认为罚站指令可以直接完成」，和本条说停驻不会被跳过字面相反。查 BV14y8269EbS_p1 28:34、28:49 原文，那里说的是罚站只是计时器，「只是说到规定时间归零之后会执行下一个指令」，不是跳过。2026-08-23 BV1CZ8t6wEyr_p1 43:09 又有一句「几近不可通行地块 然后跳过传送指令」，也和本条字面相反，但 43:49 紧接着改称「跳过寻路指令」。另外 2025-12-11 BV1TomVBBEK1_p2 39:38、39:47 有更明确的说法，可以作佐证。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_019.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01",
+   "claim": "斩业星熊二技能的盾，公转半径是1.2。",
+   "subject": "斩业星熊二技能的盾",
+   "condition": "斩业星熊开启二技能",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+     "bvid_stem": "BV1jNt5zWEua_p1_31487627125",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "问你星熊二的盾是不是1.2 公转半径是1.2",
+       "t_start": 6004,
+       "t_end": 6024,
+       "t_start_upstream": 6004,
+       "t_start_line": 6004,
+       "t_line_label": "01:40:04"
+      },
+      {
+       "text": "这个之前是严格测过的",
+       "t_start": 6024,
+       "t_end": 6049,
+       "t_start_upstream": 6024,
+       "t_start_line": 6024,
+       "t_line_label": "01:40:24"
+      }
+     ],
+     "_upstream_quote": "问你星熊二的盾是不是1.2 公转半径是1.2"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+     "bvid_stem": "BV1JotVzfEko_p1_31488016775",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "我还是选择展业英雄",
+       "t_start": 4360,
+       "t_end": 4374,
+       "t_start_upstream": 4360,
+       "t_start_line": 4360,
+       "t_line_label": "01:12:40"
+      }
+     ],
+     "_upstream_quote": "我还是选择展业英雄"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+     "bvid_stem": "BV1JotVzfEko_p1_31488016775",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "这个二技能我很喜欢这个大旋风",
+       "t_start": 4374,
+       "t_end": 4387,
+       "t_start_upstream": 4374,
+       "t_start_line": 4374,
+       "t_line_label": "01:12:54"
+      }
+     ],
+     "_upstream_quote": "这个二技能我很喜欢这个大旋风"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+    "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1jNt5zWEua_p1_31487627125",
+    "workorder_id": "vod_wo_20261226_backlog08_027",
+    "trial_doc_id": "vod_wo_20261226_backlog08_027",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「问你星熊二的盾是不是1.2」是主播念弹幕的问题，「公转半径是1.2」「这个之前是严格测过的」是主播的回答，明确说是测出来的。盾绕身旋转的是斩业星熊的二技能：前一天的 BV1JotVzfEko_p1 1:12:40 主播选了「展业英雄」（斩业星熊的误识），随即说「这个二技能我很喜欢这个大旋风」。库内没有这个数值。 交审前依据检查：引文截短，同一行前面就有「星熊二的盾」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「问你星熊二的盾是不是1.2」是主播念弹幕的问题，「公转半径是1.2」「这个之前是严格测过的」是主播的回答，明确说是测出来的。盾绕身旋转的是斩业星熊的二技能：前一天的 BV1JotVzfEko_p1 1:12:40 主播选了「展业英雄」（斩业星熊的误识），随即说「这个二技能我很喜欢这个大旋风」。库内没有这个数值。 交审前依据检查：引文截短，同一行前面就有「星熊二的盾」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_027.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c01",
+   "claim": "避障力只让敌人斜走：敌人走的距离会长一点，但不会因此走冤枉路，比如利用避障力把敌人往左下挤时，敌人不会先往右上走、再往左边走。",
+   "subject": "受避障力作用的敌人",
+   "condition": "敌人正常寻路途中触发避障力",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+     "bvid_stem": "BV1jNt5zWEua_p3_31487888499",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "然后再往左边走 不会的 不会的 没有这事没有这个事儿 避障力是一个垂直于自身寻路方向 给自身制造一个呃斜走",
+       "t_start": 807,
+       "t_end": 826,
+       "t_start_upstream": 807,
+       "t_start_line": 807,
+       "t_line_label": "13:27"
+      },
+      {
+       "text": "它会让人距离走的远一点 但是并不会走冤枉路",
+       "t_start": 841,
+       "t_end": 855,
+       "t_start_upstream": 841,
+       "t_start_line": 841,
+       "t_line_label": "14:01"
+      },
+      {
+       "text": "什么善用避障力往左下挤的话 他会先往右上走",
+       "t_start": 789,
+       "t_end": 807,
+       "t_start_upstream": 789,
+       "t_start_line": 789,
+       "t_line_label": "13:09"
+      }
+     ],
+     "_upstream_quote": "然后再往左边走 不会的 不会的 没有这事没有这个事儿 避障力是一个垂直于自身寻路方向 给自身制造一个呃斜走"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1jNt5zWEua_p3_31487888499",
+    "workorder_id": "vod_wo_20261226_backlog08_036",
+    "trial_doc_id": "vod_wo_20261226_backlog08_036",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播本人的结论，用来纠正小飞机课里的说法，不是弹幕。「避障力垂直于寻路方向」「让敌人斜走」库里已有（fc1:寻路-38-3#r6、fc1:寻路-38-6#r1），只保留新的部分：路程变长一点但不折返。候选 c03 是同一结论的例子，并入本条。 提交前自查：例子的主语写错：原话 [789] 是「善用避障力往左下挤的话 他会先往右上走」，说的是玩家把敌人往左下挤，不是敌人自己想往左下走；「再折回左边」原话是「然后再往左边走」。 交审前依据检查：「往左下挤时不会先往右上走、再往左边走」这半句只在佐证里，是本场主播自己的否定，移进引文。 跨录播核对：库内有几条讲避障力把敌人推离、推回甚至反复循环，和「避障力只让敌人斜走、不会走冤枉路」放在一起会像矛盾，实际是停驻或被反复挤的情形。 审核退回：注明与 fc1:寻路-38-6#r1 部分重叠。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播本人的结论，用来纠正小飞机课里的说法，不是弹幕。「避障力垂直于寻路方向」「让敌人斜走」库里已有（fc1:寻路-38-3#r6、fc1:寻路-38-6#r1），只保留新的部分：路程变长一点但不折返。候选 c03 是同一结论的例子，并入本条。 提交前自查：例子的主语写错：原话 [789] 是「善用避障力往左下挤的话 他会先往右上走」，说的是玩家把敌人往左下挤，不是敌人自己想往左下走；「再折回左边」原话是「然后再往左边走」。 交审前依据检查：「往左下挤时不会先往右上走、再往左边走」这半句只在佐证里，是本场主播自己的否定，移进引文。 跨录播核对：库内有几条讲避障力把敌人推离、推回甚至反复循环，和「避障力只让敌人斜走、不会走冤枉路」放在一起会像矛盾，实际是停驻或被反复挤的情形。 审核退回：注明与 fc1:寻路-38-6#r1 部分重叠。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c02",
+   "claim": "挤动敌人来触发避障力时，早挤敌人就早一点开始斜走，晚挤就晚一点；早挤晚挤都会触发避障力，只是时间、范围和幅度不太一样。",
+   "subject": "被挤动后触发避障力的敌人",
+   "condition": "敌人正在寻路行走，用挤动改变它的位置来触发避障力",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+     "bvid_stem": "BV1jNt5zWEua_p3_31487888499",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "所以他如果是早几的话 那就是早斜一点 晚几的话就是晚斜一点",
+       "t_start": 841,
+       "t_end": 855,
+       "t_start_upstream": 841,
+       "t_start_line": 841,
+       "t_line_label": "14:01"
+      },
+      {
+       "text": "无论哪一个其实没有什么区别 都会触发避障力 只是时间范围幅度不太一样",
+       "t_start": 855,
+       "t_end": 873,
+       "t_start_upstream": 855,
+       "t_start_line": 855,
+       "t_line_label": "14:15"
+      }
+     ],
+     "_upstream_quote": "所以他如果是早几的话 那就是早斜一点 晚几的话就是晚斜一点"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+     "bvid_stem": "BV1jNt5zWEua_p3_31487888499",
+     "recorded_at": "2025-08-05",
+     "quotes": [
+      {
+       "text": "什么善用避障力往左下挤的话 他会先往右上走",
+       "t_start": 789,
+       "t_end": 807,
+       "t_start_upstream": 789,
+       "t_start_line": 789,
+       "t_line_label": "13:09"
+      }
+     ],
+     "_upstream_quote": "什么善用避障力往左下挤的话 他会先往右上走"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1jNt5zWEua_p3_31487888499",
+    "workorder_id": "vod_wo_20261226_backlog08_036",
+    "trial_doc_id": "vod_wo_20261226_backlog08_036",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播本人的结论，语气确定。字幕「早几」「晚几」是「早挤」「晚挤」的听写错字，前文 [13:09]「往左下挤的话」可证。库里没有直接对比早挤和晚挤的条目。 跨录播核对：「早挤晚挤都会触发避障力」没有写前提，会读成怎么挤都触发。库内 vod_wo_20261226_backlog06_121:c02 说只让敌人原地停住、坐标没变就换不了避障线；fc1:位移-15-4#r5 有推到墙根却不触发的情形。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播本人的结论，语气确定。字幕「早几」「晚几」是「早挤」「晚挤」的听写错字，前文 [13:09]「往左下挤的话」可证。库里没有直接对比早挤和晚挤的条目。 跨录播核对：「早挤晚挤都会触发避障力」没有写前提，会读成怎么挤都触发。库内 vod_wo_20261226_backlog06_121:c02 说只让敌人原地停住、坐标没变就换不了避障线；fc1:位移-15-4#r5 有推到墙根却不触发的情形。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01",
+   "claim": "维什戴尔的一次主攻带出四个余震时，余震分三批出伤：主攻命中后4帧出两个，再过10帧出一个，再过5帧出一个。",
+   "subject": "维什戴尔的余震",
+   "condition": "主攻带出四个余震时；主攻已命中目标，且目标没有飞天（浮空）",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "研究了一下EWEW的话 他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震",
+       "t_start": 27,
+       "t_end": 43,
+       "t_start_upstream": 27,
+       "t_start_line": 27,
+       "t_line_label": "00:27"
+      },
+      {
+       "text": "再五帧再出一个余震",
+       "t_start": 43,
+       "t_end": 48,
+       "t_start_upstream": 43,
+       "t_start_line": 43,
+       "t_line_label": "00:43"
+      }
+     ],
+     "_upstream_quote": "研究了一下EWEW的话 他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "如果飞起来余震就炸不到的话 那也就意味着四帧十帧的都没有",
+       "t_start": 323,
+       "t_end": 332,
+       "t_start_upstream": 323,
+       "t_start_line": 323,
+       "t_line_label": "05:23"
+      }
+     ],
+     "_upstream_quote": "如果飞起来余震就炸不到的话 那也就意味着四帧十帧的都没有"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后的话自然四帧之后就会出新的红字",
+       "t_start": 87,
+       "t_end": 96,
+       "t_start_upstream": 87,
+       "t_start_line": 87,
+       "t_line_label": "01:27"
+      }
+     ],
+     "_upstream_quote": "然后的话自然四帧之后就会出新的红字"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他飞天之后的话 后续的余震没有炸到",
+       "t_start": 1055,
+       "t_end": 1071,
+       "t_start_upstream": 1055,
+       "t_start_line": 1055,
+       "t_line_label": "17:35"
+      }
+     ],
+     "_upstream_quote": "他飞天之后的话 后续的余震没有炸到"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p1_41895657757",
+    "workorder_id": "vod_wo_20261226_backlog08_038",
+    "trial_doc_id": "vod_wo_20261226_backlog08_038",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播本人在复盘录像时研究出的时序，语气确定，随后一直按「命中后四帧」「四帧十帧」去找余震红字（[01:27]、[05:23]）。EW 即维什戴尔。总数四个由 2+1+1 得出，与 [01:12]「直接乘四」相符。库里没有余震时序的条目。 提交前自查：同批 042/c02 给出了本卡的例外：敌人飞天后，即使主攻已命中，后续余震也炸不到（[1055]「他飞天之后的话 后续的余震没有炸到」）。条件里没有排除这种情况。 交审前依据检查：引文没有带上同一行里点名维什戴尔的「EWEW」。 跨录播核对：会读成维什戴尔每次攻击都有四个余震。主播（BV1uQeV6yEQa_p1 0:27、0:43）只是在复盘一局录像，没说是哪个技能、带没带模组。PRTS 上她的特性只有一次余震，一技能写「下次攻击额外造成2次余震」，余震个数随技能和练度变化。 审核退回：「逐帧看红字得来，不是专门测的」没有原话依据，主播只说「研究了一下」（0:27）；补上四次余震怎么凑出来，模组描述已在 PRTS 维什戴尔页核对。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播本人在复盘录像时研究出的时序，语气确定，随后一直按「命中后四帧」「四帧十帧」去找余震红字（[01:27]、[05:23]）。EW 即维什戴尔。总数四个由 2+1+1 得出，与 [01:12]「直接乘四」相符。库里没有余震时序的条目。 提交前自查：同批 042/c02 给出了本卡的例外：敌人飞天后，即使主攻已命中，后续余震也炸不到（[1055]「他飞天之后的话 后续的余震没有炸到」）。条件里没有排除这种情况。 交审前依据检查：引文没有带上同一行里点名维什戴尔的「EWEW」。 跨录播核对：会读成维什戴尔每次攻击都有四个余震。主播（BV1uQeV6yEQa_p1 0:27、0:43）只是在复盘一局录像，没说是哪个技能、带没带模组。PRTS 上她的特性只有一次余震，一技能写「下次攻击额外造成2次余震」，余震个数随技能和练度变化。 审核退回：「逐帧看红字得来，不是专门测的」没有原话依据，主播只说「研究了一下」（0:27）；补上四次余震怎么凑出来，模组描述已在 PRTS 维什戴尔页核对。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_038.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01",
+   "claim": "主播的一次测试里，敌人已经浮空时，维什戴尔的主攻和余震都没有打到它。",
+   "subject": "维什戴尔的主攻与余震",
+   "condition": "敌人已经处于浮空状态；不适用于能对空的技能",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他是主攻余震拳 没打到",
+       "t_start": 998,
+       "t_end": 1002,
+       "t_start_upstream": 998,
+       "t_start_line": 998,
+       "t_line_label": "16:38"
+      },
+      {
+       "text": "正常来讲他的表现应该是主攻余政权 打不到",
+       "t_start": 1002,
+       "t_end": 1011,
+       "t_start_upstream": 1002,
+       "t_start_line": 1002,
+       "t_line_label": "16:42"
+      },
+      {
+       "text": "浮空了",
+       "t_start": 978,
+       "t_end": 998,
+       "t_start_upstream": 978,
+       "t_start_line": 978,
+       "t_line_label": "16:18"
+      }
+     ],
+     "_upstream_quote": "他是主攻余震拳 没打到"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这是在测什么 这是在测那个浮空究竟会不会丢余震",
+       "t_start": 817,
+       "t_end": 825,
+       "t_start_upstream": 817,
+       "t_start_line": 817,
+       "t_line_label": "13:37"
+      }
+     ],
+     "_upstream_quote": "这是在测什么 这是在测那个浮空究竟会不会丢余震"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "用我自己的EW",
+       "t_start": 488,
+       "t_end": 491,
+       "t_start_upstream": 488,
+       "t_start_line": 488,
+       "t_line_label": "08:08"
+      }
+     ],
+     "_upstream_quote": "用我自己的EW"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这里这个动画飞起来之后 主攻是打到了的",
+       "t_start": 1016,
+       "t_end": 1027,
+       "t_start_upstream": 1016,
+       "t_start_line": 1016,
+       "t_line_label": "16:56"
+      }
+     ],
+     "_upstream_quote": "这里这个动画飞起来之后 主攻是打到了的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p2_35969567370",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "EW不也对空了吗 EW应该对空吗 EW不应该对空",
+       "t_start": 1732,
+       "t_end": 1744,
+       "t_start_upstream": 1732,
+       "t_start_line": 1732,
+       "t_line_label": "28:52"
+      }
+     ],
+     "_upstream_quote": "EW不也对空了吗 EW应该对空吗 EW不应该对空"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+    "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p1_41895657757",
+    "workorder_id": "vod_wo_20261226_backlog08_042",
+    "trial_doc_id": "vod_wo_20261226_backlog08_042",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播用自己的号在局内专门测试「浮空究竟会不会丢余震」，看到浮空后主攻和余震全没打到。字幕「余震拳」「余政权」是「余震全」的听写错字。EW 即维什戴尔。 提交前自查：同一次测试里有边界情况：[1016]「这个动画飞起来之后 主攻是打到了的」，飞起动画刚出现时主攻仍能命中（见 042/c02），本卡没有提。 交审前依据检查：「敌人已经浮空时」只在佐证里，是本场主播的原话，移进引文。 跨录播核对：写成了通则，但有反例：2026-02-10 BV1yaFXz3EYN_p2 28:52 说「EW不也对空了吗 EW应该对空吗 EW不应该对空」；同一分P 28:30 还有一句「而后一W1直在打上路飞行」，字幕含糊，只作旁证。PRTS 写三技能「爆裂黎明」的普通攻击、溅射均可对空。本条只是一次没有交代技能的测试。限制里的「042/c02」读者也查不到，改成库内 id。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播用自己的号在局内专门测试「浮空究竟会不会丢余震」，看到浮空后主攻和余震全没打到。字幕「余震拳」「余政权」是「余震全」的听写错字。EW 即维什戴尔。 提交前自查：同一次测试里有边界情况：[1016]「这个动画飞起来之后 主攻是打到了的」，飞起动画刚出现时主攻仍能命中（见 042/c02），本卡没有提。 交审前依据检查：「敌人已经浮空时」只在佐证里，是本场主播的原话，移进引文。 跨录播核对：写成了通则，但有反例：2026-02-10 BV1yaFXz3EYN_p2 28:52 说「EW不也对空了吗 EW应该对空吗 EW不应该对空」；同一分P 28:30 还有一句「而后一W1直在打上路飞行」，字幕含糊，只作旁证。PRTS 写三技能「爆裂黎明」的普通攻击、溅射均可对空。本条只是一次没有交代技能的测试。限制里的「042/c02」读者也查不到，改成库内 id。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_042.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02",
+   "claim": "敌人飞天后，维什戴尔主攻带出的后续余震炸不到它，即使这次主攻已经命中。",
+   "subject": "维什戴尔的余震",
+   "condition": "主攻命中时敌人的飞起动画已经出现，随后处于飞天状态；不适用于能对空的技能",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这里这个动画飞起来之后 主攻是打到了的",
+       "t_start": 1016,
+       "t_end": 1027,
+       "t_start_upstream": 1016,
+       "t_start_line": 1016,
+       "t_line_label": "16:56"
+      },
+      {
+       "text": "然后再刺帧之后没有任何红字 这个红字是是那个火陈的 在四帧之后没有红字",
+       "t_start": 1037,
+       "t_end": 1055,
+       "t_start_upstream": 1037,
+       "t_start_line": 1037,
+       "t_line_label": "17:17"
+      },
+      {
+       "text": "这说明一个问题 他飞天之后的话 后续的余震没有炸到",
+       "t_start": 1055,
+       "t_end": 1071,
+       "t_start_upstream": 1055,
+       "t_start_line": 1055,
+       "t_line_label": "17:35"
+      }
+     ],
+     "_upstream_quote": "这里这个动画飞起来之后 主攻是打到了的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震",
+       "t_start": 27,
+       "t_end": 43,
+       "t_start_upstream": 27,
+       "t_start_line": 27,
+       "t_line_label": "00:27"
+      }
+     ],
+     "_upstream_quote": "他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p1_41895657757",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后EW就不打这头了",
+       "t_start": 1079,
+       "t_end": 1093,
+       "t_start_upstream": 1079,
+       "t_start_line": 1079,
+       "t_line_label": "17:59"
+      }
+     ],
+     "_upstream_quote": "然后EW就不打这头了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p2_35969567370",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "EW不也对空了吗 EW应该对空吗 EW不应该对空",
+       "t_start": 1732,
+       "t_end": 1744,
+       "t_start_upstream": 1732,
+       "t_start_line": 1732,
+       "t_line_label": "28:52"
+      }
+     ],
+     "_upstream_quote": "EW不也对空了吗 EW应该对空吗 EW不应该对空"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+    "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p1_41895657757",
+    "workorder_id": "vod_wo_20261226_backlog08_042",
+    "trial_doc_id": "vod_wo_20261226_backlog08_042",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧核对录像后得出的结论：主攻出了1993的红字，四帧后该出的余震红字没有出现。「刺帧」是「四帧」的听写错字。与 c01 的区别是主攻已经命中，只丢余震。 跨录播核对：和 042/c01 同样的问题：BV1yaFXz3EYN_p2 28:52「EW不也对空了吗 EW应该对空吗 EW不应该对空」说明她有能对空的情况，本条没有写明只来自一次没有交代技能的攻击。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧核对录像后得出的结论：主攻出了1993的红字，四帧后该出的余震红字没有出现。「刺帧」是「四帧」的听写错字。与 c01 的区别是主攻已经命中，只丢余震。 跨录播核对：和 042/c01 同样的问题：BV1yaFXz3EYN_p2 28:52「EW不也对空了吗 EW应该对空吗 EW不应该对空」说明她有能对空的情况，本条没有写明只来自一次没有交代技能的攻击。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_042.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01",
+   "claim": "机械师的阻挡法伤（dot）由全图光环实现：在机械师自己创建时或敌人创建时，给敌人挂一个每秒检测一次的 Buff，检测敌人是否被机械师阻挡。",
+   "subject": "机械师的阻挡法伤（dot）",
+   "condition": "集成战略黑流树海；机械师在场，且具有阻挡法伤",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这是全图光环 和缇缇一样 全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff",
+       "t_start": 1337,
+       "t_end": 1362,
+       "t_start_upstream": 1337,
+       "t_start_line": 1337,
+       "t_line_label": "22:17"
+      },
+      {
+       "text": "每秒检测一次 是否被机械师或者路阻等",
+       "t_start": 1362,
+       "t_end": 1374,
+       "t_start_upstream": 1362,
+       "t_start_line": 1362,
+       "t_line_label": "22:42"
+      }
+     ],
+     "_upstream_quote": "这是全图光环 和缇缇一样 全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "就是法伤究竟是哪帧出的",
+       "t_start": 844,
+       "t_end": 851,
+       "t_start_upstream": 844,
+       "t_start_line": 844,
+       "t_line_label": "14:04"
+      }
+     ],
+     "_upstream_quote": "就是法伤究竟是哪帧出的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "确实是 也就是说固定部署后30N加一帧put dot",
+       "t_start": 1423,
+       "t_end": 1444,
+       "t_start_upstream": 1423,
+       "t_start_line": 1423,
+       "t_line_label": "23:43"
+      }
+     ],
+     "_upstream_quote": "确实是 也就是说固定部署后30N加一帧put dot"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p3_41896116862",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+       "t_start": 6265,
+       "t_end": 6287,
+       "t_start_upstream": 6265,
+       "t_start_line": 6265,
+       "t_line_label": "01:44:25"
+      }
+     ],
+     "_upstream_quote": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+       "t_start": 423,
+       "t_end": 438,
+       "t_start_upstream": 423,
+       "t_start_line": 423,
+       "t_line_label": "07:03"
+      }
+     ],
+     "_upstream_quote": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+    "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p2_41895987638",
+    "workorder_id": "vod_wo_20261226_backlog08_055",
+    "trial_doc_id": "vod_wo_20261226_backlog08_055",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "说话人是主播。主播从 [13:56] 起查机械师的法伤在哪帧出，在游戏里改部署时间反复试，[19:28] 先猜「只和敌人的出生有关」，改晚三帧部署后推翻，[22:17] 得出全图光环的结论，[22:54] 再试一次后 [23:43] 说「确实是」。「阻等」按「阻挡」的听写错字理解，依据是 [21:04]、[21:57] 都在测阻挡，且 p3 [01:44:25] 称这项伤害为「阻挡法伤」。缇缇的 dot 也有「看敌人出生还是看开技能时间」的同类实测（BV1qArGBPEQ8_p2 [02:42:14]–[02:42:22]），口径一致。库中 B093-halo-needs-collider#r0、qq w001064:c01 讲全图光环的通用定义，没有机械师这一条。 最后一轮检查：限制说 BV1kqt26rEGB_p5 56:41「只含糊提到精一可能没有」，漏了同一行后面给的理由：「精一精英没有阻挡法伤是吧不对 阻挡法伤是啥来着 静音没有模组模组」。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。限制里推测它来自模组，与 PRTS 写在「战斗精通Ⅱ」里不符。引文里的「路」可以由别的录播补上：2026-09-05 BV1kqt26rEGB_p5 1:35:29「我都是路去赌 然后机械师在哄」、2026-09-13 BV1aTeV6yENP_p4 1:53:52「我总忘这个精一的路是会掉的」，指机械师的召唤物。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "说话人是主播。主播从 [13:56] 起查机械师的法伤在哪帧出，在游戏里改部署时间反复试，[19:28] 先猜「只和敌人的出生有关」，改晚三帧部署后推翻，[22:17] 得出全图光环的结论，[22:54] 再试一次后 [23:43] 说「确实是」。「阻等」按「阻挡」的听写错字理解，依据是 [21:04]、[21:57] 都在测阻挡，且 p3 [01:44:25] 称这项伤害为「阻挡法伤」。缇缇的 dot 也有「看敌人出生还是看开技能时间」的同类实测（BV1qArGBPEQ8_p2 [02:42:14]–[02:42:22]），口径一致。库中 B093-halo-needs-collider#r0、qq w001064:c01 讲全图光环的通用定义，没有机械师这一条。 最后一轮检查：限制说 BV1kqt26rEGB_p5 56:41「只含糊提到精一可能没有」，漏了同一行后面给的理由：「精一精英没有阻挡法伤是吧不对 阻挡法伤是啥来着 静音没有模组模组」。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。限制里推测它来自模组，与 PRTS 写在「战斗精通Ⅱ」里不符。引文里的「路」可以由别的录播补上：2026-09-05 BV1kqt26rEGB_p5 1:35:29「我都是路去赌 然后机械师在哄」、2026-09-13 BV1aTeV6yENP_p4 1:53:52「我总忘这个精一的路是会掉的」，指机械师的召唤物。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_055.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02",
+   "claim": "机械师的阻挡法伤（dot）在机械师部署后的第 30N+1 帧出伤：例如在某秒的第 23 帧部署，之后都在每秒的第 24 帧出伤；部署晚三帧，出伤也晚三帧。",
+   "subject": "机械师的阻挡法伤（dot）",
+   "condition": "集成战略黑流树海；检测 Buff 在机械师创建时挂上（敌人已经在场）；出伤帧敌人正被机械师阻挡",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "确实是 也就是说固定部署后30N加一帧put dot 那么我这里记录下来的 机械师部署帧是23帧 也就是每次的24帧出dot",
+       "t_start": 1423,
+       "t_end": 1444,
+       "t_start_upstream": 1423,
+       "t_start_line": 1423,
+       "t_line_label": "23:43"
+      },
+      {
+       "text": "晚三帧部署也晚三帧",
+       "t_start": 1283,
+       "t_end": 1292,
+       "t_start_upstream": 1283,
+       "t_start_line": 1283,
+       "t_line_label": "21:23"
+      }
+     ],
+     "_upstream_quote": "确实是 也就是说固定部署后30N加一帧put dot 那么我这里记录下来的 机械师部署帧是23帧 也就是每次的24帧出dot"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "晚三帧部署阻挡帧完全不变 哎直接烫到了",
+       "t_start": 1264,
+       "t_end": 1283,
+       "t_start_upstream": 1264,
+       "t_start_line": 1264,
+       "t_line_label": "21:04"
+      }
+     ],
+     "_upstream_quote": "晚三帧部署阻挡帧完全不变 哎直接烫到了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff",
+       "t_start": 1337,
+       "t_end": 1362,
+       "t_start_upstream": 1337,
+       "t_start_line": 1337,
+       "t_line_label": "22:17"
+      }
+     ],
+     "_upstream_quote": "全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "每秒检测一次 是否被机械师或者路阻等",
+       "t_start": 1362,
+       "t_end": 1374,
+       "t_start_upstream": 1362,
+       "t_start_line": 1362,
+       "t_line_label": "22:42"
+      }
+     ],
+     "_upstream_quote": "每秒检测一次 是否被机械师或者路阻等"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p3_41896116862",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+       "t_start": 6265,
+       "t_end": 6287,
+       "t_start_upstream": 6265,
+       "t_start_line": 6265,
+       "t_line_label": "01:44:25"
+      }
+     ],
+     "_upstream_quote": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+       "t_start": 423,
+       "t_end": 438,
+       "t_start_upstream": 423,
+       "t_start_line": 423,
+       "t_line_label": "07:03"
+      }
+     ],
+     "_upstream_quote": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+    "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p2_41895987638",
+    "workorder_id": "vod_wo_20261226_backlog08_056",
+    "trial_doc_id": "vod_wo_20261226_backlog08_056",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "说话人是主播，进游戏改部署帧实测后给出结论，[22:54] 再试一次、[23:43]「确实是」。数值自洽：第 23 帧部署，加 1 帧是第 24 帧，之后每 30 帧一次，仍落在第 24 帧。「put dot」按「出 dot」理解，同句后半「24帧出dot」可证。阻挡开始的帧没变而出伤帧跟着部署走，说明计时起点是部署，不是开始阻挡。c01 的内容已并入本条。库中 vod_b2_079:c02 的 3N+1 讲阻挡判定帧，是另一件事，两者不冲突。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "说话人是主播，进游戏改部署帧实测后给出结论，[22:54] 再试一次、[23:43]「确实是」。数值自洽：第 23 帧部署，加 1 帧是第 24 帧，之后每 30 帧一次，仍落在第 24 帧。「put dot」按「出 dot」理解，同句后半「24帧出dot」可证。阻挡开始的帧没变而出伤帧跟着部署走，说明计时起点是部署，不是开始阻挡。c01 的内容已并入本条。库中 vod_b2_079:c02 的 3N+1 讲阻挡判定帧，是另一件事，两者不冲突。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_056.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01",
+   "claim": "机械师开启技能不会重置阻挡法伤（dot）的计时：出 dot 的帧不变，对 dot 来说只是攻击力变了。",
+   "subject": "机械师的阻挡法伤（dot）与开技能",
+   "condition": "集成战略黑流树海；机械师已在场、dot 按固定帧出伤时开启技能",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "三帧的时候会出dot",
+       "t_start": 4772,
+       "t_end": 4787,
+       "t_start_upstream": 4772,
+       "t_start_line": 4772,
+       "t_line_label": "01:19:32"
+      },
+      {
+       "text": "16帧开技能",
+       "t_start": 4787,
+       "t_end": 4807,
+       "t_start_upstream": 4787,
+       "t_start_line": 4787,
+       "t_line_label": "01:19:47"
+      },
+      {
+       "text": "dot帧不变",
+       "t_start": 4807,
+       "t_end": 4810,
+       "t_start_upstream": 4807,
+       "t_start_line": 4807,
+       "t_line_label": "01:20:07"
+      },
+      {
+       "text": "单纯的改变攻击力",
+       "t_start": 4810,
+       "t_end": 4829,
+       "t_start_upstream": 4810,
+       "t_start_line": 4810,
+       "t_line_label": "01:20:10"
+      }
+     ],
+     "_upstream_quote": "三帧的时候会出dot"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "机械师开技能对这个帧数的影响",
+       "t_start": 4635,
+       "t_end": 4641,
+       "t_start_upstream": 4635,
+       "t_start_line": 4635,
+       "t_line_label": "01:17:15"
+      }
+     ],
+     "_upstream_quote": "机械师开技能对这个帧数的影响"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "不当然是应该不影响 也不一定 万一重置光环呢",
+       "t_start": 4641,
+       "t_end": 4655,
+       "t_start_upstream": 4641,
+       "t_start_line": 4641,
+       "t_line_label": "01:17:21"
+      }
+     ],
+     "_upstream_quote": "不当然是应该不影响 也不一定 万一重置光环呢"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这是全图光环 和缇缇一样",
+       "t_start": 1337,
+       "t_end": 1362,
+       "t_start_upstream": 1337,
+       "t_start_line": 1337,
+       "t_line_label": "22:17"
+      }
+     ],
+     "_upstream_quote": "这是全图光环 和缇缇一样"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p3_41896116862",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+       "t_start": 6265,
+       "t_end": 6287,
+       "t_start_upstream": 6265,
+       "t_start_line": 6265,
+       "t_line_label": "01:44:25"
+      }
+     ],
+     "_upstream_quote": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+     "bvid_stem": "BV1uQeV6yEQa_p2_41895987638",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+       "t_start": 423,
+       "t_end": 438,
+       "t_start_upstream": 423,
+       "t_start_line": 423,
+       "t_line_label": "07:03"
+      }
+     ],
+     "_upstream_quote": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+    "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog08",
+    "stem": "BV1uQeV6yEQa_p2_41895987638",
+    "workorder_id": "vod_wo_20261226_backlog08_058",
+    "trial_doc_id": "vod_wo_20261226_backlog08_058",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "说话人是主播。[01:17:15] 提出要验证开技能会不会重置光环，随后进游戏测：dot 在第 3 帧出，第 16 帧开技能，之后出 dot 的帧不变。这是当场实测后的结论，不是前面的猜测。库里和第七批没有相同条目。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。 审核退回：「开技能只改变攻击力」脱离 dot 会读成技能的全部效果；三技能另有十字范围（BV1kRbQ6tEG9_p2 01:35:14）。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "说话人是主播。[01:17:15] 提出要验证开技能会不会重置光环，随后进游戏测：dot 在第 3 帧出，第 16 帧开技能，之后出 dot 的帧不变。这是当场实测后的结论，不是前面的猜测。库里和第七批没有相同条目。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。 审核退回：「开技能只改变攻击力」脱离 dot 会读成技能的全部效果；三技能另有十字范围（BV1kRbQ6tEG9_p2 01:35:14）。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog08/vod_wo_20261226_backlog08_058.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog08.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

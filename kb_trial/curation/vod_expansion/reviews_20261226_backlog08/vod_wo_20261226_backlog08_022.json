@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_022",
+ "stem": "BV1jNt5zWEua_p1_31487627125",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "8682e024267a490affb0fdbe8b42946b91ebbb719db959243ba42546eb6a7c64",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "集成战略中的深祝提供很高的攻击加成，但只要不挨打就相当于没有加成",
+   "verdict": "reject",
+   "reason": "「不挨打就相当于没有」是打法上的俏皮话，不是机制；深祝的加成数值见工单 021 c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

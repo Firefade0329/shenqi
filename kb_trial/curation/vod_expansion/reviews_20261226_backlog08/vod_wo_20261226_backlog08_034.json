@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_034",
+  "batch": "20261226_backlog08",
+  "stem": "BV1jNt5zWEua_p3_31487888499",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "0f2c780c924d194ee8267051732f91d1778189f514f4a4da65806b037de51570",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播测了17次后认定鹰角改低了立钱（原文写法）的出率，理由是出率下降得太多，小样本也能看出来。",
+      "verdict": "reject",
+      "reason": "只说测了17次、出率下降太多，没有给出改动前后的出率或版本；对象前后说成「立钱」和「令的出率」，听不出是哪一个。属于主播的个人判断，别人无法复用。"
+    }
+  ],
+  "review_note": "对象和数值都缺，不收。"
+}

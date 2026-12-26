@@ -1,0 +1,147 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_057",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "bvid": "BV1uQeV6yEQa",
+  "recorded_at": "2026-09-15",
+  "parent_idx": 3,
+  "parent_topic": "例题：boss从67.8被阻挡到65.7，机械师只出两次dot",
+  "chapter": {
+    "title": "实测机械师的阻挡dot出帧规律：全图光环与部署帧",
+    "kind": "lecture",
+    "start": 875,
+    "end": 1615
+  },
+  "window": {
+    "start": 1385,
+    "end": 1645
+  },
+  "source_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1uQeV6yEQa_p2_41895987638:p3:a0:7ab7287b",
+      "proposition": "主播核对的这局录像里，机械师的dot在每秒的24帧出，boss（主播也叫“龙”）在67.8的21帧被阻挡，所以理论上刚被阻挡就有一次dot（67.7）；boss到65.7“出笼”（原文写法）为止，机械师的dot一共只有两次。",
+      "claim_type": "derivation",
+      "category": "帧时序",
+      "conditions": [
+        "仅限主播核对的这局录像：机械师在23帧部署，dot在每秒的24帧出",
+        "67.8、67.7、65.7是主播念的录像时间点，没有说单位"
+      ],
+      "applies_to": "主播核对的这局录像里的机械师与boss（龙）",
+      "parameters": [
+        {
+          "name": "boss被阻挡的帧",
+          "value_raw": "21",
+          "value_norm": "21",
+          "unit": "帧",
+          "source_span": "boss阻挡是在21帧"
+        },
+        {
+          "name": "dot出帧",
+          "value_raw": "24",
+          "value_norm": "24",
+          "unit": "帧",
+          "source_span": "每秒的24帧会出一次dot"
+        },
+        {
+          "name": "dot次数",
+          "value_raw": "两次",
+          "value_norm": null,
+          "unit": "无",
+          "source_span": "那也就是说只有两次"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1458,
+          "end": 1465,
+          "quote": "boss阻挡是在21帧 理论上来讲 这里应该直接就有一次dot"
+        },
+        {
+          "start": 1501,
+          "end": 1513,
+          "quote": "这里有一次没有红字的变红 每秒的24帧会出一次dot"
+        },
+        {
+          "start": 1518,
+          "end": 1544,
+          "quote": "67.7 24机械师dot"
+        },
+        {
+          "start": 1544,
+          "end": 1554,
+          "quote": "每秒一次67.8阻挡 一直到65.65.7出笼"
+        },
+        {
+          "start": 1554,
+          "end": 1615,
+          "quote": "那也就是说只有两次"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 1423,
+      "time": "23:43",
+      "text": "确实是 也就是说固定部署后30N加一帧put dot 那么我这里记录下来的 机械师部署帧是23帧 也就是每次的24帧出dot"
+    },
+    {
+      "t": 1444,
+      "time": "24:04",
+      "text": "也就是每次的24帧出的 那么龙的这个"
+    },
+    {
+      "t": 1458,
+      "time": "24:18",
+      "text": "boss阻挡是在21帧 理论上来讲 这里应该直接就有一次dot"
+    },
+    {
+      "t": 1465,
+      "time": "24:25",
+      "text": "看一看去"
+    },
+    {
+      "t": 1477,
+      "time": "24:37",
+      "text": "你说的是否可不能天"
+    },
+    {
+      "t": 1501,
+      "time": "25:01",
+      "text": "这里有一次没有红字的变红 每秒的24帧会出一次dot"
+    },
+    {
+      "t": 1513,
+      "time": "25:13",
+      "text": "也就是从67.7"
+    },
+    {
+      "t": 1518,
+      "time": "25:18",
+      "text": "67.7 24机械师dot"
+    },
+    {
+      "t": 1544,
+      "time": "25:44",
+      "text": "每秒一次67.8阻挡 一直到65.65.7出笼"
+    },
+    {
+      "t": 1554,
+      "time": "25:54",
+      "text": "那也就是说只有两次"
+    },
+    {
+      "t": 1615,
+      "time": "26:55",
+      "text": "我靠这EW怎么又给这么低了"
+    },
+    {
+      "t": 1627,
+      "time": "27:07",
+      "text": "我是不是删了啥"
+    }
+  ],
+  "source_sha256": "cbac871b140971a77d89a3461ad049c78e861286ba410a05e759caaa5d9af38f"
+}

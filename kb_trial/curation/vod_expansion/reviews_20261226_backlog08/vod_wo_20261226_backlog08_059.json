@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_059",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "4a1539cb1a4a4533aab764cd320eff69bcfee459ae833109652fbc029a7f0226",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播核对的这局录像里有一件给弹药类技能加攻速的藏品（主播没说藏品名）：开启弹药类技能后，15秒内加100攻速。",
+      "verdict": "pending",
+      "reason": "主播 [01:43:18] 说「终于想起来这是什么藏品了」，只念出效果（弹药类技能开启后 15 秒内加 100 攻速），没有说藏品名，[01:45:27] 又觉得攻速来自「杀人加攻速」。缺：藏品名和官方描述，以及「100 攻速」「15 秒」的核对。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播核对的这局录像里，机械师开技能后吃到弹药类技能藏品的15秒内加100攻速，主播据此推算机械师每打2A，录像时间点减1.2。",
+      "verdict": "reject",
+      "reason": "由这一局的攻速加成推算这局每 2A 间隔，属于一次性流水账；「1.2」没有单位，中间还混着其他攻速来源（[01:45:13]–[01:45:27]），别人无法复用。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 1 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

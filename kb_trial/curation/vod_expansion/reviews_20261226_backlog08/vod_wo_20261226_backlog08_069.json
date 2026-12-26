@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_069",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p3_41896116862",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "b1582b33e42e19ba9f8cd907ff10c5333842e6ce3b41f1f5f7498fa2fe465eb8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播复盘的比赛里，boss 全程飞天，火陈只有龙可以撞到 boss",
+      "verdict": "reject",
+      "reason": "能脱离这一局的部分（火陈的普攻打不到飞行敌人，只有龙能撞到）库中已有：vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_031:c01（三技能期间普攻不能对空）和同工单 c02（剑气可以命中飞行单位）。剩下的「这局 boss 全程飞天」是单局情况。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播推算，所复盘的比赛里火陈早开技能最多让龙多撞 boss 一次，多 2 万 6 伤害，而 boss 还差 3 万 8，仍差 1 万 2，所以早开火陈不够",
+      "verdict": "reject",
+      "reason": "对这一局的事后推算：早开多撞一次 2 万 6，仍差 1 万 2，数值带本局增益，不能复用。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 2 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_044",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "1f4582547fd474e273809f9027fb4f164ad70664b3113f5494deb8f134c5fe08",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿米娅的第2A是普攻，最遵守“先出伤再减法抗”的结算逻辑。",
+      "verdict": "reject",
+      "reason": "「第2A是普攻 第2A是最遵守逻辑的」没有说清遵守的是什么逻辑，普攻也没有交代会不会减法抗；只是核对这一局红字时的一句话。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "阿米娅打出真伤的那一次攻击不遵守“先出伤再减法抗”的结算逻辑，原因是真伤。",
+      "verdict": "reject",
+      "reason": "主播这里说第4A是真伤，同场 [01:19:08] 改口为第3A是真伤、第4A是奶，以改口后的为准。改口后的说法见 vod_wo_20261226_backlog08_052。"
+    }
+  ],
+  "review_note": "一条含义不清，一条已改口。"
+}

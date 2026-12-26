@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_001",
+ "stem": "BV1hL8SznEag_p1_31409504545",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "30271cf9143902e1cdf2079291c8f4a822fa2aff54da67c948ee82f5b6abbd8c",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "防爆装置不会被敌人「大脚」撤退。",
+   "verdict": "pending",
+   "reason": "弹幕问、主播答「是啊 B站上不是有视频吗」「装置不会被撤退」，依据是别人的视频，主播没有自测。缺：「防爆装」对应的官方装置名（实体表里没有「防爆装置」，只有「防暴盾」「防爆货运帮手」）；「大脚」对应的官方敌人名（同段 16:50 念作「碎的大脚」，应是岁躯的脚，未能核实）；以及是否所有装置都不会被它撤退。库内没有相同条目。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

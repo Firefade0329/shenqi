@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_057",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "cbac871b140971a77d89a3461ad049c78e861286ba410a05e759caaa5d9af38f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播核对的这局录像里，机械师的dot在每秒的24帧出，boss（主播也叫“龙”）在67.8的21帧被阻挡，所以理论上刚被阻挡就有一次dot（67.7）；boss到65.7“出笼”（原文写法）为止，机械师的dot一共只有两次。",
+      "verdict": "reject",
+      "reason": "只对这一局成立的读数：67.8 阻挡、67.7 出 dot、65.7 出笼、一共两次。能复用的出伤帧规律已收在 056:c02。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

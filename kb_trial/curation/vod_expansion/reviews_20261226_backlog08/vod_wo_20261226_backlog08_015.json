@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_015",
+ "stem": "BV1hL8SznEag_p2_31409506336",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "8293cb1d3346c37175ecb57101b7507d4bc15d19d39d221f5cc86f2fdf7d2a0f",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "电弧在肉鸽里有一个bug：战斗精通会丢掉，电弧召唤物的属性随之变低；丢失出现得有些随机，但是频率非常高。",
+   "verdict": "pending",
+   "reason": "与第七批工单 138 c01（pending）是同一个 bug，范围说法互相矛盾：本条 01:22:57 说电弧在肉鸽里高频丢失战斗精通；次日的 BV1rchxziEgz_p5 1:31:37 主播改口「反正目前只发现借助站的这样 自己的电弧是不会的」，更早的 BV1JX8WzFEUU_p1 29:40 说「没有找到什么理由」。缺：触发条件、是否只限助战或临时招募的电弧、后来是否修复。「丢失后召唤物属性变低」这一点两场一致。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "肉鸽里电弧会丢失的战斗精通是加30%攻击、防御、生命的Buff，丢失后电弧召唤物就少了30%的血量加成。",
+   "verdict": "reject",
+   "reason": "与第七批工单 012 c01、139 c01 同一内容（战斗精通加30%攻防血），前两处都因只是养成加成的文案数值判 reject，处理一致；「少了30%的血量加成」主播当场核算时也没有把 4281 这个数算平。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "主播在水友账号打N15五层紧急时，电弧召唤物只有4281血，主播查看后认定是战斗精通没了。",
+   "verdict": "reject",
+   "reason": "一次性的面板读数，「应该有5000血」是主播估的，别人无法复用；bug 本身见 c01。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 2 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

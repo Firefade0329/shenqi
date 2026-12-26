@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_027",
+  "stem": "BV1jNt5zWEua_p1_31487627125",
+  "batch": "20261226_backlog08",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:25Z",
+  "source_sha256": "73b101543ccba757f681922d11a6495fecb2812be510172243f248c2f3acab0c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "斩业星熊二技能的盾，公转半径是1.2。",
+      "subject": "斩业星熊二技能的盾",
+      "condition": "斩业星熊开启二技能",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "问你星熊二的盾是不是1.2 公转半径是1.2",
+          "t_start": 6004,
+          "t_end": 6024
+        },
+        {
+          "text": "这个之前是严格测过的",
+          "t_start": 6024,
+          "t_end": 6049
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1JotVzfEko_p1_31488016775",
+          "text": "我还是选择展业英雄",
+          "t_start": 4360,
+          "t_end": 4374
+        },
+        {
+          "stem": "BV1JotVzfEko_p1_31488016775",
+          "text": "这个二技能我很喜欢这个大旋风",
+          "t_start": 4374,
+          "t_end": 4387
+        }
+      ],
+      "reason": "「问你星熊二的盾是不是1.2」是主播念弹幕的问题，「公转半径是1.2」「这个之前是严格测过的」是主播的回答，明确说是测出来的。盾绕身旋转的是斩业星熊的二技能：前一天的 BV1JotVzfEko_p1 1:12:40 主播选了「展业英雄」（斩业星熊的误识），随即说「这个二技能我很喜欢这个大旋风」。库内没有这个数值。 交审前依据检查：引文截短，同一行前面就有「星熊二的盾」。",
+      "limitations": [
+        "单位没有说，按惯例应是格。",
+        "没有交代测试方法，也没有说这个半径是到盾的中心还是到伤害边缘。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

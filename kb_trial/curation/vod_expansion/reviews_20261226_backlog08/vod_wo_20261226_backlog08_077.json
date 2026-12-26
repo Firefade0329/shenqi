@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_077",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p3_41896116862",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "18f8ab29c56b5d49242036484193242d0a6916b9ab526a90233551861a1b781f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播复盘的比赛里，敌人「鸟」的攻击比「老鼠」更强；主播先说老鼠攻击挺高，随后更正",
+      "verdict": "reject",
+      "reason": "「鸟」「老鼠」是俗称，没有说是哪种敌人，也没有数值；主播当场反问后查看改口，只能算这局的随口比较（闸门 1、3）。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}
