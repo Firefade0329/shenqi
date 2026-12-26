@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_007",
+  "stem": "BV14gby6LEni_p3_40944668620",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "696d3d0e0df4d76afbb8399a10165948f5d2814b712670a2600a8c96974246ab",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播进图实测，敌人在阻挡偏移过程中第七帧已经到位置，黍在第八帧才触发传送。",
+      "verdict": "reject",
+      "reason": "与 009 工单 c02 是同一次实测的同一现象（阻挡偏移中黍到第八帧才触发传送），同批重复，在那一条按 pending 处理。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

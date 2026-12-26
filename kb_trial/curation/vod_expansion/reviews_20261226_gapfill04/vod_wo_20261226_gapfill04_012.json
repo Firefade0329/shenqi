@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_012",
+  "stem": "BV14y8269EbS_p3_41169782383",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "c68bc538d8d72923903e5a4397366d736553a14bc3c97caecb96ee73b9c3362e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "算敌人哪一帧可以被打到时，如果结果是56.7帧这样离整数较远的数，就应该向上取整，0.01帧左右的误差没有影响。",
+      "verdict": "reject",
+      "reason": "讲粗算结果如何取舍，属于方法论；原话把56.7向上取整说成58，数值也不对。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "算敌人哪一帧可以被打到时，如果结果是29.9999帧这样非常接近整数的数，就需要跑程序精算，跑完程序之后还要去实测。",
+      "verdict": "reject",
+      "reason": "讲何时要跑程序和实测，属于方法论，没有机制结论。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

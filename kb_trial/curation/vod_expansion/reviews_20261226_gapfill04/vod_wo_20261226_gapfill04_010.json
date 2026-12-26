@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill04_010",
+  "stem": "BV14gby6LEni_p3_40944668620",
+  "batch": "20261226_gapfill04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:58Z",
+  "source_sha256": "5376356d9ab0a9eec4234584c43b3568dae2fee3e995043ba5a47799713956c9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阻挡偏移过程中，敌人的结算顺序是先移动、再格判、最后被阻挡偏移拉回来。",
+      "verdict": "reject",
+      "reason": "重复：库内 qq_expansion:w001580:c02 已有「寻路移动 → 更新格判 → 阻挡偏移」的每帧结算顺序。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "阻挡偏移过程中敌人该寻路还是寻路的，这是阻挡偏移有时拉不回敌人的原因。",
+      "verdict": "reject",
+      "reason": "重复：阻挡偏移期间敌人照常寻路、每帧被拉回落点，库内已有 qq_expansion:w001580:c01、vod_wo_vod_b2_098:c01。新增的「这是拉不回来的原因」，主播同时说还有细节没摸清、应该是不同状态机结算不同，不能作定论。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

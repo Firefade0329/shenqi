@@ -1,0 +1,429 @@
+{
+  "batch": "20261226_gapfill04",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 26,
+  "decisions_count": 48,
+  "keep_count": 7,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_gapfill04_001",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "只描述一次重复演示，没有写出机制；敌人在阻挡偏移中会移动但被拉回落点这一结论，库内 qq_expansion:w001580:c01、vod_expansion:vod_b2 的 vod_wo_vod_b2_098:c01 已有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_002",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "重复：同一段原话已拆成库内 fc1:位移-1-5#r1 至 #r5（寻路、阻挡偏移、失衡、传送、瞬移），四类划分另见 vod_wo_vod_b2_709:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_003",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "keep",
+      "claim": "敌人切换格子触发黍的传送时，黍的传送在同一帧的格判更新之后进行。",
+      "subject": "黍的传送",
+      "condition": "敌人在寻路中自己走进新格子、触发黍的传送的那一帧；敌人处于阻挡偏移中的情况不在内",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看传送帧，指出那一帧的格判还没有跟着传送走，再给出结论，35:42 又重复了一次。库内 vod_b2_140:c01 只说传送在格判开始改变时触发，没有说明与格判更新的先后；backlog09_019:c01 说的是珊比的传送排在格判更新之前，两者正好相反、互不矛盾。40:53–41:41 主播发现阻挡偏移中的敌人要多等一帧才传送，认为阻挡与非阻挡的流程不同，所以把阻挡偏移的情况排除在条件之外。 提交前自查：不用改 pending。[40:53]–[41:21]不是整体改口：主播当时在解释另一种情形（阻挡偏移第7帧格判已更新，黍第8帧才传送），先试着用「黍的判定时点比格判更晚」解释这多出来的一帧，又说「如果比格判更晚的话 就无法解释 寻路过程中会会可以处罚（触发）」，随即归因为「阻挡和非阻挡的事件流程不一样」。寻路中同帧、格判之后传送的说法没有撤回，此前[27:11]、[35:42]还说了两遍。卡片限制没有写出这段动摇，条件也没有写明是敌人自己走过去的情形。 交审前依据检查：「同一帧」引文里没有；[1522秒]同一行后面和[1540秒]主播逐项说了同帧顺序（格判之后是黍传），延长并补引文。 交审前检查：与另一干员的相反顺序补到限制。 跨录播核对：限制里「同一系列的 backlog09_019:c01」不是完整条目 id，读者找不到。 漏段第一批退回后自查：阻挡偏移中的触发帧在同批 009/c01、009/c02 待定，限制不能写成定论。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_003",
+      "local_id": "c02",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "重复：库内 qq_expansion:w001580:c02 已有「寻路移动 → 更新格判 → 阻挡偏移」的每帧结算顺序。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_004",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "keep",
+      "claim": "同一帧内，失衡移动在格判更新之后进行；失衡移动把敌人推出格子的那一帧，敌人的格判还没有切换到新格子。",
+      "subject": "失衡移动",
+      "condition": "敌人处于失衡状态并产生位移的那一帧",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播两次明确说失衡移动在格判更新之后，并用连续推两下的位移核对：0.4403+2/30≈0.507，已超过格子中心到边界的0.5格，但那一帧格判没有切换。库内只有失衡在干员与弹道结算之后（fc1:帧时序与计时器-70-6#r2）和失衡内部的顺序（fc1:帧时序与计时器-37-1#r1、r2），没有失衡与格判更新的先后。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_004",
+      "local_id": "c02",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "连续推两下的数值是失衡移动晚于格判更新这一结论的验证过程，已并入本工单 c01 的佐证；单独成条只是一次演示的读数。0.4403+2/30≈0.507，算术无误。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_005",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "pending",
+      "reason": "「距离坑三格」「离开黍的标记格两格」指的是标记格、坑和敌人之间的哪几段距离，原话说不清，也没有当场实测，只是由传送晚于格判更新推出。缺：标记格、坑格与敌人的具体位置关系，以及一次入坑实测。其中的先后顺序已由 003 工单 c01 保留；格判决定入坑见库内 qq_expansion:w001580:c03。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_006",
+      "local_id": "c02",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "keep",
+      "claim": "珊比三技能的便携传送带不会拉动正处于被阻挡状态的敌人。",
+      "subject": "珊比三技能「不准走」的便携传送带",
+      "condition": "敌人正被干员阻挡",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播拿珊比与黍对比，直接说珊比不拉阻挡；官方介绍里的传送对象也限定为「未被阻挡的敌人」，两者一致。库内有珊比传送带的位移量和传送时点（qq_expansion:w001410:c01、vod_wo_vod_b2_142:c01、backlog09_019:c01），没有对被阻挡敌人无效这一点。 提交前自查：依据够：主播的话只有一句，但官方节目写明便携传送带只作用于「未被阻挡的敌人」。没有写是哪个技能，官方节目说便携传送带来自三技能「不准走」。 交审前依据检查：引文只说「珊比是直接不拉阻挡」，「三技能」「便携传送带」来自官方节目旁白；现有限制说旁白「只用来说明阻挡」，不完整。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_006",
+      "local_id": "c03",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "keep",
+      "claim": "余的传送会直接打断敌人与干员之间的阻挡状态。",
+      "subject": "余的传送",
+      "condition": "被传送的敌人正被干员阻挡，且没有带「免疫黍传」或「免疫余传」",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把余、珊比与黍的传送对比，明确说余会打断阻挡状态，没有猜测语气。字幕的「鱼」是干员余：主播在别的录播里把「免疫黍传和免疫余传」与「对黍和鱼都生效」连着说，指同一干员。库内没有余的传送与阻挡关系的条目。 提交前自查：依据够：主播当句重复了两遍，说得肯定；「鱼」指余，由「免疫余传」佐证。哪个技能原话和全库逐字稿都没有说，限制已写明。只是条件没排除带传送免疫的敌人，佐证里已有「免疫黍传是对黍和鱼都生效的」。 跨录播核对：条件只写「没有免疫余的传送」，读者会以为只有「免疫余传」才挡得住；本卡佐证 BV1LU3u6DExt P1 01:12:13「现在的话免疫黍传是对黍和鱼都生效的」，库内 qq_expansion:w001360:c01 也说余会判定免疫黍传。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_006",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "重复：阻挡偏移期间黍的传送触发后仍被拉回，库内已有 fc1:位移-1-0#r2、fc1:寻路-0-11#r1、vod_wo_vod_b2_099:c01、vod_wo_20261226_backlog03_062:c02。新增的「一帧只能传送一次」是对原因的补充解释，与同场 20:33 所说的阻挡偏移规定落点、优先级更高不是同一个理由，没有单独验证，不另收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_007",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "与 009 工单 c02 是同一次实测的同一现象（阻挡偏移中黍到第八帧才触发传送），同批重复，在那一条按 pending 处理。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_008",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "说的是逐帧观察时以什么为准，属于观测方法；没有说明音效、特效对应触发的哪一帧，同场据此读出的第八帧主播自己也解释不了。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_009",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "pending",
+      "reason": "帧数起点不清：30:30 数成「1234567、0帧部署一帧」，39:39 又用零帧部署、40:34 改用一帧部署重测；格判更新的帧也前后不一，30:14 和 37:14 说第八帧更新，38:22 和 41:25 说第七帧。第七帧格判就更新，也与同场「先格判、后阻挡偏移」的顺序需要对账。缺：部署帧记为第几帧、各帧的坐标与格判读数。偏移时长本身库内已有（vod_wo_vod_b2_087:c01、vod_wo_20261226_backlog07_044:c01）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_009",
+      "local_id": "c02",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "pending",
+      "reason": "主播当场说「具体细节我也搞不懂了」「我这里应该有什么问题」，第八帧触发的原因没有结论，帧数起点也没有说清。缺：以部署帧为第0帧的逐帧记录，以及格判更新帧与传送触发帧的对照。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_010",
+      "local_id": "c01",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "重复：库内 qq_expansion:w001580:c02 已有「寻路移动 → 更新格判 → 阻挡偏移」的每帧结算顺序。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_010",
+      "local_id": "c02",
+      "stem": "BV14gby6LEni_p3_40944668620",
+      "verdict": "reject",
+      "reason": "重复：阻挡偏移期间敌人照常寻路、每帧被拉回落点，库内已有 qq_expansion:w001580:c01、vod_wo_vod_b2_098:c01。新增的「这是拉不回来的原因」，主播同时说还有细节没摸清、应该是不同状态机结算不同，不能作定论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_011",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲什么时候粗算、什么时候精算，属于方法论；2.75帧等效本身库内已有（qq_expansion:w000549:c03、w000550:c02、w000282:c01）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_011",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲计算精度与速度的取舍，属于方法论；2.75由加速段折算而来，库内已有 qq_expansion:w000549:c03。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_012",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲粗算结果如何取舍，属于方法论；原话把56.7向上取整说成58，数值也不对。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_012",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲何时要跑程序和实测，属于方法论，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_013",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "keep",
+      "claim": "塑心每打出一次爆条，共造成1万2伤害，不是立刻打完，而是在15秒内持续打完。",
+      "subject": "塑心的爆条伤害",
+      "condition": "塑心触发敌人的爆条",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播中途把15秒说成12秒，随即改回15秒，后文也按15秒计算；两条爆条合计2万4，与单条1万2一致。库内 qq_expansion:w001039:c01 说的是敌方对干员的爆条，backlog15_025:c01 说的是侵蚀损伤爆发，都不是塑心这一种，不重复。 交审前依据检查：「元素损伤爆发」是编者加的解释，引文和佐证都没有，从结论移到限制；引文没有说出塑心，补同场一句。 最后一轮检查：「总计1万2」会读成所有爆条加起来。BV14y8269EbS P3 01:24:19 原话是「他因为报两条 他那个爆条不是立刻打1万2」，01:23:55 说「每个老头2万4000」、01:24:04 说「报两条」：2万4÷2＝1万2，所以1万2是一次爆条的量。另外库内 qq_expansion:w000254:c01 写「元素爆条固定6000」（语境是酒神爆条），两个数并存而卡片没有交代。 漏段第一批退回后自查：「剩余部分打不出来」写明是主播说的、在哪里说的。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_013",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "属于具体打法里的伤害分配问题；伤害持续15秒、提前打死就吃不满，已写入本工单 c01 的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_013",
+      "local_id": "c03",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "单纯的伤害估算（6.9万减2.4万），只对这一套打法有用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_014",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "主播凭印象报数，抗性在50与55之间犹豫，没有核对；原话也没有给出敌人的正式名称。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_015",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "只描述这一套轴的打法流程，主播说是理论结果，还称之为巧合，无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_015",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "一次实战的失误经过，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_015",
+      "local_id": "c03",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "一次实战的失误经过，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_016",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "重复：库内 qq_expansion:w000598:c01 已有「右端点对齐0冷却，左端点对齐29/30」，0.966就是29/30。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_016",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲赛博塑料这款脚本工具的对帧误差，属于工具用法；费用条两端对应的冷却值库内已有（qq_expansion:w000598:c01）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_016",
+      "local_id": "c03",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "用工具操作时的一次失误经过，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_017",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲计算所需的信息和人力，属于方法论，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_017",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "讲用试错代替计算，属于方法论，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_018",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "重复：库内 fc1:状态效果-3-7#r0、#r2 已有移速Buff修改移速属性、再由属性影响目标速度与速度上限；fc1:位移-29-10#r0 已有停顿改写的是属性值而不是实际值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_019",
+      "local_id": "c01",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "pending",
+      "reason": "主播说「我记得是127」，但在 BV1g3NC6pEFt P1（08:12、37:07、41:53 附近）说鱼入水八帧后每120帧检测一次，即入水后128帧游动，差一帧。缺：「入水」和「切格子」各取哪一帧、入水帧是否计入。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_019",
+      "local_id": "c02",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "pending",
+      "reason": "主播先说四秒零一帧、再改口四秒整；而 BV1g3NC6pEFt P1（08:28、23:48）说第三次检测的间隔是121帧，其余是120帧，两个数各有对应的情形，这里没有区分。缺：四秒整适用于第几次切格子，以及切格子与游动检测是否同帧。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_019",
+      "local_id": "c03",
+      "stem": "BV14y8269EbS_p3_41169782383",
+      "verdict": "reject",
+      "reason": "一次实战现象，没有给出提前多少帧和成因，无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_020",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "同批重复：罚站时目标移速为零、避障力取0.5是 021 工单 c01 的前提，已包含在内；目标移速为零的判定另见库内 fc1:状态效果-9-4#r0。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_021",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "keep",
+      "claim": "罚站的敌人被避障力推动时，避障力大小为0.5，寻路力与移动方向相反、大小为实际移速的8倍；两力平衡时，敌人以0.0625格/秒匀速移动。",
+      "subject": "罚站时被避障力推动的敌人",
+      "condition": "寻路力系数为8倍的敌人（多数地面敌人和不少飞行敌人，要看具体敌人）；敌人罚站、目标移速为零，且处于避障判定区内；属性移速大于0.25（理论移速大于0.125）",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "复算：0.5−8v=0，v=0.0625，此时实际移速不超过理论移速的一半，避障力系数确实取0.5，要求理论移速不低于0.125，即属性移速不低于0.25，与主播所说一致。主播在更早的寻路课（BV1TomVBBEK1 P1）推出同一数值。库内 fc1:寻路-14-16#r8 只说寻路断绝时二力平衡、缓慢匀速，没有数值和成立条件。 交审前依据检查：「罚站、被避障力推动、匀速移动0.0625」这半句只在佐证里，补进引文；限制说系数8只是地面敌人的数值，条件却没写，前提移进条件（库内 fc1:寻路-28-5#r0 写明飞行敌人普遍20倍）。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_021",
+      "local_id": "c02",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "同批重复：属性移速大于0.25、理论移速大于0.125是 0.0625 成立的前提，已写进本工单 c01 的条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_022",
+      "local_id": "c02",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "同批重复：加速到速度上限、最终等于理论移速已并入本工单 c01，三段总结见 025 工单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_022",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "提交前自查：公式复算无误：理论移速V<0.125时，避障力≥0.5且≥实际移速/V，减去8倍实际移速后恒大于零，加速到V为止。但结论已被025/c01的第三段包含，主播最后也是合成一个分段函数总结的（[01:56:57]–[01:57:24]）。机制和引文并入025/c01，本卡不单独留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_023",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "重复：库内 qq_expansion:w000127:c01 已有「所有地图的理论移速都是属性的0.5倍，属性移速1对应每秒0.5格」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_024",
+      "local_id": "c02",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "同批重复：从零加速停在0.0625、从高速降下停在0.125，已并入本工单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_024",
+      "local_id": "c03",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "是「合力可以真的等于零」的补充说明，不是单独的机制，已写入本工单 c01 的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_024",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "提交前自查：公式复算无误：V=0.125时，实际移速v在0.0625到0.125之间，避障力v/0.125=8v，正好抵消寻路力。但与025/c01的第二段重复，「从零加速停在0.0625、从高速降下停在0.125」并入025/c01，本卡不单独留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_025",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "keep",
+      "claim": "罚站的敌人被避障力推动时，最终的实际移速按属性移速分三段：大于0.25时是0.0625格/秒；正好等于0.25时，0.0625到0.125格/秒之间都会保持不变，从零开始加速会停在0.0625，从更高的速度降下来会停在0.125；小于0.25时两力之和始终大于零，会一直加速到自己的理论移速，即属性移速的一半。",
+      "subject": "罚站时被避障力推动的敌人的实际移速",
+      "condition": "寻路力系数为8倍的敌人（多数地面敌人和不少飞行敌人，要看具体敌人）；敌人罚站、目标移速为零，且处于避障判定区内；速度已稳定下来",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "这是主播全部推导后的总结，按加速度=避障力×max(0.5, 实际移速/理论移速)−8×实际移速重新计算，三段都成立。更早的寻路课（BV1TomVBBEK1 P1，02:51:38–02:51:41）给出相同的曲线。三段各自的原因分别见 021、022、024 工单的 c01。 提交前自查：三段的数值复算无误。建议四张只留021（0.0625的推导）和025（完整分段）。合并后要补两点，否则丢信息：等于0.25时停在哪里取决于从哪边过来；小于0.25时是合力始终为正、加速到上限。 交审前依据检查：「罚站时被避障力推动」和「自己的理论移速，即属性移速的一半」只在佐证里，补进引文；三个数值都用了系数8，只适用于地面敌人，与021/c01一样把前提写进条件。 跨录播核对：限制说「飞行敌人的系数普遍是20倍」所以不适用，和同一主播后来的说法、库内都不一致：BV1kRbQ6tEG9 P1（2026-08-16）01:11:28「现在很多的飞行敌人 他其实也是八 比如说托生莲座」，01:12:04 又说孤星的球是地面敌人却是20倍；库内 fc1:寻路-28-5#r0 同样写「倍数要看具体敌人」。应按敌人自己的倍率判断。"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_026",
+      "local_id": "c01",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "主播正要进图验证，逐字稿里没有结果；由公式得到的部分已在 025 工单 c01。原话也没有给出范围：按公式只有属性移速在0.125到0.25之间才更快，低于0.125反而更慢。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_gapfill04_026",
+      "local_id": "c02",
+      "stem": "BV1CZ8t6wEyr_p1_41192326752",
+      "verdict": "reject",
+      "reason": "一次性的口算，而且算错：0.25÷0.8=0.3125，要降到0.25以下需要减速超过68.75%；减速60%后是0.32，仍高于0.25。敌人名称也只有听写。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}
