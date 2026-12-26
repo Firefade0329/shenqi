@@ -1,0 +1,31 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_042",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "77a4c94d128e062c24ecc773cbbb205328349d9d40e33e476cfc9332f43e0502",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "主播在本场测试里看到，敌人的 Next Node 没有拉到最远，不太符合参考文献中平整化让 Next Node 连接尽可能远的说法。",
+      "verdict": "reject",
+      "reason": "已并入本单 c01：与平整化的目标放在一起，才能说清「没有拉到最远」是相对什么而言。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "寻路地图平整化的总体思路，是让每个地块的 Next Node 连接到尽可能远的格子；但实测中并非所有格子都连到了最远。",
+      "verdict": "reject",
+      "reason": "前半句是主播念的参考文献，且与库内 fc1:寻路-3-3#r0 重复；后半句的实测结果由同批 087/c01 写得更完整。",
+      "duplicate_of": [
+        "fc1:寻路-3-3#r0",
+        "vod_wo_20261226_backlog03_087/c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,31 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_036",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "2c848c1e3b734d2cd26c6207afe8ff9f81710102204d258b671879edbd04d2e4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "寻路地图以格子为单位记录前往路径点应走的方向，所以敌人很多时候是在切换格子时转方向。",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-21-9#r4（切格子之后就切寻路的方向）、fc1:寻路-21-9#r0（寻路以格为单位）、fc1:寻路-27-4#r9（每个地块记录应该往哪个方向走）。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "关卡路线里的路径点由人工设置，前往路径点的寻路方向则由程序按统一规则自动生成，不是人工逐段规定的；所以敌人被推到其他可通行位置后，只要能到达该路径点，仍能找到前往它的路径。",
+      "verdict": "reject",
+      "reason": "与库内「每个路径点生成一张寻路地图，记录所有可到达该点的地块」重复，新增的只有「路径点由人工设置」，且是主播按道理说明，没有拆包依据。",
+      "duplicate_of": [
+        "fc1:寻路-27-4#r8",
+        "fc1:寻路-27-4#r12"
+      ]
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

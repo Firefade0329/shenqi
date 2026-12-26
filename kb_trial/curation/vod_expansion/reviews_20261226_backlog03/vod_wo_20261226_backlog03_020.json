@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_020",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "6c0119d208dfc33d08b5d4f89ced0d22660184c969f202312057903c1af09391",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "手机可以用悬浮球划火柴过帧，不划火柴也可以双击屏幕过帧；手机很难零帧下人，但零帧撤人和指定帧撤人都不难。",
+      "verdict": "reject",
+      "reason": "讲悬浮球、划火柴、双击屏幕等手机操作方法，属于工具和操作技巧，不是游戏机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "手机可以同帧撤退多名干员，但需要用到划火柴的原理。",
+      "verdict": "reject",
+      "reason": "同样是手机划火柴的操作方法，不是游戏机制。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

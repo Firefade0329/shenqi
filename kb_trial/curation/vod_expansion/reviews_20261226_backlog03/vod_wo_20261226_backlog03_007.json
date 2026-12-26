@@ -1,0 +1,43 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_007",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "a49c2803b4bfbda94a89e7d5840c63ac83462248e0758f8d1ab955dbc496fe8f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塑心的停顿时点由塑心自己的部署时间决定。",
+      "subject": "塑心的停顿",
+      "condition": "塑心在场施加停顿时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "塑心的停顿是由部署时间决定的",
+          "t_start": 1683,
+          "t_end": 1692
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV14y8269EbS_p3_41169782383",
+          "text": "这里就会需要卡他们两个的开技能帧和部署帧",
+          "t_start": 4359,
+          "t_end": 4367
+        }
+      ],
+      "reason": "只保留塑心的一半。主播在 2026-08-22 的录播里复述同一条轴时，也说要卡两人的「开技能帧和部署帧」来配合停顿。库内没有塑心停顿时点的条目。",
+      "limitations": [
+        "原句后半「麦哲伦的停顿是由技能时间决定的」没有收：同场 [45:48] 又说麦哲伦无人机「完全由部署时间决定固定的」，两处对不上，见工单 016 c01。",
+        "没有说部署后第几帧开始停顿、间隔多少。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

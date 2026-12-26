@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_085",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "53b970a8c53b4c984f2ad531241471799612fc6ade9e8ab5929a09dc0b5f2e75",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台上有干员时，高台吃不到黍铺田的缓回，是这个原因，不是装置形态造成的。",
+      "subject": "黍的铺田",
+      "condition": "铺田的地块上同时有高台和高台上的干员",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "不是装置导致的 他应该是属铺前的瞬间的索敌导致的",
+          "t_start": 12464,
+          "t_end": 12521
+        },
+        {
+          "text": "铺田的瞬间只能索敌一个单位",
+          "t_start": 12521,
+          "t_end": 12546
+        },
+        {
+          "text": "所以没有这个回血的问题",
+          "t_start": 12546,
+          "t_end": 12553
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "有干员十倍种田啊 还有这种事",
+          "t_start": 12264,
+          "t_end": 12279
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "等一下数铺田的这一瞬间是只判定一个人的吗 一个地块",
+          "t_start": 12298,
+          "t_end": 12307
+        }
+      ],
+      "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。 PR 审核后修改：把「高台上有干员时」写进结论。",
+      "limitations": [
+        "同一地块上高台和干员谁会被选中，主播没有说。",
+        "「有干员时才吃不到」来自主播测试前念出的情形（「有干员十倍种田」即「有干员时被种田」）。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播测试后改口：高台吃不到黍铺田的缓回，与原石地板的情况不同，不是装置状态导致的，应该是黍铺田前一瞬间的索敌导致的。",
+      "verdict": "reject",
+      "reason": "与 c02 是同一结论的前半，合并到 c02：不是装置状态导致，而是铺田瞬间的索敌导致。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

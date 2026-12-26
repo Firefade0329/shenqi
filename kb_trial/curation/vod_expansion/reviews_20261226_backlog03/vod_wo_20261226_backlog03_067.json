@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_067",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "ff1f228f3a19a068161325d449073982c1060c4d5d0364b7db03175ef075835c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "宜城漫步WD-EX的幽灵不能直达目标，是因为路上有一块不可通行地块；装饰高台右边一格有一个路径点。",
+      "verdict": "reject",
+      "reason": "「那里」是哪个地块只在画面上指出，装饰高台旁的路径点属于单关地图信息，别人无法复用（闸门 1）。不可通行地块会阻断拉直，库里已有：fc1:寻路-33-2#r2。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "WD-EX 关里的幽灵先斜着走、走到下面一排后再转折，是寻路平整化造成的，不是 0.25 拐角配置造成的。",
+      "verdict": "pending",
+      "reason": "主播没有报清 WD-EX 后面的关卡序号，幽灵经过的格子靠画面指示，别人无法复核。通用规律已由 087/c01 收录。缺：关卡序号和画面核对。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

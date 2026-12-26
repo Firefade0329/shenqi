@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_070",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "ff657922aa39f1f5c1552002feaf454a406ddb25d2d70f1992ff5c6857223096",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播在孤星实测，敌人往左上走、出口朝左时正常走斜线，没有先往上走的倾向。",
+      "verdict": "reject",
+      "reason": "八种组合里的一种，并入 vod_wo_20261226_backlog03_087 的 c01（其余六种走斜线），这里的引文作它的佐证。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播在巴别塔的图上实测，敌人从右上往左下走时正常走斜线：纵向走了一半左右时，横向走了约1.5格，与按斜线推算的1.7格（3.4格的一半）很接近。",
+      "verdict": "reject",
+      "reason": "「右上到左下、左出口走斜线」并入 vod_wo_20261226_backlog03_087 的 c01。1.5 格、1.7 格是当场推拉后的操作读数，起点靠画面，别人无法复用；关卡号前后也不一致（BB1 与 vb7）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

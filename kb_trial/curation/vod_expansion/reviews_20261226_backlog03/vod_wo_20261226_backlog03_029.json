@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_029",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "58959feb9fcb012d66ae116eed7ae2686b2f5c783f57ff0d1f4cadc2dc327f0b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "灵知的三技能有寒冷，二技能没有寒冷。",
+      "verdict": "reject",
+      "reason": "只是凭印象说技能文案，没有核对，也不涉及机制细节；同一窗口的视频旁白又用灵知二技能排冻结轴，与「二技能没有寒冷」看上去不合。技能效果应以官方文案为准。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

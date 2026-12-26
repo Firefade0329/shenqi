@@ -1,0 +1,74 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_062",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "cd9de78d603833928cae41dc70b24fb8a487a24fc04ea0d6b236a636abd3dc0d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "敌人每切换一次格子，黍的传送就判定一次；判定传送时敌人处于阻挡偏移状态，作废的只是这一次传送。",
+      "subject": "黍的传送",
+      "condition": "敌人切换格子时；作废一项要求传送的那一刻敌人处于阻挡偏移状态",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "任何一次切换格子都会进行一次判定 只是如果在传送的时候 他处于阻挡偏移的状态的话",
+          "t_start": 7241,
+          "t_end": 7256
+        },
+        {
+          "text": "这次传送就会被办掉",
+          "t_start": 7256,
+          "t_end": 7264
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "阻挡偏移是可以办掉黍的传送的 在阻挡偏移状态中是不能传送的 这个我们可以举一个比较实测的证据啊",
+          "t_start": 6943,
+          "t_end": 6968
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "我这是专二的黍 就是本来应该走到这里就回去 但是周二的黍的话 走到这里才回去",
+          "t_start": 7191,
+          "t_end": 7226
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "他成功地通过了从这个到达了这格 超过了三格距离",
+          "t_start": 7226,
+          "t_end": 7236
+        }
+      ],
+      "reason": "「阻挡偏移中传送无效」库里已有（fc1:位移-1-0#r2），vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_140:c01 只说在格判开始改变时触发。本条只保留新的部分：每次切格都会重新判定，作废的是单次传送。「办掉」是「ban掉」的听写。主播在 16-3 实测过：把敌人挤过格子后，敌人走出三格以上才被传送回来。",
+      "limitations": [
+        "实测只做了一次，起点和到达的格子靠画面指示。",
+        "传送本身仍要满足黍的触发距离，本条不讲触发距离。",
+        "fc1:寻路-0-11#r1 的说法是「传送已触发但被阻挡偏移拉回」，与这里的「传送作废」结果一致，过程描述不同。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人处于阻挡偏移状态时不能被黍传送。",
+      "verdict": "reject",
+      "reason": "重复：fc1:位移-1-0#r2（阻挡偏移期间，黍传送被无效化）、fc1:寻路-0-11#r0 与 #r1 已有相同结论。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "主播在16-3用专二的黍实测，把敌人挤过格子后，敌人走出的距离超过三格，没有被黍传送回去。",
+      "verdict": "reject",
+      "reason": "一次性实测，起点和终点格子只在画面上指出，别人无法复用（闸门 1）。它支持的规则由 c02 收录，引文已放进 c02 的佐证。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）、c03（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

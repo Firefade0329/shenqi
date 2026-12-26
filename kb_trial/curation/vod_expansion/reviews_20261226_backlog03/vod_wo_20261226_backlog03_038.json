@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_038",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "2db010e5c22951219b184e9c41de87180f7faed752643e7eec406bd4f867110c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "利用寻路始终指向格子中心、诱导师以及敌人 0.1 的碰撞箱可以让敌人走三角，不需要依赖 0.25 拐角配置，对各种敌人都能用。",
+      "verdict": "pending",
+      "reason": "有复用价值，但操作方法只在主播测评视频的画面里，原文只概括为「加上诱导师」「0.1碰撞箱」「走三角」。缺：诱导师与敌人的站位和路径点位置、诱导的时机、「走三角」的具体路线，以及「什么怪都能用」的验证范围。需看 32:09 处画面或原测评视频。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

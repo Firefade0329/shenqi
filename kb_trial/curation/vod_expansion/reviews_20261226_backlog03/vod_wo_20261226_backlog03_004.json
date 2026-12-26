@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_004",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "c1029967468f0a7f8edf792bc754dab8445fd084de6fead543c53141c1944ad1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「压速公路」图里，车经过割地的可索敌距离为 1.22 格，移速 0.65，在范围内只有 56 帧；割地攻击间隔 54 帧，再算上三帧索敌，不天然满足「接敌后第一下普攻、第二下技能」的要求，所以要给割地加一点攻速。",
+      "verdict": "reject",
+      "reason": "一条轴的一次性计算，别人无法直接复用。数值也不稳：割地攻击间隔先说 2.7 秒 81 帧，又改口 54 帧；56 帧是用 1.22÷0.65×30 得到的，而库内 vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_415:c01 的换算是移速 0.85 对应每秒 0.425 格（要再乘 0.5），两种口径对不上；结论处只说「可能会出现」。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

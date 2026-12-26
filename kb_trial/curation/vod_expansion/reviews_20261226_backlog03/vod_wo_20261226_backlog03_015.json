@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_015",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "79f135cc81b5a26ce2a9e939215f9b7f24a81a4b6b6adc2d96b976c5d88a6414",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "水月每一下拉动都动得很快、停得也很急，每次只能移动一点距离，和别的推拉干员的感觉不一样。",
+      "verdict": "reject",
+      "reason": "看视频时的观感描述，没有参数和可复现条件；第二段引文前后是视频旁白。能成立的部分已由工单 012 c01、c02 和库内 qq_expansion:w000618:c02 覆盖。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

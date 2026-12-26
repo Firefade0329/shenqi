@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_016",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "fb57a445e09e80cd77a51e39ac154320884c01168263278819689f2237c42414",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "麦哲伦无人机的停顿不是零帧触发，而是部署后三帧触发，时间固定；无人机跟着麦哲伦本体走，停顿时间不能由无人机自己的部署时间决定。",
+      "verdict": "pending",
+      "reason": "同一场里两处说法对不上，字幕也有歧义。本处 [45:48]「它是部署后三帧 完全由部署时间决定固定的 不是部署后三秒」；工单 007 的 [28:03]「麦哲伦的停顿是由技能时间决定的」。且「三帧」可能是「部署后第三帧」，也可能是「每三帧判定一次」。缺：核听这一句，并实测停顿的起算点（麦哲伦部署、无人机部署还是开技能）和判定周期。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "玩家的部署操作一定落在一帧的最后，所以在停顿触发的同一帧部署麦哲伦无人机不会有效，至少要早一帧部署。",
+      "verdict": "reject",
+      "reason": "「部署操作一定在一帧的最后」与库内 qq_expansion:w000215:c01 相同；关于麦哲伦停顿的推论依赖同单 c01，而 c01 尚未确定。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

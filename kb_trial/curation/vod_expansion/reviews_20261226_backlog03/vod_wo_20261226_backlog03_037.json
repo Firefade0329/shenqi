@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_037",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "198cc1be7f3be552af39d4c37ecd1c607fdc666f30c6afa26cd12c2c8f5dfb1e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "诱导的寻路逻辑与普通寻路在按格子记录方向的寻路地图方面是一样的，但某些方面不一样，需要具体情况具体分析。",
+      "verdict": "reject",
+      "reason": "只说「在这方面是一样的」「某些方面不一样」，既没说清是哪方面，也没说差别在哪里，没有可复用的结论（闸门 1、4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

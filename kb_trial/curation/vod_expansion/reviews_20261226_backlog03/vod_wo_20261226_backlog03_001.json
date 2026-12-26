@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_001",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "39ab65d8787529f0aa95c08bae4a7e55a66d0d14f0b02c0192a5b475e76b7ab2",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "交通亭的爆炸范围相对它自身有偏移，所以看上去离得较远（有两格远）的干员也可能被炸死。",
+      "subject": "交通亭的爆炸范围",
+      "condition": "交通亭爆炸时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "一个是这个交通警和爆炸偏移问题 明明看着很远 有两格远",
+          "t_start": 314,
+          "t_end": 330
+        },
+        {
+          "text": "然后炸死了",
+          "t_start": 330,
+          "t_end": 344
+        },
+        {
+          "text": "一个是交通亭的爆炸偏移",
+          "t_start": 448,
+          "t_end": 464
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "text": "我们知道交通亭的偏移是右偏0.53 右偏0.533 下篇0.2",
+          "t_start": 1323,
+          "t_end": 1338
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "text": "炸死炸不死的临界值 然后找三个点 三点画圆 就找到了交通亭的爆炸源",
+          "t_start": 9441,
+          "t_end": 9453
+        }
+      ],
+      "reason": "字幕「交通警」与 [07:28]「交通亭的爆炸偏移」指同一件事，命题按「交通亭」写。主播在 BV14VZCB1EJR_p1 说明偏移量是用炸死炸不死的临界点画圆测出来的，不是随口印象。库内没有交通亭爆炸偏移的条目。",
+      "limitations": [
+        "这段原文没有给偏移量；BV14VZCB1EJR_p1 [22:03] 说右偏约 0.53、下偏 0.2。",
+        "「有两格远」是主播凭画面的说法，不是爆炸半径。",
+        "交通亭处于攻击抬手状态时偏移会缩回，静态偏移不适用（BV14VZCB1EJR_p1 [01:37:29]、[01:37:46]）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

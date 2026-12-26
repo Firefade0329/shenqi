@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_054",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "dafbe7cb361006b4e41283729333c67cff10ccdf2e8de35b7acba1c930f93020",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播在H7-2盯着同一个伤害数字反复测试，每次都是1861，重启游戏前后也没有变化。",
+      "verdict": "reject",
+      "reason": "单次操作读数，没有可复用的规则。主播说以前的表现并不固定，这次只是没能复现，「可能有改变吧」也不确定（闸门 4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

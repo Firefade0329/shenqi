@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_044",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "80acb413b0ef03d924ad15b5cc3702228b962bb3405396ad33e09a4a5e457dc8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "生息演算里的障碍物不是不可通行地块，障碍物在寻路上可通行，只是有极高的距离。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c02 与 c03（障碍物寻路距离为 1000，属于特殊的可通行地块）、fc1:寻路-24-12#r1 与 #r2（障碍物等效很长的距离，不像墙一样断开）。生息演算只是其中一例，没有新的规则。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_075",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "197fb1ec174790278f513a3ab515f9aed24018fb78e2677ae7063725017ae85c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播推断，对持续站场的干员，娜斯提装置少充技力基本只会出现在第一波先放装置、后放干员时；第二波、第三波的装置必然比干员晚部署，不会少充。",
+      "verdict": "reject",
+      "reason": "由 vod_wo_20261226_backlog03_074 的 c01 直接推出的使用推断，主播没有单独测试，还用了「基本上」。已写进 074 的 limitations。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播推断，M3一直在部署，娜斯提装置给M3充技力时会先流血死亡而少充一点；但M3充13点技力就够用，用两个装置时影响不大，只靠单个装置时仍很受影响。",
+      "verdict": "reject",
+      "reason": "未实测的推断，而且原话自相矛盾：先说「M3不太受影响」，又说「单纯的话 M3还是很受影响的」；13 点够用对应哪个技能也没有说（闸门 4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

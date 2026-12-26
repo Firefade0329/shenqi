@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_068",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "f9255fe90bf2e8852a49c25132dec2500754b3bed4fd63f5b9e16d08afa238b5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "花佬关于平整化会把两个路径点之间尽可能拉长拉远的说法，与主播的实测不完全相符：敌人从上方往下走时不太倾向于拉直，左上到右下和右上到左下都是如此。",
+      "verdict": "reject",
+      "reason": "「从上往下走时不拉直」与 vod_wo_20261226_backlog03_087 的 c01 是同一结论，由那条收录。前半是转述花佬文章的说法，主播次日又推演出平整化仍会逐格尝试拉直、只是受推导顺序影响拉不到最远，不宜把「不倾向于拉直」单独立条。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

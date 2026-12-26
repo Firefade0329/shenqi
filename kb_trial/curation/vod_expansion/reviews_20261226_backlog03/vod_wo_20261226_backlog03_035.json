@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_035",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "c55680f3227a599f855ee93d1443c9d5b590176bce432860f0c8ddbe0e535b12",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "寻路按照上、右、下、左的顺序扫描地块。",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-27-4#r1、B028-tile-bfs-order#r0、fc1:寻路-32-11#r0 已有上右下左的遍历顺序。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "只用上右下左的扫描顺序解释不了目标格的左右不对称：从终点按上右下左往外推时，左和右都排在上之后，走法应当左右无差别，而实际表现左右不对称。",
+      "verdict": "reject",
+      "reason": "未闭合的推导：主播只说明解释不通，没有给出结论，自称「研究的不是很透」（闸门 4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

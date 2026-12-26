@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_052",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "4440679a35eab8199e609b6923ac7cede102548512ac05cb4606f130e42247e5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提装置在7点生命时只充了6点技力，说明少充一点与装置是否满血无关。",
+      "verdict": "reject",
+      "reason": "单次读数（7 点生命充 6 点技力），没有交代部署先后，也只是用来排除一种猜测；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}
