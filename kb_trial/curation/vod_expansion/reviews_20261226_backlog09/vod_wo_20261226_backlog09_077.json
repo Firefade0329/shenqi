@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_077",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "efbf4e95a3f7bacbc69f162f97317b9bac279ab788a9966724cec2e3d90fbb5b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "俄尔普斯治疗间隔肯定是30整、不可能是31",
+   "verdict": "reject",
+   "reason": "主播同场改口：47:26「它有可能是31帧内来间隔」、47:47「可能为每31帧一次」，50:01 又说「不是31帧间隔」，01:00:31 以「没看懂」收尾。前后矛盾，没有定论。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "俄尔普斯治疗若走无动画逻辑，索敌不需要管动画切换",
+   "verdict": "reject",
+   "reason": "前提没有证实，46:15 原话是「到底是不是无动画逻辑 感觉有点像」。2026-09-12 录播 BV1qReG6XE6W_p3 01:32:23 主播看动画列表时说三技能有 attack a、b 动画，只有二技能没有攻击动画，说明这个前提对三技能大概率不成立。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

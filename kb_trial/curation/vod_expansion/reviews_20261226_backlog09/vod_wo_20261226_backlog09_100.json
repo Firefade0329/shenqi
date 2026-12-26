@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_100",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "4aa8a500ac6b2aa434ad89ab065b269bd8ab7e144c79df8c266d9a552bbd5a5d",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理变身后才有血量加成，常态没有；转阶段会锁血高的人，结城理不变身就不会被锁，等被锁之后再变身就可以。主播更正了自己「血太高会被锁」的说法。",
+   "verdict": "pending",
+   "reason": "主播没有说是哪个首领、按什么规则锁人，「不变身就不会被锁」和「等被锁了之后再变身」也没有讲成一条完整规则。常态没有生命加成一点与工单 045 c02 重复。缺：首领名称和锁定规则。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

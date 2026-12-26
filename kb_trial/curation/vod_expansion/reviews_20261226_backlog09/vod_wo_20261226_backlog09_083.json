@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_083",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "206c6bb0b5facf6c8152e562ad2dadbd518d5bcd30a065e898240248117d6acd",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "二技能斩杀线超过3000",
+   "verdict": "reject",
+   "reason": "说话人是主播，由视频数字推算：12000－2×4188＝3624，恐惧后被斩杀。「超过3000」是按演示配置攻击力算出的绝对血量，换个练度就不成立；换成倍率就是 3624÷1675≈2.16，正是工单 084 c01 的下限。中间步骤，并入 084 处理。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "斩杀线超过3000时血虫子一旦恐惧必定被斩杀，不能用来看斩杀线",
+   "verdict": "reject",
+   "reason": "讲的是挑选观察样本的方法，依赖演示图的敌人血量和尚未确定的斩杀线，不是可复用的机制结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

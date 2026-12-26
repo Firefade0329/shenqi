@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_017",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "f90e8e4b2c0aa552cad24e46a136fe9d5db426f61cf2f8604b8c248408bcfb76",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "浪花每走一步是加还是减都独立判定，所以可以一直往上加，也可以一直往下减；期望是赚的，因此能养出几十上百的浪花。",
+   "verdict": "reject",
+   "reason": "与库内 vod_wo_vod_b2_021:c01（浪花每一步在−8到+11内随机取一个数）、vod_wo_vod_b2_020:c01（每次移动后估值随机变化）重复，逐步独立随机已包含在内；期望收益和收益分布见 vod_wo_vod_b2_024:c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

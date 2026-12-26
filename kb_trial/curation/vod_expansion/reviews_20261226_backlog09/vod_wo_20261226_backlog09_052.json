@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_052",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "0d187689f69088a48a396775518e8eef72b7e1aa23c378f452db18ea580e470e",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "技能演示视频里，结城理三技能的回血是586，一技能的回血是1005。",
+   "verdict": "reject",
+   "reason": "只是介绍视频那一档练度的治疗读数，别人无法复用；换算成倍率后，三技能的35%写在 058/c01，一技能的60%由工单 088/c01 处理。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

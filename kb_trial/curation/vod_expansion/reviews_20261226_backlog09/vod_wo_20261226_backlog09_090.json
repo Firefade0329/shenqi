@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_090",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "e3cc293cc9b246c535d8dd2dff54b3badfd0220decc8f78254a795d9d4a5bf9d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的技能持续20秒，技能期间攻击间隔是48帧。",
+   "verdict": "reject",
+   "reason": "20秒是宣传视频的旁白内容（BV1iHtR69E7E_p2 11:48），48帧与工单 067 重复；而且三技能前段另有加攻速（同P 36:20「应该就是加60攻速」），「技能期间都是48帧」并不成立。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

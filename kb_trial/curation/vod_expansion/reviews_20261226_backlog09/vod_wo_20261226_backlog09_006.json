@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_006",
+ "stem": "BV1UVeV66E7p_p1_41896578635",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "289b4c7f3c1437c3c821a3ff80f798eec02878f80355edfdda3418dbe1fea857",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "树洞的扣70%血与藏品（字幕作「狮驼帮」）的扣70%血同时存在时按乘算叠加，剩余血量为0.3×0.3，合计扣掉91%的血，不会因加算直接扣死。",
+   "verdict": "pending",
+   "reason": "「0.3×0.3」「扣了我91%的血」「至少他是乘算的」前后吻合，但两个扣70%的来源认不出：原文一处作「他复减70 同盟再扣70」，一处作「两个70树洞 那个70树洞和这个叠加」；「狮驼帮」「同盟」应是石托邦的听写，与34:50 提到的「部署后损失70 当前生命」的藏品是否为其中之一没有说明。实测血量「193 220 144193」也听写残缺，无法复算。缺：两个效果的名称和文案、扣血前后的血量。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

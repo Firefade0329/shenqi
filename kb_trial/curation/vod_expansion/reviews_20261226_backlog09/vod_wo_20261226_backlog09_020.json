@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_020",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "43421029e75fa4ae4761dc901f8d8ab87c70198895dacc2786035e7e0214162c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "文案写成部署时触发的效果，有一部分实际上部署和重生都能触发，不能只按文案判断。",
+   "verdict": "reject",
+   "reason": "与工单 002 的 c01 是同一结论，那边的引文没有听写错误（本条把「部署时」听写成「不瞬时」），保留 002，本条的 01:31:12、01:31:20 两句作佐证引文。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

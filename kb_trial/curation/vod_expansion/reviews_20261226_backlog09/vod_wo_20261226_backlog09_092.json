@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_092",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "a2430b15f08c32106fc8cf1ee99d55c6b7f41c6d3da07a9f6651c2582d903f11",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的天赋只在替身时延长攻击间隔，普攻的攻击间隔不受影响。",
+   "verdict": "reject",
+   "reason": "主播回弹幕时复述天赋内容，与工单 045 c02（替身时攻击间隔增大）、047（基础1.2）重复；他当时正疑惑普攻间隔为什么读不出1.2，这个问题没有得出结果，不能当作实测结论。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

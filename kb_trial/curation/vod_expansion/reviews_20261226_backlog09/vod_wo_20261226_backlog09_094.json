@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_094",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "3fedf3f92c5657894ad574f9051108a82142521ba555e440a2e3f73f8327e209",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的控制只保证开技能时在范围内的敌人不漏掉，控不住开技能之后才进来的敌人。",
+   "verdict": "reject",
+   "reason": "与工单 086（停顿只在开技能时施加，只有当时在范围内的敌人会停顿）是同一结论。086 点明了停顿，本条没有说清是停顿还是恐惧，保留 086 更合适。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

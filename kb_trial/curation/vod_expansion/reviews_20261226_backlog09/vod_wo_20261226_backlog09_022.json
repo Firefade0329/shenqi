@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_022",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "5c3a971875f747ff8cbd7c9b0a4fc5ef07b39ee7cc9672eb684b34e98369afc1",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播在同一局里两次测结城理二技能的攻击间隔，先测得33帧，后测得48帧；33帧反推约有43~47攻速，超出他以为自己只有的7攻速。",
+   "verdict": "reject",
+   "reason": "测试中途的读数，当时还没找到多出的攻速来源；第二P 01:45:15 之后查明是疗养卡的40攻速，结论见工单 023。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

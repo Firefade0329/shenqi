@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_091",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "ab776a8dc0551c4766c471d5eac5120e9de6386375981c2afc0378172e947936",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理二技能打四个目标，单次法术伤害4187，带1.5秒的恐惧和额外的斩杀线；三技能同样打四个目标，造成弱点伤害。",
+   "verdict": "reject",
+   "reason": "4187 是宣传视频里的单次伤害读数，练度不明；其余是二、三技能的强度比较。1.5秒恐惧与工单 082 重复。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

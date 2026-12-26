@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog09_035",
+  "stem": "BV1UVeV66E7p_p3_41896971328",
+  "batch": "20261226_backlog09",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:05:44Z",
+  "source_sha256": "2da9c4145454a47f7b8fbd2da0388a07a8df2b1e773feacbaa6c3c36a245a179",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "结城理开技能时先清Buff、后回血：靠扣血叠加的攻击力先变回去，此时血量还没有回复，从清Buff那一帧起再过两帧才回血。",
+      "subject": "结城理开技能时清Buff与回血的先后顺序",
+      "condition": "集成战略；结城理开技能前已靠扣血叠加了攻击力",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "这里的话他是已经靠扣血叠上去攻击力了",
+          "t_start": 3218,
+          "t_end": 3231
+        },
+        {
+          "text": "对他即使血量没有回复 他也攻击力变回去了",
+          "t_start": 3237,
+          "t_end": 3252
+        },
+        {
+          "text": "这里是一个清Buff的帧 但是再延迟两帧才回血",
+          "t_start": 3256,
+          "t_end": 3263
+        },
+        {
+          "text": "我们一帧开技能的话",
+          "t_start": 3231,
+          "t_end": 3237
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1UVeV66E7p_p3_41896971328",
+          "text": "但是结城理的重生是两段",
+          "t_start": 2459,
+          "t_end": 2474
+        },
+        {
+          "stem": "BV1UVeV66E7p_p4_41897230894",
+          "text": "就是结城理这个清Buff哪些会清 哪些不会清 哪些轻了可以重上",
+          "t_start": 1024,
+          "t_end": 1035
+        }
+      ],
+      "reason": "主播逐帧看自己的实测画面，当场说出先后顺序和相隔帧数。疑问句「这是为什么」问的是原因，不是现象本身。干员没有点名，整场实测对象是结城理，用佐证补主体。 交审前依据检查：「开技能时」只在佐证里，是本场主播的原话，移进引文。 审核退回：条件补集成战略。",
+      "limitations": [
+        "只逐帧看了一次，建议复核帧数",
+        "扣血加攻来自哪件藏品没有说",
+        "主播没有解释为什么晚两帧"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

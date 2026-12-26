@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_024",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "40431ac4d75b1372f62aa44ecc9a5acefb0bdaf24bea3689eb42630750d42d4a",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播观察到，「技能结束时加2技力」的效果在结城理刚开技能时就触发了，他解释为这时已经算技能结束。",
+   "verdict": "reject",
+   "reason": "同一现象后来重测并改了结论：第三P 35:23–37:56 主播确认技能结束加的2技力「是没有了」「给清了」，看到的「是虚假的」。以后测的为准，由工单 032 收录。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "同样是「技能结束时加2技力」，杰哥的情况与结城理不同：杰哥再部署时这2技力直接被清掉。",
+   "verdict": "reject",
+   "reason": "单次画面观察，「杰哥」是昵称、「再不数」是听写，效果来源没有念出；再部署后技力重新计算本来就会清掉，没有独立的机制结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_051",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "1588e27e0584881d64b632d65bad8a1a24831606b2fdfad308b924b0864acdde",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "技能演示视频里，恐惧中的血珀生命值低于结城理攻击力一定比例时，被结城理二技能直接秒杀；血珀死亡的下一帧，恐惧标记消失。",
+   "verdict": "reject",
+   "reason": "条件部分是官方介绍原话，斩杀比例没有数值；「下一帧恐惧标记消失」是一次画面观察。斩杀线的推算在 P2，由工单 083、084 处理。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

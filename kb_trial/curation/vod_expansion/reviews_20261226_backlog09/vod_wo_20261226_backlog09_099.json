@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_099",
+ "stem": "BV1iHtR69E7E_p3_41551136503",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "bb1bac50e0ca3528649042bd734446fc674bab8fcb5736084f040bc6a3ca3e5f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理在肉鸽里有6353的血。",
+   "verdict": "reject",
+   "reason": "6353 是口算的数，练度和加成都没有说清。按后文的 4500÷0.85≈5294 反推，6353 用的是1.2倍，主播随后又改口说加血是加25%，前后口径不一致。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "肉鸽三结局对血量是减40再加25%，实际上乘0.85；这样算结城理两条命，一条约4500血，二阶段还有703的hps。",
+   "verdict": "reject",
+   "reason": "口算估计，练度不明，「算三结局乘0.85是吧」也是边想边说。藏品与科技树的属性加成在同一区间加算，库内已有（vod_expansion:vod_b2 工单 296、297、300）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

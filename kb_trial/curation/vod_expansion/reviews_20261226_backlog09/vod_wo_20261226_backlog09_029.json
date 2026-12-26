@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_029",
+ "stem": "BV1UVeV66E7p_p3_41896971328",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:44Z",
+ "source_sha256": "244fae552a0829f54d345101b27a2e3c6fd43cd215edc7abcaf1bfd3c626c879",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理开技能时，先用两帧清掉阻挡加攻，再正式进入技能状态，之后才重新获得阻挡给的攻击力。",
+   "verdict": "pending",
+   "reason": "「先清掉、后重新获得」已写进工单 030 c01，剩下的新信息是帧数，但起算帧不清楚。17:37 只说「两帧清掉」；40:00 说「三帧是正式开技能」；次日上课回（BV1qReG6XE6W_p3 1:34:35、1:36:33）一帧开技能、说四帧时切换。缺：从开技能帧起算，第几帧清Buff、第几帧正式进入技能状态。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

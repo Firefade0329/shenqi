@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_065",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "41698abb850795fac8119d7f62a243be324e58593e39dcb5bc8876191b461340",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "塞雷娅式的每秒治疗是一个动画，间隔31帧，不是真正的每秒一次。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w000030:c02 重复（塞雷娅技能描述写一秒，实际是31帧）；无动画机制见 fc1:帧时序与计时器-46-6#r0。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

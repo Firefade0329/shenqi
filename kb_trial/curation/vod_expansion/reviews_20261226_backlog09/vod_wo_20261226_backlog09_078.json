@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_078",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "f551e896d7c68ade35c82404281101c8d787cb0f52b66436f5582fe5783badcc",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "爱国者的献祭每0.8秒触发一次",
+   "verdict": "reject",
+   "reason": "「大跌」是「大爹」即爱国者的听写错字。这句是主播照着敌人资料念的（「按照大跌这里写的话」），不是他自己测出的；前文 43:18 他原先以为每秒一次，43:42 查资料后才改成 0.8 秒。说这句时他正觉得视频表现和 0.8 秒对不上（50:09「这里哪里出了问题呢」），没有验证，也没说是爱国者的哪个阶段。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

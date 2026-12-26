@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_025",
+ "stem": "BV1UVeV66E7p_p2_41896773967",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:27Z",
+ "source_sha256": "8ed617009290983b03597c54cc94b4d6bb6357a943b53a4f475cd6e9aba7a809",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播查看结城理切形态后的技力，认为「初始技力+18」的效果没有加上。",
+   "verdict": "pending",
+   "reason": "「这个还是不加的 初始技力不至于不会直接加上」前后两半意思相反，听写可能有误，无法判断主播看到的是加还是不加；01:34:38 还说过「这个是属于局外不会出问题」。缺：听审这一句，以及切形态前后的技力读数。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

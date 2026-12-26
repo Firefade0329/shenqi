@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_053",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "2406c5f5f631fafbbe994feeefcbbb7234cfbe8da1a2fc465223fb5f2e1eb878",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "从伤害数字反推鹰角干员技能倍率时，很多干员和技能的数值基本都是整百分比：优先考虑整10%、20%，其次考虑5%、15%这一类，最其次考虑精确到1%的，几乎不考虑0.5%这种。",
+   "verdict": "reject",
+   "reason": "主播对鹰角数值设计习惯的经验判断（「大体上」「很多」），没有验证，用来缩小反推范围，不是游戏机制（闸门 4）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

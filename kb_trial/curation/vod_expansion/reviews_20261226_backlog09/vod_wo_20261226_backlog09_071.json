@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_071",
+ "stem": "BV1iHtR69E7E_p2_41550219361",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:03Z",
+ "source_sha256": "67adc69e892cc5d6e3fa3a619e87e595dfd089f6fe9fde47c7f4326af46f6a59",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的攻击间隔从视频里读出约1.6",
+   "verdict": "reject",
+   "reason": "说话人是主播，数据来自量技能介绍视频的帧。原话是「分辨不是很好分辨」「误差有点大」，1.62、1.56 都说得通，只是模糊读数，也没有点明是替身状态。同批工单 067（P1 01:32:43 起，48 帧即 1.6 秒）已有更明确的同一结论，P3 00:46 与 2026-09-11 录播 BV1UVeV66E7p_p2 01:34:59 的进游戏读数也都是 48 帧。按同批重复处理，这里不再收。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

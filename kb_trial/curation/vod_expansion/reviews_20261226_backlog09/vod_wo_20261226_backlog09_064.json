@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog09_064",
+ "stem": "BV1iHtR69E7E_p1_41546746106",
+ "batch": "20261226_backlog09",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:05:10Z",
+ "source_sha256": "c176f43e36153537c19809dcae0a2c72e6b1cd22444ac5e4660ed3d465a7e140",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播更正笔记：结城理三技能的治疗是586，一技能的治疗才是1005，之前两个写反了。",
+   "verdict": "reject",
+   "reason": "主播更正自己笔记里两个治疗读数的归属，读数本身别人无法复用。更正后的归属已用在 058/c01（三技能35%），一技能60%由工单 088/c01 处理。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
