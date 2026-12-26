@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_014",
+ "stem": "BV1uLE86JEi1_p1_38942018351",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "840f7bd7269805488cf36a53690ac768fbfb68ff0f6cc16d66c36f549e416385",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "如果巨型boss铺满整格，相邻干员的攻击范围会和巨型boss直接相切碰撞，原本不该打到的旁边一格也能直接打到巨型boss。",
+   "verdict": "reject",
+   "reason": "是「假设铺满整格」的反面推演，用来猜设计者为什么留缝；相切也算打得到这条规则库内已有 fc1:伤害结算-13-9#r2、vod_wo_vod_b2_152:c01，留缝这个事实已在工单 013 的 c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_022",
+ "stem": "BV1zAimBpEc4_p1_35250375861",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "a26d3da72007c2b93ea3532a30b61920f313f0f2e14509a11c302d2048560175",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "跳船时，船踩到路径点的同一帧，船的停驻特效消失；主播逐帧看的那次，船从出生到踩到路径点是75帧。",
+   "verdict": "reject",
+   "reason": "与同批重复：停驻特效在踩到路径点的同帧消失，已并入工单 033 的 c01（作佐证引文）；75帧是工单 032 公式在移速倍率为一时的结果，作佐证引文。「18出生的」只是那一次的读数。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

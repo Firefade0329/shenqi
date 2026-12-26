@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_019",
+ "stem": "BV1uLE86JEi1_p1_38942018351",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "6966079cf84df7cc911e2f88027ebf44ef4cba1e8a637523a567d1e85b52e244",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "夜刀的弹道解包写的是移动大于0.25格才判定一次，但弹道一帧就移动0.333格，所以实际是一帧一判，以一帧移动的距离为准。",
+   "verdict": "pending",
+   "reason": "「一帧一判」这个结论库内已有 qq_expansion:w000467:c02；数值则互相矛盾：这里说夜刀的弹道每飞0.25格判一次、一帧走0.333格，库内 qq_expansion:w000467:c01 说夜刀是飞0.1格、梓兰的箭才是0.25格，qq_expansion:w000398:c01 说夜刀三技能弹道每秒8格、一帧约0.267格。主播很可能把梓兰的数说到了夜刀头上。缺夜刀弹道的判定间隔和飞行速度的确认。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "梓兰3技能刚出时解包有每0.25格一判的数据，照着算总伤会算错；应以弹道十速度、每帧走1/3格为准。",
+   "verdict": "reject",
+   "reason": "重复：梓兰的箭每飞0.25格出一次伤害、弹道速度更快所以实际一帧一判，已有 qq_expansion:w000467:c01、c02，每秒10格、一帧一判已有 qq_expansion:w000398:c01。其余是在解释别人为什么算错。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_026",
+ "stem": "BV1zAimBpEc4_p1_35250375861",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "d557a2e55b728dbfd410f47374a4f7ac6f380486406ca4c882bac8a060e5f38b",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "跳船时，猫开技能后22帧再部署（退场），退场之后不能再被船判定，所以最晚只能在开技能后22帧以内被船判定到。",
+   "verdict": "pending",
+   "reason": "「猫」按同场上下文是M3（Mon3tr）。M3从开技能到落地22帧已有 vod_wo_20261225_backlog02_026:c02。剩下的「22帧之后不能再被船判定」说不清：原话是「22帧是他开技能之后再部署啊 他戳退之后自然就不行了」，没有交代第22帧是M3离开原地、还是在目标格落地，也没说船判定的是原来那格还是落点；同场开头第4帧开技能、第26帧上船，说明上船恰好在第22帧。缺「再部署」「戳退」各指哪一步。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

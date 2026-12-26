@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill05_002",
+ "stem": "BV1aTeV6yENP_p4_41898281814",
+ "batch": "20261226_gapfill05",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:22:04Z",
+ "source_sha256": "078d28283d710cd9a0790083e2dd79d20ca5c2d2c7222d17f619963dcf71625c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "肉鸽里有些文案写「部署时」生效的藏品（例如部署时十秒内加70攻速），在傀儡师转阶段之后也会生效；正确的说法是这类藏品对重生有效，而不是转阶段算再部署。",
+   "verdict": "reject",
+   "reason": "重复。「文案写部署时的效果有一部分在重生时也会触发」已有 20261226_backlog09 的 vod_wo_20261226_backlog09_002:c01，「部署时十秒内加攻速」这件藏品在重生后也生效已有 vod_b2 的 vod_wo_vod_b2_294:c01，「傀儡师切状态不算再部署」已有 fc1:技能特例-11-11#r0。剩下的只是主播转述别人看到傀儡师转阶段加了攻速，没有新的机制。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

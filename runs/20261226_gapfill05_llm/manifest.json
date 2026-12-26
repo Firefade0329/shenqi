@@ -1,0 +1,64 @@
+{
+  "batch": "20261226_gapfill05",
+  "recordings": {
+    "BV1aTeV6yENP": "【神祇读神奇】研究一下紧急远北猎场，7点上课│20260913直播",
+    "BV1uLE86JEi1": "【神奇】写写梓兰3技能的判定的文案│20260606直播",
+    "BV1zAimBpEc4": "【神奇】研究一下跳船│20260107直播"
+  },
+  "stems": [
+    "BV1aTeV6yENP_p4_41898281814",
+    "BV1uLE86JEi1_p1_38942018351",
+    "BV1zAimBpEc4_p1_35250375861"
+  ],
+  "purpose": "补抽漏段第五批：远北猎场的羊、焰狐龙梓兰三技能的判定数、跳船算帧",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 33,
+    "candidates": 41,
+    "verdicts": {
+      "reject": 19,
+      "keep": 19,
+      "pending": 3
+    },
+    "converge_errors": 0,
+    "approved_entries": 19,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 11 张，合并或撤下 0 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 15 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 6 张"
+  },
+  "counts": {
+    "BV1aTeV6yENP_p4_41898281814": {
+      "chapters": 9,
+      "claims": 11,
+      "atoms": 15
+    },
+    "BV1uLE86JEi1_p1_38942018351": {
+      "chapters": 7,
+      "claims": 9,
+      "atoms": 15
+    },
+    "BV1zAimBpEc4_p1_35250375861": {
+      "chapters": 9,
+      "claims": 13,
+      "atoms": 16
+    }
+  },
+  "notes": [
+    "补抽以前没有抽到的部分（旧版抽取脚本漏掉录播结尾，PR 14 已修）；这些录播的其他部分早已入库。本批工单覆盖的时间：BV1aTeV6yENP P4 约 00:57:06–01:50:52；BV1uLE86JEi1 P1 约 03:00:05–03:59:52；BV1zAimBpEc4 P1 约 00:43:15–02:30:22。"
+  ],
+  "followups": [
+    "焰狐龙梓兰朝下射第一帧能不能打到：012/c01 与 qq_expansion:w000530:c01、w000533:c01 说法有出入，纵向判数等实测"
+  ]
+}
