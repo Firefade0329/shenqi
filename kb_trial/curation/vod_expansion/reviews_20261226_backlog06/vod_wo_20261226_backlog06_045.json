@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_045",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "3017bd974aea8d2cd0dcbd2523b7ea0dea4294a780515e713166b3183e6bbf96",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "艾雅法拉（小羊）的「火山」开启时不会打断自身的出生动画，因为这个技能和动画无关。",
+      "subject": "艾雅法拉的「火山」",
+      "condition": "在出生动画期间开启技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "倒是也有小羊火山那种根本不打断的 他因为根本和动画无关",
+          "t_start": 5773,
+          "t_end": 5784
+        },
+        {
+          "text": "只要落地能够立即开技能 打断自己的出生状态机就可以解",
+          "t_start": 5652,
+          "t_end": 5669
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "因为只要落地能够立即开技能 打断自己的出生状态机就可以解",
+          "t_start": 5652,
+          "t_end": 5669
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "打断动画不一定能躲开",
+          "t_start": 5744,
+          "t_end": 5750
+        }
+      ],
+      "reason": "候选前半句「现在是没看见有什么打断不了」只是没见过反例，不收；后半句语气确定，并给出原因，单独保留。语境是用开技能打断出生状态机。 （引文里只说「小羊火山」，没有说技能编号，命题去掉编号。） （主体同改。） 交审前依据检查：「出生动画」只在佐证里，引文只说「不打断」；同场主播原话补进引文。",
+      "limitations": [
+        "主播凭已有了解陈述，本场没有实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "合约的落地扣血tag可以躲：干员落地后立即开技能，用技能打断自己的出生状态机就行。",
+      "verdict": "pending",
+      "reason": "原理有依据：库内 qq_expansion:w000949:c04、qq_expansion:w001576:c02 已有「技能可以打断部署状态机，打断后就没有部署完成」。但用它躲落地扣血没有定论：主播念到「修了」后只说「修不修是他们的事」，又念到「打断动画不一定能躲开」，[01:38:07] 也只说「应该是会有用的」。缺：当前版本是否已修复，以及在带落地扣血tag的关卡里的实测。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。"
+}

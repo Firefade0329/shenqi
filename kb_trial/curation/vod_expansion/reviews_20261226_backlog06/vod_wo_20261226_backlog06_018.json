@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_018",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "8d0576c7e2217361ce6a11bb177439d816028b63f3ba0dfd6af65d200bfa3d3e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人攻击带“不打飞行”的限制时，对干员没有影响，因为干员不存在飞行单位。",
+      "verdict": "reject",
+      "reason": "同批重复：与工单 002 的 c01 结论相同（干员起飞后仍是地面单位，不打飞行的限制与干员无关）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_031",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "b90ebda4f3a4a1d950c405b8076d56d4da9183c0667dc93d829dedaadda25d02",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "梓兰三技能弹道偏移量0.23382不是实测值，是调零用解包数据算出来、写到PRTS上，再被别人引用的计算值。",
+      "verdict": "reject",
+      "reason": "讲的是一个数值由谁算出、写到哪里、被谁引用，属于来源经过，不是机制规则；有用的部分已写进本单 c01 的 limitations。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "在游戏里用合法操作、靠局内可见的数值，可以把坐标测到五位数的精度，主播认为比解包算出来的更准。",
+      "verdict": "reject",
+      "reason": "主播对自己测法精度的自述，没有给出测法和操作步骤，别人无法复用；「比他解包算出来的还要准」是评价。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "梓兰三技能弹道的向上偏移量，流传的0.23382格是错的；主播实测的数值是0.23232格。",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000511:c01、qq_expansion:w000533:c02 重复（梓兰判定范围的数值）。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。"
+}

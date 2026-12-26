@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_030",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "0db2cf2bb2f7133040661e54f4a730891d927049206f87374e870b01f8f1e70d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "危机合约会把tag图标预加载进游戏包体；为新合约新画的图标进包后藏不住，合约开启前就能看到。",
+      "verdict": "reject",
+      "reason": "讲合约图标什么时候进客户端、能不能提前看到，不是对局机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "以前合约用过的tag图标一直留在游戏包体里；新合约复用基础血量、基础攻击、基础防御、减伤、再部署这类旧图标时，开启前从包里看不出来。",
+      "verdict": "reject",
+      "reason": "讲合约图标什么时候进客户端、能不能提前看到，不是对局机制。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。"
+}

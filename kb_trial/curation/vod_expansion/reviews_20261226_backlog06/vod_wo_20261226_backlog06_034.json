@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_034",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "f42204aac309f7c638c9a0f072d5dce2de7b502b8b3112cd93b351f95cf0daf8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "单位的贴图朝向是指向自己的寻路方向的。",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w002059:c01 重复，且说得更粗：该条写明「朝向跟随寻路方向；面向只有左和右，用来决定贴图是否翻转」。本句只是主播回弹幕时的一句简略说法。",
+      "duplicate_of": [
+        "qq_expansion:w002059:c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

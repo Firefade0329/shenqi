@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_111",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "7101e835e65a22e995eb35aa7d9fcf8de87c8030eca4e79d1bafe17f596f8b48",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「维亚」图的三条避障线因为细微的坐标差，在对齐的同一帧上有一条已经开始拐弯，另外两条还要再往前走一步，路线偏移因此变得更大",
+      "verdict": "reject",
+      "reason": "程序画面上某一处的一次读数（哪一条先拐、哪两条晚一步都靠画面指），没有给出位置和条件，别人无法复用；“坐标差产生路线分支”已由 110 号 c01 覆盖。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

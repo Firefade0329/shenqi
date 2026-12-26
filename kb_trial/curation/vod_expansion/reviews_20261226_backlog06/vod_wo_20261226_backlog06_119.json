@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_119",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "ea3b3490e0b71931a388156f82fcab0e88c4e649c3f499997ae2452754885515",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人被推进高台格后，用红在零帧部署或早两帧（28帧）部署去晕，敌人都是第四帧开始走、离开墙",
+      "verdict": "reject",
+      "reason": "同一实验的帧数读数，敌人没有点名；规则“眩晕期间避障冷却停转、前后拼接”已有 qq_expansion:w000446:c02、fc1:帧时序与计时器-27-7#r5。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "28帧部署红、29帧晕住敌人时，29帧消耗一帧避障冷却，5秒2帧的眩晕期间不消耗，29帧与醒来后的二帧、三帧拼成一组避障冷却，于是四帧判定避障",
+      "verdict": "pending",
+      "reason": "“29 帧与醒来后的帧拼成一组”重复 qq_expansion:w000446:c02。新的部分是“被晕住的那一帧仍消耗一帧避障冷却”，主播用词是“应该是消耗的”，且与 qq_expansion:w001644:c01（同帧先施加眩晕，再轮到敌方结算）不一致。缺：眩晕施加当帧敌人是否仍走完寻路结算的实测确认，与 118 号 c02 是同一问题。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "在同一段避障冷却之间用红晕敌人，只要眩晕总时长仍是5秒2帧，早晕晚晕都不改变判定避障的时间点",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-37-1#r5（眩晕期间可以切掉、两头缝合，与没有眩晕完全相同）和 qq_expansion:w000446:c02，本句是其直接推论。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 2 条，pending 1 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

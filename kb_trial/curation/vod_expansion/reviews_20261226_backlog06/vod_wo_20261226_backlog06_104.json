@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_104",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "d5557af79956e6ad0b3e76f45ddc553ff2c1cae15f2c70485caa01a58564acb5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "前摇波动的来源是动画帧去通知逻辑帧做处理",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_556:c02 和 qq_expansion:w000118:c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "不能推断帧数越高前摇波动越小；前摇波动只有发生和不发生的区别，一旦发生影响，概率就很大",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000641:c01（动画帧率只影响概率比，不可预测、不可计算）和 vod_b2_558:c02。后半句“发生了影响就概率就很大了”语义不清。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

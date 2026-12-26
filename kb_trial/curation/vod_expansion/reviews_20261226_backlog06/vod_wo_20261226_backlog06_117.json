@@ -1,0 +1,39 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_117",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "04268f9fc91d64e0f1f460810ee4e718f78544dca837f8dfcb2a61fc91ce81de",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "5-3演示用的怪原本的索敌帧是2、5、8帧，三帧和四帧不会抬手，五帧会抬手",
+      "verdict": "reject",
+      "reason": "演示用的敌人没有点名，索敌帧又因敌人而异（fc1:索敌-20-10#r0），这组帧数无法复用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "5-3实验中，红零帧部署、怪从一帧晕到三帧，索敌帧变成四帧；红一帧部署、怪从二帧晕到四帧，索敌帧变成五帧",
+      "verdict": "reject",
+      "reason": "同一演示的帧数读数，敌人没有点名；其中的规则“醒来后立刻索敌”已有 fc1:帧时序与计时器-27-7#r4。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "敌人被晕之后，哪一帧是索敌帧由敌人什么时候醒来决定，晚一帧下红，索敌帧就晚一帧",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-27-7#r4（索敌冷却在眩晕结束时转好，之后立刻索敌）。"
+    },
+    {
+      "local_id": "c04",
+      "topic": "前十费的零空费帧不太准，做帧数实验要先过十费",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000559:c01（前十费的费用条不适合测帧）。该条原注“未经主播当场确认”，本场主播说了同样的结论。"
+    }
+  ],
+  "review_note": "共 4 条候选：保留 0 条，reject 4 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

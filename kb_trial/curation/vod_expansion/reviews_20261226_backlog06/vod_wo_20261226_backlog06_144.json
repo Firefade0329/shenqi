@@ -1,0 +1,44 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_144",
+  "stem": "BV1iFjS65EUs_p8_39345130981",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "bb80c59fa25e216fc51d80a4cb6b8f88ba28ce6422df75c41b64c36c1473ef18",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "崖心的拉人技能即使在同一帧开启，弹道出手的帧也可能因前摇波动而不同；命中帧、拉动的起点和终点会跟着不同，敌人后续的寻路结果可能差很多。",
+      "subject": "崖心拉人技能的弹道出手帧",
+      "condition": "用崖心拉敌人，拉完后敌人继续寻路",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "所有可以影响寻路的东西 比如说以压心举例子 弹道的出发真是有概率不同的 弹道的就是所谓的前摇 即使你同帧开技能",
+          "t_start": 357,
+          "t_end": 373
+        },
+        {
+          "text": "那么也有概率让他不同 真的命中不同 真的命中的话不同 真的开始不同 真的结束就是拉力的起点 终点不一样",
+          "t_start": 373,
+          "t_end": 384
+        },
+        {
+          "text": "那么最后寻路的结果就可能差之千里",
+          "t_start": 384,
+          "t_end": 394
+        }
+      ],
+      "reason": "前摇波动普遍存在库内已有（qq_expansion:w000594:c01），本条补的是它怎样经由拉力影响寻路。「压心」按上下文的「拉力」改为崖心。 最后一轮检查：原话是「弹道的出发真是有概率不同的」「也有概率让他不同」，结论写成「也会……不同」，说得太死。",
+      "limitations": [
+        "没有说是崖心的哪个技能，也没有给波动几帧"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

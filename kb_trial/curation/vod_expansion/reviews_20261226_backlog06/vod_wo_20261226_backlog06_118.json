@@ -1,0 +1,72 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_118",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "94bf56598a4e71d1dcfbb15dec4b1b82d8b8731eb3f9394ce9cd052d145f1aa3",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "红的眩晕对敌人的实际控制时长比标称时长多两帧：第0帧部署红，敌人第1帧被晕，要晕到标称秒数之后的第3帧。",
+      "subject": "红的眩晕",
+      "condition": "第0帧部署红，敌人在第1帧被晕住",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "眩晕对于眩晕 对于一个单位的控制是五秒二帧啊 不是是多两帧 多两帧 他是从一晕到三",
+          "t_start": 4130,
+          "t_end": 4144
+        },
+        {
+          "text": "是就是0S1帧到5S3帧",
+          "t_start": 4144,
+          "t_end": 4173
+        },
+        {
+          "text": "就是零部署红 然后一晕到三",
+          "t_start": 4266,
+          "t_end": 4280
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "text": "因为红是红 是一帧晕的",
+          "t_start": 4092,
+          "t_end": 4119
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "眩晕是多两帧的",
+          "t_start": 3459,
+          "t_end": 3470
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "text": "额另外眩晕的时间他是加二帧",
+          "t_start": 7971,
+          "t_end": 7983
+        }
+      ],
+      "reason": "主播在游戏里逐帧演示后给出。另外两场他也说眩晕比理论值多两帧。库里没有眩晕多两帧的条目。 交审前依据检查：「第0帧部署红」「标称秒数之后的第3帧」在引文里都没有，同场后面主播两次说全，加进引文。",
+      "limitations": [
+        "标称秒数字幕写作“五秒”，演示时数的是一、二、三秒，秒数存疑，没有写进命题。",
+        "另两场里主播说眩晕、睡眠一般多两帧，停顿和束缚多一帧，夜半的睡眠是特例；这里只收红的眩晕。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "红的眩晕从0秒1帧到5秒3帧时，0秒1帧敌人还可以索敌，5秒3帧不可以索敌",
+      "verdict": "pending",
+      "reason": "与库里条目矛盾：本场主播说红在第1帧晕住敌人时，敌人当帧仍可索敌；qq_expansion:w001644:c01 说同帧先施加眩晕，再轮到敌方结算。另一场主播说“七帧晕是在七帧移动后晕”（BV14gby6LEni_p3，29:49），支持本场说法，但两边都没有完整说明适用的控制来源。缺：眩晕施加当帧敌人是否还能索敌的逐帧实测，以及是否因眩晕来源而异。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

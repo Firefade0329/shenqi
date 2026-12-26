@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_107",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "c40d426b70b89850fdcc7fd45adf644dd57501a027dff3bb5d3165aa8ef366a5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「维亚」图中，车经过没有设路径点的那一段路时，每到一个格子就朝下一个拐角走",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001122:c01（没有特殊配置时进入拐角格就按该格指向拐弯）和 fc1:寻路-27-8#r1（指向拐角格的格心）。本句是同一规则在为崖图画面上一段路的描述，具体是哪一段只在画面上指。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

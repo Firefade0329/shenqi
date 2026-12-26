@@ -1,0 +1,30 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_042",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "33c0e49e9d0a841c16a3804a9a8200ef33ec4aed3d35295ceb5c8ba2f6509d10",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "蛤蟆投币不走攻击间隔。",
+      "verdict": "reject",
+      "reason": "同批重复：vod_wo_20261226_backlog06_004/c01 已保留同一结论「蛤蟆的投币技能不吃攻速，一次动画播放完之后就可以直接再投一次」，内容更全，并已把本窗 [01:32:56]、[01:33:28] 两句（含「已经测试过了」）列为佐证引文，只留那一条。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog06_004/c01"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "如果合约给蛤蟆无限金币，蛤蟆站住攻击后，在打死目标之前不会往前走。",
+      "verdict": "reject",
+      "reason": "前提是「如果他真的给你无限币」，这是对涤墨合约tag的假想；主播自己紧接着的判断是「满足条件无限币 应该不至于」。假设情形下的推论，Gate 4 不通过。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

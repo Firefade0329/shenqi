@@ -1,0 +1,46 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_053",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "30198befe801b63f27c3da1c76810a3ff09c23b184ec0d4ba0a5d89436421207",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "真言那个会弹射的技能，弹射时优先选择最近的单位。",
+      "subject": "真言技能的弹射",
+      "condition": "真言会弹射的那个技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "就是真言的那个技能 会优先选择最近的单位进行弹射",
+          "t_start": 7559,
+          "t_end": 7580
+        }
+      ],
+      "reason": "主播回答永睡屯兵能不能用真言时直接说明选择规则。库内 vod_wo_vod_b2_535 的三条讲弹射的伤害分布和坐标难控，没有写出「优先最近」。 交审前依据检查：条件写 universal，限制却说没有说是几技能；原话是「真言的那个技能」，只指会弹射的那一个，前提要写进条件。",
+      "limitations": [
+        "主播没有说是几技能。",
+        "没有实测演示。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "永睡屯兵时用真言打爆发不方便：屯着的小兵不能同时死的话，大概率互为最近的单位，真言会在小兵之间弹射；而且永控屯兵时小兵血量大概率不齐，真言不容易控血量和距离。",
+      "verdict": "reject",
+      "reason": "与库内 vod_wo_vod_b2_535:c02（弹射坐标难控制）、vod_wo_vod_b2_537:c02（总伤难打出来）是同一结论，多出的「屯兵」只是套用场景；「不方便」「大概率不齐」是打法评价。选择规则已由本单 c01 保留。",
+      "duplicate_of": [
+        "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_535:c02",
+        "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_537:c02"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

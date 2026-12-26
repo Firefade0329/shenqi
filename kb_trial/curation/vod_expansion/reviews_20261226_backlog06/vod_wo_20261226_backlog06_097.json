@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_097",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "5a0b9e19803f060ecd2494a4c5fde8383c0c704abff289a2e4eb3d96828eca21",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人一帧可达时直接瞬移到路径点，这一步属于寻路，只有在寻路中才会发生。",
+      "verdict": "reject",
+      "reason": "「瞬移属于寻路、只在寻路中发生」已写在同批 090/c01 的条件和佐证里，不单独收。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog06_090/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

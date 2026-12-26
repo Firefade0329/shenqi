@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_154",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "fa7280e8f02aea0db9b51d4b8d6bfdab6f85f39a5a3bc6777cebf259749a364b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人站在0.5的位置、与两边格子都相距0.5时，也只能判定属于一个格子，因为寻路以格子为单位，要从所在格的地块获取往哪里走",
+      "verdict": "reject",
+      "reason": "一个敌人只属于一格、巨型boss例外，库内已有 qq_expansion:w000901:c02；刚好在0.5时向偶数取整归到一格，已有 qq_expansion:w001319:c01、w001580:c05；寻路按所在格取指向，已有 qq_expansion:w001122:c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog06_083",
+ "batch": "20261226_backlog06",
+ "stem": "BV1iFjS65EUs_p12_39345194549",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:08:37Z",
+ "reviewer_model": "claude-opus-5-6",
+ "source_sha256": "407b3c10e5344ba686e541ea65e7675bef71b5f551dac6cfe92fb39852afee27",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "在地图网站map上看格子编号时，最左边一列从0开始往右数，数字模式下最左下角是00",
+   "verdict": "reject",
+   "reason": "讲地图网站的用法，属于工具操作，不是游戏机制。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "局内看格子编号时，攻击范围在哪一端被截断，就说明那一端没有格子了；左端被截断处是第0列，往右依次是第1、2、3列",
+   "verdict": "reject",
+   "reason": "重复：fc1:寻路-20-1#r2（用攻击范围判断地图从哪里开始）、#r6（用攻击范围截断实测所有格子坐标）已有相同方法。"
+  }
+ ],
+ "review_note": "共2条候选，保留0条，排除2条。说话人为主播本人。已对照同场分P和相关录播，并查过库内条目。"
+}

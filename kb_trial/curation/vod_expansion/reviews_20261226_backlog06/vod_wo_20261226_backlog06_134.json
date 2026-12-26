@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_134",
+  "stem": "BV1iFjS65EUs_p4_39345128902",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "e5d79c5f556f1864fe55ce3842291683437e24ddfb830d75b93ec51133107270",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播演示的路线中，敌人贴着格子上边缘走时没有进入避障判定区，路线比较直；往上走时进入某个格子的避障判定区，路线就非常不直",
+      "verdict": "reject",
+      "reason": "只描述画面上的一条路线，没有交代关卡和坐标；「斜走是靠近墙触发避障力」库内已有 fc1:寻路-21-9#r6。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

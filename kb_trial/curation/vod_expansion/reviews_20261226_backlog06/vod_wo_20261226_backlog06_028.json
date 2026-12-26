@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_028",
+  "stem": "BV1Q1jo6dEG8_p3_39373309080",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "52c6f939109eea33f20287793b8e187dfd7a19c3efa4ca1423d81c606d335336",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "检查点是第N波的完成条件：要检查第N波是否完成，检查通过才算第N波完成，然后进入第N+1波；检查发生在什么时间不重要。",
+      "verdict": "reject",
+      "reason": "同批重复：与工单 024 的 c01 同义（检查点指满足条件才释放下一波的判定），这里是同一场命名争论的继续。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "说第N波和第N+1波之间有检查点，意思是存在一个结束第N波的判断条件，不是存在一个第N.5波。",
+      "verdict": "reject",
+      "reason": "只是解释“N 和 N+1 之间有检查点”这句话该怎么理解，没有新的机制内容；含义已在工单 024 的 c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,59 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_151",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "71192c058dea235846849fc6c74b3b221b88e494b3eb5504b6bdcb1c73eab95b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "夜半的睡眠是格子判定：看敌人被判定在哪一格，不看碰撞箱。",
+      "subject": "夜半的睡眠",
+      "condition": "判定敌人是否被夜半睡住时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "然后除此之外的话 还有比如说夜半的睡眠是这种",
+          "t_start": 659,
+          "t_end": 671
+        },
+        {
+          "text": "这种格判是有一个显著特征的 就是一个敌人只能属于一格",
+          "t_start": 593,
+          "t_end": 601
+        },
+        {
+          "text": "这和碰撞箱是不同的",
+          "t_start": 613,
+          "t_end": 625
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "text": "因为我们知道夜半是锁锁地面格子的",
+          "t_start": 2193,
+          "t_end": 2201
+        }
+      ],
+      "reason": "「这种」指前文 9:53 起讲的格判。麦哲伦部分与 vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_009:c01 重复，删去。BV1qArGBPEQ8_p2 36:33 也说夜半锁地面格子。 交审前依据检查：引文只有「夜半的睡眠是这种」，「格子判定」「不看碰撞箱」都只在佐证里，是同场主播自己说的，加进引文。",
+      "limitations": [
+        "是列举时说的，当场没有实测；随后的「机制改了」说的是缇缇"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "格子判定下，一个敌人只能属于一格，不会同时属于两个格子；碰撞箱判定则不同，敌人在交界处时两个格子上的单位都可以打到",
+      "verdict": "reject",
+      "reason": "一个敌人只属于一格，库内已有 qq_expansion:w000901:c02、w001580:c05；碰撞箱的对比部分「就是这两个」要看画面。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

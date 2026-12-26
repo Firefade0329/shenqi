@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_137",
+  "stem": "BV1iFjS65EUs_p6_39345130273",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "de28e1cc318212539f703a5a1303667f17019faa67d2d309d3ccb1e090e83b08",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "怪被推到墙根时正常会停在格子靠墙的半边，但如果所在格有路径点，会触发在路径点本格的无限传送，停在格子中心不动",
+      "verdict": "pending",
+      "reason": "与同批 88 号 c01（P12 25:06）是同一现象，那条也待查。主播没有点名是哪种怪，也没有说清路径点的种类；5:02 接着说「别的地方也不太有这样罚站的地方」，像是罚站点，但没有明说。「一帧可达半径内有路径点就瞬移过去」库内已有 qq_expansion:w000088:c01，已完成的路径点为什么还会反复触发没有解释。缺：演示的敌人和关卡、路径点种类。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。"
+}

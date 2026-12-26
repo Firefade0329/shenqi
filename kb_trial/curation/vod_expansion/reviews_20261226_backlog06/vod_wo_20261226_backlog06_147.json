@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_147",
+  "stem": "BV1iFjS65EUs_p9_39345131450",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "f91acfb21273fcc6176d11885c5a1e89ad456fb785faf13fb6222230ed96d4e1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "有弹道、有前摇的眩晕或束缚（如EW），以及伊内斯二技能或普攻这类有抬手的攻击，都有前摇波动，可以差一帧",
+      "verdict": "reject",
+      "reason": "前摇波动普遍存在、出伤时间会浮动，库内已有 qq_expansion:w000594:c01、w000118:c01；本条只是举例，「可以差一帧」没有实测。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

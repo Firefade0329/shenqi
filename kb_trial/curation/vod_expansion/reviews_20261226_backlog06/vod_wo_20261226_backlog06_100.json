@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_100",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "fa9119649ac35b23db60d24a2ea1aefcbc13ea0221aca941a2a5875f13558845",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "寻路中敌人是否进门也按光标坐标判定，不看实体坐标。",
+      "subject": "敌人的进门判定",
+      "condition": "敌人处于寻路中",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "就是无论是到达哪个格子 然后还是就是判定到没到路径点进不进门 判定的都是光标 实体在这个过程中不干活的 实体在寻路中是不干活的",
+          "t_start": 2708,
+          "t_end": 2730
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p12_39345194549",
+          "text": "寻路中判定的这些东西都是光标",
+          "t_start": 2695,
+          "t_end": 2708
+        }
+      ],
+      "reason": "踩路径点和踩格子用寻路坐标已有 fc1:伤害结算-13-7#r0 和 qq_expansion:w001580:c05，这里只收进门这一点。避障力用足坐标由同批 135 号 c01 收录。 交审前依据检查：结论限定「寻路中」，引文把同一行最后一句「实体在寻路中是不干活的」截掉了，延长引文。",
+      "limitations": [
+        "只说寻路中的情况，被推拉、诱导等状态没有涉及。",
+        "主播说避障力是例外，用足坐标判定。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "寻路算出的移动作用在光标上时，会带着光标坐标和实体坐标一起移动。",
+      "subject": "敌人的光标坐标与实体坐标",
+      "condition": "敌人处于寻路中",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "只不过光标所有的提供的控制 都会带着光标和实体一起啊 巡逻都会带着光标和尸体一起走",
+          "t_start": 2730,
+          "t_end": 2760
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p12_39345194549",
+          "text": "实体坐标和光标坐标是不是也会这样移动",
+          "t_start": 2695,
+          "t_end": 2708
+        }
+      ],
+      "reason": "回答弹幕“实体坐标和光标坐标是不是也会这样移动”。“巡逻”“尸体”是“寻路”“实体”的听写错误，同一行前半句写的就是“光标和实体”。",
+      "limitations": [
+        "推拉等非寻路位移没有涉及。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,59 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_143",
+  "stem": "BV1iFjS65EUs_p8_39345130981",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "c9fd14045e203648d7d2cb6c8c0e53301d5a67bf0fa4865a5aa13f6d3338a245",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "挤敌人入坑时，如果敌人会触发坑上侧的避障判定区，就会被推到离坑0.45格之外，离所在格的中心不到0.05格，这时横坐标要有非常高的精度才能入坑，挤圣徒入坑就是这种情况。",
+      "subject": "挤敌人入坑所需的横坐标精度",
+      "condition": "敌人会触发坑上侧的避障判定区",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "如果是正常的 会触发上侧避障判定区的话",
+          "t_start": 312,
+          "t_end": 326
+        },
+        {
+          "text": "它会被推到0.45之外 然后距离格子中心就只有0.05以内 就像圣徒那样子",
+          "t_start": 326,
+          "t_end": 337
+        },
+        {
+          "text": "就是它需要让横坐标达到一个非常高的精度 才可以顺利入坑",
+          "t_start": 337,
+          "t_end": 348
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1iFjS65EUs_p4_39345128902",
+          "text": "我们说避障判定区是在那个 一个地块 左0.45 右0.45 上0.45 下0.05这样一个范围",
+          "t_start": 762,
+          "t_end": 782
+        }
+      ],
+      "reason": "0.45 是地块上侧的避障范围（P4 12:42），坑边到格子中心是0.5格，相减正好剩0.05格，数值自洽。",
+      "limitations": [
+        "需要的精度没有给数值"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「维亚」图中主播所指的入坑位置精度要求不是很高，因为挤完后距离下方是0.2格，没有那么歪",
+      "verdict": "reject",
+      "reason": "「这里」只在画面上；前一行说「精度不是很够」，这一行说「精度不是很高」，意思不清。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

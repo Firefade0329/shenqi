@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_124",
+  "stem": "BV1iFjS65EUs_p3_39344999227",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:09:22Z",
+  "source_sha256": "f3a85b68673ea8d7176f6e4e04b298dc8e059859a83cdd315856a85364829383",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "靠挤动敌人的路程来调避障线时，如果敌人晚出生一帧而仍在原来那一帧去挤，就会多挤一帧距离、多调一帧避障，导致失败；敌人晚出生一帧，对应的操作就要跟着晚一帧。",
+      "subject": "靠挤来调避障线的敌人",
+      "condition": "按固定的轴挤敌人来调避障线；该敌人比原轴晚出生一帧（例如场上有岁脚）",
+      "scope": "universal",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "因为我们要调的这个避障线 是需要控制它几几几帧去位移的 所以如果这个敌人出生的晚 假设说晚了一帧",
+          "t_start": 5281,
+          "t_end": 5295
+        },
+        {
+          "text": "然后你还同帧挤的话 那么就多挤了一帧距离 于是就多调了一帧避障 于是就会失败 所以的话如果有大脚的话 让谁去晚出生一帧",
+          "t_start": 5295,
+          "t_end": 5310
+        },
+        {
+          "text": "就应该让谁晚额 让谁对应的操作都晚一帧",
+          "t_start": 5310,
+          "t_end": 5316
+        }
+      ],
+      "reason": "主播本人讲解，因果完整。「大脚」指岁脚：库内 qq_expansion:w000792:c01 记载有岁脚出生会多一帧，两边吻合。 交审前依据检查：条件写「岁脚」，引文字幕是「大脚」，官方名表里两个都查不到，限制里没有注明。",
+      "limitations": [
+        "在讲为崖图时说的，由避障线的原理推出，没有当场实测",
+        "「岁脚」是玩家叫法，字幕写作「大脚」，按库内 qq_expansion:w000792:c01（有岁脚出生会多一帧）对应，未查到官方名。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_055",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "d34310f6dd8a43b90e6ff2dccc34a01f70904cd2904836adcbb445a89d366d92",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "鱼（浪里玄条）的移速是1.2，实际每秒走0.6格。",
+      "subject": "鱼（浪里玄条）",
+      "condition": "按面板移速",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "移速1.20.6个每秒",
+          "t_start": 7980,
+          "t_end": 7991
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "鱼的移速是多少",
+          "t_start": 7956,
+          "t_end": 7961
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "还叫浪里悬调",
+          "t_start": 7961,
+          "t_end": 7980
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p4_39373309748",
+          "text": "这也是1.2",
+          "t_start": 7991,
+          "t_end": 7996
+        }
+      ],
+      "reason": "字幕把「1.2」和「0.6格每秒」连在一起。库内 qq_expansion:w000127:c01 记移速属性1对应每秒0.5格，1.2正好对应0.6格，两个数互相印证；[02:13:11] 主播又说「这也是1.2」。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。 交审前依据检查：条件「没有移速加成」在引文和佐证里看不到，移到限制。",
+      "limitations": [
+        "来自面板数据，没有实测。",
+        "主播紧接着说「那有点奇怪」，没有说奇怪在哪里。",
+        "有移速加成时会怎样，主播没有说。",
+        "字幕连写作「移速1.20.6个每秒」，按移速1.2、每秒0.6格断开。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "浪里悬调（鱼）瞬移到下一个格子中心后不是立刻走，会停一段时间，停多久主播说还要再测。",
+      "verdict": "reject",
+      "reason": "对着攻略视频看出来的现象，「感觉」开头，停留时间「待测一下」，没有参数。主播后来在 BV1g3NC6pEFt_p1 [08:12] 起给出了实测规律（入水8帧后每120帧检测一次是否游动），应以那场为准。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "主播对着攻略视频数，浪里悬调（鱼）四秒瞬移到下一个格子中心。",
+      "verdict": "reject",
+      "reason": "对着倍速不明的攻略视频估的，紧接着又说「不到两秒钟」，前后对不上。主播后来在 BV1g3NC6pEFt_p1 用逐帧数据讲清每120帧（4秒）检测一次是否游动，本条被后者取代。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。"
+}

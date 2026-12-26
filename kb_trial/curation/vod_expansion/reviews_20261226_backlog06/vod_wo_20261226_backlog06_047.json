@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_047",
+  "stem": "BV1Q1jo6dEG8_p4_39373309748",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:11:23Z",
+  "source_sha256": "8ae95b843761d15f63b5078ae095443998c9232238badd548adb2dc13fbd79e9",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "合约的落地减攻tag属于局内直接乘算，和Mon3tr（小猫）自身的直接乘算加攻在同一乘区里相加，不是再单独乘一次；重构体的加成也在直接乘区，所以减攻会被稀释。",
+      "subject": "落地减攻tag对Mon3tr的影响",
+      "condition": "合约带落地减攻tag",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "落地捡工 小猫废了 怎么会呢 他那个是局内的直接乘的监工 他和小猫的那个是是加算叠加的 都是直接乘",
+          "t_start": 6232,
+          "t_end": 6251
+        },
+        {
+          "text": "再加上重构体也是那个直接乘区 像这种东西 它的稀释是比较大的",
+          "t_start": 6291,
+          "t_end": 6307
+        }
+      ],
+      "reason": "主播反驳弹幕「落地减攻小猫就废了」。「监工」「捡工」是「减攻」的误识别。库内只有乘区的通则（vod_wo_vod_b2_287、vod_wo_vod_b2_304），没有落地减攻tag归在哪个乘区。「小猫」是Mon3tr的昵称，见库内 qq_expansion:w000425:c01。 交审前依据检查：主体「落地减攻」在引文里被截掉，只在佐证里，同一行前面就有，延长引文。",
+      "limitations": [
+        "主播按对乘区的了解判断，涤墨合约当时没开，没有实测。",
+        "没有给出减攻数值。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "Mon3tr（小猫）跳跃前和跳跃后不是同一个单位，所以落地减攻tag不会对Mon3tr减两次。",
+      "subject": "Mon3tr的跳跃",
+      "condition": "合约带落地减攻tag",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "怎么减两次啊 部署前和跳前和跳后不是一个干员 跳前和跳后都不是一个单位了 没法减两次的",
+          "t_start": 6279,
+          "t_end": 6291
+        },
+        {
+          "text": "落地捡工 小猫废了 怎么会呢",
+          "t_start": 6232,
+          "t_end": 6251
+        }
+      ],
+      "reason": "主播回答弹幕「会不会减两次」，给出结论和原因。库内有M3的形态和死亡状态机条目，没有「跳前跳后不是同一单位」。 交审前依据检查：引文从「跳前和跳后」起，前面的提问「怎么减两次啊」和「落地减攻」只在佐证里，补进引文。",
+      "limitations": [
+        "没有实测。",
+        "跳后的单位会不会自己再吃一次落地减攻，主播没有说。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_103",
+  "stem": "BV1iFjS65EUs_p12_39345194549",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:10:29Z",
+  "source_sha256": "76da3abc50e40417a13f278d227ac8587d758a3ebcddbbf8aa8c372d41ba7fb6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻速和动画帧没有关系，攻击间隔一般和动画帧也没有关系",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-9#r4（攻击间隔受逻辑帧控制）和 vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_556:c03（抬手与动画结束由逻辑帧控制，不随动画帧改变）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "攻击间隔和动画长度有关系，但动画长度不是动画帧，指的是攻击持续，由逻辑帧控制",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-9#r3（动画总长度由逻辑帧控制）；攻击间隔与动画长度的关系已有 qq_expansion:w001173:c01、w000929:c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。窗口内是主播自己讲解。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_024",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "ffe750d76d70b9dd752d657e072fc5d529bb22f2a494456df111bdc45935267c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "玩家口语里的“卡检查点”指卡波次：卡住某个条件，条件满足后才释放下一波敌人的那个时间点；它和解包里直译为“检查点”的 checkpoint（敌人路径上的点）不是一回事。",
+      "subject": "“检查点”一词",
+      "condition": "玩家口语谈“卡检查点”时",
+      "scope": "universal",
+      "category": "术语定义（波次判定）",
+      "evidence": [
+        {
+          "text": "说的卡检查点是卡的那种波次",
+          "t_start": 12846,
+          "t_end": 12865
+        },
+        {
+          "text": "是因为解包里头那个东西称命名是check point处理 直接翻译就是检查点",
+          "t_start": 12998,
+          "t_end": 13008
+        },
+        {
+          "text": "你要说歧义的话 是那个路径上的检查点checkpoint",
+          "t_start": 13176,
+          "t_end": 13187
+        },
+        {
+          "text": "所以这里所谓的检查点是什么东西 是的卡某个条件释放下一波次的时间点",
+          "t_start": 13365,
+          "t_end": 13377
+        }
+      ],
+      "reason": "主播和弹幕长时间争论后给出的两种含义。库内 qq_expansion:w001312:c02、qq_expansion:w001412:c01 只收了 checkpoint（路径点）这个含义，本条补上口语含义，两者不矛盾。 交审前依据检查：「不是一回事」的原话「你要说歧义的话」在引文同一行里被截掉，现有引文只剩一个名词。",
+      "limitations": [
+        "这是用语习惯，不是官方术语；社区里“卡波次”和“检查点”两种叫法都有人用。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "解包里直译为检查点的checkpoint是敌人路径上的点，也有人叫它路径点，和玩家说的卡波次不是一回事。",
+      "verdict": "reject",
+      "reason": "与 qq_expansion:w001312:c02、qq_expansion:w001412:c01 重复（检查点就是 checkpoint，敌人路径上的点）。与口语含义的区别已写进 c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

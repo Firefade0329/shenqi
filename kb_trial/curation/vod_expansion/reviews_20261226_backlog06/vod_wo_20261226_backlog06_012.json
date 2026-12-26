@@ -1,0 +1,46 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog06_012",
+  "stem": "BV1Q1jo6dEG8_p2_39372785252",
+  "batch": "20261226_backlog06",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:08:43Z",
+  "source_sha256": "128822d080927f8acd2e33c842021626aca2cf2e834555cdeb9e8d98cb52f74d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "一个敌人是不是非首要目标，与它计不计入敌人数没有关系。",
+      "subject": "非首要目标与敌人数",
+      "condition": "判断一个敌人计不计入敌人数、是不是非首要目标时",
+      "scope": "universal",
+      "category": "关卡判定",
+      "evidence": [
+        {
+          "text": "是不是非死亡目标 和在不在敌人数没有什么关系",
+          "t_start": 5452,
+          "t_end": 5465
+        },
+        {
+          "text": "这个不叫敌人数 这个叫非首要目标",
+          "t_start": 5430,
+          "t_end": 5446
+        }
+      ],
+      "reason": "比赛解说把洞内隐藏敌人不杀也能结束说成“不记在敌人数里”，主播当场纠正后给出这句结论。「非死亡目标」按上一句「这个叫非首要目标」订正。库内 vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_005:c01 只是鸭速公路空车的个例，没有这条区分。 交审前依据检查：引文里只有误识的「非死亡目标」，「非首要目标」只在同场佐证里；补进引文，读引文就能对上。 最后一轮检查：条件只写了一个英文词「universal」，那是范围，不是条件。",
+      "limitations": [
+        "主播没有举出“计入敌人数但不是首要目标”之类的例子，也没有说依据。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "界园洞内的隐藏敌人不杀、只杀光正常敌人就会直接结束，这个性质应叫“非首要目标”，不能说成“不记在敌人数里”。",
+      "verdict": "reject",
+      "reason": "“不记在敌人数里、杀光正常敌人就直接结束”是比赛解说的话。主播接话只纠正叫法（「这个不叫敌人数 这个叫非首要目标」），这一点用作 c02 的佐证引文，不单列。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
