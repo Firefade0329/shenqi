@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog13_029",
+ "stem": "BV1CQtPz3Efy_p1_31532581954",
+ "batch": "20261226_backlog13",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:33:13Z",
+ "source_sha256": "ff3090b33f956cb9d9a2b9637a11625c597b0fce4e9a81df5f64564a41d1bb1c",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播这一把里，酒神1700的生命值按局外和局内的加成算是1700×1.74再乘1.3，部署下去实际就是3845，和算出来的一致",
+   "verdict": "reject",
+   "reason": "一次操作读数：1700、1.74、1.3 各来自什么加成主播没有说明，这把以外无法复用。属性结算顺序（先局外、取整、再局内）库里已有 vod_b2_285:c01、fc1:帧时序与计时器-29-6#r0。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "有人说生命加成是一半算局内、一半算局外（主播没说清是哪一项加成），主播用酒神部署后3845的结果说这种说法是扯淡",
+   "verdict": "pending",
+   "reason": "主播用部署后3845这个读数否定「一半局内、一半局外」，结论本身有价值，但说的是哪一项加成没有交代。前文「位置仪器」是听写，对不上可核对的藏品名，1.74 与 1.3 哪个来自它也没说。缺：藏品正式名、它的生命加成数值、进图面板的准确读数（字幕只有「295吧」）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

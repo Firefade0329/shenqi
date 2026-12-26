@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_017",
+  "stem": "BV1W38zzVEDX_p2_31365268153",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "2a50908462969ac4877d9d303e5c7a9577d6dc986f1851916373efbccc0b27cc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "把停驻的怪推得接近不可通行地块（墙体），怪会走两步。",
+      "verdict": "reject",
+      "reason": "重复：停驻的单位接近不可通行地块时会被避障力推着缓慢移动，已有 fc1:位移-30-7#r2 和 fc1:寻路-14-16#r5；「走两步」没有给出距离等新信息。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "怪物接近墙体时，会用中心坐标向下偏移 0.2 格的位置检查和障碍物地块有没有重叠距离。",
+      "verdict": "reject",
+      "reason": "重复：用坐标向下偏移0.2格的足坐标做避障判定，已有 vod_wo_20261226_backlog06_133:c01 和 06_135:c01，范围也更完整；检查重叠已有 fc1:寻路-16-0#r0。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

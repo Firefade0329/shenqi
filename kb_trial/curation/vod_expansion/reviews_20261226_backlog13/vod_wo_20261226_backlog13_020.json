@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_020",
+  "stem": "BV1W38zzVEDX_p3_31365271408",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "3921ee29a96f6fee775454b0eda6f591c63f8fedf07ce0b088c5e925ac89ba6c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "像迷迭香那样，3+2 帧的干员配 3+3 帧的召唤物，可以让敌人锁召唤物。",
+      "verdict": "pending",
+      "reason": "「3+2帧的干员3+3帧的召唤物」没有说帧数从哪里算起，「看他就可以锁召唤物」指哪个敌人也不清楚，迷迭香在这里只是举例，不能写成迷迭香的机制。其中能说清的部分（第一次攻击不稳定、先解除隐匿的先被锁）已收在工单021。缺：帧数口径和适用的敌人。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

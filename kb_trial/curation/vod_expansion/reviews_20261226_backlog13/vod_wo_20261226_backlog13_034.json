@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_034",
+  "stem": "BV1CQtPz3Efy_p2_31532647134",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:33:13Z",
+  "source_sha256": "2c1db64ee67db2dc0912f02f6afa0b42d4435f17f91bb64760b0aa7712664a5c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "敌人没有「传送抗性」这种抗性；敌人免疫传送靠的是给该敌人单独写的免疫，不属于抗性。",
+      "subject": "敌人的传送免疫",
+      "condition": "截至2025年8月",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "免疫传送呃 你应该理解为他是天赋 反正他肯定不是抗性 因为没有这个抗性",
+          "t_start": 2367,
+          "t_end": 2387
+        },
+        {
+          "text": "就是他一定不是抗性 因为目前没有这种抗性天赋",
+          "t_start": 2424,
+          "t_end": 2436
+        },
+        {
+          "text": "传送 不是抗性 这两者是有本质区别的 传送只是给每个怪单独写的免疫而已",
+          "t_start": 2625,
+          "t_end": 2640
+        }
+      ],
+      "reason": "弹幕问巨型 boss 免疫传送算异常抗性还是天赋，主播三次重申不是抗性，并说明是逐个敌人单独写的。库内 qq_expansion:w001360:c01、vod_b2_710:c01 讲传送免疫有哪几种、互相怎么覆盖，qq_expansion:w001951:c01 讲抗性是免疫的快捷写法，都没有说传送免疫不在抗性之列，本条只补这一点。 跨录播核对：「主播另有录播（2026年）」没有写是哪一场。是 BV1jd3m68E6f_p1 [1:42:32]「这个吃传送抗性吧」「目前以前拥有的两种抗性」、[1:42:45]「一个是免疫黍传 一个是免疫余传」。",
+      "limitations": [
+        "「应该理解为天赋」是主播给的理解方式，没有写进命题",
+        "2026年8月1日 BV1jd3m68E6f_p1 [1:42:32] 主播口头把免疫黍传、免疫余传叫作「传送抗性」，那是称呼，不是说存在统一的抗性项。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

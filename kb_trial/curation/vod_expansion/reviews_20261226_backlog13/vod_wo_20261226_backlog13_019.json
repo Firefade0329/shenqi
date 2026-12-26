@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_019",
+  "stem": "BV1W38zzVEDX_p3_31365271408",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "0628ad78bb709b952b44557aa78d7b0544d94ab4743ea0d16b6775f1124c0dfa",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "界园肉鸽里大山雀的司南要打四个怪，另一种司南打一个怪就完事。",
+      "verdict": "pending",
+      "reason": "「司南」「四难」「司难」是哪个节点、关卡或道具辨认不出，prts_entities.json 里没有对应名称；另一种「打一个怪就完事」的也没有说名字。缺：正式名称，以及两种分别是什么。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

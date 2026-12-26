@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog13_039",
+ "stem": "BV1CQtPz3Efy_p2_31532647134",
+ "batch": "20261226_backlog13",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:33:13Z",
+ "source_sha256": "54a4250164338326898c8709b63e5885b32306915cbbc1409316919ed026f6c4",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "任何一个恐惧Buff开始或结束的时候，都会更新一下恐惧的目标地块",
+   "verdict": "reject",
+   "reason": "与 041:c01 重复。那里主播讲得更完整：任何一个恐惧生成或结束，所有恐惧都会刷新自己的目标，并说明了后果。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

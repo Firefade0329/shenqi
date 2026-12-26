@@ -1,0 +1,94 @@
+{
+  "batch": "20261226_backlog13",
+  "recordings": {
+    "BV1W38zzVEDX": "【神奇】凹一下电弧全员界园入坑奖励图│20250729直播",
+    "BV1CQtPz3Efy": "【神奇】赶紧凹完备战合约│20250806直播",
+    "BV1CArkYKEqs": "【神奇】大家都在打新肉鸽，我接着玩钩│20250109直播"
+  },
+  "stems": [
+    "BV1CArkYKEqs_p1_27784577650",
+    "BV1CQtPz3Efy_p1_31532581954",
+    "BV1CQtPz3Efy_p2_31532647134",
+    "BV1CQtPz3Efy_p3_31532650343",
+    "BV1W38zzVEDX_p1_31365074901",
+    "BV1W38zzVEDX_p2_31365268153",
+    "BV1W38zzVEDX_p3_31365271408",
+    "BV1W38zzVEDX_p4_31386832074"
+  ],
+  "purpose": "旧录播积压第十三批：界园收尾、备战合约里的恐惧与诱导优先级；另登记一部没有机制内容的录播",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 57,
+    "candidates": 80,
+    "verdicts": {
+      "keep": 24,
+      "reject": 42,
+      "pending": 14
+    },
+    "converge_errors": 0,
+    "approved_entries": 24,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 11 张，合并或撤下 0 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 17 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 3 张"
+  },
+  "counts": {
+    "BV1CArkYKEqs_p1_27784577650": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1CQtPz3Efy_p1_31532581954": {
+      "chapters": 11,
+      "claims": 7,
+      "atoms": 9
+    },
+    "BV1CQtPz3Efy_p2_31532647134": {
+      "chapters": 18,
+      "claims": 25,
+      "atoms": 35
+    },
+    "BV1CQtPz3Efy_p3_31532650343": {
+      "chapters": 4,
+      "claims": 8,
+      "atoms": 12
+    },
+    "BV1W38zzVEDX_p1_31365074901": {
+      "chapters": 11,
+      "claims": 16,
+      "atoms": 20
+    },
+    "BV1W38zzVEDX_p2_31365268153": {
+      "chapters": 6,
+      "claims": 7,
+      "atoms": 11
+    },
+    "BV1W38zzVEDX_p3_31365271408": {
+      "chapters": 6,
+      "claims": 6,
+      "atoms": 10
+    },
+    "BV1W38zzVEDX_p4_31386832074": {
+      "chapters": 10,
+      "claims": 7,
+      "atoms": 12
+    }
+  },
+  "notes": [
+    "BV1CArkYKEqs P1 玩的是别的小游戏，没有明日方舟机制内容，抽取 0 条，登记为已处理。"
+  ],
+  "followups": [
+    "016/c01 与 qq_expansion:w001756:c01 说法不同，等核对"
+  ]
+}

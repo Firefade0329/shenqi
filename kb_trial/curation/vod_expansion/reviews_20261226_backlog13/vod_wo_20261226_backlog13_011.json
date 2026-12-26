@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_011",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "4c7ae493acb5ae6420aa01da4c965c66d8897481d7b39c9b4ba0f81c2c8d0e2a",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "推王的回技力是无视阻回",
+      "verdict": "pending",
+      "reason": "「吴世祖回」「巫师祖回」大概是「无视阻回」，但「推王那个」没有说是哪个天赋或技能的回技力；主播是拿来和一个没点名的干员比较时顺口说的，没有实测，库内和其他录播也没有佐证。缺：推进之王的哪一项回技力、「无视阻回」的音频核听。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "莱伊的回技力是技能结束之后才回技力",
+      "verdict": "pending",
+      "reason": "同一句里先写「莱伊」、后写「莱茵」，人名转写不稳；也没有说是哪个天赋或技能、在技能结束后怎样回技力。缺：人名核听、对应的天赋或技能。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

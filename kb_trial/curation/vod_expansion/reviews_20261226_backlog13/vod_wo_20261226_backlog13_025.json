@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_025",
+  "stem": "BV1W38zzVEDX_p4_31386832074",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "b5b397c06866233c56aa0eea103a3a59d5d54981fa43cd42c7eeea9caa1b06e0",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播实测弹幕所说的电弧特性（落地一帧后模组才生效），冷却没有重置，部署也不用同帧。",
+      "verdict": "pending",
+      "reason": "「冷却没有重置」没有说是召唤物的再部署冷却还是别的冷却，「不用同帧」没有说是谁和谁不用同帧部署；与7月31日录播里要在电弧落地第一帧部署召唤物的说法（见 vod_wo_20261226_backlog08_005:c01）怎样对应也不清楚。缺：冷却的对象、允许的帧数，需要看画面。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_004",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "ec72df2631378a61d1303e030520a86e07537acffdba96a325efa7cc0c2dd0a4",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播在摸避障轴的关卡（同场逐字稿写作「围压座舱」「维亚」）里，若假设避障力从怪移动的第一帧开始第一次计算，能模拟准右上角三个车，却模拟不准左下角的车",
+      "verdict": "pending",
+      "reason": "「从怪移动的第一帧开始第一次计算避障力」是主播的假设：能对上右上角三辆车，对不上左下角的车，原因当场没有找到，还说「没有确信把握」。库内 vod_wo_20261226_backlog06_115:c01 用的是相近的前提（各车从停驻起步的那一帧都是避障判定帧），同样写明是假设。缺：左下角车对不上的原因，以及第一次计算时机的实测结果。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

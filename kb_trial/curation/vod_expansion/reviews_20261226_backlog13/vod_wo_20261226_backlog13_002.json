@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_002",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "96f69d23156dd93f88ad6fe6b71e7568b40ebc446a2fee6838bc4cdb61d7a426",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "肉鸽的节点生成由云端（服务器）下发，不能直接从代码里看到设置的概率",
+      "verdict": "reject",
+      "reason": "闸门1、4：讲的是客户端代码与服务器下发，属于客户端资源和解包情况，不在收录范围；也没有战斗或关卡机制可复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

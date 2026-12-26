@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog13_047",
+ "stem": "BV1CQtPz3Efy_p2_31532647134",
+ "batch": "20261226_backlog13",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:33:13Z",
+ "source_sha256": "3e13cffca7b11b2cd1e46a940cebc396d16ce178204fbb094b6784a43579ab4b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "PRTS map能看出路径点有偏移，但看不出偏移多少；要知道具体数值，可以在网页开发者模式的网络里刷新，下载v level开头（原文写法）的地图文件，用程序读出JSON里的地块和路线",
+   "verdict": "reject",
+   "reason": "讲的是怎么用网页开发者工具和程序读地图文件，属于工具用法。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "地图文件里名为roots（原文写法）的是路线；标成一纳姆（原文写法）的是非法路线，表示没有路线，比如一些装置；标成work（原文写法）的是正常怪的路线",
+   "verdict": "reject",
+   "reason": "讲的是地图文件的字段写法，属于客户端数据和工具用法；「一纳姆」「work」是听写，字段名也不准。路线索引库里已有 vod_b2_369:c01。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

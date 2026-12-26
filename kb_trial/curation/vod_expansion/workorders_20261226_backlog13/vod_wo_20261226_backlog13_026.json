@@ -1,0 +1,128 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_026",
+  "batch": "20261226_backlog13",
+  "stem": "BV1W38zzVEDX_p4_31386832074",
+  "bvid": "BV1W38zzVEDX",
+  "recorded_at": "2025-07-31",
+  "parent_idx": 4,
+  "parent_topic": "空袭侵入点周围没有封神令",
+  "chapter": {
+    "title": "空袭侵入点周围没有封神令",
+    "kind": "combat",
+    "start": 3917,
+    "end": 3987
+  },
+  "window": {
+    "start": 3887,
+    "end": 4017
+  },
+  "source_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1W38zzVEDX_p4_31386832074:p4:a0:99f9168f",
+      "proposition": "空袭侵入点周围没有封神令。",
+      "claim_type": "observation",
+      "category": "地块",
+      "conditions": [
+        "主播当时打的关卡（原文未说关卡名）",
+        "封神令在原文也写作「封神岭」"
+      ],
+      "applies_to": "空袭侵入点",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 3917,
+          "end": 3924,
+          "quote": "哎你发现没有 这个空袭侵入点 周围没有封神令"
+        },
+        {
+          "start": 3924,
+          "end": 3943,
+          "quote": "看这个蓝的没有 这是封神岭 但是顶上没有"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1W38zzVEDX_p4_31386832074:p4:a1:411c0ae3",
+      "proposition": "主播解释空袭侵入点周围没有封神令的原因：封神令按地块名识别地块，没有加空袭侵入点的名字。",
+      "claim_type": "derivation",
+      "category": "地块",
+      "conditions": [
+        "主播的解释，没有当场验证"
+      ],
+      "applies_to": "空袭侵入点",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 3943,
+          "end": 3972,
+          "quote": "识别地块呗 地块名不一样 然后他没加这个空袭侵入点的名字"
+        }
+      ]
+    },
+    {
+      "local_id": "c03",
+      "atom_id": "BV1W38zzVEDX_p4_31386832074:p4:a2:95cc74c8",
+      "proposition": "空袭侵入点不是敌人的出生点，而是一个地块。",
+      "claim_type": "conclusion",
+      "category": "地块",
+      "conditions": [
+        "侵入点在引文处写作「切入点」"
+      ],
+      "applies_to": "空袭侵入点",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 3972,
+          "end": 3983,
+          "quote": "嗯切入点不是敌人的出生点 是一个地块"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3917,
+      "time": "01:05:17",
+      "text": "哎你发现没有 这个空袭侵入点 周围没有封神令"
+    },
+    {
+      "t": 3924,
+      "time": "01:05:24",
+      "text": "看这个蓝的没有 这是封神岭 但是顶上没有"
+    },
+    {
+      "t": 3943,
+      "time": "01:05:43",
+      "text": "I千帆EE说 为什么呢 识别地块呗 地块名不一样 然后他没加这个空袭侵入点的名字"
+    },
+    {
+      "t": 3972,
+      "time": "01:06:12",
+      "text": "嗯切入点不是敌人的出生点 是一个地块"
+    },
+    {
+      "t": 3983,
+      "time": "01:06:23",
+      "text": "那玩意还是算了不拿了"
+    },
+    {
+      "t": 3987,
+      "time": "01:06:27",
+      "text": "我突然感觉那玩意拿了还是额影响我对轴"
+    },
+    {
+      "t": 3997,
+      "time": "01:06:37",
+      "text": "E我要爽麦"
+    },
+    {
+      "t": 4007,
+      "time": "01:06:47",
+      "text": "show回老马"
+    }
+  ],
+  "source_sha256": "f9329af961a0ade3a6c710dc18720ebbafb966456ce77f8250df7f783c73e900"
+}

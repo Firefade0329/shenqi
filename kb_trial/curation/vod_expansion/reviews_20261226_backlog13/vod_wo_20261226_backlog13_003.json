@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_003",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "c086b3d152db736190b0ea91950373531b038fe3471fee26b62fd9ac6c7e09c9",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "界园肉鸽N0的隐藏减20血对符（原文写法）也生效：主播现场数符的表现，判断只有N0的-20让12变成9.6才对得上",
+      "verdict": "pending",
+      "reason": "「这个符」没有说是便符还是受符，也没有说12、9.6是什么量；主播先说「好像也吃到了」，再用减20%去对。推测是数击破次数（12×0.8=9.6，数到十），但引文不足以确认。缺：符的种类、12这个数的含义。N0减20%本身已由工单001收录。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
