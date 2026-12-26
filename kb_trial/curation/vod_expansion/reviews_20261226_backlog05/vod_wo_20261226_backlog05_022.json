@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_022",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "41ff33702be93d87a8cd7c4ca91f8f2dae51f303ecaddc90a8e74eddac00d9a3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "百嘉单人攻略中感觉到的攻击节奏变化，实际是出伤间隔的变化而不是攻击间隔的变化，变化只有一帧",
+      "verdict": "reject",
+      "reason": "主播转述他人凭视频节奏感的发现，没有说明百嘉在什么条件下出伤间隔会变，关卡名也不确定，别人无法复用。「直观可见的是出伤间隔而不是攻击间隔」库内已有（qq_expansion:w001184:c02）。",
+      "duplicate_of": [
+        "qq_expansion:w001184:c02"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

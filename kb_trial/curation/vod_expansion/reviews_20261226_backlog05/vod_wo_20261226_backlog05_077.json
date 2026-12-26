@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_077",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "1782bdc01649cef16f6512c089acbea6ccca222483540d96859e385bb17a12ea",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望落地后第一波爆发应该最多48个雷：落地后2、4、6、8、10秒各下一个雷并各带一个跟棋共10个，开技能自动部署剩下的2个，再加技能阶段28个和8个跟棋。",
+      "verdict": "reject",
+      "reason": "同批重复：p3 01:12:57 到 01:13:45 给出同一算法的完整定稿（落地到第一套技能结束共48个雷，约20万，工单097 c01），本处是边想边算的草稿，还带「应该」。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

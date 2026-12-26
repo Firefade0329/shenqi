@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_064",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "ef66a8a375bf0f17644e4d7ef04d4e01fb2ff145d56a7ef738b70a35386d3db0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "陈的游龙打保底时伤害与目标血量无关，每次约5000；日常敌人基本在10万血左右，游龙大部分时候都在打保底。",
+      "verdict": "reject",
+      "reason": "工单055 c01 的公式已包含（低于分界点时按攻击力保底，与血量无关）。「每次约5000」是约数，按同一公式应约5773；「日常敌人基本10万血」是印象。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

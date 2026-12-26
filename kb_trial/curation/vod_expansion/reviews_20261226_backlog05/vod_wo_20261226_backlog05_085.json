@@ -1,0 +1,87 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_085",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "eedf3634898e80a866bc89722017193c4a017c696d5bddaf268b3576dfec02a2",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望三技能期间，手动部署棋子时能再跟出几枚跟棋，仍受跟棋同时在场上限的限制：场上跟棋接近上限时只跟出剩余名额的数量，满了就跟不出来；因此提前铺在场上的跟棋会占用名额。",
+      "subject": "望三技能期间额外部署的跟棋",
+      "condition": "场上已有较多跟棋",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "所以我现在就满了 我现在无论如何放雷 他都放不下去了",
+          "t_start": 1396,
+          "t_end": 1413
+        },
+        {
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        },
+        {
+          "text": "全是根子 根子的上限会决定他能不能下去这个雷 所以的话提前铺的是有数量的",
+          "t_start": 1466,
+          "t_end": 1504
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "管他呢下先天下劫",
+          "t_start": 1274,
+          "t_end": 1279
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "1234567 那看他能不能跟四个第一个",
+          "t_start": 1320,
+          "t_end": 1355
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "123456789",
+          "t_start": 1439,
+          "t_end": 1456
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ],
+      "reason": "主播开三技能后数着场上的跟棋实测：数到九枚后只再跟出一枚，与同时在场最多十枚吻合，随后给出“上限会决定他能不能下去这个雷”的结论。原候选写成“开天下劫时自动下的雷”，但原文说的是“跟四个”“只跟了一个”，指手动部署后跟出的棋子，已改正。“根子”“庚子”即跟棋。",
+      "limitations": [
+        "开启三技能瞬间溢出部署的棋子是否也占跟棋名额，原文没有单独确认。",
+        "主播中途数错过一次，23:40 说“刚才应该是炸了几个”。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "实测场上已数到九枚跟棋时开望的天下劫，只再跟出一枚，其他几枚没有跟出来。",
+      "verdict": "reject",
+      "reason": "这是 c01 所依据的一次计数读数，内容已并入 c01；而且“开天下劫时只再跟出一枚”的动作写错，原文说的是跟出棋子的数量，不是开技能的瞬间。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_085/c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

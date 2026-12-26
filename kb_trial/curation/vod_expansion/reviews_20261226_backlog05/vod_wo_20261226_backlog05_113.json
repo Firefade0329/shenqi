@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_113",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "98209da4f8cc7545ef847ccf0992f9410c191beca40d209c93931d32497250d0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示视频中，望二技能棋子对300防御、50法抗的敌人打出5054法术伤害。",
+      "verdict": "reject",
+      "reason": "官方演示视频里的单次伤害读数，别人无法直接复用；它的用处是反推二技能倍率，已并入 121/c01。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_121/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

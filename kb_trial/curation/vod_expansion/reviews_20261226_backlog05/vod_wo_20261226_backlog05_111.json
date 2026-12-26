@@ -1,0 +1,25 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_111",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "b04d00723c2fd8ba5001c69686c9a838a010690365bc09f790d81f46310661b2",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "陷阱不能部署到敌人脚下的陷阱师，可以用来看敌人在哪一格。",
+      "verdict": "reject",
+      "reason": "主播的偏好评论。其中可复用的部分（陷阱师能反映敌人属于哪一格、格判决定陷阱能不能放）库内已有。",
+      "duplicate_of": [
+        "fc1:其他-3-19#r0",
+        "qq_expansion:w001580:c03"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

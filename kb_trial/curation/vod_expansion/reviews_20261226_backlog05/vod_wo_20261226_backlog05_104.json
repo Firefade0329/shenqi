@@ -1,0 +1,101 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_104",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "d77e0cc0d2ea90271ea3eb1434014dc8de479d1a99358297317373d2105d0fec",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "赤刃明霄陈三技能放出的龙移速为每秒1.5格，即每20帧走一格。",
+      "subject": "赤刃明霄陈三技能的龙",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "如果他是非常严格的 20帧走一格的话 那确实很合理",
+          "t_start": 6462,
+          "t_end": 6482
+        },
+        {
+          "text": "那基本可以实锤了 他是1.5的移速",
+          "t_start": 6572,
+          "t_end": 6577
+        },
+        {
+          "text": "弹道移速1.5",
+          "t_start": 6580,
+          "t_end": 6586
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "39",
+          "t_start": 6331,
+          "t_end": 6339
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "转头了19帧",
+          "t_start": 6439,
+          "t_end": 6444
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "十九三秒钟的19也就是79",
+          "t_start": 6565,
+          "t_end": 6572
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "这个技能最需要测的是弹道的速度",
+          "t_start": 4917,
+          "t_end": 4926
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "攻击间隔是30帧 持续20秒内是20A20A的三连击打数四 然后的话这个游龙的话是6%的血量 5.8倍下限",
+          "t_start": 6365,
+          "t_end": 6379
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "text": "然后他从格子中心出发 一帧是可以走0.05",
+          "t_start": 4816,
+          "t_end": 4831
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "text": "所以的话火陈的龙其实可以简记为 如果火陈在内圈",
+          "t_start": 4977,
+          "t_end": 4988
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ],
+      "reason": "主播上线后逐帧测首次转向，一格19帧、两格39帧、三格59帧、四格79帧，每多一格就多20帧。2026-08-16 直播又说每帧走0.05格，折算为30×0.05=1.5格每秒，两处一致。主播上线前按宣传视频估的1.6已被实测取代。“辰”即陈。",
+      "limitations": [
+        "佐证引文里的帧数是首次转向的时刻，包含起始阶段，不能直接当作相邻两次转向的间隔。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "陈的游龙移速为1.5时，转向间隔的11帧和32帧走的路程不够原先设想的格数，说明游龙的碰撞半径比主播原先设想的更大。",
+      "verdict": "reject",
+      "reason": "“比我想象的更大”没有给出数值，也没有说原先设想的是多少，不是自包含的结论。主播随后算到“0.25的碰撞半径 有可能 应该是”，仍不确定。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

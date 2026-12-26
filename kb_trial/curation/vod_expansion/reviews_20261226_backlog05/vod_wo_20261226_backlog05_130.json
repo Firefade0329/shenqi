@@ -1,0 +1,34 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_130",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "f7b2b0165e76b7874c9140669fe2ab91019fef764784e6f9abc290a402e4f2b4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "炽刃明霄陈三技能开启的前摇至少有18帧，最后一次普攻因此打不出来，20秒技能期间共19次普攻。",
+      "verdict": "reject",
+      "reason": "被主播后来的说法取代：公布数值后按攻击间隔 30 帧改算为 20 秒 20 次普攻；实装后逐帧看到的动画前摇是 14 帧。本条的 18 帧和 19 次都来自宣传视频的估算。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_019/c01",
+        "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c02"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "按攻击力938、每次普攻2.1倍率三连击、19次普攻计算，炽刃明霄陈三技能普攻总伤为112278，不含剑气按血量造成的伤害。",
+      "verdict": "reject",
+      "reason": "用 19 次普攻算出的总伤，次数和攻击力后来都改了，已被后一场的总伤取代。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_019/c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

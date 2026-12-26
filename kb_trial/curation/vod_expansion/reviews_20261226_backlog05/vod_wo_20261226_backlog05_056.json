@@ -1,0 +1,71 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_056",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "dc3421f6e9f2503114fba39db27392e59a1edf3ea113ef1255f2105d7a44eccf",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "多个弹道在同一帧命中时，按弹道的创建顺序结算：先创建的先结算，后创建的后结算。火陈（赤刃明霄陈）三技能的游龙属于弹道，同样适用。",
+      "subject": "同一帧命中的多个弹道",
+      "condition": "多个弹道在同一帧命中",
+      "scope": "universal",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "就是游龙是一个弹道 它会由弹道的创建顺序决定谁先结算",
+          "t_start": 915,
+          "t_end": 927
+        },
+        {
+          "text": "在不同的弹刀之间 一定是先创建的那个更早结算 后创建的那个更晚结算",
+          "t_start": 927,
+          "t_end": 937
+        },
+        {
+          "text": "他会按照那个呃发射的弹道的创建时间 去决定结算顺序",
+          "t_start": 1032,
+          "t_end": 1047
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "同帧命中伤害的话是一个非常复杂的问题 要看他们能力之间的结算顺序",
+          "t_start": 902,
+          "t_end": 915
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ],
+      "reason": "主播用「一定」陈述，后文 17:12 复述一致。「弹刀」是「弹道」的同音错字，同段上一行即作「弹道」。库内 fc1:帧时序与计时器-70-7#r0、#r3 只说实体和部分非实体按创建顺序更新，没有点明弹道之间的先后，本条补上这一点。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "limitations": [
+        "只说明弹道与弹道之间的先后，弹道与无弹道伤害之间谁先谁后主播没有说清，并称「没有办法几句话讲清楚」"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "一部分无弹道的伤害同帧命中时按单位自身的创建顺序决定结算先后，对干员来说就是看部署时间；敌人同样按创建顺序。",
+      "verdict": "reject",
+      "reason": "与库内 fc1:帧时序与计时器-70-7#r0、B010-event-order-exceptions#r0（实体按创建顺序决定对应事件的更新）是同一条规则；多出来的只是「有一部分伤害如此」，而主播没有说是哪一部分，无法使用。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "同一帧命中的多个伤害不会同时结算，结算先后取决于各能力之间的结算顺序。",
+      "verdict": "reject",
+      "reason": "同批和库内重复：结算先后的具体规则已由本工单 c01 给出；「同帧对象仍有先后、不会同时结算」库内有 qq_expansion:w001181:c03、qq_expansion:w001431:c01。"
+    }
+  ],
+  "review_note": "共3条候选，保留1条，排除2条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_062",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "b9f675df71935628ec335b8021c91f4ef929c34588a338b04fa49c81a7432ebf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "从PV画面可以看出陈的游龙能对空。",
+      "verdict": "reject",
+      "reason": "同批重复：工单031 c02 已有「剑气可以对空，前瞻演示中卷到了飞行单位」，依据和主体写得更清楚；本处只说 PV 可以看出来，没有新信息。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

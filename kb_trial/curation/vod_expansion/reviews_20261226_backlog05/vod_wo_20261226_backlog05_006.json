@@ -1,0 +1,80 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_006",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "fcddc90c813ac69ed8815e9ca6f4046dcd64efb2e89d6fa8cf1e6ca68b0a2513",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望二技能的棋子造成攻击力5.8倍的法术伤害，并使敌人在六秒内移动速度降低50%。",
+      "subject": "望二技能的棋子",
+      "condition": "上线前按公布的技能数值",
+      "scope": "entity_mechanism",
+      "category": "技能数值",
+      "evidence": [
+        {
+          "text": "视频里这个580倒是对的 但是这个六秒内移动速度降低50%",
+          "t_start": 1078,
+          "t_end": 1089
+        },
+        {
+          "text": "这个5.8是对的",
+          "t_start": 1107,
+          "t_end": 1115
+        },
+        {
+          "text": "5.8减速50% 那也没什么别的了",
+          "t_start": 1178,
+          "t_end": 1190
+        },
+        {
+          "text": "主要是他是法伤 他不是物伤 他不像多萝西是物伤",
+          "t_start": 12752,
+          "t_end": 12776
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "它乘以1.45×5.8",
+          "t_start": 1814,
+          "t_end": 1828
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "但是二技能的话是群体",
+          "t_start": 1856,
+          "t_end": 1870
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "就是这个望没有减费魔",
+          "t_start": 12790,
+          "t_end": 12805
+        }
+      ],
+      "reason": "主播念公布的数值，确认5.8倍与视频相符，并把50%减速写进表里。候选中的费用2和再部署2秒不并入：主播在 [03:34:08] 更正费用是模组减过的，见 044/c01。 交审前依据检查：结论写「法术伤害」，引文只有倍率，法伤只在佐证里；佐证是本场主播自己说的，提为引文。",
+      "limitations": [
+        "主播当时认为宣传视频里的减速达不到50%，看起来只有30多。",
+        "上线后主播在 P3 [11:40]、[12:07] 确认减速生效，但没有量出具体幅度。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "前瞻PV中望二技能的减速和写明的50%对不上，有些敌人看起来没吃到减速，主播不知道原因",
+      "verdict": "reject",
+      "reason": "只描述宣传视频里的画面，主播说「不知道为什么」。上线后主播实测减速正常生效，没有复现（P3 [12:07]、[14:23]，见 084/c01）。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_084/c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

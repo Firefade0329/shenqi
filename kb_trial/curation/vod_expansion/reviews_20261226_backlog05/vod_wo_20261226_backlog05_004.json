@@ -1,0 +1,75 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_004",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "c07336419a96d29c8420eb5a029054a9e29ef5942c3c052d525368f99649dae8",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望二天赋的每层加成为棋子伤害提升15%、无视13点法抗；叠满三层时为1.45倍伤害、无视39点法抗。",
+      "subject": "望二天赋对棋子的加成",
+      "condition": "上线前按公布数值计算；满潜能并带模组",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "伤害提升15% 并且无视敌人13点法术抗性",
+          "t_start": 1489,
+          "t_end": 1497
+        },
+        {
+          "text": "他也就是叠层变成1.45",
+          "t_start": 972,
+          "t_end": 994
+        },
+        {
+          "text": "这个叠满变成1.45 这个叠满变成哎 他还要加呀 还要加的话 那就是39法穿",
+          "t_start": 994,
+          "t_end": 1010
+        },
+        {
+          "text": "有的话就可以两个都吃到叠满三层",
+          "t_start": 12335,
+          "t_end": 12347
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "这个望的36法穿倒确实很香啊 啊39了 这个39法穿确实很香啊",
+          "t_start": 4178,
+          "t_end": 4189
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "当然萌新的话肯定享受不到39 最多开个模组能享受到36",
+          "t_start": 10037,
+          "t_end": 10049
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "这三法穿倒是还凑合 这个1.39到1.45 6%的增伤也还凑合",
+          "t_start": 10609,
+          "t_end": 10630
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "伤害和抗性是加在二天赋上的 不是一天赋上的",
+          "t_start": 11349,
+          "t_end": 11356
+        }
+      ],
+      "reason": "每层数值和叠满数值都在原文里。验算：15%×3=45%，13×3=39，相符。潜能和模组的条件由佐证引文补足：只开模组最多36，潜能再加3点法穿、把1.39提到1.45。 交审前依据检查：结论写「叠满三层」，引文里没有「三层」，只在佐证里；39点那句引文也截掉了「叠满」。",
+      "limitations": [
+        "没有进游戏实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

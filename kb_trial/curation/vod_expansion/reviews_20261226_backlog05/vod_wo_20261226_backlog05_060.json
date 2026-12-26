@@ -1,0 +1,97 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_060",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "0a7f94d0ec065d88dff015611cf63a2951cda509a46f3f8e217d9ed625f20e24",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "多萝西的地雷造成伤害时，伤害来源是地雷装置本身；反伤选不中装置，所以多萝西的地雷不吃反伤。",
+      "subject": "多萝西的地雷",
+      "condition": "地雷对带反伤的敌人造成伤害时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "多萝西那个来源是棋子 棋子身为装置 不被那个反伤选中",
+          "t_start": 1804,
+          "t_end": 1819
+        },
+        {
+          "text": "多萝西那个棋子不是那个伤害来源于雷 来源于地雷 所以不吃",
+          "t_start": 1925,
+          "t_end": 1936
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "多洛西来源是地雷",
+          "t_start": 11395,
+          "t_end": 11409
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "召唤物就是多萝西那种召唤召唤物装置 它是不会被那个很多效果选中的 这个很多效果也就包含着反伤 他是不被选择 而不是不行",
+          "t_start": 11533,
+          "t_end": 11557
+        }
+      ],
+      "reason": "两处陈述一致，原因和结论都有。原句的「棋子」指多萝西的地雷，32:05 自己改成了「地雷」。p1 03:09:55、03:12:13 说法相同。",
+      "limitations": [
+        "主播凭已知机制说明，当场没有实测"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "余的火墙可以选中属于装置的召唤物，而反伤不行；因此伤害来源是地雷的多萝西，仍然可以吃到火墙的效果。",
+      "subject": "余的火墙对装置类召唤物的选中",
+      "condition": "伤害来源是属于装置的召唤物",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "多萝西那种情况的话 因为它来源于地雷 所以还是可以吃火墙",
+          "t_start": 1936,
+          "t_end": 1946
+        },
+        {
+          "text": "火墙可以选中属于装置的召唤物 但是反伤不行 是这样的",
+          "t_start": 1946,
+          "t_end": 1956
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "棋子能吃鱼的火枪",
+          "t_start": 1762,
+          "t_end": 1768
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "火墙来源是地雷也能吃",
+          "t_start": 11474,
+          "t_end": 11479
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "友方单位穿过火墙 相当于5%的灼燃损伤",
+          "t_start": 11479,
+          "t_end": 11498
+        }
+      ],
+      "reason": "主播以肯定句收束（「是这样的」），p1 03:11:14 也说「火墙来源是地雷也能吃」。火墙的归属由 29:22「鱼的火枪」（余的火墙，同音错字）和 p1 03:10:27「弟弟鱼的天赋技能」判断。",
+      "limitations": [
+        "主播凭已知机制说明，当场没有实测；p1 03:11:43 刚谈到火墙能否检测召唤物时曾说「不清楚」，之后才改为肯定"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共2条候选，保留2条，排除0条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

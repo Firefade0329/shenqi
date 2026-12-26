@@ -1,0 +1,35 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_105",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "6107f1975e54cc892d666dffa803416900dc1a2dccfe275bf1ad2053125f6789",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "2026-02-10更新后，主播复现同帧部署M3和老猫由炮手攻击，确认结果和以前不同；另一次测试里敌人的攻击目标也从车变成了干员。",
+      "verdict": "reject",
+      "reason": "主播只说“真变了”，没有口述变化前后各打谁，02:04:44 仍说“应该是改东西了 但是什么东西还不好说”，结论没有闭合。次日直播（BV1dVcbzFEdd_p1）才说明具体现象。改动后的规则库里已有 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_190:c01（同帧部署时后部署的仇恨更高）和 fc1:索敌-11-2#r1（同帧部署现在挺乱）。",
+      "duplicate_of": [
+        "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_190:c01",
+        "fc1:索敌-11-2#r1"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "同帧部署单位的仇恨不只由部署顺序决定，还涉及单位创建先后的问题。",
+      "verdict": "reject",
+      "reason": "同仇恨时打先创建的单位，库里已有 fc1:索敌-31-4#r4、qq_expansion:w001711:c02 等条目，这里只是提了一句，没有新的信息。",
+      "duplicate_of": [
+        "fc1:索敌-31-4#r4",
+        "qq_expansion:w001711:c02"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

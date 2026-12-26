@@ -1,0 +1,87 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_098",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "bc1f7ce623c393095d413aef64f8bbf8e78ea17761983de34822347835dfbdc6",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望的跟棋同时在场最多十枚；达到上限后，要等在场的跟棋被消耗，才能再跟出新的跟棋。",
+      "subject": "望的跟棋",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "跟其必须被消耗完之后 然后他才能去下新的跟旗 就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "那就确实是场上最多十个根基",
+          "t_start": 13357,
+          "t_end": 13364
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "确实他只跟了一个 没有跟其他几个",
+          "t_start": 1456,
+          "t_end": 1466
+        }
+      ],
+      "reason": "主播 P1 曾把“最多十枚”理解成总共只能跟十次，P2 03:42:37 实测后改口为同时在场上限，P3 又用计数测试验证。以改口后的为准。“跟其”“跟旗”“根基”都是跟棋。 交审前依据检查：同一主播开服前在 P1 说过相反的话（总共只能跟十次，不是同时在场上限），后来在 P2 改正，限制里要写明。",
+      "limitations": [
+        "“消耗完”按口语理解为有跟棋被触发后空出名额，原文没有逐枚演示。",
+        "开服前主播在 P1 [03:24:08] 曾理解为总共只跟十次、不是同时在场上限，P2 [03:42:37] 已改正为场上同时最多十枚。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "望三技能期间，如果场上没有足够敌人及时触发跟棋，跟棋达到同时在场上限后弹药就无法继续快速消耗，达不到按弹药全部打完推算的理论总伤。",
+      "subject": "望三技能的弹药",
+      "condition": "场上跟棋达到同时在场上限",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "所以如果场上没有敌人去迅速消耗跟旗的话 那么我这个弹药就没法迅速消耗到 我这个理论数值",
+          "t_start": 4573,
+          "t_end": 4590
+        },
+        {
+          "text": "跟其必须被消耗完之后 然后他才能去下新的跟旗 就是同时在场最多十个跟起",
+          "t_start": 4559,
+          "t_end": 4573
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p3_35969827661",
+          "text": "这个20万算的是落地第一套技能 到第一套技能结束",
+          "t_start": 4472,
+          "t_end": 4487
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ],
+      "reason": "由跟棋上限直接推出的限制，主播明确说出。这是 096、097 理论总伤的前提。 交审前依据检查：「跟棋达到同时在场上限后」只在佐证里；是本场主播自己说的，提为引文。",
+      "limitations": [
+        "主播按机制推出，没有给出具体要多少敌人。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。"
+}

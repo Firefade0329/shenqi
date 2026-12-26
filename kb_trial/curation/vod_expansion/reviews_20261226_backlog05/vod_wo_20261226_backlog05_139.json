@@ -1,0 +1,75 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_139",
+  "stem": "BV1s5FHzpEXE_p2_35876572843",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "4cd8a43abe03bd72b63a23cbf64bf2b395a237855078c948bed53e48ad45fca3",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "萨卡兹哨兵的效果会使场上所有敌方单位的防御力提升50%。",
+      "subject": "萨卡兹哨兵",
+      "condition": "效果已生效",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "难道哨兵有加防吗",
+          "t_start": 1051,
+          "t_end": 1063
+        },
+        {
+          "text": "使场上所有敌方单位防御力加50%",
+          "t_start": 1063,
+          "t_end": 1069
+        },
+        {
+          "text": "还真有家访 那这块就是450",
+          "t_start": 1072,
+          "t_end": 1093
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "萨卡兹哨兵组长5000",
+          "t_start": 2456,
+          "t_end": 2460
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "大哥A1下就是729 再减150 279",
+          "t_start": 1072,
+          "t_end": 1093
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "这样就完全合上了",
+          "t_start": 1108,
+          "t_end": 1112
+        }
+      ],
+      "reason": "主播查到效果说明，再用演示视频验证：300 防御按 450 算，望每次普攻是 279，四次普攻加两次 5054 正好打空 11000 血，之前按 300 防御怎么都合不上，已复算。“家访”是“加防”的听写错误。",
+      "limitations": [
+        "主播没有说明触发条件。",
+        "同场查血量时念的是“萨卡兹哨兵组长”，这里只说“哨兵”，没有说明普通哨兵和组长是否都有这个效果。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "望二技能演示中敌人血量对不上，是因为漏算了防御加50%；敌人防御按450算，望每次普攻为279，加上5054的爆炸伤害后血量完全合上。",
+      "verdict": "reject",
+      "reason": "只是对演示视频里一个敌人的血量核对，不能复用。它证明哨兵的防御加成确实生效，已作为佐证并入 139/c01。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_139/c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

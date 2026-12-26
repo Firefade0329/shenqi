@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_035",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "028047b99aa9d1cf15f2a9a4b2901483df73f6a8d5ee16ca0f90cde45708b22c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望的棋子增伤和无视法术抗性由第二天赋提供，不是第一天赋。",
+      "verdict": "reject",
+      "reason": "增伤和无视法抗来自第二天赋，已写在同批 004/c01 的主体里。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_004/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

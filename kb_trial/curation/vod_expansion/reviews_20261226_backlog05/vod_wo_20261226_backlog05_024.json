@@ -1,0 +1,76 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_024",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:24Z",
+  "source_sha256": "9cd91a36f9a0940b7ef90e001d34c911bf52c6ce5fd91f7e6f98fb77f73af009",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "赤刃明霄陈三技能的剑气判定的是地块的高地属性；人造高台会把所在地块改写成高地，因此剑气碰到人造高台也会转向。",
+      "subject": "赤刃明霄陈三技能的剑气",
+      "condition": "上线前按地块属性推断",
+      "scope": "entity_mechanism",
+      "category": "地块判定",
+      "evidence": [
+        {
+          "text": "吃人造高台不这个东西判定的是高地",
+          "t_start": 7999,
+          "t_end": 8012
+        },
+        {
+          "text": "他是要把这个地块改写成高地的 它是吃的 它一定是吃的",
+          "t_start": 8012,
+          "t_end": 8028
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "炽刃明霄辰",
+          "t_start": 10193,
+          "t_end": 10203
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "转一次的话 更新一次判定的可行性",
+          "t_start": 7949,
+          "t_end": 7967
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "不是他是触碰到高地转圈",
+          "t_start": 2246,
+          "t_end": 2259
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "三技能赤霄天葵 这是一个打多的这个游龙",
+          "t_start": 5063,
+          "t_end": 5079
+        }
+      ],
+      "reason": "「高低地属性参与火陈的龙的判定」库内已有（vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_605:c02），新的部分是它对人造高台同样生效。「这个东西」前后都在讲三技能剑气，P2 的佐证说明碰到高地后的表现是转向。 （收尾时按 prts_entities.json 的官方名统一写作「赤刃明霄陈」，引文保持字幕原样。）",
+      "limitations": [
+        "没有对人造高台进游戏实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "人造高台会把所在地块改写成高地，目的是让高台上的单位不可阻挡，所以在高地属性上和普通高地一样",
+      "verdict": "reject",
+      "reason": "库内已有：假高台会把所在格改写为高地（vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_075:c01），目的是阻止干员阻挡（同分P vod_wo_vod_b1_074:c01）。",
+      "duplicate_of": [
+        "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_075:c01",
+        "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_074:c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

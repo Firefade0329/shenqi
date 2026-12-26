@@ -1,0 +1,30 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_061",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "5a1de50e3b46339c5fedafcb007d8c57c8594643ea713fcca15a5cdd2a309cce",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "陈的游龙检测的是移动方向上的下一格，不看自己所在格，所以在高台上放出的游龙要到下一面墙才转向，不会被困在高台里。",
+      "verdict": "pending",
+      "reason": "主播开服前的推断（「因为他肯定检测的是自己移动的下一个格子」），没有在高台上开技能实测；同场 p3 01:48:12 之后实测转向间隔，改用碰撞半径（约0.2到0.25格）解释，与「检测下一格」的说法不一致。缺：火陈站在高台上开三技能时，游龙第一次转向发生在哪一格、哪一帧。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "火陈（炽刃明霄陈）三技能的游龙碰撞到高台后转向，转向方向固定为顺时针。",
+      "verdict": "reject",
+      "reason": "同批 124/c01 已写明碰到高地、目标点和侵入点都顺时针转向，这条只说高台。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_124/c01"
+      ]
+    }
+  ],
+  "review_note": "共2条候选，保留1条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

@@ -1,0 +1,81 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_044",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "de0063d1741a3b6cc5e10334beafa4bb2bcf23ec48d4a18b620840e92a123059",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望的模组减少棋子的部署费用，但不减少棋子的再部署时间；棋子2秒的再部署时间是棋子自身的属性。",
+      "subject": "望的模组与棋子",
+      "condition": "上线前按公布的模组说明",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "哦这个模组是减费 但是这个模组没有减 再部署 这个再部署是他自己的 对的对的 我记错了一个东西 这个费用是减了 但是再部署是他自己的",
+          "t_start": 12848,
+          "t_end": 12862
+        },
+        {
+          "text": "他本来就只有二 然后他这个再部署也只有二诶",
+          "t_start": 12805,
+          "t_end": 12818
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "这个1.5回两个弹药再部署二 费用二没什么问题",
+          "t_start": 1107,
+          "t_end": 1115
+        }
+      ],
+      "reason": "主播看模组说明后更正自己先前的「没有减费模组」，更正后的结论明确。 交审前依据检查：结论写再部署「2秒」，引文里没有数字，只在佐证里；提为引文。条件写 universal，但内容是上线前看模组说明得出的，写明。",
+      "limitations": [
+        "依据模组说明，没有实测。",
+        "没有模组时的部署费用，主播说「不好说」，未给出。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "多萝西的陷阱部署费用是3，艾拉的陷阱部署费用是5。",
+      "subject": "多萝西的陷阱与艾拉的陷阱",
+      "condition": "按主播当场口述",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "如果是多萝西的话 他就是三对吧 多萝西是三",
+          "t_start": 12862,
+          "t_end": 12874
+        },
+        {
+          "text": "艾拉就是五 他们的费用都不一样",
+          "t_start": 12874,
+          "t_end": 12890
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "因为你想下艾拉的雷艾拉的雷五费一个",
+          "t_start": 7967,
+          "t_end": 7979
+        }
+      ],
+      "reason": "两个数值都是肯定陈述，艾拉的5费在 [02:12:47] 另有一次独立提到。 交审前依据检查：条件写 universal，限制却说没有交代是否计入模组，数值可能有前提，移进条件。",
+      "limitations": [
+        "主播凭印象说的，没有当场查数据。",
+        "是否已计入模组的减费没有交代。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。"
+}

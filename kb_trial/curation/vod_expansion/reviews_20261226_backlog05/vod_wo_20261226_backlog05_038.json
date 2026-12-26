@@ -1,0 +1,44 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_038",
+  "stem": "BV1yaFXz3EYN_p1_35969370675",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:39:38Z",
+  "source_sha256": "b486b593b6cdb21cf18463d12a195e06b0be6927ef34647bfe79cf50fbf274f3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "望从落地到第一套三技能结束最多打出45颗棋子（落地7颗、开技能8颗、弹药20颗、一天赋跟棋10颗），极限伤害约18万7000，其中落地7颗约2万9、一天赋十次触发约4万1、一套技能约11万6000",
+      "verdict": "reject",
+      "reason": "改口前的说法。P2 [03:42:37]~[03:43:49] 主播确认跟棋是场上同时最多十个，不是总共十个，并说「我总伤算错了」「读文案读错了」。之后落地第一波改按48颗棋子算，约20万（P3 [01:12:57] 起）。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_077/c01",
+        "vod_wo_20261226_backlog05_097/c01"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "望落地第一套三技能之后，每一套技能只有约11万伤害",
+      "verdict": "reject",
+      "reason": "改口前的说法。P2 [03:42:37]~[03:43:49] 主播确认跟棋是场上同时最多十个，不是总共十个，并说「我总伤算错了」「读文案读错了」。之后每套改按36颗算，约15万。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_076/c02"
+      ]
+    },
+    {
+      "local_id": "c03",
+      "topic": "他人算出望一套15万、第一轮21万的总伤偏高，原因是忽略了一天赋跟棋最多只能跟十颗的限制",
+      "verdict": "reject",
+      "reason": "改口前的说法，结论已反转。P2 [03:42:37]~[03:43:49] 主播确认跟棋是场上同时最多十个，不是总共十个，并说「我总伤算错了」「读文案读错了」。每套15万的算法（28加8颗）后来被主播自己采用，不是算多了。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_076/c01",
+        "vod_wo_20261226_backlog05_076/c02"
+      ]
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。"
+}

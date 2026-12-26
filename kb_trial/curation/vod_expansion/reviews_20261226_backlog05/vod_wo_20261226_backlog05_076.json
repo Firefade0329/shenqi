@@ -1,0 +1,30 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_076",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "908a186c0f03a242720ba232dbff1d69d47c52e922260f3572587133d983f1f1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "按场上同时最多十个跟棋计算，望的周期总伤应按36个雷算，约15万，不应按28个雷算。",
+      "verdict": "reject",
+      "reason": "更正后的中间数值，同场 03:48:38 起改按44个雷、约18万计算总伤，p3 01:12:20 给出最终算法（工单096、097）。以最后的算法为准。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "望的跟棋上限是场上同时最多存在十个，不是总共只能跟十个。",
+      "verdict": "reject",
+      "reason": "与同批 098/c01 是同一结论，098 还写明了达到上限后要等跟棋被消耗，只留一条。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_098/c01"
+      ]
+    }
+  ],
+  "review_note": "共2条候选，保留1条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

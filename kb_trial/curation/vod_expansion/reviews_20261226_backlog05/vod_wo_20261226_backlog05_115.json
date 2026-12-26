@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_115",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "25297db4fd430cb513cdeca978fbb821d09ab74337cc5f226b9324ec4122166c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示视频里，本应能叠到四层的望的棋子伤害数值没有变化，主播据此认为望第二天赋的增益叠不了四层。",
+      "verdict": "reject",
+      "reason": "与 117/c01 是同一结论（叠满是三层），117 的论证更完整。本条说完后主播又怀疑画面里有四五层。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_117/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

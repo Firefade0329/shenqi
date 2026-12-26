@@ -1,0 +1,34 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_088",
+  "stem": "BV1yaFXz3EYN_p3_35969827661",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:40:16Z",
+  "source_sha256": "70818d43b629c36179e668a74a30156e7609850b6b9e5ea58844a4603928ccb6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "实测望的跟棋可以放到不可部署的地面，而且会优先放到不可部署地面。",
+      "verdict": "reject",
+      "reason": "已包含在同批 092/c01 里（地面、是否有敌人都相同时优先不可部署的格子）。088 是初测，主播后来补上了“有敌人”这一级，092 是测完后的完整顺序。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog05_092/c01"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "topic": "实测望的跟棋不能放到封禁（不可部署）的高台上，只能无视地面的不可部署限制。",
+      "verdict": "reject",
+      "reason": "库里已有 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_132:c01“望的棋子不能下在不可部署的高地/高台地块上”，跟棋也不选不可部署高台这一点已写进同批 092/c01。",
+      "duplicate_of": [
+        "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_132:c01",
+        "vod_wo_20261226_backlog05_092/c01"
+      ]
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_080",
+  "batch": "20261226_backlog05",
+  "stem": "BV1yaFXz3EYN_p2_35969567370",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:43:53Z",
+  "reviewer_model": "claude-opus-5-6",
+  "source_sha256": "71c437de16a86b53a50aeb0fff890f4018b12cf1c478fa14b10c4905ffa0f2c8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "测试望一技能时，棋子炸开后看起来造成七次伤害，持续时间6.5秒。",
+      "verdict": "reject",
+      "reason": "同批重复：次数在这里只是「看起来是七次」，主播换图后在 p3 06:08、06:11 重新数出「七次损伤」「七次伤害」（工单082 c01）。6.5秒是技能说明里的持续时间。"
+    }
+  ],
+  "review_note": "共1条候选，保留0条，排除1条。已对照同场三个分P和相关录播，并查过库内条目。"
+}

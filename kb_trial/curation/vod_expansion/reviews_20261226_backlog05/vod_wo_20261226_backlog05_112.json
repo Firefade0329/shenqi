@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_112",
+  "stem": "BV1s5FHzpEXE_p1_35876507292",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "c4e1ada2e2f0cdfd2b1ff8ab442172202004fb26037069e4875e747c65a56dcc",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望三技能的弹药和开启技能时立刻获得的棋子，都可以当作棋子来计数。",
+      "subject": "望·三技能",
+      "condition": "上线前依据官方介绍视频的说明",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "就是说他的弹药和试图获得数枚棋子都是棋子",
+          "t_start": 1524,
+          "t_end": 1537
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "其战斗时如果忘了还有剩余的弹药 那这些弹药呢也会被转换成等量的代步 主区的棋子",
+          "t_start": 1514,
+          "t_end": 1524
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "然后的话就是20个弹药也分别算20枚",
+          "t_start": 1411,
+          "t_end": 1428
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ],
+      "reason": "官方解说先说明技能结束时剩余弹药会转成等量的待部署区棋子，主播据此归纳弹药和立刻获得的棋子都是棋子。上线公布数值后，主播仍按“20 个弹药各算 1 枚”计算总伤。“试图获得”是“立刻获得”的听写错误。",
+      "limitations": [
+        "第一天赋额外跟出的棋子不在这句话里，算总伤时要另计。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

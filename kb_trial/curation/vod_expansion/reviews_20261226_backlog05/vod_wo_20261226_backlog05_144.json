@@ -1,0 +1,100 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog05_144",
+  "stem": "BV1s5FHzpEXE_p2_35876572843",
+  "batch": "20261226_backlog05",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:42:47Z",
+  "source_sha256": "1acd666ea4d8eba18a954988df45a3f56af69c7b2a675d76f8d990e6c50c3107",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "望的三技能“天下劫”有20发弹药。",
+      "subject": "望·三技能",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "十四十六 这就是20枚",
+          "t_start": 1255,
+          "t_end": 1274
+        },
+        {
+          "text": "但要数20",
+          "t_start": 1274,
+          "t_end": 1281
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "三枚棋子 并消耗等量弹药 22个弹药",
+          "t_start": 1179,
+          "t_end": 1196
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "接下来是三技能天下劫",
+          "t_start": 1520,
+          "t_end": 1530
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "然后的话就是20个弹药也分别算20枚",
+          "t_start": 1411,
+          "t_end": 1428
+        }
+      ],
+      "reason": "主播先前按每次消耗三枚数成 22，发现有两次部署只消耗两枚后更正为 20。公布数值后主播同样按 20 个弹药计算。 交审前依据检查：同场佐证里念成「22个弹药」，与结论的20不一致，限制里要说明；技能名未核对。",
+      "limitations": [
+        "由演示视频中的部署过程数出，不是进游戏实测。",
+        "同场 [19:39] 念文案时曾念成「22个弹药」，结论取后面逐枚数出的20。",
+        "技能名取自官方介绍视频旁白的自动字幕，实体表没有收录技能名，写法未核对。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "望三技能期间，手动部署的棋子周围少一格可放时，额外部署的棋子少一枚，只消耗两发弹药。",
+      "subject": "望·三技能",
+      "condition": "三技能持续期间；手动棋子周围可放棋子的格子少一格；上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "他放在这一格少一格 这里只消耗了两枚弹药",
+          "t_start": 1221,
+          "t_end": 1234
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "且第一天赋额外者至多部署三名棋 三枚棋子 并消耗等量弹药",
+          "t_start": 1179,
+          "t_end": 1196
+        },
+        {
+          "stem": "BV1s5FHzpEXE_p2_35876572843",
+          "text": "不又只消耗两枚",
+          "t_start": 1255,
+          "t_end": 1274
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "text": "而在三技能期间 望可以额外部署至多四枚棋子",
+          "t_start": 10552,
+          "t_end": 10558
+        }
+      ],
+      "reason": "主播据此把弹药总数从 22 更正为 20，更正后的数字与后来公布的一致。这说明弹药按实际放下的棋子数扣，不是每次固定扣三发。",
+      "limitations": [
+        "由演示视频看出，主播没有专门实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
