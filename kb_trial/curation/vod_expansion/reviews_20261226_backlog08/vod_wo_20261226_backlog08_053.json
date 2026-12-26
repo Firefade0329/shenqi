@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_053",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "09d20ed2e6a36c728e4c6f2e136dfe8d7ae32a639ff62fdcaaccfa1cae41b6be",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿米娅会先根据范围内的人进行叠层，叠完层之后才打伤害。",
+      "verdict": "pending",
+      "reason": "主播去11-15测试后的结论，语气确定，但没有说明阿米娅是哪个形态、哪个技能，只说「每打到一个敌人」。算出的攻击力也没有对上：[01:19:44] 说叠满4567，[01:22:04] 算出5493又说「感觉不对」。缺：技能名，以及叠层数值的核对结果。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播在11-15测试时看到阿米娅打出的三个红字数字相同，说明几个伤害之间不会再吃到新加的攻击力，都以当时的攻击力来算。",
+      "verdict": "reject",
+      "reason": "同一次测试的中间判断：先说「不会吃加攻，就是以当时攻击力来算」，接着算出的数「感觉不对」，[01:24:06] 改成「叠完层之后才打伤害」，并说要再加1.5。以后面的说法为准，见本单 c01。"
+    }
+  ],
+  "review_note": "结论待补技能名。"
+}

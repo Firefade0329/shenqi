@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2672,
+ "count": 2685,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -84661,6 +84661,973 @@
       "time": "25:04",
       "t_start": 1504,
       "transcript_file": "transcripts_txt/BV1rchxziEgz_p5_31430020042.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
+   "text": "涉及对象：电弧的召唤物\n触发条件：电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物\n机制：电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+   "metadata": {
+    "claim": "电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+    "subject": "电弧的召唤物",
+    "condition": "电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-01",
+    "source_url": "https://www.bilibili.com/video/BV1hL8SznEag?p=1&t=1322",
+    "quotes": [
+     {
+      "text": "这样没有触发减再部署",
+      "time": "22:02",
+      "t_start": 1322,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "模组没生效的话 它就可以呃 就是生效之后下一帧才补到十 这样的话我就相当于多一个 但是我忘了模组没生效的话",
+      "time": "22:57",
+      "t_start": 1377,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他再部署也没减半哎",
+      "time": "23:09",
+      "t_start": 1389,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他可以直接省下一个召唤物 就是第一帧部署的话",
+      "time": "22:42",
+      "t_start": 1362,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就电弧专三一技能嗯",
+      "time": "03:27",
+      "t_start": 207,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不是那个再部署那个那个是模组",
+      "time": "44:51",
+      "t_start": 2691,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话他那个是一帧后模组生效 然后才变成十个的",
+      "time": "50:02",
+      "t_start": 3002,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他落地不是五个吗",
+      "time": "50:02",
+      "t_start": 3002,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_011:c01",
+   "text": "涉及对象：为崖\n触发条件：界园肉鸽；不期而遇节点\n机制：界园肉鸽的为崖，在第三层到第六层的不期而遇里都有可能遇到。",
+   "metadata": {
+    "claim": "界园肉鸽的为崖，在第三层到第六层的不期而遇里都有可能遇到。",
+    "subject": "为崖",
+    "condition": "界园肉鸽；不期而遇节点",
+    "category": "关卡节点",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-01",
+    "source_url": "https://www.bilibili.com/video/BV1hL8SznEag?p=1&t=3254",
+    "quotes": [
+     {
+      "text": "3~6都出 但是六不要",
+      "time": "54:14",
+      "t_start": 3254,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "VR是3~5层都有 3~5层不齐都有啊",
+      "time": "20:25",
+      "t_start": 1225,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "3~6层",
+      "time": "20:41",
+      "t_start": 1241,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "来咯维鸭做撑",
+      "time": "21:15",
+      "t_start": 1275,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是不期理 3~6层都会出 不过不要六层的",
+      "time": "01:50:27",
+      "t_start": 6627,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而且会让你这个真正体验一下这个戒园的乐趣",
+      "time": "02:57",
+      "t_start": 177,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是一个维亚的地图",
+      "time": "34:19",
+      "t_start": 2059,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "主要是维R出率不算很高",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_012:c01",
+   "text": "涉及对象：为崖里的酒鬼\n触发条件：界园肉鸽的为崖\n机制：为崖里的酒鬼只有开场20秒有闪避。",
+   "metadata": {
+    "claim": "为崖里的酒鬼只有开场20秒有闪避。",
+    "subject": "为崖里的酒鬼",
+    "condition": "界园肉鸽的为崖",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-01",
+    "source_url": "https://www.bilibili.com/video/BV1hL8SznEag?p=1&t=3420",
+    "quotes": [
+     {
+      "text": "这些酒鬼居然只有开场20秒有闪避",
+      "time": "57:00",
+      "t_start": 3420,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "哎呀今天素all维亚",
+      "time": "00:39",
+      "t_start": 39,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "否则他会迎头把这个酒鬼全装上去",
+      "time": "39:09",
+      "t_start": 2349,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "现在我觉得酒鬼也是交 这怎么就是20秒闪避呢",
+      "time": "20:39",
+      "t_start": 1239,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而且会让你这个真正体验一下这个戒园的乐趣",
+      "time": "02:57",
+      "t_start": 177,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是一个维亚的地图",
+      "time": "34:19",
+      "t_start": 2059,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_019:c02",
+   "text": "涉及对象：进入不可通行地块的敌人\n触发条件：敌人进入不可通行地块（例如被拉进高台），后续指令里有停驻或进出传送门\n机制：敌人进入不可通行地块时，停驻、进入传送门、离开传送门这几类指令不会被跳过：排在前面的移动指令依次跳过后，敌人就直接开始执行这类指令。",
+   "metadata": {
+    "claim": "敌人进入不可通行地块时，停驻、进入传送门、离开传送门这几类指令不会被跳过：排在前面的移动指令依次跳过后，敌人就直接开始执行这类指令。",
+    "subject": "进入不可通行地块的敌人",
+    "condition": "敌人进入不可通行地块（例如被拉进高台），后续指令里有停驻或进出传送门",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1jNt5zWEua?p=1&t=1662",
+    "quotes": [
+     {
+      "text": "类似于停驻 进入传送门和离开传送门 这些是不会被跳过的 所以他们会在前面的所有指令被跳过之后 直接开始执行这个",
+      "time": "27:42",
+      "t_start": 1662,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "呃进入不可通行地块 会会直接判定当前的路径指令为完成",
+      "time": "27:01",
+      "t_start": 1621,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "当可以视为完成的是路径点 这种确切来讲是移动到某个路径点 这种寻路指令",
+      "time": "27:31",
+      "t_start": 1651,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "消失指令可不可以完成 可以 因为它只需要隐身 不需要去任何地方 当然能完成对吧",
+      "time": "01:10:18",
+      "t_start": 4218,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "进入不可通行地块 跳过所有的move指令之后的话 如果下一个是停驻 这个wait for seconds就会提前停驻",
+      "time": "39:38",
+      "t_start": 2378,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果下一个是传送 就会提前传送",
+      "time": "39:47",
+      "t_start": 2387,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p1_31487627125:vod_wo_20261226_backlog08_027:c01",
+   "text": "涉及对象：斩业星熊二技能的盾\n触发条件：斩业星熊开启二技能\n机制：斩业星熊二技能的盾，公转半径是1.2。",
+   "metadata": {
+    "claim": "斩业星熊二技能的盾，公转半径是1.2。",
+    "subject": "斩业星熊二技能的盾",
+    "condition": "斩业星熊开启二技能",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1jNt5zWEua?p=1&t=6004",
+    "quotes": [
+     {
+      "text": "问你星熊二的盾是不是1.2 公转半径是1.2",
+      "time": "01:40:04",
+      "t_start": 6004,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个之前是严格测过的",
+      "time": "01:40:24",
+      "t_start": 6024,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我还是选择展业英雄",
+      "time": "01:12:40",
+      "t_start": 4360,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个二技能我很喜欢这个大旋风",
+      "time": "01:12:54",
+      "t_start": 4374,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c01",
+   "text": "涉及对象：受避障力作用的敌人\n触发条件：敌人正常寻路途中触发避障力\n机制：避障力只让敌人斜走：敌人走的距离会长一点，但不会因此走冤枉路，比如利用避障力把敌人往左下挤时，敌人不会先往右上走、再往左边走。",
+   "metadata": {
+    "claim": "避障力只让敌人斜走：敌人走的距离会长一点，但不会因此走冤枉路，比如利用避障力把敌人往左下挤时，敌人不会先往右上走、再往左边走。",
+    "subject": "受避障力作用的敌人",
+    "condition": "敌人正常寻路途中触发避障力",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1jNt5zWEua?p=3&t=807",
+    "quotes": [
+     {
+      "text": "然后再往左边走 不会的 不会的 没有这事没有这个事儿 避障力是一个垂直于自身寻路方向 给自身制造一个呃斜走",
+      "time": "13:27",
+      "t_start": 807,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它会让人距离走的远一点 但是并不会走冤枉路",
+      "time": "14:01",
+      "t_start": 841,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "什么善用避障力往左下挤的话 他会先往右上走",
+      "time": "13:09",
+      "t_start": 789,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1jNt5zWEua_p3_31487888499:vod_wo_20261226_backlog08_036:c02",
+   "text": "涉及对象：被挤动后触发避障力的敌人\n触发条件：敌人正在寻路行走，用挤动改变它的位置来触发避障力\n机制：挤动敌人来触发避障力时，早挤敌人就早一点开始斜走，晚挤就晚一点；早挤晚挤都会触发避障力，只是时间、范围和幅度不太一样。",
+   "metadata": {
+    "claim": "挤动敌人来触发避障力时，早挤敌人就早一点开始斜走，晚挤就晚一点；早挤晚挤都会触发避障力，只是时间、范围和幅度不太一样。",
+    "subject": "被挤动后触发避障力的敌人",
+    "condition": "敌人正在寻路行走，用挤动改变它的位置来触发避障力",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1jNt5zWEua?p=3&t=841",
+    "quotes": [
+     {
+      "text": "所以他如果是早几的话 那就是早斜一点 晚几的话就是晚斜一点",
+      "time": "14:01",
+      "t_start": 841,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "无论哪一个其实没有什么区别 都会触发避障力 只是时间范围幅度不太一样",
+      "time": "14:15",
+      "t_start": 855,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "什么善用避障力往左下挤的话 他会先往右上走",
+      "time": "13:09",
+      "t_start": 789,
+      "transcript_file": "transcripts_txt/BV1jNt5zWEua_p3_31487888499.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_038:c01",
+   "text": "涉及对象：维什戴尔的余震\n触发条件：主播复盘的这局录像里，主攻带四个余震（没有说明是哪个技能、带没带模组）；主攻已命中目标，且目标没有飞天（浮空）\n机制：维什戴尔的一次主攻带出四个余震时，余震分三批出伤：主攻命中后4帧出两个，再过10帧出一个，再过5帧出一个。",
+   "metadata": {
+    "claim": "维什戴尔的一次主攻带出四个余震时，余震分三批出伤：主攻命中后4帧出两个，再过10帧出一个，再过5帧出一个。",
+    "subject": "维什戴尔的余震",
+    "condition": "主播复盘的这局录像里，主攻带四个余震（没有说明是哪个技能、带没带模组）；主攻已命中目标，且目标没有飞天（浮空）",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=1&t=27",
+    "quotes": [
+     {
+      "text": "研究了一下EWEW的话 他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震",
+      "time": "00:27",
+      "t_start": 27,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再五帧再出一个余震",
+      "time": "00:43",
+      "t_start": 43,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果飞起来余震就炸不到的话 那也就意味着四帧十帧的都没有",
+      "time": "05:23",
+      "t_start": 323,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话自然四帧之后就会出新的红字",
+      "time": "01:27",
+      "t_start": 87,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他飞天之后的话 后续的余震没有炸到",
+      "time": "17:35",
+      "t_start": 1055,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c01",
+   "text": "涉及对象：维什戴尔的主攻与余震\n触发条件：敌人已经处于浮空状态；测试时用的技能没有说明，不适用于能对空的技能\n机制：主播的一次测试里，敌人已经浮空时，维什戴尔的主攻和余震都没有打到它。",
+   "metadata": {
+    "claim": "主播的一次测试里，敌人已经浮空时，维什戴尔的主攻和余震都没有打到它。",
+    "subject": "维什戴尔的主攻与余震",
+    "condition": "敌人已经处于浮空状态；测试时用的技能没有说明，不适用于能对空的技能",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=1&t=998",
+    "quotes": [
+     {
+      "text": "他是主攻余震拳 没打到",
+      "time": "16:38",
+      "t_start": 998,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "正常来讲他的表现应该是主攻余政权 打不到",
+      "time": "16:42",
+      "t_start": 1002,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "浮空了",
+      "time": "16:18",
+      "t_start": 978,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是在测什么 这是在测那个浮空究竟会不会丢余震",
+      "time": "13:37",
+      "t_start": 817,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "用我自己的EW",
+      "time": "08:08",
+      "t_start": 488,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这里这个动画飞起来之后 主攻是打到了的",
+      "time": "16:56",
+      "t_start": 1016,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "EW不也对空了吗 EW应该对空吗 EW不应该对空",
+      "time": "28:52",
+      "t_start": 1732,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p1_41895657757:vod_wo_20261226_backlog08_042:c02",
+   "text": "涉及对象：维什戴尔的余震\n触发条件：主攻命中时敌人的飞起动画已经出现，随后处于飞天状态；当时用的技能没有说明，不适用于能对空的技能\n机制：敌人飞天后，维什戴尔主攻带出的后续余震炸不到它，即使这次主攻已经命中。",
+   "metadata": {
+    "claim": "敌人飞天后，维什戴尔主攻带出的后续余震炸不到它，即使这次主攻已经命中。",
+    "subject": "维什戴尔的余震",
+    "condition": "主攻命中时敌人的飞起动画已经出现，随后处于飞天状态；当时用的技能没有说明，不适用于能对空的技能",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=1&t=1016",
+    "quotes": [
+     {
+      "text": "这里这个动画飞起来之后 主攻是打到了的",
+      "time": "16:56",
+      "t_start": 1016,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后再刺帧之后没有任何红字 这个红字是是那个火陈的 在四帧之后没有红字",
+      "time": "17:17",
+      "t_start": 1037,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这说明一个问题 他飞天之后的话 后续的余震没有炸到",
+      "time": "17:35",
+      "t_start": 1055,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是主攻命中之后四帧出两个余震 然后的话再十帧再出一个余震",
+      "time": "00:27",
+      "t_start": 27,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后EW就不打这头了",
+      "time": "17:59",
+      "t_start": 1079,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p1_41895657757.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "EW不也对空了吗 EW应该对空吗 EW不应该对空",
+      "time": "28:52",
+      "t_start": 1732,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_055:c01",
+   "text": "涉及对象：机械师的阻挡法伤（dot）\n触发条件：集成战略黑流树海（主播测试的场景）；机械师在场，且具有阻挡法伤\n机制：机械师的阻挡法伤（dot）由全图光环实现：在机械师自己创建时或敌人创建时，给敌人挂一个每秒检测一次的 Buff，检测敌人是否被机械师阻挡。",
+   "metadata": {
+    "claim": "机械师的阻挡法伤（dot）由全图光环实现：在机械师自己创建时或敌人创建时，给敌人挂一个每秒检测一次的 Buff，检测敌人是否被机械师阻挡。",
+    "subject": "机械师的阻挡法伤（dot）",
+    "condition": "集成战略黑流树海（主播测试的场景）；机械师在场，且具有阻挡法伤",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=2&t=1337",
+    "quotes": [
+     {
+      "text": "这是全图光环 和缇缇一样 全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff",
+      "time": "22:17",
+      "t_start": 1337,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "每秒检测一次 是否被机械师或者路阻等",
+      "time": "22:42",
+      "t_start": 1362,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是法伤究竟是哪帧出的",
+      "time": "14:04",
+      "t_start": 844,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "确实是 也就是说固定部署后30N加一帧put dot",
+      "time": "23:43",
+      "t_start": 1423,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+      "time": "01:44:25",
+      "t_start": 6265,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+      "time": "07:03",
+      "t_start": 423,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_056:c02",
+   "text": "涉及对象：机械师的阻挡法伤（dot）\n触发条件：集成战略黑流树海（主播测试的场景）；检测 Buff 在机械师创建时挂上（敌人已经在场）；出伤帧敌人正被机械师阻挡\n机制：机械师的阻挡法伤（dot）在机械师部署后的第 30N+1 帧出伤：例如在某秒的第 23 帧部署，之后都在每秒的第 24 帧出伤；部署晚三帧，出伤也晚三帧。",
+   "metadata": {
+    "claim": "机械师的阻挡法伤（dot）在机械师部署后的第 30N+1 帧出伤：例如在某秒的第 23 帧部署，之后都在每秒的第 24 帧出伤；部署晚三帧，出伤也晚三帧。",
+    "subject": "机械师的阻挡法伤（dot）",
+    "condition": "集成战略黑流树海（主播测试的场景）；检测 Buff 在机械师创建时挂上（敌人已经在场）；出伤帧敌人正被机械师阻挡",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=2&t=1423",
+    "quotes": [
+     {
+      "text": "确实是 也就是说固定部署后30N加一帧put dot 那么我这里记录下来的 机械师部署帧是23帧 也就是每次的24帧出dot",
+      "time": "23:43",
+      "t_start": 1423,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "晚三帧部署也晚三帧",
+      "time": "21:23",
+      "t_start": 1283,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "晚三帧部署阻挡帧完全不变 哎直接烫到了",
+      "time": "21:04",
+      "t_start": 1264,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff",
+      "time": "22:17",
+      "t_start": 1337,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "每秒检测一次 是否被机械师或者路阻等",
+      "time": "22:42",
+      "t_start": 1362,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+      "time": "01:44:25",
+      "t_start": 6265,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+      "time": "07:03",
+      "t_start": 423,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog08:BV1uQeV6yEQa_p2_41895987638:vod_wo_20261226_backlog08_058:c01",
+   "text": "涉及对象：机械师的阻挡法伤（dot）与开技能\n触发条件：集成战略黑流树海（主播测试的场景）；机械师已在场、dot 按固定帧出伤时开启技能\n机制：机械师开启技能不会重置阻挡法伤（dot）的计时：出 dot 的帧不变，开技能只改变攻击力。",
+   "metadata": {
+    "claim": "机械师开启技能不会重置阻挡法伤（dot）的计时：出 dot 的帧不变，开技能只改变攻击力。",
+    "subject": "机械师的阻挡法伤（dot）与开技能",
+    "condition": "集成战略黑流树海（主播测试的场景）；机械师已在场、dot 按固定帧出伤时开启技能",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-15",
+    "source_url": "https://www.bilibili.com/video/BV1uQeV6yEQa?p=2&t=4772",
+    "quotes": [
+     {
+      "text": "三帧的时候会出dot",
+      "time": "01:19:32",
+      "t_start": 4772,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "16帧开技能",
+      "time": "01:19:47",
+      "t_start": 4787,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "dot帧不变",
+      "time": "01:20:07",
+      "t_start": 4807,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "单纯的改变攻击力",
+      "time": "01:20:10",
+      "t_start": 4810,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "机械师开技能对这个帧数的影响",
+      "time": "01:17:15",
+      "t_start": 4635,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不当然是应该不影响 也不一定 万一重置光环呢",
+      "time": "01:17:21",
+      "t_start": 4641,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是全图光环 和缇缇一样",
+      "time": "22:17",
+      "t_start": 1337,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+      "time": "01:44:25",
+      "t_start": 6265,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p3_41896116862.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+      "time": "07:03",
+      "t_start": 423,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

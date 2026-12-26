@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_028",
+  "batch": "20261226_backlog08",
+  "stem": "BV1jNt5zWEua_p2_31487823264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "a8c185bd485f815307768204174f95cd3ab8dc91e9450f2f222137ef5827a1ac",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弩手类敌人（字幕写作「运弩」）的攻击范围是一条直线，不是射程远近的问题。",
+      "verdict": "pending",
+      "reason": "说话人是主播，但敌人没认清。字幕先后写作「运弩」「运动」「重弩」「猎杀手」，画面里有两种弩手；官方敌人名里有重弩猎杀者和重弩突袭者，[07:21] 的「他」指哪一种看不出来。「它是一个直线」是边看画面边改口（[07:10]、[07:17] 刚说射程不远），没说是索敌范围还是弹道。缺：敌人官方名，直线是指攻击范围还是弹道。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "弩手类敌人（字幕写作「运弩」）只有在攻击时才会解除隐匿。",
+      "verdict": "pending",
+      "reason": "与 c01 同一段，「他」指哪种弩手看不出来，只是看一次画面得出。缺：敌人官方名，以及被阻挡时是否也解除隐匿。"
+    }
+  ],
+  "review_note": "两条都卡在敌人名上，留待核对画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_016",
+ "stem": "BV1hL8SznEag_p2_31409506336",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "410c2f8d1ea67628e2e2da3c66d7589bd7ed9340814691cd0e381477b65be9ed",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "肉鸽N15里，紧急作战的敌人是1.5倍血、1.5倍攻，层数倍率按主播说的「一层的话是1.15倍」算，三层紧急的敌人属性也比五层普通高。",
+   "verdict": "pending",
+   "reason": "口头估算，参数对不上：这里说紧急是1.5倍血、1.5倍攻；第七批保留的工单 045 c01（BV1N58nzbE8x_p1 49:44）说三层紧急「加200%血」，本批工单 009 c01（BV1hL8SznEag_p1 45:46）说「紧急的两倍血呀」。「一层的话是1.15倍」指每层递增还是某一层，也没说清，所以推不出三层紧急一定高于五层普通。缺：紧急作战的血量、攻击倍率和各层倍率的面板或数据。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

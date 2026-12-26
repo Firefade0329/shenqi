@@ -1,0 +1,83 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_058",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "ebd4ae31a77baac2a8db4a545d82c680959f670af65bdef4ef0f0b602cb292ae",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "机械师开启技能不会重置阻挡法伤（dot）的计时：出 dot 的帧不变，开技能只改变攻击力。",
+      "subject": "机械师的阻挡法伤（dot）与开技能",
+      "condition": "集成战略黑流树海（主播测试的场景）；机械师已在场、dot 按固定帧出伤时开启技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "三帧的时候会出dot",
+          "t_start": 4772,
+          "t_end": 4787
+        },
+        {
+          "text": "16帧开技能",
+          "t_start": 4787,
+          "t_end": 4807
+        },
+        {
+          "text": "dot帧不变",
+          "t_start": 4807,
+          "t_end": 4810
+        },
+        {
+          "text": "单纯的改变攻击力",
+          "t_start": 4810,
+          "t_end": 4829
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1uQeV6yEQa_p2_41895987638",
+          "text": "机械师开技能对这个帧数的影响",
+          "t_start": 4635,
+          "t_end": 4641
+        },
+        {
+          "stem": "BV1uQeV6yEQa_p2_41895987638",
+          "text": "不当然是应该不影响 也不一定 万一重置光环呢",
+          "t_start": 4641,
+          "t_end": 4655
+        },
+        {
+          "stem": "BV1uQeV6yEQa_p2_41895987638",
+          "text": "这是全图光环 和缇缇一样",
+          "t_start": 1337,
+          "t_end": 1362
+        },
+        {
+          "stem": "BV1uQeV6yEQa_p3_41896116862",
+          "text": "阻挡法伤和阻挡平A这个阻挡状态下打一下 有5000每秒的法伤有5000",
+          "t_start": 6265,
+          "t_end": 6287
+        },
+        {
+          "stem": "BV1uQeV6yEQa_p2_41895987638",
+          "text": "他根本打不了居民 他是因为他已经打过了 他已经把居民打倒了",
+          "t_start": 423,
+          "t_end": 438
+        }
+      ],
+      "reason": "说话人是主播。[01:17:15] 提出要验证开技能会不会重置光环，随后进游戏测：dot 在第 3 帧出，第 16 帧开技能，之后出 dot 的帧不变。这是当场实测后的结论，不是前面的猜测。库里和第七批没有相同条目。 跨录播核对：没写模式，会读成机械师在任何关卡都有阻挡法伤。本场复盘的是黑流树海的录像：同一分P 7:03 说「他根本打不了居民 他是因为他已经打过了」，7:18 说「这个藏品真搞笑啊」，流窜居民是黑流树海的内容（库内 qq_expansion:w001923:c01）。「只在黑流树海生效」这一点录播里没有说，依据是 PRTS 机械师页。",
+      "limitations": [
+        "主播没有说开的是几技能，随后念出「攻击力加150%」（[01:20:29]）；其他技能没有说明。",
+        "只听到一次对照（第 16 帧开技能）。",
+        "这项伤害只在黑流树海里有：PRTS 机械师页把它写在「战斗精通Ⅱ」里，限定黑流树海，机械师和召唤物阻挡敌人时都有，进阶后倍率更高（网页资料，不是录播原话）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，reject 0 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

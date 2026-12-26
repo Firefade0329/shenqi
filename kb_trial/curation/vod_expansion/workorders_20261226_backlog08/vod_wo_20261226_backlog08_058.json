@@ -1,0 +1,161 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_058",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p2_41895987638",
+  "bvid": "BV1uQeV6yEQa",
+  "recorded_at": "2026-09-15",
+  "parent_idx": 4,
+  "parent_topic": "机械师开技能不改变dot的出帧，只改变攻击力",
+  "chapter": {
+    "title": "实测机械师开技能是否影响dot帧",
+    "kind": "lecture",
+    "start": 4623,
+    "end": 4839
+  },
+  "window": {
+    "start": 4593,
+    "end": 4869
+  },
+  "source_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1uQeV6yEQa_p2_41895987638:p4:a0:3c057b93",
+      "proposition": "机械师开技能不会改变dot的出帧，只是单纯改变攻击力；实测中dot在三帧时出，在16帧开技能后dot的出帧不变。",
+      "claim_type": "conclusion",
+      "category": "帧时序",
+      "conditions": [
+        "主播没说开的是哪个技能，随后念出“攻击力加150%”"
+      ],
+      "applies_to": "机械师的阻挡dot",
+      "parameters": [
+        {
+          "name": "测试中dot出帧",
+          "value_raw": "三",
+          "value_norm": "3",
+          "unit": "帧",
+          "source_span": "三帧的时候会出dot"
+        },
+        {
+          "name": "测试中开技能的帧",
+          "value_raw": "16",
+          "value_norm": "16",
+          "unit": "帧",
+          "source_span": "16帧开技能"
+        },
+        {
+          "name": "技能攻击力加成",
+          "value_raw": "150",
+          "value_norm": "150",
+          "unit": "百分比",
+          "source_span": "攻击力加150%"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 4772,
+          "end": 4787,
+          "quote": "三帧的时候会出dot"
+        },
+        {
+          "start": 4787,
+          "end": 4807,
+          "quote": "16帧开技能"
+        },
+        {
+          "start": 4807,
+          "end": 4810,
+          "quote": "dot帧不变"
+        },
+        {
+          "start": 4810,
+          "end": 4829,
+          "quote": "单纯的改变攻击力"
+        },
+        {
+          "start": 4829,
+          "end": 4839,
+          "quote": "攻击力加150%"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 4596,
+      "time": "01:16:36",
+      "text": "从这里出现的"
+    },
+    {
+      "t": 4602,
+      "time": "01:16:42",
+      "text": "没有什么问题"
+    },
+    {
+      "t": 4606,
+      "time": "01:16:46",
+      "text": "在机械师开技能之前的话 是这些"
+    },
+    {
+      "t": 4623,
+      "time": "01:17:03",
+      "text": "然后我还需要验证一个"
+    },
+    {
+      "t": 4635,
+      "time": "01:17:15",
+      "text": "机械师开技能对这个帧数的影响"
+    },
+    {
+      "t": 4641,
+      "time": "01:17:21",
+      "text": "不当然是应该不影响 也不一定 万一重置光环呢"
+    },
+    {
+      "t": 4655,
+      "time": "01:17:35",
+      "text": "万一开技能重启光环"
+    },
+    {
+      "t": 4761,
+      "time": "01:19:21",
+      "text": "这个3A比"
+    },
+    {
+      "t": 4772,
+      "time": "01:19:32",
+      "text": "三帧的时候会出dot"
+    },
+    {
+      "t": 4787,
+      "time": "01:19:47",
+      "text": "16帧开技能"
+    },
+    {
+      "t": 4807,
+      "time": "01:20:07",
+      "text": "dot帧不变"
+    },
+    {
+      "t": 4810,
+      "time": "01:20:10",
+      "text": "单纯的改变攻击力"
+    },
+    {
+      "t": 4829,
+      "time": "01:20:29",
+      "text": "攻击力加150%"
+    },
+    {
+      "t": 4839,
+      "time": "01:20:39",
+      "text": "这里是61.12帧开"
+    },
+    {
+      "t": 4859,
+      "time": "01:20:59",
+      "text": "61.12帧开"
+    }
+  ],
+  "source_sha256": "ebd4ae31a77baac2a8db4a545d82c680959f670af65bdef4ef0f0b602cb292ae"
+}

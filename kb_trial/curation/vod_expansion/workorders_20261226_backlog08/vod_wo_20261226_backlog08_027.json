@@ -1,0 +1,83 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_027",
+  "batch": "20261226_backlog08",
+  "stem": "BV1jNt5zWEua_p1_31487627125",
+  "bvid": "BV1jNt5zWEua",
+  "recorded_at": "2025-08-05",
+  "parent_idx": 11,
+  "parent_topic": "星熊二的盾的公转半径",
+  "chapter": {
+    "title": "星熊二盾的公转半径答疑",
+    "kind": "qa",
+    "start": 6004,
+    "end": 6049
+  },
+  "window": {
+    "start": 5974,
+    "end": 6079
+  },
+  "source_file": "transcripts_txt/BV1jNt5zWEua_p1_31487627125.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1jNt5zWEua_p1_31487627125:p11:a0:f4caa8dd",
+      "proposition": "星熊二的盾的公转半径是1.2，主播说之前严格测过",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [
+        "单位主播没有说",
+        "「星熊二」照抄原文，主播没有说明指什么"
+      ],
+      "applies_to": "星熊二的盾",
+      "parameters": [
+        {
+          "name": "公转半径",
+          "value_raw": "1.2",
+          "value_norm": "1.2",
+          "unit": "无",
+          "source_span": "公转半径是1.2"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 6004,
+          "end": 6024,
+          "quote": "问你星熊二的盾是不是1.2 公转半径是1.2"
+        },
+        {
+          "start": 6024,
+          "end": 6049,
+          "quote": "这个之前是严格测过的"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 5978,
+      "time": "01:39:38",
+      "text": "硕果园能打也好打 但问题是要不要打 战斗掉落原石定加50% 那发个财吧"
+    },
+    {
+      "t": 6004,
+      "time": "01:40:04",
+      "text": "调零史莱姆娘单推人说话 问你星熊二的盾是不是1.2 公转半径是1.2"
+    },
+    {
+      "t": 6024,
+      "time": "01:40:24",
+      "text": "这个之前是严格测过的"
+    },
+    {
+      "t": 6049,
+      "time": "01:40:49",
+      "text": "哎不对不对"
+    },
+    {
+      "t": 6057,
+      "time": "01:40:57",
+      "text": "哎你怎么在这个节骨眼上晕了"
+    }
+  ],
+  "source_sha256": "73b101543ccba757f681922d11a6495fecb2812be510172243f248c2f3acab0c"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_043",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "e2e64776b072a92a71fca51668877230f53800ed2403dd7cf26d1da17b6a816a",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿米娅第1A的伤害是先出伤、再减法抗；主播由复盘录像里的6783红字反推得出，计算时补上了屏障的1.4、boss减伤的0.8和法伤的法脆。",
+      "verdict": "pending",
+      "reason": "主播的结论明确（「先出伤再减法抗」），但缺两样：一是没有说明阿米娅是哪个形态、哪个技能；二是算式没有念全。1182×2.44=2884.08，乘屏障1.4、减伤0.8 得3230.2，离6783还差约2.1倍；按 [44:02]「后面都没有这个三倍」补三倍，再乘0.7的法抗系数正好是6783，但0.7对应目标当时30点法抗，本段没有说出，「法伤的法脆」是多少也没有说。同场 p3 [01:49:50] 说「阿米娅这里减了20法抗」，方向一致。"
+    }
+  ],
+  "review_note": "机制有价值，缺形态、技能名和完整算式。"
+}

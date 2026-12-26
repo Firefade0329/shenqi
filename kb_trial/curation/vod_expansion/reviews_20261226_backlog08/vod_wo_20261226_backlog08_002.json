@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_002",
+ "stem": "BV1hL8SznEag_p1_31409504545",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "2be6b448820c924eb89c3fd01cb552ecb02889aa973bcc150e68411e2ea691fb",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "维亚座舱入坑打法里带陷阱师是为了看坐标、对帧：陷阱师的地雷能精确看出敌人在什么时候进入了哪个格子。",
+   "verdict": "reject",
+   "reason": "与库内重复：fc1:其他-3-19#r0（陷阱师严格定义怪的格判）、fc1:帧时序与计时器-17-3#r1（格判的根本是所属格切换的记录）；其余是用陷阱师校对自己计算的用法，第七批工单 050 c02 同样判 reject。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "艾拉也是陷阱师，在维亚座舱入坑打法里同样可以用来看坐标对帧，只要部署到指定高台上就行。",
+   "verdict": "reject",
+   "reason": "弹幕问能不能用艾拉，主播只答「可以用艾拉呀 就是陷阱师」「只要在那个高台上部署下去就行」：高台指画面上的位置，没说是哪一格，也没有当场试，属于摸轴的阵容选择。另外 qq_expansion:w000480:c02 把艾拉列为陷阱师里设置特殊的例外，不能笼统说艾拉和其他陷阱师一样。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

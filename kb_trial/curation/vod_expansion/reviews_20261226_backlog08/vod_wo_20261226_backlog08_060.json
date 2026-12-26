@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_060",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p3_41896116862",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "57c8f32d0282bed141f5e1f2a2774fe8c3c75bf0180b31e0fa08b47c594be660",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播复盘的比赛录像中，火陈的龙撞 boss 一下的伤害被列出两种算法：物伤一侧是 2×3.6、再乘以 1.4、再减去 5000，法伤一侧是 2×0.7",
+      "verdict": "reject",
+      "reason": "这一局的伤害算式，乘数来源没有说，[01:06:00] 前后物伤、法伤又改口「最后好像还是要走五伤」，算式主体也不清楚（闸门 1、4；单纯伤害估算不收）。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}

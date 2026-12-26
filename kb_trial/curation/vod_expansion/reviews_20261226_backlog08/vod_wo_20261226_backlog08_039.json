@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_039",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "36ef423445f6a07dc2ecff13c6d95c2710f0c96e6fba883e0e7873a862441a61",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "EW一次主攻带出的几个余震，命中时吃到的大姨减防层数可能不同（主播举例：两个余震吃到三层，另外两个只吃到两层），所以拿一个余震的伤害直接乘四来算四个余震的总伤害不太合适。",
+      "verdict": "reject",
+      "reason": "说的是这一局伤害核算时不能拿一个余震乘四。「两个吃三层、两个吃两层」是主播用「比如说」举的例子，取决于那一局娜仁图亚（俗称大姨）减防叠层的时间。可复用的部分是余震分批出伤，已由 vod_wo_20261226_backlog08_038 c01 收下。"
+    }
+  ],
+  "review_note": "本局核算方法，不收。"
+}

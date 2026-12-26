@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_033",
+  "batch": "20261226_backlog08",
+  "stem": "BV1jNt5zWEua_p3_31487888499",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "a9686cbc4f18d24429015ff0d56f77e9e3ec645d825eb5aea2128f0c76679a43",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕报的普通版本点化样本（110一点化、98剑刀矛、79月华寒）还不能断言几种结果的出率有明显区别：主播按概率0.3、样本300估算，方差63、标准差8，偏差相对于样本不够大。",
+      "verdict": "reject",
+      "reason": "样本是弹幕报的，主播没有自己测；0.3 的概率和 300 的样本是口头假设，字幕里的算式也很碎（「372十一六十三」「886 14」）。结论是「不能断言有明显区别」，没有得出出率规律，只对这一批样本成立。"
+    }
+  ],
+  "review_note": "一次样本的口头估算，不收。"
+}

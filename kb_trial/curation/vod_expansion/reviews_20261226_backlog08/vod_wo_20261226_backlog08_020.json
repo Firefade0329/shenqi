@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_020",
+ "stem": "BV1jNt5zWEua_p1_31487627125",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "d93f86107139b05751353cb38326afd5fd607f4d2f27638786c653425bb95e50",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "伊桑造成的是法术伤害，主播说的数值是每秒70点",
+   "verdict": "reject",
+   "reason": "「每秒70点」没有练度、技能和加成，只是随口的伤害估算，别人无法复用。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "用伊桑可以解决茶杯头：敌人过来后会被伊桑捆住并被法术伤害打掉",
+   "verdict": "reject",
+   "reason": "主播当时阵容的强度判断（伊桑一捆就没了），「茶杯头」也是弹幕的俗称，不是机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,22 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_049",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "bce5a3af005c0a23d5c41a2c838535ee93fea9e8d7730511f1fde46f95313d02",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "凯尔希的阻挡半径是1.1。",
+      "verdict": "reject",
+      "reason": "库里已有：天猫（即凯尔希·思衡托）起飞的阻挡半径0.8944乘1.23，为1.1001。主播在 BV1GVeb6dEVw_p2 [38:08] 也说过「凯尔希的……1.23倍的起飞倍率」，这里的凯尔希与天猫是同一个单位，1.1 是约数。候选没有写明是凯尔希·思衡托起飞时，单写「凯尔希」还会与基础阻挡半径0.7071混淆。",
+      "duplicate_of": "qq_expansion:w001727:c03"
+    }
+  ],
+  "review_note": "与已有条目重复。"
+}

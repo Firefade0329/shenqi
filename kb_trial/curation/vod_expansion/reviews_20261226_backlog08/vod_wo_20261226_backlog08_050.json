@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_050",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p1_41895657757",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:34Z",
+  "source_sha256": "aed1a91245415e943f674bd1d83e9026b93aa075b9b741ec14c6861f19ab49a4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在主播复盘的boss战里，如果凯尔希撤退，boss直接把杰哥打进词典（字幕原文写法），还会出屏障，屏障有1.4的加伤。",
+      "verdict": "reject",
+      "reason": "说的是那一局如果凯尔希撤退会怎样，是事后的假设，没有实测。boss 没有说名字，「打进词典」指什么、屏障是谁出的都不清楚。"
+    }
+  ],
+  "review_note": "本局假设，不收。"
+}

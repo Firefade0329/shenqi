@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog08_024",
+ "stem": "BV1jNt5zWEua_p1_31487627125",
+ "batch": "20261226_backlog08",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T01:43:25Z",
+ "source_sha256": "658eaade5ca138226e06599906e4c22a3eb97257e2b4a92b8c5a87287e9c3f49",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "地图文件只能看出里面有没有某条路线，看不出宝箱等召唤怪的路线有没有实际投入使用",
+   "verdict": "reject",
+   "reason": "讲怎样读客户端地图文件、文件里能看出什么，属于资源和工具用法，不收。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "召唤怪的路线都写在路线数据里，但map（查地图的工具）不显示召唤怪，也不显示宝箱的路线",
+   "verdict": "reject",
+   "reason": "讲查地图工具（map）显示哪些路线，属于工具用法，而且只是当时的状态。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

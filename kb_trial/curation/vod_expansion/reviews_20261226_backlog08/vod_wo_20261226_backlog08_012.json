@@ -1,0 +1,76 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_012",
+  "stem": "BV1hL8SznEag_p1_31409504545",
+  "batch": "20261226_backlog08",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:43:25Z",
+  "source_sha256": "5db043d96e2e8dca25cb28f708b630ed2d5d67224bfac63a2ce0e5e07fea9488",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "为崖里的酒鬼只有开场20秒有闪避。",
+      "subject": "为崖里的酒鬼",
+      "condition": "界园肉鸽的为崖",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "这些酒鬼居然只有开场20秒有闪避",
+          "t_start": 3420,
+          "t_end": 3435
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1hL8SznEag_p1_31409504545",
+          "text": "哎呀今天素all维亚",
+          "t_start": 39,
+          "t_end": 46
+        },
+        {
+          "stem": "BV1hL8SznEag_p1_31409504545",
+          "text": "否则他会迎头把这个酒鬼全装上去",
+          "t_start": 2349,
+          "t_end": 2360
+        },
+        {
+          "stem": "BV1JotVzfEko_p1_31488016775",
+          "text": "现在我觉得酒鬼也是交 这怎么就是20秒闪避呢",
+          "t_start": 1239,
+          "t_end": 1256
+        },
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "text": "而且会让你这个真正体验一下这个戒园的乐趣",
+          "t_start": 177,
+          "t_end": 202
+        },
+        {
+          "stem": "BV1iFjS65EUs_p3_39344999227",
+          "text": "这是一个维亚的地图",
+          "t_start": 2059,
+          "t_end": 2087
+        }
+      ],
+      "reason": "主播自己说的，拿拳击手的半血闪避作对照，语气确定；几天后的 BV1JotVzfEko_p1 20:39 又提到酒鬼的「20秒闪避」。库内和第六、七批都没有酒鬼闪避的条目。 交审前依据检查：条件「界园肉鸽」在引文和佐证里都看不到，补佐证。 跨录播核对：酒鬼分三波出场，「开场20秒」会被读成只有第一波有闪避。所有录播里只有 BV1hL8SznEag_p1 57:00 和 BV1JotVzfEko_p1 20:39 两处提到，都没说起算点；PRTS 敌人页「酒类爱好者」写的是初始获得100%物理闪避、持续20秒，指每个敌人自己的初始状态。这不是录播原话，只建议写进限制。",
+      "limitations": [
+        "主播凭了解陈述，没有当场实测。",
+        "没有说闪避概率、是物理还是法术闪避，也没有说20秒从开局算还是从每个酒鬼出场算。",
+        "「酒鬼」在 PRTS 的敌人名是「酒类爱好者」，页面写的是初始获得100%物理闪避、持续20秒，按这个说法20秒从每个酒鬼自己出场算起；这是网页资料，不是录播原话。",
+        "「为崖」的官方关卡名是「为崖作伥」（PRTS 关卡页 ISW-SP）。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "敌人拳击手扣到半血时会有闪避。",
+      "verdict": "pending",
+      "reason": "主播只是拿「那些拳击手」作对照。缺：官方敌人名（实体表里有「拳手囚犯」「拳师囚犯」等，无法确定是哪一种），闪避的类型和概率也没有说。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

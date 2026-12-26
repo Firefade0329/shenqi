@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog08_075",
+  "batch": "20261226_backlog08",
+  "stem": "BV1uQeV6yEQa_p3_41896116862",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:41:33Z",
+  "source_sha256": "6b8b8063fe58412b5fc56fdb4c4f230648fe763c2c4633946a1b919731b08374",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播复盘的比赛里，机械师有屏障时伤害为 1.4 倍，机械师的法伤还可以吃到璀璨悲泣",
+      "verdict": "reject",
+      "reason": "主体归错：屏障 1.4 倍不是机械师自带的。同一主播在 BV1UVeV66E7p_p2 [51:18] 说这是「有盾会1.4倍增伤那个东西」，叫「战术背心还是什么」；p1 [41:21]、[01:08:31] 也把同一个 1.4 用在阿米娅和杰哥身上，是这局的藏品加成。屏障加伤类藏品的规则库中已有 qq_expansion:w001875:c01。剩下「法伤还可以吃璀璨悲泣」只有半句，没有说是阻挡法伤还是炸盾法伤，也没有验证，不单独收。"
+    }
+  ],
+  "review_note": "保留 0 条，reject 1 条，pending 0 条；已看引文前后语境，并与库内条目和第七批保留条目查重。"
+}
