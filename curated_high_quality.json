@@ -165527,28 +165527,6 @@
      "source_layers": [
       "official"
      ],
-     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
-     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
-     "recorded_at": "2026-06-24",
-     "quotes": [
-      {
-       "text": "这就是大哥把大哥挤进墙了 直接冲蓝门了",
-       "t_start": 3356,
-       "t_end": 3372,
-       "t_start_upstream": 3356,
-       "t_start_line": 3356,
-       "t_line_label": "55:56"
-      }
-     ],
-     "_upstream_quote": "这就是大哥把大哥挤进墙了 直接冲蓝门了"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p3_40974353533.txt",
      "bvid_stem": "BV1kRbQ6tEG9_p3_40974353533",
      "recorded_at": "2026-08-16",
@@ -165565,7 +165543,7 @@
      "_upstream_quote": "比如说卡墙跳路径点这个东西 这个东西就属于一个防bug的机制啊"
     },
     {
-     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration3",
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration2",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -165587,7 +165565,7 @@
      "_upstream_quote": "他只是完成直接完成了当前的木指令"
     },
     {
-     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration4",
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration3",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -165609,7 +165587,7 @@
      "_upstream_quote": "如果接下来是停驻指令的话 他是要停的呀"
     },
     {
-     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration5",
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration4",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -165629,6 +165607,28 @@
       }
      ],
      "_upstream_quote": "会直接完成当前的移动类路径点"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "如果下一个是传送 就会提前传送",
+       "t_start": 2387,
+       "t_end": 2401,
+       "t_start_upstream": 2387,
+       "t_start_line": 2387,
+       "t_line_label": "39:47"
+      }
+     ],
+     "_upstream_quote": "如果下一个是传送 就会提前传送"
     }
    ],
    "source_files": [
@@ -165649,14 +165649,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播解释李雪问过的现象，原因、过程和结果都有。「蓝本」是「蓝门」的误识，由 55:56「直接冲蓝门了」确认。夹在中间的「先拖一拖」「随便拖」是比赛解说。库内 fc1:寻路-32-9#r1、qq_expansion:w001656:c03 只提到卡墙跳路径点能回到正路或从传送门出来，没有说明路径点会逐个判定完成、最后直冲蓝门。 提交前自查：结论读起来是进墙后不管后面有什么指令都会一路完成到只剩蓝门。主播在别场明确说这样理解不对：BV1TomVBBEK1_p2 40:36「不能理解为拉入不可通行地块后直接进传送门……他只是完成直接完成了当前的木（move）指令」、40:49「如果接下来是停驻指令的话 他是要停的呀」；P12 20:48 也说直接完成的是「当前的移动类路径点」。 交审前依据检查：「直接冲向蓝门」只在本场佐证里，应进引文；「移动类路径点」和「没有停驻、传送指令」只有别场录播支撑，不能写在结论里，移进条件。",
+    "reason": "主播解释李雪问过的现象，原因、过程和结果都有。「蓝本」是「蓝门」的误识，由 55:56「直接冲蓝门了」确认。夹在中间的「先拖一拖」「随便拖」是比赛解说。库内 fc1:寻路-32-9#r1、qq_expansion:w001656:c03 只提到卡墙跳路径点能回到正路或从传送门出来，没有说明路径点会逐个判定完成、最后直冲蓝门。 提交前自查：结论读起来是进墙后不管后面有什么指令都会一路完成到只剩蓝门。主播在别场明确说这样理解不对：BV1TomVBBEK1_p2 40:36「不能理解为拉入不可通行地块后直接进传送门……他只是完成直接完成了当前的木（move）指令」、40:49「如果接下来是停驻指令的话 他是要停的呀」；P12 20:48 也说直接完成的是「当前的移动类路径点」。 交审前依据检查：「直接冲向蓝门」只在本场佐证里，应进引文；「移动类路径点」和「没有停驻、传送指令」只有别场录播支撑，不能写在结论里，移进条件。 PR 18 审核意见：补传送例外的佐证，删掉一句和引文重复的佐证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播解释李雪问过的现象，原因、过程和结果都有。「蓝本」是「蓝门」的误识，由 55:56「直接冲蓝门了」确认。夹在中间的「先拖一拖」「随便拖」是比赛解说。库内 fc1:寻路-32-9#r1、qq_expansion:w001656:c03 只提到卡墙跳路径点能回到正路或从传送门出来，没有说明路径点会逐个判定完成、最后直冲蓝门。 提交前自查：结论读起来是进墙后不管后面有什么指令都会一路完成到只剩蓝门。主播在别场明确说这样理解不对：BV1TomVBBEK1_p2 40:36「不能理解为拉入不可通行地块后直接进传送门……他只是完成直接完成了当前的木（move）指令」、40:49「如果接下来是停驻指令的话 他是要停的呀」；P12 20:48 也说直接完成的是「当前的移动类路径点」。 交审前依据检查：「直接冲向蓝门」只在本场佐证里，应进引文；「移动类路径点」和「没有停驻、传送指令」只有别场录播支撑，不能写在结论里，移进条件。",
+    "reason": "主播解释李雪问过的现象，原因、过程和结果都有。「蓝本」是「蓝门」的误识，由 55:56「直接冲蓝门了」确认。夹在中间的「先拖一拖」「随便拖」是比赛解说。库内 fc1:寻路-32-9#r1、qq_expansion:w001656:c03 只提到卡墙跳路径点能回到正路或从传送门出来，没有说明路径点会逐个判定完成、最后直冲蓝门。 提交前自查：结论读起来是进墙后不管后面有什么指令都会一路完成到只剩蓝门。主播在别场明确说这样理解不对：BV1TomVBBEK1_p2 40:36「不能理解为拉入不可通行地块后直接进传送门……他只是完成直接完成了当前的木（move）指令」、40:49「如果接下来是停驻指令的话 他是要停的呀」；P12 20:48 也说直接完成的是「当前的移动类路径点」。 交审前依据检查：「直接冲向蓝门」只在本场佐证里，应进引文；「移动类路径点」和「没有停驻、传送指令」只有别场录播支撑，不能写在结论里，移进条件。 PR 18 审核意见：补传送例外的佐证，删掉一句和引文重复的佐证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -165833,14 +165833,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播连续几次纠正比赛解说的说法，1:16:36 已先说过“棋子是装置不会被反伤”，语气确定。库内 20261226_backlog05 工单 060:c01 只讲多萝西的地雷，望没有收过。主播 2026 年 2 月在 BV1yaFXz3EYN_p2 30:57 提到有人说望三技能吃反伤，当时按“伤害来源是望”理解，本场改为棋子不吃反伤，以本场为准。 （与第五批统一写作「跟棋」，引文保持原样。） 交审前依据检查：「棋子属于装置」在现有引文里看不到（引文只截到「召唤物」）；同一行后面就有「来源于其是一个装置」。「自己下的棋」也被截掉了。",
+    "reason": "主播连续几次纠正比赛解说的说法，1:16:36 已先说过“棋子是装置不会被反伤”，语气确定。库内 20261226_backlog05 工单 060:c01 只讲多萝西的地雷，望没有收过。主播 2026 年 2 月在 BV1yaFXz3EYN_p2 30:57 提到有人说望三技能吃反伤，当时按“伤害来源是望”理解，本场改为棋子不吃反伤，以本场为准。 （与第五批统一写作「跟棋」，引文保持原样。） 交审前依据检查：「棋子属于装置」在现有引文里看不到（引文只截到「召唤物」）；同一行后面就有「来源于其是一个装置」。「自己下的棋」也被截掉了。 PR 18 审核意见：补上主播更早的相反说法。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播连续几次纠正比赛解说的说法，1:16:36 已先说过“棋子是装置不会被反伤”，语气确定。库内 20261226_backlog05 工单 060:c01 只讲多萝西的地雷，望没有收过。主播 2026 年 2 月在 BV1yaFXz3EYN_p2 30:57 提到有人说望三技能吃反伤，当时按“伤害来源是望”理解，本场改为棋子不吃反伤，以本场为准。 （与第五批统一写作「跟棋」，引文保持原样。） 交审前依据检查：「棋子属于装置」在现有引文里看不到（引文只截到「召唤物」）；同一行后面就有「来源于其是一个装置」。「自己下的棋」也被截掉了。",
+    "reason": "主播连续几次纠正比赛解说的说法，1:16:36 已先说过“棋子是装置不会被反伤”，语气确定。库内 20261226_backlog05 工单 060:c01 只讲多萝西的地雷，望没有收过。主播 2026 年 2 月在 BV1yaFXz3EYN_p2 30:57 提到有人说望三技能吃反伤，当时按“伤害来源是望”理解，本场改为棋子不吃反伤，以本场为准。 （与第五批统一写作「跟棋」，引文保持原样。） 交审前依据检查：「棋子属于装置」在现有引文里看不到（引文只截到「召唤物」）；同一行后面就有「来源于其是一个装置」。「自己下的棋」也被截掉了。 PR 18 审核意见：补上主播更早的相反说法。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -166067,7 +166067,7 @@
    "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_022:c01",
    "claim": "炮车这类模型肩上或顶上标有数字的敌人，数字就是它占用的阻挡数：写三的占三个阻挡数，写四的占四个。",
    "subject": "炮车等模型上标有数字的敌人",
-   "condition": "仙术杯录播画面里的炮车等敌人，模型肩上或顶上标有数字",
+   "condition": "敌人模型的肩上或顶上标有数字",
    "scope": "instance",
    "category": "阻挡",
    "recorded_ym": "2026-06",
@@ -166146,14 +166146,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播专门打开画面给弹幕看证据，挡三和挡四各举一例后给出结论。候选 c02 的炮车是其中挡三的一例，并入本条。 提交前自查：原话是指着画面里的炮车等几个敌人说的（2:19:43「最近的那个炮车 他这不写了个三吗」、2:20:09「三是说明这车挡三」），结论写成泛指「敌人模型」，容易被套到所有敌人上。 交审前依据检查：范围写 universal，条件和限制却只指当时画面里的几个敌人，应收窄为 instance；「炮车」的原话也是本场主播说的，可进引文。",
+    "reason": "主播专门打开画面给弹幕看证据，挡三和挡四各举一例后给出结论。候选 c02 的炮车是其中挡三的一例，并入本条。 提交前自查：原话是指着画面里的炮车等几个敌人说的（2:19:43「最近的那个炮车 他这不写了个三吗」、2:20:09「三是说明这车挡三」），结论写成泛指「敌人模型」，容易被套到所有敌人上。 交审前依据检查：范围写 universal，条件和限制却只指当时画面里的几个敌人，应收窄为 instance；「炮车」的原话也是本场主播说的，可进引文。 PR 18 审核意见：条件里的「仙术杯录播画面里的」是出处，不是前提，删掉。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播专门打开画面给弹幕看证据，挡三和挡四各举一例后给出结论。候选 c02 的炮车是其中挡三的一例，并入本条。 提交前自查：原话是指着画面里的炮车等几个敌人说的（2:19:43「最近的那个炮车 他这不写了个三吗」、2:20:09「三是说明这车挡三」），结论写成泛指「敌人模型」，容易被套到所有敌人上。 交审前依据检查：范围写 universal，条件和限制却只指当时画面里的几个敌人，应收窄为 instance；「炮车」的原话也是本场主播说的，可进引文。",
+    "reason": "主播专门打开画面给弹幕看证据，挡三和挡四各举一例后给出结论。候选 c02 的炮车是其中挡三的一例，并入本条。 提交前自查：原话是指着画面里的炮车等几个敌人说的（2:19:43「最近的那个炮车 他这不写了个三吗」、2:20:09「三是说明这车挡三」），结论写成泛指「敌人模型」，容易被套到所有敌人上。 交审前依据检查：范围写 universal，条件和限制却只指当时画面里的几个敌人，应收窄为 instance；「炮车」的原话也是本场主播说的，可进引文。 PR 18 审核意见：条件里的「仙术杯录播画面里的」是出处，不是前提，删掉。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -167608,14 +167608,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播反驳弹幕「落地减攻小猫就废了」。「监工」「捡工」是「减攻」的误识别。库内只有乘区的通则（vod_wo_vod_b2_287、vod_wo_vod_b2_304），没有落地减攻tag归在哪个乘区。「小猫」是Mon3tr的昵称，见库内 qq_expansion:w000425:c01。 交审前依据检查：主体「落地减攻」在引文里被截掉，只在佐证里，同一行前面就有，延长引文。",
+    "reason": "主播反驳弹幕「落地减攻小猫就废了」。「监工」「捡工」是「减攻」的误识别。库内只有乘区的通则（vod_wo_vod_b2_287、vod_wo_vod_b2_304），没有落地减攻tag归在哪个乘区。「小猫」是Mon3tr的昵称，见库内 qq_expansion:w000425:c01。 交审前依据检查：主体「落地减攻」在引文里被截掉，只在佐证里，同一行前面就有，延长引文。 PR 18 审核意见：写明只指落地后才触发的减攻，避免和局外词条的说法混在一起。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播反驳弹幕「落地减攻小猫就废了」。「监工」「捡工」是「减攻」的误识别。库内只有乘区的通则（vod_wo_vod_b2_287、vod_wo_vod_b2_304），没有落地减攻tag归在哪个乘区。「小猫」是Mon3tr的昵称，见库内 qq_expansion:w000425:c01。 交审前依据检查：主体「落地减攻」在引文里被截掉，只在佐证里，同一行前面就有，延长引文。",
+    "reason": "主播反驳弹幕「落地减攻小猫就废了」。「监工」「捡工」是「减攻」的误识别。库内只有乘区的通则（vod_wo_vod_b2_287、vod_wo_vod_b2_304），没有落地减攻tag归在哪个乘区。「小猫」是Mon3tr的昵称，见库内 qq_expansion:w000425:c01。 交审前依据检查：主体「落地减攻」在引文里被截掉，只在佐证里，同一行前面就有，延长引文。 PR 18 审核意见：写明只指落地后才触发的减攻，避免和局外词条的说法混在一起。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -168966,6 +168966,28 @@
       }
      ],
      "_upstream_quote": "你看慈随行这个活动最根本的还是还是踩地板"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p4_39373309748:vod_wo_20261226_backlog06_056:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p4_39373309748",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "或者是每次拓印生成的操戈加一",
+       "t_start": 4113,
+       "t_end": 4124,
+       "t_start_upstream": 4113,
+       "t_start_line": 4113,
+       "t_line_label": "01:08:33"
+      }
+     ],
+     "_upstream_quote": "或者是每次拓印生成的操戈加一"
     }
    ],
    "source_files": [
@@ -168983,14 +169005,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "同一行前面「煮饺子」是攻略作者的旁白，「先下后上 先左后右」是主播接 [02:19:47] 的问题补上的答案：主播先说「先左还是先右我忘了」，约30秒后给出完整顺序。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文「先下后上 先左后右」看不出说的是什么；「怪的生成顺序」只在佐证里，是主播自己的话，补进引文。「一次拓印」是按当时画面补的，要注明。",
+    "reason": "同一行前面「煮饺子」是攻略作者的旁白，「先下后上 先左后右」是主播接 [02:19:47] 的问题补上的答案：主播先说「先左还是先右我忘了」，约30秒后给出完整顺序。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文「先下后上 先左后右」看不出说的是什么；「怪的生成顺序」只在佐证里，是主播自己的话，补进引文。「一次拓印」是按当时画面补的，要注明。 PR 18 审核意见：条件里的「一次拓印」补佐证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "同一行前面「煮饺子」是攻略作者的旁白，「先下后上 先左后右」是主播接 [02:19:47] 的问题补上的答案：主播先说「先左还是先右我忘了」，约30秒后给出完整顺序。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文「先下后上 先左后右」看不出说的是什么；「怪的生成顺序」只在佐证里，是主播自己的话，补进引文。「一次拓印」是按当时画面补的，要注明。",
+    "reason": "同一行前面「煮饺子」是攻略作者的旁白，「先下后上 先左后右」是主播接 [02:19:47] 的问题补上的答案：主播先说「先左还是先右我忘了」，约30秒后给出完整顺序。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文「先下后上 先左后右」看不出说的是什么；「怪的生成顺序」只在佐证里，是主播自己的话，补进引文。「一次拓印」是按当时画面补的，要注明。 PR 18 审核意见：条件里的「一次拓印」补佐证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -169109,6 +169131,28 @@
       }
      ],
      "_upstream_quote": "你看慈随行这个活动最根本的还是还是踩地板"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p4_39373309748:vod_wo_20261226_backlog06_056:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p4_39373309748",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "或者是每次拓印生成的操戈加一",
+       "t_start": 4113,
+       "t_end": 4124,
+       "t_start_upstream": 4113,
+       "t_start_line": 4113,
+       "t_line_label": "01:08:33"
+      }
+     ],
+     "_upstream_quote": "或者是每次拓印生成的操戈加一"
     }
    ],
    "source_files": [
@@ -169126,14 +169170,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播在攻略视频旁白的间隙说了两次，数值一致；后一句接着讨论自己的寻路程序怎么兼容临时出怪，可以确认说话的人是主播。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「一次拓印」原话没有，是按当时画面补的，限制没有注明。",
+    "reason": "主播在攻略视频旁白的间隙说了两次，数值一致；后一句接着讨论自己的寻路程序怎么兼容临时出怪，可以确认说话的人是主播。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「一次拓印」原话没有，是按当时画面补的，限制没有注明。 PR 18 审核意见：条件里的「一次拓印」补佐证。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播在攻略视频旁白的间隙说了两次，数值一致；后一句接着讨论自己的寻路程序怎么兼容临时出怪，可以确认说话的人是主播。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「一次拓印」原话没有，是按当时画面补的，限制没有注明。",
+    "reason": "主播在攻略视频旁白的间隙说了两次，数值一致；后一句接着讨论自己的寻路程序怎么兼容临时出怪，可以确认说话的人是主播。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：「一次拓印」原话没有，是按当时画面补的，限制没有注明。 PR 18 审核意见：条件里的「一次拓印」补佐证。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -169267,7 +169311,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p4_39373309748:vod_wo_20261226_backlog06_057:c02",
-   "claim": "辞岁行活动的鱼（浪里玄条）在地上时和变成「鱼」字时，都可以吃到操戈的加成。",
+   "claim": "辞岁行活动的鱼（浪里玄条）在地上时和入水后（字形态）都可以吃到操戈的加成。",
    "subject": "鱼（浪里玄条）",
    "condition": "辞岁行活动",
    "scope": "entity_mechanism",
@@ -169354,14 +169398,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "「四形态」「自形态」是「字形态」的误识别，主播在 BV1g3NC6pEFt_p1 也用「鱼的字形态」这个说法。主播回看画面后用「对的对的」确认了一遍；作者旁白的「两种吃法」讲的是吃橘子，没有引用。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文只说「也可以吃」，「操戈的加成」只在同场佐证里，补进引文，否则看不出吃的是什么。",
+    "reason": "「四形态」「自形态」是「字形态」的误识别，主播在 BV1g3NC6pEFt_p1 也用「鱼的字形态」这个说法。主播回看画面后用「对的对的」确认了一遍；作者旁白的「两种吃法」讲的是吃橘子，没有引用。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文只说「也可以吃」，「操戈的加成」只在同场佐证里，补进引文，否则看不出吃的是什么。 PR 18 审核意见：「鱼」不会变成「鱼」字，按原话写成入水后的字形态。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "「四形态」「自形态」是「字形态」的误识别，主播在 BV1g3NC6pEFt_p1 也用「鱼的字形态」这个说法。主播回看画面后用「对的对的」确认了一遍；作者旁白的「两种吃法」讲的是吃橘子，没有引用。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文只说「也可以吃」，「操戈的加成」只在同场佐证里，补进引文，否则看不出吃的是什么。",
+    "reason": "「四形态」「自形态」是「字形态」的误识别，主播在 BV1g3NC6pEFt_p1 也用「鱼的字形态」这个说法。主播回看画面后用「对的对的」确认了一遍；作者旁白的「两种吃法」讲的是吃橘子，没有引用。 提交前自查：专名写错：「浪里悬调」是字幕同音字，敌人表里的正式写法是「浪里玄条」（强化版「浪里玄条·锈」）。引文保持原样。 （涤墨是合约名，它取材的活动叫辞岁行，主播在同场 P4 2:19:33 也这样说，全批统一；引文保持原样。） 交审前依据检查：引文只说「也可以吃」，「操戈的加成」只在同场佐证里，补进引文，否则看不出吃的是什么。 PR 18 审核意见：「鱼」不会变成「鱼」字，按原话写成入水后的字形态。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -170599,28 +170643,6 @@
      "source_layers": [
       "official"
      ],
-     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p12_39345194549.txt",
-     "bvid_stem": "BV1iFjS65EUs_p12_39345194549",
-     "recorded_at": "2026-06-23",
-     "quotes": [
-      {
-       "text": "还必须在路径点的本格 才可以让己的方向和走的方向是完全互逆的 导致误差不会被放大",
-       "t_start": 421,
-       "t_end": 437,
-       "t_start_upstream": 421,
-       "t_start_line": 421,
-       "t_line_label": "07:01"
-      }
-     ],
-     "_upstream_quote": "还必须在路径点的本格 才可以让己的方向和走的方向是完全互逆的 导致误差不会被放大"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_076:c02#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p4_39345128902.txt",
      "bvid_stem": "BV1iFjS65EUs_p4_39345128902",
      "recorded_at": "2026-06-23",
@@ -170637,7 +170659,7 @@
      "_upstream_quote": "由于他上片0.01又太接近 那个就是格子中心"
     },
     {
-     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_076:c02#corroboration3",
+     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_076:c02#corroboration2",
      "status": "resolved_atom",
      "role": "corroboration",
      "source_layers": [
@@ -170675,14 +170697,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "与 c01 正反对照；07:01 讲大群所向图时又说了一遍同样的条件。字幕「己」即挤。 （按 prts_entities.json 的官方名统一写作「海沫」，引文保持字幕原样。） 提交前自查：丢了例外：路径点本身偏离格子中心时，在路径点那一格挤反而会放大坐标差。同批 126/c01、128/c01 就是例子：P3 1:30:23–1:30:39「向下偏0.01格的……挤下之后放大了这个坐标差」；P4 05:23–05:34「在那个路径点罚站的时候 由于他上片0.01……一挤的话就歪了很大」。 交审前依据检查：「只要路径点就设在格子中心」没有本场原话，是由别场录播反推的前提，条件里已写，从结论拿掉；「可以反复挤」引文里没有。",
+    "reason": "与 c01 正反对照；07:01 讲大群所向图时又说了一遍同样的条件。字幕「己」即挤。 （按 prts_entities.json 的官方名统一写作「海沫」，引文保持字幕原样。） 提交前自查：丢了例外：路径点本身偏离格子中心时，在路径点那一格挤反而会放大坐标差。同批 126/c01、128/c01 就是例子：P3 1:30:23–1:30:39「向下偏0.01格的……挤下之后放大了这个坐标差」；P4 05:23–05:34「在那个路径点罚站的时候 由于他上片0.01……一挤的话就歪了很大」。 交审前依据检查：「只要路径点就设在格子中心」没有本场原话，是由别场录播反推的前提，条件里已写，从结论拿掉；「可以反复挤」引文里没有。 PR 18 审核意见：反例出自本场 P3、P4，不是另一场录播，限制改正。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "与 c01 正反对照；07:01 讲大群所向图时又说了一遍同样的条件。字幕「己」即挤。 （按 prts_entities.json 的官方名统一写作「海沫」，引文保持字幕原样。） 提交前自查：丢了例外：路径点本身偏离格子中心时，在路径点那一格挤反而会放大坐标差。同批 126/c01、128/c01 就是例子：P3 1:30:23–1:30:39「向下偏0.01格的……挤下之后放大了这个坐标差」；P4 05:23–05:34「在那个路径点罚站的时候 由于他上片0.01……一挤的话就歪了很大」。 交审前依据检查：「只要路径点就设在格子中心」没有本场原话，是由别场录播反推的前提，条件里已写，从结论拿掉；「可以反复挤」引文里没有。",
+    "reason": "与 c01 正反对照；07:01 讲大群所向图时又说了一遍同样的条件。字幕「己」即挤。 （按 prts_entities.json 的官方名统一写作「海沫」，引文保持字幕原样。） 提交前自查：丢了例外：路径点本身偏离格子中心时，在路径点那一格挤反而会放大坐标差。同批 126/c01、128/c01 就是例子：P3 1:30:23–1:30:39「向下偏0.01格的……挤下之后放大了这个坐标差」；P4 05:23–05:34「在那个路径点罚站的时候 由于他上片0.01……一挤的话就歪了很大」。 交审前依据检查：「只要路径点就设在格子中心」没有本场原话，是由别场录播反推的前提，条件里已写，从结论拿掉；「可以反复挤」引文里没有。 PR 18 审核意见：反例出自本场 P3、P4，不是另一场录播，限制改正。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -173447,7 +173469,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_100:c01",
-   "claim": "寻路中敌人是否进门也按光标坐标判定，不看实体坐标。",
+   "claim": "寻路中敌人是否进门按光标坐标判定，不看实体坐标。",
    "subject": "敌人的进门判定",
    "condition": "敌人处于寻路中",
    "scope": "universal",
@@ -173518,14 +173540,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "踩路径点和踩格子用寻路坐标已有 fc1:伤害结算-13-7#r0 和 qq_expansion:w001580:c05，这里只收进门这一点。避障力用足坐标由同批 135 号 c01 收录。 交审前依据检查：结论限定「寻路中」，引文把同一行最后一句「实体在寻路中是不干活的」截掉了，延长引文。",
+    "reason": "踩路径点和踩格子用寻路坐标已有 fc1:伤害结算-13-7#r0 和 qq_expansion:w001580:c05，这里只收进门这一点。避障力用足坐标由同批 135 号 c01 收录。 交审前依据检查：结论限定「寻路中」，引文把同一行最后一句「实体在寻路中是不干活的」截掉了，延长引文。 PR 18 审核意见：删「也」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "踩路径点和踩格子用寻路坐标已有 fc1:伤害结算-13-7#r0 和 qq_expansion:w001580:c05，这里只收进门这一点。避障力用足坐标由同批 135 号 c01 收录。 交审前依据检查：结论限定「寻路中」，引文把同一行最后一句「实体在寻路中是不干活的」截掉了，延长引文。",
+    "reason": "踩路径点和踩格子用寻路坐标已有 fc1:伤害结算-13-7#r0 和 qq_expansion:w001580:c05，这里只收进门这一点。避障力用足坐标由同批 135 号 c01 收录。 交审前依据检查：结论限定「寻路中」，引文把同一行最后一句「实体在寻路中是不干活的」截掉了，延长引文。 PR 18 审核意见：删「也」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -173858,28 +173880,6 @@
      "source_layers": [
       "official"
      ],
-     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
-     "bvid_stem": "BV1iFjS65EUs_p3_39344999227",
-     "recorded_at": "2026-06-23",
-     "quotes": [
-      {
-       "text": "嗯然后的话由于每三帧判定一次 自己是不是到位置 所以的话又由于无论右边是什么情况 他那个坐标最后到这里都是趋同的",
-       "t_start": 2522,
-       "t_end": 2536,
-       "t_start_upstream": 2522,
-       "t_start_line": 2522,
-       "t_line_label": "42:02"
-      }
-     ],
-     "_upstream_quote": "嗯然后的话由于每三帧判定一次 自己是不是到位置 所以的话又由于无论右边是什么情况 他那个坐标最后到这里都是趋同的"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_110:c01#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p3_31284528562.txt",
      "bvid_stem": "BV1JX8WzFEUU_p3_31284528562",
      "recorded_at": "2025-07-26",
@@ -173912,14 +173912,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播对照程序画出的三条路线讲解。更早的一场（BV1JX8WzFEUU_p3）对这关说过同样的话。库里只有“每三个寻路帧判定一次”，没有“三条避障线”这一推论。 交审前依据检查：结论前半句「坐标已经趋同」和「三帧一次」只有佐证支撑，是同场主播自己说的，加进引文。",
+    "reason": "主播对照程序画出的三条路线讲解。更早的一场（BV1JX8WzFEUU_p3）对这关说过同样的话。库里只有“每三个寻路帧判定一次”，没有“三条避障线”这一推论。 交审前依据检查：结论前半句「坐标已经趋同」和「三帧一次」只有佐证支撑，是同场主播自己说的，加进引文。 PR 18 审核意见：佐证里有一句和引文重复，删掉。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播对照程序画出的三条路线讲解。更早的一场（BV1JX8WzFEUU_p3）对这关说过同样的话。库里只有“每三个寻路帧判定一次”，没有“三条避障线”这一推论。 交审前依据检查：结论前半句「坐标已经趋同」和「三帧一次」只有佐证支撑，是同场主播自己说的，加进引文。",
+    "reason": "主播对照程序画出的三条路线讲解。更早的一场（BV1JX8WzFEUU_p3）对这关说过同样的话。库里只有“每三个寻路帧判定一次”，没有“三条避障线”这一推论。 交审前依据检查：结论前半句「坐标已经趋同」和「三帧一次」只有佐证支撑，是同场主播自己说的，加进引文。 PR 18 审核意见：佐证里有一句和引文重复，删掉。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -175234,7 +175234,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_126:c01",
-   "claim": "矢量突破「一线生机」的四个决斗哥里，左上那个开局罚站的路径点向下偏0.01格；挤他之后这个坐标差被放大，他往下偏，随后避障力又让他往上走了两步。",
+   "claim": "矢量突破「一线生机」的四个决斗哥里，左上那个开局罚站的路径点向下偏0.01格；挤他之后这个坐标差被放大，他往左下偏，随后避障力又让他往上走了两步。",
    "subject": "「一线生机」左上的决斗哥",
    "condition": "矢量突破「一线生机」；挤左上的决斗哥时",
    "scope": "instance",
@@ -175366,14 +175366,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播本人对照演示讲解；关卡名和「触发了下侧的避障」由 P4 开头的佐证引文补足。「避障率」是「避障力」的听错。 交审前依据检查：「左上那个」在引文里没有；「触发下侧的避障」只有 P4（另一分P）的佐证。前者补本卡原文，后者移到限制。",
+    "reason": "主播本人对照演示讲解；关卡名和「触发了下侧的避障」由 P4 开头的佐证引文补足。「避障率」是「避障力」的听错。 交审前依据检查：「左上那个」在引文里没有；「触发下侧的避障」只有 P4（另一分P）的佐证。前者补本卡原文，后者移到限制。 PR 18 审核意见：原话是「左下去了」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播本人对照演示讲解；关卡名和「触发了下侧的避障」由 P4 开头的佐证引文补足。「避障率」是「避障力」的听错。 交审前依据检查：「左上那个」在引文里没有；「触发下侧的避障」只有 P4（另一分P）的佐证。前者补本卡原文，后者移到限制。",
+    "reason": "主播本人对照演示讲解；关卡名和「触发了下侧的避障」由 P4 开头的佐证引文补足。「避障率」是「避障力」的听错。 交审前依据检查：「左上那个」在引文里没有；「触发下侧的避障」只有 P4（另一分P）的佐证。前者补本卡原文，后者移到限制。 PR 18 审核意见：原话是「左下去了」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -175386,8 +175386,8 @@
   },
   {
    "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p4_39345128902:vod_wo_20261226_backlog06_127:c01",
-   "claim": "矢量突破「一线生机」的四个决斗哥，罚站路径点的偏移不一样：左上的右偏0.16格、下偏0.01格，右下的上偏0.01格，中间两个和右上的没有偏移。",
-   "subject": "「一线生机」四个决斗哥的罚站路径点",
+   "claim": "矢量突破「一线生机」的决斗哥，罚站路径点的偏移不一样：左上的右偏0.16格、下偏0.01格，右下的上偏0.01格，其余的没有偏移。",
+   "subject": "「一线生机」决斗哥的罚站路径点",
    "condition": "矢量突破「一线生机」；数据取自地图文件",
    "scope": "instance",
    "category": "寻路",
@@ -175584,14 +175584,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播当场打开地图文件逐个读出，不是估算；「上篇」是「上偏」的听错，开头 0:00 也说这一个是向上0.01。 提交前自查：04:33 紧接着说明光标和实体还有偏移，“对于实体而言的话 还要再左偏0.2”，卡片没有提，容易把右偏0.16当成敌人实体的位置。 交审前依据检查：「数据取自地图文件」和「罚站」在引文、佐证里都看不到，补同场原文；「决斗哥」没有注明是主播叫法。",
+    "reason": "主播当场打开地图文件逐个读出，不是估算；「上篇」是「上偏」的听错，开头 0:00 也说这一个是向上0.01。 提交前自查：04:33 紧接着说明光标和实体还有偏移，“对于实体而言的话 还要再左偏0.2”，卡片没有提，容易把右偏0.16当成敌人实体的位置。 交审前依据检查：「数据取自地图文件」和「罚站」在引文、佐证里都看不到，补同场原文；「决斗哥」没有注明是主播叫法。 PR 18 审核意见：读文件时指到的位置有五个，和「四个」对不上，主体去掉「四个」，中间和右上的合写成「其余」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播当场打开地图文件逐个读出，不是估算；「上篇」是「上偏」的听错，开头 0:00 也说这一个是向上0.01。 提交前自查：04:33 紧接着说明光标和实体还有偏移，“对于实体而言的话 还要再左偏0.2”，卡片没有提，容易把右偏0.16当成敌人实体的位置。 交审前依据检查：「数据取自地图文件」和「罚站」在引文、佐证里都看不到，补同场原文；「决斗哥」没有注明是主播叫法。",
+    "reason": "主播当场打开地图文件逐个读出，不是估算；「上篇」是「上偏」的听错，开头 0:00 也说这一个是向上0.01。 提交前自查：04:33 紧接着说明光标和实体还有偏移，“对于实体而言的话 还要再左偏0.2”，卡片没有提，容易把右偏0.16当成敌人实体的位置。 交审前依据检查：「数据取自地图文件」和「罚站」在引文、佐证里都看不到，补同场原文；「决斗哥」没有注明是主播叫法。 PR 18 审核意见：读文件时指到的位置有五个，和「四个」对不上，主体去掉「四个」，中间和右上的合写成「其余」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
