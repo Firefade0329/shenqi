@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2915,
+ "count": 2918,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -105035,6 +105035,343 @@
       "text": "我们需要89的攻速",
       "time": "01:53:03",
       "t_start": 6783,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01",
+   "text": "涉及对象：缇缇三技能的一次沉睡里一天赋的每秒法术伤害次数\n触发条件：敌人只睡这一次5秒，中途没有被续睡；沉睡开始的时间要专门卡准\n机制：缇缇三技能一次5秒的沉睡里，可以让敌人受到6次一天赋的每秒法术伤害（dot），但条件很苛刻，一般不认为能做到。",
+   "metadata": {
+    "claim": "缇缇三技能一次5秒的沉睡里，可以让敌人受到6次一天赋的每秒法术伤害（dot），但条件很苛刻，一般不认为能做到。",
+    "subject": "缇缇三技能的一次沉睡里一天赋的每秒法术伤害次数",
+    "condition": "敌人只睡这一次5秒，中途没有被续睡；沉睡开始的时间要专门卡准",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=835",
+    "quotes": [
+     {
+      "text": "我测一下一次五秒的睡眠",
+      "time": "13:55",
+      "t_start": 835,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "可以做到六次dot 但是条件很苛刻 一般我们不认为可以做到",
+      "time": "15:28",
+      "t_start": 928,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能旧日绽放",
+      "time": "11:33",
+      "t_start": 693,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "旧日绽放37技力",
+      "time": "16:21",
+      "t_start": 981,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "沉睡五秒",
+      "time": "16:32",
+      "t_start": 992,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对这个天赋一是不管技能的",
+      "time": "05:10",
+      "t_start": 310,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+      "time": "45:21",
+      "t_start": 2721,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是26帧出刀的 那我就应该24帧挂上去",
+      "time": "14:19",
+      "t_start": 859,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01",
+   "text": "涉及对象：缇缇三技能的沉睡传染范围\n触发条件：敌人在缇缇三技能期间醒来，向周围传染沉睡时；中点判定指看周围敌人的坐标是否在半径内\n机制：缇缇三技能里，先醒来的敌人把沉睡传染给周围敌人时，传染范围是半径1.5格，按中点判定。",
+   "metadata": {
+    "claim": "缇缇三技能里，先醒来的敌人把沉睡传染给周围敌人时，传染范围是半径1.5格，按中点判定。",
+    "subject": "缇缇三技能的沉睡传染范围",
+    "condition": "敌人在缇缇三技能期间醒来，向周围传染沉睡时；中点判定指看周围敌人的坐标是否在半径内",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=1226",
+    "quotes": [
+     {
+      "text": "终点判定1.5的中点判定",
+      "time": "20:26",
+      "t_start": 1226,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "1.5终点判定",
+      "time": "22:24",
+      "t_start": 1344,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "1.5半径内终点判定",
+      "time": "22:38",
+      "t_start": 1358,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是因为一号先醒 他会传染给2号",
+      "time": "01:35:41",
+      "t_start": 5741,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我现在假设一二之间的距离小于1.5",
+      "time": "01:35:25",
+      "t_start": 5725,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个传染",
+      "time": "16:13",
+      "t_start": 973,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "1.5半径",
+      "time": "16:27",
+      "t_start": 987,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三技能旧日绽放",
+      "time": "11:33",
+      "t_start": 693,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人",
+      "time": "20:57",
+      "t_start": 1257,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "PRTS那个所谓的终点判定的描述 终点天然的带有一种让人望文生义",
+      "time": "44:09",
+      "t_start": 2649,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "理解为他是怪物的中心",
+      "time": "44:24",
+      "t_start": 2664,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "一般讲的终点判定指的都是实体坐标判定",
+      "time": "49:00",
+      "t_start": 2940,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的传染是除该敌人外 仇恨最高的单位施加沉睡",
+      "time": "01:32:04",
+      "t_start": 5524,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01",
+   "text": "涉及对象：M3（Mon3tr）跳船时，船（敌人「托生莲座」）的移动碰撞与M3跳跃的结算顺序\n触发条件：关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；船的移动碰撞与M3的跳跃在同一帧结算时\n机制：M3跳船时，同一帧里固定是船先移动并结算碰撞，M3的跳跃后结算，和M3的部署先后无关；M3比船先创建，也不能抢在船移动之前跳。",
+   "metadata": {
+    "claim": "M3跳船时，同一帧里固定是船先移动并结算碰撞，M3的跳跃后结算，和M3的部署先后无关；M3比船先创建，也不能抢在船移动之前跳。",
+    "subject": "M3（Mon3tr）跳船时，船（敌人「托生莲座」）的移动碰撞与M3跳跃的结算顺序",
+    "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；船的移动碰撞与M3的跳跃在同一帧结算时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-08",
+    "source_url": "https://www.bilibili.com/video/BV1zAimBpEc4?p=1&t=1375",
+    "quotes": [
+     {
+      "text": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算",
+      "time": "22:55",
+      "t_start": 1375,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "即使我先创建 也不能先跳",
+      "time": "19:31",
+      "t_start": 1171,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是说敌人的移动碰撞和M3的跳船 到底是谁先结算",
+      "time": "21:21",
+      "t_start": 1281,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3晚部署会不会产生同帧不一样的结果",
+      "time": "21:43",
+      "t_start": 1303,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "跳船是哪个东西 就是M3跳船啊",
+      "time": "02:05:19",
+      "t_start": 7519,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是如果我M3先创建和M3后创建 是有没有区别",
+      "time": "14:28",
+      "t_start": 868,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对这次是后创建",
+      "time": "17:16",
+      "t_start": 1036,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后正好现在那个引航者有个船嘛",
+      "time": "02:24:12",
+      "t_start": 8652,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+      "time": "20:33",
+      "t_start": 1233,
+      "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "兽法跳船",
+      "time": "49:52",
+      "t_start": 2992,
       "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
       "window_id": null,
       "citation_status": "resolved_atom",

@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2915,
+ "entry_count": 2918,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2915,
+  "released": 2918,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1527,
+  "vod_expansion_reverified": 1530,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -924,6 +924,7 @@
    "20261226_gapfill05": 19,
    "20261226_gapfill06": 11,
    "20261226_gapfill07": 4,
+   "20261226_gapfill08": 3,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1698,6 +1699,18 @@
    "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_gapfill07 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_gapfill08": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill08.json",
+  "manifest_status": "approved",
+  "appended": 3,
+  "entry_ids": [
+   "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01",
+   "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01",
+   "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_gapfill08 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -230155,6 +230168,722 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill07/vod_wo_20261226_gapfill07_019.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill07.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01",
+   "claim": "缇缇三技能一次5秒的沉睡里，可以让敌人受到6次一天赋的每秒法术伤害（dot），但条件很苛刻，一般不认为能做到。",
+   "subject": "缇缇三技能的一次沉睡里一天赋的每秒法术伤害次数",
+   "condition": "敌人只睡这一次5秒，中途没有被续睡；沉睡开始的时间要专门卡准",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "我测一下一次五秒的睡眠",
+       "t_start": 835,
+       "t_end": 846,
+       "t_start_upstream": 835,
+       "t_start_line": 835,
+       "t_line_label": "13:55"
+      },
+      {
+       "text": "可以做到六次dot 但是条件很苛刻 一般我们不认为可以做到",
+       "t_start": 928,
+       "t_end": 968,
+       "t_start_upstream": 928,
+       "t_start_line": 928,
+       "t_line_label": "15:28"
+      }
+     ],
+     "_upstream_quote": "我测一下一次五秒的睡眠"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+     "bvid_stem": "BV17WquBEEdX_p2_35235760100",
+     "recorded_at": "2026-01-07",
+     "quotes": [
+      {
+       "text": "三技能旧日绽放",
+       "t_start": 693,
+       "t_end": 698,
+       "t_start_upstream": 693,
+       "t_start_line": 693,
+       "t_line_label": "11:33"
+      }
+     ],
+     "_upstream_quote": "三技能旧日绽放"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p1_35288975300",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "旧日绽放37技力",
+       "t_start": 981,
+       "t_end": 986,
+       "t_start_upstream": 981,
+       "t_start_line": 981,
+       "t_line_label": "16:21"
+      }
+     ],
+     "_upstream_quote": "旧日绽放37技力"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p1_35288975300",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "沉睡五秒",
+       "t_start": 992,
+       "t_end": 1026,
+       "t_start_upstream": 992,
+       "t_start_line": 992,
+       "t_line_label": "16:32"
+      }
+     ],
+     "_upstream_quote": "沉睡五秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+     "bvid_stem": "BV17WquBEEdX_p2_35235760100",
+     "recorded_at": "2026-01-07",
+     "quotes": [
+      {
+       "text": "对这个天赋一是不管技能的",
+       "t_start": 310,
+       "t_end": 318,
+       "t_start_upstream": 310,
+       "t_start_line": 310,
+       "t_line_label": "05:10"
+      }
+     ],
+     "_upstream_quote": "对这个天赋一是不管技能的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+     "bvid_stem": "BV17WquBEEdX_p2_35235760100",
+     "recorded_at": "2026-01-07",
+     "quotes": [
+      {
+       "text": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+       "t_start": 2721,
+       "t_end": 2737,
+       "t_start_upstream": 2721,
+       "t_start_line": 2721,
+       "t_line_label": "45:21"
+      }
+     ],
+     "_upstream_quote": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_001:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "他是26帧出刀的 那我就应该24帧挂上去",
+       "t_start": 859,
+       "t_end": 864,
+       "t_start_upstream": 859,
+       "t_start_line": 859,
+       "t_line_label": "14:19"
+      }
+     ],
+     "_upstream_quote": "他是26帧出刀的 那我就应该24帧挂上去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+    "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+    "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill08",
+    "stem": "BV1qArGBPEQ8_p2_35297037660",
+    "workorder_id": "vod_wo_20261226_gapfill08_001",
+    "trial_doc_id": "vod_wo_20261226_gapfill08_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先说计算上可行（13:55），再专门卡沉睡开始的时间实测，逐次数到第六次后确认「可以做到」。「六次条」「出刀」都是「dot」的听写错，15:28 写的就是「六次dot」。「又一次轰炸」是三技能的起床伤害，说明这一次沉睡到这里结束。库内 vod_wo_20261226_backlog11_050:c01 只有一次沉睡5秒，051:c01 只有每秒伤害不需要开技能，都没有次数；待入库的 gapfill03_017:c01 讲的是 dot 在开技能后26帧出，不重复。 交审前依据检查：「每秒」「法术伤害」只见于宣传视频旁白，主播这里只说「dot」，限制没有交代。其余四点（方向、例外、主语、专名）已核，没有问题。 提交前自查：条件里的出处说明移到限制。 漏段第七批退回后自查：写明第26帧从哪里算起，和库内第三批的卡片对上。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先说计算上可行（13:55），再专门卡沉睡开始的时间实测，逐次数到第六次后确认「可以做到」。「六次条」「出刀」都是「dot」的听写错，15:28 写的就是「六次dot」。「又一次轰炸」是三技能的起床伤害，说明这一次沉睡到这里结束。库内 vod_wo_20261226_backlog11_050:c01 只有一次沉睡5秒，051:c01 只有每秒伤害不需要开技能，都没有次数；待入库的 gapfill03_017:c01 讲的是 dot 在开技能后26帧出，不重复。 交审前依据检查：「每秒」「法术伤害」只见于宣传视频旁白，主播这里只说「dot」，限制没有交代。其余四点（方向、例外、主语、专名）已核，没有问题。 提交前自查：条件里的出处说明移到限制。 漏段第七批退回后自查：写明第26帧从哪里算起，和库内第三批的卡片对上。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill08/vod_wo_20261226_gapfill08_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01",
+   "claim": "缇缇三技能里，先醒来的敌人把沉睡传染给周围敌人时，传染范围是半径1.5格，按中点判定。",
+   "subject": "缇缇三技能的沉睡传染范围",
+   "condition": "敌人在缇缇三技能期间醒来，向周围传染沉睡时；中点判定指看周围敌人的坐标是否在半径内",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "终点判定1.5的中点判定",
+       "t_start": 1226,
+       "t_end": 1233,
+       "t_start_upstream": 1226,
+       "t_start_line": 1226,
+       "t_line_label": "20:26"
+      },
+      {
+       "text": "1.5终点判定",
+       "t_start": 1344,
+       "t_end": 1358,
+       "t_start_upstream": 1344,
+       "t_start_line": 1344,
+       "t_line_label": "22:24"
+      },
+      {
+       "text": "1.5半径内终点判定",
+       "t_start": 1358,
+       "t_end": 1371,
+       "t_start_upstream": 1358,
+       "t_start_line": 1358,
+       "t_line_label": "22:38"
+      },
+      {
+       "text": "但是因为一号先醒 他会传染给2号",
+       "t_start": 5741,
+       "t_end": 5753,
+       "t_start_upstream": 5741,
+       "t_start_line": 5741,
+       "t_line_label": "01:35:41"
+      },
+      {
+       "text": "我现在假设一二之间的距离小于1.5",
+       "t_start": 5725,
+       "t_end": 5735,
+       "t_start_upstream": 5725,
+       "t_start_line": 5725,
+       "t_line_label": "01:35:25"
+      }
+     ],
+     "_upstream_quote": "终点判定1.5的中点判定"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "这个传染",
+       "t_start": 973,
+       "t_end": 987,
+       "t_start_upstream": 973,
+       "t_start_line": 973,
+       "t_line_label": "16:13"
+      }
+     ],
+     "_upstream_quote": "这个传染"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "1.5半径",
+       "t_start": 987,
+       "t_end": 992,
+       "t_start_upstream": 987,
+       "t_start_line": 987,
+       "t_line_label": "16:27"
+      }
+     ],
+     "_upstream_quote": "1.5半径"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+     "bvid_stem": "BV17WquBEEdX_p2_35235760100",
+     "recorded_at": "2026-01-07",
+     "quotes": [
+      {
+       "text": "三技能旧日绽放",
+       "t_start": 693,
+       "t_end": 698,
+       "t_start_upstream": 693,
+       "t_start_line": 693,
+       "t_line_label": "11:33"
+      }
+     ],
+     "_upstream_quote": "三技能旧日绽放"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+     "bvid_stem": "BV17WquBEEdX_p2_35235760100",
+     "recorded_at": "2026-01-07",
+     "quotes": [
+      {
+       "text": "技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人",
+       "t_start": 1257,
+       "t_end": 1270,
+       "t_start_upstream": 1257,
+       "t_start_line": 1257,
+       "t_line_label": "20:57"
+      }
+     ],
+     "_upstream_quote": "技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "PRTS那个所谓的终点判定的描述 终点天然的带有一种让人望文生义",
+       "t_start": 2649,
+       "t_end": 2664,
+       "t_start_upstream": 2649,
+       "t_start_line": 2649,
+       "t_line_label": "44:09"
+      }
+     ],
+     "_upstream_quote": "PRTS那个所谓的终点判定的描述 终点天然的带有一种让人望文生义"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "理解为他是怪物的中心",
+       "t_start": 2664,
+       "t_end": 2677,
+       "t_start_upstream": 2664,
+       "t_start_line": 2664,
+       "t_line_label": "44:24"
+      }
+     ],
+     "_upstream_quote": "理解为他是怪物的中心"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "一般讲的终点判定指的都是实体坐标判定",
+       "t_start": 2940,
+       "t_end": 2954,
+       "t_start_upstream": 2940,
+       "t_start_line": 2940,
+       "t_line_label": "49:00"
+      }
+     ],
+     "_upstream_quote": "一般讲的终点判定指的都是实体坐标判定"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill08_002:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "他的传染是除该敌人外 仇恨最高的单位施加沉睡",
+       "t_start": 5524,
+       "t_end": 5532,
+       "t_start_upstream": 5524,
+       "t_start_line": 5524,
+       "t_line_label": "01:32:04"
+      }
+     ],
+     "_upstream_quote": "他的传染是除该敌人外 仇恨最高的单位施加沉睡"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+    "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill08",
+    "stem": "BV1qArGBPEQ8_p2_35297037660",
+    "workorder_id": "vod_wo_20261226_gapfill08_002",
+    "trial_doc_id": "vod_wo_20261226_gapfill08_002",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播专门测传染半径，看到有敌人爆炸后没有传染，前后三次给出同一结论。「终点判定」是「中点判定」的听写错：20:26 同一行里就写出了「中点判定」；主播在 BV1qReG6XE6W P1 44:09–44:58 说这个词会让人望文生义理解成怪物的「中心」，49:00 说一般指实体坐标判定；BV1RopJzsEZn P1 28:51–29:10 讲酒神溅射时也是同样写法，并说明不看碰撞箱。库内 qq_expansion:w000901:c01 同样把中点判定解释为判定敌人坐标。1.5 的单位按地图格计。库内 fc1:索敌-28-6#r0 只讲传染给仇恨最高的单位，没有范围。 交审前依据检查：「醒来的敌人传染给周围敌人」引文里没有，本场[5741秒]有原话，补进引文；「看周围敌人的坐标」只见于另一场录播，移到条件。自查：主播同场说传染只给仇恨最高的一个单位，原卡会读成半径内全部传染，补限制。 跨录播核对：限制里「按他在别场的说法写的」没写是哪一场：是佐证里的 BV1qReG6XE6W P1（2026-09-12，00:44:09–00:49:00）。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播专门测传染半径，看到有敌人爆炸后没有传染，前后三次给出同一结论。「终点判定」是「中点判定」的听写错：20:26 同一行里就写出了「中点判定」；主播在 BV1qReG6XE6W P1 44:09–44:58 说这个词会让人望文生义理解成怪物的「中心」，49:00 说一般指实体坐标判定；BV1RopJzsEZn P1 28:51–29:10 讲酒神溅射时也是同样写法，并说明不看碰撞箱。库内 qq_expansion:w000901:c01 同样把中点判定解释为判定敌人坐标。1.5 的单位按地图格计。库内 fc1:索敌-28-6#r0 只讲传染给仇恨最高的单位，没有范围。 交审前依据检查：「醒来的敌人传染给周围敌人」引文里没有，本场[5741秒]有原话，补进引文；「看周围敌人的坐标」只见于另一场录播，移到条件。自查：主播同场说传染只给仇恨最高的一个单位，原卡会读成半径内全部传染，补限制。 跨录播核对：限制里「按他在别场的说法写的」没写是哪一场：是佐证里的 BV1qReG6XE6W P1（2026-09-12，00:44:09–00:49:00）。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill08/vod_wo_20261226_gapfill08_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill08.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01",
+   "claim": "M3跳船时，同一帧里固定是船先移动并结算碰撞，M3的跳跃后结算，和M3的部署先后无关；M3比船先创建，也不能抢在船移动之前跳。",
+   "subject": "M3（Mon3tr）跳船时，船（敌人「托生莲座」）的移动碰撞与M3跳跃的结算顺序",
+   "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；船的移动碰撞与M3的跳跃在同一帧结算时",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-01",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算",
+       "t_start": 1375,
+       "t_end": 1385,
+       "t_start_upstream": 1375,
+       "t_start_line": 1375,
+       "t_line_label": "22:55"
+      },
+      {
+       "text": "即使我先创建 也不能先跳",
+       "t_start": 1171,
+       "t_end": 1181,
+       "t_start_upstream": 1171,
+       "t_start_line": 1171,
+       "t_line_label": "19:31"
+      },
+      {
+       "text": "就是说敌人的移动碰撞和M3的跳船 到底是谁先结算",
+       "t_start": 1281,
+       "t_end": 1303,
+       "t_start_upstream": 1281,
+       "t_start_line": 1281,
+       "t_line_label": "21:21"
+      },
+      {
+       "text": "M3晚部署会不会产生同帧不一样的结果",
+       "t_start": 1303,
+       "t_end": 1318,
+       "t_start_upstream": 1303,
+       "t_start_line": 1303,
+       "t_line_label": "21:43"
+      }
+     ],
+     "_upstream_quote": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "跳船是哪个东西 就是M3跳船啊",
+       "t_start": 7519,
+       "t_end": 7524,
+       "t_start_upstream": 7519,
+       "t_start_line": 7519,
+       "t_line_label": "02:05:19"
+      }
+     ],
+     "_upstream_quote": "跳船是哪个东西 就是M3跳船啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "就是如果我M3先创建和M3后创建 是有没有区别",
+       "t_start": 868,
+       "t_end": 914,
+       "t_start_upstream": 868,
+       "t_start_line": 868,
+       "t_line_label": "14:28"
+      }
+     ],
+     "_upstream_quote": "就是如果我M3先创建和M3后创建 是有没有区别"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "对这次是后创建",
+       "t_start": 1036,
+       "t_end": 1051,
+       "t_start_upstream": 1036,
+       "t_start_line": 1036,
+       "t_line_label": "17:16"
+      }
+     ],
+     "_upstream_quote": "对这次是后创建"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "然后正好现在那个引航者有个船嘛",
+       "t_start": 8652,
+       "t_end": 8666,
+       "t_start_upstream": 8652,
+       "t_start_line": 8652,
+       "t_line_label": "02:24:12"
+      }
+     ],
+     "_upstream_quote": "然后正好现在那个引航者有个船嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+     "bvid_stem": "BV1zAimBpEc4_p1_35250375861",
+     "recorded_at": "2026-01-08",
+     "quotes": [
+      {
+       "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+       "t_start": 1233,
+       "t_end": 1241,
+       "t_start_upstream": 1233,
+       "t_start_line": 1233,
+       "t_line_label": "20:33"
+      }
+     ],
+     "_upstream_quote": "这个跳船没什么不同 只是比肉鸽的好哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill08:BV1zAimBpEc4_p1_35250375861:vod_wo_20261226_gapfill08_004:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "兽法跳船",
+       "t_start": 2992,
+       "t_end": 3006,
+       "t_start_upstream": 2992,
+       "t_start_line": 2992,
+       "t_line_label": "49:52"
+      }
+     ],
+     "_upstream_quote": "兽法跳船"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill08",
+    "stem": "BV1zAimBpEc4_p1_35250375861",
+    "workorder_id": "vod_wo_20261226_gapfill08_004",
+    "trial_doc_id": "vod_wo_20261226_gapfill08_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill08.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播专门测这个问题，M3先创建和后创建两种情况都试了，最后用「那就是了」下结论。「先创建」「后创建」没有说相对谁，按 21:21 问的是敌人和M3谁先结算，理解为相对船而言。库内搜「跳船」「船 移动 碰撞 结算」没有相同条目；待入库的 gapfill05_025:c02 只把这句话当佐证，没有单独收成结论。结论也能解释 gapfill05_024:c01（早一帧不行）和 025:c02（碰撞帧当帧可以跳）。 交审前依据检查：「同一帧里」引文里没有，补主播说明测试目的的两句。四点自查：先后方向与原话一致，例外和主语没有问题。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。限制里「没有找到对应的正式名」已能补上。 漏段第七批退回后自查：主播在别的录播里说过「托生莲座」这个名字，只是没有和「船」对上，改成「本场没有说出官方名」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播专门测这个问题，M3先创建和后创建两种情况都试了，最后用「那就是了」下结论。「先创建」「后创建」没有说相对谁，按 21:21 问的是敌人和M3谁先结算，理解为相对船而言。库内搜「跳船」「船 移动 碰撞 结算」没有相同条目；待入库的 gapfill05_025:c02 只把这句话当佐证，没有单独收成结论。结论也能解释 gapfill05_024:c01（早一帧不行）和 025:c02（碰撞帧当帧可以跳）。 交审前依据检查：「同一帧里」引文里没有，补主播说明测试目的的两句。四点自查：先后方向与原话一致，例外和主语没有问题。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。限制里「没有找到对应的正式名」已能补上。 漏段第七批退回后自查：主播在别的录播里说过「托生莲座」这个名字，只是没有和「船」对上，改成「本场没有说出官方名」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill08：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill08/vod_wo_20261226_gapfill08_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill08.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },
