@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2918,
+ "count": 2922,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -66161,6 +66161,151 @@
    }
   },
   {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_045:c01",
+   "text": "涉及对象：M3（Mon3tr）跨过落地后第10秒的那次普攻\n触发条件：弧光，算上合约tag，除M3自身外没有其他攻速加成；M3跳回落地后第32帧第一次索敌，第一口奶自己；攻速在第一口奶到之前是0.45，之后到落地后第10秒（300帧）为0.67，再往后为0.97；攻击冷却按100攻速算是85.5帧\n机制：弧光中，M3（Mon3tr）跳回落地后在第297帧索敌的那次普攻，攻击间隔是91帧：前3帧还在落地后的前10秒内，冷却按0.67攻速消耗；之后的88帧按0.97攻速计算。",
+   "metadata": {
+    "claim": "弧光中，M3（Mon3tr）跳回落地后在第297帧索敌的那次普攻，攻击间隔是91帧：前3帧还在落地后的前10秒内，冷却按0.67攻速消耗；之后的88帧按0.97攻速计算。",
+    "subject": "M3（Mon3tr）跨过落地后第10秒的那次普攻",
+    "condition": "弧光，算上合约tag，除M3自身外没有其他攻速加成；M3跳回落地后第32帧第一次索敌，第一口奶自己；攻速在第一口奶到之前是0.45，之后到落地后第10秒（300帧）为0.67，再往后为0.97；攻击冷却按100攻速算是85.5帧",
+    "category": "帧时序",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=5746",
+    "quotes": [
+     {
+      "text": "这一下有三帧在前十秒 你看这一下的结束时间是297 有三帧是在这个0.67攻速 剩下的在0.97攻速 所以他才是91",
+      "time": "01:35:46",
+      "t_start": 5746,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "91是前三帧在那个0.67攻速后 后面都是0.97攻速",
+      "time": "01:37:50",
+      "t_start": 5870,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以的话三帧吃到了就是67攻速 后面的话有88帧吃到97攻速",
+      "time": "01:38:19",
+      "t_start": 5899,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "分段计算的是冷却时间",
+      "time": "01:39:07",
+      "t_start": 5947,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后这一次他是在297帧索敌",
+      "time": "01:32:36",
+      "t_start": 5556,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "M3跳回去之后多久能回到15季里来",
+      "time": "01:26:50",
+      "t_start": 5210,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "湖光吧就湖光吧",
+      "time": "01:27:41",
+      "t_start": 5261,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对算上合约tag 不考虑其他任何加成 只有M3自己纯靠自己 然后的话假设他第一口是奶自己",
+      "time": "01:27:48",
+      "t_start": 5268,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "首先是常态 最高攻速有0.97攻速对吧 然后的话是前十秒有0.67攻速",
+      "time": "01:28:06",
+      "t_start": 5286,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后是D1A之前有0.45445组吧",
+      "time": "01:28:06",
+      "t_start": 5286,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是前摇落地32帧 第一次索敌 然后是D1AD1A的动画长度 毫无疑问是85帧 从冷却上计算的话是85.5",
+      "time": "01:28:49",
+      "t_start": 5329,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后奶自己是两帧20帧 20×0.45",
+      "time": "01:29:11",
+      "t_start": 5351,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后从这里开始 他越过300帧大关",
+      "time": "01:31:23",
+      "t_start": 5483,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是冷却的流失是每帧实时的计算的",
+      "time": "01:45:39",
+      "t_start": 6339,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
    "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c01",
    "text": "涉及对象：M3（Mon3tr）和伊内丝的攻速加成\n触发条件：M3 或伊内丝在攻击中触发自身攻速加成时\n机制：M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
    "metadata": {
@@ -77565,6 +77710,64 @@
    }
   },
   {
+   "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p5_39373637651:vod_wo_20261226_backlog06_069:c02",
+   "text": "涉及对象：云中墨贼（飞贼）\n触发条件：对云中墨贼施加推力时\n机制：云中墨贼（飞贼）的重量虽然是0，但它属于飞行单位，不能被推动。",
+   "metadata": {
+    "claim": "云中墨贼（飞贼）的重量虽然是0，但它属于飞行单位，不能被推动。",
+    "subject": "云中墨贼（飞贼）",
+    "condition": "对云中墨贼施加推力时",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-06-24",
+    "source_url": "https://www.bilibili.com/video/BV1Q1jo6dEG8?p=5&t=639",
+    "quotes": [
+     {
+      "text": "墨贼零中唉 可惜是飞贼 不能被推正经的飞行单位",
+      "time": "10:39",
+      "t_start": 639,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p5_39373637651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他自己无法进行失衡移动 但是可以由角色控制器移动 也就是飞机 它可以由寻路移动",
+      "time": "05:46",
+      "t_start": 346,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "飞机可以直接在墙体上进入失衡状态 不会被挤出来",
+      "time": "07:24",
+      "t_start": 444,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p6_39373638146.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "查了一下那个涤墨的云中墨贼是吧 他们虽然都是正经的飞行敌人",
+      "time": "01:11:42",
+      "t_start": 4302,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
    "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p6_39373638146:vod_wo_20261226_backlog06_070:c01",
    "text": "涉及对象：操戈给其他敌人的增益\n触发条件：操戈给其他敌人附加增益时\n机制：涤墨的操戈（兵字生成的小兵）给其他敌人的增益是加攻击力、防御力和法术抗性，不加生命值。",
    "metadata": {
@@ -79810,6 +80013,155 @@
       "time": "02:12:51",
       "t_start": 7971,
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02",
+   "text": "涉及对象：被红眩晕的敌人\n触发条件：施加眩晕的红比敌人后创建；第0秒第0帧部署红，敌人第1帧被晕住\n机制：红比敌人后创建时，以部署红为第0秒第0帧，敌人在第1帧被晕住：晕住的这一帧，敌人还可以索敌；而在眩晕的最后一帧（标称眩晕N秒时，就是第N秒第3帧），敌人不可以索敌。",
+   "metadata": {
+    "claim": "红比敌人后创建时，以部署红为第0秒第0帧，敌人在第1帧被晕住：晕住的这一帧，敌人还可以索敌；而在眩晕的最后一帧（标称眩晕N秒时，就是第N秒第3帧），敌人不可以索敌。",
+    "subject": "被红眩晕的敌人",
+    "condition": "施加眩晕的红比敌人后创建；第0秒第0帧部署红，敌人第1帧被晕住",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-06-23",
+    "source_url": "https://www.bilibili.com/video/BV1iFjS65EUs?p=3&t=4144",
+    "quotes": [
+     {
+      "text": "一可以索敌三的话是就是0S1帧到5S3帧 其中0S1帧是可以索敌的 5S3帧是不可以索敌的",
+      "time": "01:09:04",
+      "t_start": 4144,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是零部署红 然后一晕到三 它就会变成四索敌",
+      "time": "01:11:06",
+      "t_start": 4266,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为红是红 是一帧晕的",
+      "time": "01:08:12",
+      "t_start": 4092,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是从一晕到三",
+      "time": "01:08:50",
+      "t_start": 4130,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+      "time": "29:49",
+      "t_start": 1789,
+      "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_119:c02",
+   "text": "涉及对象：被红眩晕的敌人的避障冷却\n触发条件：施加眩晕的红比敌人后创建；敌人在高台格里，要等到避障判定才会开始走；第29帧刚好轮到避障判定\n机制：红比敌人后创建时，敌人被红晕住的那一帧，应该仍会消耗一帧避障冷却。例如第28帧部署红、第29帧晕住敌人，眩晕持续到标称秒数过后那一秒的第1帧：第29帧消耗一帧，之后到第1帧都不消耗，第29帧与醒来后的头两帧（帧号2、3）拼成三帧一组，敌人在帧号为4的那一帧判定避障、开始走。",
+   "metadata": {
+    "claim": "红比敌人后创建时，敌人被红晕住的那一帧，应该仍会消耗一帧避障冷却。例如第28帧部署红、第29帧晕住敌人，眩晕持续到标称秒数过后那一秒的第1帧：第29帧消耗一帧，之后到第1帧都不消耗，第29帧与醒来后的头两帧（帧号2、3）拼成三帧一组，敌人在帧号为4的那一帧判定避障、开始走。",
+    "subject": "被红眩晕的敌人的避障冷却",
+    "condition": "施加眩晕的红比敌人后创建；敌人在高台格里，要等到避障判定才会开始走；第29帧刚好轮到避障判定",
+    "category": "避障",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-06-23",
+    "source_url": "https://www.bilibili.com/video/BV1iFjS65EUs?p=3&t=4560",
+    "quotes": [
+     {
+      "text": "我在28部署的红29帧 29帧晕掉它 他的臂章判定也在29帧",
+      "time": "01:16:00",
+      "t_start": 4560,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那一帧应该是消耗的 29帧 它消耗了一帧避障冷却 然后的话被红又晕了5S2帧 也就是29晕到一一是不消耗的",
+      "time": "01:16:14",
+      "t_start": 4574,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话29拼接二和三 这三帧构成一组壁照 于是他从四判定到B站开始走",
+      "time": "01:16:30",
+      "t_start": 4590,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "个这个敌人毫无疑问在这个高台阁 在这个高台阁也就是几进墙了",
+      "time": "01:13:36",
+      "t_start": 4416,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "注意还是第四帧开始走对吧",
+      "time": "01:15:39",
+      "t_start": 4539,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是说从29帧判定避障到四帧判定避障",
+      "time": "01:17:05",
+      "t_start": 4625,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p3_39344999227.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "你七帧晕是在七帧移动后晕啊 红红后创建",
+      "time": "29:49",
+      "t_start": 1789,
+      "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

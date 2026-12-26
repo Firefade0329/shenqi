@@ -32,13 +32,14 @@
     "workorders": 64,
     "candidates": 98,
     "verdicts": {
-      "keep": 36,
+      "keep": 37,
       "reject": 47,
-      "pending": 15
+      "pending": 14
     },
     "converge_errors": 0,
-    "approved_entries": 36,
-    "post_review": "收尾时又剔除 040/c01（依赖未说明的合约词条，无法复用）；另用 pipeline/screen_similar_cards.py batch --kept 复查，未见新的重复或矛盾"
+    "approved_entries": 37,
+    "post_review": "收尾时又剔除 040/c01（依赖未说明的合约词条，无法复用）；另用 pipeline/screen_similar_cards.py batch --kept 复查，未见新的重复或矛盾",
+    "recheck": "2026-12-26 补审：045/c01 由待定改为保留"
   },
   "counts": {
     "BV1wPuG6aEyY_p1_40720797532": {
@@ -72,6 +73,6 @@
   ],
   "followups": [
     "核听或看画面：043/c01 的「1936 帧」应为 1396；055/c01 的「这里是七不会抬手」；061/c01 黍的 39 帧动画对应远程还是近战（本场与 BV14VZCB1EJR P1 03:01:41 说法相反）；009/c01、010/c01、016/c02、025/c01、030/c02、033/c02、059/c01、060/c01、063/c02、064",
-    "045/c01 依赖「攻击途中攻速变化是否影响已有冷却」，与 qq_expansion:w001186:c01 冲突，等这项冲突裁决后重审"
+    "045/c01 依赖「攻击途中攻速变化是否影响已有冷却」，与 qq_expansion:w001186:c01 冲突，等这项冲突裁决后重审（2026-12-26 已补审入库）"
   ]
 }
