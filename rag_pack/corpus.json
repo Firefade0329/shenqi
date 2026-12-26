@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2830,
+ "count": 2847,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -96518,6 +96518,1615 @@
       "time": "02:27:17",
       "t_start": 8837,
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01",
+   "text": "涉及对象：拉力每帧提供的速度\n触发条件：敌人处于失衡、受拉力作用时；拉力的大小指按拉力公式算出的数值，不是力度等级；这一步不含每帧另外扣掉的摩擦力\n机制：拉力在这一帧的大小乘以一帧的时间（1/30秒），就是这一帧给敌人增加的速度。",
+   "metadata": {
+    "claim": "拉力在这一帧的大小乘以一帧的时间（1/30秒），就是这一帧给敌人增加的速度。",
+    "subject": "拉力每帧提供的速度",
+    "condition": "敌人处于失衡、受拉力作用时；拉力的大小指按拉力公式算出的数值，不是力度等级；这一步不含每帧另外扣掉的摩擦力",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=1642",
+    "quotes": [
+     {
+      "text": "一力度乘一帧的时间是他提供的速度 速度乘一帧的时间是他提供的位移",
+      "time": "27:22",
+      "t_start": 1642,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个概念在拉力上的话 它是力乘以一帧的时间 产生这一帧的加速 这一帧的速度变化量",
+      "time": "50:07",
+      "t_start": 3007,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "拉力是初始是19.8",
+      "time": "22:18",
+      "t_start": 1338,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "拉的话 它会随着位移衰减力度的",
+      "time": "29:40",
+      "t_start": 1780,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为你是先算摩擦力的",
+      "time": "17:53",
+      "t_start": 1073,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03",
+   "text": "涉及对象：琳琅诗怀雅三技能的推力\n触发条件：多枚弹道先后命中同一敌人时；只算推力提供的速度，不含摩擦力的扣减\n机制：琳琅诗怀雅三技能的推力，每枚弹道提供的速度是固定的，总共提供的速度只看命中的弹道数量，和命中先后无关，也不像拉力那样随位移衰减。",
+   "metadata": {
+    "claim": "琳琅诗怀雅三技能的推力，每枚弹道提供的速度是固定的，总共提供的速度只看命中的弹道数量，和命中先后无关，也不像拉力那样随位移衰减。",
+    "subject": "琳琅诗怀雅三技能的推力",
+    "condition": "多枚弹道先后命中同一敌人时；只算推力提供的速度，不含摩擦力的扣减",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=1804",
+    "quotes": [
+     {
+      "text": "就它提供的速度变化量会变少 但是施怀雅不会",
+      "time": "30:04",
+      "t_start": 1804,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "施怀雅假设说他一枚弹道是提供一的速度 十枚弹道提供十 无论命中先后 他都是提供十的速度对吧",
+      "time": "30:13",
+      "t_start": 1813,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "拉的话 它会随着位移衰减力度的 推又不呃施怀雅又不会",
+      "time": "29:40",
+      "t_start": 1780,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果你说定位上就比较像推拉的话 那我觉得就是施怀雅三了",
+      "time": "03:48:41",
+      "t_start": 13721,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "特种我靠琳琅施怀雅行",
+      "time": "01:00:42",
+      "t_start": 3642,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01",
+   "text": "涉及对象：有效力量等级负二的推力\n触发条件：有效力量等级（力度减重量）为负二，单独推一次\n机制：有效力量等级为负二时，推一次的位移是：有弹道的推0.11825格，无弹道的推0.08492格。",
+   "metadata": {
+    "claim": "有效力量等级为负二时，推一次的位移是：有弹道的推0.11825格，无弹道的推0.08492格。",
+    "subject": "有效力量等级负二的推力",
+    "condition": "有效力量等级（力度减重量）为负二，单独推一次",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=1719",
+    "quotes": [
+     {
+      "text": "你这个位移算的多少 我也是有弹道是0.11825 无弹道是0.08492 没啥问题",
+      "time": "28:39",
+      "t_start": 1719,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个是二力度的推 这哦对二力度的推",
+      "time": "28:21",
+      "t_start": 1701,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "V1是有弹道和无弹道两种",
+      "time": "28:21",
+      "t_start": 1701,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+      "time": "01:16:50",
+      "t_start": 4610,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+      "time": "47:27",
+      "t_start": 2847,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话一级的推力是0.4403",
+      "time": "08:26",
+      "t_start": 506,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为如果把拉的有效力度等级换成二",
+      "time": "08:51",
+      "t_start": 531,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而推可以位移0.11825",
+      "time": "09:03",
+      "t_start": 543,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们用温蒂一次只能推0.11825格",
+      "time": "40:34",
+      "t_start": 2434,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01",
+   "text": "涉及对象：有效力量等级负二的拉力\n触发条件：有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间；弹道结束时敌人剩余的速度不足以继续失衡；粗算，没有计入拉力随位移的衰减\n机制：有效力量等级为负二的拉力，每一帧约造成2/900格的位移；不计衰减时，14帧约0.031格（28/900），15帧约0.033格（30/900）。",
+   "metadata": {
+    "claim": "有效力量等级为负二的拉力，每一帧约造成2/900格的位移；不计衰减时，14帧约0.031格（28/900），15帧约0.033格（30/900）。",
+    "subject": "有效力量等级负二的拉力",
+    "condition": "有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间；弹道结束时敌人剩余的速度不足以继续失衡；粗算，没有计入拉力随位移的衰减",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=2037",
+    "quotes": [
+     {
+      "text": "拉力一帧可以造成二比九败的位移对吧",
+      "time": "33:57",
+      "t_start": 2037,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "30比900是这个数 然后28比900是这个数",
+      "time": "34:58",
+      "t_start": 2098,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "严格来说的话 实际上是动14帧",
+      "time": "03:43",
+      "t_start": 223,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果一次拉力是持续14帧的话 它是六次拉不过来的 如果一次拉力持续呃15帧的话 六次就可以拉过来",
+      "time": "01:10:09",
+      "t_start": 4209,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "六次拉不过来 所以他是少一帧的",
+      "time": "01:11:01",
+      "t_start": 4261,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二比900本身就是53帧",
+      "time": "01:01:47",
+      "t_start": 3707,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "是因为它的拉力在衰减",
+      "time": "01:02:15",
+      "t_start": 3735,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "它移动毕竟只有0.03格 想要严格去分析 它到底是0.03还是0.033",
+      "time": "01:06:34",
+      "t_start": 3994,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为二级的力度 他提供的这个拉力是二二",
+      "time": "43:18",
+      "t_start": 2598,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+      "time": "01:16:50",
+      "t_start": 4610,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+      "time": "47:27",
+      "t_start": 2847,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后用那个二级的拉力多拉几次 然后就可以去验证了",
+      "time": "31:34",
+      "t_start": 1894,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次",
+      "time": "47:45",
+      "t_start": 2865,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "除非那个弹道结束的时候 速度还十分充足",
+      "time": "47:27",
+      "t_start": 2847,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "否则最大持持续时间改为0.5秒",
+      "time": "01:02:44",
+      "t_start": 3764,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "是我那篇文章就是水月定时拉",
+      "time": "01:08:50",
+      "t_start": 4130,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "定时拉属于不做持续时间判断的机制",
+      "time": "01:09:10",
+      "t_start": 4150,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度",
+      "time": "01:09:54",
+      "t_start": 4194,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01",
+   "text": "涉及对象：有效力量等级负二的拉力\n触发条件：有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间（这一档最多0.5秒）；弹道结束时敌人剩余的速度不足以继续失衡\n机制：有效力量等级为负二的拉力，拉力弹道有15帧，但最后一帧弹道直接结束，敌人实际只移动14帧，比15帧少一帧。",
+   "metadata": {
+    "claim": "有效力量等级为负二的拉力，拉力弹道有15帧，但最后一帧弹道直接结束，敌人实际只移动14帧，比15帧少一帧。",
+    "subject": "有效力量等级负二的拉力",
+    "condition": "有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间（这一档最多0.5秒）；弹道结束时敌人剩余的速度不足以继续失衡",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4209",
+    "quotes": [
+     {
+      "text": "如果一次拉力是持续14帧的话 它是六次拉不过来的 如果一次拉力持续呃15帧的话 六次就可以拉过来",
+      "time": "01:10:09",
+      "t_start": 4209,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你看他仍然没有拉过来 这就证明他其实是少一阵的",
+      "time": "01:10:50",
+      "t_start": 4250,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "六次拉不过来 所以他是少一帧的",
+      "time": "01:11:01",
+      "t_start": 4261,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "严格来说的话 实际上是动14帧",
+      "time": "03:43",
+      "t_start": 223,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是因为最后一帧实际上拉力是有15帧 但是最后一帧直接结束套索弹道",
+      "time": "03:57",
+      "t_start": 237,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "超过这个格子0.195",
+      "time": "01:09:39",
+      "t_start": 4179,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "否则最大持持续时间改为0.5秒",
+      "time": "01:02:44",
+      "t_start": 3764,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+      "time": "01:16:50",
+      "t_start": 4610,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+      "time": "47:27",
+      "t_start": 2847,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "除非那个弹道结束的时候 速度还十分充足",
+      "time": "47:27",
+      "t_start": 2847,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次",
+      "time": "47:45",
+      "t_start": 2865,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是二级会不会出现这个情况 二级它不是14帧和15帧",
+      "time": "31:49",
+      "t_start": 1909,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后如果按照14帧次算的话 是要比这个小的 实际上位移只有0.03格左右 没有这个没有这个0.032",
+      "time": "48:27",
+      "t_start": 2907,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "是我那篇文章就是水月定时拉",
+      "time": "01:08:50",
+      "t_start": 4130,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "定时拉属于不做持续时间判断的机制",
+      "time": "01:09:10",
+      "t_start": 4150,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度",
+      "time": "01:09:54",
+      "t_start": 4194,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01",
+   "text": "涉及对象：直指敌人的普通弹道\n触发条件：不含会弧线转弯的弹道和抛物线弹道\n机制：直指敌人的普通弹道（如安洁莉娜的弹道）从弹道发射点出来后，每一帧都沿直线飞向锁定的敌人当前所在的位置。",
+   "metadata": {
+    "claim": "直指敌人的普通弹道（如安洁莉娜的弹道）从弹道发射点出来后，每一帧都沿直线飞向锁定的敌人当前所在的位置。",
+    "subject": "直指敌人的普通弹道",
+    "condition": "不含会弧线转弯的弹道和抛物线弹道",
+    "category": "弹道",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4465",
+    "quotes": [
+     {
+      "text": "这个弹道发射点出的弹道 每帧都会直线前往自己锁定的敌人",
+      "time": "01:14:25",
+      "t_start": 4465,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它每帧都是直接直线的连线指向敌人的",
+      "time": "01:18:53",
+      "t_start": 4733,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们只讲最简单最普通这一种啊",
+      "time": "01:13:55",
+      "t_start": 4435,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+      "time": "37:25",
+      "t_start": 2245,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+      "time": "02:47:12",
+      "t_start": 10032,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的弹道有三维坐标 敌人也有三维坐标 直着飞过去",
+      "time": "02:47:19",
+      "t_start": 10039,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02",
+   "text": "涉及对象：直指敌人的普通弹道\n触发条件：不含会弧线转弯的弹道和抛物线弹道\n机制：直指敌人的普通弹道，碰撞半径约0.1格：每帧移动之后，如果敌人的受击点在弹道0.1格以内，就判定命中。",
+   "metadata": {
+    "claim": "直指敌人的普通弹道，碰撞半径约0.1格：每帧移动之后，如果敌人的受击点在弹道0.1格以内，就判定命中。",
+    "subject": "直指敌人的普通弹道",
+    "condition": "不含会弧线转弯的弹道和抛物线弹道",
+    "category": "弹道",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4485",
+    "quotes": [
+     {
+      "text": "然后它的碰撞半径是0.1",
+      "time": "01:14:45",
+      "t_start": 4485,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是说如果他每帧移动移动之后 0.1半径之内是有敌人的那个受击点 那么的话他就会判定命中",
+      "time": "01:15:01",
+      "t_start": 4501,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们只讲最简单最普通这一种啊",
+      "time": "01:13:55",
+      "t_start": 4435,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "判定是离多近的话会直接命中 大概是0.1格",
+      "time": "02:45:20",
+      "t_start": 9920,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥这里有一个0.1 而且是三维空间中的0.1",
+      "time": "01:40:29",
+      "t_start": 6029,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01",
+   "text": "涉及对象：直指敌人的普通弹道的命中判定\n触发条件：不含会弧线转弯的弹道和抛物线弹道\n机制：直指敌人的普通弹道什么时候命中，除了干员站不站在高台上，还受干员动画骨架的高度和敌人是否浮空影响。",
+   "metadata": {
+    "claim": "直指敌人的普通弹道什么时候命中，除了干员站不站在高台上，还受干员动画骨架的高度和敌人是否浮空影响。",
+    "subject": "直指敌人的普通弹道的命中判定",
+    "condition": "不含会弧线转弯的弹道和抛物线弹道",
+    "category": "弹道",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4514",
+    "quotes": [
+     {
+      "text": "然后的话这个就受到干员的 这个动画的骨架高度 包括他站不站在高台上 然后以及敌人的位置 比如说他是否浮空 各种东西影响",
+      "time": "01:15:14",
+      "t_start": 4514,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们只讲最简单最普通这一种啊",
+      "time": "01:13:55",
+      "t_start": 4435,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+      "time": "02:49:35",
+      "t_start": 10175,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03",
+   "text": "涉及对象：干员的弹道偏移\n触发条件：用实测偏移计算弹道命中帧数时\n机制：实测得到的干员弹道偏移只对测试时用的那个皮肤有效，换了皮肤就不能沿用。",
+   "metadata": {
+    "claim": "实测得到的干员弹道偏移只对测试时用的那个皮肤有效，换了皮肤就不能沿用。",
+    "subject": "干员的弹道偏移",
+    "condition": "用实测偏移计算弹道命中帧数时",
+    "category": "弹道",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4660",
+    "quotes": [
+     {
+      "text": "对换皮肤就不行了 测的一个数据只对一个皮肤有效",
+      "time": "01:17:40",
+      "t_start": 4660,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话这个就受到干员的 这个动画的骨架高度",
+      "time": "01:15:14",
+      "t_start": 4514,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+      "time": "02:49:35",
+      "t_start": 10175,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "总之我们先以这个数据看一下啊",
+      "time": "01:18:10",
+      "t_start": 4690,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥的偏移是0.738",
+      "time": "01:19:35",
+      "t_start": 4775,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01",
+   "text": "涉及对象：直指敌人的普通弹道\n触发条件：弹道每帧沿直线指向敌人；不含会弧线转弯的弹道和抛物线弹道\n机制：直指敌人的普通弹道，只要敌人跑得不比弹道快，就不可能打不中。",
+   "metadata": {
+    "claim": "直指敌人的普通弹道，只要敌人跑得不比弹道快，就不可能打不中。",
+    "subject": "直指敌人的普通弹道",
+    "condition": "弹道每帧沿直线指向敌人；不含会弧线转弯的弹道和抛物线弹道",
+    "category": "弹道",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4717",
+    "quotes": [
+     {
+      "text": "只要跑的不比他快 这个就不可能命中不了啊",
+      "time": "01:18:37",
+      "t_start": 4717,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它每帧都是直接直线的连线指向敌人的",
+      "time": "01:18:53",
+      "t_start": 4733,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们只讲最简单最普通这一种啊",
+      "time": "01:13:55",
+      "t_start": 4435,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "怎么保证子弹追踪命中",
+      "time": "01:18:17",
+      "t_start": 4697,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01",
+   "text": "涉及对象：直指敌人的普通弹道的命中帧数\n触发条件：敌人坐标按固定值代入（敌人位置不变）；不含会弧线转弯的弹道和抛物线弹道；发射点坐标要计入弹道偏移\n机制：直指敌人的普通弹道从发射到命中需要的帧数＝（弹道发射点到敌人受击点的直线距离－0.1）÷（弹道速度÷30），结果向上取整；弹道出生那一帧算第0帧。",
+   "metadata": {
+    "claim": "直指敌人的普通弹道从发射到命中需要的帧数＝（弹道发射点到敌人受击点的直线距离－0.1）÷（弹道速度÷30），结果向上取整；弹道出生那一帧算第0帧。",
+    "subject": "直指敌人的普通弹道的命中帧数",
+    "condition": "敌人坐标按固定值代入（敌人位置不变）；不含会弧线转弯的弹道和抛物线弹道；发射点坐标要计入弹道偏移",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4808",
+    "quotes": [
+     {
+      "text": "我们要算的是模长",
+      "time": "01:20:08",
+      "t_start": 4808,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "减0.1",
+      "time": "01:20:22",
+      "t_start": 4822,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再除以弹道移速比三时",
+      "time": "01:20:31",
+      "t_start": 4831,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这就是命中需要的帧要向上取整",
+      "time": "01:20:37",
+      "t_start": 4837,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个弹道发射点出的弹道 每帧都会直线前往自己锁定的敌人",
+      "time": "01:14:25",
+      "t_start": 4465,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "0.1半径之内是有敌人的那个受击点 那么的话他就会判定命中",
+      "time": "01:15:01",
+      "t_start": 4501,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第零帧的话 弹道出生是没有这个弹道线条的 这已经是一帧了",
+      "time": "01:22:20",
+      "t_start": 4940,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯我们只讲最简单最普通这一种啊",
+      "time": "01:13:55",
+      "t_start": 4435,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他一帧可以移动八比30",
+      "time": "01:18:32",
+      "t_start": 4712,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥的偏移是0.738",
+      "time": "01:19:35",
+      "t_start": 4775,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥弹道不是八 速度是十",
+      "time": "01:22:46",
+      "t_start": 4966,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以是七帧",
+      "time": "01:24:38",
+      "t_start": 5078,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个敌人的话 他是300",
+      "time": "01:19:59",
+      "t_start": 4799,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "首先我可以确定不是零 但是不同敌人是不是有不同 我不知道 XY方向上确实没有偏移",
+      "time": "02:48:20",
+      "t_start": 10100,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01",
+   "text": "涉及对象：安洁莉娜的弹道\n触发条件：开启技能后的弹道\n机制：安洁莉娜的弹道速度是10格/秒，即每帧移动10/30格。",
+   "metadata": {
+    "claim": "安洁莉娜的弹道速度是10格/秒，即每帧移动10/30格。",
+    "subject": "安洁莉娜的弹道",
+    "condition": "开启技能后的弹道",
+    "category": "弹道",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=4966",
+    "quotes": [
+     {
+      "text": "杰哥弹道不是八是十 抱歉 杰哥弹道不是八 速度是十",
+      "time": "01:22:46",
+      "t_start": 4966,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他一帧可以移动八比30",
+      "time": "01:18:32",
+      "t_start": 4712,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以是七帧",
+      "time": "01:24:38",
+      "t_start": 5078,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+      "time": "37:25",
+      "t_start": 2245,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+      "time": "02:47:12",
+      "t_start": 10032,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+      "time": "02:49:35",
+      "t_start": 10175,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯像这样 他开启技能之后的话 给注意这里这里是弹道发射点",
+      "time": "01:14:25",
+      "t_start": 4465,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01",
+   "text": "涉及对象：安洁莉娜的弹道起点\n触发条件：敌人站在七帧与八帧命中的临界位置\n机制：安洁莉娜的弹道起点会波动，不是固定值；敌人站在命中帧数的临界位置时，同样的站位有时七帧命中，有时八帧命中。",
+   "metadata": {
+    "claim": "安洁莉娜的弹道起点会波动，不是固定值；敌人站在命中帧数的临界位置时，同样的站位有时七帧命中，有时八帧命中。",
+    "subject": "安洁莉娜的弹道起点",
+    "condition": "敌人站在七帧与八帧命中的临界位置",
+    "category": "弹道",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=5676",
+    "quotes": [
+     {
+      "text": "弹道的起点其实也并不是绝对准的 他也是会有波动的 所以的话如果是太精的要求的话 这个临界值就会发现有些不太准",
+      "time": "01:34:36",
+      "t_start": 5676,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这下是斜线过来的 斜线过来的 证明是七帧",
+      "time": "01:35:21",
+      "t_start": 5721,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "喏这一下就没有斜线了 这下证明是八帧",
+      "time": "01:35:33",
+      "t_start": 5733,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这证明它的弹道起点 其实是一个很是一个在波动的量",
+      "time": "01:35:44",
+      "t_start": 5744,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+      "time": "37:25",
+      "t_start": 2245,
+      "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+      "time": "02:47:12",
+      "t_start": 10032,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+      "time": "02:49:35",
+      "t_start": 10175,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话它在一个小范围内有概率浮动 我那个测试测到一个特别极限的临界值的时候 他就开始出现概率了 有些时候七帧打到",
+      "time": "02:49:49",
+      "t_start": 10189,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "有些时候非成八帧打到",
+      "time": "02:50:02",
+      "t_start": 10202,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02",
+   "text": "涉及对象：弹道命中帧数的计算结果\n触发条件：弹道起点会随动画波动的干员；计算值接近整数时\n机制：计算弹道命中帧数时，结果离整数很近就不能太相信：算出7.1可以信，算出7.01左右时，七帧命中和八帧命中都有可能。",
+   "metadata": {
+    "claim": "计算弹道命中帧数时，结果离整数很近就不能太相信：算出7.1可以信，算出7.01左右时，七帧命中和八帧命中都有可能。",
+    "subject": "弹道命中帧数的计算结果",
+    "condition": "弹道起点会随动画波动的干员；计算值接近整数时",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=5756",
+    "quotes": [
+     {
+      "text": "所以的话如果是计算中太过接近整真的临界值 那么我们就不能太相信这个",
+      "time": "01:35:56",
+      "t_start": 5756,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "假设说我算出来这个结果等于7.1 那很准的 但是如果他等于7.01亿 那就要考虑一下了",
+      "time": "01:36:12",
+      "t_start": 5772,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在这种情况下的话 我就没有办法太严格的确定他到底是七帧打到 还是八帧打到 因为从概率上来讲都是有可能的",
+      "time": "01:36:36",
+      "t_start": 5796,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这证明它的弹道起点 其实是一个很是一个在波动的量",
+      "time": "01:35:44",
+      "t_start": 5744,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+      "time": "02:49:35",
+      "t_start": 10175,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01",
+   "text": "涉及对象：荒芜拉普兰德的狼头\n触发条件：狼头转向飞往锁定的目标时\n机制：荒芜拉普兰德的狼头会弧线转弯，它飞到目标的判定（PRTS写作「移动至目标所在位置」）有一个半径，不要求严格对准敌人。",
+   "metadata": {
+    "claim": "荒芜拉普兰德的狼头会弧线转弯，它飞到目标的判定（PRTS写作「移动至目标所在位置」）有一个半径，不要求严格对准敌人。",
+    "subject": "荒芜拉普兰德的狼头",
+    "condition": "狼头转向飞往锁定的目标时",
+    "category": "弹道",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=5970",
+    "quotes": [
+     {
+      "text": "这里移动至目标所在位置 什么叫移动至目标所在位置",
+      "time": "01:39:30",
+      "t_start": 5970,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "是的 它是有一个半径的",
+      "time": "01:40:15",
+      "t_start": 6015,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "狼头会弧线转弯的那种",
+      "time": "01:21:08",
+      "t_start": 4868,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不太可能严格的严格的转到敌人的所在方向上",
+      "time": "01:39:52",
+      "t_start": 5992,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就像我们刚才说杰哥那个情况一样",
+      "time": "01:40:23",
+      "t_start": 6023,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们看一下PIDS拉狗",
+      "time": "01:38:26",
+      "t_start": 5906,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "荒芜拉普兰德",
+      "time": "01:51:59",
+      "t_start": 6719,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "按PRTS描述写代码 模拟代码时会遇到绕圈不命中的情况",
+      "time": "01:38:09",
+      "t_start": 5889,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个转向的机制是基本上等同于他 不太可能严格的严格的转到敌人的所在方向上",
+      "time": "01:39:52",
+      "t_start": 5992,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们也必须考虑这个就是半径到底是三维中的 还是二维中的 都可能理解吧",
+      "time": "01:40:37",
+      "t_start": 6037,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02",
+   "text": "涉及对象：交通亭爆炸的范围\n触发条件：交通亭爆炸时\n机制：交通亭爆炸的范围按二维平面上的半径判定，不是三维半径。",
+   "metadata": {
+    "claim": "交通亭爆炸的范围按二维平面上的半径判定，不是三维半径。",
+    "subject": "交通亭爆炸的范围",
+    "condition": "交通亭爆炸时",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=6057",
+    "quotes": [
+     {
+      "text": "你像交通亭爆炸那种 就是二维的",
+      "time": "01:40:57",
+      "t_start": 6057,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们也必须考虑这个就是半径到底是三维中的 还是二维中的",
+      "time": "01:40:37",
+      "t_start": 6037,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "炸死炸不死的临界值 然后找三个点 三点画圆 就找到了交通亭的爆炸源",
+      "time": "02:37:21",
+      "t_start": 9441,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话交通亭的爆炸偏移是右偏0.53呢 所以他离M3超过1.5了",
+      "time": "01:37:11",
+      "t_start": 5831,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的爆炸范围是1.5",
+      "time": "25:15",
+      "t_start": 1515,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01",
+   "text": "涉及对象：荒芜拉普兰德的狼头\n触发条件：狼头开技能后散开、尚未转向目标的阶段\n机制：荒芜拉普兰德的狼头散开时确实飞满了1.3秒，但飞不到离自身中心1.65格的位置；按PRTS写的初速度0.1、加速度1.9、最大速度2推算出的1.65格，与实测不符，实际飞得更近。",
+   "metadata": {
+    "claim": "荒芜拉普兰德的狼头散开时确实飞满了1.3秒，但飞不到离自身中心1.65格的位置；按PRTS写的初速度0.1、加速度1.9、最大速度2推算出的1.65格，与实测不符，实际飞得更近。",
+    "subject": "荒芜拉普兰德的狼头",
+    "condition": "狼头开技能后散开、尚未转向目标的阶段",
+    "category": "弹道",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-14",
+    "source_url": "https://www.bilibili.com/video/BV1gsmYBwEyZ?p=1&t=15143",
+    "quotes": [
+     {
+      "text": "狼头的飞行数据不对呀 狼头飞的太慢了 狼头明明真的飞了1.3秒 但是却飞不到1.65格",
+      "time": "04:12:23",
+      "t_start": 15143,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "花费1.3S 散开至离自身中心1.65的位置 他根本就没有飞到1.65的位置",
+      "time": "04:12:38",
+      "t_start": 15158,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "初速度0.1 加速度1.9 最大速度二 他是1.05 距离对吧一秒 但是如果是1.3秒内的话 就应该再加0.6",
+      "time": "02:04:43",
+      "t_start": 7483,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "等于1.65对吧",
+      "time": "02:05:02",
+      "t_start": 7502,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我才确定他肯定是距离变少了的啊",
+      "time": "03:44:12",
+      "t_start": 13452,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "荒芜拉普兰德",
+      "time": "01:51:59",
+      "t_start": 6719,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "开启技能补充浮游单元的1.3S内",
+      "time": "02:03:58",
+      "t_start": 7438,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是如果是1.65的话 就意味着它向上的话 距离会超过1.5格 应该锁更远的这个 而不是更近的这个",
+      "time": "02:05:07",
+      "t_start": 7507,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果如果PRTS那个写的没错的话",
+      "time": "02:08:41",
+      "t_start": 7721,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是他始终只锁更进这个",
+      "time": "02:09:45",
+      "t_start": 7785,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他必须索敌之后才能决定自己要拐弯",
+      "time": "03:05:58",
+      "t_start": 11158,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "5+1.3 5+39 44 符合逻辑 1.3秒的时候他结束 这没有问题",
+      "time": "03:38:34",
+      "t_start": 13114,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这要是因为四项都换了方向发现不对劲 我才确定他肯定是距离变少了的啊",
+      "time": "03:44:12",
+      "t_start": 13452,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以我这个精度应该是可以到三位小数点的 1.4518到1.4529之间哦",
+      "time": "03:57:14",
+      "t_start": 14234,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "没解呀",
+      "time": "04:04:48",
+      "t_start": 14688,
+      "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

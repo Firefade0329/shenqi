@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_026",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "4ae6a72beeb63e7aee566c8e67fa90683250ddd6db9193656a5d8050dcb2fb0a",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "测拉狗狼头换目标的临界时，露托先完整拉三次，第四次出伤后两帧撤，敌人没有拉过头；出伤后三帧撤，敌人就拉过头了。",
+   "verdict": "reject",
+   "reason": "一次测试里的操作读数，只对这组站位有用。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播由露托的拉力临界第一次算出，拉狗狼头直线段的数值在1.443至1.463之间。",
+   "verdict": "reject",
+   "reason": "算错的中间结果：03:56:57 主播发现二比900是0.002不是0.02，范围改为1.4518到1.4529，以更正后的为准（见 035 号 c01）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_007",
+ "batch": "20261226_gapfill02",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:05Z",
+ "source_sha256": "1678100a00f6de68e535e2a7050086fc11444f178dad3b45d4d78dc564e7f238",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次二级拉力演示里，三次拉再加一次14帧撤，敌人往左挤；三次拉再加一次13帧撤，敌人往右挤。",
+   "verdict": "reject",
+   "reason": "只对这一次站位有用的读数；主播随后说现象不直观，换了工单 008 的做法重做。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "推一次的0.11825按每帧2/900折算约53帧，拉三次后，每次按14帧算还差11帧，按15帧算还差8帧；实测临界更接近11帧的算法，所以一次二级拉力不太可能是15帧，剩下的差值主播归因于拉力在衰减，没有细算。",
+   "verdict": "reject",
+   "reason": "粗算论证，主播自己说「还是很难说明这个东西」，并在 01:10 换成六次拉的实测。结论由工单 008 收录，这里的53、11、8帧都是没计衰减的中间数。"
+  }
+ ],
+ "review_note": "reject 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

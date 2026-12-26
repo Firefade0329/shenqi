@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_019",
+ "batch": "20261226_gapfill02",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:05Z",
+ "source_sha256": "61fd410dca71220c29c1b905a66853636dc8f201f476ff70da40c3ae28bbb795",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "实体坐标就是一个坐标，没有半径，「实体坐标半径」的说法不对。",
+   "verdict": "reject",
+   "reason": "重复：fc1:其他-9-1#r0（怪物有唯一的坐标，该坐标是实体坐标）已说明实体坐标是一个点。这里只是纠正弹幕的叫法，没有新的机制。"
+  }
+ ],
+ "review_note": "reject 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

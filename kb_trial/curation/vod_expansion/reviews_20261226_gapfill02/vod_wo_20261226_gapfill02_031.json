@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_031",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "80e14a7ccb16084e336edd0f90d1e2fe06b073ed75d9fcf4ffe6304ddd4a1f9f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "换拉狗的朝向重测临界，仍然是最后拉三帧就过头，狼头换目标的临界上下对称。",
+   "verdict": "reject",
+   "reason": "只是同一组临界测试换朝向后的核对结果，单独没有可用的数值。「向上向下表现一致」写进 037 号 c01 的条件和限制。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

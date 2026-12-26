@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_029",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "c0d14e79080a0708fba0f0f36d016cda58c16c2cb3789b65fb1e28f855b48618",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "拉狗狼头如果第一帧速度0.1、最后一帧速度二，匀速度就一定是1.05；而直线段按39帧算，实测范围要求每帧均值是一点一，所以合不上。",
+   "verdict": "reject",
+   "reason": "试算过程，结论只是「数值合不上」；对照用的范围1.443至1.463后来也作废。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "拉狗狼头如果按1.9的加速度算，无论如何都太高，合不上实测范围；即使有解包数据，主播仍然没有算出狼头的飞行距离。",
+   "verdict": "reject",
+   "reason": "主播明说不会算，1.9 错在哪里没有查明，没有可用结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
