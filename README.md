@@ -69,18 +69,18 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
 | `review.status` | agent_verified 2907、user_verified 16 |
 | `evidence_review.status` | supported 2883、inherited_verified 40 |
-| `scope` | universal 1301、entity_mechanism 898、general_mechanism 589、instance 134、未标注 1 |
+| `scope` | universal 1301、entity_mechanism 897、general_mechanism 589、instance 135、未标注 1 |
 | 类别 `category` | 436 种（其中 258 种仅 1 条）；前 10：寻路 405、帧时序 376、索敌 304、位移 290、伤害结算 256、状态效果 158、技能特例 87、帧时序与计时器 77、干员机制 40、拆包数据 30 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 352 |
+| 修订过的条目（`revisions`） | 363 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
 | 矛盾已定取舍的条目（`conflict`） | 4 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `1a90173ff4d3d155bf4ed6c5458667d0befcc2fddb8e6d81d77d83645b35c7ea` |
-| 同上（CRLF 工作区口径） | `b2b1a35fef4ee63abc37ab2593daed6adc978824c01824e5d1f1ce69bdb391e2` |
+| `curated_high_quality.json` sha256（LF） | `00b97095b799bd070c42607b1b1201fd6b41ac56c4600f7ed054d284fdc8d5ff` |
+| 同上（CRLF 工作区口径） | `edf342bdb45c241ae03021990c2c58dc38e5e5841b5aee3955015f017eb3fecf` |
 <!-- stats:end -->
 
 ## 许可（双协议）
