@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_035",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "7e7277dab0f8c03f71ec573ed42a92e8c257b7dc729360079ca7629332208742",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "本体离场后召唤物直接死亡不是写死的通用规则，夜莺的召唤物就可以在本体离场后留场。",
+      "subject": "干员的召唤物",
+      "condition": "召唤物的本体离场时",
+      "scope": "universal",
+      "category": "召唤物",
+      "evidence": [
+        {
+          "text": "文体离场召唤物是直接死 是写死的 哪死啊 哪死啊",
+          "t_start": 10481,
+          "t_end": 10493
+        },
+        {
+          "text": "夜莺还有什么的都是可以离场的 对啊",
+          "t_start": 10493,
+          "t_end": 10500
+        },
+        {
+          "text": "这哪里是写死的呀",
+          "t_start": 10500,
+          "t_end": 10508
+        }
+      ],
+      "reason": "属于勘误：弹幕认为本体离场召唤物必死，主播当场反驳并举出夜莺。「文体」与后面的「离场」「召唤物」搭配，只能是「本体」的误识。库内没有这条通用结论。",
+      "limitations": [
+        "只点名夜莺一个例子，没有列出哪些干员的召唤物会随本体离场。",
+        "主播口头反驳，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

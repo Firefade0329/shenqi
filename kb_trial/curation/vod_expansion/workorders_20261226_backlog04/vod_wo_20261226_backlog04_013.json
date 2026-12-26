@@ -1,0 +1,109 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_013",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "bvid": "BV19N28BWEcV",
+  "recorded_at": "2025-12-04",
+  "parent_idx": 14,
+  "parent_topic": "娜斯提二技能39秒帮加8SP",
+  "chapter": {
+    "title": "二技能逐帧测算：装置回血、扣血回技力与技能周期",
+    "kind": "lecture",
+    "start": 3542,
+    "end": 4869
+  },
+  "window": {
+    "start": 4592,
+    "end": 4899
+  },
+  "source_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV19N28BWEcV_p1_34484781137:p14:a0:8e7ac1df",
+      "proposition": "主播粗略估算，娜斯提二技能每39秒帮前方干员加8SP。",
+      "claim_type": "derivation",
+      "category": "技力",
+      "conditions": [
+        "粗略估算，原文只有一句，没有说明采用哪种循环打法"
+      ],
+      "applies_to": "娜斯提二技能",
+      "parameters": [
+        {
+          "name": "一轮时间",
+          "value_raw": "39",
+          "value_norm": "39",
+          "unit": "秒",
+          "source_span": "嗯39S帮加8SP"
+        },
+        {
+          "name": "一轮充能量（SP）",
+          "value_raw": "8",
+          "value_norm": "8",
+          "unit": "无",
+          "source_span": "嗯39S帮加8SP"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 4725,
+          "end": 4803,
+          "quote": "嗯39S帮加8SP"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 4616,
+      "time": "01:16:56",
+      "text": "粗略认为"
+    },
+    {
+      "t": 4670,
+      "time": "01:17:50",
+      "text": "前两套技能吃"
+    },
+    {
+      "t": 4725,
+      "time": "01:18:45",
+      "text": "嗯39S帮加8SP"
+    },
+    {
+      "t": 4803,
+      "time": "01:20:03",
+      "text": "逐渐回复五"
+    },
+    {
+      "t": 4810,
+      "time": "01:20:10",
+      "text": "声音稍微一点点"
+    },
+    {
+      "t": 4836,
+      "time": "01:20:36",
+      "text": "屏障是多少 我就不太关心了"
+    },
+    {
+      "t": 4855,
+      "time": "01:20:55",
+      "text": "二技能直"
+    },
+    {
+      "t": 4869,
+      "time": "01:21:09",
+      "text": "定比例的最大生命值"
+    },
+    {
+      "t": 4892,
+      "time": "01:21:32",
+      "text": "防御力提升 攻击力提升"
+    },
+    {
+      "t": 4899,
+      "time": "01:21:39",
+      "text": "装置效果改为是前方干员阻挡数加一"
+    }
+  ],
+  "source_sha256": "596c0c324cb111154cdd28c44424f31c942791a96c252e3dcc126a69ab0b8650"
+}

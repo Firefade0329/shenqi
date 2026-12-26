@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_018",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "91936c0559051ad131cf1152dd152a2f44554513712e274da0ae3b10312bb9be",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "敌人算不算远程单位看的是一项单独的属性，不等于它有没有远程攻击的能力；看上去是术士的敌人也可能不算远程单位。",
+      "subject": "敌人的远程单位判定",
+      "condition": "判断以“远程敌人”为条件的效果是否生效时，例如娜斯提的二天赋",
+      "scope": "universal",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "是远程是一个属性 不是单纯攻击 远程拥有远程攻击这个能力 不是远程的术士还是很合理的",
+          "t_start": 6847,
+          "t_end": 6879
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+          "t_start": 817,
+          "t_end": 824
+        }
+      ],
+      "reason": "主播直接陈述的判定规则，用来解释娜斯提的二天赋为什么不被术士触发；库内没有相同或相反的条目。",
+      "limitations": [
+        "主播凭经验陈述，没有展示属性字段，也没有逐个敌人验证。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "14章变出来的术士不是远程单位，因此不会触发娜斯提以远程敌人为条件的二天赋。",
+      "verdict": "pending",
+      "reason": "句子以“噢”开头、后面接“感谢感谢”，像是读到别人的提示后接受的说法；主播自己只看到这些术士在场时二天赋没有触发，没有核对单位属性。原文也没有给出术士的正式名称。缺：该敌人的名称，以及它在敌人数据里的攻击方式。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。"
+}

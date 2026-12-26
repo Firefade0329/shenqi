@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_031",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "3cbac2fde186a2e057e96bdd8be55cc504bac772461f651444d71fb70063eb49",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "生息演算的人造高台不阻挡敌人的寻路路径。",
+      "subject": "生息演算的人造高台",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "稍息的人造高台是不阻挡路径的",
+          "t_start": 10016,
+          "t_end": 10027
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "你是说最开始升息的那个人造高台",
+          "t_start": 10048,
+          "t_end": 10056
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "我觉得他可能是生息那种不阻挡路径的",
+          "t_start": 12883,
+          "t_end": 12907
+        }
+      ],
+      "reason": "主播直接陈述，12883秒又说「生息那种不阻挡路径的」，前后一致。「稍息」是「生息」的误识，10048秒有「最开始升息的那个人造高台」可对照。原候选里娜斯提高台没有障碍物属性的部分与库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_124:c01 重复，已删去。",
+      "limitations": [
+        "生息演算的人造高台有过多个版本，主播没有逐个版本说明。",
+        "主播口头说明，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "白色笛壳有障碍物属性，会阻挡并更改敌人路径。",
+      "verdict": "pending",
+      "reason": "主播确实说它「有障碍物属性」「更改路径」，但主体名称无法确认：逐字稿写作「白色底壳」「白色迪克」「笛壳」，仓库实体表里没有对应的装置名。缺：这个装置的正式名称（需听音频或查装置列表）。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

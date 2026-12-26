@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_022",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "deedd4dbbb7e5646d2708d789b33bed189c88e4c0d2ac83ac1b21ee9fb066c58",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "生息的高台和生路的高台会把所在地块改写成高地，部署在上面的干员因此彻底丧失阻挡能力，即使把敌人传送进去也不会阻挡；有阻挡能力的只有高台本身。",
+      "verdict": "reject",
+      "reason": "与库内重复：假高台把地块改写成高地、台上干员因此不能阻挡，见 vod_wo_vod_b1_074:c01、vod_wo_vod_b1_075:c01；敌人在不在那一格都不影响，见 fc1:索敌-20-4#r2。剩下的“只有那个花盆有阻挡能力”说的是高台自身能阻挡，由同批 042 c01、049 c01 处理。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

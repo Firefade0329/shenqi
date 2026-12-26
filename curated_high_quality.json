@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2419,
+ "entry_count": 2457,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2419,
+  "released": 2457,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,11 +900,12 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1031,
+  "vod_expansion_reverified": 1069,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
    "20261226_backlog03": 29,
+   "20261226_backlog04": 38,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1012,6 +1013,53 @@
    "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p2_34534199096:vod_wo_20261226_backlog03_090:c02"
   ],
   "note": "录播轨增量扩展批次 20261226_backlog03 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_backlog04": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+  "manifest_status": "approved",
+  "appended": 38,
+  "entry_ids": [
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_006:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_018:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_021:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_032:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_035:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_038:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_043:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_050:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_055:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c01",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c02",
+   "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_059:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_backlog04 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -150857,6 +150905,4343 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog03/vod_wo_20261226_backlog03_090.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog03.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01",
+   "claim": "娜斯提三技能的小工程师装置在部署后一秒开始给前方高台加技力。",
+   "subject": "娜斯提三技能的小工程师装置",
+   "condition": "上线前按宣传视频测算",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "应该就是部署后一秒加几里",
+       "t_start": 1129,
+       "t_end": 1140,
+       "t_start_upstream": 1129,
+       "t_start_line": 1129,
+       "t_line_label": "18:49"
+      },
+      {
+       "text": "是了就是部署后一秒加技力",
+       "t_start": 1140,
+       "t_end": 1144,
+       "t_start_upstream": 1140,
+       "t_start_line": 1140,
+       "t_line_label": "19:00"
+      }
+     ],
+     "_upstream_quote": "应该就是部署后一秒加几里"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "小工程师形态 每秒使前方高台获得一记力",
+       "t_start": 1056,
+       "t_end": 1070,
+       "t_start_upstream": 1056,
+       "t_start_line": 1056,
+       "t_line_label": "17:36"
+      }
+     ],
+     "_upstream_quote": "小工程师形态 每秒使前方高台获得一记力"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+       "t_start": 886,
+       "t_end": 892,
+       "t_start_upstream": 886,
+       "t_start_line": 886,
+       "t_line_label": "14:46"
+      }
+     ],
+     "_upstream_quote": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_002:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能的高台是一个加高台",
+       "t_start": 15635,
+       "t_end": 15644,
+       "t_start_upstream": 15635,
+       "t_start_line": 15635,
+       "t_line_label": "04:20:35"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能的高台是一个加高台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_002",
+    "trial_doc_id": "vod_wo_20261226_backlog04_002",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先说“应该”，十余秒后用“是了就是”确认，按确认后的说法收。“几里”是“技力”的误识，下一句就写作“技力”。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先说“应该”，十余秒后用“是了就是”确认，按确认后的说法收。“几里”是“技力”的误识，下一句就写作“技力”。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01",
+   "claim": "娜斯提三技能的高台装置每升级一次需要50技力。",
+   "subject": "娜斯提三技能的高台装置",
+   "condition": "上线前按宣传视频测算，由视频中的回技力次数反推",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "咦好像差不多没有问题哦 那就是50G力了 50G里",
+       "t_start": 2190,
+       "t_end": 2205,
+       "t_start_upstream": 2190,
+       "t_start_line": 2190,
+       "t_line_label": "36:30"
+      }
+     ],
+     "_upstream_quote": "咦好像差不多没有问题哦 那就是50G力了 50G里"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "三技能还有什么问题吗",
+       "t_start": 3213,
+       "t_end": 3270,
+       "t_start_upstream": 3213,
+       "t_start_line": 3213,
+       "t_line_label": "53:33"
+      }
+     ],
+     "_upstream_quote": "三技能还有什么问题吗"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "嗯高泰升级",
+       "t_start": 2242,
+       "t_end": 2281,
+       "t_start_upstream": 2242,
+       "t_start_line": 2242,
+       "t_line_label": "37:22"
+      }
+     ],
+     "_upstream_quote": "嗯高泰升级"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_004:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "但是这个高台150SP啊 三次升级加起来150SP",
+       "t_start": 12118,
+       "t_end": 12138,
+       "t_start_upstream": 12118,
+       "t_start_line": 12118,
+       "t_line_label": "03:21:58"
+      }
+     ],
+     "_upstream_quote": "但是这个高台150SP啊 三次升级加起来150SP"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_004",
+    "trial_doc_id": "vod_wo_20261226_backlog04_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播反推时说“好像差不多”，随后定为 50；同场后面不带保留地说三次升级加起来 150SP，与每次 50 一致。“G力/G里”是“技力”的误识。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播反推时说“好像差不多”，随后定为 50；同场后面不带保留地说三次升级加起来 150SP，与每次 50 一致。“G力/G里”是“技力”的误识。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01",
+   "claim": "娜斯提三技能未开启时，每个小工程师装置每次给高台回复1技力；开启三技能后仍是一秒回复一次，每次改为回复2技力。",
+   "subject": "娜斯提三技能的小工程师装置",
+   "condition": "上线前按宣传视频测算",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "平时是一 然后",
+       "t_start": 2205,
+       "t_end": 2218,
+       "t_start_upstream": 2205,
+       "t_start_line": 2205,
+       "t_line_label": "36:45"
+      },
+      {
+       "text": "开技能后仍然以S1次技力回复一次加2SP",
+       "t_start": 2226,
+       "t_end": 2236,
+       "t_start_upstream": 2226,
+       "t_start_line": 2226,
+       "t_line_label": "37:06"
+      }
+     ],
+     "_upstream_quote": "平时是一 然后"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "他的回复间隔没有缩短 如果没有回复间隔没有缩短的话 就只能是回复量提升",
+       "t_start": 1740,
+       "t_end": 1768,
+       "t_start_upstream": 1740,
+       "t_start_line": 1740,
+       "t_line_label": "29:00"
+      }
+     ],
+     "_upstream_quote": "他的回复间隔没有缩短 如果没有回复间隔没有缩短的话 就只能是回复量提升"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "15秒一次回2SP 然后是两个装置 是60",
+       "t_start": 3047,
+       "t_end": 3063,
+       "t_start_upstream": 3047,
+       "t_start_line": 3047,
+       "t_line_label": "50:47"
+      }
+     ],
+     "_upstream_quote": "15秒一次回2SP 然后是两个装置 是60"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+       "t_start": 886,
+       "t_end": 892,
+       "t_start_upstream": 886,
+       "t_start_line": 886,
+       "t_line_label": "14:46"
+      }
+     ],
+     "_upstream_quote": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "三技能还有什么问题吗",
+       "t_start": 3213,
+       "t_end": 3270,
+       "t_start_upstream": 3213,
+       "t_start_line": 3213,
+       "t_line_label": "53:33"
+      }
+     ],
+     "_upstream_quote": "三技能还有什么问题吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_005",
+    "trial_doc_id": "vod_wo_20261226_backlog04_005",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播量过间隔后给出的整理结论，与前文“回复间隔没有缩短，只能是回复量提升”一致。“S1次”即“1S一次”。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播量过间隔后给出的整理结论，与前文“回复间隔没有缩短，只能是回复量提升”一致。“S1次”即“1S一次”。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_005.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02",
+   "claim": "开启娜斯提三技能不会刷新小工程师装置给高台回复技力的时间点，回复仍按原来的节奏进行。",
+   "subject": "娜斯提三技能的小工程师装置",
+   "condition": "上线前按宣传视频测算",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "开技能后仍然以S1次技力回复一次加2SP",
+       "t_start": 2226,
+       "t_end": 2236,
+       "t_start_upstream": 2226,
+       "t_start_line": 2226,
+       "t_line_label": "37:06"
+      },
+      {
+       "text": "不更新回复时间点",
+       "t_start": 2236,
+       "t_end": 2242,
+       "t_start_upstream": 2236,
+       "t_start_line": 2236,
+       "t_line_label": "37:16"
+      }
+     ],
+     "_upstream_quote": "开技能后仍然以S1次技力回复一次加2SP"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+       "t_start": 886,
+       "t_end": 892,
+       "t_start_upstream": 886,
+       "t_start_line": 886,
+       "t_line_label": "14:46"
+      }
+     ],
+     "_upstream_quote": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_005:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "三技能还有什么问题吗",
+       "t_start": 3213,
+       "t_end": 3270,
+       "t_start_upstream": 3213,
+       "t_start_line": 3213,
+       "t_line_label": "53:33"
+      }
+     ],
+     "_upstream_quote": "三技能还有什么问题吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_005",
+    "trial_doc_id": "vod_wo_20261226_backlog04_005",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧看过开技能前后的回复时刻后直接写下的结论，没有保留语气；库内没有相同条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧看过开技能前后的回复时刻后直接写下的结论，没有保留语气；库内没有相同条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_005.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_006:c01",
+   "claim": "娜斯提三技能的持续时间为15秒。",
+   "subject": "娜斯提三技能",
+   "condition": "上线前按宣传视频测算",
+   "scope": "entity_mechanism",
+   "category": "技能时长",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_006:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "8~23还是15秒",
+       "t_start": 2679,
+       "t_end": 2791,
+       "t_start_upstream": 2679,
+       "t_start_line": 2679,
+       "t_line_label": "44:39"
+      },
+      {
+       "text": "11次非技能加上技能期间15秒",
+       "t_start": 3047,
+       "t_end": 3063,
+       "t_start_upstream": 3047,
+       "t_start_line": 3047,
+       "t_line_label": "50:47"
+      }
+     ],
+     "_upstream_quote": "8~23还是15秒"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_006:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "三技能还有什么问题吗",
+       "t_start": 3213,
+       "t_end": 3270,
+       "t_start_upstream": 3213,
+       "t_start_line": 3213,
+       "t_line_label": "53:33"
+      }
+     ],
+     "_upstream_quote": "三技能还有什么问题吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_006",
+    "trial_doc_id": "vod_wo_20261226_backlog04_006",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "由视频时间轴 8 到 23 秒读出，之后计算时一直按 15 秒使用。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "由视频时间轴 8 到 23 秒读出，之后计算时一直按 15 秒使用。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_006.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01",
+   "claim": "娜斯提二技能的装置有自己的技力条，装置回血是一个技能，靠技力条触发。",
+   "subject": "娜斯提二技能的装置",
+   "condition": "上线前按宣传视频画面判断",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "哦他这里有个祭礼条 是通过祭礼条会写的",
+       "t_start": 3622,
+       "t_end": 3629,
+       "t_start_upstream": 3622,
+       "t_start_line": 3622,
+       "t_line_label": "01:00:22"
+      },
+      {
+       "text": "回血是个技能",
+       "t_start": 3629,
+       "t_end": 3679,
+       "t_start_upstream": 3629,
+       "t_start_line": 3629,
+       "t_line_label": "01:00:29"
+      }
+     ],
+     "_upstream_quote": "哦他这里有个祭礼条 是通过祭礼条会写的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "按下二技能吧",
+       "t_start": 3542,
+       "t_end": 3602,
+       "t_start_upstream": 3542,
+       "t_start_line": 3542,
+       "t_line_label": "59:02"
+      }
+     ],
+     "_upstream_quote": "按下二技能吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "装置仅可通过自身技能回复生命值",
+       "t_start": 969,
+       "t_end": 976,
+       "t_start_upstream": 969,
+       "t_start_line": 969,
+       "t_line_label": "16:09"
+      }
+     ],
+     "_upstream_quote": "装置仅可通过自身技能回复生命值"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_009:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力",
+       "t_start": 844,
+       "t_end": 850,
+       "t_start_upstream": 844,
+       "t_start_line": 844,
+       "t_line_label": "14:04"
+      }
+     ],
+     "_upstream_quote": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_009",
+    "trial_doc_id": "vod_wo_20261226_backlog04_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播看到装置的技力条后直接下的结论，与技能说明“装置仅可通过自身技能回复生命值”一致。“祭礼条”即“技力条”，“会写”即“回血”。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播看到装置的技力条后直接下的结论，与技能说明“装置仅可通过自身技能回复生命值”一致。“祭礼条”即“技力条”，“会写”即“回血”。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01",
+   "claim": "开启娜斯提二技能后3帧，装置第一次扣血并回复技力，不用先等满0.5秒。",
+   "subject": "娜斯提二技能的装置",
+   "condition": "上线前按宣传视频测算",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这个出动不是不是0.5秒之后才回",
+       "t_start": 3889,
+       "t_end": 3902,
+       "t_start_upstream": 3889,
+       "t_start_line": 3889,
+       "t_line_label": "01:04:49"
+      },
+      {
+       "text": "开机能后三帧第一次扣血并回击礼",
+       "t_start": 4003,
+       "t_end": 4068,
+       "t_start_upstream": 4003,
+       "t_start_line": 4003,
+       "t_line_label": "01:06:43"
+      }
+     ],
+     "_upstream_quote": "这个出动不是不是0.5秒之后才回"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "按下二技能吧",
+       "t_start": 3542,
+       "t_end": 3602,
+       "t_start_upstream": 3542,
+       "t_start_line": 3542,
+       "t_line_label": "59:02"
+      }
+     ],
+     "_upstream_quote": "按下二技能吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_011:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力",
+       "t_start": 844,
+       "t_end": 850,
+       "t_start_upstream": 844,
+       "t_start_line": 844,
+       "t_line_label": "14:04"
+      }
+     ],
+     "_upstream_quote": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_011",
+    "trial_doc_id": "vod_wo_20261226_backlog04_011",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "“开机能”即“开技能”，“回击礼”即“回技力”。前面零散念的“十”“一帧”“23帧”是视频时间轴读数，不是结论。上线后的实测录播（BV1d12nBNEwc_p1 52:59 至 53:03）念出“三帧”“18帧”，两次相隔 15 帧即 0.5 秒，像是同一组时刻，但那里没有说明从哪一帧起算，所以只写在这里，不作引文。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "“开机能”即“开技能”，“回击礼”即“回技力”。前面零散念的“十”“一帧”“23帧”是视频时间轴读数，不是结论。上线后的实测录播（BV1d12nBNEwc_p1 52:59 至 53:03）念出“三帧”“18帧”，两次相隔 15 帧即 0.5 秒，像是同一组时刻，但那里没有说明从哪一帧起算，所以只写在这里，不作引文。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01",
+   "claim": "远程敌人出现后，娜斯提的二天赋每6秒回复1技力，第一次回复在远程敌人出现后约6秒。",
+   "subject": "娜斯提的二天赋",
+   "condition": "上线前按宣传视频测算；场上出现过远程敌人",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "壁虎每数秒每六秒获得一点祭礼",
+       "t_start": 6879,
+       "t_end": 6885,
+       "t_start_upstream": 6879,
+       "t_start_line": 6879,
+       "t_line_label": "01:54:39"
+      },
+      {
+       "text": "失误就是六秒 出怪之后六秒",
+       "t_start": 6950,
+       "t_end": 6968,
+       "t_start_upstream": 6950,
+       "t_start_line": 6950,
+       "t_line_label": "01:55:50"
+      },
+      {
+       "text": "二天赋是每六秒esp",
+       "t_start": 6989,
+       "t_end": 7000,
+       "t_start_upstream": 6989,
+       "t_start_line": 6989,
+       "t_line_label": "01:56:29"
+      }
+     ],
+     "_upstream_quote": "壁虎每数秒每六秒获得一点祭礼"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+       "t_start": 817,
+       "t_end": 824,
+       "t_start_upstream": 817,
+       "t_start_line": 817,
+       "t_line_label": "13:37"
+      }
+     ],
+     "_upstream_quote": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "看啊九秒的炮车",
+       "t_start": 6935,
+       "t_end": 6950,
+       "t_start_upstream": 6935,
+       "t_start_line": 6935,
+       "t_line_label": "01:55:35"
+      }
+     ],
+     "_upstream_quote": "看啊九秒的炮车"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_017:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+     "bvid_stem": "BV1MimABGEjs_p1_34575026662",
+     "recorded_at": "2025-12-07",
+     "quotes": [
+      {
+       "text": "娜斯提第二天赋那个充六秒的电",
+       "t_start": 1783,
+       "t_end": 1788,
+       "t_start_upstream": 1783,
+       "t_start_line": 1783,
+       "t_line_label": "29:43"
+      }
+     ],
+     "_upstream_quote": "娜斯提第二天赋那个充六秒的电"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+    "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_017",
+    "trial_doc_id": "vod_wo_20261226_backlog04_017",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播用出怪时间和两处画面交叉核对后确定为 6 秒。“壁虎”是“庇护”，“祭礼”是“技力”，“esp”是“1SP”。上线后的录播同样称二天赋是六秒充一次。库内只有触发条件和触发后不失效的条目，没有回复间隔。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播用出怪时间和两处画面交叉核对后确定为 6 秒。“壁虎”是“庇护”，“祭礼”是“技力”，“esp”是“1SP”。上线后的录播同样称二天赋是六秒充一次。库内只有触发条件和触发后不失效的条目，没有回复间隔。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_017.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_018:c02",
+   "claim": "敌人算不算远程单位看的是一项单独的属性，不等于它有没有远程攻击的能力；看上去是术士的敌人也可能不算远程单位。",
+   "subject": "敌人的远程单位判定",
+   "condition": "判断以“远程敌人”为条件的效果是否生效时，例如娜斯提的二天赋",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_018:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "是远程是一个属性 不是单纯攻击 远程拥有远程攻击这个能力 不是远程的术士还是很合理的",
+       "t_start": 6847,
+       "t_end": 6879,
+       "t_start_upstream": 6847,
+       "t_start_line": 6847,
+       "t_line_label": "01:54:07"
+      }
+     ],
+     "_upstream_quote": "是远程是一个属性 不是单纯攻击 远程拥有远程攻击这个能力 不是远程的术士还是很合理的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_018:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力",
+       "t_start": 817,
+       "t_end": 824,
+       "t_start_upstream": 817,
+       "t_start_line": 817,
+       "t_line_label": "13:37"
+      }
+     ],
+     "_upstream_quote": "远程敌人出现后 效果改为 使自身和场上的高台干员获得更高比例的庇护 且每数秒获得一点技力"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_018",
+    "trial_doc_id": "vod_wo_20261226_backlog04_018",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播直接陈述的判定规则，用来解释娜斯提的二天赋为什么不被术士触发；库内没有相同或相反的条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播直接陈述的判定规则，用来解释娜斯提的二天赋为什么不被术士触发；库内没有相同或相反的条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_021:c01",
+   "claim": "单位会不会被经过的狗咬，和它挡不挡路没有关系：箱子贴脸放下会被狗咬，生息演算的高台位置放得不好也会被啃。",
+   "subject": "被狗攻击的单位",
+   "condition": "狗从贴近该单位的位置经过",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_021:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实很多人不知道一个事儿 挡不挡路和被不被狗咬",
+       "t_start": 8364,
+       "t_end": 8371,
+       "t_start_upstream": 8364,
+       "t_start_line": 8364,
+       "t_line_label": "02:19:24"
+      },
+      {
+       "text": "它是没有关系的",
+       "t_start": 8371,
+       "t_end": 8375,
+       "t_start_upstream": 8371,
+       "t_start_line": 8371,
+       "t_line_label": "02:19:31"
+      },
+      {
+       "text": "你像箱子直接贴脸下 他还是会被狗咬对吧 你升息的话 如果你放的不好 他还是会被啃到的",
+       "t_start": 8375,
+       "t_end": 8386,
+       "t_start_upstream": 8375,
+       "t_start_line": 8375,
+       "t_line_label": "02:19:35"
+      }
+     ],
+     "_upstream_quote": "其实很多人不知道一个事儿 挡不挡路和被不被狗咬"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_021:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "稍息的人造高台是不阻挡路径的",
+       "t_start": 10016,
+       "t_end": 10027,
+       "t_start_upstream": 10016,
+       "t_start_line": 10016,
+       "t_line_label": "02:46:56"
+      }
+     ],
+     "_upstream_quote": "稍息的人造高台是不阻挡路径的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_021",
+    "trial_doc_id": "vod_wo_20261226_backlog04_021",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播专门澄清的误解，结论明确并举了两个例子。“升息”即“生息（演算）”。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播专门澄清的误解，结论明确并举了两个例子。“升息”即“生息（演算）”。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_021.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01",
+   "claim": "娜斯提三技能的高台给台上干员的攻击力加成，一级时为20%，三级时为60%。",
+   "subject": "娜斯提三技能的高台装置",
+   "condition": "上线前按宣传视频读数",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "一级高台也有20攻击力呀",
+       "t_start": 8673,
+       "t_end": 8706,
+       "t_start_upstream": 8673,
+       "t_start_line": 8673,
+       "t_line_label": "02:24:33"
+      },
+      {
+       "text": "60攻击力啊",
+       "t_start": 8932,
+       "t_end": 8941,
+       "t_start_upstream": 8932,
+       "t_start_line": 8932,
+       "t_line_label": "02:28:52"
+      },
+      {
+       "text": "三级的",
+       "t_start": 8941,
+       "t_end": 8957,
+       "t_start_upstream": 8941,
+       "t_start_line": 8941,
+       "t_line_label": "02:29:01"
+      }
+     ],
+     "_upstream_quote": "一级高台也有20攻击力呀"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "60%的攻击拐强不强",
+       "t_start": 12067,
+       "t_end": 12073,
+       "t_start_upstream": 12067,
+       "t_start_line": 12067,
+       "t_line_label": "03:21:07"
+      }
+     ],
+     "_upstream_quote": "60%的攻击拐强不强"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "60%攻击力的永续",
+       "t_start": 15565,
+       "t_end": 15573,
+       "t_start_upstream": 15565,
+       "t_start_line": 15565,
+       "t_line_label": "04:19:25"
+      }
+     ],
+     "_upstream_quote": "60%攻击力的永续"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "且每次升级都提供一层 提升生命上限与攻击力的增益",
+       "t_start": 881,
+       "t_end": 886,
+       "t_start_upstream": 881,
+       "t_start_line": 881,
+       "t_line_label": "14:41"
+      }
+     ],
+     "_upstream_quote": "且每次升级都提供一层 提升生命上限与攻击力的增益"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+       "t_start": 886,
+       "t_end": 892,
+       "t_start_upstream": 886,
+       "t_start_line": 886,
+       "t_line_label": "14:46"
+      }
+     ],
+     "_upstream_quote": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_024:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能的高台是一个加高台",
+       "t_start": 15635,
+       "t_end": 15644,
+       "t_start_upstream": 15635,
+       "t_start_line": 15635,
+       "t_line_label": "04:20:35"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能的高台是一个加高台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_024",
+    "trial_doc_id": "vod_wo_20261226_backlog04_024",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "两档数值都由主播说出，同场后面明确称为“60%的攻击拐”，百分号由佐证引文补上；与技能说明“每次升级都提供一层增益”相符。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "两档数值都由主播说出，同场后面明确称为“60%的攻击拐”，百分号由佐证引文补上；与技能说明“每次升级都提供一层增益”相符。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_024.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01",
+   "claim": "Mon3tr（M3）跳走时会在自己原来的位置放一个召唤物，用来确定跳回的位置；如果这个召唤物放不下去，Mon3tr就跳不回来。",
+   "subject": "Mon3tr（M3）用来确定跳回位置的召唤物",
+   "condition": "Mon3tr跳走时，原来的位置放不下这个召唤物",
+   "scope": "entity_mechanism",
+   "category": "召唤物",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "M3会在那个自己的位置上放个召唤物啊 就是这个召唤物会规定他跳回来的时候的位置",
+       "t_start": 9111,
+       "t_end": 9123,
+       "t_start_upstream": 9111,
+       "t_start_line": 9111,
+       "t_line_label": "02:31:51"
+      },
+      {
+       "text": "如果他放不下去 这个召唤物他就回不来啊",
+       "t_start": 9123,
+       "t_end": 9139,
+       "t_start_upstream": 9123,
+       "t_start_line": 9123,
+       "t_line_label": "02:32:03"
+      }
+     ],
+     "_upstream_quote": "M3会在那个自己的位置上放个召唤物啊 就是这个召唤物会规定他跳回来的时候的位置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_026:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "M3跳下去之后留在高台上 这个就是道标形态",
+       "t_start": 3092,
+       "t_end": 3105,
+       "t_start_upstream": 3092,
+       "t_start_line": 3092,
+       "t_line_label": "51:32"
+      }
+     ],
+     "_upstream_quote": "M3跳下去之后留在高台上 这个就是道标形态"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_026",
+    "trial_doc_id": "vod_wo_20261226_backlog04_026",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "召唤物确定返回位置在库内 qq_expansion:w000444:c01 已提到，本条保留的新信息是“放不下去就回不来”。主播陈述时没有保留语气。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "召唤物确定返回位置在库内 qq_expansion:w000444:c01 已提到，本条保留的新信息是“放不下去就回不来”。主播陈述时没有保留语气。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_026.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01",
+   "claim": "生路的人造高台不会被远程敌人索敌，生息演算的人造高台会被远程敌人索敌。",
+   "subject": "生路的人造高台与生息演算的人造高台",
+   "condition": "远程敌人索敌时",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "生录 那个就不会 但是因为升息那个会的话",
+       "t_start": 9418,
+       "t_end": 9436,
+       "t_start_upstream": 9418,
+       "t_start_line": 9418,
+       "t_line_label": "02:36:58"
+      }
+     ],
+     "_upstream_quote": "生录 那个就不会 但是因为升息那个会的话"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "我们现在完全不知道这个高台 会不会被远程索敌",
+       "t_start": 9418,
+       "t_end": 9436,
+       "t_start_upstream": 9418,
+       "t_start_line": 9418,
+       "t_line_label": "02:36:58"
+      }
+     ],
+     "_upstream_quote": "我们现在完全不知道这个高台 会不会被远程索敌"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "我觉得他可能是生息那种不阻挡路径的 但是是生路那种不会挨打的高台",
+       "t_start": 12883,
+       "t_end": 12907,
+       "t_start_upstream": 12883,
+       "t_start_line": 12883,
+       "t_line_label": "03:34:43"
+      }
+     ],
+     "_upstream_quote": "我觉得他可能是生息那种不阻挡路径的 但是是生路那种不会挨打的高台"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_028:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+       "t_start": 12994,
+       "t_end": 13003,
+       "t_start_upstream": 12994,
+       "t_start_line": 12994,
+       "t_line_label": "03:36:34"
+      }
+     ],
+     "_upstream_quote": "嗯我们讨论它可不可选 问的是远程能不能索敌它"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_028",
+    "trial_doc_id": "vod_wo_20261226_backlog04_028",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "“生录”即“生路”，“升息”即“生息”。主播不确定的只是娜斯提的高台像哪一种，对这两种已有高台的描述是拿来作对照的既有事实；同场 03:34 再次给出相同对照。同批 047 c01 有重叠，需要去重。 提交前自查：「生路」（字幕作「生录」）在名单里没有对应条目，按说明应在限制里写明是主播叫法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "“生录”即“生路”，“升息”即“生息”。主播不确定的只是娜斯提的高台像哪一种，对这两种已有高台的描述是拿来作对照的既有事实；同场 03:34 再次给出相同对照。同批 047 c01 有重叠，需要去重。 提交前自查：「生路」（字幕作「生录」）在名单里没有对应条目，按说明应在限制里写明是主播叫法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_028.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c01",
+   "claim": "溟痕本身不是装置，而是由一个装置控制，会给所在地块上的单位挂Buff。",
+   "subject": "溟痕",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "明痕是由一个装置控制的 但是铭痕本身不是装置",
+       "t_start": 9892,
+       "t_end": 9902,
+       "t_start_upstream": 9892,
+       "t_start_line": 9892,
+       "t_line_label": "02:44:52"
+      },
+      {
+       "text": "宁恒给这个地块上的单位挂Buff",
+       "t_start": 9902,
+       "t_end": 9906,
+       "t_start_upstream": 9902,
+       "t_start_line": 9902,
+       "t_line_label": "02:45:02"
+      }
+     ],
+     "_upstream_quote": "明痕是由一个装置控制的 但是铭痕本身不是装置"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "吃不吃铭痕和祭礼芦苇丛之类的效果",
+       "t_start": 9860,
+       "t_end": 9867,
+       "t_start_upstream": 9860,
+       "t_start_line": 9860,
+       "t_line_label": "02:44:20"
+      }
+     ],
+     "_upstream_quote": "吃不吃铭痕和祭礼芦苇丛之类的效果"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_030",
+    "trial_doc_id": "vod_wo_20261226_backlog04_030",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播连续两句直接说明铭痕的性质，语气确定。库内没有铭痕的条目。逐字稿把铭痕写作「明痕」「宁痕」「宁恒」，同一句里另有正确写法「铭痕」。同段「最后还是得测」说的是娜斯提高台吃不吃铭痕，不影响这条。 提交前自查：「铭痕」是字幕同音错字，名单正式写法为「溟痕」（引文 [9892] 明痕／铭痕、[9902] 宁恒）。 「铭痕」是「溟痕」的听写错字。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播连续两句直接说明铭痕的性质，语气确定。库内没有铭痕的条目。逐字稿把铭痕写作「明痕」「宁痕」「宁恒」，同一句里另有正确写法「铭痕」。同段「最后还是得测」说的是娜斯提高台吃不吃铭痕，不影响这条。 提交前自查：「铭痕」是字幕同音错字，名单正式写法为「溟痕」（引文 [9892] 明痕／铭痕、[9902] 宁恒）。 「铭痕」是「溟痕」的听写错字。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_030.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c02",
+   "claim": "射击台自带每0.5秒清除所在地块溟痕的能力。",
+   "subject": "射击台",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "射击台的能力是每0.5秒 清除所在地块铭痕啊",
+       "t_start": 9937,
+       "t_end": 9944,
+       "t_start_upstream": 9937,
+       "t_start_line": 9937,
+       "t_line_label": "02:45:37"
+      },
+      {
+       "text": "兄弟这不是他自己的能力吗",
+       "t_start": 9944,
+       "t_end": 9964,
+       "t_start_upstream": 9944,
+       "t_start_line": 9944,
+       "t_line_label": "02:45:44"
+      }
+     ],
+     "_upstream_quote": "射击台的能力是每0.5秒 清除所在地块铭痕啊"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_030:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "我我查一下吧 设计台",
+       "t_start": 9920,
+       "t_end": 9937,
+       "t_start_upstream": 9920,
+       "t_start_line": 9920,
+       "t_line_label": "02:45:20"
+      }
+     ],
+     "_upstream_quote": "我我查一下吧 设计台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_030",
+    "trial_doc_id": "vod_wo_20261226_backlog04_030",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播说「我查一下吧」之后念出射击台的能力，并强调这是射击台自己的能力。随后讨论的是娜斯提的新高台会不会照搬这项能力，没有推翻射击台的部分。库内无重复。 提交前自查：「铭痕」是字幕同音错字，正式写法为「溟痕」（引文 [9937]「清除所在地块铭痕啊」）。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播说「我查一下吧」之后念出射击台的能力，并强调这是射击台自己的能力。随后讨论的是娜斯提的新高台会不会照搬这项能力，没有推翻射击台的部分。库内无重复。 提交前自查：「铭痕」是字幕同音错字，正式写法为「溟痕」（引文 [9937]「清除所在地块铭痕啊」）。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_030.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02",
+   "claim": "生息演算的人造高台不阻挡敌人的寻路路径。",
+   "subject": "生息演算的人造高台",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "寻路",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "稍息的人造高台是不阻挡路径的",
+       "t_start": 10016,
+       "t_end": 10027,
+       "t_start_upstream": 10016,
+       "t_start_line": 10016,
+       "t_line_label": "02:46:56"
+      }
+     ],
+     "_upstream_quote": "稍息的人造高台是不阻挡路径的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "你是说最开始升息的那个人造高台",
+       "t_start": 10048,
+       "t_end": 10056,
+       "t_start_upstream": 10048,
+       "t_start_line": 10048,
+       "t_line_label": "02:47:28"
+      }
+     ],
+     "_upstream_quote": "你是说最开始升息的那个人造高台"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_031:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "我觉得他可能是生息那种不阻挡路径的",
+       "t_start": 12883,
+       "t_end": 12907,
+       "t_start_upstream": 12883,
+       "t_start_line": 12883,
+       "t_line_label": "03:34:43"
+      }
+     ],
+     "_upstream_quote": "我觉得他可能是生息那种不阻挡路径的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_031",
+    "trial_doc_id": "vod_wo_20261226_backlog04_031",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播直接陈述，12883秒又说「生息那种不阻挡路径的」，前后一致。「稍息」是「生息」的误识，10048秒有「最开始升息的那个人造高台」可对照。原候选里娜斯提高台没有障碍物属性的部分与库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_124:c01 重复，已删去。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播直接陈述，12883秒又说「生息那种不阻挡路径的」，前后一致。「稍息」是「生息」的误识，10048秒有「最开始升息的那个人造高台」可对照。原候选里娜斯提高台没有障碍物属性的部分与库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_124:c01 重复，已删去。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_031.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_032:c01",
+   "claim": "娜斯提上线前已有的人造高台消失后，部署在上面的干员会直接死亡。",
+   "subject": "娜斯提上线前已有的人造高台及其上的干员",
+   "condition": "人造高台消失时上面部署着干员",
+   "scope": "entity_mechanism",
+   "category": "部署",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_032:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "正常来讲 干员都应该是直接死吧 目前的人造高台都是这样的",
+       "t_start": 10154,
+       "t_end": 10166,
+       "t_start_upstream": 10154,
+       "t_start_line": 10154,
+       "t_line_label": "02:49:14"
+      }
+     ],
+     "_upstream_quote": "正常来讲 干员都应该是直接死吧 目前的人造高台都是这样的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_032",
+    "trial_doc_id": "vod_wo_20261226_backlog04_032",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「目前的人造高台都是这样的」是对已有人造高台的确定陈述；带「应该」的前半句是在推测娜斯提高台，不收。库内无重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「目前的人造高台都是这样的」是对已有人造高台的确定陈述；带「应该」的前半句是在推测娜斯提高台，不收。库内无重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_032.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01",
+   "claim": "最初版本的人造高台会让部署在上面的干员带有孤立和禁疗，不能被治疗。",
+   "subject": "最初版本的人造高台上的干员",
+   "condition": "人造高台的最初版本，后续已有更新",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "高台上干员获得了孤立",
+       "t_start": 10166,
+       "t_end": 10182,
+       "t_start_upstream": 10166,
+       "t_start_line": 10166,
+       "t_line_label": "02:49:26"
+      },
+      {
+       "text": "最开始那个人造刚还不是特别缺德嘛 就是有孤立 有禁疗 又不能奶",
+       "t_start": 10197,
+       "t_end": 10209,
+       "t_start_upstream": 10197,
+       "t_start_line": 10197,
+       "t_line_label": "02:49:57"
+      }
+     ],
+     "_upstream_quote": "高台上干员获得了孤立"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "最开始的人造高台 超级缺德的人造高台",
+       "t_start": 10192,
+       "t_end": 10197,
+       "t_start_upstream": 10192,
+       "t_start_line": 10192,
+       "t_line_label": "02:49:52"
+      }
+     ],
+     "_upstream_quote": "最开始的人造高台 超级缺德的人造高台"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+     "bvid_stem": "BV1d12nBNEwc_p1_34534195877",
+     "recorded_at": "2025-12-06",
+     "quotes": [
+      {
+       "text": "对升息那一套是有孤立来着 他们回不了血",
+       "t_start": 12553,
+       "t_end": 12561,
+       "t_start_upstream": 12553,
+       "t_start_line": 12553,
+       "t_line_label": "03:29:13"
+      }
+     ],
+     "_upstream_quote": "对升息那一套是有孤立来着 他们回不了血"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_033:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "后来更新加了无敌",
+       "t_start": 10182,
+       "t_end": 10187,
+       "t_start_upstream": 10182,
+       "t_start_line": 10182,
+       "t_line_label": "02:49:42"
+      }
+     ],
+     "_upstream_quote": "后来更新加了无敌"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+    "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_033",
+    "trial_doc_id": "vod_wo_20261226_backlog04_033",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播前后两次说到孤立和不能奶，两天后的直播又说生息那一套高台「有孤立」「回不了血」，说法一致。「人造刚还」是「人造高台」的误识，前一行有「最开始的人造高台」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播前后两次说到孤立和不能奶，两天后的直播又说生息那一套高台「有孤立」「回不了血」，说法一致。「人造刚还」是「人造高台」的误识，前一行有「最开始的人造高台」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_033.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01",
+   "claim": "娜斯提三技能的装置「应急承重小组」有小工程师形态和高台形态，两者是同一个召唤物的两种形态，高台不是新的召唤物。",
+   "subject": "娜斯提三技能的装置「应急承重小组」",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "召唤物",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这个东西本身是应急承重小组的高台形态 它不是一个新的召唤物",
+       "t_start": 10481,
+       "t_end": 10493,
+       "t_start_upstream": 10481,
+       "t_start_line": 10481,
+       "t_line_label": "02:54:41"
+      },
+      {
+       "text": "你看看就是这个应急承重小组 他有小工程师形态和这个高台形态",
+       "t_start": 10508,
+       "t_end": 10520,
+       "t_start_upstream": 10508,
+       "t_start_line": 10508,
+       "t_line_label": "02:55:08"
+      },
+      {
+       "text": "他是一个召唤物两个形态 所以它从根本上就不是两个东西",
+       "t_start": 10520,
+       "t_end": 10551,
+       "t_start_upstream": 10520,
+       "t_start_line": 10520,
+       "t_line_label": "02:55:20"
+      }
+     ],
+     "_upstream_quote": "这个东西本身是应急承重小组的高台形态 它不是一个新的召唤物"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这玩意算不算干员单位纳提斯的召唤物算呢",
+       "t_start": 10447,
+       "t_end": 10470,
+       "t_start_upstream": 10447,
+       "t_start_line": 10447,
+       "t_line_label": "02:54:07"
+      }
+     ],
+     "_upstream_quote": "这玩意算不算干员单位纳提斯的召唤物算呢"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+     "bvid_stem": "BV1d12nBNEwc_p1_34534195877",
+     "recorded_at": "2025-12-06",
+     "quotes": [
+      {
+       "text": "首先我们要知道高台属于召唤物 召唤物能吃的都能吃",
+       "t_start": 11939,
+       "t_end": 11948,
+       "t_start_upstream": 11939,
+       "t_start_line": 11939,
+       "t_line_label": "03:18:59"
+      }
+     ],
+     "_upstream_quote": "首先我们要知道高台属于召唤物 召唤物能吃的都能吃"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_034:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能的高台是一个加高台",
+       "t_start": 15635,
+       "t_end": 15644,
+       "t_start_upstream": 15635,
+       "t_start_line": 15635,
+       "t_line_label": "04:20:35"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能的高台是一个加高台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+    "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_034",
+    "trial_doc_id": "vod_wo_20261226_backlog04_034",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。 审核意见：注明名称未核对。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。 审核意见：注明名称未核对。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_034.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_035:c01",
+   "claim": "本体离场后召唤物直接死亡不是写死的通用规则，夜莺的召唤物就可以在本体离场后留场。",
+   "subject": "干员的召唤物",
+   "condition": "召唤物的本体离场时",
+   "scope": "universal",
+   "category": "召唤物",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_035:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "文体离场召唤物是直接死 是写死的 哪死啊 哪死啊",
+       "t_start": 10481,
+       "t_end": 10493,
+       "t_start_upstream": 10481,
+       "t_start_line": 10481,
+       "t_line_label": "02:54:41"
+      },
+      {
+       "text": "夜莺还有什么的都是可以离场的 对啊",
+       "t_start": 10493,
+       "t_end": 10500,
+       "t_start_upstream": 10493,
+       "t_start_line": 10493,
+       "t_line_label": "02:54:53"
+      },
+      {
+       "text": "这哪里是写死的呀",
+       "t_start": 10500,
+       "t_end": 10508,
+       "t_start_upstream": 10500,
+       "t_start_line": 10500,
+       "t_line_label": "02:55:00"
+      }
+     ],
+     "_upstream_quote": "文体离场召唤物是直接死 是写死的 哪死啊 哪死啊"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_035",
+    "trial_doc_id": "vod_wo_20261226_backlog04_035",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "属于勘误：弹幕认为本体离场召唤物必死，主播当场反驳并举出夜莺。「文体」与后面的「离场」「召唤物」搭配，只能是「本体」的误识。库内没有这条通用结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "属于勘误：弹幕认为本体离场召唤物必死，主播当场反驳并举出夜莺。「文体」与后面的「离场」「召唤物」搭配，只能是「本体」的误识。库内没有这条通用结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_035.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01",
+   "claim": "两个对角相邻的格子，拐角处有障碍物时在寻路上不连通，敌人不会斜穿，会先走到相邻格再走向目标格。",
+   "subject": "敌人的寻路",
+   "condition": "两格对角相邻，且拐角处的格子是障碍物",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "如果这里是一个障碍物的话",
+       "t_start": 10705,
+       "t_end": 10720,
+       "t_start_upstream": 10705,
+       "t_start_line": 10705,
+       "t_line_label": "02:58:25"
+      },
+      {
+       "text": "那么这里实际上在寻路上对角格是不连通的 这里是有一个障碍的 最后他的选择会是先往这个格子走 再往这个格子走",
+       "t_start": 10720,
+       "t_end": 10732,
+       "t_start_upstream": 10720,
+       "t_start_line": 10720,
+       "t_line_label": "02:58:40"
+      }
+     ],
+     "_upstream_quote": "如果这里是一个障碍物的话"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+     "bvid_stem": "BV1MimABGEjs_p1_34575026662",
+     "recorded_at": "2025-12-07",
+     "quotes": [
+      {
+       "text": "条件是要判断 如果链接的两个地块行差列差为一",
+       "t_start": 1503,
+       "t_end": 1513,
+       "t_start_upstream": 1503,
+       "t_start_line": 1503,
+       "t_line_label": "25:03"
+      }
+     ],
+     "_upstream_quote": "条件是要判断 如果链接的两个地块行差列差为一"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_037:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+     "bvid_stem": "BV1MimABGEjs_p1_34575026662",
+     "recorded_at": "2025-12-07",
+     "quotes": [
+      {
+       "text": "要判断2×X长方形内所有地块",
+       "t_start": 1517,
+       "t_end": 1534,
+       "t_start_upstream": 1517,
+       "t_start_line": 1517,
+       "t_line_label": "25:17"
+      }
+     ],
+     "_upstream_quote": "要判断2×X长方形内所有地块"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+    "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_037",
+    "trial_doc_id": "vod_wo_20261226_backlog04_037",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播借宣传视频画面作假设，讲的是通用寻路规则；三天后讲寻路算法时说，行差列差为一的两格要判断2×X区域内的所有地块，其中有不可通行地块或障碍物就连不上，与此一致。库内 fc1:寻路-33-2#r2 只说判定连线中间的地块，没有对角相邻格的结论。靠近障碍物时被避障力推斜的部分与 fc1:寻路-21-9#r6 重复，已删去。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播借宣传视频画面作假设，讲的是通用寻路规则；三天后讲寻路算法时说，行差列差为一的两格要判断2×X区域内的所有地块，其中有不可通行地块或障碍物就连不上，与此一致。库内 fc1:寻路-33-2#r2 只说判定连线中间的地块，没有对角相邻格的结论。靠近障碍物时被避障力推斜的部分与 fc1:寻路-21-9#r6 重复，已删去。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_037.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_038:c01",
+   "claim": "娜斯提二技能的循环同时受本体技力和装置回血速度限制：装置在技能真空期回血，下次开技能时才有血可用，因此本体技力回复再快，仍受限于装置暖机。",
+   "subject": "娜斯提二技能的循环",
+   "condition": "上线前按宣传视频的技能说明和画面分析",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_038:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "然后技能的真空期他回血 然后的话下次开技能的时候有写去开技能的 所以从某种程度上来讲 他是通过记忆力和回血速度双重锁死了他的",
+       "t_start": 11122,
+       "t_end": 11141,
+       "t_start_upstream": 11122,
+       "t_start_line": 11122,
+       "t_line_label": "03:05:22"
+      },
+      {
+       "text": "他自己本体的技力回复速度再快 它仍然受限于这个装置 要暖机的问题 对",
+       "t_start": 11161,
+       "t_end": 11184,
+       "t_start_upstream": 11161,
+       "t_start_line": 11161,
+       "t_line_label": "03:06:01"
+      }
+     ],
+     "_upstream_quote": "然后技能的真空期他回血 然后的话下次开技能的时候有写去开技能的 所以从某种程度上来讲 他是通过记忆力和回血速度双重锁死了他的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_038:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "二技能装置要暖机",
+       "t_start": 11043,
+       "t_end": 11061,
+       "t_start_upstream": 11043,
+       "t_start_line": 11043,
+       "t_line_label": "03:04:03"
+      }
+     ],
+     "_upstream_quote": "二技能装置要暖机"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_038",
+    "trial_doc_id": "vod_wo_20261226_backlog04_038",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "结论和原因都由主播直接说出，也与技能说明一致（激活的装置不再回复生命，技能结束后离场，技能结束时获得一个新装置）。「有写」是「有血」、「记忆力」是「技力」的误识。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "结论和原因都由主播直接说出，也与技能说明一致（激活的装置不再回复生命，技能结束后离场，技能结束时获得一个新装置）。「有写」是「有血」、「记忆力」是「技力」的误识。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_038.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02",
+   "claim": "娜斯提三技能高台给上面干员的攻击力加成是永续的直接乘算。",
+   "subject": "娜斯提三技能的高台",
+   "condition": "上线前按宣传视频和技能说明判断；干员部署在高台上",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这种永续的直接乘算拐对初雪来讲是很合适的",
+       "t_start": 11256,
+       "t_end": 11268,
+       "t_start_upstream": 11256,
+       "t_start_line": 11256,
+       "t_line_label": "03:07:36"
+      }
+     ],
+     "_upstream_quote": "这种永续的直接乘算拐对初雪来讲是很合适的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能萧然可以用啊 挂个高台",
+       "t_start": 11184,
+       "t_end": 11197,
+       "t_start_upstream": 11184,
+       "t_start_line": 11184,
+       "t_line_label": "03:06:24"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能萧然可以用啊 挂个高台"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_039:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "60%的攻击拐强不强",
+       "t_start": 12067,
+       "t_end": 12073,
+       "t_start_upstream": 12067,
+       "t_start_line": 12067,
+       "t_line_label": "03:21:07"
+      }
+     ],
+     "_upstream_quote": "60%的攻击拐强不强"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_039",
+    "trial_doc_id": "vod_wo_20261226_backlog04_039",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播把它与红蒂的鼓舞对比，直接归为直接乘算。同场13647秒又说干员的攻防血加成都没有最终乘算，前后不矛盾。加成数值不在本条内。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播把它与红蒂的鼓舞对比，直接归为直接乘算。同场13647秒又说干员的攻防血加成都没有最终乘算，前后不矛盾。加成数值不在本条内。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_039.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01",
+   "claim": "凛御银灰的「风雪之眼」虽然写明把部署费用强制为固定值，保全派驻的水泥仍然可以给它加费。",
+   "subject": "凛御银灰的「风雪之眼」与保全派驻的水泥",
+   "condition": "保全派驻中对「风雪之眼」使用水泥",
+   "scope": "entity_mechanism",
+   "category": "费用",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "但是最后落到纸面上 结果水泥可以给他加费",
+       "t_start": 11310,
+       "t_end": 11325,
+       "t_start_upstream": 11310,
+       "t_start_line": 11310,
+       "t_line_label": "03:08:30"
+      },
+      {
+       "text": "水泥就是保存的水泥 保全的三费水泥还是两费水泥来着哦 是的 水泥可以给风雪之眼加费",
+       "t_start": 11336,
+       "t_end": 11355,
+       "t_start_upstream": 11336,
+       "t_start_line": 11336,
+       "t_line_label": "03:08:56"
+      }
+     ],
+     "_upstream_quote": "但是最后落到纸面上 结果水泥可以给他加费"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "银灰也说自己强制十四十五",
+       "t_start": 11296,
+       "t_end": 11310,
+       "t_start_upstream": 11296,
+       "t_start_line": 11296,
+       "t_line_label": "03:08:16"
+      }
+     ],
+     "_upstream_quote": "银灰也说自己强制十四十五"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_041:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "无非就是结算顺序嘛",
+       "t_start": 11355,
+       "t_end": 11366,
+       "t_start_upstream": 11355,
+       "t_start_line": 11355,
+       "t_line_label": "03:09:15"
+      }
+     ],
+     "_upstream_quote": "无非就是结算顺序嘛"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_041",
+    "trial_doc_id": "vod_wo_20261226_backlog04_041",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播说的是已经遇到过的现象，还提到当时专门找人问过原因，结论重复三次。库内有「风雪之眼」的排序和技力条目，没有费用被水泥改写的内容。 提交前自查：「风雪之眼」属于凛御银灰；名单里「银灰」是另一名近卫干员，主播同场 [11707] 也特意区分「近卫银灰」。只写「银灰」会被读成近卫银灰。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播说的是已经遇到过的现象，还提到当时专门找人问过原因，结论重复三次。库内有「风雪之眼」的排序和技力条目，没有费用被水泥改写的内容。 提交前自查：「风雪之眼」属于凛御银灰；名单里「银灰」是另一名近卫干员，主播同场 [11707] 也特意区分「近卫银灰」。只写「银灰」会被读成近卫银灰。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_041.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01",
+   "claim": "娜斯提三技能的高台首次升级后可以阻挡一名敌人，且只能阻挡一名。",
+   "subject": "娜斯提三技能的高台",
+   "condition": "高台完成首次升级后；依据上线前宣传视频中的技能说明",
+   "scope": "entity_mechanism",
+   "category": "阻挡",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "升级后阻挡一名敌人",
+       "t_start": 11389,
+       "t_end": 11397,
+       "t_start_upstream": 11389,
+       "t_start_line": 11389,
+       "t_line_label": "03:09:49"
+      },
+      {
+       "text": "首次升级 阻挡一名敌人 那他就是只能阻挡一个",
+       "t_start": 11397,
+       "t_end": 11409,
+       "t_start_upstream": 11397,
+       "t_start_line": 11397,
+       "t_line_label": "03:09:57"
+      }
+     ],
+     "_upstream_quote": "升级后阻挡一名敌人"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "高台阻挡位是多少 这个高台他是怎么说的来着",
+       "t_start": 11366,
+       "t_end": 11377,
+       "t_start_upstream": 11366,
+       "t_start_line": 11366,
+       "t_line_label": "03:09:26"
+      }
+     ],
+     "_upstream_quote": "高台阻挡位是多少 这个高台他是怎么说的来着"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_042:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能的高台是一个加高台",
+       "t_start": 15635,
+       "t_end": 15644,
+       "t_start_upstream": 15635,
+       "t_start_line": 15635,
+       "t_line_label": "04:20:35"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能的高台是一个加高台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_042",
+    "trial_doc_id": "vod_wo_20261226_backlog04_042",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。 审核意见：引文向前延长到「首次升级」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。 审核意见：引文向前延长到「首次升级」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_042.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_043:c02",
+   "claim": "伊内丝要造成伤害后才能施加束缚，因此她的束缚晚于伤害结算。",
+   "subject": "伊内丝的束缚",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_043:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "比如说伊内丝 伊内丝要出伤害才能束缚 所以束缚比伤害厚",
+       "t_start": 11784,
+       "t_end": 11799,
+       "t_start_upstream": 11784,
+       "t_start_line": 11784,
+       "t_line_label": "03:16:24"
+      }
+     ],
+     "_upstream_quote": "比如说伊内丝 伊内丝要出伤害才能束缚 所以束缚比伤害厚"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_043:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "只有屈指可数的几种是后结算的",
+       "t_start": 11772,
+       "t_end": 11784,
+       "t_start_upstream": 11772,
+       "t_start_line": 11772,
+       "t_line_label": "03:16:12"
+      }
+     ],
+     "_upstream_quote": "只有屈指可数的几种是后结算的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_043",
+    "trial_doc_id": "vod_wo_20261226_backlog04_043",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播举的后结算实例，原因和结论都在同一句。「厚」是「后」的误识，上文正在讲先结算和后结算。库内 qq_expansion:w001102:c02 只讲成功造成伤害时附加的Buff遇闪避不生效，没有伊内丝束缚的先后。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播举的后结算实例，原因和结论都在同一句。「厚」是「后」的误识，上文正在讲先结算和后结算。库内 qq_expansion:w001102:c02 只讲成功造成伤害时附加的Buff遇闪避不生效，没有伊内丝束缚的先后。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_043.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01",
+   "claim": "娜斯提三技能的高台可以由玩家主动撤退，之后可以再建一个，不是一局只能建一次。",
+   "subject": "娜斯提三技能的高台",
+   "condition": "依据上线前宣传视频中的撤退按钮；高台上没有部署干员时",
+   "scope": "entity_mechanism",
+   "category": "部署",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "你可以把这个高台撤了 再做一个呀",
+       "t_start": 12118,
+       "t_end": 12138,
+       "t_start_upstream": 12118,
+       "t_start_line": 12118,
+       "t_line_label": "03:21:58"
+      },
+      {
+       "text": "这是你可以自己撤的",
+       "t_start": 12138,
+       "t_end": 12169,
+       "t_start_upstream": 12138,
+       "t_start_line": 12138,
+       "t_line_label": "03:22:18"
+      }
+     ],
+     "_upstream_quote": "你可以把这个高台撤了 再做一个呀"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "高台是一局内只有一个吗",
+       "t_start": 12118,
+       "t_end": 12138,
+       "t_start_upstream": 12118,
+       "t_start_line": 12118,
+       "t_line_label": "03:21:58"
+      }
+     ],
+     "_upstream_quote": "高台是一局内只有一个吗"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "他上面部署人根本就点不到",
+       "t_start": 12195,
+       "t_end": 12203,
+       "t_start_upstream": 12195,
+       "t_start_line": 12195,
+       "t_line_label": "03:23:15"
+      }
+     ],
+     "_upstream_quote": "他上面部署人根本就点不到"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_045:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "其实我觉得这个三技能的高台是一个加高台",
+       "t_start": 15635,
+       "t_end": 15644,
+       "t_start_upstream": 15635,
+       "t_start_line": 15635,
+       "t_line_label": "04:20:35"
+      }
+     ],
+     "_upstream_quote": "其实我觉得这个三技能的高台是一个加高台"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_045",
+    "trial_doc_id": "vod_wo_20261226_backlog04_045",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播回答「一局内只有一个吗」，指着画面里的撤退按钮说明可以自己撤。同场12179秒说明高台上部署了干员就无法手动撤退，已写进条件。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播回答「一局内只有一个吗」，指着画面里的撤退按钮说明可以自己撤。同场12179秒说明高台上部署了干员就无法手动撤退，已写进条件。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_045.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c01",
+   "claim": "人造高台上部署了干员后，点不到下面的高台，因此无法手动撤退高台。",
+   "subject": "上面部署了干员的人造高台",
+   "condition": "截至2025年12月；高台上已部署干员",
+   "scope": "entity_mechanism",
+   "category": "部署",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "手动撤队 已重叠部署的人造高台 那你需要鹰角更新一下 现在肯定是做不到",
+       "t_start": 12179,
+       "t_end": 12195,
+       "t_start_upstream": 12179,
+       "t_start_line": 12179,
+       "t_line_label": "03:22:59"
+      },
+      {
+       "text": "他上面部署人根本就点不到",
+       "t_start": 12195,
+       "t_end": 12203,
+       "t_start_upstream": 12195,
+       "t_start_line": 12195,
+       "t_line_label": "03:23:15"
+      }
+     ],
+     "_upstream_quote": "手动撤队 已重叠部署的人造高台 那你需要鹰角更新一下 现在肯定是做不到"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_046",
+    "trial_doc_id": "vod_wo_20261226_backlog04_046",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播直接说明做不到和原因，语气确定。「撤队」是「撤退」的误识。库内无重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播直接说明做不到和原因，语气确定。「撤队」是「撤退」的误识。库内无重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_046.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02",
+   "claim": "方舟的点选精度完全按格子计算。",
+   "subject": "战斗中的点选操作",
+   "condition": "universal",
+   "scope": "universal",
+   "category": "部署",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "方舟这个精度就完全按格了",
+       "t_start": 12242,
+       "t_end": 12263,
+       "t_start_upstream": 12242,
+       "t_start_line": 12242,
+       "t_line_label": "03:24:02"
+      }
+     ],
+     "_upstream_quote": "方舟这个精度就完全按格了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "已重叠部署的人造高台",
+       "t_start": 12179,
+       "t_end": 12195,
+       "t_start_upstream": 12179,
+       "t_start_line": 12179,
+       "t_line_label": "03:22:59"
+      }
+     ],
+     "_upstream_quote": "已重叠部署的人造高台"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_046:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "他上面部署人根本就点不到",
+       "t_start": 12195,
+       "t_end": 12203,
+       "t_start_upstream": 12195,
+       "t_start_line": 12195,
+       "t_line_label": "03:23:15"
+      }
+     ],
+     "_upstream_quote": "他上面部署人根本就点不到"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_046",
+    "trial_doc_id": "vod_wo_20261226_backlog04_046",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播以PVZ可以分开点选同一格的植物作对比，说明方舟按格点选，也是点不到高台的原因。原候选「不能分开点选同一格里重叠的单位」由 c01 覆盖，这里只收原话直接支撑的部分。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播以PVZ可以分开点选同一格的植物作对比，说明方舟按格点选，也是点不到高台的原因。原候选「不能分开点选同一格里重叠的单位」由 c01 覆盖，这里只收原话直接支撑的部分。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_046.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
+   "claim": "单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
+   "subject": "敌人的近战攻击与远程索敌",
+   "condition": "「近战攻击」指敌人被阻挡后对阻挡者的攻击",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "可被近战攻击和可被远程攻击是两回事啊 说可选性肯定说的是远程近战 根本不涉及可选性的问题",
+       "t_start": 12971,
+       "t_end": 12984,
+       "t_start_upstream": 12971,
+       "t_start_line": 12971,
+       "t_line_label": "03:36:11"
+      },
+      {
+       "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+       "t_start": 12994,
+       "t_end": 13003,
+       "t_start_upstream": 12994,
+       "t_start_line": 12994,
+       "t_line_label": "03:36:34"
+      }
+     ],
+     "_upstream_quote": "可被近战攻击和可被远程攻击是两回事啊 说可选性肯定说的是远程近战 根本不涉及可选性的问题"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "近战阻挡有强制攻击",
+       "t_start": 13012,
+       "t_end": 13037,
+       "t_start_upstream": 13012,
+       "t_start_line": 13012,
+       "t_line_label": "03:36:52"
+      }
+     ],
+     "_upstream_quote": "近战阻挡有强制攻击"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_048",
+    "trial_doc_id": "vod_wo_20261226_backlog04_048",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。 审核意见：近战攻击的前提写进条件。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。 审核意见：近战攻击的前提写进条件。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_048.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c02",
+   "claim": "阻挡敌人的单位即使带有无敌，被它阻挡的敌人仍会照常对它进行近战攻击。",
+   "subject": "被带有无敌的单位阻挡的敌人",
+   "condition": "敌人处于被阻挡状态，进行近战攻击",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_048:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "就是他即使有无敌 他近战该打还是打",
+       "t_start": 12984,
+       "t_end": 12994,
+       "t_start_upstream": 12984,
+       "t_start_line": 12984,
+       "t_line_label": "03:36:24"
+      },
+      {
+       "text": "近战阻挡有强制攻击",
+       "t_start": 13012,
+       "t_end": 13037,
+       "t_start_upstream": 13012,
+       "t_start_line": 13012,
+       "t_line_label": "03:36:52"
+      }
+     ],
+     "_upstream_quote": "就是他即使有无敌 他近战该打还是打"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_048",
+    "trial_doc_id": "vod_wo_20261226_backlog04_048",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。 审核意见：注明例子来源。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。 审核意见：注明例子来源。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_048.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_050:c01",
+   "claim": "干员的攻击力、防御力、生命值加成都没有最终乘算；减益则有最终乘算，例如山自身的减防。",
+   "subject": "干员的攻击力、防御力、生命值加成与减益",
+   "condition": "截至2025年12月的干员效果",
+   "scope": "universal",
+   "category": "伤害结算",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_050:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "干员根本没有攻防血的 最终成算的Buff 就目前为止干员都没有 一个也没有 就是加乘加乘",
+       "t_start": 13647,
+       "t_end": 13661,
+       "t_start_upstream": 13647,
+       "t_start_line": 13647,
+       "t_line_label": "03:47:27"
+      },
+      {
+       "text": "对没有没有最终成的加成 但是有最终成的简易",
+       "t_start": 13701,
+       "t_end": 13710,
+       "t_start_upstream": 13701,
+       "t_start_line": 13701,
+       "t_line_label": "03:48:21"
+      }
+     ],
+     "_upstream_quote": "干员根本没有攻防血的 最终成算的Buff 就目前为止干员都没有 一个也没有 就是加乘加乘"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_050:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "删的减防是最终",
+       "t_start": 13682,
+       "t_end": 13686,
+       "t_start_upstream": 13682,
+       "t_start_line": 13682,
+       "t_line_label": "03:48:02"
+      }
+     ],
+     "_upstream_quote": "删的减防是最终"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_050",
+    "trial_doc_id": "vod_wo_20261226_backlog04_050",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先断言，经评论提醒更正减防部分后，仍确认加成没有最终乘算，因此加成部分成立。减益属于最终乘算的部分，库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_305:c01 已有，不重复收。 提交前自查：同段紧接着给出了相反的另一半：[13701]「没有最终成的加成 但是有最终成的简易（减益）」，[13682]「删的减防是最终」，同批 051/c01 用的就是山减防的最终乘算。只写「没有最终乘算」容易被推广到减益。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先断言，经评论提醒更正减防部分后，仍确认加成没有最终乘算，因此加成部分成立。减益属于最终乘算的部分，库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_305:c01 已有，不重复收。 提交前自查：同段紧接着给出了相反的另一半：[13701]「没有最终成的加成 但是有最终成的简易（减益）」，[13682]「删的减防是最终」，同批 051/c01 用的就是山减防的最终乘算。只写「没有最终乘算」容易被推广到减益。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_050.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01",
+   "claim": "宣传视频中山在娜斯提一技能两个装置加成下的防御力743，等于422×0.8×2.2，其中0.8是山自身减防的最终乘算。",
+   "subject": "受娜斯提一技能加成的山",
+   "condition": "上线前按宣传视频测算；娜斯提一技能开启，两个装置同时加成；山已处于开技能状态，基础防御力按422计",
+   "scope": "instance",
+   "category": "伤害结算",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "他是加了两个装置 然后最后是743",
+       "t_start": 13639,
+       "t_end": 13647,
+       "t_start_upstream": 13639,
+       "t_start_line": 13639,
+       "t_line_label": "03:47:19"
+      },
+      {
+       "text": "删的减防是最终",
+       "t_start": 13682,
+       "t_end": 13686,
+       "t_start_upstream": 13682,
+       "t_start_line": 13682,
+       "t_line_label": "03:48:02"
+      },
+      {
+       "text": "422×0.8 再乘以2.2",
+       "t_start": 13724,
+       "t_end": 13732,
+       "t_start_upstream": 13724,
+       "t_start_line": 13724,
+       "t_line_label": "03:48:44"
+      },
+      {
+       "text": "743没有问题 那这里我得改一下 这里这边是我这边写错了",
+       "t_start": 13732,
+       "t_end": 13751,
+       "t_start_upstream": 13732,
+       "t_start_line": 13732,
+       "t_line_label": "03:48:52"
+      }
+     ],
+     "_upstream_quote": "他是加了两个装置 然后最后是743"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "2901百 潜能六四百二十二 防御力",
+       "t_start": 7093,
+       "t_end": 7102,
+       "t_start_upstream": 7093,
+       "t_start_line": 7093,
+       "t_line_label": "01:58:13"
+      }
+     ],
+     "_upstream_quote": "2901百 潜能六四百二十二 防御力"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这个山是已经开技能的状态",
+       "t_start": 7162,
+       "t_end": 7173,
+       "t_start_upstream": 7162,
+       "t_start_line": 7162,
+       "t_line_label": "01:59:22"
+      }
+     ],
+     "_upstream_quote": "这个山是已经开技能的状态"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_051:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "一技能拱卫娜斯提携带此技能时 装置可以使前方干员防御力提升一定比例",
+       "t_start": 12746,
+       "t_end": 12753,
+       "t_start_upstream": 12746,
+       "t_start_line": 7446,
+       "t_line_label": "02:04:06"
+      }
+     ],
+     "_upstream_quote": "一技能拱卫娜斯提携带此技能时 装置可以使前方干员防御力提升一定比例"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_051",
+    "trial_doc_id": "vod_wo_20261226_backlog04_051",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当场复核评论区算式，承认自己之前写错，采用更正后的算法。复算：422×0.8×2.2=742.72，取整为743。「删」是「山」的误识，同场7093秒读的就是山的基础防御力。 提交前自查：0.8 是山开技能后的自身减防，主播 [7162] 说「这个山是已经开技能的状态」，条件里没写山已开技能。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当场复核评论区算式，承认自己之前写错，采用更正后的算法。复算：422×0.8×2.2=742.72，取整为743。「删」是「山」的误识，同场7093秒读的就是山的基础防御力。 提交前自查：0.8 是山开技能后的自身减防，主播 [7162] 说「这个山是已经开技能的状态」，条件里没写山已开技能。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_051.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
+   "claim": "娜斯提二技能的装置约每5秒回复1点生命值。",
+   "subject": "娜斯提二技能的装置",
+   "condition": "上线前按宣传视频测算；装置未激活时，激活的装置不再回复生命值",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "他这个血回的太慢了 五秒回一个",
+       "t_start": 14265,
+       "t_end": 14281,
+       "t_start_upstream": 14265,
+       "t_start_line": 14265,
+       "t_line_label": "03:57:45"
+      }
+     ],
+     "_upstream_quote": "他这个血回的太慢了 五秒回一个"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "我感觉是差不多在中间五秒一回血",
+       "t_start": 3759,
+       "t_end": 3776,
+       "t_start_upstream": 3759,
+       "t_start_line": 3759,
+       "t_line_label": "01:02:39"
+      }
+     ],
+     "_upstream_quote": "我感觉是差不多在中间五秒一回血"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "这个二技能最大的问题在什么",
+       "t_start": 14265,
+       "t_end": 14281,
+       "t_start_upstream": 14265,
+       "t_start_line": 14265,
+       "t_line_label": "03:57:45"
+      }
+     ],
+     "_upstream_quote": "这个二技能最大的问题在什么"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_052:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "激活的装置不再回复生命值",
+       "t_start": 850,
+       "t_end": 856,
+       "t_start_upstream": 850,
+       "t_start_line": 850,
+       "t_line_label": "14:10"
+      }
+     ],
+     "_upstream_quote": "激活的装置不再回复生命值"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_052",
+    "trial_doc_id": "vod_wo_20261226_backlog04_052",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "与同场3759秒的测量一致。35秒回七滴血的部分假设装置落地只有一血；上线后的12月5日直播说初始是三血，这个假设不成立，已删去。 提交前自查：漏了例外：同场念出的技能说明 [850] 写明「激活的装置不再回复生命值」，回血只在装置未激活时发生；原结论会被读成开技能期间也每5秒回1点。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "与同场3759秒的测量一致。35秒回七滴血的部分假设装置落地只有一血；上线后的12月5日直播说初始是三血，这个假设不成立，已删去。 提交前自查：漏了例外：同场念出的技能说明 [850] 写明「激活的装置不再回复生命值」，回血只在装置未激活时发生；原结论会被读成开技能期间也每5秒回1点。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_052.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_055:c01",
+   "claim": "给处于阻回期间的干员充技力时充不上，这次充能会被吞掉。",
+   "subject": "接受充能的干员",
+   "condition": "充能的时刻落在该干员的阻回期间",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_055:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "那个时间是阻回就冲不上去 就这样冲到左回上就被吞",
+       "t_start": 14939,
+       "t_end": 14950,
+       "t_start_upstream": 14939,
+       "t_start_line": 14939,
+       "t_line_label": "04:08:59"
+      }
+     ],
+     "_upstream_quote": "那个时间是阻回就冲不上去 就这样冲到左回上就被吞"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_055",
+    "trial_doc_id": "vod_wo_20261226_backlog04_055",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播在讨论娜斯提二技能给短技力干员充能时说明，语气确定。「冲」是「充」、「左回」是「阻回」的误识，同一句里有正确写法「阻回」。库内 qq_expansion:w001464:c02 只讲诗怀雅的技力封闭，不重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播在讨论娜斯提二技能给短技力干员充能时说明，语气确定。「冲」是「充」、「左回」是「阻回」的误识，同一句里有正确写法「阻回」。库内 qq_expansion:w001464:c02 只讲诗怀雅的技力封闭，不重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_055.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c01",
+   "claim": "部署费用没有小数。",
+   "subject": "部署费用（cost）",
+   "condition": "截至2025年12月的游戏逻辑",
+   "scope": "universal",
+   "category": "费用",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "但是SP根本就没有小数 cost也没有小数",
+       "t_start": 16954,
+       "t_end": 16970,
+       "t_start_upstream": 16954,
+       "t_start_line": 16954,
+       "t_line_label": "04:42:34"
+      },
+      {
+       "text": "因为目前的逻辑下 无论是纪律还是冷还是费用 他都是真的没有小数 都是真的没有小数",
+       "t_start": 17037,
+       "t_end": 17061,
+       "t_start_upstream": 17037,
+       "t_start_line": 17037,
+       "t_line_label": "04:43:57"
+      }
+     ],
+     "_upstream_quote": "但是SP根本就没有小数 cost也没有小数"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_058",
+    "trial_doc_id": "vod_wo_20261226_backlog04_058",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播明确说了两遍。技力没有小数的部分与 qq_expansion:w000584:c01 重复，只保留费用部分。「纪律」是「技力」的误识。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播明确说了两遍。技力没有小数的部分与 qq_expansion:w000584:c01 重复，只保留费用部分。「纪律」是「技力」的误识。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_058.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c02",
+   "claim": "忍冬加的是费用的回复冷却，白面鸮每秒加的0.35是技力的回复冷却，都不是直接回复带小数的费用或技力。",
+   "subject": "忍冬的费用回复与白面鸮的技力回复",
+   "condition": "universal",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_058:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "忍冬那个东西只能叫冷却 忍冬那个东西加的只是计费用的冷却",
+       "t_start": 17006,
+       "t_end": 17024,
+       "t_start_upstream": 17006,
+       "t_start_line": 17006,
+       "t_line_label": "04:43:26"
+      },
+      {
+       "text": "你就像白面一秒回了0.35的祭礼的冷却 但是他没有回小数的记里",
+       "t_start": 17024,
+       "t_end": 17037,
+       "t_start_upstream": 17024,
+       "t_start_line": 17024,
+       "t_line_label": "04:43:44"
+      }
+     ],
+     "_upstream_quote": "忍冬那个东西只能叫冷却 忍冬那个东西加的只是计费用的冷却"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_058",
+    "trial_doc_id": "vod_wo_20261226_backlog04_058",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播用两个干员说明冷却和数值的区别。库内 qq_expansion:w000505:c01、qq_expansion:w001065:c02 讲回复速度和生效帧，没有直接说明加的是冷却而不是小数费用或技力。「祭礼」「记里」是「技力」的误识，「白面」是白面鸮的简称。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播用两个干员说明冷却和数值的区别。库内 qq_expansion:w000505:c01、qq_expansion:w001065:c02 讲回复速度和生效帧，没有直接说明加的是冷却而不是小数费用或技力。「祭礼」「记里」是「技力」的误识，「白面」是白面鸮的简称。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_058.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_059:c01",
+   "claim": "目前一个单位只有一条技力，没有办法拥有多条技力。",
+   "subject": "单位的技力",
+   "condition": "截至2025年12月",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog04:BV19N28BWEcV_p1_34484781137:vod_wo_20261226_backlog04_059:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+     "bvid_stem": "BV19N28BWEcV_p1_34484781137",
+     "recorded_at": "2025-12-04",
+     "quotes": [
+      {
+       "text": "目前一个单位就一管纪理",
+       "t_start": 17283,
+       "t_end": 17287,
+       "t_start_upstream": 17283,
+       "t_start_line": 17283,
+       "t_line_label": "04:48:03"
+      },
+      {
+       "text": "目前一个单位确实没有办法做到 说拥有多个记忆力的方法",
+       "t_start": 17287,
+       "t_end": 17295,
+       "t_start_upstream": 17287,
+       "t_start_line": 17287,
+       "t_line_label": "04:48:07"
+      }
+     ],
+     "_upstream_quote": "目前一个单位就一管纪理"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog04",
+    "stem": "BV19N28BWEcV_p1_34484781137",
+    "workorder_id": "vod_wo_20261226_backlog04_059",
+    "trial_doc_id": "vod_wo_20261226_backlog04_059",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。 审核意见：注明讨论对象。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播连续两句直接说明。「纪理」「记忆力」是「技力」的误识。库内无重复。 审核意见：注明讨论对象。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog04/vod_wo_20261226_backlog04_059.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog04.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

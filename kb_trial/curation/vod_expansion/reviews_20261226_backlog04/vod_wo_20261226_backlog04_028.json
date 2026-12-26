@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_028",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "b6ecfa7c70ef63dadd14b2c15ec28eda4850430d63a19fa43ff1b26d70de1a3b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "生路的人造高台不会被远程敌人索敌，生息演算的人造高台会被远程敌人索敌。",
+      "subject": "生路的人造高台与生息演算的人造高台",
+      "condition": "远程敌人索敌时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "生录 那个就不会 但是因为升息那个会的话",
+          "t_start": 9418,
+          "t_end": 9436
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "我们现在完全不知道这个高台 会不会被远程索敌",
+          "t_start": 9418,
+          "t_end": 9436
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "我觉得他可能是生息那种不阻挡路径的 但是是生路那种不会挨打的高台",
+          "t_start": 12883,
+          "t_end": 12907
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+          "t_start": 12994,
+          "t_end": 13003
+        }
+      ],
+      "reason": "“生录”即“生路”，“升息”即“生息”。主播不确定的只是娜斯提的高台像哪一种，对这两种已有高台的描述是拿来作对照的既有事实；同场 03:34 再次给出相同对照。同批 047 c01 有重叠，需要去重。 提交前自查：「生路」（字幕作「生录」）在名单里没有对应条目，按说明应在限制里写明是主播叫法。",
+      "limitations": [
+        "主播凭已有认识陈述，没有当场实测。",
+        "娜斯提的高台会不会被远程敌人索敌，主播明确说看不出来，不在本条范围内。",
+        "「生路」是主播的叫法，名单里没有找到对应的正式名。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

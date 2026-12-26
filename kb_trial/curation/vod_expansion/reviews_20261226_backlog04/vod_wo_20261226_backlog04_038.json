@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_038",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "ed071626b61c55491916aefbe4b6912dbe5a100b92bbf7f581ddf3aa8d666990",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提二技能的循环同时受本体技力和装置回血速度限制：装置在技能真空期回血，下次开技能时才有血可用，因此本体技力回复再快，仍受限于装置暖机。",
+      "subject": "娜斯提二技能的循环",
+      "condition": "上线前按宣传视频的技能说明和画面分析",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "然后技能的真空期他回血 然后的话下次开技能的时候有写去开技能的 所以从某种程度上来讲 他是通过记忆力和回血速度双重锁死了他的",
+          "t_start": 11122,
+          "t_end": 11141
+        },
+        {
+          "text": "他自己本体的技力回复速度再快 它仍然受限于这个装置 要暖机的问题 对",
+          "t_start": 11161,
+          "t_end": 11184
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "二技能装置要暖机",
+          "t_start": 11043,
+          "t_end": 11061
+        }
+      ],
+      "reason": "结论和原因都由主播直接说出，也与技能说明一致（激活的装置不再回复生命，技能结束后离场，技能结束时获得一个新装置）。「有写」是「有血」、「记忆力」是「技力」的误识。",
+      "limitations": [
+        "「双重锁死」前有「从某种程度上来讲」。",
+        "没有给出实际的循环周期。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "白铁可以通过给白铁充电来提高自己的充电效率，娜斯提的二技能做不到。",
+      "verdict": "reject",
+      "reason": "娜斯提做不到的部分就是 c01 的结论，不重复收；白铁的部分只是顺口对照，「通过充电白铁」是谁给谁充电说得不清楚，不能自包含。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_020",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "54fe43f0b7f9651bdbbcdf36b43ff102eb7f99af69c06d7107155dec1f823360",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提PV中山的面板（防御743、阻挡数四）是一技能已经开启的状态，一技能未开启时的数值从PV看不到。",
+      "verdict": "reject",
+      "reason": "一次性的面板读数，原话还带“好像”，别人无法复用。743 的算法由同批 051 c01 处理。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

@@ -1,0 +1,35 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_032",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "207a9679159258f6b04c242cb06411796c869f67ca1fcc0f8d1fd17e41b8aed8",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提上线前已有的人造高台消失后，部署在上面的干员会直接死亡。",
+      "subject": "娜斯提上线前已有的人造高台及其上的干员",
+      "condition": "人造高台消失时上面部署着干员",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "正常来讲 干员都应该是直接死吧 目前的人造高台都是这样的",
+          "t_start": 10154,
+          "t_end": 10166
+        }
+      ],
+      "reason": "「目前的人造高台都是这样的」是对已有人造高台的确定陈述；带「应该」的前半句是在推测娜斯提高台，不收。库内无重复。",
+      "limitations": [
+        "主播凭印象说明，没有当场实测，也没有逐一列出是哪些高台。",
+        "娜斯提三技能高台消失后干员会怎样，主播只说「我也觉得是直接死」，不在结论内。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

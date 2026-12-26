@@ -1,0 +1,24 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_047",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "c81ffd0461d1642f6d5143b7a56604829d841458cfca58d3352f86ba05be6b48",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "生息演算的人造高台可以被敌人攻击，「生路」的人造高台不会被敌人攻击。",
+      "verdict": "reject",
+      "reason": "与同批 028/c01 是同一结论。主播同场说明讨论的是远程索敌，028 的写法更准确，只留一条。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog04_028/c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

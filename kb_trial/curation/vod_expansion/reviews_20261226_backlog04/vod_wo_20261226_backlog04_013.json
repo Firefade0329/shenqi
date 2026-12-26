@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_013",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "596c0c324cb111154cdd28c44424f31c942791a96c252e3dcc126a69ab0b8650",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播粗略估算，娜斯提二技能每39秒帮前方干员加8SP。",
+      "verdict": "reject",
+      "reason": "主播前面说明是“粗略认为”，这里只有“39S帮加8SP”一句，没有说采用哪种循环、装置从几滴血开始，别人无法复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

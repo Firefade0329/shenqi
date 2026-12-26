@@ -1,0 +1,72 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_046",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "460181f9a887bc0eaa8022af2d874b31f92f6109ca595934068ac11a1e115965",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "人造高台上部署了干员后，点不到下面的高台，因此无法手动撤退高台。",
+      "subject": "上面部署了干员的人造高台",
+      "condition": "截至2025年12月；高台上已部署干员",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "手动撤队 已重叠部署的人造高台 那你需要鹰角更新一下 现在肯定是做不到",
+          "t_start": 12179,
+          "t_end": 12195
+        },
+        {
+          "text": "他上面部署人根本就点不到",
+          "t_start": 12195,
+          "t_end": 12203
+        }
+      ],
+      "reason": "主播直接说明做不到和原因，语气确定。「撤队」是「撤退」的误识。库内无重复。",
+      "limitations": [
+        "主播凭已有的人造高台说明，娜斯提高台当时还没上线。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "方舟的点选精度完全按格子计算。",
+      "subject": "战斗中的点选操作",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "方舟这个精度就完全按格了",
+          "t_start": 12242,
+          "t_end": 12263
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "已重叠部署的人造高台",
+          "t_start": 12179,
+          "t_end": 12195
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "他上面部署人根本就点不到",
+          "t_start": 12195,
+          "t_end": 12203
+        }
+      ],
+      "reason": "主播以PVZ可以分开点选同一格的植物作对比，说明方舟按格点选，也是点不到高台的原因。原候选「不能分开点选同一格里重叠的单位」由 c01 覆盖，这里只收原话直接支撑的部分。",
+      "limitations": [
+        "主播口头说明，没有实测，也没有讨论移动中的单位或特殊界面。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02。只核对了逐字稿文本，未核听音频、未看画面。"
+}

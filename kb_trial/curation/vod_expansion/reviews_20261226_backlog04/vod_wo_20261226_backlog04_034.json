@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_034",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "2e66f44aca7b6db48d4777af8b31dba923fd216d7cd474ba0bc22a165d7fa4f3",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提三技能的装置「应急承重小组」有小工程师形态和高台形态，两者是同一个召唤物的两种形态，高台不是新的召唤物。",
+      "subject": "娜斯提三技能的装置「应急承重小组」",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "召唤物",
+      "evidence": [
+        {
+          "text": "这个东西本身是应急承重小组的高台形态 它不是一个新的召唤物",
+          "t_start": 10481,
+          "t_end": 10493
+        },
+        {
+          "text": "你看看就是这个应急承重小组 他有小工程师形态和这个高台形态",
+          "t_start": 10508,
+          "t_end": 10520
+        },
+        {
+          "text": "他是一个召唤物两个形态 所以它从根本上就不是两个东西",
+          "t_start": 10520,
+          "t_end": 10551
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "这玩意算不算干员单位纳提斯的召唤物算呢",
+          "t_start": 10447,
+          "t_end": 10470
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "首先我们要知道高台属于召唤物 召唤物能吃的都能吃",
+          "t_start": 11939,
+          "t_end": 11948
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "其实我觉得这个三技能的高台是一个加高台",
+          "t_start": 15635,
+          "t_end": 15644
+        }
+      ],
+      "reason": "主播给出装置名称和两种形态的名称，结论明确。上线后的12月5日直播也说「高台属于召唤物」。库内无重复。 审核意见：注明名称未核对。",
+      "limitations": [
+        "依据是上线前宣传视频里的技能说明和装置名称。",
+        "「应急承重小组」是字幕写法，名称表里没有收录，未核对。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

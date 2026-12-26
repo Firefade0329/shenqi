@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_014",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "c5fbbd01845e26aaee1fc989a45db7672341e773535956c876f93199973a7054",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提一技能从点下到正式开启之间有很长的前摇。",
+      "verdict": "reject",
+      "reason": "只有“前摇也太长了”的观感，没有数值，不具备可复用的参数。上线后的录播 BV1d12nBNEwc_p1 03:00:24 至 03:02:04 有实测：前摇 45 帧，连前摇在内相当于持续 41 秒 16 帧。那里没有点名是哪个技能，从“之前PV的时候看的时间是1.5秒”和时长看是一技能，应从那里另行抽取并核对。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

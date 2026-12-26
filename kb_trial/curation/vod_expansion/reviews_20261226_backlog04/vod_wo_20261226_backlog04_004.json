@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_004",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "68540b73847d4be5177bed567ebae67b7955f46889aedf973d4e4bb15ee4933d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提三技能的高台装置每升级一次需要50技力。",
+      "subject": "娜斯提三技能的高台装置",
+      "condition": "上线前按宣传视频测算，由视频中的回技力次数反推",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "咦好像差不多没有问题哦 那就是50G力了 50G里",
+          "t_start": 2190,
+          "t_end": 2205
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "三技能还有什么问题吗",
+          "t_start": 3213,
+          "t_end": 3270
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "嗯高泰升级",
+          "t_start": 2242,
+          "t_end": 2281
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "但是这个高台150SP啊 三次升级加起来150SP",
+          "t_start": 12118,
+          "t_end": 12138
+        }
+      ],
+      "reason": "主播反推时说“好像差不多”，随后定为 50；同场后面不带保留地说三次升级加起来 150SP，与每次 50 一致。“G力/G里”是“技力”的误识。",
+      "limitations": [
+        "由回复次数反推，不是游戏内读数，次数本身有一两次的出入。",
+        "同批 045 c02 是三次合计 150SP，与本条互为推论。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

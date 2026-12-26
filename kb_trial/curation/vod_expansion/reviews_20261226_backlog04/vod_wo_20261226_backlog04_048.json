@@ -1,0 +1,73 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_048",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "b47a15688ce1201f178f5c9e0482b4617ad925b4e4fb645ebe51a0b83b9ce801",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "单位能否被远程攻击索敌与能否被近战攻击是两回事：可选性限制的是远程索敌，近战攻击不涉及可选性。",
+      "subject": "敌人的近战攻击与远程索敌",
+      "condition": "「近战攻击」指敌人被阻挡后对阻挡者的攻击",
+      "scope": "universal",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "可被近战攻击和可被远程攻击是两回事啊 说可选性肯定说的是远程近战 根本不涉及可选性的问题",
+          "t_start": 12971,
+          "t_end": 12984
+        },
+        {
+          "text": "嗯我们讨论它可不可选 问的是远程能不能索敌它",
+          "t_start": 12994,
+          "t_end": 13003
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "近战阻挡有强制攻击",
+          "t_start": 13012,
+          "t_end": 13037
+        }
+      ],
+      "reason": "主播区分两个概念，说得明确。库内 qq_expansion:w001993:c01 讲哪些状态属于可选性，没有近战不涉及可选性这一点，二者不冲突。 审核意见：近战攻击的前提写进条件。",
+      "limitations": [
+        "主播口头说明，没有当场实测。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "阻挡敌人的单位即使带有无敌，被它阻挡的敌人仍会照常对它进行近战攻击。",
+      "subject": "被带有无敌的单位阻挡的敌人",
+      "condition": "敌人处于被阻挡状态，进行近战攻击",
+      "scope": "universal",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "就是他即使有无敌 他近战该打还是打",
+          "t_start": 12984,
+          "t_end": 12994
+        },
+        {
+          "text": "近战阻挡有强制攻击",
+          "t_start": 13012,
+          "t_end": 13037
+        }
+      ],
+      "reason": "主播说明无敌不影响近战攻击，并给出原因。被阻挡后强制攻击阻挡者的部分与 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01 重复，这里只收阻挡者带无敌时仍会被打的新信息。 审核意见：注明例子来源。",
+      "limitations": [
+        "只说会攻击，没有说能造成伤害。",
+        "主播口头说明，没有当场实测。",
+        "原话的例子是娜斯提的高台。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_021",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "c79f7c1f43c4bc286f51ea5259805f0a115a4a30755030842a65ec453f4c0ad8",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "单位会不会被经过的狗咬，和它挡不挡路没有关系：箱子贴脸放下会被狗咬，生息演算的高台位置放得不好也会被啃。",
+      "subject": "被狗攻击的单位",
+      "condition": "狗从贴近该单位的位置经过",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "其实很多人不知道一个事儿 挡不挡路和被不被狗咬",
+          "t_start": 8364,
+          "t_end": 8371
+        },
+        {
+          "text": "它是没有关系的",
+          "t_start": 8371,
+          "t_end": 8375
+        },
+        {
+          "text": "你像箱子直接贴脸下 他还是会被狗咬对吧 你升息的话 如果你放的不好 他还是会被啃到的",
+          "t_start": 8375,
+          "t_end": 8386
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "稍息的人造高台是不阻挡路径的",
+          "t_start": 10016,
+          "t_end": 10027
+        }
+      ],
+      "reason": "主播专门澄清的误解，结论明确并举了两个例子。“升息”即“生息（演算）”。",
+      "limitations": [
+        "主播凭经验陈述，没有当场演示。",
+        "同场 03:59:31 又说“如果他能改敌人路径 他就不可能被啃”，那是针对宣传视频里那一张图的站位，不能推广成“被咬就说明不挡路”。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "敌人贴着不挡路的单位擦过时，仍可能因进入阻挡半径而被阻挡；判断单位没有挡路，依据的是敌人的路径表现。",
+      "verdict": "reject",
+      "reason": "前半句是默认阻挡半径 0.7071 的直接结果，库内已有 vod_b2 的 vod_wo_vod_b2_155:c01、vod_wo_vod_b2_076:c01，原文数字“0.077071”也是误识；后半句“从路径表现看出没有挡路”与库内 vod_wo_vod_b1_124:c01 重复。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}

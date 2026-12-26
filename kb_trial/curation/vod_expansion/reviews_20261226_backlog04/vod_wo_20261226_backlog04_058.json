@@ -1,0 +1,63 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_058",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "f4f892b35948a022c2ff8ca3169729832041567156acd70b0474d2be9bd90d04",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "部署费用没有小数。",
+      "subject": "部署费用（cost）",
+      "condition": "截至2025年12月的游戏逻辑",
+      "scope": "universal",
+      "category": "费用",
+      "evidence": [
+        {
+          "text": "但是SP根本就没有小数 cost也没有小数",
+          "t_start": 16954,
+          "t_end": 16970
+        },
+        {
+          "text": "因为目前的逻辑下 无论是纪律还是冷还是费用 他都是真的没有小数 都是真的没有小数",
+          "t_start": 17037,
+          "t_end": 17061
+        }
+      ],
+      "reason": "主播明确说了两遍。技力没有小数的部分与 qq_expansion:w000584:c01 重复，只保留费用部分。「纪律」是「技力」的误识。",
+      "limitations": [
+        "指费用数值本身；费用的回复冷却可以是小数。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "忍冬加的是费用的回复冷却，白面鸮每秒加的0.35是技力的回复冷却，都不是直接回复带小数的费用或技力。",
+      "subject": "忍冬的费用回复与白面鸮的技力回复",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "忍冬那个东西只能叫冷却 忍冬那个东西加的只是计费用的冷却",
+          "t_start": 17006,
+          "t_end": 17024
+        },
+        {
+          "text": "你就像白面一秒回了0.35的祭礼的冷却 但是他没有回小数的记里",
+          "t_start": 17024,
+          "t_end": 17037
+        }
+      ],
+      "reason": "主播用两个干员说明冷却和数值的区别。库内 qq_expansion:w000505:c01、qq_expansion:w001065:c02 讲回复速度和生效帧，没有直接说明加的是冷却而不是小数费用或技力。「祭礼」「记里」是「技力」的误识，「白面」是白面鸮的简称。",
+      "limitations": [
+        "0.35对应的模组和天赋等级，主播没有说明。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,53 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_042",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "8a6b5e7d4be05f1e34777f82c223af8d7805ad9ba2788dff8955780756edde68",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提三技能的高台首次升级后可以阻挡一名敌人，且只能阻挡一名。",
+      "subject": "娜斯提三技能的高台",
+      "condition": "高台完成首次升级后；依据上线前宣传视频中的技能说明",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "evidence": [
+        {
+          "text": "升级后阻挡一名敌人",
+          "t_start": 11389,
+          "t_end": 11397
+        },
+        {
+          "text": "首次升级 阻挡一名敌人 那他就是只能阻挡一个",
+          "t_start": 11397,
+          "t_end": 11409
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "高台阻挡位是多少 这个高台他是怎么说的来着",
+          "t_start": 11366,
+          "t_end": 11377
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "其实我觉得这个三技能的高台是一个加高台",
+          "t_start": 15635,
+          "t_end": 15644
+        }
+      ],
+      "reason": "主播照技能说明念出「首次升级 阻挡一名敌人」，并当场下结论。同场12929秒「是一阻挡」、16123秒「能阻挡一个敌人」说法一致。库内只有高台上的干员不能阻挡的条目，没有高台自身的阻挡数。 审核意见：引文向前延长到「首次升级」。",
+      "limitations": [
+        "没有进游戏实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

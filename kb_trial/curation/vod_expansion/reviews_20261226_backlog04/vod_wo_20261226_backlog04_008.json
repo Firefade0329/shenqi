@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_008",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "62043cf08309dd1e4311c85b7b28cc6a61ead028bb719e27f0eff99737424467",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在费用充足、假设初始0SP的情况下，娜斯提部署之后约50秒可以用三技能建造出一个满级高台。",
+      "verdict": "pending",
+      "reason": "算式和结论对不上。主播念的是“19+15加上25 四十九五十秒”，19+15+25=59，不是 49 或 50；前面还念过“34比四”“十七九”“125”和“哎不对”。按同场测得的数值推算（三次升级共 150 技力，两个装置平时每秒共 2、技能期间共 60，另有约 25 秒攒技能），剩余部分仍按每秒 2 计算时约需 57 到 60 秒，只有按技能期间的每秒 4 计算才接近 50 秒。主播在 04:22:12 仍说“大概是50秒”，但没有重算。缺：核听 56:01 至 56:42 的算式，或上线后实测从部署到满级的时间。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。"
+}

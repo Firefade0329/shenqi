@@ -1,0 +1,25 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_007",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "0119c88669e45ef2fc3c6604e5c603eb90d580c11af78222b5dec568358ca3f8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "娜斯提三技能持续的15秒内，两个小工程师装置合计给高台回复60技力。",
+      "verdict": "reject",
+      "reason": "由同批 005/c01（每秒 2 技力）和 006/c01（15 秒）直接相乘得出，不单独收。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog04_005/c01",
+        "vod_wo_20261226_backlog04_006/c01"
+      ]
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

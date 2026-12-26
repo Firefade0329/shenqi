@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_037",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "4e3ac5ceec3c261f182805d074a217dd02f4d042c0e72b4d7f8ed9c18a66f944",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "两个对角相邻的格子，拐角处有障碍物时在寻路上不连通，敌人不会斜穿，会先走到相邻格再走向目标格。",
+      "subject": "敌人的寻路",
+      "condition": "两格对角相邻，且拐角处的格子是障碍物",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "如果这里是一个障碍物的话",
+          "t_start": 10705,
+          "t_end": 10720
+        },
+        {
+          "text": "那么这里实际上在寻路上对角格是不连通的 这里是有一个障碍的 最后他的选择会是先往这个格子走 再往这个格子走",
+          "t_start": 10720,
+          "t_end": 10732
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "text": "条件是要判断 如果链接的两个地块行差列差为一",
+          "t_start": 1503,
+          "t_end": 1513
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "text": "要判断2×X长方形内所有地块",
+          "t_start": 1517,
+          "t_end": 1534
+        }
+      ],
+      "reason": "主播借宣传视频画面作假设，讲的是通用寻路规则；三天后讲寻路算法时说，行差列差为一的两格要判断2×X区域内的所有地块，其中有不可通行地块或障碍物就连不上，与此一致。库内 fc1:寻路-33-2#r2 只说判定连线中间的地块，没有对角相邻格的结论。靠近障碍物时被避障力推斜的部分与 fc1:寻路-21-9#r6 重复，已删去。",
+      "limitations": [
+        "原话配合画面指点，「拐角处」是按画面描述和后来的算法讲解补出的位置关系。",
+        "主播没有在游戏里实测这个例子。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01。只核对了逐字稿文本，未核听音频、未看画面。"
+}

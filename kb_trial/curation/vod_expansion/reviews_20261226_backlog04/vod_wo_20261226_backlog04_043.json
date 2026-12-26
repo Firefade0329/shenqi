@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_043",
+  "batch": "20261226_backlog04",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:38Z",
+  "source_sha256": "8859c215db640aa1f5bdc7a387f3512fabc3d0071fe565f9818adfe4f231406a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "伊内丝要造成伤害后才能施加束缚，因此她的束缚晚于伤害结算。",
+      "subject": "伊内丝的束缚",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "比如说伊内丝 伊内丝要出伤害才能束缚 所以束缚比伤害厚",
+          "t_start": 11784,
+          "t_end": 11799
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "只有屈指可数的几种是后结算的",
+          "t_start": 11772,
+          "t_end": 11784
+        }
+      ],
+      "reason": "主播举的后结算实例，原因和结论都在同一句。「厚」是「后」的误识，上文正在讲先结算和后结算。库内 qq_expansion:w001102:c02 只讲成功造成伤害时附加的Buff遇闪避不生效，没有伊内丝束缚的先后。",
+      "limitations": [
+        "没有说明是哪个技能。",
+        "没有给出晚多少帧。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "附加效果一般先于伤害结算，先结算的远多于后结算的，只有屈指可数的几种是后结算。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000259:c02 已收「方舟大部份附属事件都会先于主事件触发」，qq_expansion:w000259:c01 已收先后顺序。本条只多了「后结算的屈指可数」，仍是同一结论。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "铃兰的脆弱晚于伤害结算，从下一瞬间（下一帧）才起效。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000161:c01 已收铃兰式脆弱的检测方式，包括触发的那次攻击吃不到、下一帧才有脆弱。本处引文「比那个Hope」识别有误，下一帧也是先反问再确认，没有新增信息。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）、c03（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

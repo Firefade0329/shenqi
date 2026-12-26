@@ -1,0 +1,59 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_009",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "9f6de2fab5bc394117432d613ec77e4b694ed25fe06569e27df83cb89268c0a4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提二技能的装置有自己的技力条，装置回血是一个技能，靠技力条触发。",
+      "subject": "娜斯提二技能的装置",
+      "condition": "上线前按宣传视频画面判断",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "哦他这里有个祭礼条 是通过祭礼条会写的",
+          "t_start": 3622,
+          "t_end": 3629
+        },
+        {
+          "text": "回血是个技能",
+          "t_start": 3629,
+          "t_end": 3679
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "按下二技能吧",
+          "t_start": 3542,
+          "t_end": 3602
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "装置仅可通过自身技能回复生命值",
+          "t_start": 969,
+          "t_end": 976
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "娜斯提开启技能时会立即激活装置 装置在激活后每0.5秒流失一点生命值 使前方干员获得一点技力",
+          "t_start": 844,
+          "t_end": 850
+        }
+      ],
+      "reason": "主播看到装置的技力条后直接下的结论，与技能说明“装置仅可通过自身技能回复生命值”一致。“祭礼条”即“技力条”，“会写”即“回血”。",
+      "limitations": [
+        "从宣传视频画面看出，没有给出这个技能的技力消耗。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_002",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "1e118bd90c44d7277ad01788ebdf05bd9648186415f3b87e89404b51020f47f6",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "娜斯提三技能的小工程师装置在部署后一秒开始给前方高台加技力。",
+      "subject": "娜斯提三技能的小工程师装置",
+      "condition": "上线前按宣传视频测算",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "应该就是部署后一秒加几里",
+          "t_start": 1129,
+          "t_end": 1140
+        },
+        {
+          "text": "是了就是部署后一秒加技力",
+          "t_start": 1140,
+          "t_end": 1144
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "小工程师形态 每秒使前方高台获得一记力",
+          "t_start": 1056,
+          "t_end": 1070
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "娜斯提获得一个装置 攻击力和防御力提升 且小工程师装置为高台装置",
+          "t_start": 886,
+          "t_end": 892
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "其实我觉得这个三技能的高台是一个加高台",
+          "t_start": 15635,
+          "t_end": 15644
+        }
+      ],
+      "reason": "主播先说“应该”，十余秒后用“是了就是”确认，按确认后的说法收。“几里”是“技力”的误识，下一句就写作“技力”。",
+      "limitations": [
+        "从宣传视频逐帧看出，上线后没有找到复测。",
+        "只到秒，原文没有给出可用的帧数。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。"
+}

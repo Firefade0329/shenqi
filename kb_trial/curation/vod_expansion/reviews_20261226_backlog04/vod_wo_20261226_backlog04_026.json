@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog04_026",
+  "stem": "BV19N28BWEcV_p1_34484781137",
+  "batch": "20261226_backlog04",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:20:03Z",
+  "source_sha256": "3204456164d4863dd9862bfab8fc8a58f9682b2bb78592acd750edd99edb0509",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "Mon3tr（M3）跳走时会在自己原来的位置放一个召唤物，用来确定跳回的位置；如果这个召唤物放不下去，Mon3tr就跳不回来。",
+      "subject": "Mon3tr（M3）用来确定跳回位置的召唤物",
+      "condition": "Mon3tr跳走时，原来的位置放不下这个召唤物",
+      "scope": "entity_mechanism",
+      "category": "召唤物",
+      "evidence": [
+        {
+          "text": "M3会在那个自己的位置上放个召唤物啊 就是这个召唤物会规定他跳回来的时候的位置",
+          "t_start": 9111,
+          "t_end": 9123
+        },
+        {
+          "text": "如果他放不下去 这个召唤物他就回不来啊",
+          "t_start": 9123,
+          "t_end": 9139
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "text": "M3跳下去之后留在高台上 这个就是道标形态",
+          "t_start": 3092,
+          "t_end": 3105
+        }
+      ],
+      "reason": "召唤物确定返回位置在库内 qq_expansion:w000444:c01 已提到，本条保留的新信息是“放不下去就回不来”。主播陈述时没有保留语气。",
+      "limitations": [
+        "主播凭已有认识陈述，没有当场演示，也没有说明跳不回来时具体会怎样。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "M3不太能在娜斯提三技能的高台上使用，因为跳走后跳不回来。",
+      "verdict": "pending",
+      "reason": "前提是 025 c01“高台上不能放置召唤物”，那一条还没有实测；原话也只是“不太能用”。另一处录播 BV14VZCB1EJR_p1 51:32 说“M3跳下去之后留在高台上 这个就是道标形态”，说明普通高台上可以留下返回用的道标，娜斯提的高台是否不同需要验证。缺：Mon3tr 部署在娜斯提的高台上开三技能后能否跳回的实测。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。"
+}
