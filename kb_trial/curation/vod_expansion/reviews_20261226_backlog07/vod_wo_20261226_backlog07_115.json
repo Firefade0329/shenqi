@@ -1,0 +1,57 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_115",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "e0c1f1a98802733ea9fbda9bac2801c79552ee329bb52befe4b7c1b2b8ed7963",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "落地隐和隐匿是两种不同的不可选中状态：落地隐不是隐匿，更严谨的叫法是「落地保护」。",
+      "subject": "落地隐与隐匿",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "落地隐是一种不可选中状态啊 然后的话那个隐匿也是一种不可选中状态",
+          "t_start": 49,
+          "t_end": 62
+        },
+        {
+          "text": "但是落地隐他根本就不是隐匿",
+          "t_start": 152,
+          "t_end": 160
+        },
+        {
+          "text": "他和隐匿没有关系 但是很多人都落地隐匿这么叫了哦 我不这么叫 反正我只说落地 隐不说落地隐匿 说落地 如果如果我非要严谨一点的话",
+          "t_start": 160,
+          "t_end": 173
+        },
+        {
+          "text": "我会说落地保护",
+          "t_start": 173,
+          "t_end": 184
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p3_31429953938",
+          "text": "你可以理解为隐匿是其中一种不可选中 但是不可选中并不是隐匿",
+          "t_start": 3584,
+          "t_end": 3596
+        }
+      ],
+      "reason": "主播专门讲解并反复强调，语气确定。佐证引文补上“不可选中并不是隐匿”和“落地保护”两处原话。库内只有落地隐时长、开技能等条目，没有这条区分。 交审前依据检查：「更严谨的叫法是落地保护」引文里没有，只在佐证里（同一 STEM，主播自己说的），移进引文；「不可选中不等于隐匿」的原话只在另一个 STEM（_p3），从结论删去，佐证保留。没有前提，universal 可留；库里没有查到相反说法。",
+      "limitations": [
+        "主播同时说大众都叫落地隐匿，叫法只是习惯。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

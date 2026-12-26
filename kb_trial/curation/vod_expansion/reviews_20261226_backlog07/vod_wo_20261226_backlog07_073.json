@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_073",
+  "stem": "BV1N58nzbE8x_p5_31342855009",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "93aacf9eec6212bd65336ba1d2bbc1b2c994133150716db3ccf4a4a0fe987ad7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "入坑关某个怪的路径点相对中心点向下偏0.06格, 路径点判定是0.05, 所以0.06刚好让入坑关的怪可以往下走一点。",
+      "verdict": "reject",
+      "reason": "与工单093的 c01 是同一个敌人、同一个0.06格路径点；093 点明了是冲浪教练，0.05格判定的说明已作为佐证并进093，只留那一条。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

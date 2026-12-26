@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_107",
+  "stem": "BV1rchxziEgz_p3_31429953938",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "83d99d77d1db5138113f636ccb21cea2e6002dad299510aa5bfa7c5bc0120ca9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在主播打的五层紧急坑杀关里，被顶住的车会接收乘客（主播说的「抢客」），应对办法是更早把车放走",
+      "verdict": "reject",
+      "reason": "主播复盘自己某一把的轴，指的是画面里某一辆车，“更早放走”也只对这条轴有用。“车会装走路过的酒鬼”这一层，同批工单 010 c02 已有更完整的说法。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

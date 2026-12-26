@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_080",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "4c0b9c322ff14618fc99daa12f2b688211fa74db2d93a0afb24945d153d3eb81",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "维牙座舱的车放乘客下车时，是以下车点为中心、在0.4边长的正方形内随机放人，没有固定规律",
+      "verdict": "reject",
+      "reason": "与本批工单001的 c01（车以自己为中心、在边长0.4格的正方形内随机放下乘客）重复，那一条还写明了车死亡时触发、乘客下坑与车无关，更完整，只留那一条。本条原话是主播本人的回答，说法一致。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "维牙座舱的车正好在坑的边缘放人时，乘客约一半概率落在能入坑的一侧、一半概率落在入不了坑的一侧，只能靠凹",
+      "verdict": "reject",
+      "reason": "与本批工单003的 c01（车在坑边缘掉坑时每个乘客50%概率掉进坑）重复，只留那一条。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

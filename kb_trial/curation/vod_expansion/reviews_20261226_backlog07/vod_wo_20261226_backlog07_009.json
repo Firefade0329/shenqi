@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_009",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "435aae0e94be88d90e221c34bdfc10b3672cea3c43963ebff0bf057b48008074",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播讲解的带车关卡里，左侧两辆不能自然挤进坑的车往左挤「3N加二帧」，就能与其他几辆车的避障轴统一",
+      "verdict": "pending",
+      "reason": "「挤两帧 3N加二帧」指阻挡持续的帧数、部署帧还是要挤掉的路程没有说清，起算点也缺；[48:48] 又说「没有往左挤这么一帧的轴」，一帧与两帧对不上。两辆车需要调避障线这一点库内已有（vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_123:c01）。缺：3N+2 的含义、起算帧和挤的位置。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

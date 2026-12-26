@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_096",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "fe0b71e622db147c8a4ca30aa23ac2f835d678d9f4e9561a1ec0cd1e41992e61",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "三层维牙座舱的普通作战比紧急作战少200%血",
+      "verdict": "reject",
+      "reason": "与本批工单045的 c01（三层紧急加200%血）是同一数据的反面说法；这里「普通的还减20血」疑似来自当局难度或藏品，血量的主体也没有点明。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

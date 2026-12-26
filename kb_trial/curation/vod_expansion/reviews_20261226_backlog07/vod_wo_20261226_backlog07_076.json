@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_076",
+  "stem": "BV1N58nzbE8x_p5_31342855009",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "2902eea896b3dc080b1dc836d5bbdfd855a702ce8df27b3917be8216868c5711",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播按轴打入坑关时, 费用条要维持滚动; 忘了维持费用条滚动, 后续操作基本只能「随缘看」。",
+      "verdict": "reject",
+      "reason": "主播自己操作时的失误感叹，没有说明费用条为什么要保持滚动，也没有参数，不构成机制结论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

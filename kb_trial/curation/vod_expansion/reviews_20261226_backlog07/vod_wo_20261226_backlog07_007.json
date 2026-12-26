@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_007",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "80b07f3e53050902f99aca9ecdcf0dfd22e31e19f1960c41abe11e816314680e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人的避障力每三帧结算一次，并且只在移动状态下结算",
+      "verdict": "reject",
+      "reason": "与库内重复：qq_expansion:w000521:c01（每3个寻路帧结算一次避障力）、qq_expansion:w000521:c02（非 move 状态机不结算）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "单纯的外阻挡或眩晕之类的控制不会改变敌人在哪个位置进行避障力判定",
+      "verdict": "reject",
+      "reason": "与库内重复：vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_121:c02（眩晕、不产生位移的阻挡改变不了避障线，坐标实际变化才行）。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 2 条；已看引文前后语境并查重。"
+}

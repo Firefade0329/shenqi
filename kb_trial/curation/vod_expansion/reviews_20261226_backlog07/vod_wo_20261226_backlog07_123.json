@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_123",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "780e6ee3f85d33c80977ecff8641e77e722e59c774046b4647d338cccf541cc1",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "寻澜的一技能落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
+      "subject": "寻澜的一技能",
+      "condition": "落地即进入技能状态，且技能不取代落地动画",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "这个时候开了技能却还在走落地动画 他就会亏技能的时长 比如说小哥和寻澜",
+          "t_start": 567,
+          "t_end": 577
+        },
+        {
+          "text": "他们那个虽然落地就已经进入了技能状态 但是要等落地 所以他们就要等一秒钟的时间 然后才可以 那个就是开始攻击 开始回费",
+          "t_start": 577,
+          "t_end": 588
+        },
+        {
+          "text": "那就相当于他们20秒的技能 实际上只有19秒",
+          "t_start": 588,
+          "t_end": 602
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "比如这个寻澜啊 他这个一技能看见没有",
+          "t_start": 478,
+          "t_end": 492
+        }
+      ],
+      "reason": "主播点名寻澜并解释亏一秒的过程，语气确定。 PR 20 审核意见：主语写明一技能。",
+      "limitations": [
+        "主播同时点名「小哥」，官方名无法确认，没有写入命题。",
+        "指的是寻澜一技能，见同段前文；20秒、19秒是主播口头举例。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "很多干员开技能可以顶掉落地动画；顶不掉的干员开了技能仍要走完落地动画，会亏技能时长",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001576:c02（部署状态机能否被手动开技能打断由单位规定，很多单位可以）。“顶不掉就会亏技能时长”由本工单 c02 的寻澜实例保留。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

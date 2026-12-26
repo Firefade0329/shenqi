@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_029",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "a054143599a59a621c0f0107eb906420a94dff749c4ed3c69b45d557568319c8",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "歌蕾蒂娅把敌人往中间聚时，不是拉到中心点，而是拉到中心0.05半径的圆内就不再动；圆内的敌人保持失衡但没有速度，所以聚完的敌人并不完全对齐。",
+      "subject": "歌蕾蒂娅的聚怪拉力",
+      "condition": "歌蕾蒂娅三技能把敌人往中间聚",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "0.05中心内的敌人的话会保持失衡 但是无速度的状态",
+          "t_start": 6044,
+          "t_end": 6060
+        },
+        {
+          "text": "而是拉它并不是拉到中心点 而是拉到中心那个0.05半径圆之内就不动 这两者是有区别的 所以割地距离也不齐",
+          "t_start": 6060,
+          "t_end": 6099
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1JotVzfEko_p2_31488150995",
+          "text": "割地的话他就是聚怪",
+          "t_start": 6028,
+          "t_end": 6044
+        },
+        {
+          "stem": "BV1aTeV6yENP_p3_41898217443",
+          "text": "比如说歌蒂歌蒂的三技能往中间聚的那个时候",
+          "t_start": 4157,
+          "t_end": 4170
+        }
+      ],
+      "reason": "弹幕说割地聚堆完全重叠，主播否定并解释。「割地」是「歌蒂」（歌蕾蒂娅）的听写错字：同库字幕有「割地三技能」（BV1cmaa6VEPR_p1 [11:26]）和「歌蒂的三技能往中间聚」（BV1aTeV6yENP_p3 [01:09:17]）。",
+      "limitations": [
+        "原话没有报技能编号，三技能依据的是聚怪效果和另一场录播的说法。",
+        "「距离也不齐」疑为「聚的也不齐」。",
+        "没有说明0.05的数据来源。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，排除 0 条；已看引文前后语境并查重。"
+}

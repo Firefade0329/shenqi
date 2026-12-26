@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_091",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "f4ca7044b9fda5885525df9b21455683fdd12c5b98f6a65c9fa6635d4dd80fe7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "维牙座舱中三个随机下车的乘客，三个全部入坑的概率是1/8，入坑两个的概率是3/8",
+      "verdict": "reject",
+      "reason": "由每个乘客一半概率直接算出的二项分布数值，每个乘客一半概率已在本批工单003的 c01，不另收；而且「一个53个1/8」听写不清。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

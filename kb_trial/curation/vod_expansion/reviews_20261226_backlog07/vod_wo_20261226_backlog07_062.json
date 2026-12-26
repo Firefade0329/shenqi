@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_062",
+  "stem": "BV1N58nzbE8x_p2_31342595942",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "5a3ef1d88f418e0082741e373263f714e79a46414f010ea4bd83006780ef3663",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "围牙座舱的车里，一辆是三帧出生，另一辆是一帧出生；主播之前把出生帧写错，差两帧，所以挤车轴怎么都算不对。",
+      "verdict": "pending",
+      "reason": "说话人是主播，承认把出生帧写错，差两帧。但 1:11:49「这是三帧 是013」与 1:12:13「一三的是一帧出生」对不上，分不清哪辆车是三帧、哪辆是一帧；8月3日 BV1JotVzfEko_p2 又按五帧、15帧、28帧计出生。缺：两辆车各自的位置或编号与出生帧的对应。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

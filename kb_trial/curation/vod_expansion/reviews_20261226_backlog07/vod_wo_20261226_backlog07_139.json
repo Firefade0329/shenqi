@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_139",
+  "stem": "BV1rchxziEgz_p5_31430020042",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "f1a5839b4097dfe26275601705d92d2a8e7aab30d8cfbc1dbbb5a1e645ead6cf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "电弧的战斗精通提供30%的攻击、生命和防御加成",
+      "verdict": "reject",
+      "reason": "只是口头复述一项养成加成的文案数值（加30%攻血防），没有说明战斗精通是哪一层的加成、对电弧本人还是对召唤物生效，也没有机制结论。同批工单 012 c01 是同一内容，处理一致。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

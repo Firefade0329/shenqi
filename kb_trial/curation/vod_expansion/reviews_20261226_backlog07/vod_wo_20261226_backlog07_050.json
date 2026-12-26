@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_050",
+  "stem": "BV1N58nzbE8x_p1_31342462101",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "d25badd8c0476e0fea460b191cee0cf069b6dffde59317e03a3936804f2958fc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播说用电弧打VR座舱全入坑，刚需是精二、带模组、专三的电弧；最好再带一个陷阱师看坐标，没有陷阱师也可以",
+      "verdict": "reject",
+      "reason": "主播列自己这套打法的练度和阵容要求，陷阱师又说「没有也可以」，属于个人攻略配置，不是机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "陷阱师可以在局内看坐标，能用来检查按计算排的位置有没有算错",
+      "verdict": "reject",
+      "reason": "与库内重复：qq_expansion:w001580:c05（陷阱师能看到实体的格判）、fc1:其他-3-19#r0；其余是用陷阱师校对自己计算的用法。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_112",
+  "stem": "BV1rchxziEgz_p3_31429953938",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "0accc8a23d569096239cb5343725bac1096a95b4c05dcee10a95163dcf77fc5d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "作为敌人的望（二哥）跟棋时看我方单位的可选性：单位可被选中就会被跟棋；处于无敌、落地隐、隐匿或起飞状态时，可以规避跟棋。",
+      "subject": "望（敌人）的跟棋",
+      "condition": "对我方单位跟棋时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "跟齐的机制就是可选性",
+          "t_start": 3469,
+          "t_end": 3484
+        },
+        {
+          "text": "如果一个单位可选的话 他就跟齐 所以无敌啊 落地啊 隐匿啊 这些东西可以规避更期 还有起飞也是",
+          "t_start": 3484,
+          "t_end": 3508
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1s5FHzpEXE_p1_35876507292",
+          "text": "二哥是忘",
+          "t_start": 4920,
+          "t_end": 4933
+        },
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "没有的话 他们落地就一定会跟齐的",
+          "t_start": 387,
+          "t_end": 400
+        }
+      ],
+      "reason": "弹幕问二哥跟棋的机制，主播直接回答。「跟齐」「更期」是「跟棋」的误识；「二哥」是望，主播在别的录播里说过“二哥是忘”。同场 P4 主播又说没有落地隐的召唤物落地一定会被跟棋，两处一致。 PR 20 审核意见：「踩下去」很可能指起飞的司霆惊蛰踩地后可被选中，限制补上线索。",
+      "limitations": [
+        "录播于2025年8月，讲的是会给我方单位跟棋的敌方望，不是后来的干员望。",
+        "主播接着说「但是如果你踩下去的话他就跟了」，没有说明是谁踩。很可能指起飞的司霆惊蛰：2026年2月16日 BV14VZCB1EJR_p1 [18:14]–[18:27] 说惊蛰起飞时不可选中，踩一脚之后可以被索敌。没有写进命题。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

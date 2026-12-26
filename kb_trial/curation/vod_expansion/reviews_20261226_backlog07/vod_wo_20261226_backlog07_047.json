@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_047",
+  "stem": "BV1N58nzbE8x_p1_31342462101",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "b0116cc5360ec6804378357bb4a5822de3493e4da74702d687697685827a7860",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "VR座舱的车放人时，会把人放到车中心0.4范围内的正方形里，0.4是半径不是边长；车在坑边缘下坑，放出的人有0.5概率落在上半边、0.5概率落在下半边，所以有一半概率不会下坑",
+      "verdict": "reject",
+      "reason": "「0.4是半径不是边长」已被主播后来的说法取代：7月30日 BV1tp8Sz1ELy_p1 50:38、52:44，7月31日 BV1hL8SznEag_p1 28:37，8月1日 BV1rchxziEgz_p1 39:05，8月3日 BV1JotVzfEko_p1 3:55、18:31 都说以车为中心、边长0.4的正方形；更早的 7月25日 BV1JX8WzFEUU_p2 5:54 也说「边长」。一半落在坑这侧、一半落在外侧的部分与同批 003、080、089 重复。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

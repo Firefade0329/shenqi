@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_005",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p1_31488016775",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "1efbdb55ee4106fcde8f8c8ecd88fa5211850961c454048895ac75abc229efe1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播代打带车关卡排轴时，把3.5秒的眩晕按107帧算（不足一秒的部分为15帧再加两帧），因此原定第8帧的阻挡改到第10帧",
+      "verdict": "reject",
+      "reason": "一次性排轴换算，眩晕来源只听到「3+2这个眩晕」，主体没说清。「3.5秒＝107帧」即标称105帧多两帧，与库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c01（眩晕实际控制比标称多两帧）一致，没有新增规则。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

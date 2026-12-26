@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_078",
+  "stem": "BV1N58nzbE8x_p6_31342987227",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "2af8fbf48e94ae556847036086b2b063faf9c1f1936734598092ed0ff1340a24",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播说傀影三技能的模组是有概率的。",
+      "verdict": "reject",
+      "reason": "主播听说别人打法时的感叹，后面列举控制状态的话断续不清，没有说清是哪个模组、哪个效果带概率，也没有自己验证。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

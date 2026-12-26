@@ -1,0 +1,35 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_028",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "e784d08cec40d7bb2a799aecd088245aca9ba079e7432a2aa28b98ab39464b6c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "同一个敌人的血条位置和它的坐标是相对固定的。",
+      "subject": "敌人的血条位置",
+      "condition": "只对同一个敌人成立",
+      "scope": "universal",
+      "category": "表现",
+      "evidence": [
+        {
+          "text": "血条位置是和敌人的坐标固定相对的吗 对于同个怪而言是固定相对的 嗯我们只能说对于同个怪而言",
+          "t_start": 5880,
+          "t_end": 5898
+        }
+      ],
+      "reason": "问句是弹幕（门把手的声音）提的，主播肯定并主动把范围限制在「同个怪」。库内没有相同条目。 交审前依据检查：引文只有「对于同个怪而言是固定相对的」，看不到「血条位置」和「坐标」；这两个词在同一行前半句的提问里，要向前延长。",
+      "limitations": [
+        "「同个怪」是指同一只还是同一种，主播没有说明，这里取较窄的理解。",
+        "没有给出偏移数值，也没有说切换视角时是否仍然固定。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，排除 0 条；已看引文前后语境并查重。"
+}

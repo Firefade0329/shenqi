@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_116",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "0d1de7fdcfd1aa24882fd3a534c104377a0d535c27d37aee0a2e2c6374d7047c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕所问的猫，落地动画时长为一秒，落地动画时长可以在PRTS的动画数据里查到",
+      "verdict": "reject",
+      "reason": "“猫”是弹幕的叫法，没说是谁的猫；后半是去 PRTS 查动画时长的方法，属于工具用法。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

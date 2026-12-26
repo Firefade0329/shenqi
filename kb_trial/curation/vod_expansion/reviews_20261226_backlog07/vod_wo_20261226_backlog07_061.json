@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_061",
+  "stem": "BV1N58nzbE8x_p2_31342595942",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "63cde1d90a74860093b05331cb9deda2777c8af662911f38b6a4d958d73dc65c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "集成战略打无藏二结局必须走树洞，并走各种解锁存疑的流程。",
+      "verdict": "reject",
+      "reason": "肉鸽路线选择的随口说明，不是机制；「存疑」听写不明，走哪个树洞、解锁什么都没有说清。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "集成战略只打无藏、不走二结局时，在五层任何一个图不走存疑就能打出无藏，不需要进树洞。",
+      "verdict": "reject",
+      "reason": "与 c01 同一段：「不走存疑」含义不明，「无糖」是「无藏」的听写错字；内容是不走二结局就不用进树洞的路线建议，不是可复用的机制。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

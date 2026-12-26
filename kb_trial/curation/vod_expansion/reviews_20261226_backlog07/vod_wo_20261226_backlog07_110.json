@@ -1,0 +1,40 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_110",
+  "stem": "BV1rchxziEgz_p3_31429953938",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "5ad5cea9fde09caa5ed9485784a748178067c66651976b3b83d349a88011546d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "能让单位不受诱导影响的不只有自缚和束缚：单位处在技能状态、根本不寻路时，也会停着不动。",
+      "subject": "被诱导的单位",
+      "condition": "单位处在技能状态，期间不寻路",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "只有自负和束缚才能不受引导影响吗 我想一下啊 门把手的声音不完全天生 比如说如果他正处在技能状态 根本不寻路的话",
+          "t_start": 3114,
+          "t_end": 3131
+        },
+        {
+          "text": "那也是可以停下来的 就好比走A被控住了那种感觉",
+          "t_start": 3131,
+          "t_end": 3144
+        }
+      ],
+      "reason": "弹幕问是不是只有自缚和束缚才能不受诱导影响，主播答“不完全”，再举技能状态的例子。结论是主播自己给的。 交审前依据检查：「不只有自缚和束缚」引文里没有，只在佐证（弹幕提问）里；同一行有主播的回答「不完全」，把引文向前延长到提问。库里没有查到相反说法。",
+      "limitations": [
+        "按机制推理举例，没有点名具体敌人。",
+        "字幕把「诱导」写成「引导」，把「自缚」写成「自负」。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

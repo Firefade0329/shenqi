@@ -1,0 +1,47 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_124",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "db2928ef6d3b2f845267fca7ba40e0405da4585d5a0983ae29e5d7880791c337",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "缄默德克萨斯落地后要经过20帧前摇才能晕住敌人，她经常被打死是因为这段前摇太长；即使有落地隐，也只是多等一秒再走这20帧前摇，不会更安全。",
+      "subject": "缄默德克萨斯",
+      "condition": "部署后落地放技能眩晕敌人",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "异德经常死的原因只有一个 他的他的前摇太长了",
+          "t_start": 588,
+          "t_end": 602
+        },
+        {
+          "text": "就是即使他有了落地隐 如果他变成了等一秒落地隐之后 再给20帧前摇去晕人 还是现在这个样子",
+          "t_start": 602,
+          "t_end": 617
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "他的前腰有20帧",
+          "t_start": 602,
+          "t_end": 617
+        }
+      ],
+      "reason": "主播解释为什么没有落地隐不算吃亏，数值和推理完整。「异德」是缄默德克萨斯。",
+      "limitations": [
+        "20帧是主播口头报的，没有当场实测，也没有说明是哪个技能。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

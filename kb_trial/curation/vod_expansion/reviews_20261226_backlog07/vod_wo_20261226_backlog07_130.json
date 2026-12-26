@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_130",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "9602c7e3773e7e4cee11a5580bf2273aca555d003c327c939a7565863261b770",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "傀影的猫的落地隐时长等于落地动画的时长，可以在PRTS的动画时长设置里查",
+      "verdict": "reject",
+      "reason": "结论部分与 qq_expansion:w000222:c01（部署状态机结束时挂上部署完成标签，之前有落地隐）相同，其余是到 PRTS 查动画时长的方法；“确实是一秒”是弹幕查到后说的，主播没有验证。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_125",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "801b227ead510b6619d2e4619baf4109fd08d11e5b179c0ee6548e196a9f2199",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "落地隐期间可以开技能，EW因特殊设置属于例外；开技能后有的会打断落地，有的不打断",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001576:c02（部分单位的部署状态机不能被手动开技能打断，如 EW 三技能；很多单位可以）。另外，qq_expansion:w000595:c01 写的是“能开技能的时间就是落地隐结束切换的那一帧”，与主播这里说的“落地隐期间可以开技能”口径不一，需要审核方核对库内这两条。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "落地隐属于出生状态机，而攻击只有在攻击状态机才能进行，所以落地隐期间不能抬手攻击",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_052:c02（干员有出生状态机，落地动画期间不能攻击）。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "傀影那种绑在出生状态机上的攻击只有一下，实际不太算攻击，只是出一次伤害、出一次效果",
+      "verdict": "reject",
+      "reason": "主播用“是吧”“不是很算是一个攻击”带过，没有说是傀影的哪个技能，也没有给出判定依据（闸门 3、4）。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

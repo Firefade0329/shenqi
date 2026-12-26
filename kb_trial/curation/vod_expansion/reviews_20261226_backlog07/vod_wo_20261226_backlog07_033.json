@@ -1,0 +1,47 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_033",
+  "stem": "BV1N58nzbE8x_p1_31342462101",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "dfb64fb26c0f043fbc2d2fd274cdb040319a2a0fda4bfa5e8d75fd9a6eb3f794",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "免疫失衡只抵抗推拉的力度和位移，与阻挡挤压不是同一套体系，所以免疫失衡的敌人仍可以被阻挡挤压入坑。",
+      "subject": "带有免疫失衡的敌人",
+      "condition": "用阻挡（而不是推拉）把敌人挤动或挤下坑",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "免疫失衡能被挤压入坑吗 免疫失衡只是抵抗推拉的力度及位移 根本不是一套体系的 就是挤这个东西 几不是一套体系的",
+          "t_start": 831,
+          "t_end": 847
+        },
+        {
+          "text": "没有问题的",
+          "t_start": 847,
+          "t_end": 852
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1N58nzbE8x_p1_31342462101",
+          "text": "所有干员都有位移啊 阻挡啊",
+          "t_start": 1127,
+          "t_end": 1141
+        }
+      ],
+      "reason": "说话人：「免疫失衡能被挤压入坑吗」是语音机念的弹幕提问，问句之后「免疫失衡只是抵抗……没有问题的」是主播作答，当场定论。「几」是「挤」的听写错字。库内 fc1:位移-22-3#r1 只说寻路、失衡、阻挡偏移、传送互不相通，没有说到免疫失衡挡不挡得住挤压。 交审前依据检查：「仍可以被阻挡挤压入坑」在引文里只剩一句没有对象的「没有问题的」；它回答的「免疫失衡能被挤压入坑吗」在同一行，要向前延长。库里没有查到相反说法。",
+      "limitations": [
+        "主播凭机制理解作答，当场没有对带免疫失衡的敌人做实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

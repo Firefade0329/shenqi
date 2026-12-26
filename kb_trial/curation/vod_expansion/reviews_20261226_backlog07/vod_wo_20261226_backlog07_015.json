@@ -1,0 +1,47 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_015",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "f2a036cc3b582ef8e7b61eaf24fb76360061f4cde2369cea770fbc2a762e015e",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "点待部署区里的任何一个干员，摄像头都会移到同一个位置；点地图上不同位置的已部署干员，摄像头的位置会不一样。",
+      "subject": "选中干员时的摄像头位置",
+      "condition": "点选待部署区或场上的干员",
+      "scope": "universal",
+      "category": "表现",
+      "evidence": [
+        {
+          "text": "你无论点再部署区哪一个摄像头 都是调到一个位置",
+          "t_start": 3221,
+          "t_end": 3234
+        },
+        {
+          "text": "但是你点击地图上的不同地方 部署的干员摄像头的位置会不一样",
+          "t_start": 3234,
+          "t_end": 3253
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1JotVzfEko_p2_31488150995",
+          "text": "就是在待部署区这种子弹时间视角下",
+          "t_start": 2818,
+          "t_end": 2829
+        }
+      ],
+      "reason": "弹幕猜待部署区人多可以扩大摄像头的可选范围，主播当场否定并给出规则。「再部署区」按语境即待部署区（[46:58] 主播说「待部署区这种子弹时间视角」）。库内 qq_expansion:w000712:c01 没有这一点。",
+      "limitations": [
+        "主播没有当场演示，也没有说不同地图的位置是否相同。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，排除 0 条；已看引文前后语境并查重。"
+}

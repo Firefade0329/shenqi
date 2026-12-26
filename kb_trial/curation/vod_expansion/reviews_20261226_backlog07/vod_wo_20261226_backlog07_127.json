@@ -1,0 +1,42 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_127",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "2fffc375e24b2a989a119e1faf72e3573dabd49d4f5dbd50340fa412a815d5b4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "Mon3tr的治疗和凯尔希一样可以无视禁疗，但索敌不无视禁疗，所以不能对禁疗中的目标抬手。",
+      "subject": "Mon3tr的治疗",
+      "condition": "目标处于禁疗状态",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "这就和那个就是M3 还有凯尔希",
+          "t_start": 906,
+          "t_end": 921
+        },
+        {
+          "text": "他的奶可以无视禁疗 但是他的索敌不无视禁疗一样 他不能抬手",
+          "t_start": 921,
+          "t_end": 936
+        }
+      ],
+      "reason": "凯尔希的同一结论已有 qq_expansion:w000158:c01，本条只保留新增的Mon3tr（M3）。主播拿它类比弩手“索敌不无视、命中无视”，语气确定。 提交前自查：漏了凯尔希。原话 [906秒]「这就和那个就是M3 还有凯尔希」，接着才说 [921秒]「他的奶可以无视禁疗 但是他的索敌不无视禁疗一样」，两名干员是一起说的。 最后一轮检查：凯尔希那一半和库内 qq_expansion:w000158:c01 说的是同一件事，本条以 Mon3tr 为主。",
+      "limitations": [
+        "后一句“抬了手之后他可以打到”可能是回头说弩手，没有写入命题。",
+        "没有当场演示。",
+        "主播并列点名 Mon3tr 和凯尔希，后一句只用「他」，没有分开说明。",
+        "凯尔希的弹道无视禁疗、受阻在索敌阶段，库内 qq_expansion:w000158:c01 已收。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_099",
+  "stem": "BV1rchxziEgz_p2_31429887457",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "eda01f48656b7d565bc06d27cc59ae3d293051100c4396a269f4406c3ef5ed4d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "隐匿和起飞一样，都是一种可选性设置，原理上没有区别；用隐匿可以做到和惊蛰起飞一样的效果",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w001993:c01（起飞、隐匿、无敌等同属可选性）和 qq_expansion:w001480:c01（起飞与隐匿机制同类）结论相同。多出来的“用隐匿能做到惊蛰起飞的效果”是弹幕提出、主播应答，但举的伊内斯例子没有讲完，条件不全，不单独收。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_137",
+  "stem": "BV1rchxziEgz_p5_31430020042",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "42928a1a381f986137f06104275e28e80b27680ea46f7c82706d177c2e41f884",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播所说的「车」放人时位置有随机偏移，因此有人漏出来属于正常现象",
+      "verdict": "reject",
+      "reason": "同批重复：工单 001 c01 已写明车以自己为中心、在边长0.4格的正方形内随机放下乘客，本条只说“有位置随机偏移”，没有新增内容。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

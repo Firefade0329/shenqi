@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_138",
+  "stem": "BV1rchxziEgz_p5_31430020042",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "c242ffb47b5fadef5621db513f6c51979e0ed35f86ef24aecd0c6ed8b72020ea",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播在他人账号的一局里看到，借助战招募的电弧没有战斗精通；到这场直播为止，主播只发现借助战的电弧会这样，自己的电弧不会",
+      "verdict": "pending",
+      "reason": "触发条件没有查清：主播先说是在树洞里退图造成的，对方说没进洞，最后只说“目前只发现借助战的这样，自己的电弧是不会的”。但前一天的录播（BV1hL8SznEag P2，2025-07-31）里主播自己那局也丢了战斗精通，并说这是肉鸽里高频出现的 bug。缺：触发条件、是否只限助战、后来是否修复。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

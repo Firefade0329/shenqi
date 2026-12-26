@@ -1,0 +1,42 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_117",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "56a78e7bc6d5ef5ab6e4667f8e5e83fceaeacf3df78cc566ce68ca248031af94",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "孤星的敌人「交通警察」的隐匿与通常的隐匿不同：被阻挡时不会解除隐匿。",
+      "subject": "孤星的敌人「交通警察」",
+      "condition": "隐匿中的交通警察被我方单位阻挡",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "交通警察那个孤星爆的那个怪 那个隐匿不是正常的隐匿 因为他阻挡根本不会解除",
+          "t_start": 144,
+          "t_end": 152
+        }
+      ],
+      "reason": "主播举例说明哪些隐匿不是通常的隐匿，语气确定。qq_expansion:w000387:c04 只写了隐匿可以不带“阻挡解除”这一特性，没有点名敌人；本条补上具体敌人。通常的隐匿被阻挡会解除，见 vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_671:c02。",
+      "limitations": [
+        "主播凭记忆举例，没有演示。",
+        "w000387:c04 的审核记录里，群友说的是“一定时间内阻挡不解除”，主播这里没有提时间限制。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "流泪狗的隐匿不是通常的隐匿：被阻挡后会破隐，但撤掉阻挡后不会停三秒再恢复隐匿",
+      "verdict": "pending",
+      "reason": "主播先说“阻挡之后并不会破隐”，马上改口为“虽然会破隐，但撤阻挡之后不会停三秒再恢复”。官方敌人名里没有“流泪狗”，对不上是哪种敌人。缺：敌人官方名，以及撤掉阻挡后多久恢复隐匿。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

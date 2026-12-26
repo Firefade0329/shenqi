@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_019",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "8758c2e3422c4ab39f9c2ba0331501dcad8298c882fb1515c909c03512e7c6ac",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播讲解的带车关卡里，六车会拉走所有多余的乘客，包括前三车留下来的和五六车留下来的，所以六车上有多少人很不稳定",
+      "verdict": "reject",
+      "reason": "只描述主播自己这套轴里六车的载客情况，换轴不成立。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}
