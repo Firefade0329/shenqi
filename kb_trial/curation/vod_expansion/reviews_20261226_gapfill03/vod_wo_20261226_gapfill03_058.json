@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_058",
+ "stem": "BV1wPuG6aEyY_p2_40722629133",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "7db949a0a64d69267aebcc5405e5be2e7d8f3016525ffa881d7f3d2526d72dc6",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "实测珊比的传送带看起来是格判：把敌人晕住看传送带够不够得到，即使敌人到了那个位置也没有动。",
+   "verdict": "reject",
+   "reason": "库内已有：珊比的传送以格判为基础（vod_wo_vod_b2_142:c01，2026-09-19），以及按敌人的格判归属执行传送（vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01）。这里还是「看起来」的观察，没有新信息。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "敌人出了珊比的传送带之后还会进行一帧的纵向移动：敌人已经出去的那一帧，还没有被珊比认为出去了。",
+   "verdict": "reject",
+   "reason": "与 vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01 相同：敌人已经走出、格判还没更新的那一帧，珊比仍会再拉它一次。8 月 22 日录播（BV14y8269EbS P2，1:55:28 起）也是同一结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_014",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "a2aff4f6e75f7595f957b259215763bca26d72dd0f601238761a918dc1ad3199",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "7-18的狗的法抗是20，爱国者的号令不加法抗",
+      "verdict": "reject",
+      "reason": "只是为一次伤害核算查的面板数值，不是机制；「狗」没有说是哪种敌人。而且与同段算式对不上：2205打出882是按四成结算，相当于60法抗，说明那次测试另有法抗加成（主播前面说的是「全息七杠18」），按20法抗复用会算错。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

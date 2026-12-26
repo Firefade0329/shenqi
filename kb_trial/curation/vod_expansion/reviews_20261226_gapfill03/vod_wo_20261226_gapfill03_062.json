@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_062",
+  "stem": "BV1wPuG6aEyY_p2_40722629133",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:23Z",
+  "source_sha256": "319d51bcf1ef204609aca1b44a50c80438dd7d77dca66ef6a1118c2b8dd5aa1a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "敌人刚走进珊比传送带所在格的那一帧不会被传送，下一帧才开始被传送：珊比判定传送时，这一帧的格判还没有更新，敌人仍属于原来那一格。",
+      "subject": "珊比的传送",
+      "condition": "敌人自己从相邻格走进传送带所在的格子",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "12帧切格子了 但是向左",
+          "t_start": 3798,
+          "t_end": 3815
+        },
+        {
+          "text": "13帧向左移动 并且向上",
+          "t_start": 3815,
+          "t_end": 3829
+        },
+        {
+          "text": "他刚进来那一帧格判还没有更新 是没有办法向上拉的",
+          "t_start": 3862,
+          "t_end": 3878
+        },
+        {
+          "text": "因为他的格判还在左边那一格",
+          "t_start": 3878,
+          "t_end": 3889
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1wPuG6aEyY_p2_40722629133",
+          "text": "传送带是格判 但是同帧结算可能是晚的",
+          "t_start": 3469,
+          "t_end": 3480
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p3_40728658768",
+          "text": "12帧进范围没变 13帧往上动没有变",
+          "t_start": 6731,
+          "t_end": 6746
+        },
+        {
+          "stem": "BV14y8269EbS_p2_41167359561",
+          "text": "所以说的话在他进入格子那一帧 珊比没有办法拉他 因为格判还没过来呢",
+          "t_start": 7067,
+          "t_end": 7078
+        }
+      ],
+      "reason": "主播逐帧测出：敌人第 12 帧切格子时只有自己的向左移动，第 13 帧才有向上的传送；当晚 P3 重测和 8 月 22 日录播结论都相同。库内 vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01 讲的是走出格子那一帧仍会被拉，没有走进格子那一帧不被拉，这里只收这一半。 审核退回：同场 P3 复测过向上拉、又换过方向，原限制没有写全。",
+      "limitations": [
+        "走出格子的那一帧情况相反，仍会再被拉一次，见 vod_wo_20261226_backlog09_019:c01。",
+        "主播逐帧看清的是敌人向左走、传送带向上拉的情形，当晚复测没有变化（P3 01:52:05–01:52:11）；之后换了方向（P3 01:52:40 起），只说了停下的位置，没有说进格那一帧的情况。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

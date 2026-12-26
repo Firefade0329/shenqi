@@ -1,0 +1,66 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_060",
+ "stem": "BV1wPuG6aEyY_p2_40722629133",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "9e7fefe713cbfe9710ff8b890c40aac5fea0f7066b69609637b9478fbff249b9",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "珊比传送带的伤害不按格判：敌人还没有切进传送带所在的格子，就已经受到伤害。",
+   "subject": "珊比的传送带",
+   "condition": "敌人自己走向传送带所在的格子",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "evidence": [
+    {
+     "text": "这里已经受伤了 伤害不是各判伤害 不是各判",
+     "t_start": 3702,
+     "t_end": 3717
+    },
+    {
+     "text": "八帧九帧九帧出伤了 帧帧还没切格子",
+     "t_start": 3783,
+     "t_end": 3794
+    },
+    {
+     "text": "12帧切格子了 但是向左",
+     "t_start": 3798,
+     "t_end": 3815
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1wPuG6aEyY_p2_40722629133",
+     "text": "传送带是格判 但是同帧结算可能是晚的",
+     "t_start": 3469,
+     "t_end": 3480
+    },
+    {
+     "stem": "BV14y8269EbS_p2_41167359561",
+     "text": "这里是出伤了 但是他没有切格子",
+     "t_start": 6886,
+     "t_end": 6902
+    },
+    {
+     "stem": "BV14y8269EbS_p2_41167359561",
+     "text": "珊比是根据所属格进行传送的",
+     "t_start": 6800,
+     "t_end": 6815
+    }
+   ],
+   "reason": "主播逐帧看到敌人第 9 帧受伤、第 11 帧还没切格子、第 12 帧才切格子。8 月 8 日当晚重测仍是第 9 帧出伤、第 12 帧进范围（P3 1:52:05、1:52:11），8 月 22 日另一场演示也看到先出伤后切格子。「各判」是「格判」的听写错字。库内只有传送部分按格判，没有伤害的判定方式。",
+   "limitations": [
+    "主播说伤害「很有可能是光环」，没有验证，不写进命题。",
+    "只说明伤害早于切格子，没有测出伤害的判定半径。",
+    "传送部分仍按格判，见 vod_wo_vod_b2_142:c01。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

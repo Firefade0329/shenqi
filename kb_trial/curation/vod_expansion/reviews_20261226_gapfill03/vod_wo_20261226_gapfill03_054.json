@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_054",
+ "stem": "BV1wPuG6aEyY_p2_40722629133",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "1a65d8e654b9047cfe74611f4bdd96e80c32cea5616173a2cd707e0c11ae6e49",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "塞雷娅奶被树周期烫伤的桃子时，卡101帧索敌只能让中间的步骤变快一点，不能再多加技力；无论如何操作，塞雷娅整个技能都是14口奶。",
+   "verdict": "pending",
+   "reason": "前后矛盾。38:23 到 38:48 说「基本上应该是可以奶到15口的」，40:01 又改成「就是14口奶」；42:18 数出 14 口的办法是把大于第 900 帧的索敌去掉，可是帧数以桃金娘部署为第 0 帧、塞雷娅第 99 帧才开技能，技能若持续 900 帧应到第 999 帧左右，第 910 帧那次索敌也该算进去，按此至少有 15 口。主播没有实测总口数（50:01「后面就不验证了」）。缺：第 99 帧开技能时整个技能实际奶了几口，以及不卡帧时的口数。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill03_059",
+ "stem": "BV1wPuG6aEyY_p2_40722629133",
+ "batch": "20261226_gapfill03",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:23Z",
+ "source_sha256": "84e7cfc816662aec833ce4569d450e789b0ed6b28bf7e7b8bc5f13a0cb5d7f25",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "每帧只有一次格判更新的时间节点；敌人被珊比传送带拉动后，在当帧格判更新之前仍属于原来的格子。",
+   "verdict": "reject",
+   "reason": "库内已有：fc1:位移-6-2#r1（一帧内多次改写坐标，所属格只更新一次）和 vod_expansion:20261226_backlog09:BV1UVeV66E7p_p2_41896773967:vod_wo_20261226_backlog09_019:c01（格判更新前仍属于原来那一格）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

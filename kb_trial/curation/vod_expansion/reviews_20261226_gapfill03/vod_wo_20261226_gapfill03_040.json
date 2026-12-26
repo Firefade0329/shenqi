@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_040",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "e38c34d4ca71655c39d6293ee91d23df714815d403d5f38bfa704091bf4ec489",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按主播念的PRTS，缇缇三技能沉睡结束时的法术伤害基础攻击力倍率是百分百，会在5S内线性提升至最终倍率",
+      "verdict": "reject",
+      "reason": "主播照念 PRTS 条目里的倍率说明，没有实测或自己的结论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

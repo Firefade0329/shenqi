@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2847,
+ "count": 2874,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -98127,6 +98127,2507 @@
       "time": "04:04:48",
       "t_start": 14688,
       "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_005:c01",
+   "text": "涉及对象：缇缇二技能的睡眠\n触发条件：敌人处于隐匿\n机制：缇缇的二技能不能无视可选性：敌人处于隐匿时，二技能的睡眠挂不上。",
+   "metadata": {
+    "claim": "缇缇的二技能不能无视可选性：敌人处于隐匿时，二技能的睡眠挂不上。",
+    "subject": "缇缇二技能的睡眠",
+    "condition": "敌人处于隐匿",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=9834",
+    "quotes": [
+     {
+      "text": "不能无视隐匿 漏怪了哈 那就是不能无视可选性",
+      "time": "02:43:54",
+      "t_start": 9834,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯没有不能无视可选性",
+      "time": "02:44:50",
+      "t_start": 9890,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你们说这个二技能他有没有无视可选性呢",
+      "time": "02:42:12",
+      "t_start": 9732,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "比如无视隐匿无敌之类的 挂上睡眠的能力",
+      "time": "02:42:30",
+      "t_start": 9750,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "若缇缇已不处于二技能状态时",
+      "time": "02:27:30",
+      "t_start": 8850,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_006:c01",
+   "text": "涉及对象：无视睡眠与无视无敌\n触发条件：universal\n机制：睡眠虽然包含无敌，但无视睡眠不等于无视无敌：能对睡眠中的敌人生效，不代表能对处于无敌的敌人生效。",
+   "metadata": {
+    "claim": "睡眠虽然包含无敌，但无视睡眠不等于无视无敌：能对睡眠中的敌人生效，不代表能对处于无敌的敌人生效。",
+    "subject": "无视睡眠与无视无敌",
+    "condition": "universal",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=9757",
+    "quotes": [
+     {
+      "text": "虽然睡眠包含无敌 但是无视睡眠不等于无视无敌",
+      "time": "02:42:37",
+      "t_start": 9757,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "比如无视隐匿无敌之类的 挂上睡眠的能力",
+      "time": "02:42:30",
+      "t_start": 9750,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "可选性仍然是一个很重要的东西",
+      "time": "02:42:45",
+      "t_start": 9765,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_008:c01",
+   "text": "涉及对象：缇缇二技能的睡眠与卡夫卡的部署睡眠\n触发条件：在缇缇的睡眠将要结束时部署卡夫卡，部署帧要卡准\n机制：缇缇二技能的睡眠可以用部署卡夫卡无缝接上，两段睡眠之间敌人不会移动。",
+   "metadata": {
+    "claim": "缇缇二技能的睡眠可以用部署卡夫卡无缝接上，两段睡眠之间敌人不会移动。",
+    "subject": "缇缇二技能的睡眠与卡夫卡的部署睡眠",
+    "condition": "在缇缇的睡眠将要结束时部署卡夫卡，部署帧要卡准",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=10094",
+    "quotes": [
+     {
+      "text": "不会动可以无缝睡着 可以无缝睡着",
+      "time": "02:48:14",
+      "t_start": 10094,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "无移动的接那个",
+      "time": "02:45:24",
+      "t_start": 9924,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "接卡夫卡",
+      "time": "02:45:29",
+      "t_start": 9929,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "看一下他会不会动",
+      "time": "02:48:08",
+      "t_start": 10088,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "奇特的睡眠可不可以无一冻结",
+      "time": "02:45:16",
+      "t_start": 9916,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个技能在开技能后15S19帧",
+      "time": "02:47:29",
+      "t_start": 10049,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的技能大概在那个15S12帧结束 但是他自己的睡眠会持续到15S19帧",
+      "time": "02:48:12",
+      "t_start": 10092,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "若缇缇已不处于二技能状态时",
+      "time": "02:27:30",
+      "t_start": 8850,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果卡夫卡在5S2帧部署 他会在5S3帧索敌并睡眠",
+      "time": "42:52",
+      "t_start": 2572,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_010:c01",
+   "text": "涉及对象：缇缇三技能攻击的结算顺序\n触发条件：缇缇三技能期间攻击命中敌人时；「第一下吃不到额外伤害」只适用于敌人没有被阻挡、命中时仍在移动的情形\n机制：缇缇三技能攻击命中时的结算顺序是：先判定敌人是否在移动，决定要不要造成一天赋对非移动敌人的额外法术伤害；再结算这次攻击本身的伤害；最后才施加沉睡。所以打没有被阻挡、正在移动的敌人时，第一下吃不到这份额外伤害，只有攻击本身的伤害。",
+   "metadata": {
+    "claim": "缇缇三技能攻击命中时的结算顺序是：先判定敌人是否在移动，决定要不要造成一天赋对非移动敌人的额外法术伤害；再结算这次攻击本身的伤害；最后才施加沉睡。所以打没有被阻挡、正在移动的敌人时，第一下吃不到这份额外伤害，只有攻击本身的伤害。",
+    "subject": "缇缇三技能攻击的结算顺序",
+    "condition": "缇缇三技能期间攻击命中敌人时；「第一下吃不到额外伤害」只适用于敌人没有被阻挡、命中时仍在移动的情形",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=10291",
+    "quotes": [
+     {
+      "text": "这说明第一次攻击的时候 他是先判定敌人是否移动 然后再决定是否有那个额外的伤害",
+      "time": "02:51:31",
+      "t_start": 10291,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "先判定敌人是否移动 然后决定是否造成这个15%或者是30 攻击力的法术伤害",
+      "time": "02:51:52",
+      "t_start": 10312,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话再进行自己的本体的这个平A的攻击 然后最后造成睡眠是这个顺序",
+      "time": "02:52:00",
+      "t_start": 10320,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以实际上在无阻挡的状态下 他打的第一下是没有这个1.3倍率的 完全是自己的攻击力",
+      "time": "02:52:14",
+      "t_start": 10334,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "其中五次是吃不到1.3的",
+      "time": "02:52:54",
+      "t_start": 10374,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这19A之中有5A其实吃不到那个一天赋",
+      "time": "03:08:52",
+      "t_start": 11332,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么接下来我们测三技能",
+      "time": "02:48:58",
+      "t_start": 10138,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这很明显应该是和缇缇的技能开启时间相关的",
+      "time": "03:07:07",
+      "t_start": 11227,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对的伤害早于睡眠",
+      "time": "55:14",
+      "t_start": 3314,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "雪狼误以为那个第一下攻击 能吃到这个1.3倍率",
+      "time": "54:14",
+      "t_start": 3254,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "收不到的啊 收不到的",
+      "time": "54:25",
+      "t_start": 3265,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "攻击非移动敌人 使额外造成31的法术伤害",
+      "time": "03:15:07",
+      "t_start": 11707,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_017:c01",
+   "text": "涉及对象：缇缇三技能期间一天赋的每秒法术伤害\n触发条件：敌人在缇缇开三技能时已经在场，且出伤时正在沉睡；只指三技能期间；开技能之后才出生的敌人除外，它的出伤帧由自己的出生时间决定\n机制：缇缇三技能期间，一天赋对沉睡敌人的 dot 从开技能后26帧起出伤。",
+   "metadata": {
+    "claim": "缇缇三技能期间，一天赋对沉睡敌人的 dot 从开技能后26帧起出伤。",
+    "subject": "缇缇三技能期间一天赋的每秒法术伤害",
+    "condition": "敌人在缇缇开三技能时已经在场，且出伤时正在沉睡；只指三技能期间；开技能之后才出生的敌人除外，它的出伤帧由自己的出生时间决定",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=11612",
+    "quotes": [
+     {
+      "text": "开镜头后26帧",
+      "time": "03:13:32",
+      "t_start": 11612,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是26帧",
+      "time": "03:13:40",
+      "t_start": 11620,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "每次中间的睡眠可以吃到四次dot",
+      "time": "03:14:43",
+      "t_start": 11683,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么接下来我们测三技能",
+      "time": "02:48:58",
+      "t_start": 10138,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这很明显应该是和缇缇的技能开启时间相关的",
+      "time": "03:07:07",
+      "t_start": 11227,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "由攻击造成的 到它是多少帧的",
+      "time": "03:12:22",
+      "t_start": 11542,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我记着是开技能后26帧触到的",
+      "time": "11:07",
+      "t_start": 667,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是26帧出刀的 那我就应该24帧挂上去",
+      "time": "14:19",
+      "t_start": 859,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果是开技能的时候 场上都有的怪的话 那伤害时间是固定的",
+      "time": "02:55:39",
+      "t_start": 10539,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就和开技能时间无关了 它本身是固定的",
+      "time": "02:55:51",
+      "t_start": 10551,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后时间变了 时间变了 技能结束前和技能结束后不是一个dot时间",
+      "time": "03:23:32",
+      "t_start": 12212,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+      "time": "45:21",
+      "t_start": 2721,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "顶上这个由他的出生帧决定",
+      "time": "02:42:14",
+      "t_start": 9734,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p1_35288975300:vod_wo_20261226_gapfill03_019:c01",
+   "text": "涉及对象：缇缇三技能结束时仍在沉睡的敌人\n触发条件：缇缇三技能结束时敌人正在沉睡，且没有被这次爆炸击倒\n机制：缇缇三技能结束时，沉睡中的敌人受到那次爆炸伤害后不会醒，沉睡继续，仍会受到每秒法术伤害（dot）。",
+   "metadata": {
+    "claim": "缇缇三技能结束时，沉睡中的敌人受到那次爆炸伤害后不会醒，沉睡继续，仍会受到每秒法术伤害（dot）。",
+    "subject": "缇缇三技能结束时仍在沉睡的敌人",
+    "condition": "缇缇三技能结束时敌人正在沉睡，且没有被这次爆炸击倒",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=1&t=11962",
+    "quotes": [
+     {
+      "text": "但是他并没有写 而且他还在出dot",
+      "time": "03:19:22",
+      "t_start": 11962,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "确实在技能结束的时候 他会瞬间轰炸一次",
+      "time": "02:58:05",
+      "t_start": 10685,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是睡眠施暴之后好像并没有醒",
+      "time": "03:17:03",
+      "t_start": 11823,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么接下来我们测三技能",
+      "time": "02:48:58",
+      "t_start": 10138,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这很明显应该是和缇缇的技能开启时间相关的",
+      "time": "03:07:07",
+      "t_start": 11227,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这里是25S19帧",
+      "time": "03:18:09",
+      "t_start": 11889,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能结束的时候 有一次有一次法术伤害 这个施暴",
+      "time": "24:24",
+      "t_start": 1464,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的沉睡不会结束",
+      "time": "26:55",
+      "t_start": 1615,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后时间变了 时间变了 技能结束前和技能结束后不是一个dot时间",
+      "time": "03:23:32",
+      "t_start": 12212,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+      "time": "45:21",
+      "t_start": 2721,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_026:c01",
+   "text": "涉及对象：缇缇三技能的沉睡传染\n触发条件：理想情况：每个敌人醒来后都传给下一个敌人，没有往回传\n机制：缇缇三技能的沉睡一个接一个往下传时，一次技能里各敌人醒来爆炸的次数上限依次递减：缇缇直接打中的1号五次，被1号传染的2号四次，3号三次，4号两次。",
+   "metadata": {
+    "claim": "缇缇三技能的沉睡一个接一个往下传时，一次技能里各敌人醒来爆炸的次数上限依次递减：缇缇直接打中的1号五次，被1号传染的2号四次，3号三次，4号两次。",
+    "subject": "缇缇三技能的沉睡传染",
+    "condition": "理想情况：每个敌人醒来后都传给下一个敌人，没有往回传",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=5550",
+    "quotes": [
+     {
+      "text": "比如说自己本体一号是有五次炸的 那么他传染给2号 2号最多能有四次炸 再然后3号最多能有三次炸",
+      "time": "01:32:30",
+      "t_start": 5550,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "4号最多只有两次炸 这还是一个比较理想的情况",
+      "time": "01:32:42",
+      "t_start": 5562,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "理想的传染情况下是这样接龙",
+      "time": "01:33:08",
+      "t_start": 5588,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能主要是控奶",
+      "time": "01:40:19",
+      "t_start": 6019,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "同时攻击两名敌人 并使非沉睡目标沉睡数秒 技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人",
+      "time": "20:57",
+      "t_start": 1257,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_027:c02",
+   "text": "涉及对象：缇缇三技能的沉睡传染\n触发条件：附近没有别的敌人可传，或两个敌人离得太近，传染落回仍在沉睡的敌人时；要求两个敌人醒来有先后\n机制：缇缇三技能的沉睡传染到已经在睡的敌人身上时，会把它的睡眠续长、推迟它醒来时的爆炸；睡得更久不会增加伤害，所以这种往回传的传染会降低它受到的总伤。",
+   "metadata": {
+    "claim": "缇缇三技能的沉睡传染到已经在睡的敌人身上时，会把它的睡眠续长、推迟它醒来时的爆炸；睡得更久不会增加伤害，所以这种往回传的传染会降低它受到的总伤。",
+    "subject": "缇缇三技能的沉睡传染",
+    "condition": "附近没有别的敌人可传，或两个敌人离得太近，传染落回仍在沉睡的敌人时；要求两个敌人醒来有先后",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=5613",
+    "quotes": [
+     {
+      "text": "睡眠的反向传染会降低他的总伤",
+      "time": "01:33:33",
+      "t_start": 5613,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "睡得更久并不会增加他的伤害 所以这是一个纯亏的行为",
+      "time": "01:36:57",
+      "t_start": 5817,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是因为一号先醒 他会传染给2号",
+      "time": "01:35:41",
+      "t_start": 5741,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "让2号在十秒才醒",
+      "time": "01:35:53",
+      "t_start": 5753,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是如果中间链条断了 那么2号就会传染回一号 然后导致一号的总伤减少",
+      "time": "01:33:08",
+      "t_start": 5588,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能主要是控奶",
+      "time": "01:40:19",
+      "t_start": 6019,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "同时攻击两名敌人 并使非沉睡目标沉睡数秒 技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人",
+      "time": "20:57",
+      "t_start": 1257,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就说明他们没有相互把对方的睡眠续上",
+      "time": "03:39:21",
+      "t_start": 13161,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那么在这种情况下 有一个先醒 有一个后醒",
+      "time": "01:34:15",
+      "t_start": 5655,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而且他也不适合攻击两个距离过近的敌人 这两个敌人的相互传染 也会使另一个人的总伤降低",
+      "time": "01:33:53",
+      "t_start": 5633,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "并且没有其他敌人去接他们的睡眠",
+      "time": "01:35:35",
+      "t_start": 5735,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_029:c01",
+   "text": "涉及对象：缇缇三技能的索敌\n触发条件：缇缇三技能期间攻击敌人时\n机制：缇缇三技能没有「每一次攻击都优先攻击未沉睡的目标」这种特殊索敌，不会因此每次攻击都转火。",
+   "metadata": {
+    "claim": "缇缇三技能没有「每一次攻击都优先攻击未沉睡的目标」这种特殊索敌，不会因此每次攻击都转火。",
+    "subject": "缇缇三技能的索敌",
+    "condition": "缇缇三技能期间攻击敌人时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=6000",
+    "quotes": [
+     {
+      "text": "每一次攻击都优先攻击未沉睡的目标",
+      "time": "01:40:00",
+      "t_start": 6000,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "可惜了啊 这个技能并没有这种特殊索敌",
+      "time": "01:40:06",
+      "t_start": 6006,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "总伤最高的理想 其实每一其实是每1A都转火对吧",
+      "time": "01:39:54",
+      "t_start": 5994,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能主要是控奶",
+      "time": "01:40:19",
+      "t_start": 6019,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_036:c01",
+   "text": "涉及对象：行星碎屑\n触发条件：孤星的重力机制下\n机制：行星碎屑「开始移动0.2秒内获得无敌且移动速度+100%」的效果，指的是受到20点充能或被推力推动时开始的那次移动，不是随重力改变方向的移动。",
+   "metadata": {
+    "claim": "行星碎屑「开始移动0.2秒内获得无敌且移动速度+100%」的效果，指的是受到20点充能或被推力推动时开始的那次移动，不是随重力改变方向的移动。",
+    "subject": "行星碎屑",
+    "condition": "孤星的重力机制下",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=8588",
+    "quotes": [
+     {
+      "text": "这里有一个开始移动0.2S内获得无敌 且移动速度加百分百 我拿这玩意算算的不对",
+      "time": "02:23:08",
+      "t_start": 8588,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是受到20点充能或者被推力移动时 开始的移动 不是随着重力更改方向那个移动",
+      "time": "02:23:28",
+      "t_start": 8608,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个孤星的重力球 它叫什么来着 行星碎屑",
+      "time": "02:22:35",
+      "t_start": 8555,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_037:c01",
+   "text": "涉及对象：关卡对敌人属性的改写\n触发条件：全域通用\n机制：关卡可以单独改写某一个敌人的属性，甚至是天赋，改动只在这一关生效；同名敌人换一关，属性可能就不同。",
+   "metadata": {
+    "claim": "关卡可以单独改写某一个敌人的属性，甚至是天赋，改动只在这一关生效；同名敌人换一关，属性可能就不同。",
+    "subject": "关卡对敌人属性的改写",
+    "condition": "全域通用",
+    "category": "拆包数据",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=8707",
+    "quotes": [
+     {
+      "text": "鹰角完全是有能力 在某一关单独改这个某一个敌人的属性 甚至是天赋的 就像这个东西 这是这一关仅在这一关的属性",
+      "time": "02:25:07",
+      "t_start": 8707,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "实际上有很多图都是会在图里改的",
+      "time": "02:22:10",
+      "t_start": 8530,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "换一个图不是这个属性了",
+      "time": "02:21:06",
+      "t_start": 8466,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "鹰角鹰角从原则上是可以因图改怪的属性的",
+      "time": "02:20:53",
+      "t_start": 8453,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_038:c02",
+   "text": "涉及对象：缇缇二技能的技能周期\n触发条件：从开技能起算\n机制：缇缇二技能的攻击力加成从开技能后0S11帧持续到15S12帧；15S12帧之后技能结束、可以开始回技力，所以算技能周期时要在标称的时长上再加12帧。",
+   "metadata": {
+    "claim": "缇缇二技能的攻击力加成从开技能后0S11帧持续到15S12帧；15S12帧之后技能结束、可以开始回技力，所以算技能周期时要在标称的时长上再加12帧。",
+    "subject": "缇缇二技能的技能周期",
+    "condition": "从开技能起算",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=8878",
+    "quotes": [
+     {
+      "text": "技能的攻击加成从",
+      "time": "02:27:58",
+      "t_start": 8878,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "从11帧0S11帧到15S12帧",
+      "time": "02:28:04",
+      "t_start": 8884,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "15S12帧之后 他是可以回技力的 它的周期是",
+      "time": "02:28:23",
+      "t_start": 8903,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "加12帧对15S12帧就是结束了",
+      "time": "02:28:31",
+      "t_start": 8911,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "若缇缇已不处于二技能状态时",
+      "time": "02:27:30",
+      "t_start": 8850,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我的测试结果就完全不认同这个结论",
+      "time": "02:27:45",
+      "t_start": 8865,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是他的技能大概在那个15S12帧结束",
+      "time": "02:48:12",
+      "t_start": 10092,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能周期",
+      "time": "50:31",
+      "t_start": 3031,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对加12G",
+      "time": "50:40",
+      "t_start": 3040,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "20秒15秒的话 每35秒",
+      "time": "15:59",
+      "t_start": 959,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "开技能后",
+      "time": "02:03:01",
+      "t_start": 7381,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "15S19帧和15S23帧",
+      "time": "02:03:17",
+      "t_start": 7397,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_041:c01",
+   "text": "涉及对象：缇缇第一天赋对沉睡敌人的每秒伤害\n触发条件：敌人在缇缇开二技能时已经在场，开技能后才出生的敌人不适用\n机制：缇缇开二技能时已经在场的敌人，受到缇缇每秒沉睡伤害（dot）的时间点由缇缇开技能的时间决定。",
+   "metadata": {
+    "claim": "缇缇开二技能时已经在场的敌人，受到缇缇每秒沉睡伤害（dot）的时间点由缇缇开技能的时间决定。",
+    "subject": "缇缇第一天赋对沉睡敌人的每秒伤害",
+    "condition": "敌人在缇缇开二技能时已经在场，开技能后才出生的敌人不适用",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=9269",
+    "quotes": [
+     {
+      "text": "场上这三个单位都是由开技能时间决定的",
+      "time": "02:34:29",
+      "t_start": 9269,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "底下这个由他开技能的时间决定",
+      "time": "02:42:14",
+      "t_start": 9734,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为我确定了他这个出dot的时间 是由他开技能帧决定的",
+      "time": "02:49:37",
+      "t_start": 10177,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果是开技能的时候 场上都有的怪的话 那伤害时间是固定的",
+      "time": "02:55:39",
+      "t_start": 10539,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "而且自身在场时 全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+      "time": "45:21",
+      "t_start": 2721,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个二技能好像在技能期间 敌人出生的时候会挂一下 那个沉水检测",
+      "time": "02:39:33",
+      "t_start": 9573,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三帧开27帧之后 这个应该是30帧出伤",
+      "time": "01:02:27",
+      "t_start": 3747,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是先26或27",
+      "time": "02:43:55",
+      "t_start": 9835,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_041:c02",
+   "text": "涉及对象：缇缇第一天赋对沉睡敌人的每秒伤害\n触发条件：敌人在缇缇开二技能之后才出生，开技能时已经在场的敌人不适用\n机制：缇缇开二技能之后才出生的敌人，受到缇缇每秒沉睡伤害（dot）的时间点由这个敌人自己的出生帧决定，不随缇缇开技能的时间改变。",
+   "metadata": {
+    "claim": "缇缇开二技能之后才出生的敌人，受到缇缇每秒沉睡伤害（dot）的时间点由这个敌人自己的出生帧决定，不随缇缇开技能的时间改变。",
+    "subject": "缇缇第一天赋对沉睡敌人的每秒伤害",
+    "condition": "敌人在缇缇开二技能之后才出生，开技能时已经在场的敌人不适用",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=9650",
+    "quotes": [
+     {
+      "text": "就是我测试可以确定 我只要在那个缇缇在这个人出生之前开它 对于它的dot帧就是不不改变的",
+      "time": "02:40:50",
+      "t_start": 9650,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "顶上这个由他的出生帧决定",
+      "time": "02:42:14",
+      "t_start": 9734,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那就和开技能时间无关了 它本身是固定的",
+      "time": "02:55:51",
+      "t_start": 10551,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "而且自身在场时 全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+      "time": "45:21",
+      "t_start": 2721,
+      "transcript_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个二技能好像在技能期间 敌人出生的时候会挂一下 那个沉水检测",
+      "time": "02:39:33",
+      "t_start": 9573,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果是开技能的时候 场上还没有的怪的话",
+      "time": "02:55:39",
+      "t_start": 10539,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是全图光环 和缇缇一样 全图光环在自己创建或者敌人创建时 给敌人挂一个每秒检测一次的Buff",
+      "time": "22:17",
+      "t_start": 1337,
+      "transcript_file": "transcripts_txt/BV1uQeV6yEQa_p2_41895987638.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_043:c01",
+   "text": "涉及对象：缇缇三技能结束时的伤害\n触发条件：技能结束时敌人仍在沉睡\n机制：缇缇三技能结束时，全场仍在沉睡的敌人会受到一次伤害；这一次吃不到技能的攻击力加成，也不会使周围的敌人沉睡5秒。",
+   "metadata": {
+    "claim": "缇缇三技能结束时，全场仍在沉睡的敌人会受到一次伤害；这一次吃不到技能的攻击力加成，也不会使周围的敌人沉睡5秒。",
+    "subject": "缇缇三技能结束时的伤害",
+    "condition": "技能结束时敌人仍在沉睡",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=9913",
+    "quotes": [
+     {
+      "text": "技能结束的时候 全场沉睡的敌人会吃到一次这个 但是这一次攻击吃不到攻击力加成",
+      "time": "02:45:13",
+      "t_start": 9913,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后也不会使周围敌人睡五秒 就单纯有这么一次炸",
+      "time": "02:45:26",
+      "t_start": 9926,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就不管是不是bug 反正现在表现是这样的",
+      "time": "02:45:43",
+      "t_start": 9943,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "技能结束的时候 有一次有一次法术伤害 这个施暴 但是并不能使周围敌人沉睡五秒",
+      "time": "24:24",
+      "t_start": 1464,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么接下来我们测三技能",
+      "time": "02:48:58",
+      "t_start": 10138,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "确实在技能结束的时候 他会瞬间轰炸一次",
+      "time": "02:58:05",
+      "t_start": 10685,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能结束的爆炸其实还吃不到",
+      "time": "03:02:28",
+      "t_start": 10948,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实还吃不到攻击力加成",
+      "time": "03:02:33",
+      "t_start": 10953,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "沉睡敌人在技能结束时会造成一次施暴伤害 但是吃不到技能加攻 也不能传染 5S睡眠",
+      "time": "25:43",
+      "t_start": 1543,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "是因为倍率没点满 是因为睡眠倍率没点满",
+      "time": "03:04:23",
+      "t_start": 11063,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "沉睡五秒 随时长提高至400%",
+      "time": "03:04:31",
+      "t_start": 11071,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是说最后这一下的伤害其实丢的很多",
+      "time": "03:05:02",
+      "t_start": 11102,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会在5S内线性提升至倍率",
+      "time": "02:29:26",
+      "t_start": 8966,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_044:c01",
+   "text": "涉及对象：缇缇三技能对沉睡中被击倒敌人的伤害\n触发条件：敌人在沉睡中被击倒\n机制：缇缇三技能的描述里写着沉睡中的敌人被击倒时也会受到法术伤害，但实测没有发现这次伤害，也没有这次伤害应当带来的高额治疗。",
+   "metadata": {
+    "claim": "缇缇三技能的描述里写着沉睡中的敌人被击倒时也会受到法术伤害，但实测没有发现这次伤害，也没有这次伤害应当带来的高额治疗。",
+    "subject": "缇缇三技能对沉睡中被击倒敌人的伤害",
+    "condition": "敌人在沉睡中被击倒",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=9951",
+    "quotes": [
+     {
+      "text": "敌人被击倒时 对该敌人造成法术伤害 这个没有发现",
+      "time": "02:45:51",
+      "t_start": 9951,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这一次奶没有对吧 4.6倍的法术伤害 很高的伤害 就有很高的奶",
+      "time": "02:46:41",
+      "t_start": 10001,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "沉睡中被击倒 受到法术伤害 这个也没测出来",
+      "time": "01:46:07",
+      "t_start": 6367,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "并不存在这一次莫须有的伤害",
+      "time": "01:46:31",
+      "t_start": 6391,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那么接下来我们测三技能",
+      "time": "02:48:58",
+      "t_start": 10138,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是这个奶没有测出来",
+      "time": "01:46:19",
+      "t_start": 6379,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是没有高额回血啊",
+      "time": "03:33:14",
+      "t_start": 12794,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1qArGBPEQ8_p2_35297037660:vod_wo_20261226_gapfill03_045:c01",
+   "text": "涉及对象：缇缇二技能的睡眠\n触发条件：从开技能起算\n机制：缇缇二技能结束时，被睡住的敌人不会立刻醒，也不会一起醒：技能在开启后约15S12帧结束，实测敌人的睡眠有的持续到15S19帧，有的持续到15S23帧，相差4帧。",
+   "metadata": {
+    "claim": "缇缇二技能结束时，被睡住的敌人不会立刻醒，也不会一起醒：技能在开启后约15S12帧结束，实测敌人的睡眠有的持续到15S19帧，有的持续到15S23帧，相差4帧。",
+    "subject": "缇缇二技能的睡眠",
+    "condition": "从开技能起算",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-01-10",
+    "source_url": "https://www.bilibili.com/video/BV1qArGBPEQ8?p=2&t=10259",
+    "quotes": [
+     {
+      "text": "二技能结束的时候敌人不会醒 而且敌人还不会一起醒",
+      "time": "02:50:59",
+      "t_start": 10259,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是他的技能大概在那个15S12帧结束 但是他自己的睡眠会持续到15S19帧 他给别人挂的睡眠会持续到15S23帧",
+      "time": "02:48:12",
+      "t_start": 10092,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是睡眠可以持续到15S 19帧到15S23帧",
+      "time": "02:28:04",
+      "t_start": 8884,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "开技能后",
+      "time": "02:03:01",
+      "t_start": 7381,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "15S19帧和15S23帧",
+      "time": "02:03:17",
+      "t_start": 7397,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个缇缇2睡眠在自己身上 和在队友结束时间是不一样 开始时间也不一样",
+      "time": "12:02",
+      "t_start": 722,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "哎我记得当时研究过是差四帧吧",
+      "time": "12:33",
+      "t_start": 753,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "友方干员也就是桃子的睡眠结束",
+      "time": "02:03:48",
+      "t_start": 7428,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "要早四帧 这四帧应该是因为来源的不同",
+      "time": "02:02:20",
+      "t_start": 7340,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是每次睡0.3秒的Buff",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_049:c01",
+   "text": "涉及对象：塞雷娅三技能\n触发条件：每口奶都能把目标奶满；目标持续被汲营枯枝每 30 帧烫伤一次；没有刻意卡开技能的帧\n机制：汲营枯枝周期烫伤目标、塞雷娅三技能每口都能把目标奶满时，自然情况下塞雷娅两秒才奶一次：这一口还没奶出，目标就又受伤一次，一口奶把两次伤害一起奶满，随后的索敌因目标满血而失败，要等目标下一次受伤才能再索敌。",
+   "metadata": {
+    "claim": "汲营枯枝周期烫伤目标、塞雷娅三技能每口都能把目标奶满时，自然情况下塞雷娅两秒才奶一次：这一口还没奶出，目标就又受伤一次，一口奶把两次伤害一起奶满，随后的索敌因目标满血而失败，要等目标下一次受伤才能再索敌。",
+    "subject": "塞雷娅三技能",
+    "condition": "每口奶都能把目标奶满；目标持续被汲营枯枝每 30 帧烫伤一次；没有刻意卡开技能的帧",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=1347",
+    "quotes": [
+     {
+      "text": "自然情况下的话 其实大家基本上可以看见他是两秒钟一奶",
+      "time": "22:27",
+      "t_start": 1347,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话在40帧索敌 然后的话发现满血了 再然后呢他就要等等等 等到下两秒的八帧 然后的话那个发现啊 成功了 可以索敌了",
+      "time": "22:56",
+      "t_start": 1376,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话30帧的话再次受伤 结果这一口31帧",
+      "time": "25:13",
+      "t_start": 1513,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这口奶直接奶了两次的这样一个情况",
+      "time": "25:29",
+      "t_start": 1529,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不过是一个无动画机制 还是冷却制 索敌和动画制索敌会有很多的影响",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "受到树的第一次烫伤 此后每30帧一次 第十次到第11次伤害之间是31帧",
+      "time": "17:22",
+      "t_start": 1042,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会让61~70帧受到11章的树 第一次烫伤",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后假设塞雷娅没口必定满血",
+      "time": "20:11",
+      "t_start": 1211,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_050:c01",
+   "text": "涉及对象：塞雷娅三技能的冷却制索敌\n触发条件：目标在这次烫伤之前满血；索敌与烫伤出伤在同一帧\n机制：塞雷娅在汲营枯枝出伤的同一帧做冷却制索敌会失败：冷却制索敌比出伤早，索敌时目标还没有因这次烫伤掉血。",
+   "metadata": {
+    "claim": "塞雷娅在汲营枯枝出伤的同一帧做冷却制索敌会失败：冷却制索敌比出伤早，索敌时目标还没有因这次烫伤掉血。",
+    "subject": "塞雷娅三技能的冷却制索敌",
+    "condition": "目标在这次烫伤之前满血；索敌与烫伤出伤在同一帧",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=1583",
+    "quotes": [
+     {
+      "text": "在出伤同帧索敌 在进行冷却制索敌呃 那么它索敌会失败 索敌会失败 因为他会比出伤早",
+      "time": "26:23",
+      "t_start": 1583,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是本来是满血的出伤 这一帧血变得不是满了 然后的话冷却制索敌 因为早他就会索敌到满血的干员",
+      "time": "19:23",
+      "t_start": 1163,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这就是冷却之索敌早于出伤 早于动画之索敌 然后是同帧出伤早于回血",
+      "time": "19:33",
+      "t_start": 1173,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会让61~70帧受到11章的树 第一次烫伤",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不过是一个无动画机制 还是冷却制 索敌和动画制索敌会有很多的影响",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_050:c02",
+   "text": "涉及对象：塞雷娅三技能的动画制索敌\n触发条件：两次烫伤之间间隔 30 帧（第十次到第 11 次之间是 31 帧，不在此列）；索敌与烫伤出伤在同一帧；每口奶都能把目标奶满\n机制：塞雷娅在汲营枯枝出伤的同一帧做动画制索敌可以成功，但从索敌到奶出有 30 帧前摇，奶出时又与下一次烫伤同帧，同帧先受伤后回血，所以还是一口奶掉两次受伤。",
+   "metadata": {
+    "claim": "塞雷娅在汲营枯枝出伤的同一帧做动画制索敌可以成功，但从索敌到奶出有 30 帧前摇，奶出时又与下一次烫伤同帧，同帧先受伤后回血，所以还是一口奶掉两次受伤。",
+    "subject": "塞雷娅三技能的动画制索敌",
+    "condition": "两次烫伤之间间隔 30 帧（第十次到第 11 次之间是 31 帧，不在此列）；索敌与烫伤出伤在同一帧；每口奶都能把目标奶满",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=1609",
+    "quotes": [
+     {
+      "text": "那么虽然可以成功 但是我们知道动画质 索敌到他的整个前摇是30帧",
+      "time": "26:49",
+      "t_start": 1609,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话同帧的话是先受伤后回血 所以的话即使在30索敌 还是在60的时候会直接奶出来两口",
+      "time": "27:00",
+      "t_start": 1620,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话动画制索敌就会索敌到非满血的干员",
+      "time": "19:33",
+      "t_start": 1173,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以同帧的话他会那个就是先扣血 然后再把血补满",
+      "time": "20:11",
+      "t_start": 1211,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "受到树的第一次烫伤 此后每30帧一次 第十次到第11次伤害之间是31帧",
+      "time": "17:22",
+      "t_start": 1042,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后假设塞雷娅没口必定满血",
+      "time": "20:11",
+      "t_start": 1211,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会让61~70帧受到11章的树 第一次烫伤",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不过是一个无动画机制 还是冷却制 索敌和动画制索敌会有很多的影响",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_051:c01",
+   "text": "涉及对象：汲营枯枝的烫伤\n触发条件：干员持续处在汲营枯枝的烫伤范围内\n机制：干员持续受汲营枯枝烫伤时每 30 帧受伤一次，只有第十次到第 11 次之间是 31 帧。",
+   "metadata": {
+    "claim": "干员持续受汲营枯枝烫伤时每 30 帧受伤一次，只有第十次到第 11 次之间是 31 帧。",
+    "subject": "汲营枯枝的烫伤",
+    "condition": "干员持续处在汲营枯枝的烫伤范围内",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=1631",
+    "quotes": [
+     {
+      "text": "这个十次到11次伤害之间是31帧",
+      "time": "27:11",
+      "t_start": 1631,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "注意这里啊 第十次到第11次之间要额外再加一帧",
+      "time": "28:55",
+      "t_start": 1735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "受到树的第一次烫伤 此后每30帧一次 第十次到第11次伤害之间是31帧",
+      "time": "17:22",
+      "t_start": 1042,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会让61~70帧受到11章的树 第一次烫伤",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那19帧受伤 他在十秒钟之后就会多一帧 然后此后的话就会固定下来",
+      "time": "18:42",
+      "t_start": 1122,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是的话因为出伤帧延后了一帧",
+      "time": "49:09",
+      "t_start": 2949,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_052:c01",
+   "text": "涉及对象：塞雷娅三技能的冷却制索敌\n触发条件：两次冷却制索敌之间经过一次失败的动画制索敌\n机制：塞雷娅奶满目标后动画制索敌失败、改由冷却制索敌时，两次冷却制索敌之间相隔 3N+1 帧：以第一次冷却制索敌为第 0 帧，第 30 帧动画制索敌，第 34 帧才再次冷却制索敌。",
+   "metadata": {
+    "claim": "塞雷娅奶满目标后动画制索敌失败、改由冷却制索敌时，两次冷却制索敌之间相隔 3N+1 帧：以第一次冷却制索敌为第 0 帧，第 30 帧动画制索敌，第 34 帧才再次冷却制索敌。",
+    "subject": "塞雷娅三技能的冷却制索敌",
+    "condition": "两次冷却制索敌之间经过一次失败的动画制索敌",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=1845",
+    "quotes": [
+     {
+      "text": "第一A假设说是零索敌 然后D2A的话是30所D 然后动画质30所D 34所D 所以是3N加一对 所以是3N加一",
+      "time": "30:45",
+      "t_start": 1845,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第一次索敌是69 然后后面的话就是3N加一",
+      "time": "31:02",
+      "t_start": 1862,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "39帧奶到 然后的话在40帧索敌 然后的话发现满血了",
+      "time": "22:56",
+      "t_start": 1376,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一个冷却制索敌到下一个冷却制索敌",
+      "time": "30:32",
+      "t_start": 1832,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里的话它的攻击间隔是三的整倍数 然后的话一次冷却制到动画制的话是加四 也就是加3N加一",
+      "time": "05:33",
+      "t_start": 333,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不过是一个无动画机制 还是冷却制 索敌和动画制索敌会有很多的影响",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_053:c01",
+   "text": "涉及对象：塞雷娅三技能与汲营枯枝烫伤的配合\n触发条件：每口奶都能把目标奶满；冷却制索敌正好落在第十次烫伤的下一帧。例：桃金娘整费部署为第 0 帧，塞雷娅第 99 帧开技能、第 101 帧第一次索敌，后面就有一次冷却制索敌落在第 339 帧\n机制：塞雷娅三技能奶被汲营枯枝周期烫伤的目标时，可以利用第十次到第 11 次烫伤之间多出的一帧提前一口奶：让她在第十次烫伤的下一帧做冷却制索敌，29 帧后奶满，再下一帧的动画制索敌正好与第 11 次烫伤同帧；动画制索敌比烫伤晚，能索敌成功，于是紧接着再出一口，不用等两秒。",
+   "metadata": {
+    "claim": "塞雷娅三技能奶被汲营枯枝周期烫伤的目标时，可以利用第十次到第 11 次烫伤之间多出的一帧提前一口奶：让她在第十次烫伤的下一帧做冷却制索敌，29 帧后奶满，再下一帧的动画制索敌正好与第 11 次烫伤同帧；动画制索敌比烫伤晚，能索敌成功，于是紧接着再出一口，不用等两秒。",
+    "subject": "塞雷娅三技能与汲营枯枝烫伤的配合",
+    "condition": "每口奶都能把目标奶满；冷却制索敌正好落在第十次烫伤的下一帧。例：桃金娘整费部署为第 0 帧，塞雷娅第 99 帧开技能、第 101 帧第一次索敌，后面就有一次冷却制索敌落在第 339 帧",
+    "category": "帧时序",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=2124",
+    "quotes": [
+     {
+      "text": "如果我们让DEA在101索敌的时候 那么 这里 这里就会有一次339的索敌",
+      "time": "35:24",
+      "t_start": 2124,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话他会在那个30帧之后 有一次动画值锁定 然后并且同帧的话会比那个出伤晚",
+      "time": "35:57",
+      "t_start": 2157,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这样的话就可以让他开技能之后的 加技力的帧变得密一点",
+      "time": "36:20",
+      "t_start": 2180,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第十次到第11次之间要额外再加一帧",
+      "time": "28:55",
+      "t_start": 1735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "只有这里的话可以说让塞雷娅多一次多一次奶",
+      "time": "27:11",
+      "t_start": 1631,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "冷却至索敌加29帧是出奶",
+      "time": "40:28",
+      "t_start": 2428,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "下一秒的九帧就会直接出奶 这就是我们卡到了他的索敌帧 证明了它是和之前的是不同的这样一个表现 然后在后面还是两秒奶一次",
+      "time": "48:20",
+      "t_start": 2900,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "桃桃子他只从整费开始部署",
+      "time": "27:38",
+      "t_start": 1658,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "要在101帧索敌 那么也就是要在99帧开技能",
+      "time": "43:26",
+      "t_start": 2606,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是唯一一个例外啊 后面就做不到了",
+      "time": "48:35",
+      "t_start": 2915,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后假设塞雷娅没口必定满血",
+      "time": "20:11",
+      "t_start": 1211,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会让61~70帧受到11章的树 第一次烫伤",
+      "time": "12:15",
+      "t_start": 735,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不过是一个无动画机制 还是冷却制 索敌和动画制索敌会有很多的影响",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "需要在339帧进行冷却值锁定",
+      "time": "33:44",
+      "t_start": 2024,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "发生在338同帧",
+      "time": "32:23",
+      "t_start": 1943,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_055:c01",
+   "text": "涉及对象：塞雷娅三技能\n触发条件：塞雷娅三技能以整个攻击间隔为前摇\n机制：塞雷娅三技能冷却制索敌后 29 帧出奶，动画制索敌后 30 帧出奶。",
+   "metadata": {
+    "claim": "塞雷娅三技能冷却制索敌后 29 帧出奶，动画制索敌后 30 帧出奶。",
+    "subject": "塞雷娅三技能",
+    "condition": "塞雷娅三技能以整个攻击间隔为前摇",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=2428",
+    "quotes": [
+     {
+      "text": "冷却至索敌加29帧是出奶",
+      "time": "40:28",
+      "t_start": 2428,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "只有这一次是动画值要加30",
+      "time": "42:34",
+      "t_start": 2554,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第一次索敌到出奶的时间是29帧 后面索敌到出奶的时间才是30帧",
+      "time": "48:15",
+      "t_start": 2895,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "在29帧就已经把奶打出去了",
+      "time": "49:03",
+      "t_start": 2943,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "无动化机制会以整个攻击间隔为前摇 加上一帧保底后摇哦",
+      "time": "45:33",
+      "t_start": 2733,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_056:c01",
+   "text": "涉及对象：塞雷娅三技能\n触发条件：开技能时范围内已有能被索敌的受伤目标；没有从上一次技能末尾继承下来的索敌冷却（例如第一次开技能）\n机制：以开技能那一帧为第 0 帧，塞雷娅三技能在第 2 帧进行第一次索敌，第 31 帧奶出第一口；想让第一次索敌落在第 101 帧，就要在第 99 帧开技能。",
+   "metadata": {
+    "claim": "以开技能那一帧为第 0 帧，塞雷娅三技能在第 2 帧进行第一次索敌，第 31 帧奶出第一口；想让第一次索敌落在第 101 帧，就要在第 99 帧开技能。",
+    "subject": "塞雷娅三技能",
+    "condition": "开技能时范围内已有能被索敌的受伤目标；没有从上一次技能末尾继承下来的索敌冷却（例如第一次开技能）",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=2606",
+    "quotes": [
+     {
+      "text": "要在101帧索敌 那么也就是要在99帧开技能",
+      "time": "43:26",
+      "t_start": 2606,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二帧索敌31帧前哦 D1A就应该是DA 就应该是31帧的",
+      "time": "45:58",
+      "t_start": 2758,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里这是一个零帧开的塞雷娅",
+      "time": "45:25",
+      "t_start": 2725,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "31帧是第一次奶",
+      "time": "46:18",
+      "t_start": 2778,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "直接讲这里的第一次索敌帧在二帧",
+      "time": "48:05",
+      "t_start": 2885,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能我们之前是呃学习过塞雷娅三技能的机制 它是无动画机制 或者说循环动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "测试出来开一套技能之后 第二帧就是索敌帧 但是的话我一实战",
+      "time": "43:45",
+      "t_start": 2625,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "导致它延后了几帧 和之前的测试不一样 这是一个很正常的情况",
+      "time": "44:08",
+      "t_start": 2648,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果上一套技能结束几帧索敌过 那么下一套技能开技能时就会延后索敌",
+      "time": "44:23",
+      "t_start": 2663,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话在40帧索敌 然后的话发现满血了 再然后呢他就要等等等",
+      "time": "22:56",
+      "t_start": 1376,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "额受伤了 然后我可以索敌了",
+      "time": "23:14",
+      "t_start": 1394,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_060:c01",
+   "text": "涉及对象：珊比的传送带\n触发条件：敌人自己走向传送带所在的格子\n机制：珊比传送带的伤害不按格判：敌人还没有切进传送带所在的格子，就已经受到伤害。",
+   "metadata": {
+    "claim": "珊比传送带的伤害不按格判：敌人还没有切进传送带所在的格子，就已经受到伤害。",
+    "subject": "珊比的传送带",
+    "condition": "敌人自己走向传送带所在的格子",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=3702",
+    "quotes": [
+     {
+      "text": "这里已经受伤了 伤害不是各判伤害 不是各判",
+      "time": "01:01:42",
+      "t_start": 3702,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "八帧九帧九帧出伤了 帧帧还没切格子",
+      "time": "01:03:03",
+      "t_start": 3783,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "12帧切格子了 但是向左",
+      "time": "01:03:18",
+      "t_start": 3798,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "传送带是格判 但是同帧结算可能是晚的",
+      "time": "57:49",
+      "t_start": 3469,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这里是出伤了 但是他没有切格子",
+      "time": "01:54:46",
+      "t_start": 6886,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "珊比是根据所属格进行传送的",
+      "time": "01:53:20",
+      "t_start": 6800,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill03:BV1wPuG6aEyY_p2_40722629133:vod_wo_20261226_gapfill03_062:c01",
+   "text": "涉及对象：珊比的传送\n触发条件：敌人自己从相邻格走进传送带所在的格子\n机制：敌人刚走进珊比传送带所在格的那一帧不会被传送，下一帧才开始被传送：珊比判定传送时，这一帧的格判还没有更新，敌人仍属于原来那一格。",
+   "metadata": {
+    "claim": "敌人刚走进珊比传送带所在格的那一帧不会被传送，下一帧才开始被传送：珊比判定传送时，这一帧的格判还没有更新，敌人仍属于原来那一格。",
+    "subject": "珊比的传送",
+    "condition": "敌人自己从相邻格走进传送带所在的格子",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=2&t=3798",
+    "quotes": [
+     {
+      "text": "12帧切格子了 但是向左",
+      "time": "01:03:18",
+      "t_start": 3798,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "13帧向左移动 并且向上",
+      "time": "01:03:35",
+      "t_start": 3815,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他刚进来那一帧格判还没有更新 是没有办法向上拉的",
+      "time": "01:04:22",
+      "t_start": 3862,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为他的格判还在左边那一格",
+      "time": "01:04:38",
+      "t_start": 3878,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "传送带是格判 但是同帧结算可能是晚的",
+      "time": "57:49",
+      "t_start": 3469,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "12帧进范围没变 13帧往上动没有变",
+      "time": "01:52:11",
+      "t_start": 6731,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p3_40728658768.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以说的话在他进入格子那一帧 珊比没有办法拉他 因为格判还没过来呢",
+      "time": "01:57:47",
+      "t_start": 7067,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

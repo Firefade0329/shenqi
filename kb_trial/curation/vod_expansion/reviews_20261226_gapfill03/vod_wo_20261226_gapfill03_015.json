@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_015",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "12c252723150a2b46f9cb5f02c2bf86990f8a836d1fc825c73cb4eeb361f75d4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇三技能起床伤害五下，四下4.6倍、最后一下3.736倍",
+      "verdict": "reject",
+      "reason": "单纯的理想总伤算式，不收。其中「倍率随沉睡时长提高」的机制已由工单012:c02 收录；一个敌人最多炸五次由工单026收录。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

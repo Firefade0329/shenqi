@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_011",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "454ff887b41b2e069053d7c268de06794b1d148839153ca9eaf32d177ff12ce2",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "缇缇三技能的19A里有五次吃不到1.3倍率",
+      "verdict": "reject",
+      "reason": "这是主播修正自己理想总伤算式的中间数，属于伤害估算；五次取决于单个敌人、无阻挡、每次醒来后重新走动等前提，原话没有交代。背后的机制（打移动中的敌人第一下吃不到额外伤害）已由同工单 c01 收录。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "缇缇三技能打一个没有被阻挡、正在移动的敌人时，第一下吃不到一天赋对非移动敌人的额外伤害（总共1.3倍），只有攻击本身的伤害；因为沉睡在伤害之后才施加。",
+      "verdict": "reject",
+      "reason": "提交前自查：并入 010/c01：内容没有错，但它就是 010 结算顺序的直接结果，单独成卡是重复。要带过去的结论、条件、限制和引文已写在 010/c01 的改动里。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

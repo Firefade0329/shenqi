@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_033",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "22fedfa4e15439497e71d1cff1fa34db3de979edd185b3aac566ba3bae06cc44",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "史都华德攻击间隔本身是48，加的攻速大于19时攻击间隔是40帧，而不是41帧",
+      "verdict": "reject",
+      "reason": "只是把48帧除以攻速的一次口头换算，用来解释 PV 里的41帧；取整的边界也说得不准（48÷1.19≈40.3，攻速加19时就已经是40帧，不是「大于19」）。攻击间隔与攻速的换算库内已有 qq_expansion:w000677:c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

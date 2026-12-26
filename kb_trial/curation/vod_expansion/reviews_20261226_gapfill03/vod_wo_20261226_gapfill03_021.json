@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_021",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "3a0237b0a946fa9bc7c1274bbed7ef365c0ad9feb6188963267e3db27127244e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇有两种停顿和两种dot，分别由开技能时间和敌人的时间决定",
+      "verdict": "reject",
+      "reason": "P1 的中间说法，「根据敌人的时间」没说清是什么时间，也没说哪种敌人适用哪种。P2 02:40:50–02:42:14 和 02:55:39 给出完整结论（开技能时在场的由开技能帧决定，之后出生的由出生帧决定），由工单041收录。停顿的两种时间，P2 02:49:26、02:50:20 说差异的来源还不确定。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

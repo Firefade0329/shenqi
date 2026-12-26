@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill03_020",
+  "stem": "BV1qArGBPEQ8_p1_35288975300",
+  "batch": "20261226_gapfill03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:51Z",
+  "source_sha256": "c1db78fd4b4dd29658cb1d2b70cd245fbf1917cbe6c7352db6d0f691c07e5a75",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缇缇三技能结束前后不是同一个dot时间",
+      "verdict": "reject",
+      "reason": "单次实测的观察，没有给出前后各是什么时间，主播当时也说「非常的乱」。P2 02:42:14–02:43:10 改口：dot 时间由开技能帧或敌人出生帧决定，原以为是技能结束造成的差距，其实是出生的影响。以改口后的工单041为准。库内 vod_wo_20261226_backlog11_051:c01 引过这句话作佐证，只用来说明技能结束后仍有 dot，不受影响。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
