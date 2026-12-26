@@ -79,8 +79,8 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `8edc01e6403b801f71f5f0356d0c293610b7c5ef83526b145f382d7d35cb8520` |
-| 同上（CRLF 工作区口径） | `fbc3a9a389507cb56c7719da69e03a1e17eb626132eed9e1f779963298422782` |
+| `curated_high_quality.json` sha256（LF） | `3b944470b9a2745a25d94b6e516637e8d7e6d257559e490f48af36a2cd2bd49a` |
+| 同上（CRLF 工作区口径） | `25a4cbf228020a9659bb7179020b0a2a01bae423270604bc806e8f50827005be` |
 <!-- stats:end -->
 
 ## 许可（双协议）
