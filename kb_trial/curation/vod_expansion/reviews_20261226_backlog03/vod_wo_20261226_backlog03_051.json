@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_051",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "6e2b936a882c35a25a473830745f3a6c6921328394f8571a4c6622aeb48274b0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播首轮测试中，娜斯提装置在部分测试里能充八点技力，在部分测试里只能充七点。",
+      "verdict": "reject",
+      "reason": "只描述时而充八点、时而充七点，当时没找到条件；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

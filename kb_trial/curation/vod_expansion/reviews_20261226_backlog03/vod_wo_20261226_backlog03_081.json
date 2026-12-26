@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_081",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "d091a6453518ef4e998ccb5d9bcdc139fa0039bed920327ace449980d95a980e",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "黍部署后只能铺一次地板，要再铺必须先把黍撤退。",
+      "verdict": "pending",
+      "reason": "原话是对弹幕的随口回答，没有说明铺田由部署、天赋还是哪个技能触发，也没有说明「一次」是每次部署一次还是每次开技能一次。缺：触发铺田的技能或天赋，以及次数的口径。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

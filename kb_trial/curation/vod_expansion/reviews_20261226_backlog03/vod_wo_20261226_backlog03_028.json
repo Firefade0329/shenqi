@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_028",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "358f6f1483b8da3ea98697eb8416d69c68b54843f512935e6c0778ec6828e578",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "脆弱没有办法临时增加数值，灵知提高脆弱用的是 Buff 替换，会把旧的 Buff 删掉。",
+      "verdict": "pending",
+      "reason": "主播先说「有这样一个可能」，再说「确实有删自己Buff的机制」，最后又说「那我终究还是不知道 我并不会解包」，确定程度前后不一。另外他推想的「每秒检查一次」与库内 qq_expansion:w000161:c02（灵知的天赋在异常效果变动时处理）不同。缺：灵知模组的解包数据，或逐帧实测确认是删掉旧脆弱再加新的，以及处理时点。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

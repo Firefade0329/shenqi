@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_048",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "57de69a3ace128ec6301ec88b7ac843d72fa7251ceabccdaebb3795aec5e2b01",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人由开阔空间斜向进入狭窄通道时，走法还与通道口的开口方向有关：同样是右上到左下，开口方向不同，走法不一样。",
+      "verdict": "reject",
+      "reason": "主播说「我想了一下」时的推断，当时还没有对比实测，原文也没说清不同开口各怎么走（闸门 4）。后来实测完成的结论见 070 的 c02（左出口走斜线）和 087 的 c01（八种情况中两种走折线），应由那边的条目承载。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

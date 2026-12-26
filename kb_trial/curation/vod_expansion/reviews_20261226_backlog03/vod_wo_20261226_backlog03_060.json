@@ -1,0 +1,30 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_060",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "c4f80ff38cb19576a1cfe75c39b84f5146c8bf2af0e3a913c51f7813caa46d01",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播实测，先放装置、后放干员时，五血的娜斯提装置两秒流血死亡，只充了四点技力，最后一点没有充上。",
+      "verdict": "reject",
+      "reason": "单次测试读数，「无血」「丢电」听写不清，五点生命、第五点技力都要改字才能成立；可以确定的部分已并入本单 c02。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "娜斯提二技能的装置给干员充技力时，受充干员必须先于装置部署，才能充满；如果先放装置、后放干员，会少充一点技力。",
+      "verdict": "reject",
+      "reason": "与同批 074/c01 是同一结论（受充干员要先于装置部署）。074 有收尾对照测试和次日直播的解释，更完整，只留一条。",
+      "duplicate_of": [
+        "vod_wo_20261226_backlog03_074/c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

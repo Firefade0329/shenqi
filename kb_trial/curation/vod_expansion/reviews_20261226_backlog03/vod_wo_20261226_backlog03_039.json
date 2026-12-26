@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_039",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "7b20466c298c92e8cfefd355f149a27ff6473b06a75d4a05cd7b98b3a75b59fb",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "0.25 拐角配置：敌人自身光标已进入前一地块的 Next Node，但还没到达该地块中心 0.25 半径内时，目标仍是当前光标所在地块的中心；敌人不包含任何检查点时，0.25 拐角配置自动启动。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001316:c03 已写明该配置属于普通寻路，全程没有路径点时，走进拐角格要进入格子 0.25 半径内才拐弯。本处是念花佬文章的条文，主播没有实测；随后复述时字幕为「0.5半径内」，也没有带来新的可靠信息。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

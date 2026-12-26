@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_014",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "2b422497296d73f7b76d2b35cadf27f101223b73566d6be524a7a3e01838427d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "小莫部署后，全图 18% 的减速在部署当帧立刻生效，范围内 33% 的减速要在部署一帧以后才生效。",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000213:c01（莫斯提马部署时全场 -18% 生效，部署后 1 帧范围内 -33% 生效）完全相同。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "小莫两种减速生效时间不同，是因为全图 18% 减速走全图索敌、不走碰撞箱，而范围内 33% 减速要走碰撞箱，部署后没有办法马上激活碰撞箱；并不是模组生效需要时间。",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w001064:c01（全图光环部署时直接索敌、不跑碰撞；普通光环要跑碰撞，以小莫的范围减速为例）和 B093-halo-needs-collider#r0 结论相同，时点差异见 qq_expansion:w000213:c01。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

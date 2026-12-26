@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_046",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "d6163e2cd16af7d2515afc9d9787811fa6434351621668a04011181aec27b6e7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "隐匿有三秒冷却的情况，但不是所有隐匿都有，不同的隐匿不能一概而论。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_671:c02 已写明阻挡解除隐匿的持续时间有 1 秒与 3 秒两种，同一分P的 vod_wo_vod_b2_689:c01、vod_wo_vod_b2_690:c01 写明了 3 秒的情形。本处主播说「还是三秒吧」，没有说定，也没有点名是哪些隐匿。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

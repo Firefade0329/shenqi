@@ -1,0 +1,42 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_009",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "a55c8f194978b311a96b952ff9ce19e12bbd9d6445dfe21000d45da76e46855d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "麦哲伦的束缚和停顿不看碰撞箱，只看敌人的坐标是否属于对应的格子。",
+      "subject": "麦哲伦的束缚和停顿",
+      "condition": "判定敌人是否受到麦哲伦的束缚或停顿时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "这个麦哲伦他的束缚和停顿是不看碰撞箱的 他是看完全看怪物的格呃 坐标属不属于这个格子的这一个错误",
+          "t_start": 1756,
+          "t_end": 1770
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "在测试阶段没搞明白那个麦哲伦不看碰撞箱",
+          "t_start": 9440,
+          "t_end": 9451
+        }
+      ],
+      "reason": "主播纠正自己早先的误解，并说明正是这个误解让他算错了控制时间；句末「错误」指他当时漏掉了这一点。2025-12-30 的录播也说「麦哲伦不看碰撞箱」。库内没有麦哲伦的条目。",
+      "limitations": [
+        "没有区分是哪个技能，也没有说判定的时间点。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

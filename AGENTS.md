@@ -141,14 +141,14 @@ shenqi/
 
 | 维度 | 实测值 |
 | --- | --- |
-| 甄选知识卡条数（`entries`） | **2390**（`entry_count` 字段 2390） |
-| 来源层 `source_layer` | 官方AI字幕 1548、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
-| 来源轨 `track` | vod_official 1548、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
+| 甄选知识卡条数（`entries`） | **2419**（`entry_count` 字段 2419） |
+| 来源层 `source_layer` | 官方AI字幕 1577、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
+| 来源轨 `track` | vod_official 1577、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2374、user_verified 16 |
-| `evidence_review.status` | supported 2350、inherited_verified 40 |
-| `scope` | universal 1164、general_mechanism 590、entity_mechanism 552、instance 83、未标注 1 |
-| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 280、位移 247、索敌 247、伤害结算 206、状态效果 109、帧时序与计时器 77、技能特例 48、干员机制 40、拆包数据 29 |
+| `review.status` | agent_verified 2403、user_verified 16 |
+| `evidence_review.status` | supported 2379、inherited_verified 40 |
+| `scope` | universal 1169、general_mechanism 590、entity_mechanism 573、instance 86、未标注 1 |
+| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 315、帧时序 285、索敌 252、位移 251、伤害结算 207、状态效果 114、帧时序与计时器 77、技能特例 49、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 修订过的条目（`revisions`） | 174 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
@@ -157,8 +157,8 @@ shenqi/
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `e7ba6b16e2c9df0626743dd330e6a438517e17044513d367d79596aa655bdf41` |
-| 同上（CRLF 工作区口径） | `a18db70eae327cdf7501cbe98a7699c3ab193ae6a10624cc7ee2703b0d3d8802` |
+| `curated_high_quality.json` sha256（LF） | `9b981273a8ccaad746e730e4b88ac8936f59a693c54092321f4e97ede2a1337a` |
+| 同上（CRLF 工作区口径） | `2eac6ec90e389d6069cda167969be75449e781650d10541a719a6303fd87eacb` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：

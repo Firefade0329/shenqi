@@ -1,0 +1,1219 @@
+{
+  "batch": "20261226_backlog03",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 90,
+  "decisions_count": 133,
+  "keep_count": 29,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_backlog03_001",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "交通亭的爆炸范围相对它自身有偏移，所以看上去离得较远（有两格远）的干员也可能被炸死。",
+      "subject": "交通亭的爆炸范围",
+      "condition": "交通亭爆炸时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "字幕「交通警」与 [07:28]「交通亭的爆炸偏移」指同一件事，命题按「交通亭」写。主播在 BV14VZCB1EJR_p1 说明偏移量是用炸死炸不死的临界点画圆测出来的，不是随口印象。库内没有交通亭爆炸偏移的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_002",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "孤星的重力机制下，敌人停驻后起步的前几帧会吃到加速 Buff，横着走的敌人也不例外；按全程没有移速 Buff 计算会算不准。",
+      "subject": "停驻后起步的敌人与孤星重力 Buff",
+      "condition": "孤星重力机制；敌人停驻后起步（停驻时默认面向上）",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_003",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "十字路口的激光起点在它自身坐标上方约 0.15 格。",
+      "subject": "十字路口的激光起点",
+      "condition": "十字路口发射激光时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "同场说「现在已经可以算的比较准了」，另外两场录播（2025-09-13、2026-02-16）给出同一数值且不带「大概」。库内没有这一偏移量。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_003",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "十字路口的激光碰撞半径 0.2 加上干员受击半径 0.25，合计 0.45 格；要把十字路口拉到两名干员中间、让激光两边都打不到，可用的区间只有 0.1 格，约等于把十字路口向上拉 0.3 到 0.4 格。",
+      "subject": "十字路口激光与两侧干员之间的安全区间",
+      "condition": "两名干员上下相邻，十字路口被向上拉到两人之间；按碰撞半径和起点偏移推算",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "验算相符：两名干员相距 1 格，激光须离两边都超过 0.45，只剩 0.45 到 0.55 这 0.1 格；减去起点上偏 0.15，正好是把本体上拉 0.3 到 0.4 格。干员受击半径 0.25 库内已有（vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c01），这里保留的是激光半径和安全区间。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_004",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "一条轴的一次性计算，别人无法直接复用。数值也不稳：割地攻击间隔先说 2.7 秒 81 帧，又改口 54 帧；56 帧是用 1.22÷0.65×30 得到的，而库内 vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_415:c01 的换算是移速 0.85 对应每秒 0.425 格（要再乘 0.5），两种口径对不上；结论处只说「可能会出现」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_005",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "萨卡兹肉鸽的鸭速公路里，空车是非首要目标，不死也能过关：另外两辆车入坑后，还剩一辆空车没入坑，关卡就结束了。",
+      "subject": "鸭速公路的空车（非首要目标）",
+      "condition": "萨卡兹肉鸽鸭速公路；其余车辆已入坑",
+      "scope": "instance",
+      "category": "关卡机制",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实战中遇到并说明了原因，对要求全员入坑的打法有用。字幕「压速公路」按 BV1W38zzVEDX_p1「萨卡兹的亚速公路」写成亚速公路。库内没有非首要目标的条目；该图已有的条目 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_133:c01（写作「鸭速公路」）讲的是箱子数量，不重复。 关卡名按库内已有条目和 PRTS 的正式名称写作「鸭速公路」，字幕写作「压速公路」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_006",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "加 300 防御、变成 2.5 倍是词条数值的复述；「小刻变得可以杀了」只对当时那条轴成立，原文没有说明加防后为什么反而能杀，也没有给出小刻的练度和技能，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_007",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "塑心的停顿时点由塑心自己的部署时间决定。",
+      "subject": "塑心的停顿",
+      "condition": "塑心在场施加停顿时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "只保留塑心的一半。主播在 2026-08-22 的录播里复述同一条轴时，也说要卡两人的「开技能帧和部署帧」来配合停顿。库内没有塑心停顿时点的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_008",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "伊内丝影哨的减速范围按多边形碰撞箱判定，判定距离会额外多 0.01 格。",
+      "subject": "伊内丝影哨的减速范围",
+      "condition": "敌人与影哨的减速范围发生碰撞判定时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "多边形碰撞箱多 0.01 的通则库内已有（qq_expansion:w000902:c01），只保留新的部分：影哨的减速适用这条规则。2025-12-11 的录播也用伊内斯的减速举例。 干员正式名称是「伊内丝」，字幕写作「伊内斯」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_009",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "麦哲伦的束缚和停顿不看碰撞箱，只看敌人的坐标是否属于对应的格子。",
+      "subject": "麦哲伦的束缚和停顿",
+      "condition": "判定敌人是否受到麦哲伦的束缚或停顿时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播纠正自己早先的误解，并说明正是这个误解让他算错了控制时间；句末「错误」指他当时漏掉了这一点。2025-12-30 的录播也说「麦哲伦不看碰撞箱」。库内没有麦哲伦的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_010",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "时停 bug 会卡住同一帧里结算顺序排在触发单位之后的所有单位：比触发单位后出生的弹道会被卡住，在它之前创建的东西不会被卡住。",
+      "subject": "时停 bug",
+      "condition": "修复前的旧版本；由 M3 开技能同帧撤重构体触发",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播边放录像边解释哪些弹道被卡住，规则完整。触发方式取自 BV14VZCB1EJR_p1。库内没有时停 bug 的条目；这条也说明了结算顺序与创建先后的关系。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_011",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "时停 bug 修复后，M3 开技能的同帧撤掉重构体：第一轮技能会被直接憋回去，跳不出去；从第二轮开始，会跳到上一轮跳的位置。",
+      "subject": "M3（Mon3tr）的跳跃技能",
+      "condition": "时停 bug 修复后的版本；M3 开技能同帧撤退重构体",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原文「零帧撤」没有点明撤的是什么，按 BV14VZCB1EJR_p1 [09:41] 至 [10:12] 补成「开技能同帧撤重构体」，两场描述的两种结果一致。库内 qq_expansion:w001384:c01 只说同帧放、同帧撤的重构体等于没存在过，没有这两种结果。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_012",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "水月的定时拉固定在 0.5 秒后结束弹道，与力度和敌人重量的差值无关。",
+      "subject": "水月的定时拉",
+      "condition": "水月装备带定时拉的模组",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「定时拉、弹道结束时清空失衡速度」库内已有（qq_expansion:w000618:c02），只保留新的部分：固定 0.5 秒、不随力度和重量变化。与库内「13 帧强停位移」不矛盾：主播在 BV1aTeV6yENP_p3 说这类拉力位移 13 帧，比 0.5 秒对应的 15 帧少两帧。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_012",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "水月的定时拉只有自然结束时才会让敌人停在半路；在结束前撤退水月，敌人仍会靠惯性继续移动。",
+      "subject": "被水月定时拉拉动的敌人",
+      "condition": "水月装备带定时拉的模组；在定时拉结束前撤退水月",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 fc1:位移-11-7#r0、#r1 已有「撤退可以清除定时拉」「定时结束会让敌人瞬间停下」，只保留新的部分：撤退后敌人仍有惯性位移。主播在 2026-09-13 的录播里说可以借此把敌人拉到身后。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_012",
+      "local_id": "c03",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "没有数值，也没有说和哪些拉力比较；引文前后夹着视频旁白（「拉到脸上实现降档」「也就是减伤最低」），分不清哪些是主播的结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_013",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000521:c01（每 3 个寻路帧结算一次避障力）和 qq_expansion:w000446:c02（避障帧从寻路帧起算，被眩晕断开仍按寻路帧拼接）结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_013",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000446:c02 结论相同，「眩晕前一帧加眩晕后两帧」只是它的例子。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_013",
+      "local_id": "c03",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000521:c02（不处于 move 状态机时不进行避障力结算，冷却也不更新）和 fc1:寻路-37-2#r1（阻挡占用的时间可以从寻路过程中删掉）结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_014",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000213:c01（莫斯提马部署时全场 -18% 生效，部署后 1 帧范围内 -33% 生效）完全相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_014",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w001064:c01（全图光环部署时直接索敌、不跑碰撞；普通光环要跑碰撞，以小莫的范围减速为例）和 B093-halo-needs-collider#r0 结论相同，时点差异见 qq_expansion:w000213:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_015",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "看视频时的观感描述，没有参数和可复现条件；第二段引文前后是视频旁白。能成立的部分已由工单 012 c01、c02 和库内 qq_expansion:w000618:c02 覆盖。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_016",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "pending",
+      "reason": "同一场里两处说法对不上，字幕也有歧义。本处 [45:48]「它是部署后三帧 完全由部署时间决定固定的 不是部署后三秒」；工单 007 的 [28:03]「麦哲伦的停顿是由技能时间决定的」。且「三帧」可能是「部署后第三帧」，也可能是「每三帧判定一次」。缺：核听这一句，并实测停顿的起算点（麦哲伦部署、无人机部署还是开技能）和判定周期。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_016",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "「部署操作一定在一帧的最后」与库内 qq_expansion:w000215:c01 相同；关于麦哲伦停顿的推论依赖同单 c01，而 c01 尚未确定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_017",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01（碰撞箱贴着多块墙拼成的墙面滑动会从墙角磕出去，原因是相离碰撞加上墙是一块一块的）结论相同；0.01 格的判定距离见 qq_expansion:w001466:c01 和 vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_017",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w001466:c01、c03（敌人被顶在 0.005 的位置；0.005 到 0.01 之间算相离碰撞且不生效）说的是同一件事，库内还有具体数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_018",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000319:c01（集成战略中生成宝箱会占用出怪的生成帧，后续敌人依次顺延）和 vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_362:c01（箱子类装置占用一帧出怪时序）结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_019",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "三帧容错只针对正在播放的那份跳船攻略，没有说关卡、船的移速和跳跃位置，换条件就不成立；后半是对经验轴泛用性的评论，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_020",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "讲悬浮球、划火柴、双击屏幕等手机操作方法，属于工具和操作技巧，不是游戏机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_020",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "同样是手机划火柴的操作方法，不是游戏机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_021",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "敌人垂直移动时，可以在不过帧的情况下随摄像头转向。",
+      "subject": "垂直移动的敌人的朝向",
+      "condition": "敌人正在垂直移动；摄像头位置改变",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「上下寻路时面向由摄像头位置决定」库内已有（qq_expansion:w000712:c01），只保留新的部分：不过帧也能转向。字幕「真不不过帧」按「帧不过帧」的口误理解，后半「不过帧的情况下转向」清楚。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_021",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "pending",
+      "reason": "只说朝向会影响自爆，没有点名敌人，也没有说怎么影响，主播自己也说这句话「太模糊」。按上文疑为交通亭（库外录播 BV14VZCB1EJR_p1 [22:03] 给出它的爆炸偏移为右偏约 0.53、下偏 0.2）。缺：敌人名称，以及朝左时水平偏移是否镜像成左偏。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_022",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w000521:c01（每 3 个寻路帧进行一次避障力结算）和 qq_expansion:w000446:c02 结论相同，也和工单 013 c01 重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_023",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "一条轴里的粗略估计（「差不多有2万」），没有给鱼的练度、目标抗性和计算过程，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_024",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "与库内 vod_expansion:trial_e2e1:BV1dVcbzFEdd_p3_35992830013:vod_wo_trial_e2e1_014:c01（M3 三技能下地时阻挡敌人，走阻挡强制抬手，不经过索敌帧直接抬手）是同一机制；这里只补了一句「加了很多输出」，没有新的条件或数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_025",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "只描述一条轴的断档时间和实战浮动，没有可复用的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_026",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "被酒神牢笼困住的敌人要往外走多远才会离开牢笼，取决于牢笼 0 到 0.2 格的随机偏移：偏移为 0 时要走 0.7071 格，偏移为 0.2 格时只要走 0.5071 格。",
+      "subject": "被酒神牢笼困住的敌人的脱离距离",
+      "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_026",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "只说明一条轴里某一波的脱控风险，主播自己也没有碰上，不能复用。其中的距离关系已由同单 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_027",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
+      "subject": "惊蛰的战栗",
+      "condition": "同时踩到的目标离惊蛰的距离不同（例如一个两格、一个三格）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "字幕「战力」「站立」是「战栗」：BV14VZCB1EJR_p1 [01:19:10] 同一条轴写作「惊蛰有五次战栗」。上游候选写成「站立时间」，已改正。距离条件取自 2025-09-13 和 2026-01-09 两场录播，三场说法一致。库内 qq_expansion:w000597:c03 只说开技能后第 3 帧出战栗，没有区分距离。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_027",
+      "local_id": "c02",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "一条轴的粗轴和细轴对比，结论只是「有一点概率脱控」，少的帧数字幕不清（「四帧有关」），也没有算出最终距离。可复用的部分已由 026 c01 和同单 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_028",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "pending",
+      "reason": "主播先说「有这样一个可能」，再说「确实有删自己Buff的机制」，最后又说「那我终究还是不知道 我并不会解包」，确定程度前后不一。另外他推想的「每秒检查一次」与库内 qq_expansion:w000161:c02（灵知的天赋在异常效果变动时处理）不同。缺：灵知模组的解包数据，或逐帧实测确认是删掉旧脆弱再加新的，以及处理时点。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_029",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "只是凭印象说技能文案，没有核对，也不涉及机制细节；同一窗口的视频旁白又用灵知二技能排冻结轴，与「二技能没有寒冷」看上去不合。技能效果应以官方文案为准。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_030",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "reject",
+      "reason": "动画够长时按四舍五入、动画短于冷却时向上取整再加 1 帧，库内已有（qq_expansion:w001685:c01、w000677:c03）；这里只是把规则套到狗身上的两种假设。狗的动画能否拉到 53 帧见工单 031 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_031",
+      "local_id": "c01",
+      "stem": "BV1FLvSBFEeQ_p1_35120024376",
+      "verdict": "keep",
+      "claim": "弧光里的狗，攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
+      "subject": "弧光里的狗的攻击动画",
+      "condition": "攻击间隔被减攻速拉长时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_032",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "依赖画面的单次现象：没有报关卡名，路径点和转折位置都靠画面指示（「这里」「这个格子」），别人无法复用（闸门 1、4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。同一现象的归纳结论见 087 的 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_033",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "针对画面中某一格的单次说明，没有关卡名（闸门 1）。「不可通行地块影响寻路」是常识性前提，库内 fc1:寻路-33-2#r2 已写明平整化连线时会判定中间是否有不可通行地块；「高台不影响寻路」指的是图中那一处，若写成通则会与 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c03（高台属于不可通行地块）冲突，不能推广。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_034",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-27-4#r12（每个路径点生成一张寻路地图）、fc1:寻路-27-4#r9（每个可到达的可通行地块记录应该往哪个方向走）、fc1:寻路-6-2#r2（指向都围绕要去的那个格子），以及 fc1:寻路-21-9#r4（切格子之后就切寻路方向）。Next Node 作为目标格的用法已见 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_035",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-27-4#r1、B028-tile-bfs-order#r0、fc1:寻路-32-11#r0 已有上右下左的遍历顺序。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_035",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "未闭合的推导：主播只说明解释不通，没有给出结论，自称「研究的不是很透」（闸门 4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_036",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-21-9#r4（切格子之后就切寻路的方向）、fc1:寻路-21-9#r0（寻路以格为单位）、fc1:寻路-27-4#r9（每个地块记录应该往哪个方向走）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_036",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "与库内「每个路径点生成一张寻路地图，记录所有可到达该点的地块」重复，新增的只有「路径点由人工设置」，且是主播按道理说明，没有拆包依据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_037",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "只说「在这方面是一样的」「某些方面不一样」，既没说清是哪方面，也没说差别在哪里，没有可复用的结论（闸门 1、4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_038",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "pending",
+      "reason": "有复用价值，但操作方法只在主播测评视频的画面里，原文只概括为「加上诱导师」「0.1碰撞箱」「走三角」。缺：诱导师与敌人的站位和路径点位置、诱导的时机、「走三角」的具体路线，以及「什么怪都能用」的验证范围。需看 32:09 处画面或原测评视频。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_039",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001316:c03 已写明该配置属于普通寻路，全程没有路径点时，走进拐角格要进入格子 0.25 半径内才拐弯。本处是念花佬文章的条文，主播没有实测；随后复述时字幕为「0.5半径内」，也没有带来新的可靠信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_040",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "针对画面中某一处摆位的判别思路，格子全靠「这一格」「这个格子」指示，也没有关卡名，别人无法复用（闸门 1、4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_040",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "单次操作的结果，且前后两句「去右边这格」「去右下这个」指向不清，原因主播当时也不明白（闸门 1、4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_041",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "依赖画面的单次观察，没有关卡名和格子坐标（闸门 1、4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。归纳后的结论见 087 的 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_042",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "已并入本单 c01：与平整化的目标放在一起，才能说清「没有拉到最远」是相对什么而言。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_042",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "前半句是主播念的参考文献，且与库内 fc1:寻路-3-3#r0 重复；后半句的实测结果由同批 087/c01 写得更完整。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_043",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "单次观察，没有关卡名；主播自己说 2×3 太小、「说明不了太多的问题」（闸门 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_044",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c02 与 c03（障碍物寻路距离为 1000，属于特殊的可通行地块）、fc1:寻路-24-12#r1 与 #r2（障碍物等效很长的距离，不像墙一样断开）。生息演算只是其中一例，没有新的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_045",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "测试中途的印象式小结，「很奇怪」没有说明具体走法（闸门 4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。归纳后的结论见 087 的 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_046",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_671:c02 已写明阻挡解除隐匿的持续时间有 1 秒与 3 秒两种，同一分P的 vod_wo_vod_b2_689:c01、vod_wo_vod_b2_690:c01 写明了 3 秒的情形。本处主播说「还是三秒吧」，没有说定，也没有点名是哪些隐匿。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_047",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "拐点只说「走到这个地方」，靠画面指示，没有关卡名（闸门 1）；主播当时不理解原因。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。归纳后的结论见 087 的 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_047",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "主播当场说「还需要更多测试」，没有定论（闸门 4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。后续测得的走法见 065 的 c02、087 的 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_048",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "主播说「我想了一下」时的推断，当时还没有对比实测，原文也没说清不同开口各怎么走（闸门 4）。后来实测完成的结论见 070 的 c02（左出口走斜线）和 087 的 c01（八种情况中两种走折线），应由那边的条目承载。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_049",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "单次观察，「表现很正常」没有说明走法，也没有报出关卡名（闸门 1、4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_050",
+      "local_id": "c01",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "「这一排」「走这个」都靠画面指示，没有格子坐标，不能脱离画面复用（闸门 1）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_050",
+      "local_id": "c02",
+      "stem": "BV1tM2qBvEdz_p1_34509358430",
+      "verdict": "reject",
+      "reason": "单次推拉操作的读数，1.5 格的起点和终点靠画面指示；「速度变快」主播只说「基本上可以认为」，没有测量（闸门 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_051",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "只描述时而充八点、时而充七点，当时没找到条件；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_052",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "单次读数（7 点生命充 6 点技力），没有交代部署先后，也只是用来排除一种猜测；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_053",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "地块顺序是主播自称「胡乱猜」的猜想，这里只是把它排除（闸门 4）；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_053",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "干员 id 或名字排序是主播的猜测，只用一名干员试了一次，「小鸟」是谁也没有说明（闸门 1、4）；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_054",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "单次操作读数，没有可复用的规则。主播说以前的表现并不固定，这次只是没能复现，「可能有改变吧」也不确定（闸门 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_055",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "主播当时明说找不到条件，问题没有闭合（闸门 4）；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_055",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "只有一句断言，没有给依据或测试（闸门 4）；是测试中途的状态，已被同场后来的结论取代：决定因素是部署顺序，见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_056",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "讲的是取 Buff 出错导致回收错对象，有机制价值，但只有这一处口头回顾，其他录播里搜不到佐证。缺：「无尽黄昏」具体指哪个现象、「小克」对应的正式干员名、「人间于禁」的正确名称（候选写作「人间余烬」，无据可核）、触发条件，以及现在是否已修复。需核听 01:23:34 至 01:24:05 或找到主播原先讲这个问题的录播。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_057",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "这一轮测试无效：主播随后发现「我还没带娜斯提」（01:30:31）。部署顺序的结论由 060 的 c02 承载。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_057",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "换图后的临时判断，主播紧接着又问「现在部署顺序有影响吗」、说「不知道」，没有说定（闸门 4）；最终结论由 060 的 c02 承载。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_058",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 060 的 c02 是同一结论。这组 5-3 对照测试已作为佐证引文写入 060 的 c02，不单独成条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_058",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "只是排除一个干扰因素，原文「也错过」要改字才能读成「也测过」，也没有说明怎样对比（闸门 4）；决定因素见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_059",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "只是在列举需要测试的排列，用来说明都测过了，本身不是机制结论；「三种也都错过」的结果也没有在这里交代。部署顺序的结论见 060 的 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_060",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "单次测试读数，「无血」「丢电」听写不清，五点生命、第五点技力都要改字才能成立；可以确定的部分已并入本单 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_060",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与同批 074/c01 是同一结论（受充干员要先于装置部署）。074 有收尾对照测试和次日直播的解释，更完整，只留一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_061",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "隐匿敌人同时进入范围完全重合的伊内丝反隐和铃兰停顿时，如果铃兰先结算，铃兰会把敌人当作不可选中，敌人会少吃一段时间的停顿；反隐则是立即挂上的。",
+      "subject": "伊内丝反隐与铃兰停顿的结算顺序",
+      "condition": "两者范围完全重合，隐匿敌人同时进入，且铃兰先于伊内丝结算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播回顾攻略组的问题时给出的条件结论，语气确定。主播先说「少一段时间的反隐和停顿」，随即更正为只少停顿、反隐立即挂上；「反应」按上下文是「反隐」的听写错字。库内 qq_expansion:w000607:c01（光环类反隐无视不可选中）与此相容，没有讲两者先后的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_061",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "只说明有一个现象与部署顺序不符、原因不明，讨论没有闭合，得不出可复用的规则（闸门 4）。已写进 c01 的 limitations。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_062",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "敌人每切换一次格子，黍的传送就判定一次；判定传送时敌人处于阻挡偏移状态，作废的只是这一次传送。",
+      "subject": "黍的传送",
+      "condition": "敌人切换格子时；作废一项要求传送的那一刻敌人处于阻挡偏移状态",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「阻挡偏移中传送无效」库里已有（fc1:位移-1-0#r2），vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_140:c01 只说在格判开始改变时触发。本条只保留新的部分：每次切格都会重新判定，作废的是单次传送。「办掉」是「ban掉」的听写。主播在 16-3 实测过：把敌人挤过格子后，敌人走出三格以上才被传送回来。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_062",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "重复：fc1:位移-1-0#r2（阻挡偏移期间，黍传送被无效化）、fc1:寻路-0-11#r0 与 #r1 已有相同结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_062",
+      "local_id": "c03",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "一次性实测，起点和终点格子只在画面上指出，别人无法复用（闸门 1）。它支持的规则由 c02 收录，引文已放进 c02 的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_063",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「酒神那玩意」没有说是哪个技能或效果，主体不明（闸门 1）。酒神带有随机阻挡偏移库里已有：qq_expansion:w001235:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_064",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-27-4#r9（每个可通行地块记录应该往哪个方向走）、fc1:寻路-6-2#r2（每个地块的指向围绕要去的格子）已有相同结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_064",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "从一只蜘蛛的走法反推单个格子的目标，关卡和格子都靠画面指示（「这个格子」「这个位置」），别人无法复用（闸门 1）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_065",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "敌人从左上往右下走、通道出口朝下时，左侧各格的寻路目标是自己下面一排、最右边那一列的格子，所以敌人会走出多段折线。",
+      "subject": "敌人寻路（左上到右下、出口朝下）",
+      "condition": "路线从左上到右下，通道出口朝下，中间是可通行的开阔区域",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播第一次说用了「貌似」，约三分钟后复述时语气确定并给出「多段折线」的结果。次日（BV1MimABGEjs P1）推演平整化算法，得到同样的结果：远离出口一侧的格子指向自己下一排的格子。库内只有平整化的顺序（fc1:寻路-33-0#r0）和触发条件（qq_expansion:w001376），没有这个走法。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_065",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog03_088 的 c02 是同一组格子指向。088 是主播整理后的复述，坐标报得更清楚，由那条收录，这里的引文作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_066",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog03_088 的 c01 是同一组格子指向（F6 至 F8 先向 F5，再向 C5），由那条收录，这里的引文作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_066",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「走到这里」的格子只在画面上指出，命题没有给出位置（闸门 1）。右上到左下先横走再往下的走法由 vod_wo_20261226_backlog03_088 的 c01 用坐标收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_067",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「那里」是哪个地块只在画面上指出，装饰高台旁的路径点属于单关地图信息，别人无法复用（闸门 1）。不可通行地块会阻断拉直，库里已有：fc1:寻路-33-2#r2。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_067",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "主播没有报清 WD-EX 后面的关卡序号，幽灵经过的格子靠画面指示，别人无法复核。通用规律已由 087/c01 收录。缺：关卡序号和画面核对。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_068",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「从上往下走时不拉直」与 vod_wo_20261226_backlog03_087 的 c01 是同一结论，由那条收录。前半是转述花佬文章的说法，主播次日又推演出平整化仍会逐格尝试拉直、只是受推导顺序影响拉不到最远，不宜把「不倾向于拉直」单独立条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_069",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "八种组合里的一种，并入 vod_wo_20261226_backlog03_087 的 c01（其余六种走斜线），这里的引文作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_070",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "八种组合里的一种，并入 vod_wo_20261226_backlog03_087 的 c01（其余六种走斜线），这里的引文作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_070",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「右上到左下、左出口走斜线」并入 vod_wo_20261226_backlog03_087 的 c01。1.5 格、1.7 格是当场推拉后的操作读数，起点靠画面，别人无法复用；关卡号前后也不一致（BB1 与 vb7）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_071",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "八种组合里的一种，并入 vod_wo_20261226_backlog03_087 的 c01（其余六种走斜线），这里的引文作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_072",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "主播在念参考文献对平整化的描述，不是自己的结论，同场实测还发现部分走向没有做到。同一句话在 12 月 4 日的录播里已有候选（vod_wo_20261226_backlog03_042 的 c01）。拉直这一步库里已有：fc1:寻路-3-3#r0。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_072",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog03_087 的 c01 重复。「原因不明」也已过时：主播次日用从左到右、从下到上的推导顺序解释了成因（fc1:寻路-33-0#r0 的来源录播）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_073",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "凭记忆转述以前看别人直播时的现象，没有验证，也说「完全不明白为什么」（闸门 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_074",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能充满；先放装置、后放干员，干员会少充最后一点技力。",
+      "subject": "娜斯提二技能的装置",
+      "condition": "比较受充干员与装置的部署先后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在干员部署前、部署后各放一个装置作对比，先部署的「叔叔」正常，后部署的「桃子」不正常。主播前半场曾说与部署顺序无关，后来改口；次日又说明唯一一次相反的结果是看错了：那一帧刚好触发娜斯提第二天赋的技力，并重申先部署干员才能充上。以改口后的为准。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_075",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "由 vod_wo_20261226_backlog03_074 的 c01 直接推出的使用推断，主播没有单独测试，还用了「基本上」。已写进 074 的 limitations。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_075",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "未实测的推断，而且原话自相矛盾：先说「M3不太受影响」，又说「单纯的话 M3还是很受影响的」；13 点够用对应哪个技能也没有说（闸门 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_076",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "「骗了我」「看代码肯定不准」只能看出测试结果与弹幕的说法不符，主播没有报出实际充到多少，之后又改为讨论上限是 4 还是 12，仍是推测。缺：02:55:14 至 02:55:46 画面上「大哥」（疑为重岳）的技力读数、所带技能，以及装置是否一直充到多次充能的总上限。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_077",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "45 帧读数明确，但主播没有说是哪个干员的哪个技能，前后文也定不了主体。缺：03:00:24 至 03:00:56 画面上的干员和技能名。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_077",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "与 c01 是同一个未报名的技能，主体不明；41 秒 16 帧是从哪一帧算到哪一帧也没有说清，字幕里还有一句「到46」。缺：干员和技能名、起止帧的口径。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_078",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "13 帧前摇和 40 秒 14 帧周期读数明确，但测量时没有报技能名，「这个也是有前摇的」中的「这个」指什么只能看画面。缺：03:05:20 至 03:06:14 画面上的干员和技能名，以及周期的起止口径。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_078",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "主播凭印象说的，当场改过一次口，没有逐帧测量。缺：二技能和三技能前摇的实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_079",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "结论带「好像」，被测的技能没有报出，也没有说明打断后技力和技能状态怎样变化（闸门 1、4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_080",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "娜斯提的高台如果在装置形态时就放在原石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
+      "subject": "娜斯提三技能的高台（由装置形态升级而来）",
+      "condition": "高台处于装置形态时就已经在原石地板上",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场进图演示，不冒红光、不扣血两个现象都有原话，并给出「不刷新」的原因。黍铺田的情况主播后来改口另有原因，但改口时仍以「不像那个原始地板」对照，原石地板这一条没有改。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_080",
+      "local_id": "c03",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 c02 是同一结论的复测，已并入 c02。让光环生效的具体操作没有说清（「经典退坑」），单独成条无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_080",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "「杰哥」指安洁莉娜还是予愿安洁莉娜分不清，「创建」指光环还是高台也没有说明。缺：看画面确认干员和判定时点。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_081",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "原话是对弹幕的随口回答，没有说明铺田由部署、天赋还是哪个技能触发，也没有说明「一次」是每次部署一次还是每次开技能一次。缺：触发铺田的技能或天赋，以及次数的口径。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_082",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
+      "subject": "娜斯提的高台",
+      "condition": "高台形态；效果在装置形态时就已判定、之后不再刷新的除外",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_082",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "主播看别人的视频作的判断，不是自己实测；视频标题的字幕听写混乱，触发条件和关卡都没有说明（闸门 1）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_083",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "pending",
+      "reason": "「尹德莱西」应为「隐德来希」，但前面几句是在念别人整理的条目，这句是转述还是主播自己测过分不清；「上圈」指哪个技能的哪种效果也没有说。高台把地块改写为高地库里已有：vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_075:c01。缺：隐德来希的技能名和「圈」的效果，以及实测依据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_084",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "装置没有吃到铭痕，是时间先后的问题，不是装置绝对不吃铭痕；地块效果都是这样，能刷新时装置就能吃到。",
+      "subject": "装置与铭痕等地块效果",
+      "condition": "装置部署时铭痕已经存在，且地块效果没有刷新",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播连说两遍「这是时间问题」，明确否定「装置绝对不吃铭痕」。主播 12 月 3 日在干员上线前曾猜装置不吃铭痕，那时说还要测，以本场为准。与同场原石地板、全图光环「不刷新」的实测一致。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_085",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "keep",
+      "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台吃不到黍铺田的缓回是这个原因，不是装置形态造成的。",
+      "subject": "黍的铺田",
+      "condition": "铺田的地块上同时有高台和高台上的干员",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_085",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "与 c02 是同一结论的前半，合并到 c02：不是装置状态导致，而是铺田瞬间的索敌导致。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_086",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p1_34534195877",
+      "verdict": "reject",
+      "reason": "「大铁」指谁、不加速的是哪种建造都没有说明，听起来也像在念别人整理的条目，主体无法补齐（闸门 1）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_087",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "keep",
+      "claim": "敌人从开阔处走向通道口时，按走向和出口方向可分八种情况：六种会把路线尽量拉直、走大斜线；只有出口朝下的左上到右下、右上到左下两种会走折线。",
+      "subject": "敌人寻路（平整化后的走法）",
+      "condition": "从开阔区域进入通道；按走向（左上、右上、左下、右下）和通道出口方向区分",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两种例外的方向由上一分P的总结补足。上一分P逐项测过 GO-9（右出口）、孤星（左上、左出口）、巴别塔（右上到左下、左出口）、叙拉古（左上、上出口），都走斜线。次日主播从平整化的推导顺序得出同样的结论：只有朝下的出口会出问题。库内没有按走向分类的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_088",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "pending",
+      "reason": "主播没有报清 WD-EX 后面的关卡序号，格子坐标的字幕识别也不稳定。缺：关卡序号，并对照画面核对坐标。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_088",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "pending",
+      "reason": "主播没有报清 WD-EX 后面的关卡序号，格子坐标的字幕识别也不稳定（E4 至 E6 在原文里写作 11456、141516）。缺：关卡序号，并对照画面核对坐标。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_089",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "keep",
+      "claim": "「授法」关右侧的对称地形里，奎隆在 F20 会先向 E21 走，切换格子后再斜着往下走。",
+      "subject": "「授法」关的奎隆",
+      "condition": "位于右侧对称地形的左半边（F20 一侧）",
+      "scope": "instance",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播纠正了自己以前「不会斜着走」的回答，以改口后的为准。字幕「受法」「奎龙」「回龙」是关卡「授法」和首领「奎隆」的听写；另一场录播也把奎隆的图写作「兽法」。走法与左上到右下、出口朝下的规律相符。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_089",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "keep",
+      "claim": "「授法」关右侧的对称地形里，敌人在 F22 会先向 F21 横着走，再沿 21 列往下走到 B21，不会斜着走。",
+      "subject": "「授法」关的敌人寻路",
+      "condition": "位于右侧对称地形的右半边（F22 一侧）",
+      "scope": "instance",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播给出坐标后用同图的虫子实测：这一侧先横走再往下，另一侧一定斜走。c03 的实测并入本条。「受法」是「授法」的听写。走法与右上到左下、出口朝下的规律相符。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_089",
+      "local_id": "c03",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "reject",
+      "reason": "是 c01、c02 两侧走法的实测，哪一侧斜走要靠画面，已并入 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_090",
+      "local_id": "c01",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "keep",
+      "claim": "0.25 拐角配置不是可选配置：解包的 JSON 文件里默认没有对应的属性，满足条件时自动启动。",
+      "subject": "寻路的 0.25 拐角配置",
+      "condition": "敌人不包含任何检查点（路径点）时",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "本场没有口头报出配置名。前一天的录播里主播念过花佬文章对 0.25 拐角配置的说明，并说它在敌人不包含任何检查点时自动启动；主播讲过的寻路配置里只有这一个是自动启动的，据此确定主体。启动条件和 0.25 半径库里已有（qq_expansion:w001316:c03），本条新增的是「JSON 里没有属性、不可选」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog03_090",
+      "local_id": "c02",
+      "stem": "BV1d12nBNEwc_p2_34534199096",
+      "verdict": "keep",
+      "claim": "visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+      "subject": "寻路配置 visitTileCenter、visitNodeCenter",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写，全名取自上述条目；「files」前面刚说「写成true」，是「false」的听写。"
+    }
+  ]
+}

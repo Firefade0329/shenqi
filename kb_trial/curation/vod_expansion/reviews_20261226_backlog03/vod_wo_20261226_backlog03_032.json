@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_032",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "e6a3409663518e6b0b93ad6a0bdc32e13b1665e4fcbba2f7e9e4e1d6f0a3e3b3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在主播演示的一张关卡图里，大盾与狗、幽灵的路径点左右对称，但走法左右不对称：幽灵走到中途会明显转折再往下走，狗看起来也一样，大盾不这样走。",
+      "verdict": "reject",
+      "reason": "依赖画面的单次现象：没有报关卡名，路径点和转折位置都靠画面指示（「这里」「这个格子」），别人无法复用（闸门 1、4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。同一现象的归纳结论见 087 的 c01。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_058",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "5ad8ef32f6016dfc8f339aba5b50f7e685479429f5927afa892e8c0e895d443c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播在5-3实测：先部署装置时，娜斯提装置最后没有充上；先部署老马、再部署装置时，就充上了。",
+      "verdict": "reject",
+      "reason": "与 060 的 c02 是同一结论。这组 5-3 对照测试已作为佐证引文写入 060 的 c02，不单独成条。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播实测，娜斯提装置能否充满与干员的方向没有关系，充上和没充上时用的是同一个方向。",
+      "verdict": "reject",
+      "reason": "只是排除一个干扰因素，原文「也错过」要改字才能读成「也测过」，也没有说明怎样对比（闸门 4）；决定因素见 060 的 c02。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

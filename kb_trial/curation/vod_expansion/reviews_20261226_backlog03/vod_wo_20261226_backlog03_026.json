@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_026",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "9d7deb40269ed337f3811247fd6350c54ea8eaa9c7d5bf90f811a4e55f6a6815",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "被酒神牢笼困住的敌人要往外走多远才会离开牢笼，取决于牢笼 0 到 0.2 格的随机偏移：偏移为 0 时要走 0.7071 格，偏移为 0.2 格时只要走 0.5071 格。",
+      "subject": "被酒神牢笼困住的敌人的脱离距离",
+      "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "对牢笼偏移有一个随机量",
+          "t_start": 5008,
+          "t_end": 5012
+        },
+        {
+          "text": "因为要不出0.7071范围嘛",
+          "t_start": 5081,
+          "t_end": 5093
+        },
+        {
+          "text": "就是他是零到0.2 如果是零的话 就可以走0.7071距离 如果是0.2的话 就只能走0.5071距离",
+          "t_start": 5093,
+          "t_end": 5104
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "而牢笼的阻挡半径是0.7071",
+          "t_start": 3157,
+          "t_end": 3171
+        }
+      ],
+      "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。",
+      "limitations": [
+        "推算值，不是实测。",
+        "0.5071 对应偏移方向与行走方向相同的情形；偏移方向不同时余量更大，原文没有展开。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "八人湖光轴里有一波上路存在脱控概率：如果 2 号或 3 号交通亭被牢笼捆得太偏右，就可能脱控，但概率不高，主播直到打出来都没碰上。",
+      "verdict": "reject",
+      "reason": "只说明一条轴里某一波的脱控风险，主播自己也没有碰上，不能复用。其中的距离关系已由同单 c01 保留。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

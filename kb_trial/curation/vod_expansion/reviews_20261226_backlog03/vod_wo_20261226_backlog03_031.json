@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_031",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "48b3ecde4c1d146d770c31e523c4da1abf4baba368227e19da98dab6fd72831a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "弧光里的狗，攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
+      "subject": "弧光里的狗的攻击动画",
+      "condition": "攻击间隔被减攻速拉长时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "哦狗的动画长度甚至只有32",
+          "t_start": 5785,
+          "t_end": 5790
+        },
+        {
+          "text": "他的attack动画甚至只设置了32",
+          "t_start": 5790,
+          "t_end": 5799
+        },
+        {
+          "text": "但是它的动画可以拉伸到大于等于53",
+          "t_start": 5799,
+          "t_end": 5806
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FLvSBFEeQ_p1_35120024376",
+          "text": "就是狗的话是有可能啃到禽流减速的对吧",
+          "t_start": 5721,
+          "t_end": 5736
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "text": "嗯在湖光中这个怪的话 它涉及到的减攻速就是和琴柳和那个酒神了",
+          "t_start": 1956,
+          "t_end": 1966
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "text": "动画长度大于等于53 狗不可能被爆条",
+          "t_start": 2039,
+          "t_end": 2061
+        }
+      ],
+      "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。",
+      "limitations": [
+        "53 帧怎么得到的（实测还是推算）原文没有交代。",
+        "主播怀疑上限可能是 64 帧，没有确认，不写进命题。",
+        "原文只称「狗」，疑为军用猎狗。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

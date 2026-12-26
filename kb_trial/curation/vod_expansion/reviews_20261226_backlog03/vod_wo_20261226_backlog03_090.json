@@ -1,0 +1,113 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_090",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p2_34534199096",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "8366eae6624d12158b584977b10f87771ec038d45781f612ba1b4238f431138c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "0.25 拐角配置不是可选配置：解包的 JSON 文件里默认没有对应的属性，满足条件时自动启动。",
+      "subject": "寻路的 0.25 拐角配置",
+      "condition": "敌人不包含任何检查点（路径点）时",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "坦白说这个配置在解包文件里都没有",
+          "t_start": 774,
+          "t_end": 782
+        },
+        {
+          "text": "它不是一个可选项 它是一个自动启动的东西",
+          "t_start": 801,
+          "t_end": 814
+        },
+        {
+          "text": "满足条件自动启动",
+          "t_start": 814,
+          "t_end": 830
+        },
+        {
+          "text": "就是那个JSON文件里头是没有这个属性",
+          "t_start": 830,
+          "t_end": 839
+        },
+        {
+          "text": "默认没有这个属性",
+          "t_start": 839,
+          "t_end": 845
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1tM2qBvEdz_p1_34509358430",
+          "text": "0.25拐角配置在哪呢",
+          "t_start": 2008,
+          "t_end": 2024
+        },
+        {
+          "stem": "BV1tM2qBvEdz_p1_34509358430",
+          "text": "若自身光标进入了经过前一地块的Next Node 但还未到达此地块中心0.25半径内 则目标仍向当前光标所在地块中心",
+          "t_start": 2032,
+          "t_end": 2052
+        },
+        {
+          "stem": "BV1tM2qBvEdz_p1_34509358430",
+          "text": "这个配置在敌人不包含任何检查点时自动启动",
+          "t_start": 2052,
+          "t_end": 2061
+        }
+      ],
+      "reason": "本场没有口头报出配置名。前一天的录播里主播念过花佬文章对 0.25 拐角配置的说明，并说它在敌人不包含任何检查点时自动启动；主播讲过的寻路配置里只有这一个是自动启动的，据此确定主体。启动条件和 0.25 半径库里已有（qq_expansion:w001316:c03），本条新增的是「JSON 里没有属性、不可选」。",
+      "limitations": [
+        "主体由前一天的录播推定，需要看 12:54 至 13:59 的画面确认。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+      "subject": "寻路配置 visitTileCenter、visitNodeCenter",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "Tail center node center",
+          "t_start": 782,
+          "t_end": 801
+        },
+        {
+          "text": "对这俩是可选配置",
+          "t_start": 801,
+          "t_end": 814
+        },
+        {
+          "text": "意思就是在JSON文件里面要把这个属性写成一",
+          "t_start": 845,
+          "t_end": 860
+        },
+        {
+          "text": "它才能启动 写成true",
+          "t_start": 860,
+          "t_end": 866
+        },
+        {
+          "text": "但是鹰角从来写的都是files 所以这两个东西你一般都没有发现过",
+          "t_start": 866,
+          "t_end": 884
+        }
+      ],
+      "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写，全名取自上述条目；「files」前面刚说「写成true」，是「false」的听写。",
+      "limitations": [
+        "「从来写的都是 false」是主播 2025 年 12 月的说法，之后的关卡是否启用未核对。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

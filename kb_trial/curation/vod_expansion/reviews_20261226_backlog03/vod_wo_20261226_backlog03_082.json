@@ -1,0 +1,68 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_082",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "efa6ae60d5c8c8986118b8ee91ddb7268f962b7a8c26374579e6cb570c271c85",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
+      "subject": "娜斯提的高台",
+      "condition": "高台形态；效果在装置形态时就已判定、之后不再刷新的除外",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "首先我们要知道高台属于召唤物 召唤物能吃的都能吃",
+          "t_start": 11939,
+          "t_end": 11948
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "毕竟他除了能风干员 也就是一个普通的召唤物",
+          "t_start": 12179,
+          "t_end": 12195
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "喏这玩意不扣血 对 不刷新导致的",
+          "t_start": 11575,
+          "t_end": 11592
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "这个高台是召唤物 这个高台和生成这个高台的装置是一个东西",
+          "t_start": 1038,
+          "t_end": 1056
+        },
+        {
+          "stem": "BV19N28BWEcV_p1_34484781137",
+          "text": "同一个东西的两种形态",
+          "t_start": 1056,
+          "t_end": 1070
+        }
+      ],
+      "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。",
+      "limitations": [
+        "「都能吃」是主播的概括，没有逐项测试。",
+        "「风干员」是「放干员」的听写错字。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播看过观众给的视频后认为，阿在bug情况下打死的是高台而不是阿自己，阿自己没有掉血。",
+      "verdict": "reject",
+      "reason": "主播看别人的视频作的判断，不是自己实测；视频标题的字幕听写混乱，触发条件和关卡都没有说明（闸门 1）。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

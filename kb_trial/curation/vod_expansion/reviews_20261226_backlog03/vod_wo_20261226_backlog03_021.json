@@ -1,0 +1,41 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_021",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "aedabd6f4a26489617b29763c867849ccd9525d7625483f13b93ded96d39823a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "敌人垂直移动时，可以在不过帧的情况下随摄像头转向。",
+      "subject": "垂直移动的敌人的朝向",
+      "condition": "敌人正在垂直移动；摄像头位置改变",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "对垂直移动的时候 朝向和摄像头有关 这个是可以调的 甚至它是可以在真不不过帧的情况下转向",
+          "t_start": 3872,
+          "t_end": 3887
+        }
+      ],
+      "reason": "「上下寻路时面向由摄像头位置决定」库内已有（qq_expansion:w000712:c01），只保留新的部分：不过帧也能转向。字幕「真不不过帧」按「帧不过帧」的口误理解，后半「不过帧的情况下转向」清楚。",
+      "limitations": [
+        "没有说具体怎么操作，也没有说不过帧的转向会不会马上影响自爆等判定。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人的朝向会影响自爆能否炸到干员，但主播认为单纯一句「朝向影响自爆范围」太模糊。",
+      "verdict": "pending",
+      "reason": "只说朝向会影响自爆，没有点名敌人，也没有说怎么影响，主播自己也说这句话「太模糊」。按上文疑为交通亭（库外录播 BV14VZCB1EJR_p1 [22:03] 给出它的爆炸偏移为右偏约 0.53、下偏 0.2）。缺：敌人名称，以及朝左时水平偏移是否镜像成左偏。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

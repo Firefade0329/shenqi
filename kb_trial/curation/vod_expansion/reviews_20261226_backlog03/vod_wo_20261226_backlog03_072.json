@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_072",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "d735159b0c821e005b896a6fe9be55a82c650f5832b36df70af7a44450b3c76b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "寻路平整化会尝试让每一个Next Node连接到尽可能远的位置。",
+      "verdict": "reject",
+      "reason": "主播在念参考文献对平整化的描述，不是自己的结论，同场实测还发现部分走向没有做到。同一句话在 12 月 4 日的录播里已有候选（vod_wo_20261226_backlog03_042 的 c01）。拉直这一步库里已有：fc1:寻路-3-3#r0。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播实测发现寻路平整化在部分走向上没有做到让Next Node连接尽可能远，不同走向的表现不对称，原因不明。",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261226_backlog03_087 的 c01 重复。「原因不明」也已过时：主播次日用从左到右、从下到上的推导顺序解释了成因（fc1:寻路-33-0#r0 的来源录播）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_002",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "da814b552aba278dc61b141af4f6de5b9b10119426b6ba98058a2289ab616094",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "孤星的重力机制下，敌人停驻后起步的前几帧会吃到加速 Buff，横着走的敌人也不例外；按全程没有移速 Buff 计算会算不准。",
+      "subject": "停驻后起步的敌人与孤星重力 Buff",
+      "condition": "孤星重力机制；敌人停驻后起步（停驻时默认面向上）",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "他的测试环境孤星实际上即使横着走 也是可以吃到向上和向下的重力Buff的对 因为在停驻的时候默认面向上 所以的话在起步的前几帧",
+          "t_start": 376,
+          "t_end": 393
+        },
+        {
+          "text": "会有几帧能够吃到这个加速Buff 然后这就导致他当时根据 我们完全没有移速Buff的这个理论计算 是完全算不准的",
+          "t_start": 393,
+          "t_end": 403
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "这个加速和减速它实际上是判定面向的 这导致他在停驻或者说出生的时候 实际上是会有几帧吃到加速的 即使它是横着走",
+          "t_start": 10039,
+          "t_end": 10053
+        }
+      ],
+      "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。",
+      "limitations": [
+        "具体几帧没有说。",
+        "吃到的是加速还是减速取决于当时重力方向；BV1RuiiBUEfT_p1 [02:22:05] 说重力向下时面向上吃的是减速。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

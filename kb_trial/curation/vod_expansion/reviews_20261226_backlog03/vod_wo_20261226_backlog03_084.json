@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_084",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "3641d71a0dd74dfa3ab00f13026b6f06239fefb43d9475e57c5a7cdc5699a694",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "装置没有吃到铭痕，是时间先后的问题，不是装置绝对不吃铭痕；地块效果都是这样，能刷新时装置就能吃到。",
+      "subject": "装置与铭痕等地块效果",
+      "condition": "装置部署时铭痕已经存在，且地块效果没有刷新",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "为什么这个装置他不吃铭痕",
+          "t_start": 12137,
+          "t_end": 12143
+        },
+        {
+          "text": "地块效果皆如此 这是时间问题 这是时间问题 不是自己绝对不吃 这地块要是能刷新的话 他就吃",
+          "t_start": 12162,
+          "t_end": 12179
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "难道是因为他是他是明恒过来才部署的",
+          "t_start": 12143,
+          "t_end": 12162
+        },
+        {
+          "stem": "BV1d12nBNEwc_p1_34534195877",
+          "text": "对 不刷新导致的",
+          "t_start": 11575,
+          "t_end": 11592
+        }
+      ],
+      "reason": "主播连说两遍「这是时间问题」，明确否定「装置绝对不吃铭痕」。主播 12 月 3 日在干员上线前曾猜装置不吃铭痕，那时说还要测，以本场为准。与同场原石地板、全图光环「不刷新」的实测一致。",
+      "limitations": [
+        "主播看着现象给出的解释，没有当场演示地块刷新后装置吃到铭痕。",
+        "「铭痕先出现、装置后部署」来自主播的反问句，随后以「时间问题」肯定。",
+        "看的是哪种装置没有报名，前后文在讨论娜斯提的高台。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

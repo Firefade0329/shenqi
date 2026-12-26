@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_077",
+  "batch": "20261226_backlog03",
+  "stem": "BV1d12nBNEwc_p1_34534195877",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:21:01Z",
+  "source_sha256": "b069910159f3dfca3602b8fcbfb20703b68bba75248aba9451b7fae6be9fd5ee",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播逐帧测得，PV里看前摇为1.5秒的技能，实际前摇是45帧。",
+      "verdict": "pending",
+      "reason": "45 帧读数明确，但主播没有说是哪个干员的哪个技能，前后文也定不了主体。缺：03:00:24 至 03:00:56 画面上的干员和技能名。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播测得，前摇45帧的技能相当于持续41秒又16帧，技能结束后立即回技力。",
+      "verdict": "pending",
+      "reason": "与 c01 是同一个未报名的技能，主体不明；41 秒 16 帧是从哪一帧算到哪一帧也没有说清，字幕里还有一句「到46」。缺：干员和技能名、起止帧的口径。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）、c02（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

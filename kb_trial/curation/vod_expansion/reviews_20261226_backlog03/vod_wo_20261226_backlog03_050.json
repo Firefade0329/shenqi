@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_050",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "28ddb778d3d4a308094410bd24e7abb4acf6ca24869349112e3f2df10953436a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "S5-9 从左上到右下的路线确实有异常走法的表现：主播指出的几排格子，目标都朝同一个方向。",
+      "verdict": "reject",
+      "reason": "「这一排」「走这个」都靠画面指示，没有格子坐标，不能脱离画面复用（闸门 1）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播复看左上到右下的走法时，敌人走了将近 1.5 格才脱离上侧的 0.5 格；主播说基本上可以认为敌人之后往下走的速度变快了。",
+      "verdict": "reject",
+      "reason": "单次推拉操作的读数，1.5 格的起点和终点靠画面指示；「速度变快」主播只说「基本上可以认为」，没有测量（闸门 4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

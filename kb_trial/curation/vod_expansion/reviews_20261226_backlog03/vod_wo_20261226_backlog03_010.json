@@ -1,0 +1,59 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_010",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "650de1c977680f6b4d87139fe5a6f45986b36bedbb24935a0fabcc39e7668b6e",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "时停 bug 会卡住同一帧里结算顺序排在触发单位之后的所有单位：比触发单位后出生的弹道会被卡住，在它之前创建的东西不会被卡住。",
+      "subject": "时停 bug",
+      "condition": "修复前的旧版本；由 M3 开技能同帧撤重构体触发",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "时停实际上是卡住了这个单位的结算顺序 同帧",
+          "t_start": 2164,
+          "t_end": 2177
+        },
+        {
+          "text": "所有结算顺序在这个单位之后的单位都会卡住",
+          "t_start": 2177,
+          "t_end": 2184
+        },
+        {
+          "text": "所以我们可以发现很多的弹道会卡住 但是是如果是在他之前创建的一些东西 就不会卡住 这些全都能卡住 是因为都比他后出生",
+          "t_start": 2184,
+          "t_end": 2201
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FLvSBFEeQ_p1_35120024376",
+          "text": "这个bug现在的话也修修了",
+          "t_start": 2138,
+          "t_end": 2153
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "text": "他是因为M3在刚实装的时候 他那个如果开技能同帧撤重构体的话 会卡死 十时停",
+          "t_start": 581,
+          "t_end": 598
+        }
+      ],
+      "reason": "主播边放录像边解释哪些弹道被卡住，规则完整。触发方式取自 BV14VZCB1EJR_p1。库内没有时停 bug 的条目；这条也说明了结算顺序与创建先后的关系。",
+      "limitations": [
+        "该 bug 已修复，只能用来理解结算顺序。",
+        "触发方式来自另一场录播，没有说明是否还有别的触发方式。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

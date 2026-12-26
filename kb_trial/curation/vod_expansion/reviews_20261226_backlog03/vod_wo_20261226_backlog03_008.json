@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_008",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "674d2ad62ef0baf6e19398295c58b1fc7adf3f0953a1a75f41f3d68780369658",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "伊内丝影哨的减速范围按多边形碰撞箱判定，判定距离会额外多 0.01 格。",
+      "subject": "伊内丝影哨的减速范围",
+      "condition": "敌人与影哨的减速范围发生碰撞判定时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "就是对于多边形碰撞型 有它和圆形碰撞箱 它和别的碰撞箱碰撞的时候 会额外多0.01格的判定距离",
+          "t_start": 1731,
+          "t_end": 1744
+        },
+        {
+          "text": "这个东西无论是在伊内斯这个影哨的减速上",
+          "t_start": 1744,
+          "t_end": 1756
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1TomVBBEK1_p2_34675362379",
+          "text": "因为你像那个伊内斯啊对吧 他也是碰撞箱的 减速的话 1.39还是1.4",
+          "t_start": 87,
+          "t_end": 102
+        }
+      ],
+      "reason": "多边形碰撞箱多 0.01 的通则库内已有（qq_expansion:w000902:c01），只保留新的部分：影哨的减速适用这条规则。2025-12-11 的录播也用伊内斯的减速举例。 干员正式名称是「伊内丝」，字幕写作「伊内斯」。",
+      "limitations": [
+        "原文还提到「图图」的范围也成立，但「图图」指谁不能确定，没有收。",
+        "不能推广到所有多边形范围：主播在 BV1qReG6XE6W_p1 [01:57:58]（2026-09-12）说现在也不清楚哪些算多边形，有些判定不看这个 0.01。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

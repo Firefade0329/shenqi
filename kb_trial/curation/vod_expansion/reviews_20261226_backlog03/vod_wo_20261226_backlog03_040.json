@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_040",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "c75a4dee92e8d5711899e58a8c72fb214bc9744528e46f2241f128995bfcfbd3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "判断敌人目标格的办法：敌人与两侧格子中心的距离为纵向 2.4、横向 1 时，若目标是较近一格的中心，横向走 0.5 时纵向走 1.2，会先进入中间那一格；若目标是斜对面一格的中心，则不经过中间那一格，可用地雷是否被触发来分辨。",
+      "verdict": "reject",
+      "reason": "针对画面中某一处摆位的判别思路，格子全靠「这一格」「这个格子」指示，也没有关卡名，别人无法复用（闸门 1、4）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播实测被推到纵向 2.4、横向 1 距离处的原始虫，判断原始虫去的是右下那一格，原因主播当时不明白。",
+      "verdict": "reject",
+      "reason": "单次操作的结果，且前后两句「去右边这格」「去右下这个」指向不清，原因主播当时也不明白（闸门 1、4）。次日直播（BV1MimABGEjs，2025-12-06）主播已推演出原因：平整化按从左到右、从下到上处理，只有朝下的路线会出现异常；库内已收该顺序（fc1:寻路-33-0#r0）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

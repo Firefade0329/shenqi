@@ -1,0 +1,53 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_005",
+  "batch": "20261226_backlog03",
+  "stem": "BV1FLvSBFEeQ_p1_35120024376",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:19:55Z",
+  "source_sha256": "0fb66f09bfdf117413cb0d98b202560ae3534173ed784a4589961e5ea0ea1cfc",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "萨卡兹肉鸽的鸭速公路里，空车是非首要目标，不死也能过关：另外两辆车入坑后，还剩一辆空车没入坑，关卡就结束了。",
+      "subject": "鸭速公路的空车（非首要目标）",
+      "condition": "萨卡兹肉鸽鸭速公路；其余车辆已入坑",
+      "scope": "instance",
+      "category": "关卡机制",
+      "evidence": [
+        {
+          "text": "然后他进车了 这有一辆空车没入坑",
+          "t_start": 822,
+          "t_end": 830
+        },
+        {
+          "text": "就是上面两个入坑了之后 然后这辆车没有入坑 然后就结束了 因为他是非首要目标 他不用死 这个图也可以过去",
+          "t_start": 830,
+          "t_end": 843
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FLvSBFEeQ_p1_35120024376",
+          "text": "然后压速公路",
+          "t_start": 485,
+          "t_end": 489
+        },
+        {
+          "stem": "BV1W38zzVEDX_p1_31365074901",
+          "text": "想想萨米的英雄无名 萨卡兹的亚速公路",
+          "t_start": 2497,
+          "t_end": 2510
+        }
+      ],
+      "reason": "主播实战中遇到并说明了原因，对要求全员入坑的打法有用。字幕「压速公路」按 BV1W38zzVEDX_p1「萨卡兹的亚速公路」写成亚速公路。库内没有非首要目标的条目；该图已有的条目 vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_133:c01（写作「鸭速公路」）讲的是箱子数量，不重复。 关卡名按库内已有条目和 PRTS 的正式名称写作「鸭速公路」，字幕写作「压速公路」。",
+      "limitations": [
+        "只说了这张图的空车，没有列出其他非首要目标。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

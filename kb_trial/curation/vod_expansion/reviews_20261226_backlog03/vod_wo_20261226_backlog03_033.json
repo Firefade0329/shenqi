@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog03_033",
+  "batch": "20261226_backlog03",
+  "stem": "BV1tM2qBvEdz_p1_34509358430",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T00:17:31Z",
+  "source_sha256": "b4d212344ce58e827147801e4864d1886791e9fa9022a1cfcd131af3eb06f21b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播演示关卡里幽灵的怪异走法不是高台造成的，没有高台时也是同样走法；主播说影响寻路的是不可通行地块的存在。",
+      "verdict": "reject",
+      "reason": "针对画面中某一格的单次说明，没有关卡名（闸门 1）。「不可通行地块影响寻路」是常识性前提，库内 fc1:寻路-33-2#r2 已写明平整化连线时会判定中间是否有不可通行地块；「高台不影响寻路」指的是图中那一处，若写成通则会与 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c03（高台属于不可通行地块）冲突，不能推广。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}
