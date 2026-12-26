@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_027",
+ "stem": "BV1kqt26rEGB_p2_41609793324",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "681114395dded78d24568e48830dfa2f16d90b602950be5197f9523f1d89cd7d",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "「弹生里」（原文写法）的效果是：攻击范围内存在我方干员时攻速加30，否则攻速减50。",
+   "verdict": "pending",
+   "reason": "主播念的是一段效果说明，数值（攻速+30、否则-50）念得清楚，但「弹生里」是听写错字，前后几分钟没有别的线索，搜全部录播也没有第二处；「不则」应是「否则」。缺：这个效果属于哪件藏品、零件或地图机制，以及「攻速减50」是否同一条说明里的原文。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_004",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "7c67b1631be63ce1b73a3f10186a858bf19814c79471b4b6926be0f958407046",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的三阶段空有阻挡、没有输出，打隐匿的怪还是需要别人来",
+   "verdict": "reject",
+   "reason": "「三阶段」指哪一段没有说明，同一段里 22:48 又改口「三没输出不对 三有输出」，用词前后不一。能确定的部分已由别处收下：有输出的状态没有阻挡见工单 006 c01，三技能第二条命能阻挡见工单 021 c01。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "结城理的二阶段没有输出；能打进二阶段的情况下，带二技能也活不下去",
+   "verdict": "reject",
+   "reason": "「二阶段」指什么没有说明；后半句「二技能也活不下去」是对那张图的强度判断，主播接着说主要是自己对图不熟（23:31）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_041",
+ "stem": "BV14b4k6qEXt_p1_41385461141",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "3a8867586ff1e4382fb0c64e80d105a62605165d5db42048b05472fa4f42ae1e",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播看画面认为，女神异闻录联动的男主（傀儡师）打出的范围是剑雨范围，效果看起来是群体攻击和恐惧",
+   "verdict": "reject",
+   "reason": "上线前看宣传画面的猜测，主播当场还在问恐惧是对谁的、范围是普攻还是技能、是不是替身。恐惧后来查明是结城理二技能的效果，持续1.5秒，已由第九批工单 082 c01 收录，以后者为准。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

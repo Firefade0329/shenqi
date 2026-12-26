@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_043",
+ "stem": "BV14b4k6qEXt_p1_41385461141",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "038e176d312debcb2336e8d0c6c2aa70d60e46a22c6c3d0f8c9cdd58678bae99",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "佩德洛的技能对范围内三名干员施加触发型效果：干员生命值不高于50%时，立刻治疗相当于佩德洛210%攻击力的生命值，且在八秒内不容易受到攻击",
+   "verdict": "reject",
+   "reason": "照念技能说明，主播没有得出机制结论，也没有实测；没有说是第几个技能、什么技能等级，210%这个数脱离等级会误导。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

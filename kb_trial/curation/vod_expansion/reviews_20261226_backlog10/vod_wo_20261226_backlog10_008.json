@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_008",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "91a830406291267aa67b24442754509ebe49da489b7ad5167d2761fb39010273",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理带「未开启时60秒内逐渐加攻至最高60%，每次技能结束失去该加成」的藏品时，攻击力在开技能前是872，开技能之后降到823，随后升到831，并继续越来越高",
+   "verdict": "reject",
+   "reason": "一次读数（872、823、831），换练度就不成立，而且还没看完就转去处理漏怪。同一藏品主播在 50:56 之后专门又测了一次并给出归纳，见工单 011 c01；这里念出的藏品文案已用作那一条的佐证。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
