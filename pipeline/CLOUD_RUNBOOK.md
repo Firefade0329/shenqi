@@ -27,6 +27,8 @@
   | 旧录播提炼 | 不请求 B 站 | 以前发布的 | `--before 2026-10-15` |
   | 每周补查 | 分 P 变化、补发的字幕 | 不提炼，归档后交给上面两个任务；旧录播提炼任务停用后，由它接手以前发布的 | `--before 2026-10-15` |
 
+  `daily-check-log.md` 里写了临时分工（例如一批补录由别的线程提炼）时，日期参数以那里为准。
+
 - **不同任务的 PR 可以同时打开。**它们都会改甄选库、统计和语料包，后合并的会冲突。先合入最新的默认分支，再按文件处理：
   - `subtitles/`、`workorders_*`、`tasks_*`、`reviews_*`、`kb_trial/curation/revisions/`、各批清单和 `runs/`：保留双方的文件。同一天的 `runs/<日期>_fetch/manifest.json` 两边都有时，把两边的 `runs` 数组接在一起。
   - `subtitle_inventory.json`、`all_search_videos.json` 是登记数据，**不能整份取一边**。以默认分支的版本为底，把本批改过的录播按 BV 号、分 P 按 cid 并进去：有字幕的记录优先于没有字幕的，只有一边有的分 P 和字段都保留，`total_count` 改成合并后的条数。
@@ -38,8 +40,10 @@
 ## 每日检查
 
 1. **处理自己的上一个 PR**，按通用规则。还没合并就做完它并结束，不进行下面的步骤。
-2. **补抓已登记的新录播**（不需要投稿列表）：`python pipeline/fetch_bili.py --sleep 3 subtitles --new --limit 3`
-3. **检查新投稿**（上一步没有被拦才做，只运行一次）：`python pipeline/fetch_bili.py --sleep 3 list --write`；有新增且第 2 步没有用满 3 部时，再运行一次第 2 步。
+2. **抓已经知道的新录播**（不需要投稿列表）：
+   - `daily-check-log.md` 的「待登记的 BV 号」里有内容时，先登记：`python pipeline/fetch_bili.py --sleep 3 register <BV 号或链接>...`。投稿列表经常被拦，项目负责人看到新录播会直接发链接，记在那里。默认分支上已经登记的，从那里删掉；重复登记会自动跳过。
+   - 再抓字幕，登记过、还没抓的都会抓到：`python pipeline/fetch_bili.py --sleep 3 subtitles --new --limit 3`
+3. **检查新投稿**（上一步没有被拦才做，只运行一次）：`python pipeline/fetch_bili.py --sleep 3 list --write`；有新增且第 2 步没有用满 3 部时，再运行一次 `subtitles --new`。
 4. **归档**：`git status --porcelain` 有输出时，运行下面「归档」一节。要在下一步之前做，否则刚抓到的字幕还是「待清洗」，不会出现在待提炼里。
 5. **判断**：`python tools/progress.py --pending --since 2026-10-15`。前几步被拦了也要运行。退出码 `0`：静默结束。退出码 `4`：接着做。
 6. **处理第 5 步列出的分 P**，先待审核并入，再待提炼，一次一部录播，按「提炼与审读」执行。待审核并入的从「提炼与审读」第 3 步接着做，不重新抽取。列出待清洗的，说明归档没有做完，重跑「归档」。做不完的由下一次接着做。
@@ -49,7 +53,7 @@
 
 1. **处理自己的上一个 PR**，按通用规则。
 2. 分 P 变化：`python pipeline/fetch_bili.py --sleep 3 check --recent 30`。有增减或换顺序的视频运行 `subtitles <BV>`。
-3. 补发的字幕（上一步没有被拦才做）：`python pipeline/fetch_bili.py --sleep 3 subtitles --recheck`，不加 `--limit`，每次把还没有字幕的分 P 全部查一遍（2026 年 12 月底是 24 个，约 40 次请求）。
+3. 补发的字幕（上一步没有被拦才做）：`python pipeline/fetch_bili.py --sleep 3 subtitles --recheck`，不加 `--limit`，每次把还没有字幕的分 P 全部查一遍（2026 年 12 月底是 29 个，约 50 次请求）。
 4. `git status --porcelain` 有输出时，归档并按「提交」开 PR，只含登记和归档，不提炼。分 P 消失、换顺序也要提交，即使没有新字幕。合并后，新字幕会出现在对应任务的待提炼里。
 5. 「神奇旧录播每日提炼」已停用时（积压做完后它会停用自己），再运行 `python tools/progress.py --pending --before 2026-10-15`，有剩余就按「提炼与审读」做一部。该任务还启用着、或 2027 年 1 月 3 日前的集中提炼还没结束时，跳过这一步。
 6. 以上都没有事可做：静默结束。

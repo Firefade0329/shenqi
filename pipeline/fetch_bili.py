@@ -7,6 +7,7 @@
 
 子命令:
   list                    列出 UP 主投稿（关键词「神奇」），与已有清单比对，报告新增 BV
+  register BV...          投稿列表被拦时，凭已知的 BV 号或视频链接登记，只请求分P接口
   subtitles BV... | --new | --recheck
                           逐分P取 cid → 字幕列表 → 下载，写 subtitles/ 与 subtitle_inventory.json
                           （写入前先确认已登录；未登录直接停止，退出码 3；已归档的字幕不重抓）
@@ -37,6 +38,7 @@ import hashlib
 import http.client
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -48,6 +50,7 @@ sys.path.insert(0, ROOT)
 from viewer_names import mask_items, masked_count  # noqa: E402
 MID = 592610
 KEYWORD = "神奇"
+ROOM = 31229274  # 直播间号，录播软件把它写进分P名
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 RISK_CODES = {-352: "风控校验失败", -799: "请求过于频繁", -412: "请求被拦截", -509: "请求过于频繁"}
@@ -258,11 +261,73 @@ def cmd_list(cli, args):
             "videos": new}, written
 
 
+# ---------------------------------------------------------------- register
+PART_NAME = re.compile(rf"(?:^|-){ROOM}-(\d{{8}})-\d{{6}}-\d{{3}}-(.+)$")
+
+
+def video_from_pages(cli, bvid, title):
+    """投稿列表拿不到时，由分P推出登记：标题按 UP 主一贯的格式拼，发布时间取最早一个分P的上传时间
+    （2026-12-26 拿 4 部已登记的录播比对，与投稿列表里的发布时间最多差 1 秒）。"""
+    pages = cli.get_json(EP_PAGELIST, {"bvid": bvid}) or []
+    if not pages:
+        raise RuntimeError("分P列表为空")
+    named = PART_NAME.search(pages[0]["part"])
+    if not title and not named:
+        raise RuntimeError(f"分P名里没有直播间号 {ROOM}，不能确认是神奇的录播；人工核对后用 --title 给出标题")
+    if not all(p.get("ctime") for p in pages):
+        raise RuntimeError("分P缺少上传时间，推不出发布时间")
+    total = sum(p["duration"] for p in pages)
+    return {"bvid": bvid, "title": title or f"【神祇读神奇】{named[2]}│{named[1]}直播",
+            "created": min(p["ctime"] for p in pages), "length": f"{total // 60}:{total % 60:02d}",
+            "registered_from": "pagelist"}
+
+
+def cmd_register(cli, args):
+    """按 BV 号登记。已登记的跳过；一部失败不影响其余；中途被拦时，已查到的照常登记。"""
+    p = paths(args.out)
+    base = dict(load_json(p["search"], None) or load_json(paths(ROOT)["search"], {}))
+    videos = list(base.get("videos", []))
+    result = {"new": [], "known": []}
+    for i, arg in enumerate(args.videos):
+        found = re.search(r"BV[0-9A-Za-z]+", arg)
+        bvid = found[0] if found else arg
+        if any(v["bvid"] == bvid for v in videos):
+            result["known"].append(bvid)
+            print(f"  {bvid} 已登记，跳过")
+            continue
+        try:
+            if not found:
+                raise RuntimeError("里面没有 BV 号；短链接要先在浏览器里打开，换成完整链接")
+            new = video_from_pages(cli, bvid, args.title)
+        except RiskControl as e:
+            if not result["new"]:
+                raise
+            result.update(stopped=str(e), not_registered=args.videos[i:], exit_code=2)
+            print(f"[stop] 已停止，保留已查到的 {len(result['new'])} 部：{e}", file=sys.stderr)
+            break
+        except RuntimeError as e:
+            result.setdefault("failed", []).append({"bvid": bvid, "error": str(e)})
+            result["exit_code"] = 1
+            print(f"  [warn] {bvid} 没有登记：{e}", file=sys.stderr)
+            continue
+        # 清单从新到旧：插在第一部比它早的前面
+        at = next((k for k, v in enumerate(videos) if v["created"] < new["created"]), len(videos))
+        videos.insert(at, new)
+        result["new"].append(bvid)
+        print(f"  {bvid}  {new['length']}  {new['title']}")
+    written = {}
+    if result["new"]:
+        base.update(total_count=len(videos), videos=videos)
+        written[p["search"]] = dump_json(p["search"], base, args.dry_run)
+    print(f"新登记 {len(result['new'])} 部，已登记过 {len(result['known'])} 部，失败 {len(result.get('failed', []))} 部")
+    return result, written
+
+
 # ---------------------------------------------------------------- subtitles
 def fetch_video(cli, bvid, meta):
     """分P取自 pagelist；标题和发布时间取自投稿清单（view 接口常被拦截，不使用）。"""
     if not meta:
-        raise RuntimeError(f"{bvid} 不在投稿清单里，缺标题和发布时间；先运行 list --write 登记")
+        raise RuntimeError(f"{bvid} 不在投稿清单里，缺标题和发布时间；先运行 list --write 或 register 登记")
     pages = [{"page": p["page"], "cid": p["cid"], "part": p["part"], "duration": p["duration"]}
              for p in cli.get_json(EP_PAGELIST, {"bvid": bvid}) or []]
     if not pages:
@@ -499,6 +564,9 @@ def main(argv=None):
     pl = sp.add_parser("list", help="列出新增录播")
     pl.add_argument("--full", action="store_true", help="翻完全部分页（默认遇到已覆盖 BV 即停）")
     pl.add_argument("--write", action="store_true", help="把新增条目并入 all_search_videos.json")
+    pr = sp.add_parser("register", help="凭已知的 BV 号或视频链接登记（不请求投稿列表，免登录）")
+    pr.add_argument("videos", nargs="+", metavar="BV", help="BV 号或含 BV 号的视频链接")
+    pr.add_argument("--title", help="人工核对过的视频标题；分P名里没有直播间号时必须给，一次只能登记一部")
     ps = sp.add_parser("subtitles", help="下载字幕并更新 subtitle_inventory.json")
     ps.add_argument("bvids", nargs="*")
     ps.add_argument("--new", action="store_true", help="处理 list --write 已登记、尚未抓取的 BV（不请求投稿列表）")
@@ -511,10 +579,12 @@ def main(argv=None):
     args.out = os.path.abspath(args.out)
     if args.cmd == "subtitles" and not (args.bvids or args.new or args.recheck):
         ap.error("subtitles 需要 BV 号、--new 或 --recheck")
+    if args.cmd == "register" and args.title and len(args.videos) > 1:
+        ap.error("--title 一次只能用于一部录播")
     cli = Client(sleep=args.sleep)
     started = _dt.datetime.now().astimezone()
     try:
-        result, written = {"list": cmd_list, "subtitles": cmd_subtitles,
+        result, written = {"list": cmd_list, "register": cmd_register, "subtitles": cmd_subtitles,
                            "check": cmd_check}[args.cmd](cli, args)
     except LoginRequired as e:
         print(f"[stop] {e}", file=sys.stderr)
