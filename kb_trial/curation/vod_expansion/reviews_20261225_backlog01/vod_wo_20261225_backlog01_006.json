@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_006",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "1dd59678e32a88b6d134f4404bfa689400814f3f7c6d86ee66ddac2cb941750f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "碰撞箱沿着墙根滑动时始终没有与墙真正重叠，因此不会触发从点A移动到点B途中某一点的碰撞判定。",
+      "subject": "沿墙根滑动的碰撞箱",
+      "condition": "碰撞箱沿墙根滑动，移动途中始终没有与墙重叠",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "像这种沿着墙根滑动的状态 是不会产生这种现象的 因为他始终没有真正的相呃 重叠始终没有重叠",
+          "t_start": 594,
+          "t_end": 612
+        },
+        {
+          "text": "所以的话他不会触发那个从碰撞箱的点A 到碰撞箱的点B 然后的话中间某一点发生了碰撞 判定这个中间某一点发生碰撞",
+          "t_start": 612,
+          "t_end": 624
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qReG6XE6W_p2_41897627143",
+          "text": "在中间某一点碰撞到的时候就会去判定碰撞 但是这个中间某一点指的是当当碰撞箱",
+          "t_start": 573,
+          "t_end": 588
+        }
+      ],
+      "reason": "主播明确说明沿墙根滑动不触发途中碰撞判定及其原因。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03 给出了触发途中射线检测的重叠阈值，没有说贴墙滑动不触发；候选后半句「途中判定需要重叠」与该条重复，已去掉。",
+      "limitations": [
+        "只排除移动途中的判定；落点上距离小于 0.01 仍会判定碰撞，贴墙滑动磕到墙角即属此类。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "碰撞箱的判定是连续的：碰撞箱从点A移动到点B时，途中只要在某一点与另一个碰撞箱重合达到0.005，就会判定碰撞。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_063:c01（连续型碰撞为射线检测，移动途中深入时预处理）、vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03 与 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03（距离小于 -0.005，即重叠超过 0.005，进入射线检测）已有相同结论。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

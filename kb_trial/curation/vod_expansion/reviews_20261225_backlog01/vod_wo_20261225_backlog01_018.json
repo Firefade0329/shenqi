@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_018",
+  "batch": "20261225_backlog01",
+  "stem": "BV1aTeV6yENP_p1_41898214714",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "47079192fed99d1658eb5ced826060ea3ca789ad9a4d0d4eb4073a7fabc0626f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "酒神的猫撤退后，第 0 帧就施加停顿，第 3 帧造成第一次伤害。",
+      "subject": "酒神的猫",
+      "condition": "酒神的猫撤退时，以撤退为第 0 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "撤退几帧挂停顿 一帧两帧三帧诶 哦没动呢 三帧是三帧 没有什么问题 三帧出第一次停顿 不是三帧出第一次伤害 然后的话零帧就出停顿",
+          "t_start": 396,
+          "t_end": 417
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1aTeV6yENP_p1_41898214714",
+          "text": "我需要确定一下酒神的猫的出伤的时间",
+          "t_start": 317,
+          "t_end": 344
+        },
+        {
+          "stem": "BV1aTeV6yENP_p1_41898214714",
+          "text": "酒神的猫 我印象中是爆炸后三帧 我们确认一下",
+          "t_start": 344,
+          "t_end": 374
+        }
+      ],
+      "reason": "主播逐帧确认。「三帧出第一次停顿 不是三帧出第一次伤害」是当场改口，应断为「不是，三帧出第一次伤害」：紧接着说「零帧就出停顿」，停顿不可能同时是第 3 帧；05:17、05:44 又说明这次要确认的是出伤时间，印象中是爆炸后三帧，与「三帧是三帧 没有什么问题」对应。库内没有酒神的猫撤退后停顿和伤害的帧数。",
+      "limitations": [
+        "改口处的断句根据上下文判断，未核听音频。",
+        "单次逐帧确认。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

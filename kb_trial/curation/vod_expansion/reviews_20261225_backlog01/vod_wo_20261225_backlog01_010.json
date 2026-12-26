@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_010",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "1bdf2171c82b2c8bda84a34cf8f5f87bb3f0265602ef4ba2b42454b69f804b59",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "敌人的面向属性会控制敌人调用哪个动画；即使敌人没有对应朝向的动画，也仍然拥有面向属性。",
+      "subject": "敌人的面向属性",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "我们能看到的朝向是基于动画的对吧 它朝左朝右 或者是有一个背身动画",
+          "t_start": 2764,
+          "t_end": 2778
+        },
+        {
+          "text": "面相是一个更接近于程序设定和规定的东西",
+          "t_start": 2778,
+          "t_end": 2789
+        },
+        {
+          "text": "嗯这个属性会控制敌人调用哪个动画 但是即使敌人没有那些动画 也仍然拥有这种属性",
+          "t_start": 2789,
+          "t_end": 2801
+        }
+      ],
+      "reason": "主播以肯定语气给出。「面相」即「面向」，库内 qq_expansion:w000712:c01 等条目同样如此订正。候选中「面向不等于看到的动画朝向」已见于 qq_expansion:w000089:c01，去掉；保留的新增部分是面向属性控制调用哪个动画。",
+      "limitations": [
+        "46:18 前半句「他们没有面相」与后文不连贯，未采用。",
+        "库内 qq_expansion:w002059:c01 称面向只有左和右、主要决定贴图是否翻转，qq_expansion:w000089:c01 称逻辑面向有 4 向；两条用词口径不同，本条不判断面向有几个方向。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

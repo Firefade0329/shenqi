@@ -1,0 +1,73 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_013",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p4_41898018468",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "3f2bf77b2d0d65efa57f37a702c8ac7f9deacfb0831b293a9eb4b31d6e3b11ee",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "暮落二技能为六连击，前摇、连击间隔和后摇都触发保底时，攻击间隔为 41 帧：25 帧保底前摇，加上每次 3 帧、合计 15 帧的连击间隔，再加 1 帧保底后摇。",
+      "subject": "暮落二技能的攻击间隔",
+      "condition": "二技能为六连击，且前摇、连击间隔、后摇都触发保底",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "莫洛也是25帧保底的前摇 然后的话那个但是木落的二技能的话 有一个很特殊的问题 就是他是六连击",
+          "t_start": 169,
+          "t_end": 182
+        },
+        {
+          "text": "然后每次连击的保底间隔是三帧 然后的话再加深一帧保底后摇 所以的话他的攻击间隔可以到那个41帧去 就是25+15 再加上一",
+          "t_start": 182,
+          "t_end": 198
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "说幕落二技能是不是被攻击间隔",
+          "t_start": 340,
+          "t_end": 351
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "但是我又没有满配的暮落",
+          "t_start": 379,
+          "t_end": 384
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "升到七级就是六连发",
+          "t_start": 395,
+          "t_end": 423
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "41帧间隔",
+          "t_start": 697,
+          "t_end": 700
+        }
+      ],
+      "reason": "算式自洽：六连击有 5 段间隔，5×3=15，25+15+1=41。「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。「加深一帧」即「加上一帧」。库内没有暮落条目。",
+      "limitations": [
+        "二技能升到七级才是六连发，较低等级为五连发，不适用这个数值。",
+        "理论攻击间隔小于 25 帧时还能继续缩短，见 vod_wo_20261225_backlog01_014 的 c01。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "莫洛二技能会极快地触发前摇保底、连击间隔和后摇保底，到达自己的攻击间隔上限。",
+      "verdict": "reject",
+      "reason": "只说「极快」到达，没有攻速等参数，无法复用；三种保底和 41 帧的数值已由本单 c01 保留。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

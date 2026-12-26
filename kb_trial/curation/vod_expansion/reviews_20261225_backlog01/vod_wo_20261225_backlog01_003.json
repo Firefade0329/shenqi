@@ -1,0 +1,31 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_003",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "fbff82c13c04d0b907ea2557b69205bf294aacd4ffdbe62d43cd4664490331b0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "碰撞箱的速度方向与墙面平行时，即使与这面墙判定了碰撞，也不会和墙产生速度上的交互。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000555:c01 已说明贴墙滑动时没有垂直于墙的速度，因此不再提供墙面摩擦。原文「不会产生任何的速度上的交互」是同一结论的画图说法。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "碰撞箱处于可以判定磕墙的位置时，如果速度相对这面墙只有平行和远离的分量，没有接近墙的分量，就不会触发墙体摩擦力。",
+      "verdict": "reject",
+      "reason": "与库内两条合起来的结论重复：没有接近墙的速度分量，碰撞不消除速度，也就没有摩擦力。审读方标注增量较小；另一位独立审读员对同一结论也判重复，故不收。",
+      "duplicate_of": [
+        "qq_expansion:w000555:c01",
+        "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_760:c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

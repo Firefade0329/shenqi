@@ -1,0 +1,58 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_002",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "e2847924fdbba8e9884694fc45f1b1f9621a9be3957dfc3be62c81280491db80",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "碰撞箱磕墙角时，速度按碰撞箱圆弧段的圆心到墙角的连线来分解：沿连线往墙里的分量是垂直于墙方向的速度，擦着墙的分量是平行于墙方向的速度。",
+      "subject": "碰撞箱磕墙角时的速度分解",
+      "condition": "碰撞箱以圆弧段磕到墙角",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "这个速度这个速度被定义为往墙方向的速度 垂直于墙方向的速度 这个速度被定义为平行于墙方向的速度 磕墙角的定义是这样的",
+          "t_start": 152,
+          "t_end": 165
+        },
+        {
+          "text": "哪个是垂直 哪个是水平 圆弧对应的圆心到墙角的连线",
+          "t_start": 478,
+          "t_end": 487
+        },
+        {
+          "text": "垂直是往墙里平行 是擦着墙",
+          "t_start": 501,
+          "t_end": 516
+        }
+      ],
+      "reason": "主播在 02:32 给出两个分量的定义，在 07:58 回答「哪个是垂直」时指明以圆心到墙角的连线为准，08:21 再说垂直往墙里、平行擦着墙。库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01 只说磕墙时速度分解为平行、垂直两个分量，没有说墙角处以什么方向为垂直；本条只保留这一新增部分。",
+      "limitations": [
+        "主播边画图边讲，「连线即垂直方向」由 07:58 与 08:21 两句连读得出，未核对画面。",
+        "分解之后的 0.4 倍磨损规则见库内已有条目，本条不重复。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "碰撞箱磕墙角时，平行于墙角方向的速度VY会改写成VY减去0.4倍的垂直于墙角方向的速度VX，这就是墙体的摩擦力。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02（VY = VY - 0.4VS）、qq_expansion:w000555:c02（vx→vx-0.4vy）、qq_expansion:w000552:c01 已有相同公式。墙角处如何取垂直方向由本单 c01 保留。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "磕墙角涉及的碰撞箱实际是胶囊型，但判定位置不变，仍以圆弧段的圆心定义碰撞。",
+      "verdict": "reject",
+      "reason": "胶囊型碰撞箱重复：fc1:位移-26-15#r2、vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01。「以圆弧段圆心为准」已包含在本单 c01。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）、c03（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

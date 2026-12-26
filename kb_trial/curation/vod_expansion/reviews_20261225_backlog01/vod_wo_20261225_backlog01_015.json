@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_015",
+  "batch": "20261225_backlog01",
+  "stem": "BV1aTeV6yENP_p1_41898214714",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "f6b922cac870d94f45df0da0cc8b6605d823235edb3091444399f69420680d27",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "紧急远北猎场里，要把走到左上的那只羊搞下坑，需要提前提供减速",
+      "verdict": "reject",
+      "reason": "依赖画面指涉：「这里」「左上的」具体是哪只羊、哪个格子都看不出（Gate 1）；减速的来源、数值和时机都没有说，无法复用。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

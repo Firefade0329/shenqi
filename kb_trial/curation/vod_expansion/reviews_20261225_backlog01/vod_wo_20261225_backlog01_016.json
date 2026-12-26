@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_016",
+  "batch": "20261225_backlog01",
+  "stem": "BV1aTeV6yENP_p1_41898214714",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "bfd5b320bf3c5ada4601a8eab3ff7c79fff63db30d1c9b2028d2ca3a652fd8b4",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "酒神的猫再部署是25（主播没有说单位）",
+      "verdict": "reject",
+      "reason": "只报了一个干员面板数值，没有说单位，也没有机制结论，单独不构成可复用命题。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "紧急远北猎场羊的出怪间隔，主播报的是12，其中斜走的羊是20间隔（主播没有说单位）",
+      "verdict": "pending",
+      "reason": "数值转写含糊：原文「十二十 额是12只 到这里斜走的是20间隔」，12 可能是间隔也可能是只数，20 是哪一路的间隔不清楚，单位也没有说。缺：核听 01:14 的音频，并对照关卡出怪数据。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "紧急远北猎场用酒神的猫连续勾羊时，猫可以提前放十秒",
+      "verdict": "reject",
+      "reason": "残句：没有说相对什么时刻提前十秒，也没有说放在哪里、为什么可以，无法复用（Gate 1、Gate 3）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（pending）、c03（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

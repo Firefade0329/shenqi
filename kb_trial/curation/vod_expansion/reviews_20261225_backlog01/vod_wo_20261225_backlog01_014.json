@@ -1,0 +1,78 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_014",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p4_41898018468",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "486ad81f82550babc1774b388b8970864d1809f0c33240c86d0e5813144d396f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "暮落二技能（六连击）触发保底后，只有理论计算的攻击间隔小于 25 帧（例如 24 帧）时，攻击间隔才能继续缩短；此时以整个理论攻击间隔为前摇，再加上 16 帧。",
+      "subject": "暮落二技能的攻击间隔",
+      "condition": "二技能为六连击，理论计算的攻击间隔小于 25 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "moon什么时候可以去继续缩短攻击间隔呢 需要它的整个攻击间隔都比25小的时候 需要它整个攻击间隔就是理论计算的时候",
+          "t_start": 228,
+          "t_end": 238
+        },
+        {
+          "text": "理论计算攻击间隔小于25 比如说24这种情况下 他才能以整个攻击间隔为前摇 然后再加上16 然后来缩短自己的攻击间隔",
+          "t_start": 238,
+          "t_end": 252
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qReG6XE6W_p4_41898018468",
+          "text": "木落的二技能的话 有一个很特殊的问题 就是他是六连击",
+          "t_start": 169,
+          "t_end": 182
+        },
+        {
+          "stem": "BV1qReG6XE6W_p4_41898018468",
+          "text": "就是25+15 再加上一",
+          "t_start": 182,
+          "t_end": 198
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "说幕落二技能是不是被攻击间隔",
+          "t_start": 340,
+          "t_end": 351
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "但是我又没有满配的暮落",
+          "t_start": 379,
+          "t_end": 384
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "升到七级就是六连发",
+          "t_start": 395,
+          "t_end": 423
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "这里如果再加16的话 是已经触发以整个攻击间隔为前摇了",
+          "t_start": 1362,
+          "t_end": 1372
+        }
+      ],
+      "reason": "「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。16 帧即 15 帧连击间隔加 1 帧保底后摇，与 03:02 的算式一致。BV1wPuG6aEyY_p1 的早期实测也吻合：理论约 21 帧（21:17、22:24）时实测 37 帧间隔（16:49），即 21+16。",
+      "limitations": [
+        "BV1wPuG6aEyY_p1 [23:13] 当时说数据还要再分析，不下结论；本条以 2026-09 的说法为准。",
+        "主播没有说明理论值带小数时怎样取整。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}
