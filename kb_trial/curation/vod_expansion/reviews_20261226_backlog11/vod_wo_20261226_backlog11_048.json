@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_048",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "8b7e9d30b001079f97fad9cd98aebc134cddd852ed9efe4753320390a57799b1",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "估算缇缇三技能总伤时，dot次数和起床气（敌人从沉睡中醒来时受到的伤害）互斥：敌人睡得越久，dot总伤增加而起床气减少，dot按吃满算时起床气就吃不满",
+   "verdict": "reject",
+   "reason": "上线前的估算口径，与上线后的实测不符。这里说 dot 按吃满算时起床气就吃不满；上线后 BV1qArGBPEQ8_p1 3:10:06「起床这一下炸实际上有五下」、3:16:38「那就是24次DOA」，打单个目标时五次起床和24次 dot 能同时拿到。BV1qArGBPEQ8_p2 1:36:57 还说「睡得更久并不会增加他的伤害」，与这里「睡得久的话 dot总伤会增加」相反，以上线后为准。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

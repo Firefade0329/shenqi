@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_044",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "d784b582a4f234bc0676f1fa9e1f26b8e871477e07e204bfc86fdb6de996fd4f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "黍的技能循环是66秒，比酒神多四秒，相对酒神每一轮都在平移，不是每一轮都能有技能，所以本次合约中路每一轮都靠黍传送不可行",
+   "verdict": "reject",
+   "reason": "用两人技能循环相差四秒说明这套轴中路不能每轮靠黍传送，属于排轴取舍。循环时长受技力回复影响，原文没有交代黍的技能、模组和回复条件，66秒不能单独复用。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

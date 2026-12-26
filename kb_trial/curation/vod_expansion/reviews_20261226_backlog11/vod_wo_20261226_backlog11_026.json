@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_026",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "4b3944f959c97ea9fe8c76be60f8244dc23455acc3613c737fde8b70b88b8579",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约的惊蛰轴一轮踩六脚、间隔拉得很开时，有五脚都是满叠层的，伤害很高；交通亭会出现伤害溢出、提前爆炸的问题",
+   "verdict": "reject",
+   "reason": "只描述这套八人弧光轴某几轮的踩点间隔、叠层和交通亭提前爆炸，离开这套轴不能复用。「五角」「六角」是「五脚」「六脚」的听写错字。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "压惊蛰伤害的办法是多踩一脚，浪费一点技力，把技力平均压下去，提前开始降层",
+   "verdict": "reject",
+   "reason": "多踩一脚、把技力压平来降低惊蛰伤害，是为这套轴躲开交通亭提前爆炸的排轴办法。原文没有给出叠层、降层的条件和数值，构不成独立机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

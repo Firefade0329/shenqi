@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_017",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "f0325894135ebaf8f0fbbcab534a8388aea45fd767f9e9ed6432f0129fcc3f0d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "压铃兰后，酒神脱控真空期2秒，加上平A的3.2秒和七帧前摇（按0.2秒算），敌人总共脱控5.4秒",
+   "verdict": "reject",
+   "reason": "本轴真空期的粗算，主播说「我姑且算0.2秒」；同场 02:53 起改用逐帧算法重算（60帧开技能、再加7帧和96帧），以后一次为准。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_024",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "d0f7b408b2d36c1a74c6ff17c7b171ed2d8f71d47286e107b692dc83d64e7511",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "仇恨排序会取0.1的精度，0.1之内视为同一组，同组打先创建的单位",
+   "verdict": "reject",
+   "reason": "与库内 vod_wo_vod_b2_174:c01、qq_expansion:w001711:c01 相同，也与本批 011 c01、c02 重复。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "仇恨取整是仇恨排序本身的计算规则，和是不是在格子上没有关系；向干员以时间做仇恨，同样会对0.1取整后再排序",
+   "verdict": "reject",
+   "reason": "干员以时间为仇恨、同样按0.1取整后排序，库内已有（fc1:索敌-11-9#r1）；「和格子没有关系」只是回应弹幕的误解，没有新增规则。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_003",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "4df52e0b004c44987e92974b2f57a1666b445a58cf97ee35635dd3fcf085f6f0",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "交通亭没有麻痹层数时爆条，酒神的牢笼照样会生成：先A出来后爆条会生成一个牢笼；先A出来把原有牢笼打爆、之后再爆条，也应该生成一个新的牢笼",
+   "verdict": "reject",
+   "reason": "主播回答弹幕时用反问推出来的（「那你爆条之后的话 他不就应该生成一个新的牢笼吗」），没有实测；「爆条就会生成牢笼」这一确定部分已由 002 c01 保留。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播认为交通亭就算和牢笼同帧A出来，也不可能把牢笼打爆",
+   "verdict": "reject",
+   "reason": "对弹幕的即时反问，没有给出理由，弹幕所说的情形也不在字幕里，无法自包含。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

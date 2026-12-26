@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_037",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "d9255e4605439a99f1a4325c52ca8d08bc17697afd36bc08a0184df82453218c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "惊蛰连续踩两次不一定能稳定对齐交通亭的抬手：交通亭爆条状态下的攻击间隔是6.5，而且对齐抬手之后又爆条的话会减攻速，节奏就乱了",
+   "verdict": "reject",
+   "reason": "「连续踩两次不一定对齐抬手」只用于排这套惊蛰轴。攻击间隔6.5没有带单位，也没有说明减攻速的来源和当时的词条，且与同场「6.6的爆条CD」相近，不能确认是哪一个量，不单独保留。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "本次合约酒神技能真空期里，三个交通亭有正在爆条的、有刚爆条的、还有条有一大半的，酒神平A着就可能突然有一个爆条",
+   "verdict": "reject",
+   "reason": "对着录像描述某一刻三个交通亭各自的爆条进度，是一次性读数。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

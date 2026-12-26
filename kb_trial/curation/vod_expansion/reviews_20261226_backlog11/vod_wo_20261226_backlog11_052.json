@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_052",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "204d26f7881877490f3252f11689edfc7128145e277a6bd94ce5cdb57aa382f7",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "缇缇的技能前瞻视频里，左边的杜林酒鬼睡着后死亡，特效上一下传染了两个敌人睡着，和技能描述里的「使周围一名其他敌人」对不上，主播说不知道是什么情况",
+   "verdict": "reject",
+   "reason": "只是看视频特效的观察，主播自己说「不知道是什么情况」，没有结论。上线后传染目标的规则见库内 fc1:索敌-28-6#r0；上线后主播也提过一句「说起来他这个建设的数量也和文案不同」（BV1qArGBPEQ8_p1 3:39:55），但没说实际是几个。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

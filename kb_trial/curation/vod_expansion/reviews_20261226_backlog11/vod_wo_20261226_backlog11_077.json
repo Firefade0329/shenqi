@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_077",
+ "stem": "BV1WKrFBCEQL_p1_35327705131",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:16:05Z",
+ "source_sha256": "d7c5c5b4199ac8589c54d025a52dfb6a732b360f931087d204c33c3e2bf82340",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "在主播这次恐惧实测里，撤退之后看不到恐惧图标，是因为图标被墙的贴图挡住了，不是图标消失（主播先以为消失，随后更正）。",
+   "verdict": "reject",
+   "reason": "一次性的画面现象：这次测试里恐惧图标被墙的贴图挡住，没有给出哪类墙、哪种视角会挡，无法复用。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

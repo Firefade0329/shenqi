@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_055",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "d9187f2c800cff66c5b62a104c29704b05f34d9606d5b554fb631b8561d7978b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "对两个敌人时，缇缇的沉睡不可能在两个敌人之间互相传播达成永控：先解除沉睡的敌人会把后解除的敌人睡住，后解除的敌人就不会解除沉睡",
+   "verdict": "reject",
+   "reason": "上线前的推理，与上线后的说法不同。这里说后解除沉睡的敌人不会解除沉睡、两者不可能互相传播；上线后 BV1qArGBPEQ8_p2 1:35:41 说「一号醒醒来之后会传染给2号 2号醒来之后会传染给一号」，1:35:57 接着说2号10秒醒来后「会再传染回给一号」。后醒的敌人只是推迟到10秒才醒，仍会醒并传染回去。以上线后的说法为准。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

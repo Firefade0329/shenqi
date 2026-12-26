@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_028",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "83cefea01b9b6d961225ba85ab132bdacce2ef37563de9c6ed9aff1d9022aae6",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约的惊蛰通用轴以酒神技能结束为零点，最早一脚踩在-7.2，前提是所有单位在-7.2之前不能消耗任何一层麻痹；如果有单位在-8.4爆条并且抬手，就会在-7.2之前消耗一层麻痹，惊蛰通用轴就乱了",
+   "verdict": "reject",
+   "reason": "-7.2 和 -8.4 是以酒神技能结束为零点的惊蛰踩点，只对这一套轴有用。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "本次合约的惊蛰通用轴里，有一个交通亭的抬手乱了时可以消耗一下血量，有两个单位乱了就会打破牢笼出去",
+   "verdict": "reject",
+   "reason": "只说明这套轴的容错：乱一个可以耗血量，乱两个会打破牢笼。没有牢笼血量和敌人攻击力等条件，不能复用。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

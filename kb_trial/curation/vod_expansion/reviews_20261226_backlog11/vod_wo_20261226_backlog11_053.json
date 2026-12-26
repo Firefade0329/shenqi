@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_053",
+ "stem": "BV17WquBEEdX_p2_35235760100",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:16Z",
+ "source_sha256": "893e719e61140e2d7fc71f277f6befa7709a0088a9f4d13019f7768dbf1610f9",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "对照技能前瞻视频里两次开三技能的时间点，缇缇三技能的回转只能看出来小于等于50秒，得不到准确数值",
+   "verdict": "reject",
+   "reason": "从视频只得到一个上限，主播自己说「什么也看不出来」「小于等于50秒没有什么意义」。上线后已有准确技力（BV1qArGBPEQ8_p1 16:21「旧日绽放37技力」）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

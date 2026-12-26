@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_022",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "da3f81b94dd457646296e6451f8fa9233d2822c9383d029972862131774338b0",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约上路用惊蛰加令二技能补控制的方案里，令要等3号交通亭走出0.2、到右边0.3的部分才能开技能，算上令的前摇，交通亭一定会走到右边的格子，所以每一轮都必须零帧撤牢笼",
+   "verdict": "reject",
+   "reason": "这套轴里开令二技能和撤牢笼的时机，只对本轴有用；撤牢笼的通用做法已由 021 c02 保留。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播当时粗略计算：牢笼控住范围最右边的点再走0.5才会出阻挡半径，大于敌人能走的0.48，所以认为惊蛰加令的方案有解",
+   "verdict": "reject",
+   "reason": "本轴的粗算，已被同场 02:56:08–02:57:28 的重算推翻（约0.5466格，有很小概率走出去）。脱离距离0.7071减随机偏移，库内已有（vod_wo_20261226_backlog03_026:c01）。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

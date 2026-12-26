@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_008",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:49Z",
+ "source_sha256": "4438586708d782b43b6628027333b04adaf3f23fef548ce96cdf4ff6279669c5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "酒神的溅射损伤不看敌人的碰撞箱，主播称为「终点判定」；正常的溅射其实都应该是碰撞箱判定，酒神有点特殊",
+   "verdict": "reject",
+   "reason": "酒神1.3溅射按敌人坐标判定，库内已有（qq_expansion:w000901:c01；「终点判定」指坐标判定，见 fc1:其他-9-1#r3）。新增的「正常的溅射其实都应该是碰撞箱」带「应该」，没有验证，不另收。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "敌人的碰撞箱是0.1",
+   "verdict": "reject",
+   "reason": "与库内 vod_wo_vod_b2_257:c01（普通敌人受击半径0.1格）、qq_expansion:w001507:c01 相同，且本场没有说明是哪一种碰撞箱。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

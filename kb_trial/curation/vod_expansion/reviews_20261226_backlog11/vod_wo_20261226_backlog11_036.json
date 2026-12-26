@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog11_036",
+  "stem": "BV1RopJzsEZn_p1_32365412486",
+  "batch": "20261226_backlog11",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:17:29Z",
+  "source_sha256": "2fb86389bc5ce0eec67cf857e7013a3b97fb216f0d8767c72f7beca6467116e1",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "让我方地面单位生命减少50%的减益，对酒神的牢笼也生效。",
+      "subject": "酒神的牢笼",
+      "condition": "弧光合约，带有我方地面单位生命-50%的减益",
+      "scope": "instance",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "如果后面有三减血 对酒神笼子影响很大 我们有三减血啊 不是地面简写吗 50%减血对牢笼生效的",
+          "t_start": 8794,
+          "t_end": 8809
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "胡光还是得酒神",
+          "t_start": 7159,
+          "t_end": 7176
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "text": "然后这个地面还扣50%血",
+          "t_start": 936,
+          "t_end": 946
+        }
+      ],
+      "reason": "弹幕提到减血会影响酒神的笼子，主播当场确认50%减血对牢笼生效，随后反问「你不知道吗」，语气确定。「地面简写」是「地面减血」的听写错字，依据是同一句的「50%减血」和另一场弧光录播的「这个地面还扣50%血」。库内没有减血减益作用于牢笼的条目。 提交前自查：「地面单位」没写是哪一方。主播讲的是我方地面单位被扣血（BV14VZCB1EJR_p1 15:36 讲我方麦哲伦无人机存活时说「这个地面还扣50%血」）。 交审前依据检查：引文截短：同一行前面就有「对酒神笼子影响很大」，延长后牢笼的归属在引文里就看得到。「弧光合约中」引文没有，条件里已写，移出结论。",
+      "limitations": [
+        "主播口头确认，没有给出牢笼减血前后的血量",
+        "只针对弧光合约的这项减益，别的合约需另行核对"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

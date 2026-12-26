@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_034",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "6051636fd3f52d78c574b3216064733e06c4ca8b6857bb325f8a596463e84641",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "隐匿的敌人可以被阻挡；有隐匿的交通警察没有直接跑向蓝门，是因为被阻挡，不是被拉",
+   "verdict": "reject",
+   "reason": "重复：交通警察隐匿时会被阻挡且不解除隐匿，已有 vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_117:c02；隐匿敌人可以被阻挡，已有 fc1:帧时序与计时器-35-0#r7、vod_wo_vod_b2_690:c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

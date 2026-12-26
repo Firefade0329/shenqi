@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog11_025",
+ "stem": "BV1RopJzsEZn_p1_32365412486",
+ "batch": "20261226_backlog11",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:29Z",
+ "source_sha256": "45dd6844d75d6b9884bece24a0f1395b5488a41444bb7d9d1139038246a1e25c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "所有的仇恨都有仇恨精度，推拉按敌人距离、医疗按血量等也一样；一般是0.1，也有一些是0.001",
+   "verdict": "reject",
+   "reason": "重复且说法已被后来的录播细化：通用仇恨过滤器取0.1、医疗按血量用0.001，已有 fc1:索敌-11-9#r1；距离仇恨按0.1切片见 vod_b2:BV1L4ez6oEcc_p1 的 178:c01。「一般来讲是0.1」与后来的 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_211:c01（除4号和76号过滤器外默认都是0.001）口径不同，以后来逐个过滤器核对过的说法为准。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
