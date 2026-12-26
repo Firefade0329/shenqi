@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->cabdc283d03a07395bab66f82417e70785650b128b7476dcd1e1f3042a5e69d3<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->ce76dd0d73fb49b9208b1667e3df72c9a9dced7bc5e46e08ac179422414b8b93<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -104,8 +104,8 @@
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `cabdc283d03a07395bab66f82417e70785650b128b7476dcd1e1f3042a5e69d3` |
-| 同上（CRLF 工作区口径） | `3df814cd3b21d405454d64c0f10e32f2d0aee0b339ddf99f4621d72f94c43ddb` |
+| `curated_high_quality.json` sha256（LF） | `ce76dd0d73fb49b9208b1667e3df72c9a9dced7bc5e46e08ac179422414b8b93` |
+| 同上（CRLF 工作区口径） | `51ca5d6851be15f705f8ce57c82b9cda800500d447b5f3142c3d7be1b0d36853` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：

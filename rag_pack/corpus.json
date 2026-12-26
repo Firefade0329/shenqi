@@ -81979,11 +81979,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_083:c02",
-   "text": "涉及对象：首次部署时给干员贴符的效果\n触发条件：干员首次部署，出生状态机结束时\n机制：首次部署时给干员贴符的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
+   "text": "涉及对象：界园肉鸽里「首次部署时给干员贴符」的效果\n触发条件：界园肉鸽，并且本局已经有这个贴符效果；干员首次部署\n机制：界园肉鸽里「首次部署时给干员贴符」的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
    "metadata": {
-    "claim": "首次部署时给干员贴符的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
-    "subject": "首次部署时给干员贴符的效果",
-    "condition": "干员首次部署，出生状态机结束时",
+    "claim": "界园肉鸽里「首次部署时给干员贴符」的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
+    "subject": "界园肉鸽里「首次部署时给干员贴符」的效果",
+    "condition": "界园肉鸽，并且本局已经有这个贴符效果；干员首次部署",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -82017,6 +82017,24 @@
       "time": "44:56",
       "t_start": 2696,
       "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果有碎石需要紧一点 但是如果有浮怎么办呢",
+      "time": "56:47",
+      "t_start": 3407,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "有人获得了两个徐汇 然后的话被贴了六个职业",
+      "time": "01:02:17",
+      "t_start": 3737,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -82199,11 +82217,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_097:c01",
-   "text": "涉及对象：便符；受符\n触发条件：全域通用\n机制：界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
+   "text": "涉及对象：便符；受符\n触发条件：界园肉鸽\n机制：界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
    "metadata": {
     "claim": "界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
     "subject": "便符；受符",
-    "condition": "全域通用",
+    "condition": "界园肉鸽",
     "category": "索敌",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -82450,11 +82468,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p2_31429887457:vod_wo_20261226_backlog07_104:c03",
-   "text": "涉及对象：界园「卯」岁时\n触发条件：持有「卯」岁时；被晕的是我方单位\n机制：界园「卯」岁时的效果是有1%的概率晕1秒。",
+   "text": "涉及对象：界园「卯」岁时；我方单位\n触发条件：界园肉鸽，持有「卯」岁时；我方单位造成伤害后\n机制：持有界园「卯」岁时，我方单位自己有1%的概率晕1秒。",
    "metadata": {
-    "claim": "界园「卯」岁时的效果是有1%的概率晕1秒。",
-    "subject": "界园「卯」岁时",
-    "condition": "持有「卯」岁时；被晕的是我方单位",
+    "claim": "持有界园「卯」岁时，我方单位自己有1%的概率晕1秒。",
+    "subject": "界园「卯」岁时；我方单位",
+    "condition": "界园肉鸽，持有「卯」岁时；我方单位造成伤害后",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -82506,6 +82524,24 @@
       "time": "01:10:27",
       "t_start": 4227,
       "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是四层 我方单位造成伤害后有1%概率眩晕一秒",
+      "time": "49:32",
+      "t_start": 2972,
+      "transcript_file": "transcripts_txt/BV1fM8gzQEbo_p1_31319392314.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个1%眩晕真不能要吧",
+      "time": "01:00:39",
+      "t_start": 3639,
+      "transcript_file": "transcripts_txt/BV1fM8gzQEbo_p1_31319392314.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -83011,11 +83047,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_119:c01",
-   "text": "涉及对象：蕾缪安三技能的弹道\n触发条件：universal\n机制：蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
+   "text": "涉及对象：蕾缪安三技能的弹道\n触发条件：蕾缪安使用三技能时\n机制：蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
    "metadata": {
     "claim": "蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
     "subject": "蕾缪安三技能的弹道",
-    "condition": "universal",
+    "condition": "蕾缪安使用三技能时",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -83059,11 +83095,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_120:c01",
-   "text": "涉及对象：电弧的召唤物\n触发条件：召唤物部署时\n机制：电弧的召唤物有落地隐。",
+   "text": "涉及对象：电弧三技能的召唤物\n触发条件：三技能的召唤物部署时\n机制：电弧三技能的召唤物有落地隐。",
    "metadata": {
-    "claim": "电弧的召唤物有落地隐。",
-    "subject": "电弧的召唤物",
-    "condition": "召唤物部署时",
+    "claim": "电弧三技能的召唤物有落地隐。",
+    "subject": "电弧三技能的召唤物",
+    "condition": "三技能的召唤物部署时",
     "category": "部署",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -83347,10 +83383,10 @@
   },
   {
    "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_123:c02",
-   "text": "涉及对象：寻澜的落地放技能\n触发条件：落地即进入技能状态，且技能不取代落地动画\n机制：寻澜这类干员落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
+   "text": "涉及对象：寻澜的一技能\n触发条件：落地即进入技能状态，且技能不取代落地动画\n机制：寻澜的一技能落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
    "metadata": {
-    "claim": "寻澜这类干员落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
-    "subject": "寻澜的落地放技能",
+    "claim": "寻澜的一技能落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
+    "subject": "寻澜的一技能",
     "condition": "落地即进入技能状态，且技能不取代落地动画",
     "category": "部署",
     "scope": "entity_mechanism",
