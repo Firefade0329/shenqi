@@ -35,6 +35,11 @@ def load_timed(path):
     return timed
 
 
+def nearest(hit, t):
+    """同一句话在录播里出现多次时，取离上游时间最近的一行；没有上游时间就取第一行。"""
+    return hit[0] if t is None else min(hit, key=lambda y: abs(y[0] - t))
+
+
 def main():
     cur = json.loads(CURATED.read_text(encoding='utf-8'))
     cache = {}
@@ -63,8 +68,9 @@ def main():
                         body2 = body[len(m.group(0)):].strip()
                         hit = [y for y in timed if body2 and body2[:20] in y[1]]
                         if hit:
-                            q['t_line_label'] = hit[0][2]
-                            q['t_start_line'] = hit[0][0]
+                            line_t, _, line_lab = nearest(hit, t)
+                            q['t_line_label'] = line_lab
+                            q['t_start_line'] = line_t
                             stats['window_located'] += 1
                         else:
                             q['t_line_label'] = lab
@@ -75,7 +81,7 @@ def main():
                 if not hit:
                     stats['unlocated'] += 1
                     continue
-                line_t, _, line_lab = hit[0]
+                line_t, _, line_lab = nearest(hit, ts)
                 q['t_start_upstream'] = ts
                 q['t_start_line'] = line_t
                 q['t_line_label'] = line_lab
