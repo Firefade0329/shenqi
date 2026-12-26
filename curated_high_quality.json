@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2922,
+ "entry_count": 2923,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2922,
+  "released": 2923,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,14 +900,14 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1534,
+  "vod_expansion_reverified": 1535,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 37,
    "20261226_backlog03": 29,
    "20261226_backlog04": 38,
    "20261226_backlog05": 61,
-   "20261226_backlog06": 102,
+   "20261226_backlog06": 103,
    "20261226_backlog07": 55,
    "20261226_backlog08": 13,
    "20261226_backlog09": 25,
@@ -1155,7 +1155,7 @@
  "vod_expansion_manifest_20261226_backlog06": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
   "manifest_status": "approved",
-  "appended": 102,
+  "appended": 103,
   "entry_ids": [
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_002:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_003:c01",
@@ -1164,6 +1164,7 @@
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_007:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_012:c02",
+   "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c02",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c03",
    "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_019:c01",
@@ -169669,6 +169670,196 @@
     "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01",
+   "claim": "望手动部署的棋子造成的伤害不是无来源伤害，伤害来源是棋子本身。",
+   "subject": "望手动部署的棋子",
+   "condition": "望携带二技能或三技能，手动部署的棋子造成伤害时",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "棋子不是无来源 是来源于棋",
+       "t_start": 5962,
+       "t_end": 5973,
+       "t_start_upstream": 5962,
+       "t_start_line": 5962,
+       "t_line_label": "01:39:22"
+      },
+      {
+       "text": "棋子是一个召唤物",
+       "t_start": 5962,
+       "t_end": 5973,
+       "t_start_upstream": 5962,
+       "t_start_line": 5962,
+       "t_line_label": "01:39:22"
+      },
+      {
+       "text": "所以他不是无来源",
+       "t_start": 5973,
+       "t_end": 5987,
+       "t_start_upstream": 5973,
+       "t_start_line": 5973,
+       "t_line_label": "01:39:33"
+      },
+      {
+       "text": "就是来源于其",
+       "t_start": 5987,
+       "t_end": 5998,
+       "t_start_upstream": 5987,
+       "t_start_line": 5987,
+       "t_line_label": "01:39:47"
+      },
+      {
+       "text": "那这自己下的棋对不会被反伤 你手放下去都不会被反伤",
+       "t_start": 6035,
+       "t_end": 6051,
+       "t_start_upstream": 6035,
+       "t_start_line": 6035,
+       "t_line_label": "01:40:35"
+      }
+     ],
+     "_upstream_quote": "棋子不是无来源 是来源于棋"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "诶看到他这边望哥用的是二技能",
+       "t_start": 4557,
+       "t_end": 4568,
+       "t_start_upstream": 4557,
+       "t_start_line": 4557,
+       "t_line_label": "01:15:57"
+      }
+     ],
+     "_upstream_quote": "诶看到他这边望哥用的是二技能"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "下子是来源于棋子 但是棋子是装置不会被反伤",
+       "t_start": 4596,
+       "t_end": 4611,
+       "t_start_upstream": 4596,
+       "t_start_line": 4596,
+       "t_line_label": "01:16:36"
+      }
+     ],
+     "_upstream_quote": "下子是来源于棋子 但是棋子是装置不会被反伤"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p2_39372785252",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "其实号角哥太早关技能就会使得这边的望哥 他这个棋子剩的就只剩三个 他是要根据最后的弹药去转化成棋子",
+       "t_start": 5760,
+       "t_end": 5770,
+       "t_start_upstream": 5760,
+       "t_start_line": 5760,
+       "t_line_label": "01:36:00"
+      }
+     ],
+     "_upstream_quote": "其实号角哥太早关技能就会使得这边的望哥 他这个棋子剩的就只剩三个 他是要根据最后的弹药去转化成棋子"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "望的第一天赋 柱子也会在三技能期间得到强化 这时就是技能的弹药发挥作用的时候了",
+       "t_start": 10546,
+       "t_end": 10552,
+       "t_start_upstream": 10546,
+       "t_start_line": 10546,
+       "t_line_label": "02:55:46"
+      }
+     ],
+     "_upstream_quote": "望的第一天赋 柱子也会在三技能期间得到强化 这时就是技能的弹药发挥作用的时候了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+    "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog06",
+    "stem": "BV1Q1jo6dEG8_p2_39372785252",
+    "workorder_id": "vod_wo_20261226_backlog06_015",
+    "trial_doc_id": "vod_wo_20261226_backlog06_015",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog06.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：主播边看比赛边回弹幕，在 01:39:22 到 01:39:47 连说三次不是无来源、来源于棋子，语气确定；01:37:35 也当场改正解说的「无来源」。原来判 pending 是因为和库内一技能的说法矛盾，本条把一技能排除在外后不再冲突。「那段场上用的是二技能」只对 01:15:57 前后成立，01:36:00 的望带的是有弹药的三技能，所以条件写二、三技能。和 015/c02（不吃反伤）、015/c03（跟棋来源）不重复。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：主播边看比赛边回弹幕，在 01:39:22 到 01:39:47 连说三次不是无来源、来源于棋子，语气确定；01:37:35 也当场改正解说的「无来源」。原来判 pending 是因为和库内一技能的说法矛盾，本条把一技能排除在外后不再冲突。「那段场上用的是二技能」只对 01:15:57 前后成立，01:36:00 的望带的是有弹药的三技能，所以条件写二、三技能。和 015/c02（不吃反伤）、015/c03（跟棋来源）不重复。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog06：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/vod_wo_20261226_backlog06_015.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog06.json",
     "reviewer_model": "claude-opus-5-6"
    }

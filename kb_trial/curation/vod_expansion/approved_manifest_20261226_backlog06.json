@@ -2,7 +2,7 @@
   "schema": "vod-expansion-approved-1.0",
   "batch": "20261226_backlog06",
   "status": "approved",
-  "entry_count": 102,
+  "entry_count": 103,
   "source": {
     "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog06/",
     "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog06/",
@@ -328,6 +328,83 @@
       "evidence_sha256": "5403f81dc235cb1f88359740094067108ce6c16686fbce07112e8979bab05e94",
       "reviewer_model": "claude-opus-5-6",
       "reason": "比赛解说把洞内隐藏敌人不杀也能结束说成“不记在敌人数里”，主播当场纠正后给出这句结论。「非死亡目标」按上一句「这个叫非首要目标」订正。库内 vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_005:c01 只是鸭速公路空车的个例，没有这条区分。 交审前依据检查：引文里只有误识的「非死亡目标」，「非首要目标」只在同场佐证里；补进引文，读引文就能对上。 最后一轮检查：条件只写了一个英文词「universal」，那是范围，不是条件。"
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog06_015",
+      "batch": "20261226_backlog06",
+      "stem": "BV1Q1jo6dEG8_p2_39372785252",
+      "local_id": "c01",
+      "claim": "望手动部署的棋子造成的伤害不是无来源伤害，伤害来源是棋子本身。",
+      "subject": "望手动部署的棋子",
+      "condition": "望携带二技能或三技能，手动部署的棋子造成伤害时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-06-24",
+      "source_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "evidence": [
+        {
+          "text": "棋子不是无来源 是来源于棋",
+          "t_start": 5962,
+          "t_end": 5973
+        },
+        {
+          "text": "棋子是一个召唤物",
+          "t_start": 5962,
+          "t_end": 5973
+        },
+        {
+          "text": "所以他不是无来源",
+          "t_start": 5973,
+          "t_end": 5987
+        },
+        {
+          "text": "就是来源于其",
+          "t_start": 5987,
+          "t_end": 5998
+        },
+        {
+          "text": "那这自己下的棋对不会被反伤 你手放下去都不会被反伤",
+          "t_start": 6035,
+          "t_end": 6051
+        }
+      ],
+      "evidence_sha256": "da3eae60815611d3e8283ada66bea9594ca67de259d8bf1b130a0ac81badd20c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：主播边看比赛边回弹幕，在 01:39:22 到 01:39:47 连说三次不是无来源、来源于棋子，语气确定；01:37:35 也当场改正解说的「无来源」。原来判 pending 是因为和库内一技能的说法矛盾，本条把一技能排除在外后不再冲突。「那段场上用的是二技能」只对 01:15:57 前后成立，01:36:00 的望带的是有弹药的三技能，所以条件写二、三技能。和 015/c02（不吃反伤）、015/c03（跟棋来源）不重复。",
+      "corroboration": [
+        {
+          "stem": "BV1Q1jo6dEG8_p2_39372785252",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+          "recorded_at": "2026-06-24",
+          "text": "诶看到他这边望哥用的是二技能",
+          "t_start": 4557,
+          "t_end": 4568
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p2_39372785252",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+          "recorded_at": "2026-06-24",
+          "text": "下子是来源于棋子 但是棋子是装置不会被反伤",
+          "t_start": 4596,
+          "t_end": 4611
+        },
+        {
+          "stem": "BV1Q1jo6dEG8_p2_39372785252",
+          "source_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+          "recorded_at": "2026-06-24",
+          "text": "其实号角哥太早关技能就会使得这边的望哥 他这个棋子剩的就只剩三个 他是要根据最后的弹药去转化成棋子",
+          "t_start": 5760,
+          "t_end": 5770
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p1_35969370675",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+          "recorded_at": "2026-02-11",
+          "text": "望的第一天赋 柱子也会在三技能期间得到强化 这时就是技能的弹药发挥作用的时候了",
+          "t_start": 10546,
+          "t_end": 10552
+        }
+      ]
     },
     {
       "workorder_id": "vod_wo_20261226_backlog06_015",

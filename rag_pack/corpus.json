@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2922,
+ "count": 2923,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -75734,6 +75734,105 @@
       "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_015:c01",
+   "text": "涉及对象：望手动部署的棋子\n触发条件：望携带二技能或三技能，手动部署的棋子造成伤害时\n机制：望手动部署的棋子造成的伤害不是无来源伤害，伤害来源是棋子本身。",
+   "metadata": {
+    "claim": "望手动部署的棋子造成的伤害不是无来源伤害，伤害来源是棋子本身。",
+    "subject": "望手动部署的棋子",
+    "condition": "望携带二技能或三技能，手动部署的棋子造成伤害时",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-06-24",
+    "source_url": "https://www.bilibili.com/video/BV1Q1jo6dEG8?p=2&t=5962",
+    "quotes": [
+     {
+      "text": "棋子不是无来源 是来源于棋",
+      "time": "01:39:22",
+      "t_start": 5962,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "棋子是一个召唤物",
+      "time": "01:39:22",
+      "t_start": 5962,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以他不是无来源",
+      "time": "01:39:33",
+      "t_start": 5973,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是来源于其",
+      "time": "01:39:47",
+      "t_start": 5987,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那这自己下的棋对不会被反伤 你手放下去都不会被反伤",
+      "time": "01:40:35",
+      "t_start": 6035,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "诶看到他这边望哥用的是二技能",
+      "time": "01:15:57",
+      "t_start": 4557,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "下子是来源于棋子 但是棋子是装置不会被反伤",
+      "time": "01:16:36",
+      "t_start": 4596,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "其实号角哥太早关技能就会使得这边的望哥 他这个棋子剩的就只剩三个 他是要根据最后的弹药去转化成棋子",
+      "time": "01:36:00",
+      "t_start": 5760,
+      "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p2_39372785252.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "望的第一天赋 柱子也会在三技能期间得到强化 这时就是技能的弹药发挥作用的时候了",
+      "time": "02:55:46",
+      "t_start": 10546,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"

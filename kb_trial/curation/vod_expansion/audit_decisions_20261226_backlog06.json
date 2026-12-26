@@ -3,7 +3,7 @@
   "schema": "vod-expansion-audit-1.0",
   "workorders_total": 154,
   "decisions_count": 250,
-  "keep_count": 102,
+  "keep_count": 103,
   "errors": [],
   "decisions": [
     {
@@ -203,6 +203,19 @@
     },
     {
       "workorder": "vod_wo_20261226_backlog06_015",
+      "local_id": "c01",
+      "stem": "BV1Q1jo6dEG8_p2_39372785252",
+      "verdict": "keep",
+      "claim": "望手动部署的棋子造成的伤害不是无来源伤害，伤害来源是棋子本身。",
+      "subject": "望手动部署的棋子",
+      "condition": "望携带二技能或三技能，手动部署的棋子造成伤害时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "补审（2026-12-26，由没参与过抽取和初审的子代理重审）：主播边看比赛边回弹幕，在 01:39:22 到 01:39:47 连说三次不是无来源、来源于棋子，语气确定；01:37:35 也当场改正解说的「无来源」。原来判 pending 是因为和库内一技能的说法矛盾，本条把一技能排除在外后不再冲突。「那段场上用的是二技能」只对 01:15:57 前后成立，01:36:00 的望带的是有弹药的三技能，所以条件写二、三技能。和 015/c02（不吃反伤）、015/c03（跟棋来源）不重复。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog06_015",
       "local_id": "c02",
       "stem": "BV1Q1jo6dEG8_p2_39372785252",
       "verdict": "keep",
@@ -226,14 +239,6 @@
       "category": "伤害结算",
       "reviewer_model": "claude-opus-5-6",
       "reason": "「根子」「庚子」是「跟子」的误识。主播在 1:16:36 和 1:39:58 两次给出同样的说法，并与棋子对照。库内 vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_004:c01 只说望的假棋属于静止弹道，没有写伤害来源。 （与第五批统一写作「跟棋」，引文保持原样。） 交审前依据检查：「来源是望本人」的原话「来源于网人很多」（网人即望本人）在同一行被截掉；「跟棋」是主播叫法，未注明。"
-    },
-    {
-      "workorder": "vod_wo_20261226_backlog06_015",
-      "local_id": "c01",
-      "stem": "BV1Q1jo6dEG8_p2_39372785252",
-      "verdict": "pending",
-      "reason": "主播说望的棋子「不是无来源 是来源于棋」。库内 qq_expansion:w001983:c02（群聊，2026-09-08）说望一技能棋子的伤害以无来源形式施加（原文「快进到望一技能棋子无来源」「一技能还真是无来源了吧」），两者在一技能上矛盾，本场主播没有限定技能。主播更早在 BV1yaFXz3EYN_p2 31:12、33:05 还说过伤害来源是望。缺：各技能棋子伤害的来源字段，或分技能实测。不吃反伤的部分由 c02 保留。",
-      "reviewer_model": "claude-opus-5-6"
     },
     {
       "workorder": "vod_wo_20261226_backlog06_016",
@@ -2417,8 +2422,8 @@
       "workorder": "vod_wo_20261226_backlog06_148",
       "local_id": "c01",
       "stem": "BV1iFjS65EUs_p9_39345131450",
-      "verdict": "pending",
-      "reason": "「意淫三」「一银三」应是伊内丝三技能。本条说抬手触发看碰撞箱、弹道不看；qq_expansion:w000729:c02 说「伊内斯不管是影哨，攻击范围，3技能弹道都是要看碰撞的」，两者相反。缺：实测三技能弹道能否打到碰撞箱相交、坐标不在格内的敌人。",
+      "verdict": "reject",
+      "reason": "补审（2026-12-26）：与 qq_expansion:w001194:c03 说的是同一件事（能不能抬手看碰撞，选弹道方向看格判），不另立新卡；这段录播引文已由修订批次 20261227_small_fixes 补进旧卡，并点明技能名。原来判 pending 是把主语读成伊内丝三技能；qq_expansion:w000729:c02 讲的是伊内丝，两条不矛盾。",
       "reviewer_model": "claude-opus-5-6"
     },
     {
