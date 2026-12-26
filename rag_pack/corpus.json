@@ -34402,11 +34402,11 @@
   },
   {
    "id": "qq_expansion:w001194:c03",
-   "text": "涉及对象：银灰技能的能不能a判定与弹道角度判定（「银灰」来自同线程另一发言者，不在判定句本身）\n触发条件：另一发言者所述「范围里有敌人但敌人不在范围的地块里，大概这样」\n机制：该技能能不能a是碰撞判定，找人选择弹道的角度是格判（技能名原文未点名；「找人」按原字保留）。「银灰」二字不在这句里，来自同线程另一发言者「银灰的这个技能是中点判定来着」；该句写的是「中点判定」，只作先行词，不能当成「格判」的依据，且不是同一人的自我修正。",
+   "text": "涉及对象：凛御银灰三技能的抬手触发判定与弹道方向判定\n触发条件：凛御银灰三技能期间攻击时\n机制：凛御银灰三技能能不能抬手攻击是碰撞判定，找人选择弹道的角度是格判。",
    "metadata": {
-    "claim": "该技能能不能a是碰撞判定，找人选择弹道的角度是格判（技能名原文未点名；「找人」按原字保留）。「银灰」二字不在这句里，来自同线程另一发言者「银灰的这个技能是中点判定来着」；该句写的是「中点判定」，只作先行词，不能当成「格判」的依据，且不是同一人的自我修正。",
-    "subject": "银灰技能的能不能a判定与弹道角度判定（「银灰」来自同线程另一发言者，不在判定句本身）",
-    "condition": "另一发言者所述「范围里有敌人但敌人不在范围的地块里，大概这样」",
+    "claim": "凛御银灰三技能能不能抬手攻击是碰撞判定，找人选择弹道的角度是格判。",
+    "subject": "凛御银灰三技能的抬手触发判定与弹道方向判定",
+    "condition": "凛御银灰三技能期间攻击时",
     "category": "索敌",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -34450,6 +34450,30 @@
       "transcript_file": null,
       "window_id": "w001194",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "一银三不是完全格判啊 他那个攻击呃 抬手的触发是看碰撞箱的 只是他那个决定往哪个方向射",
+      "time": "04:07",
+      "t_start": 247,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "弹道是不看碰撞箱的",
+      "time": "04:25",
+      "t_start": 265,
+      "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "原卡片没有点明是哪个技能，结论里留着整理时的备注。BV1iFjS65EUs P9 04:07–04:25（2026-06-22）主播说的是同一件事：抬手的触发看碰撞箱，决定往哪个方向射弹道不看碰撞箱。字幕「一银三」和上一句的「意淫三」是「异银三」（凛御银灰三技能）的同音错字：同一段伊内丝写作「伊内斯」（03:27），主播还说有抬手的是她的二技能和普攻；凛御银灰三技能期间的攻击改为朝目标方向发射弹道（PRTS，网页资料，不是录播原话）。把技能名写进结论，补上录播引文，候选 20261226_backlog06 工单 148/c01 不再另立新卡。群聊里更早的两句说的是「中点判定」，后来的一句改说「格判」（见库内这张卡片的审读回执），结论取后来的说法；原有引文都保留。录播和群聊都没有实测。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -36925,11 +36949,11 @@
   },
   {
    "id": "qq_expansion:w000595:c01",
-   "text": "涉及对象：落地隐身结束与可开技能帧的对应关系\n触发条件：未限定\n机制：能开技能的时间就是落地隐身结束切换的那一帧。",
+   "text": "涉及对象：落地隐匿结束与可开技能帧的对应关系\n触发条件：部署阶段不能被手动开技能打断的单位，例如维什戴尔三技能；很多其他单位在落地隐匿期间就可以开技能\n机制：部署阶段不能被手动开技能打断的单位，能开技能的时间就是落地隐匿结束切换的那一帧。",
    "metadata": {
-    "claim": "能开技能的时间就是落地隐身结束切换的那一帧。",
-    "subject": "落地隐身结束与可开技能帧的对应关系",
-    "condition": "未限定",
+    "claim": "部署阶段不能被手动开技能打断的单位，能开技能的时间就是落地隐匿结束切换的那一帧。",
+    "subject": "落地隐匿结束与可开技能帧的对应关系",
+    "condition": "部署阶段不能被手动开技能打断的单位，例如维什戴尔三技能；很多其他单位在落地隐匿期间就可以开技能",
     "category": "帧时序",
     "scope": "general_mechanism",
     "scope_zh": "general_mechanism",
@@ -36957,6 +36981,39 @@
       "transcript_file": null,
       "window_id": "w000595",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "落地隐期间可以开技能 除非像EW那样特殊 给设置了一下",
+      "time": "13:28",
+      "t_start": 808,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "[表情]这个很显然吧，ew3技能就是个很好的例子，部署状态机不能手动开技能打断",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001576",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是对于很多其他单位部署状态机就可以手动打断",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001576",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "原卡片没有限定单位，和 qq_expansion:w001576:c02「很多其他单位的部署状态机可以被手动开技能打断」以及主播的话相反：BV1rchxziEgz P4 13:28「落地隐期间可以开技能 除非像EW那样特殊 给设置了一下」（2025-08-01，EW 即维什戴尔）。这条只对部署阶段不能被打断的单位成立，补上条件。原来的群聊没有点名是哪个单位，这个限定是对照上面两处得出的。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -36964,11 +37021,11 @@
   },
   {
    "id": "qq_expansion:w000595:c02",
-   "text": "涉及对象：常规落地隐身时长与可开技能帧\n触发条件：落地隐为 30 帧的情形\n机制：30 帧落地隐时，31 帧可以开技能。",
+   "text": "涉及对象：落地隐匿时长与可开技能帧\n触发条件：落地隐匿为30帧；部署阶段不能被手动开技能打断的单位，例如维什戴尔三技能\n机制：部署阶段不能被手动开技能打断的单位，落地隐匿为30帧的，31帧时可以开技能。",
    "metadata": {
-    "claim": "30 帧落地隐时，31 帧可以开技能。",
-    "subject": "常规落地隐身时长与可开技能帧",
-    "condition": "落地隐为 30 帧的情形",
+    "claim": "部署阶段不能被手动开技能打断的单位，落地隐匿为30帧的，31帧时可以开技能。",
+    "subject": "落地隐匿时长与可开技能帧",
+    "condition": "落地隐匿为30帧；部署阶段不能被手动开技能打断的单位，例如维什戴尔三技能",
     "category": "帧时序",
     "scope": "general_mechanism",
     "scope_zh": "general_mechanism",
@@ -36996,6 +37053,39 @@
       "transcript_file": null,
       "window_id": "w000595",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "落地隐期间可以开技能 除非像EW那样特殊 给设置了一下",
+      "time": "13:28",
+      "t_start": 808,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "[表情]这个很显然吧，ew3技能就是个很好的例子，部署状态机不能手动开技能打断",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001576",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是对于很多其他单位部署状态机就可以手动打断",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001576",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "原卡片没有限定单位，和 qq_expansion:w001576:c02「很多其他单位的部署状态机可以被手动开技能打断」以及主播的话相反：BV1rchxziEgz P4 13:28「落地隐期间可以开技能 除非像EW那样特殊 给设置了一下」（2025-08-01，EW 即维什戴尔）。这条只对部署阶段不能被打断的单位成立，补上条件。原来的群聊没有点名是哪个单位，这个限定是对照上面两处得出的。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -85023,11 +85113,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
-   "text": "涉及对象：电弧的召唤物\n触发条件：电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物\n机制：电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+   "text": "涉及对象：界园肉鸽里电弧的召唤物\n触发条件：界园肉鸽；电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物\n机制：界园肉鸽里，电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
    "metadata": {
-    "claim": "电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
-    "subject": "电弧的召唤物",
-    "condition": "电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物",
+    "claim": "界园肉鸽里，电弧的模组还没生效时（第一帧）就部署召唤物，这次部署不会触发模组的减再部署，召唤物的再部署时间不会减半。",
+    "subject": "界园肉鸽里电弧的召唤物",
+    "condition": "界园肉鸽；电弧带有减再部署的模组；在电弧落地后的第一帧、模组生效之前部署召唤物",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -85107,6 +85197,12 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了适用范围：减再部署的模组效果只在集成战略「岁的界园志异」里生效（PRTS 电弧页，网页资料，不是录播原话），这场打的正是界园。写法与 vod_wo_20261226_backlog13_023:c01 一致。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -107296,11 +107392,11 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_024:c01",
-   "text": "涉及对象：梁生关卡左侧的三个车\n触发条件：在梁生关卡中\n机制：在梁生关卡中，左侧三个车的出生帧为 0、2、4（逐字稿转录记为“024”，不应理解为单指第 24 帧）。",
+   "text": "涉及对象：为崖作伥左侧的三辆车（有“岁躯”时）\n触发条件：为崖作伥（主播叫「为崖」）；有“岁躯”时\n机制：为崖作伥里有“岁躯”时，左侧三辆车的出生帧为 0、2、4。",
    "metadata": {
-    "claim": "在梁生关卡中，左侧三个车的出生帧为 0、2、4（逐字稿转录记为“024”，不应理解为单指第 24 帧）。",
-    "subject": "梁生关卡左侧的三个车",
-    "condition": "在梁生关卡中",
+    "claim": "为崖作伥里有“岁躯”时，左侧三辆车的出生帧为 0、2、4。",
+    "subject": "为崖作伥左侧的三辆车（有“岁躯”时）",
+    "condition": "为崖作伥（主播叫「为崖」）；有“岁躯”时",
     "category": "帧时序/出怪顺序",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -107320,6 +107416,21 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "有碎角的时候 这是024",
+      "time": "34:39",
+      "t_start": 2079,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「梁生」是玩家的名字，不是关卡：0:46「就这个图 梁生这个碎角」，31:35 讲完他那一把后接着说「再看一下普通的为崖」（字幕「威亚」）。33:20、34:39 说明刚才那一把有碎角，有碎角时是 0、2、4，没有碎角时是 1、0、3。同一录播的 vod_wo_vod_b1_029:c01 已写成为崖。「碎角」是敌人“岁躯”的听写错字：55:41 说它「击杀不计数」，PRTS 上为崖作伥会出现的这个敌人也不计入击杀数。「为崖」是关卡「为崖作伥」的简称（名称和敌人为网页资料，不是录播原话）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -107327,11 +107438,11 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_024:c02",
-   "text": "涉及对象：梁生关卡右上角右侧的教练\n触发条件：在梁生关卡中\n机制：在梁生关卡中，右上角右侧的教练出生帧为 3。",
+   "text": "涉及对象：为崖作伥右上角右侧的教练（有“岁躯”时）\n触发条件：为崖作伥（主播叫「为崖」）；有“岁躯”时\n机制：为崖作伥里有“岁躯”时，右上角右侧的教练出生帧为 3。",
    "metadata": {
-    "claim": "在梁生关卡中，右上角右侧的教练出生帧为 3。",
-    "subject": "梁生关卡右上角右侧的教练",
-    "condition": "在梁生关卡中",
+    "claim": "为崖作伥里有“岁躯”时，右上角右侧的教练出生帧为 3。",
+    "subject": "为崖作伥右上角右侧的教练（有“岁躯”时）",
+    "condition": "为崖作伥（主播叫「为崖」）；有“岁躯”时",
     "category": "帧时序/出怪顺序",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -107351,6 +107462,21 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "有碎角的时候 这是024 这个是三",
+      "time": "34:39",
+      "t_start": 2079,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "同 vod_wo_vod_b1_024:c01：「梁生」是玩家的名字，这一把是带碎角的为崖。「碎角」是敌人“岁躯”的听写错字：55:41 说它「击杀不计数」，PRTS 上为崖作伥会出现的这个敌人也不计入击杀数。「为崖」是关卡「为崖作伥」的简称（名称和敌人为网页资料，不是录播原话）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -107605,11 +107731,11 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_029:c01",
-   "text": "涉及对象：为崖关卡中从上到下编号依次为3、2、1的怪\n触发条件：有碎角\n机制：为崖关卡中，有碎角时，从上到下编号依次为3、2、1的怪出生帧依次为0、2、4帧。",
+   "text": "涉及对象：为崖作伥关卡中从上到下编号依次为3、2、1的怪\n触发条件：为崖作伥（主播叫「为崖」）；有“岁躯”时\n机制：为崖作伥里有“岁躯”时，从上到下编号依次为3、2、1的怪出生帧依次为0、2、4帧。",
    "metadata": {
-    "claim": "为崖关卡中，有碎角时，从上到下编号依次为3、2、1的怪出生帧依次为0、2、4帧。",
-    "subject": "为崖关卡中从上到下编号依次为3、2、1的怪",
-    "condition": "有碎角",
+    "claim": "为崖作伥里有“岁躯”时，从上到下编号依次为3、2、1的怪出生帧依次为0、2、4帧。",
+    "subject": "为崖作伥关卡中从上到下编号依次为3、2、1的怪",
+    "condition": "为崖作伥（主播叫「为崖」）；有“岁躯”时",
     "category": "帧时序",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -107635,6 +107761,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：关卡「维亚」应为「为崖」。原文 BV1cmaa6VEPR_p1 31:19、37:00 字幕写「维亚」，31:35 写「威亚」；写法依据录播标题 BV1iFjS65EUs「…结束讲为崖」和 BV1Q1jo6dEG8「先看仙术杯，结束讲为崖」。实体表不收关卡名。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「碎角」是敌人“岁躯”的听写错字：55:41 说它「击杀不计数」，PRTS 上为崖作伥会出现的这个敌人也不计入击杀数。「为崖」是关卡「为崖作伥」的简称（名称和敌人为网页资料，不是录播原话）。与 vod_wo_vod_b1_024:c01 是同一件事。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -115575,10 +115705,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
-   "text": "涉及对象：剩余的信息前的镜头\n触发条件：在黑流树海地图中\n机制：在黑流树海地图中，「剩余的信息前的镜头」只会出现在第1、2、4层；第1层有1到2个，第2层固定为2个，第4层为3个。",
+   "text": "涉及对象：险路尽头节点\n触发条件：在黑流树海地图中\n机制：在黑流树海地图中，险路尽头节点只会出现在第1、2、4层；第1层有1到2个，第2层固定为2个，第4层为3个。",
    "metadata": {
-    "claim": "在黑流树海地图中，「剩余的信息前的镜头」只会出现在第1、2、4层；第1层有1到2个，第2层固定为2个，第4层为3个。",
-    "subject": "剩余的信息前的镜头",
+    "claim": "在黑流树海地图中，险路尽头节点只会出现在第1、2、4层；第1层有1到2个，第2层固定为2个，第4层为3个。",
+    "subject": "险路尽头节点",
     "condition": "在黑流树海地图中",
     "category": "地图生成/构造",
     "scope": "instance",
@@ -115626,6 +115756,10 @@
      {
       "date": "2026-12-26",
       "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:36:43-1:36:47 旁白，重复处是回放，「评论中我们也放下了一张」为视频作者口吻。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「剩余的信息前的镜头」是「剩余的险路尽头」的听写错字：同一段 01:36:13「显露尽头」、01:36:57「小路尽头」说的都是险路尽头节点，同一工单相邻的 vod_wo_vod_b2_035:c01 已这样写。「剩余的」属于前一句「倒推出剩余的信息」（1:36:37），是字幕断行带过来的，一并去掉；改完与 vod_wo_vod_b2_035:c01 内容相同。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -135220,10 +135354,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_398:c02",
-   "text": "涉及对象：践行者\n触发条件：universal\n机制：敌人“践行者”的防御力为800。",
+   "text": "涉及对象：泥岩小队践行者（主播叫「践行者」）\n触发条件：universal\n机制：敌人泥岩小队践行者（主播叫「践行者」）的防御力为800。",
    "metadata": {
-    "claim": "敌人“践行者”的防御力为800。",
-    "subject": "践行者",
+    "claim": "敌人泥岩小队践行者（主播叫「践行者」）的防御力为800。",
+    "subject": "泥岩小队践行者（主播叫「践行者」）",
     "condition": "universal",
     "category": "伤害结算",
     "scope": "entity_mechanism",
@@ -135244,6 +135378,12 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「践行者」是敌人「泥岩小队践行者」的简称：主播说它防御 800、生命 1 万、有屏障时 1 万 5（49:02、P2 01:04:39、01:26:08），与 PRTS 该敌人的数值一致（网页资料，不是录播原话）。写全名，免得和干员见行者混淆。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -136613,10 +136753,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_447:c01",
-   "text": "涉及对象：践行者\n触发条件：universal\n机制：践行者的防御力为800，生命值为10000。",
+   "text": "涉及对象：泥岩小队践行者（主播叫「践行者」）\n触发条件：universal\n机制：泥岩小队践行者的防御力为800，生命值为10000。",
    "metadata": {
-    "claim": "践行者的防御力为800，生命值为10000。",
-    "subject": "践行者",
+    "claim": "泥岩小队践行者的防御力为800，生命值为10000。",
+    "subject": "泥岩小队践行者（主播叫「践行者」）",
     "condition": "universal",
     "category": "敌人属性",
     "scope": "entity_mechanism",
@@ -136647,16 +136787,22 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「践行者」是敌人「泥岩小队践行者」的简称：主播说它防御 800、生命 1 万、有屏障时 1 万 5（49:02、P2 01:04:39、01:26:08），与 PRTS 该敌人的数值一致（网页资料，不是录播原话）。写全名，免得和干员见行者混淆。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_453:c01",
-   "text": "涉及对象：践行者\n触发条件：该践行者处于屏障存在状态\n机制：践行者在屏障存在时，生命上限提升至15000。",
+   "text": "涉及对象：泥岩小队践行者（主播叫「践行者」）\n触发条件：该泥岩小队践行者处于屏障存在状态\n机制：泥岩小队践行者在屏障存在时，生命上限提升至15000。",
    "metadata": {
-    "claim": "践行者在屏障存在时，生命上限提升至15000。",
-    "subject": "践行者",
-    "condition": "该践行者处于屏障存在状态",
+    "claim": "泥岩小队践行者在屏障存在时，生命上限提升至15000。",
+    "subject": "泥岩小队践行者（主播叫「践行者」）",
+    "condition": "该泥岩小队践行者处于屏障存在状态",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -136692,6 +136838,12 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「践行者」是敌人「泥岩小队践行者」的简称：主播说它防御 800、生命 1 万、有屏障时 1 万 5（49:02、P2 01:04:39、01:26:08），与 PRTS 该敌人的数值一致（网页资料，不是录播原话）。写全名，免得和干员见行者混淆。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -137800,11 +137952,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
-   "text": "涉及对象：克莱门莎的减伤天赋\n触发条件：克莱门莎部署后；伤害来源敌人位于其身前（按部署朝向判定），包括被其阻挡的敌人\n机制：克莱门莎部署后，依据部署朝向位于其身前的敌人（包括被其阻挡的敌人）对克莱门莎造成的物理和法术伤害降低40。",
+   "text": "涉及对象：克莱门莎的减伤天赋\n触发条件：克莱门莎部署后，没有潜能加成；伤害来源敌人位于其身前（按部署朝向判定），包括被其阻挡的敌人\n机制：克莱门莎部署后，依据部署朝向位于其身前的敌人（包括被其阻挡的敌人）对克莱门莎造成的物理和法术伤害都会降低：主播推算一般降低30%，伤害来自海怪时降低50%。",
    "metadata": {
-    "claim": "克莱门莎部署后，依据部署朝向位于其身前的敌人（包括被其阻挡的敌人）对克莱门莎造成的物理和法术伤害降低40。",
+    "claim": "克莱门莎部署后，依据部署朝向位于其身前的敌人（包括被其阻挡的敌人）对克莱门莎造成的物理和法术伤害都会降低：主播推算一般降低30%，伤害来自海怪时降低50%。",
     "subject": "克莱门莎的减伤天赋",
-    "condition": "克莱门莎部署后；伤害来源敌人位于其身前（按部署朝向判定），包括被其阻挡的敌人",
+    "condition": "克莱门莎部署后，没有潜能加成；伤害来源敌人位于其身前（按部署朝向判定），包括被其阻挡的敌人",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -137840,12 +137992,34 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p3_42516023078.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "应该是30和50减少",
+      "time": "01:35:18",
+      "t_start": 5718,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p3_42516023078.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个50指的是海怪的 是那个正常30 然后面对海怪50",
+      "time": "15:03",
+      "t_start": 903,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「降低40」的40不是主播报的数：1:15–1:18 反复放的是同一段技能介绍，其他几遍都停在「都会降低」，只有 1:18:46 这一行后面粘上了别的话。主播在 P4 15:03 说的是正常30、面对海怪50，PRTS 精二基础值也是 30% 和 50%（网页资料，不是录播原话）。去掉这个数。换成主播自己推算的数。第二天赋吃到潜能后是35%和55%（PRTS，网页资料），所以条件补「没有潜能加成」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -138529,11 +138703,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_511:c01",
-   "text": "涉及对象：具有30发轰炸的机制中的30发轰炸\n触发条件：触发该30发轰炸时\n机制：在具有30发轰炸的机制中，30发轰炸必定全部发生在爆条之后。",
+   "text": "涉及对象：克莱门莎三技能「与海为敌」的30发轰炸\n触发条件：克莱门莎三技能的弹药全部消耗掉\n机制：克莱门莎三技能打完全部弹药的30发轰炸，必定都打在爆条之后。",
    "metadata": {
-    "claim": "在具有30发轰炸的机制中，30发轰炸必定全部发生在爆条之后。",
-    "subject": "具有30发轰炸的机制中的30发轰炸",
-    "condition": "触发该30发轰炸时",
+    "claim": "克莱门莎三技能打完全部弹药的30发轰炸，必定都打在爆条之后。",
+    "subject": "克莱门莎三技能「与海为敌」的30发轰炸",
+    "condition": "克莱门莎三技能的弹药全部消耗掉",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -138561,6 +138735,21 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
+      "time": "10:13",
+      "t_start": 613,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "这一段（P4 0:00–12:50）从头到尾在给克莱门莎三技能「与海为敌」排理想总伤：十发弹药、30发轰炸、普攻2.35倍，原卡片把主语写丢了或写错了。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -138568,11 +138757,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
-   "text": "涉及对象：轰炸机制\n触发条件：轰炸造成伤害时\n机制：轰炸机制造成的物理伤害按3倍结算，元素伤害按2.5倍结算。",
+   "text": "涉及对象：克莱门莎三技能「与海为敌」的轰炸\n触发条件：克莱门莎三技能专精三；轰炸造成伤害时\n机制：克莱门莎三技能的每次轰炸造成相当于攻击力3倍的物理伤害和攻击力2.5倍的元素伤害。",
    "metadata": {
-    "claim": "轰炸机制造成的物理伤害按3倍结算，元素伤害按2.5倍结算。",
-    "subject": "轰炸机制",
-    "condition": "轰炸造成伤害时",
+    "claim": "克莱门莎三技能的每次轰炸造成相当于攻击力3倍的物理伤害和攻击力2.5倍的元素伤害。",
+    "subject": "克莱门莎三技能「与海为敌」的轰炸",
+    "condition": "克莱门莎三技能专精三；轰炸造成伤害时",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -138592,6 +138781,21 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "也就是可以直接按照30×1030乘以",
+      "time": "04:29",
+      "t_start": 269,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "这一段（P4 0:00–12:50）从头到尾在给克莱门莎三技能「与海为敌」排理想总伤：十发弹药、30发轰炸、普攻2.35倍，原卡片把主语写丢了或写错了。4:29 的算法是 30 次乘攻击力 1030 再乘倍率，写明是攻击力的倍数。3倍、2.5倍只是专精三的数，7级是270%和200%（PRTS，网页资料，不是录播原话）；同一段普攻用的2.35倍也是专精三的数，所以条件写专精三。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -138599,11 +138803,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_518:c01",
-   "text": "涉及对象：珊比与克的配合\n触发条件：珊比与克同队配合\n机制：珊比与克同队配合时，珊比的主要作用是提升克的DPS，使克的DPS迅速上涨很多。",
+   "text": "涉及对象：珊比与克莱门莎的配合\n触发条件：珊比与克莱门莎三技能配合\n机制：珊比配合克莱门莎三技能时，珊比的主要作用是提升克莱门莎的DPS，使DPS上涨很多。",
    "metadata": {
-    "claim": "珊比与克同队配合时，珊比的主要作用是提升克的DPS，使克的DPS迅速上涨很多。",
-    "subject": "珊比与克的配合",
-    "condition": "珊比与克同队配合",
+    "claim": "珊比配合克莱门莎三技能时，珊比的主要作用是提升克莱门莎的DPS，使DPS上涨很多。",
+    "subject": "珊比与克莱门莎的配合",
+    "condition": "珊比与克莱门莎三技能配合",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -138623,6 +138827,30 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
+      "time": "10:13",
+      "t_start": 613,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "还是得去和珊比一起算那个爆发",
+      "time": "11:19",
+      "t_start": 679,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「克」是克莱门莎的简称，写全名。这一段从 10:13 起都在算三技能，补进条件。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -138630,11 +138858,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_518:c02",
-   "text": "涉及对象：珊比与克的配合\n触发条件：珊比与克同队配合\n机制：珊比与克同队配合时，会使克的总伤降低。",
+   "text": "涉及对象：珊比与克莱门莎的配合\n触发条件：珊比与克莱门莎三技能配合\n机制：珊比配合克莱门莎三技能时，克莱门莎的总伤会降低。",
    "metadata": {
-    "claim": "珊比与克同队配合时，会使克的总伤降低。",
-    "subject": "珊比与克的配合",
-    "condition": "珊比与克同队配合",
+    "claim": "珊比配合克莱门莎三技能时，克莱门莎的总伤会降低。",
+    "subject": "珊比与克莱门莎的配合",
+    "condition": "珊比与克莱门莎三技能配合",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -138654,6 +138882,30 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
+      "time": "10:13",
+      "t_start": 613,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "还是得去和珊比一起算那个爆发",
+      "time": "11:19",
+      "t_start": 679,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「克」是克莱门莎的简称，写全名。这一段从 10:13 起都在算三技能，补进条件。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"

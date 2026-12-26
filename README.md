@@ -72,15 +72,15 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | `scope` | universal 1301、entity_mechanism 897、general_mechanism 589、instance 134、未标注 1 |
 | 类别 `category` | 436 种（其中 258 种仅 1 条）；前 10：寻路 405、帧时序 376、索敌 304、位移 290、伤害结算 255、状态效果 158、技能特例 87、帧时序与计时器 77、干员机制 40、拆包数据 30 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 339 |
+| 修订过的条目（`revisions`） | 352 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
 | 矛盾已定取舍的条目（`conflict`） | 4 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `09eaec113a1094f95d30c830f20b79cb86488615c1e12c3a7e08e6c684ba74f2` |
-| 同上（CRLF 工作区口径） | `d08c6d4ca048e3eff6d1994f0850c63d44bc3f62a45687a41ed5b3ee02b3583f` |
+| `curated_high_quality.json` sha256（LF） | `e623b4f683ae5fa999af142b3012074929db0ef715810aabae97c0b0a1a0dd87` |
+| 同上（CRLF 工作区口径） | `37ca5f95d572bce790f270fceb57863f3b16cd502a26c2409fc74fa765a718b3` |
 <!-- stats:end -->
 
 ## 许可（双协议）
