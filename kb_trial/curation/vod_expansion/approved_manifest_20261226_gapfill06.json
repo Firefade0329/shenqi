@@ -1,0 +1,873 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_gapfill06",
+  "status": "approved",
+  "entry_count": 11,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill06/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_gapfill06/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill06.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_002",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1MimABGEjs_p1_34575026662",
+      "local_id": "c01",
+      "claim": "坑杀在敌人进入坑所在格子的那一刻判定一次。进格子时是飞行单位的敌人不会被坑杀，之后落在这个坑上也不会重新判定，走出这一格之前都不会入坑。",
+      "subject": "坑杀判定",
+      "condition": "进入坑所在格子时敌人是飞行单位，落地时没有另外的刷新判定；落地会重新刷新判定的敌人不适用（例如集成战略「萨卡兹的无终奇语」的「飞越大水坑」改动之后的上路飞行兵）",
+      "scope": "universal",
+      "category": "位移",
+      "recorded_at": "2025-12-07",
+      "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+      "evidence": [
+        {
+          "text": "他在就是他进入坑这个格子的时候 他是飞行单位 是坑杀 是在进格子的时候判定一次的",
+          "t_start": 2206,
+          "t_end": 2223
+        },
+        {
+          "text": "所以的话在这一瞬间他是飞行单位 他就免了这个坑杀 然后的话即使后续落在这个坑上 他也不会重复判定",
+          "t_start": 2223,
+          "t_end": 2237
+        },
+        {
+          "text": "所以他落下来是不会刷新判定的 所以他如果飞进这个坑的时候是飞的 那他就不会死 他出去这个格子之前都不可能入坑",
+          "t_start": 2247,
+          "t_end": 2265
+        }
+      ],
+      "evidence_sha256": "f420268169452632b113a4ac605440b52bf3bf58f89d73dd4541f15bd8452b07",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看着旧视频讲原理，语气确定，2026年8月的录播又用「落地刷新格判」说了同一套机制。库内 qq_expansion:w001580:c03 只说更新格判会决定是否入坑，没有「只在进格时判定一次、飞行单位免掉、落地不重判」这部分。例外是同批 003/c01 的飞跃大水坑改动，已写进条件。 提交前自查：更正限制。 交审前依据检查：条件里举的「改动之后的飞跃大水坑上路飞行兵」，引文和佐证里都没有点到关卡名和上路；关卡名、「飞行兵」未核对也没有注明。 跨录播核对：关卡名写错且标着待核：PRTS 的正式名是「飞越大水坑」，属于集成战略「萨卡兹的无终奇语」。 漏段第五批退回后自查：更晚的录播另讲了空降兵落在坑上的情形，写进限制。",
+      "corroboration": [
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+          "recorded_at": "2025-12-07",
+          "text": "具体就不知道了 反正是多了一次刷新",
+          "t_start": 2301,
+          "t_end": 2317
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p3_40974353533",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p3_40974353533.txt",
+          "recorded_at": "2026-08-16",
+          "text": "想让他在空中落地之后能够进坑哦 那就改一下这个落地刷新格判",
+          "t_start": 3998,
+          "t_end": 4011
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+          "recorded_at": "2025-12-07",
+          "text": "飞跃大水坑",
+          "t_start": 1927,
+          "t_end": 1932
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+          "recorded_at": "2025-12-07",
+          "text": "上路飞行兵现在自动入坑",
+          "t_start": 1904,
+          "t_end": 1911
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+          "recorded_at": "2025-12-07",
+          "text": "上路会自动入坑 他现在终究还是改了",
+          "t_start": 2265,
+          "t_end": 2276
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_003",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1MimABGEjs_p1_34575026662",
+      "local_id": "c01",
+      "claim": "集成战略关卡「飞越大水坑」的上路飞行兵改动过：以前落在坑里不会入坑，现在会自动入坑；主播推断是落下时多了一次刷新判定。",
+      "subject": "集成战略「萨卡兹的无终奇语」关卡「飞越大水坑」的上路飞行兵",
+      "condition": "「飞越大水坑」；2025年12月及之后的版本",
+      "scope": "instance",
+      "category": "位移",
+      "recorded_at": "2025-12-07",
+      "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+      "evidence": [
+        {
+          "text": "他现在改了 我以前认为不应该改的 因为我认为改了之后 这个地图设计直接就废了 上路会自动入坑 他现在终究还是改了",
+          "t_start": 2265,
+          "t_end": 2276
+        },
+        {
+          "text": "具体就不知道了 反正是多了一次刷新",
+          "t_start": 2301,
+          "t_end": 2317
+        },
+        {
+          "text": "因为他有一次刷新判定 就是他近地悬浮落下呃 渊下来有一次刷新判定 但是这个飞行兵以前没有给",
+          "t_start": 2237,
+          "t_end": 2247
+        },
+        {
+          "text": "所以他落下来是不会刷新判定的 所以他如果飞进这个坑的时候是飞的 那他就不会死 他出去这个格子之前都不可能入坑",
+          "t_start": 2247,
+          "t_end": 2265
+        },
+        {
+          "text": "上路飞行兵现在自动入坑",
+          "t_start": 1904,
+          "t_end": 1911
+        },
+        {
+          "text": "飞跃大水坑",
+          "t_start": 1927,
+          "t_end": 1932
+        }
+      ],
+      "evidence_sha256": "830f470fdc113f709567e535d631403e779776e11e374982e12aae96c84ff566",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "起因是弹幕反映，但主播看过视频后自己确认「他现在改了」「上路会自动入坑」，2026年8月的录播再次以改版后的表现举例，不是单纯转述弹幕。库内没有这张图的条目。与同批 002/c01 互为例外。为什么要改（新活动干员能起飞）是主播猜的，没有收。 提交前自查：它是集成战略里的关卡，不是活动：主播[37:56]说「毕竟已经是老肉鸽了」，另一场也说「大水坑那个恐怕不会了……就是这种老肉鸽」；结论没有写明。依据方面：「现在会自动入坑」先是弹幕提的（[31:44]），主播当场只看了旧视频，没有进游戏试；但后来两场（2025年12月30日、2026年8月16日[1:35:41]）都按「已经改了」来说，够支持「改过、现在会入坑」。「落下时多了一次刷新判定」是他推断的原因，原话是「具体就不知道了 反正是多了一次刷新」，应和现象分开写。 交审前依据检查：「以前落在坑里不会入坑」在引文里只有「以前没有给」，看不出没有给的是什么。把同一行前半句补上，并加进下一行主播的结论。 跨录播核对：结论和主语里的关卡名写成「飞跃大水坑」，又没说是哪一期集成战略，读者查不到。PRTS 正式名是「飞越大水坑」，属于「萨卡兹的无终奇语」。结论里的关卡名和「现在自动入坑」也没有本卡引文，补上 00:31:44、00:32:07 两句。限制里「后来两场直播」没写是哪两场。 漏段第五批退回后自查：更晚的录播对改动原因另有推测，写进限制。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p3_40974353533",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p3_40974353533.txt",
+          "recorded_at": "2026-08-16",
+          "text": "就像飞跃大水坑吧 我感觉飞跃大水坑改版完之后就无聊了 在我的视角中 他就变得无聊了 他直接有一些出怪 变成不用管的东西了",
+          "t_start": 5741,
+          "t_end": 5754
+        },
+        {
+          "stem": "BV1MimABGEjs_p1_34575026662",
+          "source_file": "transcripts_txt/BV1MimABGEjs_p1_34575026662.txt",
+          "recorded_at": "2025-12-07",
+          "text": "也估估计也是这个地图不太需要用了吧 毕竟已经是老肉鸽了",
+          "t_start": 2276,
+          "t_end": 2289
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "source_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+          "recorded_at": "2025-12-31",
+          "text": "大水坑那个恐怕不会了 鹰角应该也不是很上心的样子 就是这种老肉鸽",
+          "t_start": 8113,
+          "t_end": 8130
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_006",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1RuiiBUEfT_p1_35160786936",
+      "local_id": "c01",
+      "claim": "孤星里的球（行星碎屑）加速度倍率是20，即加速度为速度差的20倍，不是一般地面敌人的8倍。",
+      "subject": "行星碎屑（孤星的球）",
+      "condition": "行星碎屑自主移动时",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-01-03",
+      "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+      "evidence": [
+        {
+          "text": "这货就是20倍加速度",
+          "t_start": 9277,
+          "t_end": 9306
+        },
+        {
+          "text": "20倍加速度",
+          "t_start": 9328,
+          "t_end": 9341
+        },
+        {
+          "text": "就是在加速度逻辑中 地面是八倍速度差 然后上限是十 然后飞行是20倍速度差",
+          "t_start": 2185,
+          "t_end": 2201
+        },
+        {
+          "text": "现在最拟合孤星那个球的就是这个球 只要我测明白这个球的位置",
+          "t_start": 8956,
+          "t_end": 8966
+        },
+        {
+          "text": "那我就能测明白那个",
+          "t_start": 8966,
+          "t_end": 8971
+        }
+      ],
+      "evidence_sha256": "0f6c5306eefb1c70d5fc3f4c31dad798239ce507de647a342a89b50f7e29eca3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播换到条件相近的图里试打，由刹车距离认定是20倍；2026年8月的录播说后来查过，孤星的球是地面敌人但倍数为20，与实测一致。「球」就是行星碎屑：同场 01:00:09 说看 wiki 关于球的解释，随后念出「行星碎屑」。库内 fc1:寻路-28-5#r0 只说地面敌人一般8倍、飞行敌人普遍20倍，本条是例外。原候选里的刹车距离「0.0.1」识别不清，已去掉。 交审前依据检查：「虽然是地面敌人」只来自另一场录播，不能进结论，移到限制；「一般地面敌人8倍」「加速度为速度差的倍数」引文里没有，本卡 STEM 有原话；引文「这货」指测试图里的球，和孤星的球的对应关系也要进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "行星碎屑受击 判定区域半径0.4",
+          "t_start": 4003,
+          "t_end": 4020
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "简而言之 现在最拟合孤星那个球的就是这个球 只要我测明白这个球的位置",
+          "t_start": 8956,
+          "t_end": 8966
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "打弧光的时候查了一下那个孤星的球",
+          "t_start": 4313,
+          "t_end": 4324
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20",
+          "t_start": 4324,
+          "t_end": 4338
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_010",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1RuiiBUEfT_p1_35160786936",
+      "local_id": "c01",
+      "claim": "酒神攻击孤星、弧光里的球（行星碎屑）时，对比球低一行的敌人，溅射横向最远只能打到离球约0.72格；而球左下、右下两格里的敌人被牢笼拉过来，横向离球最近也有0.8格，所以溅射不到。",
+      "subject": "酒神打行星碎屑时的溅射",
+      "condition": "球停在停驻点上（位置比格子中心略偏上）；敌人被牢笼拉在比球低一行的左右相邻格内，与球的上下差距约一格",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-01-03",
+      "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+      "evidence": [
+        {
+          "text": "点四是能炸到 点八是炸不到 现在点八更新成点六",
+          "t_start": 11763,
+          "t_end": 11776
+        },
+        {
+          "text": "就是酒神打这个球的时候 是绝对溅射不到左边这格和右边这格的",
+          "t_start": 11910,
+          "t_end": 11927
+        },
+        {
+          "text": "因为他的极限距离只有0.72格 但是那玩意儿劳笼拉的极限距离在0.8",
+          "t_start": 11927,
+          "t_end": 11946
+        },
+        {
+          "text": "按理来讲的话就是下偏一格 上下差距是一格左右的话 因为他会牢笼拉在零到0.2范围内",
+          "t_start": 2291,
+          "t_end": 2304
+        }
+      ],
+      "evidence_sha256": "3cff7122e02dd72cc55b78b6bab207e531203210e574f9a7ca51e740e9793d0b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播反复试炸，用能炸到和炸不到的帧夹出横向极限约0.72格。原文「劳笼拉」是「牢笼拉」的听写错字：同场 38:11 讲过牢笼会把敌人拉到离牢笼中心0到0.2格，所以横向最近是0.8格；不是干员名。「下一行」由同场 38:11「下偏一格」和 BV1RopJzsEZn_p1「左下的机甲」补出，用溅射半径1.3反算，横向0.72对应上下差约1.08格，与球略偏上相符。2026年2月的录播回顾合约前的计算时，说的也是牢笼拉扯范围内溅射不到。库内没有这一条，qq_expansion:w001236:c01、w000901:c01 只有1.3半径和按坐标判定。 提交前自查：「溅射在横向上最远只能打到约0.72格」写大了：酒神溅射半径是1.3格（[38:11]），0.72格是目标比球低一行时剩下的横向距离（1.3²−0.72²开方约1.08，正好是上下差一格加球偏上约0.08格）。单看这句会以为同一行也只能打0.72格。「下一行左右两格」有原文支持：[38:11]「下偏一格 上下差距是一格左右」「牢笼拉在零到0.2范围内」，[38:24]「最多是0.8」；BV1RopJzsEZn_p1 [28:13]「接收不到左下的机甲」，[28:51]「1.414的距离」就是斜对角。右下来自[3:18:30]「左边这格和右边这格」。 交审前依据检查：「比球低一行」「敌人被牢笼拉过来」的前提在引文里没有，只在佐证里。原话出自本卡 STEM，加进引文；结论里的「弧光」补佐证。 跨录播核对：限制里「另一场「左下的机甲」」没写是哪一场：是 BV1RopJzsEZn P1（2025-09-13，00:28:13）。 漏段第二批退回后自查：0.72格是测出范围后代入理论值算的，不是直接测出的。",
+      "corroboration": [
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "酒神正常情况下的溅射是1.3 按理来讲的话就是下偏一格 上下差距是一格左右的话 因为他会牢笼拉在零到0.2范围内",
+          "t_start": 2291,
+          "t_end": 2304
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "所以最多是0.8 那么这样一个数据",
+          "t_start": 2304,
+          "t_end": 2325
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "这个球很明显是偏上的",
+          "t_start": 2344,
+          "t_end": 2354
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "就是横向得是在点四和点六之间",
+          "t_start": 11811,
+          "t_end": 11817
+        },
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "source_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+          "recorded_at": "2026-01-03",
+          "text": "行星碎屑受击 判定区域半径0.4",
+          "t_start": 4003,
+          "t_end": 4020
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "这导致酒神A球的时候 根本接收不到左下的机甲",
+          "t_start": 1693,
+          "t_end": 1706
+        },
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "source_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+          "recorded_at": "2026-02-11",
+          "text": "然后得出的结论就是这个牢笼的拉扯范围内 酒神无法溅射到他啊",
+          "t_start": 3521,
+          "t_end": 3539
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "他是偏上的 然后酒神的建设半径也只有1.3嘛 然后还是终点判定 正常来讲的话 1.414的距离",
+          "t_start": 1731,
+          "t_end": 1739
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "但是因为这个球偏上 即使在最右0.2的位置 他也坚守不到 不不不不是0.25",
+          "t_start": 1739,
+          "t_end": 1750
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "source_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+          "recorded_at": "2025-09-14",
+          "text": "酒神A呃 A下面这个球根本就溅射不到左边这俩机甲对",
+          "t_start": 1722,
+          "t_end": 1731
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "打弧光的时候查了一下那个孤星的球",
+          "t_start": 4313,
+          "t_end": 4324
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_012",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c01",
+      "claim": "水月肉鸽「机械之灾」一关的中间有一个安全位：飞行敌人停下时因为加速度和刹车的关系不在格子中心，离那里的干员还差一点距离，所以打不到站在安全位的干员；如果飞行敌人停在格子中心，2×1的距离本来是能打到的。",
+      "subject": "机械之灾的飞行敌人",
+      "condition": "集成战略「水月与深蓝之树」（水月肉鸽）的「机械之灾」；飞行敌人停下后攻击相距2×1格的干员",
+      "scope": "instance",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "把叔叔放在一个位置 就可以很安全的不被飞机打 为什么 理论上来讲 如果敌人飞机在格子中心的话 2×1的距离输出是可以被打的",
+          "t_start": 5108,
+          "t_end": 5118
+        },
+        {
+          "text": "但是因为刹车 因为加速度逻辑的关系 所以的话他离输出还有一点距离 导致那个地方会出现一个安全位",
+          "t_start": 5118,
+          "t_end": 5129
+        },
+        {
+          "text": "机械之灾的话 中间有一个安全位",
+          "t_start": 5129,
+          "t_end": 5143
+        },
+        {
+          "text": "另外飞行敌人的20倍也是有意义的 在水月肉鸽那个时候的话",
+          "t_start": 5094,
+          "t_end": 5108
+        }
+      ],
+      "evidence_sha256": "75e6b68b7697044c848fe20865c0685bb3997e2d7235d144750d643fc49dc922",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先凭印象讲，再找旧视频对着画面确认「就是打不到这个位置」。库内没有这个安全位，也没有飞行敌人刹车造成安全位的条目。「叔叔」「输出」「老马」都是对站位干员的称呼，与机制无关，命题里写作「干员」。 交审前依据检查：「水月肉鸽」只在佐证里，加进引文；「打不到站在安全位的干员」的引文截短了，同一行前面就有原话；关卡名在 prts_entities.json 里查不到，限制没有注明。 跨录播核对：限制说关卡名待核，其实 PRTS 有正式关卡「机械之灾」，属于集成战略「水月与深蓝之树」，和本卡写的水月肉鸽一致。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "他在这里停下的时候 就是打不到这个位置的老马的",
+          "t_start": 5221,
+          "t_end": 5235
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_013",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c01",
+      "claim": "敌人从静止起步沿直线走到路径点，所需帧数＝（路程－0.05）÷每秒移速×30＋2.75，结果向上取整。0.05格是路径点的判定半径，2.75帧补的是起步加速少走的路程；向上取整得到的是刚好跨进判定圈的那一帧。",
+      "subject": "敌人走到路径点的帧数",
+      "condition": "走直线，没有触发避障力；路程够长，走到路径点前已经加速到满速；加速度为速度差的8倍，并且没有触及加速度上限；路程单位为格，每秒移速单位为格每秒；算出来的数不是整数",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "这是九格路径 点半径0.05 所以的话就是8.95距离 8.95距离除以0.45格每秒",
+          "t_start": 5443,
+          "t_end": 5457
+        },
+        {
+          "text": "然后的话还要再加上2.75帧 2.75帧是什么 是从这个红门刚出来的时候开始加速加速 等效额外要相当于停2.75帧",
+          "t_start": 5457,
+          "t_end": 5472
+        },
+        {
+          "text": "这个数值代表着走到这个边界需要多少帧 然后的话啊他应该向上取整 注意是向上取整",
+          "t_start": 5472,
+          "t_end": 5483
+        },
+        {
+          "text": "因为向上取整代表着刚好能跨过0.05 边界的那一帧 这个数值是算一下啊 8.95 8.95比0.45×30加2.75",
+          "t_start": 5483,
+          "t_end": 5503
+        },
+        {
+          "text": "因为我从任何一个点到任何一个点的计算 就是只要是直线",
+          "t_start": 6027,
+          "t_end": 6040
+        },
+        {
+          "text": "我都可以用这个2.75进行计算",
+          "t_start": 6040,
+          "t_end": 6051
+        }
+      ],
+      "evidence_sha256": "ef521ac0af544de61ffc3e9b4f6ee3e9bbc6d41f403b399a4a8f13a656a9d66d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "公式的每一项主播都解释了含义，用它算出的例题进门帧（46秒17帧）与实机一致。库内 qq_expansion:w000549:c03 只有「起步等效停2.75帧」，w001782:c01 顺带写了 n/v*30+2.75，都没有减0.05和向上取整，也不是作为计算公式给出的。013/c02、014/c01、016/c01、018/c02 都是这条公式的代入或适用范围，已并入。 提交前自查：数字相符：8.95÷0.45×30＋2.75＝599.42，取整600；1.95那段为132.75，取整133。和05批027、032的口径一致：都是先加2.75，再向上取整，路程都先减掉判定半径。只差一处：05批031/c01说结果刚好是整数时也要再进一帧，本卡没有提。 交审前依据检查：「沿直线」只有佐证支撑，原话出自本卡 STEM，加进引文；「路程－0.05」的来历在同一行前面（九格减0.05得8.95），引文截短了。 最后一轮检查：2.75帧是等比数列无穷求和的结果，要路程够长、已经加速到满速才成立，条件没写。同一场 BV1kRbQ6tEG9 P1 01:10:04 主播说「因为那个加速过程只有五帧 所以的话我们就要精算一点了 就不能直接用2.75那种理论数值了」，01:10:15「等比2.75指的是无限恢复时间的」。同批 022/c02 已经写了类似前提，本卡漏了。例题验算无误：8.95÷0.45×30＋2.75＝599.42，取整600。 第十批退回后自查：限制里的话补出处，没有出处的改成没有说明。 漏段第五批退回后自查：拿默认数值代入（0.95格、每秒0.4格）刚好得整数74，主播实际取75，照卡片会差一帧；条件限定为算出来不是整数。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "如果速度是加速度差的八倍 那么的话这个速度差的比例就是11/15",
+          "t_start": 4150,
+          "t_end": 4166
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "有避障力的话 就是贴着墙走的话 具体走多少帧 不是人能算的",
+          "t_start": 5964,
+          "t_end": 5983
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "然后的话因为加速度上限的限制 在移速过大的时候会不再满足这个正比关系",
+          "t_start": 5071,
+          "t_end": 5087
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "然后由于是三帧开始动 最后就是46秒17 就是我们刚才的测试结果",
+          "t_start": 5834,
+          "t_end": 5848
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "这个刚好得整数向上取整 我再加0.0001",
+          "t_start": 7738,
+          "t_end": 7752
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "因为那个加速过程只有五帧 所以的话我们就要精算一点了 就不能直接用2.75那种理论数值了",
+          "t_start": 4204,
+          "t_end": 4215
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "等比2.75指的是无限恢复时间的",
+          "t_start": 4215,
+          "t_end": 4225
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_018",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c01",
+      "claim": "敌人的路线横平竖直、经过的每个格子中心都有路径点时，敌人不会贴着墙走，不触发避障力，计算寻路帧时不用考虑避障力。",
+      "subject": "敌人的寻路帧计算",
+      "condition": "路线横平竖直，经过的每个格子中心都有路径点；敌人的贴图和足坐标没有明显的左右偏移",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "我这里的计算没有 是因为他都横平竖直的拐弯",
+          "t_start": 5946,
+          "t_end": 5958
+        },
+        {
+          "text": "它在每个格子中心都有路径点 它不会贴着墙走 不触发避障力",
+          "t_start": 5958,
+          "t_end": 5964
+        }
+      ],
+      "evidence_sha256": "ac63a1415054a864c8766c977780be3353da63017cc5bd41947c8d5e8cc5f4eb",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播解释例题为什么可以不算避障力，理由和条件都说全了，可以用来判断一条路线能不能简算。库内 fc1:寻路-21-9#r6 只说斜走都是因为靠近墙触发避障力，没有这个判断办法。 交审前依据检查：范围写 universal，限制里却说贴图和足坐标左右偏移较大的敌人不适用（库内 vod_expansion:20261226_backlog06 的 138/c01 就是走中线仍被避障力推动的例子）。把这个前提移进条件，并补佐证。 跨录播核对：限制里「另一场录播讲的一种术士敌人」没写是哪一场：是 BV1iFjS65EUs P8（2026-06-22，00:00:17）。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "有避障力的话 就是贴着墙走的话 具体走多少帧 不是人能算的 简算的话只考虑那些人能算的",
+          "t_start": 5964,
+          "t_end": 5983
+        },
+        {
+          "stem": "BV1iFjS65EUs_p8_39345130981",
+          "source_file": "transcripts_txt/BV1iFjS65EUs_p8_39345130981.txt",
+          "recorded_at": "2026-06-23",
+          "text": "这是因为它的贴图太靠右了 它的贴图的足做 它的贴图的坐标是右偏0.086",
+          "t_start": 17,
+          "t_end": 31
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_020",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c01",
+      "claim": "敌人停驻两秒要按61帧算，不是60帧：两秒除以一帧的时长，得数比60略大，向上取整得61帧。",
+      "subject": "敌人的停驻时长",
+      "condition": "停驻时间设为两秒",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "停驻是60吗 不两秒吗 哎那我刚才讲的过程 你们还是没听懂 横走600帧 600×2 然后的话竖走133 然后我再加的一个是61",
+          "t_start": 6612,
+          "t_end": 6628
+        },
+        {
+          "text": "因为2÷0.06个三",
+          "t_start": 6633,
+          "t_end": 6640
+        },
+        {
+          "text": "等于60点向上取整是61",
+          "t_start": 6640,
+          "t_end": 6651
+        }
+      ],
+      "evidence_sha256": "ce3c5468bce7b1d617f03e777d6108cb308308136d64d634f1fac2c8f3292f6b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两场录播（2025年12月、2026年8月）说法一致，按61帧算出的进门帧与实测一致。原文「2÷0.06个三」识别不清，含义由 2025年12月的录播补出：一帧略小于1/30秒。库内 qq_expansion:w001029:c01 提到过「多罚站一帧，原因是一帧＜1/30」，没有两秒等于61帧的具体换算；那条同时说停驻时长配置不会多帧少帧，讲的是配置写法，与本条不冲突。 交审前依据检查：「一帧的时长略小于1/30秒」只来自另一场录播 BV1TomVBBEK1，不能进结论，移到限制。本场引文只支撑「两秒除以一帧时长，得60点几，向上取整61」。 跨录播核对：库内 qq_expansion:w001029:c01 对「检查点停驻会不会多帧少帧」的回答是不会，单看与本卡「61帧，不是60帧」相反，要写清关系。BV1TomVBBEK1 P1 01:15:12「但是停驻本身不是60帧 它是61帧」也支持61帧。",
+      "corroboration": [
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+          "recorded_at": "2025-12-12",
+          "text": "但是停驻本身不是60帧 它是61帧",
+          "t_start": 4512,
+          "t_end": 4522
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+          "recorded_at": "2025-12-12",
+          "text": "这个是数据精度的问题 一帧略小于零点 一帧是略小于零点呃 一些帧是略小于1/30的",
+          "t_start": 4522,
+          "t_end": 4535
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+          "recorded_at": "2025-12-12",
+          "text": "所以二比这个数值之后得到的结果 然后向上取整",
+          "t_start": 4535,
+          "t_end": 4545
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "然后由于是三帧开始动 最后就是46秒17 就是我们刚才的测试结果",
+          "t_start": 5834,
+          "t_end": 5848
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_021",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c02",
+      "claim": "敌人停驻时，停下的位置既不是刚踩进路径点0.05格判定圈的边界，也不正好是格子中心：踩到路径点后敌人还会逐帧减速滑行一段，停在哪里要按加速度逐帧算。",
+      "subject": "敌人的停驻位置",
+      "condition": "停驻点的路径点设在格子中心；敌人走到该点后停驻",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "停驻过程也是通过逐帧的加速度变化移动的 既不是4+0.55 也不是4+0.5",
+          "t_start": 6776,
+          "t_end": 6795
+        },
+        {
+          "text": "既不是4+0.05 也不是4+0.5 因为它既不会停在0.55的位置 也不会停在0.5的位置",
+          "t_start": 6795,
+          "t_end": 6805
+        },
+        {
+          "text": "要用加速度的逻辑去思考它会停在哪里",
+          "t_start": 6805,
+          "t_end": 6833
+        },
+        {
+          "text": "点半径0.05",
+          "t_start": 5443,
+          "t_end": 5457
+        },
+        {
+          "text": "然后的话当踩到路径点的时候 他进行了一个刹车 这一部分同样有一个面积",
+          "t_start": 7153,
+          "t_end": 7169
+        }
+      ],
+      "evidence_sha256": "7d0b1cc682220b1c2e256c24ab913343180e3c4b45daf65c3db25e4dd11e4456",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "例题里停驻点到目标格边界的距离，按停在格子中心算是4+0.5格，按停在判定圈边界算是4+0.55格，主播说两个都不对。同日 P2 用移速0.45格每秒的敌人演算：过了0.95格处的边界才开始刹车，再滑0.04125格。库内 qq_expansion:w000274:c01 只说停驻时惯性未归零仍会移动，没有说停下的位置不能按判定圈边界或格子中心算。 交审前依据检查：「踩到路径点后还会减速滑行一段」只有别的录播的佐证，「0.05格判定圈」引文里也没有这个数。本卡 STEM 都有主播原话：同一行前半句「既不是4+0.05」、01:30:43「点半径0.05」和01:59:13讲刹车的一句，补进引文。 第十批退回后自查：限制里的话补出处，没有出处的改成没有说明。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "超过0.95 判定到达路径点0.05半径之内 然后开始刹车",
+          "t_start": 855,
+          "t_end": 874
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "你这里刹车距离是0.04125",
+          "t_start": 1987,
+          "t_end": 1998
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+          "recorded_at": "2025-12-12",
+          "text": "踩到路径点之后罚站它又会滑动2.75帧 滑动相当于2.75帧的距离",
+          "t_start": 4475,
+          "t_end": 4486
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "这是VVT曲线图的面积 就代表着位移的路程",
+          "t_start": 7122,
+          "t_end": 7138
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "它在每个格子中心都有路径点",
+          "t_start": 5958,
+          "t_end": 5964
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_022",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p1_40968521557",
+      "local_id": "c02",
+      "claim": "敌人中途停驻一次再继续走时，踩到停驻点后刹车多滑的距离，和停驻结束后重新起步少走的距离一样大，都等于2.75帧的满速移动。",
+      "subject": "中途有停驻的敌人的刹车与起步距离",
+      "condition": "停驻前后同向走直线，中途停驻一次；踩到停驻点前已经加速到满速，停驻时间足够长、能刹停；加速度为速度差的8倍，并且没有触及加速度上限",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "evidence": [
+        {
+          "text": "这一部分就是欠缺的速度 这一部分的面积等同于2.75 帧乘以V0对吧",
+          "t_start": 7138,
+          "t_end": 7153
+        },
+        {
+          "text": "然后的话当踩到路径点的时候 他进行了一个刹车 这一部分同样有一个面积 我们说了 这个面积同样等于2.75帧的原速度",
+          "t_start": 7153,
+          "t_end": 7169
+        },
+        {
+          "text": "所以无论是加速过程是等于这个减速过程 也是等于这个 再然后等过61帧之后再进行一个加速",
+          "t_start": 7169,
+          "t_end": 7188
+        },
+        {
+          "text": "然后的话这里又有一个缺损 这里还是个2.75乘为零",
+          "t_start": 7188,
+          "t_end": 7200
+        },
+        {
+          "text": "这是VVT曲线图的面积 就代表着位移的路程",
+          "t_start": 7122,
+          "t_end": 7138
+        }
+      ],
+      "evidence_sha256": "7d5c545450e4c2b58ba93fb6c7d61cfc70b2fa348ffeb7bf8a64047e151c2acc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "节选里讲清了三段面积都等于2.75帧，刹车是多走，起步是少走；相抵的结论在下一分P 开头接着讲完，2025年12月的录播也说「他们是互补的」。原候选只写「停驻后起步再加一个2.75帧」，不写抵消会让人多加2.75帧，已改写。停驻点到目标格的例子（5.5÷0.45×30＋2.75＋61＝430.4，取431帧）与此一致。 提交前自查：2.75帧的用法和05批027、032一致。但条件「停驻时间足够长，敌人能基本刹停」和限制「停驻很短……要逐帧精算」原文没有针对停驻说过：[1:10:04]「加速过程只有五帧」讲的是另一处变速。05批跳船里船只停驻1帧，主播也照样只加一次2.75再加停驻的1帧（5.95格得450帧，念「451」），算出的碰撞帧26和实测上船相符。 交审前依据检查：「两者互相抵消，总帧数里起步的2.75帧只加一次」只在别的 STEM（同场 P2、BV1TomVBBEK1）里说到，本卡 STEM（P1）到「这里又有一个缺损」就结束了，这半句不能进结论，移到限制。另外限制说没有刹停时「多滑2.75帧」不成立，这个前提要进条件。若想保留抵消的算法，需要另立一张以 P2 为 STEM 的卡。 最后一轮检查：「刹车多滑2.75帧的满速移动」要求踩到停驻点时已经是满速，条件只写了停驻时间足够长。依据同场 BV1kRbQ6tEG9 P1 01:58:58「V0就是0.45格每秒」、01:59:13「等于2.75帧的原速度」和卡片已引的 01:10:15「等比2.75指的是无限恢复时间的」。 跨录播核对：库内 qq_expansion:w000282:c01 有「合计向前走3.75帧」的说法，与本卡的2.75帧起点不同，要写清。 第十批退回后自查：限制里的话补出处，没有出处的改成没有说明。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "5.5÷0.45乘30 加上第一个加速过程 2.75 真的加速亏损 然后再加上一个61帧的刹车 这就够了",
+          "t_start": 95,
+          "t_end": 111
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "刹车前的刹车过程和刹车后的加速亏损 是互补的 所以是可以抵消的",
+          "t_start": 111,
+          "t_end": 123
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "你非要展开的话 你可以加一个2.75 然后减一个2.75",
+          "t_start": 123,
+          "t_end": 130
+        },
+        {
+          "stem": "BV1TomVBBEK1_p1_34675165371",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+          "recorded_at": "2025-12-12",
+          "text": "从踩到路径点之后的滑行 罚站到罚站之后再启动亏损的距离 他们是互补的",
+          "t_start": 4486,
+          "t_end": 4512
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "因为那个加速过程只有五帧 所以的话我们就要精算一点了",
+          "t_start": 4204,
+          "t_end": 4215
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "451",
+          "t_start": 738,
+          "t_end": 743
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "我想下停驻 一帧2.75式刹车 起步距离",
+          "t_start": 743,
+          "t_end": 758
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p1_40968521557",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+          "recorded_at": "2026-08-16",
+          "text": "等比2.75指的是无限恢复时间的",
+          "t_start": 4215,
+          "t_end": 4225
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill06_024",
+      "batch": "20261226_gapfill06",
+      "stem": "BV1kRbQ6tEG9_p2_40971603028",
+      "local_id": "c01",
+      "claim": "只看影子判断敌人在上下方向属于哪一格会看错：敌人的影子比实际坐标低0.2格，影子看上去已经在下面一格时，敌人实际可能还在上面那一格。",
+      "subject": "敌人的影子与所属格",
+      "condition": "判断敌人在上下方向上属于哪一格；影子的偏移按一般敌人计",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-08-16",
+      "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+      "evidence": [
+        {
+          "text": "就是说这个影子比自己的实际坐标是偏下 0.2格的",
+          "t_start": 5372,
+          "t_end": 5386
+        },
+        {
+          "text": "就是他影子就是比做自己坐标偏下0.2格的 所以在上下坐标的话就是没有经验 就是看不准他在哪一格的",
+          "t_start": 5432,
+          "t_end": 5447
+        },
+        {
+          "text": "你觉得这个小兵现在在哪个格子 在底下 这个格子还是顶上这个格子 他在顶上这个格子啊",
+          "t_start": 5362,
+          "t_end": 5372
+        }
+      ],
+      "evidence_sha256": "a84ba52c9e6858fece4416b90ed2e579e9b204ba1e7fd83267b45c716af7cd79",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "0.2格这个数库内已有（qq_expansion:w001022:c01 末尾「影子在坐标偏下0.2左右」，讲的是酒神牢笼），这里保留的新内容是由此造成的判格误差，主播用画面上的小兵当场举例。 交审前依据检查：「影子看上去在下面一格，敌人实际在上面那一格」只有佐证支撑。那是主播在本卡 STEM 里当场指着画面说的，加进引文。",
+      "corroboration": [
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "完全都是鹰角呃 手拉的东西真歪起来的话 那可以歪的毫无道理",
+          "t_start": 5414,
+          "t_end": 5432
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}

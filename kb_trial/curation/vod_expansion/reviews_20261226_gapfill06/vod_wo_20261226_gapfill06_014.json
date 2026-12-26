@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_014",
+ "stem": "BV1kRbQ6tEG9_p1_40968521557",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "ed3bf20236596fc1175742204866e24cde13377bbec3c2e69d4de40ec010b862",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "例题中移速0.45格每秒的敌人，两段横走各600帧，竖走一段133帧，停驻两秒按61帧算，全部寻路帧合计1394帧，即46秒14帧。",
+   "verdict": "reject",
+   "reason": "同一道例题的合计（600＋600＋133＋61＝1394帧），只对这一条路线有用；公式见 013/c01，停驻按61帧算见 020/c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

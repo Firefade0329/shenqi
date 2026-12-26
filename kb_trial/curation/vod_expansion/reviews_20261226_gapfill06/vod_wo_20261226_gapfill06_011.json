@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_011",
+ "stem": "BV1kRbQ6tEG9_p1_40968521557",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "72711abecd5aa3868e9eeb380437d1b3749c8d8223f6fb7633634fdf7b6f35b3",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "速度差按11/15的等比数列逐帧缩小时，敌人的刹车过程等效于2.75帧的移动，可以理解为刹车距离，刹车距离和敌人自身移速成正比。",
+   "verdict": "reject",
+   "reason": "重复：11/15 等比见 qq_expansion:w000155:c01，刹车等效2.75帧见 qq_expansion:w000282:c01，刹车距离与移速成正比见 fc1:位移-23-1#r0（同一段引文）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "移速属性1.1、即0.55格每秒的敌人，2.75帧的刹车距离等效于0.05格。",
+   "verdict": "reject",
+   "reason": "只是把移速0.55代进2.75帧的一个算例，公式库内已有（qq_expansion:w000282:c01），没有新机制。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "加速度有上限，敌人移速过大时刹车距离不再和移速成正比，而是开始走平方关系，因此移速太快的敌人可以进墙。",
+   "verdict": "reject",
+   "reason": "重复：fc1:位移-23-1#r1 和 #r2 来自同一段原文，结论相同。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

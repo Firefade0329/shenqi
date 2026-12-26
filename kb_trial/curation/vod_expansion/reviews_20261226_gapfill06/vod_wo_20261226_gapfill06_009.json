@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_009",
+ "stem": "BV1RuiiBUEfT_p1_35160786936",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "5da707004b0970230f562899fbb398c296578e10b4386ac5f1583b164c9c7d0e",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播说酒神不看碰撞箱，所以用酒神测目标的坐标要比别的干员更准。",
+   "verdict": "reject",
+   "reason": "重复：qq_expansion:w000901:c01 已写明酒神天赋的1.3溅射按敌人坐标判定（中点判定），不看碰撞箱。「所以测坐标更准」是测试方法，而且原句开头带「可能」，前半句识别不清。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

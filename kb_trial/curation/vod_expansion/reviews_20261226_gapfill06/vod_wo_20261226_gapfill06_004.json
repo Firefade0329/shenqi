@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_004",
+ "stem": "BV1RuiiBUEfT_p1_35160786936",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "49bf36a2d01ae07ce3994acca17977a5d506bdc2020633b5215fd5e6602be0f9",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "重力向下时，面向上的球会吃减速；从下往上的过程中球变慢不是反向加速度，而是减速Buff直接影响移速上限。",
+   "verdict": "reject",
+   "reason": "「重力向下时，面向上（往上走）会吃减速」已有：vod_expansion:20261226_backlog03 的 002/c01，未入库的 backlog14 的 012/c01 说得更完整。「不是反向加速度，而是减速直接压低移速上限」与 fc1:位移-29-10#r3、fc1:寻路-7-1#r2（实际移速不能高于理论移速）是同一规则，这里只是主播对着测试画面的推导。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "球停驻时默认面向上；主播分析，球踩到up之后面向上并加速，踩到路径点停驻时仍是面向上，所以会冲过去一段。",
+   "verdict": "pending",
+   "reason": "「停驻时默认面向上」已有（qq_expansion:w000089:c01、vod_expansion:20261226_backlog03 的 002/c01）。剩下的「踩到路径点后冲过去一段」成因没有定论：原文「踩到那个up」所指不明；同场 00:57:25 说偏上是路径点的瞬移机制，02:21:17 说是面向上的减速让它很快停下，02:35:41 又说「仍然不知道他是在什么距离上」。与 vod_expansion backlog11 的 007/c01（同为 pending）是同一个悬案。缺：行星碎屑停驻点的确切坐标和偏上的成因。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

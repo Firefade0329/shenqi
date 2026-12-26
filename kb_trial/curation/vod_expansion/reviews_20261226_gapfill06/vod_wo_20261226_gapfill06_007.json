@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_007",
+ "stem": "BV1RuiiBUEfT_p1_35160786936",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "4ea4b7b7d6f6d328189294e8cbe47b6b16d713fd18d1325eba2e5fcdf0f7ebf7",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播测试图里同为三格、路线相同的四个球，有两个很明显地向上了一下，另外两个没有。",
+   "verdict": "reject",
+   "reason": "只是看画面的现象描述，没有参数，图名不明。四个球的差异随后由主播归到出生帧上，见 008/c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

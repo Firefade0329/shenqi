@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill06_028",
+ "stem": "BV1kRbQ6tEG9_p2_40971603028",
+ "batch": "20261226_gapfill06",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:37Z",
+ "source_sha256": "33dff6a0762b7c8d2b83e95b811f1f6653b6de6405355ef0f005aaaad279f213",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "机械师三技能的十字碰撞箱有宽度，主播回答是1×3。",
+   "verdict": "pending",
+   "reason": "「1×31乘三」含义不明。缺：1×3指十字的每一条还是整体，单位是不是格；弹幕只问「十字碰撞箱」，离上一次谈机械师三技能（01:37:02）隔了二十多分钟，对象是按上下文推的；主播答得很短，没有说明是查到的还是测的。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
