@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_010",
+  "batch": "20261225_backlog02",
+  "stem": "BV14VZCB1EJR_p2_36120103154",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "abfa15acc75ac1f1231022e30c5e3b4193da93a780bfa311b6c1680dd1ebd893",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3的本体血量是2235。",
+      "verdict": "pending",
+      "reason": "主播说的是「M3本体血量是2235」，但没有说明精英化等级、信赖、潜能和模组，也没有说「本体」排除了哪些加成；全部录播里只有这一处提到这个数字，无法核对。缺：2235 对应的练度口径。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

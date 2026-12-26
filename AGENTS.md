@@ -141,22 +141,22 @@ shenqi/
 
 | 维度 | 实测值 |
 | --- | --- |
-| 甄选知识卡条数（`entries`） | **2354**（`entry_count` 字段 2354） |
-| 来源层 `source_layer` | 官方AI字幕 1512、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
-| 来源轨 `track` | vod_official 1512、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
+| 甄选知识卡条数（`entries`） | **2390**（`entry_count` 字段 2390） |
+| 来源层 `source_layer` | 官方AI字幕 1548、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
+| 来源轨 `track` | vod_official 1548、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2338、user_verified 16 |
-| `evidence_review.status` | supported 2314、inherited_verified 40 |
-| `scope` | universal 1162、general_mechanism 590、entity_mechanism 519、instance 82、未标注 1 |
-| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 256、位移 247、索敌 242、伤害结算 204、状态效果 107、帧时序与计时器 77、技能特例 45、干员机制 40、拆包数据 29 |
+| `review.status` | agent_verified 2374、user_verified 16 |
+| `evidence_review.status` | supported 2350、inherited_verified 40 |
+| `scope` | universal 1164、general_mechanism 590、entity_mechanism 552、instance 83、未标注 1 |
+| 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 280、位移 247、索敌 247、伤害结算 206、状态效果 109、帧时序与计时器 77、技能特例 48、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 修订过的条目（`revisions`） | 74 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `534c431ccee01da5fca5182ff1e2deb3a6bd1659429da4df18dd7ddf67414fa6` |
-| 同上（CRLF 工作区口径） | `aec655ec14a232616134d7f7dbd41c8aae9c085160be3364b1c9ee44302a9796` |
+| `curated_high_quality.json` sha256（LF） | `bb207d786776edb3b3f4226ed751740feaaae296b3e9061c016688ede4bbb1b0` |
+| 同上（CRLF 工作区口径） | `d73250561b1c1c4cdaa7ea2005b9c933f382a9d92c83080d7f681cd9a5279eec` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：

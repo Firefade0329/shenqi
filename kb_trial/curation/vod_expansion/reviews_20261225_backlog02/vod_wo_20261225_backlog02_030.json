@@ -1,0 +1,42 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_030",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "bc52c7a38794e8ab553927abe0702eaa226edb951b6a93caa15db2fafa8f025f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3的弹道起点偏上。",
+      "subject": "M3的弹道起点",
+      "condition": "全域通用",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "你看M3经过各种测试 就可以明显发现 他的弹道起点是偏偏左和偏上的 对他是偏左和偏上的",
+          "t_start": 3747,
+          "t_end": 3779
+        }
+      ],
+      "reason": "主播说这是各方位实测后能明显看出的结论。只收「偏上」：约半分钟后主播又说奶右边的人偏左、奶左边的人偏右，左右方向并不固定，「偏左」不能单独写成定论。qq_expansion:w000493:c01 说弹道绑定偏上是为了视觉自然，讲的是通用原因，且没有M3的结论，与此不冲突。",
+      "limitations": [
+        "偏移量没有给出",
+        "左右偏移见同工单 c02，待核对"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "M3奶右边的人时弹道起点偏左，奶左边的人时弹道起点偏右",
+      "verdict": "pending",
+      "reason": "「他是奶 右边的人偏左 乃左边的人偏右」没有说清偏的是弹道起点还是画面上的弹道，并且与半分钟前「弹道起点是偏左和偏上的」不完全一致。可能是起点随M3朝向左右翻转，但主播没有这样说。库内 qq_expansion:w000493:c01 也对「偏左」提出过质疑。需要回看原片 62:27 到 63:08，确认偏移的对象，以及起点是否随朝向翻转。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

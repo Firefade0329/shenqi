@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_062",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "217a184804d5f15195ddf0f7b8ae381ce1bc87e53a34d8785323eef201546949",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "黍在近战状态下几乎不可能不种田，主播因此控制不了黍的攻速，很难测近战动画长度",
+      "verdict": "reject",
+      "reason": "讲的是测试环境难以凑出条件（近战时几乎一定会种田、控制不了攻速），近战动画长度主播说「待定」，没有得出机制结论。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

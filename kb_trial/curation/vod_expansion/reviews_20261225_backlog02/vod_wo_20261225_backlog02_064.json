@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_064",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "82ff53306c89e4c51eb1cdbd79a99a09624af500fdaa1f291dcc8c78fd8aa22f",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播测试的远程弹道可以打到部署后31帧的干员，弹道的结算顺序靠后",
+      "verdict": "pending",
+      "reason": "「这个弹道」指哪个敌人的攻击只在画面里，前文只有「这是远程弹道」。结论有机制价值：主播在 BV1g3NC6pEFt_p1_39902972402 [02:35:01]-[02:37:42] 也讲过弹道的创建会影响第 31 帧的同帧结算顺序，但同样没有给出本场这个弹道的归属。缺：发射该弹道的敌人名称，以及画面中的命中结果。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "EW（原文写法）有迷彩，正常落地后敌人锁不到、不会挨打，但主播演示了EW仍会被能打到部署后31帧干员的远程弹道打到",
+      "verdict": "pending",
+      "reason": "「正常锁不到 EW」只是「众所周知」的铺垫，要收的是例外情况；EW 被打中的结果只在画面里，原话是「我能预测它会发生这种现象」，造成命中的弹道同 c01 一样没有点名。缺：发射弹道的敌人名称和命中画面。主播在 BV1g3NC6pEFt_p1_39902972402 [02:33:48]-[02:37:42] 对维什戴尔第 31 帧的结算顺序有完整解释，可供核对时参考。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）、c02（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

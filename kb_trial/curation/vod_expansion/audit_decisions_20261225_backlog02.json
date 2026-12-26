@@ -1,0 +1,974 @@
+{
+  "batch": "20261225_backlog02",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 64,
+  "decisions_count": 98,
+  "keep_count": 36,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261225_backlog02_001",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "无动画机制、后摇只有一帧的治疗单位把目标奶满血后，下一帧就会再次索敌；想让这次索敌成功，只有一帧的时间窗口。",
+      "subject": "无动画机制、后摇只有一帧的治疗单位（如塞雷娅三技能）",
+      "condition": "目标被这一次治疗奶满血",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "同场 P2 讲解这道题时说明治疗单位是塞雷娅，并给出帧例：第 39 帧奶到、第 40 帧索敌时目标已满血而失败。窗口的用法是让目标在奶满之后、这次索敌之前再受一次伤。库内有塞雷娅三技能的无动画机制（fc1:帧时序与计时器-46-6#r0、#r3），没有「奶满后下一帧索敌、窗口一帧」的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_002",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "暮落二技能的连发次数随技能等级变化：四级时为五连发，七级时为六连发。",
+      "subject": "暮落二技能",
+      "condition": "技能等级为四级或七级",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播对照满配与不满配的技能描述时读出。「幕落」「木落」是「暮落」的听写错字。库内 vod_wo_20261225_backlog01_013:c01、014:c01 只写「六连击」，没有写等级差别，这里只保留等级差别。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_003",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01 已写明暮落二技能触发保底时攻击间隔为 41 帧及其构成，并已引用本处 [11:37]「41帧间隔」作佐证。候选没有给出当时攻速，也没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_004",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01 已写明理论攻击间隔小于 25 帧时才能继续缩短，间隔为理论值加 16 帧；其审核理由已用到本处的 37 帧（21+16）。233.6 攻速下的 37 帧是这条规则的一个算例。主播在 [23:13] 还说「算清楚之前不能给不负责任的结论」，不宜把当场的判断另立一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_005",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "弑君者的技能第一次攻击为冷却制，第 32 帧索敌，第 32 帧和第 35 帧出伤；第二次攻击为动画制，第 92 帧索敌，第 93 帧和第 96 帧出伤。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+      "condition": "以部署帧为第 0 帧；第 92 帧索敌时范围内还有能被索敌的目标",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「出生」是「出伤」、「冷却值」是「冷却制」的听写错字。数值自洽：32+60=92，动画制多 1 帧前摇得 93，再加 3 帧连击间隔得 96。同场 P2 进图核对，出伤帧与推导一致。库内没有弑君者技能的帧轴。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_005",
+      "local_id": "c02",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "弑君者的技能前摇为 1 帧，由逻辑帧控制；两段出伤之间的连击间隔为 3 帧。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+      "condition": "全域通用",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "候选里「冷却制索敌同帧出伤、省掉一帧前摇」是库内已有的通则（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_557:c02、fc1:帧时序与计时器-46-14#r0），只保留弑君者自己的前摇和连击间隔数值。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_006",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "弑君者的技能在第二段伤害出伤时给目标挂上持续 180 帧（6 秒）的 Buff，期间弑君者不能再索敌该目标；例如第 35 帧挂上，就持续到第 215 帧。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+      "condition": "目标受到该技能一次攻击的第二段伤害",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「180秒」是口误，主播随即改口「也就是180帧」，35+180=215 相符。原文「不可被攻击」按 BV1jd3m68E6f_p1 的说明写成「不能再被弑君者索敌」。库内没有这条机制。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_006",
+      "local_id": "c02",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "弑君者的技能给目标挂的禁止索敌 Buff 在结束帧当帧仍然有效：Buff 持续到第 215 帧，则第 215 帧还不能索敌该目标；Buff 在第 276 帧结束，则第 276 帧的索敌也选不到该目标。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）给目标挂的禁止索敌 Buff",
+      "condition": "索敌发生在 Buff 结束的同一帧",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "第 276 帧由 96+180 得出，与动画制索敌帧 216+60 重合，是真正的临界例。同场 P2 进图核对，第四次攻击出伤在 280、283（字幕读作「十和13」），即第 276 帧确实没有索到。库内 fc1:帧时序与计时器-47-5#r0、fc1:索敌-23-8#r1 只说挂 Buff 与 Buff 消失不是同一套事件，没有写同帧结论，两者不矛盾。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_007",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "reject",
+      "reason": "重复：动画制转冷却制间隔 4 帧见 qq_expansion:w000483:c03、qq_expansion:w000459:c03，没索到目标就等下一个索敌周期见 fc1:帧时序与计时器-46-14#r1。第 152 帧失败、第 156 帧再索敌只是这些通则在两目标帧轴上的算例，其结果（第 216 帧索敌）已由 vod_wo_20261225_backlog02_008 的 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_007",
+      "local_id": "c02",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "reject",
+      "reason": "重复：动画结束时的抬手索敌以外都是冷却制见 qq_expansion:w000459:c01，冷却制索敌可同帧出伤见 fc1:帧时序与计时器-46-14#r0。弑君者的具体帧数已由 vod_wo_20261225_backlog02_008 的 c01、c02 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_008",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "范围内只有两个目标时，弑君者的技能第三、四、五次攻击分别在第 216、280、401 帧以冷却制索敌，索敌同帧打出第一段伤害，再过 3 帧（第 219、283、404 帧）打出第二段。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+      "condition": "范围内始终只有两个目标；以部署帧为第 0 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "候选写「尚未进图校对」，但同场 P2 随后进图逐次核对，三次攻击的出伤帧都与推导一致（字幕只读秒内帧数：十/13 即 280/283，11/14 即 401/404）。帧数自洽：第一目标 35+180=215、219+180=399，第二目标 96+180=276，三次索敌都落在 Buff 结束之后的第一个索敌帧。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_008",
+      "local_id": "c02",
+      "stem": "BV1wPuG6aEyY_p1_40720797532",
+      "verdict": "keep",
+      "claim": "范围内只有两个目标时，弑君者的技能在第五次攻击（第 401 帧）之后，第 461 帧的动画制索敌失败，加四帧到第 465 帧改由冷却制索敌，打出第六次攻击。",
+      "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+      "condition": "范围内始终只有两个目标；以部署帧为第 0 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "第二目标的 Buff 到 283+180=463 帧，第 461 帧仍选不到，第 465 帧可以，数值自洽；同场 P2 进图核对，第六次出伤为 465、468（字幕读作「15和18」）。候选后半的第 586、589、646、650 帧已删：主播在 P2 [03:16] 自己纠正，两个目标时每个目标只打 3 次，没有后面的攻击。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_009",
+      "local_id": "c01",
+      "stem": "BV1wPuG6aEyY_p4_40731150754",
+      "verdict": "pending",
+      "reason": "主体和内容都靠猜字：主体写作「射箭」，按上一行「顶级质检」才推断是质检；第二个技能写作「商人」，「伤人」只是按同音猜测；「护盾设备」的「设备」可能是混入的干员语音。同场其他位置没有可佐证的说法。缺：回听 [25:20] 确认主体和第二个技能，以及三个技能的数值或触发条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_010",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "pending",
+      "reason": "主播说的是「M3本体血量是2235」，但没有说明精英化等级、信赖、潜能和模组，也没有说「本体」排除了哪些加成；全部录播里只有这一处提到这个数字，无法核对。缺：2235 对应的练度口径。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_011",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "keep",
+      "claim": "「天有四时」的加成包含攻击、攻速、血量和技力四项。",
+      "subject": "「天有四时」",
+      "condition": "「天有四时」生效时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「天佑40」「天有40」是「天有四时」的听写错字：「四时」与「四十」近音，被转成数字 40；BV1yaFXz3EYN_p2 [24:53]、[01:30:42] 有写对的「天有四时」；同处的「四个碎」即「四个岁」，BV1g3NC6pEFt_p1 讲同一效果时也说要凑「四个岁」。候选写的「天佑40」不是效果名，40 也不是数值，已改正。库内没有相关条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_011",
+      "local_id": "c02",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "「天佑40」是「天有四时」的听写错字，40 不是数值。「稀释之后相当于24」没有说是哪一项属性，也没有算法和阵容参数，是某一次阵容里的个别数字，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_012",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "「天佑40」是「天有四时」的听写错字。命题只是说主播这一次阵容里少了 12 血量黍会被光剑一刀打死，没有给出黍的血量、光剑的伤害和 12 的单位，属于一次性实战描述，不能复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_013",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001023:c01 已写明第二个爆条刷新第一个牢笼的阻挡、刷新 0 帧阻挡，新生成的牢笼 0 帧出生、1 帧阻挡，与本条结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_013",
+      "local_id": "c02",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001023:c01 已写明第二个爆条刷新第一个牢笼的阻挡、刷新 0 帧阻挡，新生成的牢笼 0 帧出生、1 帧阻挡，因此两个牢笼 0 帧撤退仍会阻挡。本条的「撤了仍发生阻挡偏移」是同一结论在录像里的表现，大盾被拉动是一次实例，没有新规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_014",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "keep",
+      "claim": "交通亭的法抗为 75；攻击力 3578、法术穿透 26 的史尔特尔第一下打交通亭，按 49 点法抗结算，造成 1825 伤害。",
+      "subject": "交通亭的法抗",
+      "condition": "交通亭尚未被减抗",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "算式相符：75−26=49，3578×0.51=1824.78，约 1825，与录像读数一致。史尔特尔在字幕里也写作「四二」。固定穿透先减法抗的通则库内已有（vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_319:c02），这里新增的是交通亭的法抗数值及验证。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_015",
+      "local_id": "c02",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "keep",
+      "claim": "交通亭每被打一下叠一层减抗，每层减 1 点法抗；但叠到一层时按零层计算，叠到两层时恢复正常、减 2 点，所以只有第二下攻击吃不到应有的减抗，第三下起正常。",
+      "subject": "交通亭的减抗叠层",
+      "condition": "交通亭被连续攻击",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "用录像读数逐下验算都相符（攻击力 3578）：第一、二下 1825 对应 49 法抗，第三下 1896 对应 47，第四下 1932 对应 46，第五下 1968 对应 45。每下减 1 点另有 BV1yaFXz3EYN_p2 [01:02:11] 佐证。库内没有交通亭减抗条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_015",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "与同单 c02 重复：1825、1825、1896、1932、1968 是一次录像的伤害读数，都能由 c02 的叠层规则加 vod_wo_20261225_backlog02_014 c01 的法抗数值算出，已作为 c02 的证据和验算保留，不单立一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_016",
+      "local_id": "c01",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "reject",
+      "reason": "转述解包方的说法：主播没有说出配置名，自己也没有核对配置。能实测的部分（只有第二下吃不到减抗）已由 vod_wo_20261225_backlog02_015 的 c02 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_016",
+      "local_id": "c02",
+      "stem": "BV14VZCB1EJR_p2_36120103154",
+      "verdict": "pending",
+      "reason": "「老马」指哪个单位，逐字稿没有交代；「只差一个配置」承接的是解包信息，主播没有说出配置名，也没有给出老马的实测数据。缺：老马的正式名称、配置字段名，以及老马第二下是否正常减抗的实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_017",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻触发的攻速加成从奶到目标时开始算，不是从出弹道时开始算。",
+      "subject": "M3普攻触发的攻速加成",
+      "condition": "M3普攻的治疗弹道奶到目标时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把两个起算点并列对比：攻速从出奶算，技力从出弹道算。前文「21帧命中……三帧出奶」和「18帧三帧出奶加起来是21帧」说明「出奶」指前摇之后弹道奶到目标；后文算例也在奶到自己（18+2=20帧）之后才换用新攻速。「技力从出弹道算」与 qq_expansion:w001693:c01（远程攻回靠产生弹道回复SP）重复，不再收录。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_018",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "单次读数，「21帧命中」只是前摇18帧加弹道3帧的一次测量，目标的相对位置也没有说明。可复用的前摇部分由同批 vod_wo_20261225_backlog02_023:c01 收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_019",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-3#r0（抬手时按攻速确定动画长度，即动画吃攻速）、qq_expansion:w000270:c01（动画理论长度按 间隔/攻速 计算）。这里只是M3身上的一次观察，没有给出新的数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_020",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "通用公式 间隔÷攻速×30 已由 qq_expansion:w000270:c01 收录，本条只是代入1.07攻速、从32帧起算的一次性推算，不能单独复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_020",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "单次撤退测试的读数，依赖当场的起算帧，原文「81撤21撤」转写也不清。前一帧没有抬手只能说明索敌不早于推算帧，不构成独立规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_021",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "伊内丝三技能的前摇阶段没有无敌，这段时间可以被打死。",
+      "subject": "伊内丝的三技能",
+      "condition": "三技能前摇阶段",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用「确实」直接下结论，主体、条件和结论在同一句里。库内伊内丝三技能条目（qq_expansion:w000446:c03 落地隐匿1帧、qq_expansion:w000729:c02 弹道看碰撞）讲的是别的内容，不重复也不矛盾。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_022",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻的动画长度为85帧。",
+      "subject": "M3的普攻动画",
+      "condition": "攻速没有把动画压短时；85帧也是这个动画的最长长度",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在减攻速环境下用撤退法测到临界值后下的结论，后文总结时重复「普攻的动画长度85帧」，计算攻击间隔时又说「动画最长是85帧」。M3基础间隔2.85秒对应85.5帧，与动画上限85帧不矛盾。库内没有M3普攻动画长度的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_022",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "只是测试过程中的一次操作读数（26帧撤、27帧撤），起算点依赖当场部署时间，别人无法复用。它支持的结论由同工单 c01 收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_023",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻的前摇（从索敌到出弹道）为18帧。",
+      "subject": "M3的普攻前摇",
+      "condition": "普攻动画没有被加攻速压缩时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "前摇18帧在测试、总结和后面的完整计算里多次出现，数值一致；前摇的起止口径取自主播后文的定义。候选里「一格出奶3帧、合计21帧」没有收：主播没说这一格是哪个方向、是不是高台，而后面测得左高台4帧、下高台5帧、左下一格7帧，不带方位的「一格3帧」不能当通则。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_024",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "原话带「几乎」，是主播边测边想的过程，不是定论；按2.85秒间隔算，加1攻速后理论值为84.65帧，四舍五入仍是85帧，与「一攻速就可以缩短」也对不上。用减攻速把动画拉到最长来测量的办法，qq_expansion:w000465:c02 已有同类内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_025",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "「两格出奶是五帧」是明确结论，23到28帧也对得上，但没说两格是哪个方向、目标在高台还是地面。同一分P里弹道帧数随方位和高低变化（左下一格7帧、左高台4帧），缺了方位就无法复用。需要回看原片 39:06 到 39:20，确认目标相对M3的格子和高低。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_026",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻奶不同相对位置的目标时，前摇时间固定，变化的是治疗弹道的飞行时间。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标与M3的相对位置不同，攻速条件相同",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先解释差异来自弹道飞行时间，换目标格实测后又确认前摇固定、变的是出奶时间。「前额前摇」是口误或转写重复，不影响意思。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_026",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3开技能跳跃时，从开技能到落地为22帧，跳到不同的格子都一样。",
+      "subject": "M3的跳跃技能",
+      "condition": "开技能跳到目标格",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确否定「每一格跳不一样」，给出固定值22帧并确认没有问题。库内没有这个数值。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_027",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻治疗弹道的飞行时间：奶上二左一的目标为6帧，奶上一左一的目标为5帧，奶左下一格的目标为7帧。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标格以M3所在格为基准，按画面的上下左右计",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "三个相对位置各自给出帧数，22到29帧的读数与7帧相符，随后又复述了一遍。「上衣左一」是「上一左一」的误听，前文同样列出过「上二左一和上一左一」；「60」是「六」的误听，与前面「左一是六」一致。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_027",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻奶自己时，出弹道后2帧奶到。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "治疗目标是M3自己",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测后连说两遍，后面的算例也按「奶自己的话是两帧 就是18+2是20帧」代入，前后一致。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_028",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "「假如说……什么时候加攻速呢」是自问自答的假设情形，没有演示。「下一次他扣血」也没说清是扣血时、索敌时还是奶到时；明确的口径（攻速从奶到时算）已由同批 vod_wo_20261225_backlog02_017:c01 收录，本条不能作规则（Gate 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_029",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "干员的弹道起点有三维坐标，高度真实存在，因此高台与地面的高低差会影响弹道飞行时间。",
+      "subject": "干员弹道的飞行时间",
+      "condition": "弹道从干员飞向目标单位",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播给出原因（起点有真实高度）和结论（高台、地面影响飞行时间），语气确定；另一场录播也说脱手飞向敌人的弹道走三维坐标变化。库内 fc1:其他-16-1#r2 说的是二维碰撞判定不受高台地面影响，对象不同，不矛盾。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_030",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3的弹道起点偏上。",
+      "subject": "M3的弹道起点",
+      "condition": "全域通用",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说这是各方位实测后能明显看出的结论。只收「偏上」：约半分钟后主播又说奶右边的人偏左、奶左边的人偏右，左右方向并不固定，「偏左」不能单独写成定论。qq_expansion:w000493:c01 说弹道绑定偏上是为了视觉自然，讲的是通用原因，且没有M3的结论，与此不冲突。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_030",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "「他是奶 右边的人偏左 乃左边的人偏右」没有说清偏的是弹道起点还是画面上的弹道，并且与半分钟前「弹道起点是偏左和偏上的」不完全一致。可能是起点随M3朝向左右翻转，但主播没有这样说。库内 qq_expansion:w000493:c01 也对「偏左」提出过质疑。需要回看原片 62:27 到 63:08，确认偏移的对象，以及起点是否随朝向翻转。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_031",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻奶左侧高台上的目标时，治疗弹道飞行4帧。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标在M3左侧的高台上",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧数到四并确认「没有问题」，随后点明对应左高台，与前面读到的20、24帧相符。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_032",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "备战闲聊里的选人对比。「能控三个」「能控六个」「插拔两套」指目标数、次数还是技能轮数都没有解释，也没有技能和条件，不能成为自包含的机制命题（Gate 1、Gate 3）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_033",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3普攻奶下方高台上的目标时，治疗弹道飞行5帧。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标在M3下方的高台上",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测后点明位置和帧数，表述完整。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_033",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "主播数到「五帧六帧」后说「诶不对」，隔几秒只说了「六这」，没有明确说出右下高台的最终帧数，「不对」指什么也不清楚。需要回看原片 67:05 到 67:38，确认数值是不是6帧。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_034",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "一次性演示现象，攻速和经过时间都是约数。原因（抬手时动画长度已定）已由 fc1:帧时序与计时器-47-7#r1、qq_expansion:w000600:c01 收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_034",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000600:c01、fc1:帧时序与计时器-47-7#r1、qq_expansion:w000130:c01。候选写成「下一次抬手都不会按新攻速提前」也过宽：抬手后加攻速仍能缩短冷却（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02），动画远短于冷却时下一次抬手会提前。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_035",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-47-7#r0（动画长度在抬手时确定）、fc1:帧时序与计时器-47-7#r1（中途加减攻速不改变该次动画长度）、fc1:帧时序与计时器-13-3#r0，没有新增信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_035",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-3#r1（动画长度有上下限）、fc1:帧时序与计时器-13-3#r2（范围内服从冷却理论值）、qq_expansion:w000270:c01（超出时以上下限为长度）。原文举例数值「85 45」转写不清。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_036",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3的普攻动画被攻速加成压缩时，出弹道和弹道命中的时间也会提前；第1A途中获得的攻速加成从第2A起才有这个效果。",
+      "subject": "M3普攻的出弹道与命中时间",
+      "condition": "攻速加成在第1A抬手之后获得，且足以让第2A的动画被压缩",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「第1A动画不变」库内已有（fc1:帧时序与计时器-47-7#r1），这里新增的是动画被压缩时出弹道和命中同步提前。「铺弹道」是「出弹道」的误听，同一段下一句就是「出弹道的时间」。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_036",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "通用部分重复：fc1:帧时序与计时器-47-7#r1、qq_expansion:w000130:c01；85帧由同批 vod_wo_20261225_backlog02_022:c01 收录。另外「无论如何加攻速也不会提前第2A」说得过满：主播几分钟后的80攻速算例里，途中加攻速仍把冷却归零从理论约107帧提前到89帧，只是不能早于85帧动画结束。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_037",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "湖光中，M3落地后的前10秒攻速降低30。",
+      "subject": "湖光中的M3",
+      "condition": "湖光，落地后的前10秒",
+      "scope": "instance",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「扣一三十攻速」有口误或误听，数值由后文核对：M3常态0.97攻速，前十秒0.67攻速，正好差30。原句没有点名受影响的单位，后文确认M3受影响，因此主体只写M3。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_037",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "通用部分重复：qq_expansion:w000130:c01、fc1:帧时序与计时器-47-7#r1（动画抬手时定死，途中加攻速不能早于动画结束）；M3的最长动画85帧由同批 vod_wo_20261225_backlog02_022:c01 收录。原文数值「45帧」「四书五」「四书」转写不清，应是85，但不能作引文依据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_038",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "口诀，单看不自包含；含义重复：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02（抬手后加攻速缩短冷却、不缩短动画）、qq_expansion:w000130:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_038",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c01、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02、qq_expansion:w000130:c01（动画抬手时定死，冷却按当前攻速实时计算）。库内 qq_expansion:w001186:c01 的说法相反（已有的冷却不会因攻速增加变短），这个分歧库里已经并列存在，本条没有新增内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_039",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "假设80攻速的口算举例，不是实测；分段计算冷却的规则已由 qq_expansion:w000130:c01、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02 收录。算式可以复核（69.5÷1.02 向上取整为69，20+69=89），但89帧是冷却归零的时刻；按主播随后说的「冷却归零的下一帧索敌」，间隔应为90帧，候选写成「间隔缩短到89帧」不准确。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_039",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "同一假设算例的延伸，结论「冷却先归零也要等动画走完」重复：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_571:c01、qq_expansion:w000130:c01；关键帧数转写成「巴蜀」，不可用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_040",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "三档攻速是某一套合约词条下的一次性读数，主播没有说明计入了哪些词条，换词条数值就变，别人无法复用。其中可复用的「前 10 秒降 30 攻速」已由 037/c01 收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_041",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000677:c03（冷却彻底归零后的下一帧才能抬手，即向上取整再 +1 帧）、qq_expansion:w001685:c01（动画短于冷却时向上取整后再 +1 帧）结论相同，无新增信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_042",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "攻击回复类技能的技力在事件帧（出伤或出弹道的那一帧）回复。",
+      "subject": "攻击回复类技能的技力",
+      "condition": "技能为攻击回复",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播给事件帧下定义后，直接说明这也是攻回技能回复技力的时间。事件帧的定义库里已有（fc1:索敌-16-10#r0），不重复收；库内 qq_expansion:w001693:c01 只讲远程干员靠产生弹道回技力，这里新增的是攻回时点统一落在事件帧。M3 的计算用的是同一口径：前摇 18 帧时就能出技力。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_042",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000270:c03（抬手到事件帧叫前摇，事件帧到结束叫后摇）、qq_expansion:w000929:c02 已有相同定义。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_043",
+      "local_id": "c03",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3 跳回落地后，第一次索敌在第 32 帧。",
+      "subject": "M3（Mon3tr）的首次索敌",
+      "condition": "M3 三技能跳回落地后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播计算 M3 跳回后回技力的时间时，以落地 32 帧作为第一次索敌的起点；后续索敌帧都由这个起点推出，按各步间隔累加正好得到主播报的 297 帧索敌，前后吻合。库内 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_212:c01 顺带提到医疗干员 32 帧索敌，没有单独讲 M3 跳回后的首次索敌。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_043",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "数值对不上。按主播自己给出的各步数值累加：第1次索敌 32 帧，首个间隔 20+115+1=136 帧，第2个间隔 129 帧，正好得到主播报的第3次索敌 297 帧；再加 91 帧和 11 个 90 帧，第15次索敌在 1378 帧，加前摇 18 帧应为 1396 帧，而逐字稿 [01:35:19] 写作「1936」。1396 帧也更符合后面的「72.7秒一次」：72.7 秒约 2181 帧，减 1396 剩约 785 帧（26.2 秒），与主播另一场所说「M3技能持续25」（BV14VZCB1EJR_p1_36119907781 [01:38:31]）接近；减 1936 只剩约 8.2 秒。缺：核听 [01:35:19] 原音或查看画面表格，确认是 1396 还是 1936。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_043",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "72.7 秒由同单 c01 的回满时间加「整个技能」得出，而 c01 的 1936 与主播各步数值累加的 1396 对不上；「整个技能」具体包含哪些帧（技能持续、起跳、落地）主播也没有交代。缺：确认 c01 的数值，以及画面表格里技能部分的帧数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_044",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3 在 0.97 攻速下的普攻间隔是 90 帧：冷却超过 85 帧的最长动画，只能走冷却机制，冷却在第 89 帧归零，第 90 帧索敌。",
+      "subject": "M3（Mon3tr）的普攻间隔",
+      "condition": "M3 攻速为 0.97，攻击全程攻速不变",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐步解释 90 帧的来历。核算：2.85×30÷0.97 约为 88.14，向上取整 89 帧归零，下一帧即第 90 帧索敌，与原话一致。取整的一般规则库里已有（qq_expansion:w000677:c03），这里只收 M3 的具体结果。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_044",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000677:c03（「动画匹配走四舍五入，动画太短，向上取整再+1」）、qq_expansion:w000677:c02、qq_expansion:w001685:c01 结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_045",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "算术本身成立：前 3 帧消耗 3×0.67，剩余 (85.5-2.01)÷0.97 约 86.07，87 帧归零、下一帧索敌，合计 3+88=91；改成 4 帧则为 4+87=91。但它依赖「攻击途中攻速变化时，冷却按当时攻速分段消耗」，与 qq_expansion:w001186:c01（「已有的冷却不会因攻击速度增加就变短」「反之亦然」，QQ 群聊 w001186）相反；本场出处为 BV1VBiNBbEsA_p1_35087188854 [01:38:08]-[01:38:44]「前三帧这个 然后后面的话就是86.07」「分段的攻速就是这么算的」。库内站在本场一边的有 qq_expansion:w000130:c01 和 vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02。缺：对这一冲突的裁决，或 M3 跨过第十秒那次攻击的实测间隔（主播这里只做了计算）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_046",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000130:c01（动画长度抬手时固定，冷却按当前攻速实时计算）、fc1:帧时序与计时器-13-3#r0、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02 结论相同；与最长动画长度对比一点见 qq_expansion:w001173:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_046",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000465:c02、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_571:c01（冷却先于动画结束时，在动画结束的瞬间才抬手）、qq_expansion:w001173:c01（间隔从冷却与动画长度中取高者）已含此结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_046",
+      "local_id": "c03",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02（抬手后获得的临时攻速加成可以缩短冷却，但不能缩短动画）、qq_expansion:w000130:c01 已含此结论。库内 qq_expansion:w001186:c01 持相反说法，属库内已有的冲突。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_047",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000465:c01（剩余冷却小于 0.5 直接抬手，不小于 0.5 时向上取整再 +1）、qq_expansion:w000078:c01、qq_expansion:w000677:c02 结论相同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_047",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：是 qq_expansion:w000465:c01 和 qq_expansion:w000677:c03 的换数字举例（库内例子为 28.4 帧冷却在 29 帧归零、30 帧抬手），85.4→85、86.4→88 可由库内规则直接算出，无新增规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_048",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
+      "subject": "M3（Mon3tr）和伊内丝的攻速加成",
+      "condition": "M3 或伊内丝在攻击中触发自身攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把 M3 与伊内丝归为「在自己攻击过程中的一半加的攻速」一类。库内没有这两名干员攻速加成时点的条目，只保留这部分；动画与冷却各自如何受途中攻速影响，库里已有一般规则（qq_expansion:w000130:c01、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02），不重复收。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_048",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "忍冬的攻速加成在攻击结束前后计算，不是在命中帧加上的，因此计算忍冬的攻击间隔时不需要考虑攻击中途变速。",
+      "subject": "忍冬的攻速加成",
+      "condition": "忍冬触发自身攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先把忍冬列入同类，随即更正为不需要，并给出理由。「不需要」承接前一句 M3、伊内丝那类攻击中途加攻速的特殊计算。库内没有忍冬攻速加成时点的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_049",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "是对表格两栏数字的说明，「实测帧数没有小数」属于计帧的常识，不构成可复用机制。冷却为带小数的理论值、动画按帧取整，库里已有（qq_expansion:w000677:c01、qq_expansion:w000677:c02）；局内小数正常保留见 qq_expansion:w000668:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_050",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍在技能期间没有吃到其他攻速加成时，攻击间隔实测为 29 帧。",
+      "subject": "黍技能期间的攻击间隔",
+      "condition": "黍开启加 25 攻速的技能，没有其他攻速加成",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "相邻四次回血在一秒 30 帧内的位置依次为第 19、18、17、16 帧，每次前移 1 帧，与间隔 29 帧吻合；理论值 36÷1.25=28.8 帧也与之相符。之后换图复测，主播认定没有问题，是以前测的结果不对。库内没有黍攻击间隔的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_050",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "同单 c02 的理论推算（36 帧÷1.25=28.8，约 29 帧），与 c02 是同一结论，已并入 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_051",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍的近战攻击和远程攻击是两套不同的攻击。",
+      "subject": "黍的近战攻击与远程攻击",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在切换测试时直接说明，后面又补充两者不是同一套动画、逻辑也不同；另一场录播里主播同样区分了黍的远程奶和近战奶两种攻击动画。库内没有黍攻击分两套的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_051",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍处于远程状态时在抬手时就选定治疗目标；若抬手后该目标不再缺血，这次前摇不会出奶。",
+      "subject": "黍的远程治疗",
+      "condition": "黍处于远程状态，抬手后原目标不再需要治疗",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接说明远程状态是抬手索敌，目标不再缺血时前摇出不来；随后演示时又说远程状态下会重新抬手，与此一致。逐字稿的「扣血」按前后文指目标处于缺血状态（同场用「这货有没有扣血」判断是否需要治疗）。库内 fc1:索敌-16-10#r2 讲的是目标死亡或丢失时重新抬手，没有治疗目标不再缺血的情形。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_052",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "只是承认以前测的结果不对，没有说以前的结果是多少、错在哪里，命题不自包含（Gate 1）。复测支持的 29 帧间隔已收在 vod_wo_20261225_backlog02_050 c02，这里的原话用作其佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_053",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍处于近战状态时，在命中帧才选择血量最低的目标治疗；抬手后撤退原本要奶的目标，不会吞掉这次治疗。",
+      "subject": "黍的近战治疗",
+      "condition": "黍处于近战状态",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以「常规奶抬手时就索敌」作对比，说明黍近战时到命中帧才选目标，并指出远程不同。库内没有黍治疗目标选取时点的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_053",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "与 vod_wo_20261225_backlog02_051 c02（远程抬手时选定目标，目标不再缺血则前摇不出奶）和同单 c01（近战命中帧选目标）是同一结论的演示口述，触发情形只在画面里。「重新抬手」一点已写入 051 c02 的佐证和 limitations。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_054",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍技能结束的那一帧，若恰好有敌人切换格子、且切换后的格子是黍铺的地板，会触发一个 bug：黍用来记录地板上有人的名单会卡死，之后无法更新。",
+      "subject": "黍的技能地板名单",
+      "condition": "黍技能结束的那一帧，恰好有敌人切换到黍铺的地板上",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先给出触发条件，约两分钟后补充触发后的表现，两处合并成一条完整的 bug 说明（含本单 c02）。逐字稿「触发这个Buff」按上下文是「触发这个bug」，「记录填上」是「记录田上」：前面刚说「进入他铺了田的地板」，且这段没有谈到其他可触发的 Buff。库内没有这个 bug 的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_054",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "与同单 c01 是同一个 bug 的触发条件和后果，单独成句时主体不清，已并入 c01，引文也放在 c01 的 evidence 里。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_055",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "keep",
+      "claim": "黍开技能后第 7 帧索敌。",
+      "subject": "黍开技能后的首次索敌",
+      "condition": "黍开启技能后，范围内有需要治疗的目标",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧确认第 7 帧抬手，并报出「开技能后七帧索敌」；后面换皮肤黍复测，仍以 7 帧索敌为起点推算下次索敌。库内没有黍开技能后索敌帧的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_056",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "测试过程中的一次中间读数，没有说明攻速，结论只是「还得再晚一点」，别人无法复用；后续测得的数值见 vod_wo_20261225_backlog02_061 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_057",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000270:c01（动画有长度上下限）、fc1:帧时序与计时器-13-3#r1、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01（PRTS 标注的动画帧数是规定值，实际还有加速、减慢等修正）已含主要结论。余下的「因人而异」「wiki 上没有最大长度」是资料现状说明，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_058",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "只说自己以前记错了，没有说记错的是哪个帧数、原来以为是多少，命题不自包含（Gate 1），没有可复用的机制内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_059",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "原话只有「没搞明白那个麦哲伦不看碰撞箱 这个就是这就是我工作的失职」，没有说是麦哲伦本体还是无人机，也没有说是攻击、技能还是减速判定；检索其他录播也没有找到说明。缺：这句话所指的判定对象，需人工回看这场测试或向主播确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_060",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "原话「逆钟离地板可以加减25攻速」语气确定，但缺关键条件：「逆钟离地板」推测是「逆重力地板」的听错字，没有其他录播可以印证这个名称和 25 的数值；什么朝向加、什么朝向减没有说明；适用哪张图或哪个活动也没有说明。缺：地板的正式名称，以及加减攻速各自对应的朝向。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_061",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "与主播另一场的说法对不上。本场 [02:49:33]「没有问题 动画就是39」，紧接着 [02:49:54]「同样的道理也可以测进展」（推测是「近战」的听错字），说明 39 帧测的应是远程；[02:29:12]-[02:29:27] 还说按 36 帧推算的第 43 帧没有再次索敌。而 BV14VZCB1EJR_p1_36119907781 [03:01:28]-[03:01:41] 说「有一种攻击模式是36 另一种是39」，「36这个对应的是远程36 这个对应的是远程奶 而39这个对应的是近战奶」。两处 36 和 39 对应的状态相反。库内没有相关条目。缺：看本场 [02:46:56]-[02:49:33] 的画面，确认测 39 帧时黍是近战还是远程状态，或重新实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_062",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "讲的是测试环境难以凑出条件（近战时几乎一定会种田、控制不了攻速），近战动画长度主播说「待定」，没有得出机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_063",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "reject",
+      "reason": "主播报数后随即说「哎错了」，读数是否作废不清楚，18 帧指什么也没有说明，属未闭合的一次性读数。库内已有酒神的前摇条目：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_557:c01（索敌 2 帧，前摇 5 帧和 6 帧）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_063",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "原话只有「动画长度48」。最近一次点名酒神在约四分钟前（[03:00:05]「酒神还有什么东西」），中间画面切换情况不明；没有说是普攻还是哪个技能，没有说单位，也没有说是基础长度还是最大长度；前一句还有「哎错了」。检索其他录播没有找到可印证的数值。缺：画面中被测干员和技能，以及 48 是否为最终确认的数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_064",
+      "local_id": "c01",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "「这个弹道」指哪个敌人的攻击只在画面里，前文只有「这是远程弹道」。结论有机制价值：主播在 BV1g3NC6pEFt_p1_39902972402 [02:35:01]-[02:37:42] 也讲过弹道的创建会影响第 31 帧的同帧结算顺序，但同样没有给出本场这个弹道的归属。缺：发射该弹道的敌人名称，以及画面中的命中结果。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog02_064",
+      "local_id": "c02",
+      "stem": "BV1VBiNBbEsA_p1_35087188854",
+      "verdict": "pending",
+      "reason": "「正常锁不到 EW」只是「众所周知」的铺垫，要收的是例外情况；EW 被打中的结果只在画面里，原话是「我能预测它会发生这种现象」，造成命中的弹道同 c01 一样没有点名。缺：发射弹道的敌人名称和命中画面。主播在 BV1g3NC6pEFt_p1_39902972402 [02:33:48]-[02:37:42] 对维什戴尔第 31 帧的结算顺序有完整解释，可供核对时参考。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_063",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "bef6e1a425d55091b169442145a6e9ec4bb645ceef5b3e7132bd1164aa88b3f3",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播测酒神技能时报「两帧索敌18帧」，随后又说「错了」，没有解释18帧指什么",
+      "verdict": "reject",
+      "reason": "主播报数后随即说「哎错了」，读数是否作废不清楚，18 帧指什么也没有说明，属未闭合的一次性读数。库内已有酒神的前摇条目：vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_557:c01（索敌 2 帧，前摇 5 帧和 6 帧）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播测酒神技能时报动画长度48",
+      "verdict": "pending",
+      "reason": "原话只有「动画长度48」。最近一次点名酒神在约四分钟前（[03:00:05]「酒神还有什么东西」），中间画面切换情况不明；没有说是普攻还是哪个技能，没有说单位，也没有说是基础长度还是最大长度；前一句还有「哎错了」。检索其他录播没有找到可印证的数值。缺：画面中被测干员和技能，以及 48 是否为最终确认的数值。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

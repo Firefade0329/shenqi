@@ -1,0 +1,87 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_048",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "33ec6ef640e18bbd2ce3dcd6788ae62c42269386fd57084159f783103fae41fd",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
+      "subject": "M3（Mon3tr）和伊内丝的攻速加成",
+      "condition": "M3 或伊内丝在攻击中触发自身攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "所以我们说M3是一个特别麻烦的干员 M3并非不分段计算 但也并非能完全分段计算",
+          "t_start": 6080,
+          "t_end": 6092
+        },
+        {
+          "text": "包括伊内斯之类的攻速计算",
+          "t_start": 6092,
+          "t_end": 6108
+        },
+        {
+          "text": "这种在自己攻击过程中的一半加的攻速 他们的计算是最麻烦的一种 需要考虑很多情况才能算准",
+          "t_start": 6112,
+          "t_end": 6130
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "所以在M3这个问题上 我们就可以想到什么 就是说即使DA的时候 他A到一半给自己加了攻速",
+          "t_start": 4837,
+          "t_end": 4850
+        }
+      ],
+      "reason": "主播把 M3 与伊内丝归为「在自己攻击过程中的一半加的攻速」一类。库内没有这两名干员攻速加成时点的条目，只保留这部分；动画与冷却各自如何受途中攻速影响，库里已有一般规则（qq_expansion:w000130:c01、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02），不重复收。",
+      "limitations": [
+        "逐字稿「伊内斯」是伊内丝的听错字。",
+        "主播说 M3「并非不分段计算 但也并非能完全分段计算」，没有给出完整算法，未写进命题；冷却是否随途中攻速变化，库内 qq_expansion:w001186:c01 持相反说法。",
+        "伊内丝是主播顺带举的同类例子，没有演示，也没有说明是哪个技能或天赋。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "忍冬的攻速加成在攻击结束前后计算，不是在命中帧加上的，因此计算忍冬的攻击间隔时不需要考虑攻击中途变速。",
+      "subject": "忍冬的攻速加成",
+      "condition": "忍冬触发自身攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "还有那个就是忍冬啊 不忍冬不需要 因为忍冬是在那个攻击结束前后计算的",
+          "t_start": 6092,
+          "t_end": 6108
+        },
+        {
+          "text": "忍冬不是命中帧接加的攻速",
+          "t_start": 6108,
+          "t_end": 6112
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "这种在自己攻击过程中的一半加的攻速 他们的计算是最麻烦的一种 需要考虑很多情况才能算准",
+          "t_start": 6112,
+          "t_end": 6130
+        }
+      ],
+      "reason": "主播先把忍冬列入同类，随即更正为不需要，并给出理由。「不需要」承接前一句 M3、伊内丝那类攻击中途加攻速的特殊计算。库内没有忍冬攻速加成时点的条目。",
+      "limitations": [
+        "「攻击结束前后」是主播原话，没有给出具体是哪一帧。",
+        "没有说明是忍冬的哪个技能或天赋，也没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

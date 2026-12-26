@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_061",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "552fdc3ac13e9b85d7a734e7fbf2242e0a05e30eb7381fb33f2fb2f5bb37f879",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "黍的攻击动画长度是39帧，主播换攻速用撤退法验证后确认没有问题",
+      "verdict": "pending",
+      "reason": "与主播另一场的说法对不上。本场 [02:49:33]「没有问题 动画就是39」，紧接着 [02:49:54]「同样的道理也可以测进展」（推测是「近战」的听错字），说明 39 帧测的应是远程；[02:29:12]-[02:29:27] 还说按 36 帧推算的第 43 帧没有再次索敌。而 BV14VZCB1EJR_p1_36119907781 [03:01:28]-[03:01:41] 说「有一种攻击模式是36 另一种是39」，「36这个对应的是远程36 这个对应的是远程奶 而39这个对应的是近战奶」。两处 36 和 39 对应的状态相反。库内没有相关条目。缺：看本场 [02:46:56]-[02:49:33] 的画面，确认测 39 帧时黍是近战还是远程状态，或重新实测。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

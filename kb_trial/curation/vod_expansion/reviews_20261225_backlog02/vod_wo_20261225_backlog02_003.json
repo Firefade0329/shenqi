@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_003",
+  "batch": "20261225_backlog02",
+  "stem": "BV1wPuG6aEyY_p1_40720797532",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "8c4e5a1ce8d98364b1815f33efb9c4246bacbe27bab91af28e67e22f8af5d3a7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播第一轮进图测得暮落二技能的攻击间隔是41帧。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01 已写明暮落二技能触发保底时攻击间隔为 41 帧及其构成，并已引用本处 [11:37]「41帧间隔」作佐证。候选没有给出当时攻速，也没有新信息。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

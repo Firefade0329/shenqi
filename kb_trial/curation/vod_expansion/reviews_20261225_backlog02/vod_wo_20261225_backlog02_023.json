@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_023",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "0aae2e86c8490f1310cf09dbe52ec78644cdc46f5dbcbfed8b2d661f01355bbd",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3普攻的前摇（从索敌到出弹道）为18帧。",
+      "subject": "M3的普攻前摇",
+      "condition": "普攻动画没有被加攻速压缩时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "18帧三帧出奶加起来是21帧",
+          "t_start": 1721,
+          "t_end": 1728
+        },
+        {
+          "text": "普攻前摇18帧 一格出奶13帧",
+          "t_start": 2263,
+          "t_end": 2274
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "普攻的动画长度85帧 普攻的前摇18帧",
+          "t_start": 4074,
+          "t_end": 4084
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "出伤或者出弹道的时间 这一段叫前摇",
+          "t_start": 5519,
+          "t_end": 5535
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "他的第2A的动画会被压缩 所以我们还是可以稍微看出来 他第2A的铺弹道的时间 和弹道命中的时间是更早了的",
+          "t_start": 4873,
+          "t_end": 4887
+        }
+      ],
+      "reason": "前摇18帧在测试、总结和后面的完整计算里多次出现，数值一致；前摇的起止口径取自主播后文的定义。候选里「一格出奶3帧、合计21帧」没有收：主播没说这一格是哪个方向、是不是高台，而后面测得左高台4帧、下高台5帧、左下一格7帧，不带方位的「一格3帧」不能当通则。",
+      "limitations": [
+        "「一格出奶13帧」应是「一格出奶是三帧」的误听，与「18帧三帧出奶加起来是21帧」相符，但方位缺失，未写入命题",
+        "动画被加攻速压缩时前摇会缩短，缩短后的帧数未测"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

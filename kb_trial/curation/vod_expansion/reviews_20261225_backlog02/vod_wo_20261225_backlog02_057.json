@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_057",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "25cc9cca31c44a23a76cc175bcf0d7ec7e1f2858fcb859f78421d0d7ca30c818",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "有些干员的攻击动画在减攻速后可以被拉伸，看起来动作特别慢；拉伸有最大长度，因干员而异，wiki上只有基础动画长度、没有最大长度",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000270:c01（动画有长度上下限）、fc1:帧时序与计时器-13-3#r1、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01（PRTS 标注的动画帧数是规定值，实际还有加速、减慢等修正）已含主要结论。余下的「因人而异」「wiki 上没有最大长度」是资料现状说明，不是机制。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

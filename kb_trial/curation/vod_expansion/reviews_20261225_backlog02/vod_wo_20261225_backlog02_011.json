@@ -1,0 +1,69 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_011",
+  "batch": "20261225_backlog02",
+  "stem": "BV14VZCB1EJR_p2_36120103154",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "0bc2c67d63f56341945105e4658f4f155c4d3ad3acf5361654dd78d81d7c73df",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "「天有四时」的加成包含攻击、攻速、血量和技力四项。",
+      "subject": "「天有四时」",
+      "condition": "「天有四时」生效时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "天有40是攻击攻速血量和技力",
+          "t_start": 449,
+          "t_end": 460
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1yaFXz3EYN_p2_35969567370",
+          "text": "天有四时地生五金",
+          "t_start": 5442,
+          "t_end": 5467
+        },
+        {
+          "stem": "BV14VZCB1EJR_p2_36120103154",
+          "text": "难道没有四个碎的 天有40就不叫天有40了吗",
+          "t_start": 425,
+          "t_end": 435
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "就是包括天有40 每四秒加一",
+          "t_start": 839,
+          "t_end": 855
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "我好像凑不出来四个岁",
+          "t_start": 868,
+          "t_end": 879
+        }
+      ],
+      "reason": "「天佑40」「天有40」是「天有四时」的听写错字：「四时」与「四十」近音，被转成数字 40；BV1yaFXz3EYN_p2 [24:53]、[01:30:42] 有写对的「天有四时」；同处的「四个碎」即「四个岁」，BV1g3NC6pEFt_p1 讲同一效果时也说要凑「四个岁」。候选写的「天佑40」不是效果名，40 也不是数值，已改正。库内没有相关条目。",
+      "limitations": [
+        "各项数值没有完整给出：技力主播说「1/4吧」，语气不确定；BV1g3NC6pEFt_p1 [13:59] 说「每四秒加一」；血量在 [07:05] 提到 12，没有说明单位。",
+        "岁干员数量不足四个时四项是否都有，逐字稿没有说明。",
+        "逐字稿没有说明这个效果属于哪名干员。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "在主播这次的阵容里，天佑40被稀释之后相当于24。",
+      "verdict": "reject",
+      "reason": "「天佑40」是「天有四时」的听写错字，40 不是数值。「稀释之后相当于24」没有说是哪一项属性，也没有算法和阵容参数，是某一次阵容里的个别数字，别人无法复用。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

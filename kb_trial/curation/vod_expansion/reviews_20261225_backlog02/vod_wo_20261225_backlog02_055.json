@@ -1,0 +1,61 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_055",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "9742094c3e24fe0e9cc2b859f5f10c8b0d0c941b36757f9099c9438f364864c7",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "黍开技能后第 7 帧索敌。",
+      "subject": "黍开技能后的首次索敌",
+      "condition": "黍开启技能后，范围内有需要治疗的目标",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "七帧抬手了对是七 七帧抬手了",
+          "t_start": 7931,
+          "t_end": 7944
+        },
+        {
+          "text": "开技能后七帧索敌",
+          "t_start": 8007,
+          "t_end": 8030
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "七帧索敌",
+          "t_start": 8705,
+          "t_end": 8740
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "这是个这是个皮肤黍对吧",
+          "t_start": 9473,
+          "t_end": 9491
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "首先是七帧 七帧索敌的话 下次索敌应该是43帧",
+          "t_start": 9552,
+          "t_end": 9568
+        }
+      ],
+      "reason": "主播逐帧确认第 7 帧抬手，并报出「开技能后七帧索敌」；后面换皮肤黍复测，仍以 7 帧索敌为起点推算下次索敌。库内没有黍开技能后索敌帧的条目。",
+      "limitations": [
+        "[02:13:27] 前半句「这里是七不会抬手」与结论字面相反，疑为听错字或指更早一帧撤退不会抬手，需看画面确认。",
+        "没有说明是哪个技能，也没有说明此时是近战还是远程状态。",
+        "开技能当帧算第 0 帧还是第 1 帧没有说明。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

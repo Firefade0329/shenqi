@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_013",
+  "batch": "20261225_backlog02",
+  "stem": "BV14VZCB1EJR_p2_36120103154",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "3d04eaf275b70ef722fb641d1ad6ad8bf143c0c2e1fee69d61b1d74234c9966c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "同帧爆两个条时，第一个条是生成牢笼，第二个条是刷新牢笼；生成的牢笼要后一帧才阻挡，刷新则同帧就阻挡。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001023:c01 已写明第二个爆条刷新第一个牢笼的阻挡、刷新 0 帧阻挡，新生成的牢笼 0 帧出生、1 帧阻挡，与本条结论相同。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "如果一个格子里同时爆了两个条，即使在爆条的同帧把牢笼撤掉，也撤不掉牢笼对敌人造成的阻挡偏移；主播录像里大盾就因此仍被拉了一下。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001023:c01 已写明第二个爆条刷新第一个牢笼的阻挡、刷新 0 帧阻挡，新生成的牢笼 0 帧出生、1 帧阻挡，因此两个牢笼 0 帧撤退仍会阻挡。本条的「撤了仍发生阻挡偏移」是同一结论在录像里的表现，大盾被拉动是一次实例，没有新规则。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}
