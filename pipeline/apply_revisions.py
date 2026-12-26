@@ -43,7 +43,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_FIELDS = ('claim', 'subject', 'condition', 'scope')
 FIELDS = TEXT_FIELDS + ('review.status', 'attribution', 'conflict')
-STANCES = {'not_stated': '主播没有表态', 'agrees': '主播说了同样的意思', 'disputes': '主播有不同看法'}
+STANCES = {'not_stated': '主播没有就这一条表态', 'agrees': '主播说了同样的意思', 'disputes': '主播有不同看法'}
+DECISIONS = {'adopted': '采用', 'not_adopted': '不采用'}
 MANIFEST_KEY = 'revision_manifest_'
 LEGENDS = {
     'revisions': '修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。'
@@ -108,7 +109,7 @@ def check_notes(by_id):
                 raise RevisionError(f'{eid}: conflict 不完整')
             for other in c['with']:
                 back = by_id.get(other, {}).get('conflict') or {}
-                if eid not in back.get('with', []) or {c.get('decision'), back.get('decision')} != {'adopted', 'not_adopted'}:
+                if eid not in back.get('with', []) or {c.get('decision'), back.get('decision')} != set(DECISIONS):
                     raise RevisionError(f'{eid}: 冲突的另一边 {other} 没有对应的标记')
 
 
