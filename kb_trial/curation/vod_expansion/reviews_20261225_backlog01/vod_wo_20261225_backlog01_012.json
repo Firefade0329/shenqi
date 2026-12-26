@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_012",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p4_41898018468",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "940a505a04823f8f4d485485c2d49a4ba49c4ffe9be84fb3a51014b1069b65f6",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "结城理二技能在理论攻击间隔为 24 帧时，实测攻击间隔是 25 帧。",
+      "subject": "结城理二技能的攻击间隔",
+      "condition": "按攻速计算的理论攻击间隔为 24 帧（48÷1.97）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "如果是24的话 就应该这一帧出伤 如果是25的话 就应该这一帧出伤 看见没 这一帧动了",
+          "t_start": 101,
+          "t_end": 120
+        },
+        {
+          "text": "这就证明他现在是一个25帧的 攻击间隔的状态",
+          "t_start": 148,
+          "t_end": 161
+        },
+        {
+          "text": "这是结城理的二技能的表现",
+          "t_start": 161,
+          "t_end": 169
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "理论上来讲 48÷1.97",
+          "t_start": 6974,
+          "t_end": 6981
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "等于24对吧 但是我预言他必须会是25帧间隔",
+          "t_start": 6981,
+          "t_end": 7009
+        }
+      ],
+      "reason": "主播连续核对多次出伤，秒内帧数依次为 19、14、9、4、29、24，每次都相差 25 帧。候选缺少攻速条件，由 P3 结尾补上：同一实验在 P3 末尾算出 48÷1.97 约等于 24 帧，并预言实际为 25 帧，P4 开头接着做完。库内没有结城理二技能攻击间隔的条目。",
+      "limitations": [
+        "主播对原因的解释（以整个攻击间隔为前摇，再加一帧保底后摇）带「大概这样的逻辑」，没有写进命题；一般规则见库内 qq_expansion:w000030:c01。",
+        "P3 结尾没有点名被测干员，主体以 P4 [02:41] 的点名为准。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "主播解释，结城理二技能攻击间隔为25帧，是因为以整个攻击间隔为前摇，再加一帧保底后摇。",
+      "verdict": "reject",
+      "reason": "主播说「大概这样的逻辑」，整句是带保留的解释（Gate 4）；「以整个攻击间隔为前摇，加一帧保底后摇」的一般规则已见于 qq_expansion:w000030:c01、qq_expansion:w000594:c02、qq_expansion:w000594:c03。已写入本单 c01 的 limitations。"
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

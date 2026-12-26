@@ -1,0 +1,79 @@
+{
+  "batch": "20261225_backlog01",
+  "recordings": {
+    "BV1qReG6XE6W": "【神祇读神奇】上课回│20260912直播（P2、P4）",
+    "BV1aTeV6yENP": "【神祇读神奇】研究一下紧急远北猎场，7点上课│20260913直播（P1、P2）",
+    "BV1uLE86JEi1": "【神奇】写写梓兰3技能的判定的文案│20260606直播（P2）"
+  },
+  "stems": [
+    "BV1qReG6XE6W_p2_41897627143",
+    "BV1qReG6XE6W_p4_41898018468",
+    "BV1aTeV6yENP_p1_41898214714",
+    "BV1aTeV6yENP_p2_41898216442",
+    "BV1uLE86JEi1_p2_38942084398"
+  ],
+  "purpose": "旧录播积压第一批：上课回、紧急远北猎场、梓兰三技能文案",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 20,
+    "candidates": 33,
+    "verdicts": {
+      "reject": 18,
+      "keep": 12,
+      "pending": 3
+    },
+    "converge_errors": 0,
+    "approved_entries": 12,
+    "post_review": "收尾时又剔除 003/c01（与库内重复）和 011/c01（与同批 007/c01 同一规律）"
+  },
+  "counts": {
+    "BV1qReG6XE6W_p2_41897627143": {
+      "chapters": 5,
+      "claims": 16,
+      "atoms": 29
+    },
+    "BV1qReG6XE6W_p4_41898018468": {
+      "chapters": 3,
+      "claims": 3,
+      "atoms": 5
+    },
+    "BV1aTeV6yENP_p1_41898214714": {
+      "chapters": 6,
+      "claims": 6,
+      "atoms": 9
+    },
+    "BV1aTeV6yENP_p2_41898216442": {
+      "chapters": 1,
+      "claims": 1,
+      "atoms": 2
+    },
+    "BV1uLE86JEi1_p2_38942084398": {
+      "chapters": 6,
+      "claims": 0,
+      "atoms": 0
+    }
+  },
+  "notes": [
+    "BV1uLE86JEi1 P2 是边做视频边聊天，没有可确定对象的机制结论，0 张卡。",
+    "抽取模型对比：同一录播 P2、P4 另由 claude-sonnet-5-6（中等强度）抽取，并由另一位独立审读员按同一契约审读，18 条候选保留 8 条；Opus 对应的 24 条候选保留 13 条。Sonnet 漏掉波卜索敌帧平移和开技能时点等结论，未达到替代 Opus 的程度，抽取继续用 Opus。"
+  ],
+  "followups": [
+    "听审 BV1aTeV6yENP P1 06:36（018/c01 的断句）和 01:14（出怪间隔）",
+    "看画面确认 BV1qReG6XE6W P2 08:21~08:54 的磨损方向是否口误",
+    "BV1uLE86JEi1 P2 06:53~08:32 讲某干员的倍率和破甲，未点名"
+  ]
+}

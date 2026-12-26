@@ -1,0 +1,30 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_011",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "2431e1218e2ee33c451c87e1f8a252e4d5d1951cb63dd8c44891fc74ecb9a7c3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "主播实测，第1帧部署的波卜在第0帧没有索敌，在第3帧索敌。",
+      "verdict": "reject",
+      "reason": "单次操作读数，且与本单 c01 重复：第 0 帧未索敌、第 3 帧索敌只是 3N 系索敌帧的一次实测，已作为 c01 的依据。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "波卜在第 1 帧部署时，索敌帧落在 3N 系。",
+      "verdict": "reject",
+      "reason": "与同批 007/c01 是同一规律（部署后 32 帧首次索敌）在另一个部署余数下的结果，只留一条。",
+      "duplicate_of": [
+        "vod_wo_20261225_backlog01_007/c01"
+      ]
+    }
+  ],
+  "review_note": "保留：c01；排除：c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

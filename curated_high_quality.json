@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2342,
+ "entry_count": 2354,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -886,7 +886,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2342,
+  "released": 2354,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -897,12 +897,34 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 954,
+  "vod_expansion_reverified": 966,
   "vod_expansion_reverified_by_batch": {
+   "20261225_backlog01": 12,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
   }
+ },
+ "vod_expansion_manifest_20261225_backlog01": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+  "manifest_status": "approved",
+  "appended": 12,
+  "entry_ids": [
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_002:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c02",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_006:c02",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_010:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_012:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01",
+   "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01",
+   "vod_expansion:20261225_backlog01:BV1aTeV6yENP_p1_41898214714:vod_wo_20261225_backlog01_018:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261225_backlog01 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_trial_e2e1.json",
@@ -139018,6 +139040,1591 @@
     ],
     "reason": "结论由首条引文完整承载（与同窗「明日方舟有两种无视闪避」互证）；第二条引文经回源属另一话题，与本条无关，建议证据侧剔除（与 b4 审计 non_bearing_seq_in_evidence 注一致）。",
     "reviewer_type": "agent (external adversarial pass, qq_semantic_review)"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_002:c01",
+   "claim": "碰撞箱磕墙角时，速度按碰撞箱圆弧段的圆心到墙角的连线来分解：沿连线往墙里的分量是垂直于墙方向的速度，擦着墙的分量是平行于墙方向的速度。",
+   "subject": "碰撞箱磕墙角时的速度分解",
+   "condition": "碰撞箱以圆弧段磕到墙角",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_002:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这个速度这个速度被定义为往墙方向的速度 垂直于墙方向的速度 这个速度被定义为平行于墙方向的速度 磕墙角的定义是这样的",
+       "t_start": 152,
+       "t_end": 165,
+       "t_start_upstream": 152,
+       "t_start_line": 152,
+       "t_line_label": "02:32"
+      },
+      {
+       "text": "哪个是垂直 哪个是水平 圆弧对应的圆心到墙角的连线",
+       "t_start": 478,
+       "t_end": 487,
+       "t_start_upstream": 478,
+       "t_start_line": 478,
+       "t_line_label": "07:58"
+      },
+      {
+       "text": "垂直是往墙里平行 是擦着墙",
+       "t_start": 501,
+       "t_end": 516,
+       "t_start_upstream": 501,
+       "t_start_line": 501,
+       "t_line_label": "08:21"
+      }
+     ],
+     "_upstream_quote": "这个速度这个速度被定义为往墙方向的速度 垂直于墙方向的速度 这个速度被定义为平行于墙方向的速度 磕墙角的定义是这样的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_002",
+    "trial_doc_id": "vod_wo_20261225_backlog01_002",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播在 02:32 给出两个分量的定义，在 07:58 回答「哪个是垂直」时指明以圆心到墙角的连线为准，08:21 再说垂直往墙里、平行擦着墙。库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01 只说磕墙时速度分解为平行、垂直两个分量，没有说墙角处以什么方向为垂直；本条只保留这一新增部分。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播在 02:32 给出两个分量的定义，在 07:58 回答「哪个是垂直」时指明以圆心到墙角的连线为准，08:21 再说垂直往墙里、平行擦着墙。库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01 只说磕墙时速度分解为平行、垂直两个分量，没有说墙角处以什么方向为垂直；本条只保留这一新增部分。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01",
+   "claim": "碰撞箱贴着由多块墙拼成的墙面平滑滑动时，会从墙面磕出去；原因是存在相离碰撞，加上墙是一块一块的。",
+   "subject": "贴墙滑动的碰撞箱",
+   "condition": "碰撞箱贴着由多块墙拼成的墙面滑动，并磕到其中一块墙的墙角",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后就会导致这里磕出去 这个是相离碰撞",
+       "t_start": 205,
+       "t_end": 225,
+       "t_start_upstream": 205,
+       "t_start_line": 205,
+       "t_line_label": "03:25"
+      },
+      {
+       "text": "相离碰撞加上墙是一块一块的 决定了它会在平滑贴着墙滑动的过程中 然后磕出去",
+       "t_start": 225,
+       "t_end": 240,
+       "t_start_upstream": 225,
+       "t_start_line": 225,
+       "t_line_label": "03:45"
+      }
+     ],
+     "_upstream_quote": "然后就会导致这里磕出去 这个是相离碰撞"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "它不会因为碰撞箱的相互排斥而往外挤 但是呢又会磕到这个墙的墙角",
+       "t_start": 79,
+       "t_end": 89,
+       "t_start_upstream": 79,
+       "t_start_line": 79,
+       "t_line_label": "01:19"
+      }
+     ],
+     "_upstream_quote": "它不会因为碰撞箱的相互排斥而往外挤 但是呢又会磕到这个墙的墙角"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "就是从这里移动到这里 然后到第二块墙的时候开始磕出去了",
+       "t_start": 3219,
+       "t_end": 3231,
+       "t_start_upstream": 3219,
+       "t_start_line": 3219,
+       "t_line_label": "53:39"
+      }
+     ],
+     "_upstream_quote": "就是从这里移动到这里 然后到第二块墙的时候开始磕出去了"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "它会额外的多磕这么一个0.01格 然后导致它能磕出去",
+       "t_start": 3263,
+       "t_end": 3276,
+       "t_start_upstream": 3263,
+       "t_start_line": 3263,
+       "t_line_label": "54:23"
+      }
+     ],
+     "_upstream_quote": "它会额外的多磕这么一个0.01格 然后导致它能磕出去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+    "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_004",
+    "trial_doc_id": "vod_wo_20261225_backlog01_004",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播以肯定语气给出现象和两个原因。BV1FLvSBFEeQ_p1 [53:39]~[54:23] 独立讲过同一现象：推到第二块墙时开始磕出去，原因是接触偏移使正方形顶点上多磕 0.01 格。库内只有墙块拼接（vod_b2_065）、墙缝卡住（vod_b2_066、751、752）和 0.01 阈值，没有贴墙滑动会磕出去的结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播以肯定语气给出现象和两个原因。BV1FLvSBFEeQ_p1 [53:39]~[54:23] 独立讲过同一现象：推到第二块墙时开始磕出去，原因是接触偏移使正方形顶点上多磕 0.01 格。库内只有墙块拼接（vod_b2_065）、墙缝卡住（vod_b2_066、751、752）和 0.01 阈值，没有贴墙滑动会磕出去的结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c02",
+   "claim": "碰撞箱贴着由多块墙拼成的墙面滑动时，不可能同时磕到两块墙：它的速度对其中一块墙必定是相离的，对另一块墙才是相撞的。",
+   "subject": "贴墙滑动的碰撞箱",
+   "condition": "碰撞箱贴着由多块墙拼成的墙面滑动",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_004:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "相离碰撞加上墙是一块一块的 决定了它会在平滑贴着墙滑动的过程中 然后磕出去 甲不可能同时呃不可能同时磕到两个墙",
+       "t_start": 225,
+       "t_end": 240,
+       "t_start_upstream": 225,
+       "t_start_line": 225,
+       "t_line_label": "03:45"
+      },
+      {
+       "text": "这个速度必定对于一颗墙来讲是一个相离的 对于另一颗墙才是一个相撞的",
+       "t_start": 240,
+       "t_end": 252,
+       "t_start_upstream": 240,
+       "t_start_line": 240,
+       "t_line_label": "04:00"
+      }
+     ],
+     "_upstream_quote": "相离碰撞加上墙是一块一块的 决定了它会在平滑贴着墙滑动的过程中 然后磕出去 甲不可能同时呃不可能同时磕到两个墙"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_004",
+    "trial_doc_id": "vod_wo_20261225_backlog01_004",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播明确否定「同时磕到两块墙」并给出理由，04:12 起又画图重讲一遍。「一颗墙」即「一块墙」，同段前文作「一块一块的」。库内无相同结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播明确否定「同时磕到两块墙」并给出理由，04:12 起又画图重讲一遍。「一颗墙」即「一块墙」，同段前文作「一块一块的」。库内无相同结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_004.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_006:c02",
+   "claim": "碰撞箱沿着墙根滑动时始终没有与墙真正重叠，因此不会触发从点A移动到点B途中某一点的碰撞判定。",
+   "subject": "沿墙根滑动的碰撞箱",
+   "condition": "碰撞箱沿墙根滑动，移动途中始终没有与墙重叠",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_006:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "像这种沿着墙根滑动的状态 是不会产生这种现象的 因为他始终没有真正的相呃 重叠始终没有重叠",
+       "t_start": 594,
+       "t_end": 612,
+       "t_start_upstream": 594,
+       "t_start_line": 594,
+       "t_line_label": "09:54"
+      },
+      {
+       "text": "所以的话他不会触发那个从碰撞箱的点A 到碰撞箱的点B 然后的话中间某一点发生了碰撞 判定这个中间某一点发生碰撞",
+       "t_start": 612,
+       "t_end": 624,
+       "t_start_upstream": 612,
+       "t_start_line": 612,
+       "t_line_label": "10:12"
+      }
+     ],
+     "_upstream_quote": "像这种沿着墙根滑动的状态 是不会产生这种现象的 因为他始终没有真正的相呃 重叠始终没有重叠"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_006:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "在中间某一点碰撞到的时候就会去判定碰撞 但是这个中间某一点指的是当当碰撞箱",
+       "t_start": 573,
+       "t_end": 588,
+       "t_start_upstream": 573,
+       "t_start_line": 573,
+       "t_line_label": "09:33"
+      }
+     ],
+     "_upstream_quote": "在中间某一点碰撞到的时候就会去判定碰撞 但是这个中间某一点指的是当当碰撞箱"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_006",
+    "trial_doc_id": "vod_wo_20261225_backlog01_006",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播明确说明沿墙根滑动不触发途中碰撞判定及其原因。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03 给出了触发途中射线检测的重叠阈值，没有说贴墙滑动不触发；候选后半句「途中判定需要重叠」与该条重复，已去掉。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播明确说明沿墙根滑动不触发途中碰撞判定及其原因。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03 给出了触发途中射线检测的重叠阈值，没有说贴墙滑动不触发；候选后半句「途中判定需要重叠」与该条重复，已去掉。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_006.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01",
+   "claim": "波卜在 3N+2 帧部署时，索敌帧落在 3N+1 系，例如第 1、4、7、10 帧。",
+   "subject": "波卜的索敌帧",
+   "condition": "波卜在 3N+2 帧部署，且尚未因断开攻击而使索敌帧平移",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "3N加二帧部署索敌帧在3N加一系",
+       "t_start": 2082,
+       "t_end": 2092,
+       "t_start_upstream": 2082,
+       "t_start_line": 2082,
+       "t_line_label": "34:42"
+      },
+      {
+       "text": "比如说这样在147十这些",
+       "t_start": 2092,
+       "t_end": 2121,
+       "t_start_upstream": 2092,
+       "t_start_line": 2092,
+       "t_line_label": "34:52"
+      }
+     ],
+     "_upstream_quote": "3N加二帧部署索敌帧在3N加一系"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "在那个部署下去32帧之后 第一次抬手 那个叫冷却制索敌",
+       "t_start": 2143,
+       "t_end": 2157,
+       "t_start_upstream": 2143,
+       "t_start_line": 2143,
+       "t_line_label": "35:43"
+      }
+     ],
+     "_upstream_quote": "在那个部署下去32帧之后 第一次抬手 那个叫冷却制索敌"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他这里部署实际上是29帧部署的 然后部署之后32帧 索敌决定了索敌帧是3N加一帧",
+       "t_start": 2396,
+       "t_end": 2407,
+       "t_start_upstream": 2396,
+       "t_start_line": 2396,
+       "t_line_label": "39:56"
+      }
+     ],
+     "_upstream_quote": "他这里部署实际上是29帧部署的 然后部署之后32帧 索敌决定了索敌帧是3N加一帧"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_007:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "A了一串之后的话断了 然后索敌帧变成3+2帧",
+       "t_start": 2407,
+       "t_end": 2425,
+       "t_start_upstream": 2407,
+       "t_start_line": 2407,
+       "t_line_label": "40:07"
+      }
+     ],
+     "_upstream_quote": "A了一串之后的话断了 然后索敌帧变成3+2帧"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_007",
+    "trial_doc_id": "vod_wo_20261225_backlog01_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "原话直接给出部署帧与索敌帧的余数对应。同一场录播 P3 说明部署后 32 帧第一次索敌，29 帧部署则索敌帧为 3N+1，两处吻合（29+32=61=3×20+1）。34:42 的「14797十」含多余的「97」，帧数举例改用 34:52 的「147十」。库内无波卜部署帧与索敌帧的对应关系。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "原话直接给出部署帧与索敌帧的余数对应。同一场录播 P3 说明部署后 32 帧第一次索敌，29 帧部署则索敌帧为 3N+1，两处吻合（29+32=61=3×20+1）。34:42 的「14797十」含多余的「97」，帧数举例改用 34:52 的「147十」。库内无波卜部署帧与索敌帧的对应关系。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01",
+   "claim": "波卜攻击间隔为 48 帧时，打完一套连续普攻并断开后，索敌帧平移 3+1 帧，即三帧余数加一，例如从 3N+1 系变成 3N+2 系；平移量与这一套普攻打了几下无关。",
+   "subject": "波卜的索敌帧",
+   "condition": "攻击间隔为 48 帧；连续普攻结束，范围内没有目标而断开攻击",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "嗯攻击间隔48帧 那么一次平一套连A的平移 一套连A的索敌 真平移的话是3+1 设从3N加一系变成3N加二系 无论A几下",
+       "t_start": 2169,
+       "t_end": 2206,
+       "t_start_upstream": 2169,
+       "t_start_line": 2169,
+       "t_line_label": "36:09"
+      }
+     ],
+     "_upstream_quote": "嗯攻击间隔48帧 那么一次平一套连A的平移 一套连A的索敌 真平移的话是3+1 设从3N加一系变成3N加二系 无论A几下"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后的话在他的攻击间隔是48帧",
+       "t_start": 2143,
+       "t_end": 2157,
+       "t_start_upstream": 2143,
+       "t_start_line": 2143,
+       "t_line_label": "35:43"
+      }
+     ],
+     "_upstream_quote": "然后的话在他的攻击间隔是48帧"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "但是一旦断了的话 一旦范围内没有人了 动画结束时的那一次索敌 然后发现没有人 再 然后的话切到冷却制索敌就会变成四帧 所以就要加一",
+       "t_start": 2187,
+       "t_end": 2200,
+       "t_start_upstream": 2187,
+       "t_start_line": 2187,
+       "t_line_label": "36:27"
+      }
+     ],
+     "_upstream_quote": "但是一旦断了的话 一旦范围内没有人了 动画结束时的那一次索敌 然后发现没有人 再 然后的话切到冷却制索敌就会变成四帧 所以就要加一"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_008:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "A了一串之后的话断了 然后索敌帧变成3+2帧",
+       "t_start": 2407,
+       "t_end": 2425,
+       "t_start_upstream": 2407,
+       "t_start_line": 2407,
+       "t_line_label": "40:07"
+      }
+     ],
+     "_upstream_quote": "A了一串之后的话断了 然后索敌帧变成3+2帧"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_008",
+    "trial_doc_id": "vod_wo_20261225_backlog01_008",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "原话给出平移量、余数变化和「无论A几下」。「索敌 真」即「索敌帧」，上下文反复使用。候选缺少「断开攻击」这一条件，由 P3 的完整讲解补上：连续攻击期间余数不变，断开后动画制切到冷却制变成四帧，所以加一；P3 的实例也是 3N+1 变成 3N+2。35:37 的「有理由怀疑是48帧」在 P3 已改为肯定说法。库内 qq_expansion:w000459:c03 只讲两种索敌切换表现为 2、4 帧间隔，没有断开后的余数平移结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "原话给出平移量、余数变化和「无论A几下」。「索敌 真」即「索敌帧」，上下文反复使用。候选缺少「断开攻击」这一条件，由 P3 的完整讲解补上：连续攻击期间余数不变，断开后动画制切到冷却制变成四帧，所以加一；P3 的实例也是 3N+1 变成 3N+2。35:37 的「有理由怀疑是48帧」在 P3 已改为肯定说法。库内 qq_expansion:w000459:c03 只讲两种索敌切换表现为 2、4 帧间隔，没有断开后的余数平移结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01",
+   "claim": "波卜在索敌帧的前一帧开启二技能，会触发二技能释放位置的异常现象；例如索敌帧在第 23 帧时，在第 22 帧开技能就会触发。",
+   "subject": "波卜二技能",
+   "condition": "在索敌帧的前一帧开启二技能",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "如果在索敌帧前一帧就会出问题 比如说他现在是五帧索敌 下一轮是23帧索敌 那么如果我在22帧的话",
+       "t_start": 2454,
+       "t_end": 2467,
+       "t_start_upstream": 2454,
+       "t_start_line": 2454,
+       "t_line_label": "40:54"
+      },
+      {
+       "text": "去开技能就会出问题",
+       "t_start": 2467,
+       "t_end": 2477,
+       "t_start_upstream": 2467,
+       "t_start_line": 2467,
+       "t_line_label": "41:07"
+      },
+      {
+       "text": "在索敌帧前一帧开技能会出问题",
+       "t_start": 2482,
+       "t_end": 2491,
+       "t_start_upstream": 2482,
+       "t_start_line": 2482,
+       "t_line_label": "41:22"
+      }
+     ],
+     "_upstream_quote": "如果在索敌帧前一帧就会出问题 比如说他现在是五帧索敌 下一轮是23帧索敌 那么如果我在22帧的话"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "昨天就发现了一个新干员的波卜二技能的机制",
+       "t_start": 713,
+       "t_end": 739,
+       "t_start_upstream": 713,
+       "t_start_line": 713,
+       "t_line_label": "11:53"
+      }
+     ],
+     "_upstream_quote": "昨天就发现了一个新干员的波卜二技能的机制"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "让我们一起看一下技能释放范围有偏差",
+       "t_start": 779,
+       "t_end": 805,
+       "t_start_upstream": 779,
+       "t_start_line": 779,
+       "t_line_label": "12:59"
+      }
+     ],
+     "_upstream_quote": "让我们一起看一下技能释放范围有偏差"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "也是正常的 那就是只有那一帧了 只能卡索敌帧",
+       "t_start": 1205,
+       "t_end": 1211,
+       "t_start_upstream": 1205,
+       "t_start_line": 1205,
+       "t_line_label": "20:05"
+      }
+     ],
+     "_upstream_quote": "也是正常的 那就是只有那一帧了 只能卡索敌帧"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "索敌帧为开技能的后一帧 开技能为索敌帧的前一帧 这样描述",
+       "t_start": 1211,
+       "t_end": 1228,
+       "t_start_upstream": 1211,
+       "t_start_line": 1211,
+       "t_line_label": "20:11"
+      }
+     ],
+     "_upstream_quote": "索敌帧为开技能的后一帧 开技能为索敌帧的前一帧 这样描述"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_009:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "有人问波卜 波卜那个异常现象到底是来源于什么 然后结论是在索敌帧的前一帧 开技能会触发异常现象",
+       "t_start": 3393,
+       "t_end": 3408,
+       "t_start_upstream": 3393,
+       "t_start_line": 3393,
+       "t_line_label": "56:33"
+      }
+     ],
+     "_upstream_quote": "有人问波卜 波卜那个异常现象到底是来源于什么 然后结论是在索敌帧的前一帧 开技能会触发异常现象"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_009",
+    "trial_doc_id": "vod_wo_20261225_backlog01_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播实测后得出结论，P3 又确认：早一帧、晚一帧都正常，只有索敌帧前一帧会触发。「出问题」指释放位置异常，由佐证引文补足。库内 fc1:索敌-28-7#r6 已说明「卡索敌帧」时火地块位置看敌我相对位置，但没有说明「卡索敌帧」是哪一帧开技能；本条只保留这一时点。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播实测后得出结论，P3 又确认：早一帧、晚一帧都正常，只有索敌帧前一帧会触发。「出问题」指释放位置异常，由佐证引文补足。库内 fc1:索敌-28-7#r6 已说明「卡索敌帧」时火地块位置看敌我相对位置，但没有说明「卡索敌帧」是哪一帧开技能；本条只保留这一时点。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_010:c01",
+   "claim": "敌人的面向属性会控制敌人调用哪个动画；即使敌人没有对应朝向的动画，也仍然拥有面向属性。",
+   "subject": "敌人的面向属性",
+   "condition": "universal",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p2_41897627143:vod_wo_20261225_backlog01_010:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "bvid_stem": "BV1qReG6XE6W_p2_41897627143",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们能看到的朝向是基于动画的对吧 它朝左朝右 或者是有一个背身动画",
+       "t_start": 2764,
+       "t_end": 2778,
+       "t_start_upstream": 2764,
+       "t_start_line": 2764,
+       "t_line_label": "46:04"
+      },
+      {
+       "text": "面相是一个更接近于程序设定和规定的东西",
+       "t_start": 2778,
+       "t_end": 2789,
+       "t_start_upstream": 2778,
+       "t_start_line": 2778,
+       "t_line_label": "46:18"
+      },
+      {
+       "text": "嗯这个属性会控制敌人调用哪个动画 但是即使敌人没有那些动画 也仍然拥有这种属性",
+       "t_start": 2789,
+       "t_end": 2801,
+       "t_start_upstream": 2789,
+       "t_start_line": 2789,
+       "t_line_label": "46:29"
+      }
+     ],
+     "_upstream_quote": "我们能看到的朝向是基于动画的对吧 它朝左朝右 或者是有一个背身动画"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p2_41897627143",
+    "workorder_id": "vod_wo_20261225_backlog01_010",
+    "trial_doc_id": "vod_wo_20261225_backlog01_010",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播以肯定语气给出。「面相」即「面向」，库内 qq_expansion:w000712:c01 等条目同样如此订正。候选中「面向不等于看到的动画朝向」已见于 qq_expansion:w000089:c01，去掉；保留的新增部分是面向属性控制调用哪个动画。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播以肯定语气给出。「面相」即「面向」，库内 qq_expansion:w000712:c01 等条目同样如此订正。候选中「面向不等于看到的动画朝向」已见于 qq_expansion:w000089:c01，去掉；保留的新增部分是面向属性控制调用哪个动画。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_010.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_012:c01",
+   "claim": "结城理二技能在理论攻击间隔为 24 帧时，实测攻击间隔是 25 帧。",
+   "subject": "结城理二技能的攻击间隔",
+   "condition": "按攻速计算的理论攻击间隔为 24 帧（48÷1.97）",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "如果是24的话 就应该这一帧出伤 如果是25的话 就应该这一帧出伤 看见没 这一帧动了",
+       "t_start": 101,
+       "t_end": 120,
+       "t_start_upstream": 101,
+       "t_start_line": 101,
+       "t_line_label": "01:41"
+      },
+      {
+       "text": "这就证明他现在是一个25帧的 攻击间隔的状态",
+       "t_start": 148,
+       "t_end": 161,
+       "t_start_upstream": 148,
+       "t_start_line": 148,
+       "t_line_label": "02:28"
+      },
+      {
+       "text": "这是结城理的二技能的表现",
+       "t_start": 161,
+       "t_end": 169,
+       "t_start_upstream": 161,
+       "t_start_line": 161,
+       "t_line_label": "02:41"
+      }
+     ],
+     "_upstream_quote": "如果是24的话 就应该这一帧出伤 如果是25的话 就应该这一帧出伤 看见没 这一帧动了"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "理论上来讲 48÷1.97",
+       "t_start": 6974,
+       "t_end": 6981,
+       "t_start_upstream": 6974,
+       "t_start_line": 6974,
+       "t_line_label": "01:56:14"
+      }
+     ],
+     "_upstream_quote": "理论上来讲 48÷1.97"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "等于24对吧 但是我预言他必须会是25帧间隔",
+       "t_start": 6981,
+       "t_end": 7009,
+       "t_start_upstream": 6981,
+       "t_start_line": 6981,
+       "t_line_label": "01:56:21"
+      }
+     ],
+     "_upstream_quote": "等于24对吧 但是我预言他必须会是25帧间隔"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p4_41898018468",
+    "workorder_id": "vod_wo_20261225_backlog01_012",
+    "trial_doc_id": "vod_wo_20261225_backlog01_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播连续核对多次出伤，秒内帧数依次为 19、14、9、4、29、24，每次都相差 25 帧。候选缺少攻速条件，由 P3 结尾补上：同一实验在 P3 末尾算出 48÷1.97 约等于 24 帧，并预言实际为 25 帧，P4 开头接着做完。库内没有结城理二技能攻击间隔的条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播连续核对多次出伤，秒内帧数依次为 19、14、9、4、29、24，每次都相差 25 帧。候选缺少攻速条件，由 P3 结尾补上：同一实验在 P3 末尾算出 48÷1.97 约等于 24 帧，并预言实际为 25 帧，P4 开头接着做完。库内没有结城理二技能攻击间隔的条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01",
+   "claim": "暮落二技能为六连击，前摇、连击间隔和后摇都触发保底时，攻击间隔为 41 帧：25 帧保底前摇，加上每次 3 帧、合计 15 帧的连击间隔，再加 1 帧保底后摇。",
+   "subject": "暮落二技能的攻击间隔",
+   "condition": "二技能为六连击，且前摇、连击间隔、后摇都触发保底",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "莫洛也是25帧保底的前摇 然后的话那个但是木落的二技能的话 有一个很特殊的问题 就是他是六连击",
+       "t_start": 169,
+       "t_end": 182,
+       "t_start_upstream": 169,
+       "t_start_line": 169,
+       "t_line_label": "02:49"
+      },
+      {
+       "text": "然后每次连击的保底间隔是三帧 然后的话再加深一帧保底后摇 所以的话他的攻击间隔可以到那个41帧去 就是25+15 再加上一",
+       "t_start": 182,
+       "t_end": 198,
+       "t_start_upstream": 182,
+       "t_start_line": 182,
+       "t_line_label": "03:02"
+      }
+     ],
+     "_upstream_quote": "莫洛也是25帧保底的前摇 然后的话那个但是木落的二技能的话 有一个很特殊的问题 就是他是六连击"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "说幕落二技能是不是被攻击间隔",
+       "t_start": 340,
+       "t_end": 351,
+       "t_start_upstream": 340,
+       "t_start_line": 340,
+       "t_line_label": "05:40"
+      }
+     ],
+     "_upstream_quote": "说幕落二技能是不是被攻击间隔"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "但是我又没有满配的暮落",
+       "t_start": 379,
+       "t_end": 384,
+       "t_start_upstream": 379,
+       "t_start_line": 379,
+       "t_line_label": "06:19"
+      }
+     ],
+     "_upstream_quote": "但是我又没有满配的暮落"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "升到七级就是六连发",
+       "t_start": 395,
+       "t_end": 423,
+       "t_start_upstream": 395,
+       "t_start_line": 395,
+       "t_line_label": "06:35"
+      }
+     ],
+     "_upstream_quote": "升到七级就是六连发"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_013:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "41帧间隔",
+       "t_start": 697,
+       "t_end": 700,
+       "t_start_upstream": 697,
+       "t_start_line": 697,
+       "t_line_label": "11:37"
+      }
+     ],
+     "_upstream_quote": "41帧间隔"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+    "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p4_41898018468",
+    "workorder_id": "vod_wo_20261225_backlog01_013",
+    "trial_doc_id": "vod_wo_20261225_backlog01_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "算式自洽：六连击有 5 段间隔，5×3=15，25+15+1=41。「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。「加深一帧」即「加上一帧」。库内没有暮落条目。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "算式自洽：六连击有 5 段间隔，5×3=15，25+15+1=41。「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。「加深一帧」即「加上一帧」。库内没有暮落条目。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01",
+   "claim": "暮落二技能（六连击）触发保底后，只有理论计算的攻击间隔小于 25 帧（例如 24 帧）时，攻击间隔才能继续缩短；此时以整个理论攻击间隔为前摇，再加上 16 帧。",
+   "subject": "暮落二技能的攻击间隔",
+   "condition": "二技能为六连击，理论计算的攻击间隔小于 25 帧",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "moon什么时候可以去继续缩短攻击间隔呢 需要它的整个攻击间隔都比25小的时候 需要它整个攻击间隔就是理论计算的时候",
+       "t_start": 228,
+       "t_end": 238,
+       "t_start_upstream": 228,
+       "t_start_line": 228,
+       "t_line_label": "03:48"
+      },
+      {
+       "text": "理论计算攻击间隔小于25 比如说24这种情况下 他才能以整个攻击间隔为前摇 然后再加上16 然后来缩短自己的攻击间隔",
+       "t_start": 238,
+       "t_end": 252,
+       "t_start_upstream": 238,
+       "t_start_line": 238,
+       "t_line_label": "03:58"
+      }
+     ],
+     "_upstream_quote": "moon什么时候可以去继续缩短攻击间隔呢 需要它的整个攻击间隔都比25小的时候 需要它整个攻击间隔就是理论计算的时候"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "木落的二技能的话 有一个很特殊的问题 就是他是六连击",
+       "t_start": 169,
+       "t_end": 182,
+       "t_start_upstream": 169,
+       "t_start_line": 169,
+       "t_line_label": "02:49"
+      }
+     ],
+     "_upstream_quote": "木落的二技能的话 有一个很特殊的问题 就是他是六连击"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "就是25+15 再加上一",
+       "t_start": 182,
+       "t_end": 198,
+       "t_start_upstream": 182,
+       "t_start_line": 182,
+       "t_line_label": "03:02"
+      }
+     ],
+     "_upstream_quote": "就是25+15 再加上一"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "说幕落二技能是不是被攻击间隔",
+       "t_start": 340,
+       "t_end": 351,
+       "t_start_upstream": 340,
+       "t_start_line": 340,
+       "t_line_label": "05:40"
+      }
+     ],
+     "_upstream_quote": "说幕落二技能是不是被攻击间隔"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "但是我又没有满配的暮落",
+       "t_start": 379,
+       "t_end": 384,
+       "t_start_upstream": 379,
+       "t_start_line": 379,
+       "t_line_label": "06:19"
+      }
+     ],
+     "_upstream_quote": "但是我又没有满配的暮落"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "升到七级就是六连发",
+       "t_start": 395,
+       "t_end": 423,
+       "t_start_upstream": 395,
+       "t_start_line": 395,
+       "t_line_label": "06:35"
+      }
+     ],
+     "_upstream_quote": "升到七级就是六连发"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+     "bvid_stem": "BV1wPuG6aEyY_p1_40720797532",
+     "recorded_at": "2026-08-08",
+     "quotes": [
+      {
+       "text": "这里如果再加16的话 是已经触发以整个攻击间隔为前摇了",
+       "t_start": 1362,
+       "t_end": 1372,
+       "t_start_upstream": 1362,
+       "t_start_line": 1362,
+       "t_line_label": "22:42"
+      }
+     ],
+     "_upstream_quote": "这里如果再加16的话 是已经触发以整个攻击间隔为前摇了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+    "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1qReG6XE6W_p4_41898018468",
+    "workorder_id": "vod_wo_20261225_backlog01_014",
+    "trial_doc_id": "vod_wo_20261225_backlog01_014",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。16 帧即 15 帧连击间隔加 1 帧保底后摇，与 03:02 的算式一致。BV1wPuG6aEyY_p1 的早期实测也吻合：理论约 21 帧（21:17、22:24）时实测 37 帧间隔（16:49），即 21+16。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。16 帧即 15 帧连击间隔加 1 帧保底后摇，与 03:02 的算式一致。BV1wPuG6aEyY_p1 的早期实测也吻合：理论约 21 帧（21:17、22:24）时实测 37 帧间隔（16:49），即 21+16。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_014.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog01:BV1aTeV6yENP_p1_41898214714:vod_wo_20261225_backlog01_018:c01",
+   "claim": "酒神的猫撤退后，第 0 帧就施加停顿，第 3 帧造成第一次伤害。",
+   "subject": "酒神的猫",
+   "condition": "酒神的猫撤退时，以撤退为第 0 帧",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1aTeV6yENP_p1_41898214714:vod_wo_20261225_backlog01_018:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "撤退几帧挂停顿 一帧两帧三帧诶 哦没动呢 三帧是三帧 没有什么问题 三帧出第一次停顿 不是三帧出第一次伤害 然后的话零帧就出停顿",
+       "t_start": 396,
+       "t_end": 417,
+       "t_start_upstream": 396,
+       "t_start_line": 396,
+       "t_line_label": "06:36"
+      }
+     ],
+     "_upstream_quote": "撤退几帧挂停顿 一帧两帧三帧诶 哦没动呢 三帧是三帧 没有什么问题 三帧出第一次停顿 不是三帧出第一次伤害 然后的话零帧就出停顿"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1aTeV6yENP_p1_41898214714:vod_wo_20261225_backlog01_018:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我需要确定一下酒神的猫的出伤的时间",
+       "t_start": 317,
+       "t_end": 344,
+       "t_start_upstream": 317,
+       "t_start_line": 317,
+       "t_line_label": "05:17"
+      }
+     ],
+     "_upstream_quote": "我需要确定一下酒神的猫的出伤的时间"
+    },
+    {
+     "id": "vod_expansion:20261225_backlog01:BV1aTeV6yENP_p1_41898214714:vod_wo_20261225_backlog01_018:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+     "bvid_stem": "BV1aTeV6yENP_p1_41898214714",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "酒神的猫 我印象中是爆炸后三帧 我们确认一下",
+       "t_start": 344,
+       "t_end": 374,
+       "t_start_upstream": 344,
+       "t_start_line": 344,
+       "t_line_label": "05:44"
+      }
+     ],
+     "_upstream_quote": "酒神的猫 我印象中是爆炸后三帧 我们确认一下"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt"
+   ],
+   "origin": {
+    "batch": "20261225_backlog01",
+    "stem": "BV1aTeV6yENP_p1_41898214714",
+    "workorder_id": "vod_wo_20261225_backlog01_018",
+    "trial_doc_id": "vod_wo_20261225_backlog01_018",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261225_backlog01.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧确认。「三帧出第一次停顿 不是三帧出第一次伤害」是当场改口，应断为「不是，三帧出第一次伤害」：紧接着说「零帧就出停顿」，停顿不可能同时是第 3 帧；05:17、05:44 又说明这次要确认的是出伤时间，印象中是爆炸后三帧，与「三帧是三帧 没有什么问题」对应。库内没有酒神的猫撤退后停顿和伤害的帧数。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧确认。「三帧出第一次停顿 不是三帧出第一次伤害」是当场改口，应断为「不是，三帧出第一次伤害」：紧接着说「零帧就出停顿」，停顿不可能同时是第 3 帧；05:17、05:44 又说明这次要确认的是出伤时间，印象中是爆炸后三帧，与「三帧是三帧 没有什么问题」对应。库内没有酒神的猫撤退后停顿和伤害的帧数。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261225_backlog01：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261225_backlog01/vod_wo_20261225_backlog01_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261225_backlog01.json",
+    "reviewer_model": "claude-opus-5-6"
    }
   },
   {

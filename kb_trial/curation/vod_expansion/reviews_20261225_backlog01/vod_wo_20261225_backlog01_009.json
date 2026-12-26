@@ -1,0 +1,77 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_009",
+  "batch": "20261225_backlog01",
+  "stem": "BV1qReG6XE6W_p2_41897627143",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "7e8d664e38879d7db539e24899c7ac823cfa10ef637888e3af5ace6ff694d77a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "波卜在索敌帧的前一帧开启二技能，会触发二技能释放位置的异常现象；例如索敌帧在第 23 帧时，在第 22 帧开技能就会触发。",
+      "subject": "波卜二技能",
+      "condition": "在索敌帧的前一帧开启二技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "如果在索敌帧前一帧就会出问题 比如说他现在是五帧索敌 下一轮是23帧索敌 那么如果我在22帧的话",
+          "t_start": 2454,
+          "t_end": 2467
+        },
+        {
+          "text": "去开技能就会出问题",
+          "t_start": 2467,
+          "t_end": 2477
+        },
+        {
+          "text": "在索敌帧前一帧开技能会出问题",
+          "t_start": 2482,
+          "t_end": 2491
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1qReG6XE6W_p2_41897627143",
+          "text": "昨天就发现了一个新干员的波卜二技能的机制",
+          "t_start": 713,
+          "t_end": 739
+        },
+        {
+          "stem": "BV1qReG6XE6W_p2_41897627143",
+          "text": "让我们一起看一下技能释放范围有偏差",
+          "t_start": 779,
+          "t_end": 805
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "也是正常的 那就是只有那一帧了 只能卡索敌帧",
+          "t_start": 1205,
+          "t_end": 1211
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "索敌帧为开技能的后一帧 开技能为索敌帧的前一帧 这样描述",
+          "t_start": 1211,
+          "t_end": 1228
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "text": "有人问波卜 波卜那个异常现象到底是来源于什么 然后结论是在索敌帧的前一帧 开技能会触发异常现象",
+          "t_start": 3393,
+          "t_end": 3408
+        }
+      ],
+      "reason": "主播实测后得出结论，P3 又确认：早一帧、晚一帧都正常，只有索敌帧前一帧会触发。「出问题」指释放位置异常，由佐证引文补足。库内 fc1:索敌-28-7#r6 已说明「卡索敌帧」时火地块位置看敌我相对位置，但没有说明「卡索敌帧」是哪一帧开技能；本条只保留这一时点。",
+      "limitations": [
+        "异常的具体表现见 fc1:索敌-28-7#r6。",
+        "当异常位置恰好与按部署方向决定的位置相同时，看不出差别。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

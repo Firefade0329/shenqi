@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog01_020",
+  "batch": "20261225_backlog01",
+  "stem": "BV1aTeV6yENP_p2_41898216442",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:37:27Z",
+  "source_sha256": "b0fd328571e346dd06b884cb86d7396b112f864168c5fdad51ca27f9dbaf08dc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "紧急远北猎场本局实战中，主播记的撤退帧是：第一个16帧撤，第二个18帧撤",
+      "verdict": "reject",
+      "reason": "单局操作读数：只记了秒内帧数，没有对应的整秒和撤退对象，别人无法复用。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

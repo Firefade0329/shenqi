@@ -1,0 +1,334 @@
+{
+  "batch": "20261225_backlog01",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 20,
+  "decisions_count": 33,
+  "keep_count": 12,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261225_backlog01_001",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c01（两个物理碰撞箱距离小于 0.01 即判定碰撞）、qq_expansion:w000902:c01、qq_expansion:w001466:c01 结论相同，无新增信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_001",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "画图举例，依赖画面位置，不自包含（Gate 1）。可复用部分已在库：vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c01、vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c02（0.005~0.01 之间只判碰撞、不向外挤，0.005 以内才外挤）和 vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c01（小于 0.01 判定碰撞）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_002",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "碰撞箱磕墙角时，速度按碰撞箱圆弧段的圆心到墙角的连线来分解：沿连线往墙里的分量是垂直于墙方向的速度，擦着墙的分量是平行于墙方向的速度。",
+      "subject": "碰撞箱磕墙角时的速度分解",
+      "condition": "碰撞箱以圆弧段磕到墙角",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在 02:32 给出两个分量的定义，在 07:58 回答「哪个是垂直」时指明以圆心到墙角的连线为准，08:21 再说垂直往墙里、平行擦着墙。库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01 只说磕墙时速度分解为平行、垂直两个分量，没有说墙角处以什么方向为垂直；本条只保留这一新增部分。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_002",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02（VY = VY - 0.4VS）、qq_expansion:w000555:c02（vx→vx-0.4vy）、qq_expansion:w000552:c01 已有相同公式。墙角处如何取垂直方向由本单 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_002",
+      "local_id": "c03",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "胶囊型碰撞箱重复：fc1:位移-26-15#r2、vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01。「以圆弧段圆心为准」已包含在本单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_003",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000555:c01 已说明贴墙滑动时没有垂直于墙的速度，因此不再提供墙面摩擦。原文「不会产生任何的速度上的交互」是同一结论的画图说法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_003",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "与库内两条合起来的结论重复：没有接近墙的速度分量，碰撞不消除速度，也就没有摩擦力。审读方标注增量较小；另一位独立审读员对同一结论也判重复，故不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_004",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "碰撞箱贴着由多块墙拼成的墙面平滑滑动时，会从墙面磕出去；原因是存在相离碰撞，加上墙是一块一块的。",
+      "subject": "贴墙滑动的碰撞箱",
+      "condition": "碰撞箱贴着由多块墙拼成的墙面滑动，并磕到其中一块墙的墙角",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以肯定语气给出现象和两个原因。BV1FLvSBFEeQ_p1 [53:39]~[54:23] 独立讲过同一现象：推到第二块墙时开始磕出去，原因是接触偏移使正方形顶点上多磕 0.01 格。库内只有墙块拼接（vod_b2_065）、墙缝卡住（vod_b2_066、751、752）和 0.01 阈值，没有贴墙滑动会磕出去的结论。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_004",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "碰撞箱贴着由多块墙拼成的墙面滑动时，不可能同时磕到两块墙：它的速度对其中一块墙必定是相离的，对另一块墙才是相撞的。",
+      "subject": "贴墙滑动的碰撞箱",
+      "condition": "碰撞箱贴着由多块墙拼成的墙面滑动",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确否定「同时磕到两块墙」并给出理由，04:12 起又画图重讲一遍。「一颗墙」即「一块墙」，同段前文作「一块一块的」。库内无相同结论。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_005",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "pending",
+      "reason": "与库内结论矛盾：候选称在墙的直边上磕墙时平行于墙的速度不变（[08:36]「垂直于墙的方向会磨损 平行于墙的方向是不会变的」）；库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02、qq_expansion:w000555:c02、qq_expansion:w000552:c01 均称平行分量会减去垂直分量的 0.4 倍。同一分P [03:18]「VY减0.4 V x」、[06:18]「会水平于墙角方向的速度 会磨损垂直于墙角方向的0.4倍」，以及 BV14y8269EbS_p2 [01:28:28]「它会改写成那个VY减VX乘0.4」也支持库内说法。缺：对照 08:21~08:54 的画面和音频，确认是口误，还是只在说明哪个方向叫垂直。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_006",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "碰撞箱沿着墙根滑动时始终没有与墙真正重叠，因此不会触发从点A移动到点B途中某一点的碰撞判定。",
+      "subject": "沿墙根滑动的碰撞箱",
+      "condition": "碰撞箱沿墙根滑动，移动途中始终没有与墙重叠",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确说明沿墙根滑动不触发途中碰撞判定及其原因。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03 给出了触发途中射线检测的重叠阈值，没有说贴墙滑动不触发；候选后半句「途中判定需要重叠」与该条重复，已去掉。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_006",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_063:c01（连续型碰撞为射线检测，移动途中深入时预处理）、vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03 与 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03（距离小于 -0.005，即重叠超过 0.005，进入射线检测）已有相同结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_007",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "波卜在 3N+2 帧部署时，索敌帧落在 3N+1 系，例如第 1、4、7、10 帧。",
+      "subject": "波卜的索敌帧",
+      "condition": "波卜在 3N+2 帧部署，且尚未因断开攻击而使索敌帧平移",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话直接给出部署帧与索敌帧的余数对应。同一场录播 P3 说明部署后 32 帧第一次索敌，29 帧部署则索敌帧为 3N+1，两处吻合（29+32=61=3×20+1）。34:42 的「14797十」含多余的「97」，帧数举例改用 34:52 的「147十」。库内无波卜部署帧与索敌帧的对应关系。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_008",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "波卜攻击间隔为 48 帧时，打完一套连续普攻并断开后，索敌帧平移 3+1 帧，即三帧余数加一，例如从 3N+1 系变成 3N+2 系；平移量与这一套普攻打了几下无关。",
+      "subject": "波卜的索敌帧",
+      "condition": "攻击间隔为 48 帧；连续普攻结束，范围内没有目标而断开攻击",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话给出平移量、余数变化和「无论A几下」。「索敌 真」即「索敌帧」，上下文反复使用。候选缺少「断开攻击」这一条件，由 P3 的完整讲解补上：连续攻击期间余数不变，断开后动画制切到冷却制变成四帧，所以加一；P3 的实例也是 3N+1 变成 3N+2。35:37 的「有理由怀疑是48帧」在 P3 已改为肯定说法。库内 qq_expansion:w000459:c03 只讲两种索敌切换表现为 2、4 帧间隔，没有断开后的余数平移结论。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_008",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "一次性推算读数：从第 8 帧起每次加 48 帧取秒内帧数，只对该局有效，无法复用；主播随后在 39:09、39:12 说这一轮实验有错。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_009",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "波卜在索敌帧的前一帧开启二技能，会触发二技能释放位置的异常现象；例如索敌帧在第 23 帧时，在第 22 帧开技能就会触发。",
+      "subject": "波卜二技能",
+      "condition": "在索敌帧的前一帧开启二技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测后得出结论，P3 又确认：早一帧、晚一帧都正常，只有索敌帧前一帧会触发。「出问题」指释放位置异常，由佐证引文补足。库内 fc1:索敌-28-7#r6 已说明「卡索敌帧」时火地块位置看敌我相对位置，但没有说明「卡索敌帧」是哪一帧开技能；本条只保留这一时点。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_010",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "keep",
+      "claim": "敌人的面向属性会控制敌人调用哪个动画；即使敌人没有对应朝向的动画，也仍然拥有面向属性。",
+      "subject": "敌人的面向属性",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播以肯定语气给出。「面相」即「面向」，库内 qq_expansion:w000712:c01 等条目同样如此订正。候选中「面向不等于看到的动画朝向」已见于 qq_expansion:w000089:c01，去掉；保留的新增部分是面向属性控制调用哪个动画。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_011",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "单次操作读数，且与本单 c01 重复：第 0 帧未索敌、第 3 帧索敌只是 3N 系索敌帧的一次实测，已作为 c01 的依据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_011",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p2_41897627143",
+      "verdict": "reject",
+      "reason": "与同批 007/c01 是同一规律（部署后 32 帧首次索敌）在另一个部署余数下的结果，只留一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_012",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p4_41898018468",
+      "verdict": "keep",
+      "claim": "结城理二技能在理论攻击间隔为 24 帧时，实测攻击间隔是 25 帧。",
+      "subject": "结城理二技能的攻击间隔",
+      "condition": "按攻速计算的理论攻击间隔为 24 帧（48÷1.97）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播连续核对多次出伤，秒内帧数依次为 19、14、9、4、29、24，每次都相差 25 帧。候选缺少攻速条件，由 P3 结尾补上：同一实验在 P3 末尾算出 48÷1.97 约等于 24 帧，并预言实际为 25 帧，P4 开头接着做完。库内没有结城理二技能攻击间隔的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_012",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p4_41898018468",
+      "verdict": "reject",
+      "reason": "主播说「大概这样的逻辑」，整句是带保留的解释（Gate 4）；「以整个攻击间隔为前摇，加一帧保底后摇」的一般规则已见于 qq_expansion:w000030:c01、qq_expansion:w000594:c02、qq_expansion:w000594:c03。已写入本单 c01 的 limitations。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_013",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p4_41898018468",
+      "verdict": "keep",
+      "claim": "暮落二技能为六连击，前摇、连击间隔和后摇都触发保底时，攻击间隔为 41 帧：25 帧保底前摇，加上每次 3 帧、合计 15 帧的连击间隔，再加 1 帧保底后摇。",
+      "subject": "暮落二技能的攻击间隔",
+      "condition": "二技能为六连击，且前摇、连击间隔、后摇都触发保底",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "算式自洽：六连击有 5 段间隔，5×3=15，25+15+1=41。「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。「加深一帧」即「加上一帧」。库内没有暮落条目。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_013",
+      "local_id": "c02",
+      "stem": "BV1qReG6XE6W_p4_41898018468",
+      "verdict": "reject",
+      "reason": "只说「极快」到达，没有攻速等参数，无法复用；三种保底和 41 帧的数值已由本单 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_014",
+      "local_id": "c01",
+      "stem": "BV1qReG6XE6W_p4_41898018468",
+      "verdict": "keep",
+      "claim": "暮落二技能（六连击）触发保底后，只有理论计算的攻击间隔小于 25 帧（例如 24 帧）时，攻击间隔才能继续缩短；此时以整个理论攻击间隔为前摇，再加上 16 帧。",
+      "subject": "暮落二技能的攻击间隔",
+      "condition": "二技能为六连击，理论计算的攻击间隔小于 25 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「莫洛」「木落」「目录」「moon」都是「暮落」的听写错字：BV1wPuG6aEyY_p1 讲同一干员的二技能，写作「暮落」「幕落」，同样是六连发，并实测过 41 帧间隔。16 帧即 15 帧连击间隔加 1 帧保底后摇，与 03:02 的算式一致。BV1wPuG6aEyY_p1 的早期实测也吻合：理论约 21 帧（21:17、22:24）时实测 37 帧间隔（16:49），即 21+16。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_015",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "reject",
+      "reason": "依赖画面指涉：「这里」「左上的」具体是哪只羊、哪个格子都看不出（Gate 1）；减速的来源、数值和时机都没有说，无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_016",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "reject",
+      "reason": "只报了一个干员面板数值，没有说单位，也没有机制结论，单独不构成可复用命题。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_016",
+      "local_id": "c02",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "pending",
+      "reason": "数值转写含糊：原文「十二十 额是12只 到这里斜走的是20间隔」，12 可能是间隔也可能是只数，20 是哪一路的间隔不清楚，单位也没有说。缺：核听 01:14 的音频，并对照关卡出怪数据。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_016",
+      "local_id": "c03",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "reject",
+      "reason": "残句：没有说相对什么时刻提前十秒，也没有说放在哪里、为什么可以，无法复用（Gate 1、Gate 3）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_017",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "pending",
+      "reason": "算式对不上：原文「1.95个」「乘30+2.7加3.75」。若按 0.8×0.5=0.4 格/秒计，1.95÷0.4×30=146.25，加 3.75 正好是 150，2.7 没有着落；150 已是整数，「向上取整认为是151帧」又与 07:21、07:32 沿用的 150 帧不一致。缺：2.7 和 3.75 的含义、拐角格的坐标、最终采用 150 还是 151 帧，需看画面核对。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_017",
+      "local_id": "c02",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "reject",
+      "reason": "「我应该在150帧之后撤」是推算中的计划，依赖本单 c01 尚未核实的 150 帧，没有给出撤退结果；07:32 随后又改成要在出生之前操作。属未闭合推导（Gate 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_018",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "keep",
+      "claim": "酒神的猫撤退后，第 0 帧就施加停顿，第 3 帧造成第一次伤害。",
+      "subject": "酒神的猫",
+      "condition": "酒神的猫撤退时，以撤退为第 0 帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧确认。「三帧出第一次停顿 不是三帧出第一次伤害」是当场改口，应断为「不是，三帧出第一次伤害」：紧接着说「零帧就出停顿」，停顿不可能同时是第 3 帧；05:17、05:44 又说明这次要确认的是出伤时间，印象中是爆炸后三帧，与「三帧是三帧 没有什么问题」对应。库内没有酒神的猫撤退后停顿和伤害的帧数。"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_019",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p1_41898214714",
+      "verdict": "reject",
+      "reason": "动手之前的说法，没有撤退帧数、站位等参数，也没有实测结果，无法复用（Gate 3、Gate 4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261225_backlog01_020",
+      "local_id": "c01",
+      "stem": "BV1aTeV6yENP_p2_41898216442",
+      "verdict": "reject",
+      "reason": "单局操作读数：只记了秒内帧数，没有对应的整秒和撤退对象，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}
