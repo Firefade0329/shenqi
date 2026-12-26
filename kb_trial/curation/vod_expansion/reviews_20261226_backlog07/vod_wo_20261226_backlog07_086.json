@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_086",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "387b1e0b72ccb7f3786e78611495d371f7a46f89d99c1a8299cf65f14543c0be",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "能天使一直转身的bug，原因是轰炸的目标也被设置成了转身的触发器",
+      "verdict": "pending",
+      "reason": "主播随口解释一个旧 bug 的成因，并反问「这个不是修了吗」，弹幕随即说问的不是这个。缺三点：是原版能天使还是新约能天使（「轰炸」不像原版能天使的技能）；成因的依据；这个 bug 是否已经修复。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

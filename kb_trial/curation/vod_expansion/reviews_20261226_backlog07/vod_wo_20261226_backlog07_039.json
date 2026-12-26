@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_039",
+  "stem": "BV1N58nzbE8x_p1_31342462101",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "0ede03db601fe167a7d965b56b383b989791975ecb0f7af8707a54dfff1171df",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "VR座舱里九个酒鬼全靠车送下坑时，每个酒鬼50%概率，主播按512分之一来算；但部分酒鬼可以反复上几辆车，主播说多上一辆车概率就从50变成25，所以实际没有512分之一这么难",
+      "verdict": "reject",
+      "reason": "概率估算：512 分之一只是「每个50%、九个独立」的连乘，主播随即说「其实也没有这么多」；「多上一辆车概率就从50变成25」没有说清指下坑还是没下坑的概率。单个 50% 与同批 003、080、089 重复；「可以反复上几辆车」用作 055 c01 的佐证。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

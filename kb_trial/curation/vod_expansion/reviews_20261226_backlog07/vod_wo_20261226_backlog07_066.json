@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_066",
+  "stem": "BV1N58nzbE8x_p3_31342726612",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "7927dc96b438e60f2999fe3489cdff3b9476b6f306b5775852da0b9bb069e73a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "避障力里有主播算不准的部分，涉及避障力的车路线计算出现误差，主播认为比较正常。",
+      "verdict": "reject",
+      "reason": "主播评价自己算不准避障力，没有说明是哪一部分、为什么，不是机制结论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

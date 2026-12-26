@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_064",
+  "stem": "BV1N58nzbE8x_p3_31342726612",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "05db6b0fc25c7f2346499bfba137ce2d4f1dcf7352c8931fa29f7ec195fbae5d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播算出前后两辆车都在 3768（18帧）切格子，逐帧核对时后车17帧就切格子、前车18帧切格子，说明后车的计算有错。",
+      "verdict": "reject",
+      "reason": "一次逐帧核对的读数，3768 的单位、两辆车是哪两辆都没有说，别人无法复用；主播只记下自己对后车算错了，没有得出机制结论。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播逐帧核对前后两辆车时，从 3768 那次切格子再往前走一格，前车三帧就切格子，后车四帧就切格子。",
+      "verdict": "reject",
+      "reason": "一次逐帧核对的读数，依赖画面和主播自己的计算表；前面还先说过「四帧和五帧」，离开现场没有意义。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

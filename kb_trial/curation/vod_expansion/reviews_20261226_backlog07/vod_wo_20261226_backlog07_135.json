@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_135",
+  "stem": "BV1rchxziEgz_p5_31430020042",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "7cf8f6012159d1dbb940a7c35123fa663babf6e216b20bb8266727382d142478",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按时间轴部署的打法中，寒冷会影响主播所说的「车」的平A时间轴",
+      "verdict": "reject",
+      "reason": "只说寒冷影响自己这条轴，没有给出影响方式和数值，只对这一把有用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播实战中看到右上角部署的单位带有寒冷，认为寒冷影响了「带屋」的实际抗伤能力",
+      "verdict": "reject",
+      "reason": "一次性的实战观察，影响方式不明，主播自己也在问“哪个是寒冷”（闸门 4）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

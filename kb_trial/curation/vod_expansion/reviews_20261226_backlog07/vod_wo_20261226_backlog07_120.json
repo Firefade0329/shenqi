@@ -1,0 +1,91 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_120",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "b66266780197444e7b0bbef66355258c946d5b5f8e935e82418b2ebd9187d4fd",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "电弧的召唤物有落地隐。",
+      "subject": "电弧的召唤物",
+      "condition": "召唤物部署时",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "那个就是电弧是有落地隐的 电弧是有落地隐的",
+          "t_start": 356,
+          "t_end": 372
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "没有落地动画的召唤物 比如电弧",
+          "t_start": 341,
+          "t_end": 356
+        },
+        {
+          "stem": "BV1fM8gzQEbo_p1_31319392314",
+          "text": "召唤物没有落地隐 不对不对不对 那个他三技能的肯定是有的",
+          "t_start": 1478,
+          "t_end": 1489
+        }
+      ],
+      "reason": "弹幕问电弧的召唤物是不是没有落地动画，主播先答有，再确认两遍。几天前的录播里主播也说三技能的召唤物肯定有落地隐。",
+      "limitations": [
+        "主播没有区分是哪个技能的召唤物；早先一场只肯定了三技能，二技能说的是“应该也是有的”。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "低星召唤师的召唤物没有落地隐，落地就一定会被敌方的望跟棋；这只限于低星召唤师，其他有召唤能力的干员要逐个看。",
+      "subject": "低星召唤师的召唤物",
+      "condition": "召唤物部署时；敌方有会跟棋的望",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "低星召唤师确实没有落地 但是只限于低星召唤师哦",
+          "t_start": 372,
+          "t_end": 380
+        },
+        {
+          "text": "同样有召唤能力的其他职业 那也不好说 因人而异",
+          "t_start": 380,
+          "t_end": 387
+        },
+        {
+          "text": "没有的 就是地星召唤师啊 没有的话 他们落地就一定会跟齐的",
+          "t_start": 387,
+          "t_end": 400
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "没有落地动画的召唤物 比如电弧",
+          "t_start": 341,
+          "t_end": 356
+        },
+        {
+          "stem": "BV1rchxziEgz_p3_31429953938",
+          "text": "歌姬说 二哥跟齐的机制是什么",
+          "t_start": 3469,
+          "t_end": 3484
+        }
+      ],
+      "reason": "承接弹幕关于召唤物有没有落地动画的提问，主播说“确实没有”，随后又重复一遍。「地星」是「低星」、「跟齐」是「跟棋」的误识；跟棋是二哥（望）的机制，见同场 P3。",
+      "limitations": [
+        "主播没有列出“低星召唤师”具体是哪些干员。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 2 条候选：保留 2 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,50 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_136",
+  "stem": "BV1rchxziEgz_p5_31430020042",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "c30b8e9cf2029c2cf2f18435fb937dc406a39174b7571fb423ec473a52d70aba",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "奎隆早先可以用麻痹跳阶段，到2025年8月已经不行。",
+      "subject": "奎隆",
+      "condition": "截至2025年8月初的版本",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "之前麻痹可以跳 但是现在不行了",
+          "t_start": 1522,
+          "t_end": 1533
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p5_31430020042",
+          "text": "师之剑说能不能跳街",
+          "t_start": 1504,
+          "t_end": 1522
+        },
+        {
+          "stem": "BV1rchxziEgz_p5_31430020042",
+          "text": "问一下奎龙每25%有强制锁血吗 小景峰XCN说 100当然有了 有无敌啊 师之剑说能不能跳街",
+          "t_start": 1504,
+          "t_end": 1522
+        }
+      ],
+      "reason": "弹幕问奎隆能不能跳阶，主播给出肯定的答复，弹幕随后回“好的”，讨论闭合。「奎龙」「跳街」是「奎隆」「跳阶」的误识。 交审前依据检查：引文和佐证里都看不到「奎隆」，佐证只截到「能不能跳街」；点名「奎龙」的弹幕在同一行前半句，要补。",
+      "limitations": [
+        "主播没有说明原理，也没有说从哪个版本开始不行。",
+        "口头答复，没有演示；2025年8月之后的情况未知。",
+        "问「能不能跳阶段」的弹幕没有点名，说的是奎隆，依据是紧挨着的上一条弹幕。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

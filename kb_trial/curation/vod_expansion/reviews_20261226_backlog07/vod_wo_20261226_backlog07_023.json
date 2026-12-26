@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_023",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "63aa0bfe5ab6dd20655807ddaaf898603a0fa0990a4d07c356e81fbe5b612ef6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阻挡偏移规则上有特殊设置，例如「起飞」改了阻挡半径",
+      "verdict": "reject",
+      "reason": "库内 qq_expansion:w001727:c02 已有具体数值（地面默认阻挡半径0.7071，起飞0.8944），这里没有给出数值。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

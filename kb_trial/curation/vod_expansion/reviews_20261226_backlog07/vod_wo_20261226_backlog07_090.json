@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_090",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "ffb8b4f9b2477b8d1ea23e1573ba444e9ea3d41e6d1a18b1b7180096da40524b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "为崖图的车占三个阻挡数，所以电弧挡车只能用一技能的召唤物，不能换成再部署更快的二技能。",
+      "subject": "为崖图的车；电弧的召唤物",
+      "condition": "为崖图；只靠电弧的召唤物挡车；二技能的召唤物只能挡二",
+      "scope": "instance",
+      "category": "阻挡",
+      "evidence": [
+        {
+          "text": "对啊 车三阻挡",
+          "t_start": 5360,
+          "t_end": 5372
+        },
+        {
+          "text": "所以我才只能用这个技能 我不能用再部署更快的二技能啊",
+          "t_start": 5372,
+          "t_end": 5379
+        },
+        {
+          "text": "一技能就是很肉啊 一技能就是用来抗伤的",
+          "t_start": 4973,
+          "t_end": 4988
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p1_31429758635",
+          "text": "什么我在打那个就是围牙座舱全员入坑",
+          "t_start": 3661,
+          "t_end": 3676
+        },
+        {
+          "stem": "BV1N58nzbE8x_p1_31342462101",
+          "text": "嗯电弧一技能的再部署还是太长了点 可惜二技能又挡不住怪挡二的",
+          "t_start": 165,
+          "t_end": 176
+        }
+      ],
+      "reason": "「车本来就占三阻挡」是弹幕说的，主播接「对啊 车三阻挡」明确认可，并自己说出不能换二技能。当前技能是一技能、二技能召唤物挡二，由佐证引文补足。 交审前依据检查：「只能挡二」只在另一场录播（BV1N58nzbE8x_p1）的佐证里，不能进结论，移到条件；「一技能」引文里只有「这个技能」，指明是一技能的话在同一 STEM，移进引文。",
+      "limitations": [
+        "只比较了一技能和二技能的召唤物，没有提三技能。",
+        "二技能的召唤物只能挡二，是主播前一场（BV1N58nzbE8x_p1 [165秒]）说的。",
+        "关卡名「为崖」在 prts_entities.json 里没有查到，按主播的叫法（直播标题写作「为崖」）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

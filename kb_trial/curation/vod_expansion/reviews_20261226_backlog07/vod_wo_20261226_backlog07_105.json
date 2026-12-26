@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_105",
+  "stem": "BV1rchxziEgz_p2_31429887457",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "16f949d5e0214504443837305e68ea54d6a88f293ecdf99a7cee6d8bfe9cb542",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按九种碎石、可重复获得、共获得两次推算，两次碎石都不影响打法的概率约为 58/81≈0.71：既无卯也无贴符碎石的有 49 种情况；含一个贴符碎石的有 14 种，各有 5/8 的概率不出问题；两个都是贴符碎石的有 1 种，有 2/8 的概率不出问题",
+      "verdict": "reject",
+      "reason": "只对主播当前这套电弧开局有用的概率估算；“碎石可重复获得”“一共九种”都是凭记忆，各种岁时等概率是默认假设，别人无法复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

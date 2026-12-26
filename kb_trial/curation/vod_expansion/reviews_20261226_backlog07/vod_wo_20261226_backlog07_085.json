@@ -1,0 +1,45 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_085",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "c409e9428cbb87c2625c18d65d7fd6a1a506533a9d74f267bb972cb116060055",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "伤心的大锁（主播称「大锁」）入不了坑，只能打断。",
+      "subject": "伤心的大锁",
+      "condition": "全域通用",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "大锁是入不了坑的 只能打断",
+          "t_start": 3786,
+          "t_end": 3800
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p1_31429758635",
+          "text": "他打断了 是重新转CD还是再也无法自爆啊",
+          "t_start": 3815,
+          "t_end": 3829
+        }
+      ],
+      "reason": "弹幕问什么时候打大锁入坑，后半句是主播本人的明确回答。打断的对象是自爆，由紧接着的弹幕追问补足。库里只有大锁自缚、不吃传送的条目（vod_b2_699:c02），没有不能入坑这一条。 提交前自查：「大锁」是简称，名称表里含「大锁」的敌人只有「伤心的大锁」，应写正式名。 交审前依据检查：「打断自爆」的「自爆」引文里没有，只在随后的弹幕提问里；主播只说「只能打断」。从结论里去掉，移到限制。库里另一条（vod_b2_699）说大锁有自缚、挂不上传送，不冲突。",
+      "limitations": [
+        "主播没有说明入不了坑的原因，也没有当场演示。",
+        "打断后是否重新转冷却，主播说的是「应该是」，没有收。",
+        "主播只说「大锁」，没有报全名；正式名按名称表里唯一匹配的敌人名写。",
+        "主播没有说打断的是什么；同场弹幕随后问的是打断自爆 [3815秒]。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

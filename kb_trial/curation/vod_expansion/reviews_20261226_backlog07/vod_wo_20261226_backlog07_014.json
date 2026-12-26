@@ -1,0 +1,47 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_014",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "35b23bb5b94f8fdcfb491b527d9268dae6fe2ff6dc7d3bc3db8930d73c6efd83",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "切换视角会改变敌人之间谁叠在前面：切视角就是移动摄像头，摄像头和敌人都有前后坐标，离摄像头近的敌人会随视角不同而变化。",
+      "subject": "敌人在画面上的前后叠放关系",
+      "condition": "几个敌人在画面上重叠；切换视角",
+      "scope": "universal",
+      "category": "表现",
+      "evidence": [
+        {
+          "text": "你的摄像头本身是有那个就是坐标的呀 他这个就是敌人也是有前后坐标的",
+          "t_start": 3150,
+          "t_end": 3167
+        },
+        {
+          "text": "你不同视角的话 他们就会前后不一样 或者说离你摄像头近的那个会不一样 你换视角完全就是在调摄像头",
+          "t_start": 3167,
+          "t_end": 3193
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1JotVzfEko_p2_31488150995",
+          "text": "为什么换视角会改变敌人前后叠加关系",
+          "t_start": 3137,
+          "t_end": 3150
+        }
+      ],
+      "reason": "弹幕问为什么换视角会改变敌人前后叠加关系，解释出自主播本人。库内 qq_expansion:w000712:c01 只说到子弹时间切画面是在移动摄像头，没有叠放关系。",
+      "limitations": [
+        "只讲画面显示，不涉及敌人的实际坐标变化。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留 1 条，排除 0 条；已看引文前后语境并查重。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_042",
+  "stem": "BV1N58nzbE8x_p1_31342462101",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:25:40Z",
+  "source_sha256": "f45574edcced55d7f83a95fcf4fa640c55b2a51b9dc7a70ab9ed933ee71496c0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "VR座舱的车被挤下坑时，车里装的怪会出现在坑周围0.4的正方形范围内，所以有50%概率下坑，50%概率不下坑",
+      "verdict": "reject",
+      "reason": "「被挤下坑的车约50%把酒鬼放进坑」与同批 003 c01、080 c01/c02、089 c01 重复，那几条原话更完整（车在坑边缘放人，一半在坑这侧、一半在外侧）。「坑周围0.4正方形」在这里没说是边长还是半径，也误说成以坑为中心；主播后来多次说是以车为中心、边长0.4。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

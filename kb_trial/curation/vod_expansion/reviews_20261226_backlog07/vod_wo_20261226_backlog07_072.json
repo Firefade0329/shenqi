@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_072",
+  "stem": "BV1N58nzbE8x_p4_31342791973",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "5fc657743c7e54bce7f1814c2ba619fba1c3d20fccf034d8349894b74823d805",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕问二技能能不能挤车，主播回答车是「挡三车」；就算不考虑紧急时车攻击很高、当作自己生存没有问题，车还是要挡三",
+      "verdict": "reject",
+      "reason": "与工单090的 c01 是同一结论（车占三阻挡，二技能召唤物挡不住），090 里主播说得更直接，只留那一条。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

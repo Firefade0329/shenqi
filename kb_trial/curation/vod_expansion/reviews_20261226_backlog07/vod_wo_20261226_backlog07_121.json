@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_121",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "b6f508dfe97656e19203b53fba3451e4c9c4ca465b682f593d4cb14823248b19",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "缄默德克萨斯没有落地隐，是因为她落地直接放的技能动画取代了落地动画。",
+      "subject": "缄默德克萨斯",
+      "condition": "部署后落地直接放技能",
+      "scope": "entity_mechanism",
+      "category": "部署",
+      "evidence": [
+        {
+          "text": "比如说异德和那个谁来着 伊斯不是异德和卡夫卡都没有落地 那他们都有一个特征 他们落地直接技能取代了",
+          "t_start": 440,
+          "t_end": 453
+        },
+        {
+          "text": "主要是被取代技能 动画取代了落地动画",
+          "t_start": 453,
+          "t_end": 470
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "就像异德没有落地隐",
+          "t_start": 415,
+          "t_end": 423
+        }
+      ],
+      "reason": "“没有落地隐”本身见 qq_expansion:w000446:c03；本条保留主播给出的原因。「异德」是缄默德克萨斯。",
+      "limitations": [
+        "主播把卡夫卡也归为这一类，没有说是哪个技能；qq_expansion:w000221:c01 记的是卡夫卡一技能没有落地隐、二技能有，所以命题不写卡夫卡。",
+        "主播没有说明适用于缄默德克萨斯的哪些技能。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

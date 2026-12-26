@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_113",
+  "stem": "BV1rchxziEgz_p3_31429953938",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "10ef193e81440c1160e18ef1ed55aac301b2f19997e7a501614c76d17f19036c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "雕伥与望（敌人）的跟棋选目标的范围不同：雕伥不能选择职业为装置的单位，望的跟棋可以。",
+      "subject": "雕伥与望（敌人）的跟棋",
+      "condition": "选取我方单位时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "刁仓不能选择职业为装置的东西 但是跟骑那个东西",
+          "t_start": 3514,
+          "t_end": 3528
+        },
+        {
+          "text": "他可以选择职业为装置的东西",
+          "t_start": 3528,
+          "t_end": 3543
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p3_31429953938",
+          "text": "歌姬说 二哥跟齐的机制是什么",
+          "t_start": 3469,
+          "t_end": 3484
+        },
+        {
+          "stem": "BV1rchxziEgz_p3_31429953938",
+          "text": "原来跟刁昌一个机制",
+          "t_start": 3514,
+          "t_end": 3528
+        }
+      ],
+      "reason": "弹幕以为两者是同一机制，主播说“不一样不一样”，再给出区别。「刁仓」「刁昌」是界园敌人「雕伥」的误识（官方名见 prts_entities.json），「跟骑」是「跟棋」。",
+      "limitations": [
+        "没有举具体装置，也没有演示。",
+        "雕伥选目标的其他条件没有说明。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

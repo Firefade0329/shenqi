@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_089",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "74c7b94f9ead6ae828894490a9bd400f086ccb073697e954f4dcf097619748db",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "维牙座舱全入坑的凹点是车入坑时会在0.4边长正方形内随机放人，乘客有50%概率下坑、50%概率跑掉，且随机位置的坐标无法计算，不能再把乘客挤下去",
+      "verdict": "reject",
+      "reason": "与本批工单001的 c01（随机放人的范围）和工单003的 c01（坑边缘50%概率）重复；多出的「没法计算坐标再挤」是打法上的推论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

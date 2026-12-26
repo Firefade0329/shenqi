@@ -1,0 +1,90 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_097",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "b0486f31067be79f011eccc901ef5204588644eaaa9016a1995e900e289cd19f",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
+      "subject": "便符；受符",
+      "condition": "全域通用",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "符分为两个符 一个是受 一个是便服 一个是寿服 便服是在飞的",
+          "t_start": 7097,
+          "t_end": 7110
+        },
+        {
+          "text": "那个寿服是贴在身上 那个便服是一个空中单位 受服是一个地面单位哦",
+          "t_start": 7110,
+          "t_end": 7125
+        }
+      ],
+      "reason": "弹幕提到符贴惊蛰，「符分为两个符」以后是主播本人的讲解。「便服／变服」「寿服／受服／兽符」是敌人「便符」「受符」的听写错字（敌人名见 prts_entities.json）。 交审前依据检查：「符分两种」的原话在同一行前面，被截掉了，向前延长。",
+      "limitations": [
+        "主播口述，没有当场演示。"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "便符接近干员到一定范围内会索敌干员并发动一次攻击，这次攻击会在干员所在格的中心召唤受符。",
+      "subject": "便符",
+      "condition": "便符接近干员到一定范围内",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "氟的作用机理是变服 在接近到干员一定范围内索敌干员",
+          "t_start": 7110,
+          "t_end": 7125
+        },
+        {
+          "text": "然后的话发动一次攻击 这次攻击会召唤符 召唤兽符 这个寿服就召唤在干员的格子中心",
+          "t_start": 7125,
+          "t_end": 7143
+        }
+      ],
+      "reason": "主播本人讲解便符的作用机理，语气确定，前后完整。「氟」「变服」「兽符」「寿服」是「符」「便符」「受符」的听写错字。",
+      "limitations": [
+        "索敌范围的数值没有说。"
+      ]
+    },
+    {
+      "local_id": "c03",
+      "claim": "受符如果检索不到要附着的干员，就会自己死亡。",
+      "subject": "受符",
+      "condition": "受符检索不到要附着的干员",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "如果受服检索不到额 他要付的人 他就会自己去死",
+          "t_start": 7125,
+          "t_end": 7143
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p1_31429758635",
+          "text": "那个寿服是贴在身上",
+          "t_start": 7110,
+          "t_end": 7125
+        }
+      ],
+      "reason": "主播本人讲解。「受服」是「受符」、「付」是「附」的听写错字。",
+      "limitations": [
+        "从检索不到到死亡之间隔多久没有说。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 3 条候选：保留 3 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

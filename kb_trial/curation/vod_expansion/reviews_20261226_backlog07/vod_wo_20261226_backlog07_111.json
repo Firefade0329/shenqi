@@ -1,0 +1,50 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_111",
+  "stem": "BV1rchxziEgz_p3_31429953938",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "ea8b3ee27ca1abc566d051a5d05c3bbe7b8ceb08973bbd0097904d76a2f7518c",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "带有自缚或束缚的单位，恐惧和诱导都不能让它移动：恐惧和诱导只改变寻路光标，而自缚和束缚跳过了一部分寻路流程。",
+      "subject": "带有自缚或束缚的单位",
+      "condition": "单位同时受到恐惧或诱导",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "是啊 如果他有自负的话 那恐惧也不能让他移动 因为恐惧和诱导改变的都是寻路光标 但是自负的话 束缚和自负都是跳过一定的寻路",
+          "t_start": 3434,
+          "t_end": 3454
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p3_31429953938",
+          "text": "小景峰XZN说恐惧是不是也不能让他移动吗",
+          "t_start": 3428,
+          "t_end": 3434
+        }
+      ],
+      "reason": "弹幕提问，主播肯定并给出原因。恐惧、诱导只改寻路光标见 qq_expansion:w001359:c01，束缚类状态跳过寻路阶段见 qq_expansion:w001730:c01；本条保留两者叠加时谁起作用这一新结论。「自负」是「自缚」的误识。",
+      "limitations": [
+        "主播直接说的是自缚与恐惧；诱导和束缚由同一句的原因得出。",
+        "没有当场演示。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "单位「无法移动」有不同的成因：自缚是一种，走 A 停住也是一种，不能把不同的无法移动都当成真的无法移动",
+      "verdict": "reject",
+      "reason": "后半句“不同的无法移动可能没有 那么真的无法移动”转写不通，意思无法还原；前半只是说自缚和走A停住不同，没有给出判断方法（闸门 1）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

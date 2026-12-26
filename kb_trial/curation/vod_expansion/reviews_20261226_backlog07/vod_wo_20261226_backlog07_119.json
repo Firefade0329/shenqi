@@ -1,0 +1,48 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_119",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "f6ddac5ec0414b3dc00597c48888bcbd696e1b367b848c6da1eb89760e33318e",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
+      "subject": "蕾缪安三技能的弹道",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "雷鸣丸三技能是一个附着型弹道 是附在敌人身上的一个弹道 这个我们姑且称为弹道一 它消耗子弹的时候生成弹道一",
+          "t_start": 261,
+          "t_end": 275
+        },
+        {
+          "text": "然后弹道一的话在关技能的时候会生成弹道二 弹道二有持续时间 所以说弹道生成了就一定会打出去",
+          "t_start": 275,
+          "t_end": 291
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "小景峰XCN说 雷缪安的弹道锁定大脚脚抬上去",
+          "t_start": 204,
+          "t_end": 222
+        }
+      ],
+      "reason": "主播完整讲解弹道结构，语气确定。「雷鸣丸」是「蕾缪安」的误识，同段前文写作「雷缪安」。",
+      "limitations": [
+        "“弹道一”“弹道二”是主播临时的叫法。",
+        "没有给出第二段弹道的持续时间。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

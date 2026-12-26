@@ -1,0 +1,135 @@
+{
+  "batch": "20261226_backlog07",
+  "recordings": {
+    "BV1JotVzfEko": "【神奇】为坻，为屿，为嵁，为崖，为崖为崖快出来│20250803直播（P1–P3）",
+    "BV1N58nzbE8x": "【神奇】凹一下电弧全员界园入坑奖励图│20250728直播（P1–P6）",
+    "BV1rchxziEgz": "【神奇】为坻，为屿，为嵁，为崖，为崖为崖快出来│20250801直播（P1–P5）"
+  },
+  "stems": [
+    "BV1JotVzfEko_p1_31488016775",
+    "BV1JotVzfEko_p2_31488150995",
+    "BV1JotVzfEko_p3_31488347222",
+    "BV1N58nzbE8x_p1_31342462101",
+    "BV1N58nzbE8x_p2_31342595942",
+    "BV1N58nzbE8x_p3_31342726612",
+    "BV1N58nzbE8x_p4_31342791973",
+    "BV1N58nzbE8x_p5_31342855009",
+    "BV1N58nzbE8x_p6_31342987227",
+    "BV1rchxziEgz_p1_31429758635",
+    "BV1rchxziEgz_p2_31429887457",
+    "BV1rchxziEgz_p3_31429953938",
+    "BV1rchxziEgz_p4_31430018160",
+    "BV1rchxziEgz_p5_31430020042"
+  ],
+  "purpose": "旧录播积压第七批：界园「为崖作伥」全员入坑，以及选取、落地隐和弹道的答疑",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 139,
+    "candidates": 181,
+    "verdicts": {
+      "keep": 55,
+      "reject": 109,
+      "pending": 17
+    },
+    "converge_errors": 0,
+    "approved_entries": 55,
+    "post_review": "收尾时又把 045/c01 改判 pending；提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 9 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 32 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 7 张，另有 1 张转待定或剔除"
+  },
+  "counts": {
+    "BV1JotVzfEko_p1_31488016775": {
+      "chapters": 12,
+      "claims": 6,
+      "atoms": 7
+    },
+    "BV1JotVzfEko_p2_31488150995": {
+      "chapters": 14,
+      "claims": 27,
+      "atoms": 41
+    },
+    "BV1JotVzfEko_p3_31488347222": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1N58nzbE8x_p1_31342462101": {
+      "chapters": 18,
+      "claims": 23,
+      "atoms": 26
+    },
+    "BV1N58nzbE8x_p2_31342595942": {
+      "chapters": 12,
+      "claims": 9,
+      "atoms": 13
+    },
+    "BV1N58nzbE8x_p3_31342726612": {
+      "chapters": 7,
+      "claims": 9,
+      "atoms": 15
+    },
+    "BV1N58nzbE8x_p4_31342791973": {
+      "chapters": 4,
+      "claims": 2,
+      "atoms": 3
+    },
+    "BV1N58nzbE8x_p5_31342855009": {
+      "chapters": 12,
+      "claims": 7,
+      "atoms": 8
+    },
+    "BV1N58nzbE8x_p6_31342987227": {
+      "chapters": 8,
+      "claims": 5,
+      "atoms": 9
+    },
+    "BV1rchxziEgz_p1_31429758635": {
+      "chapters": 18,
+      "claims": 22,
+      "atoms": 28
+    },
+    "BV1rchxziEgz_p2_31429887457": {
+      "chapters": 11,
+      "claims": 9,
+      "atoms": 12
+    },
+    "BV1rchxziEgz_p3_31429953938": {
+      "chapters": 7,
+      "claims": 9,
+      "atoms": 11
+    },
+    "BV1rchxziEgz_p4_31430018160": {
+      "chapters": 9,
+      "claims": 20,
+      "atoms": 30
+    },
+    "BV1rchxziEgz_p5_31430020042": {
+      "chapters": 10,
+      "claims": 5,
+      "atoms": 8
+    }
+  },
+  "notes": [
+    "关卡名统一写官方名「为崖」；字幕写作「围牙座舱」「维牙座舱」「没牙坐窗」「VR座舱」等。",
+    "BV1JotVzfEko P3 只有 2 分钟闲聊，0 张卡。"
+  ],
+  "followups": [
+    "0.4 边长还是半径：7月28日说不是边长，之后几场都说 0.4 边长，本批按后者收（001/c01、003/c01）；BV1j4KC6KEse_p2 26:07 又说「0.4半径内」，等按游戏数据核对",
+    "紧急作战的血量倍率：045/c01 和第八批 009/c01、016/c01，缺同层普通与紧急的敌人面板",
+    "落地隐期间能否开技能：库内 qq_expansion:w001576:c02 与 qq_expansion:w000595:c01、c02 说法不一，本批 125/c01 支持前者",
+    "118/c01 等三张蕾缪安三技能的弹道分段，建议对照画面",
+    "pending 的 8 条敌人俗称（蚊子、流泪狗、赛特、碎角等）需要看画面补官方名"
+  ]
+}

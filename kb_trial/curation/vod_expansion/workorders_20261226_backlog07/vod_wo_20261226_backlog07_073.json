@@ -1,0 +1,110 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_073",
+  "batch": "20261226_backlog07",
+  "stem": "BV1N58nzbE8x_p5_31342855009",
+  "bvid": "BV1N58nzbE8x",
+  "recorded_at": "2025-07-29",
+  "parent_idx": 1,
+  "parent_topic": "路径点判定0.05格与入坑关怪物0.06格偏移",
+  "chapter": {
+    "title": "入坑关怪物路径点0.06格偏移与0.05格判定",
+    "kind": "lecture",
+    "start": 3421,
+    "end": 3455
+  },
+  "window": {
+    "start": 3391,
+    "end": 3485
+  },
+  "source_file": "transcripts_txt/BV1N58nzbE8x_p5_31342855009.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1N58nzbE8x_p5_31342855009:p1:a0:0260ffe3",
+      "proposition": "入坑关某个怪的路径点相对中心点向下偏0.06格, 路径点判定是0.05, 所以0.06刚好让入坑关的怪可以往下走一点。",
+      "claim_type": "conclusion",
+      "category": "寻路",
+      "conditions": [
+        "主播当时所打的入坑关, 未报关名和怪物名",
+        "偏移方向的原文是「中心点 零向下0.06格」"
+      ],
+      "applies_to": "入坑关的某个怪(未报名)",
+      "parameters": [
+        {
+          "name": "路径点向下偏移",
+          "value_raw": "0.06",
+          "value_norm": "0.06",
+          "unit": "格",
+          "source_span": "零向下0.06格"
+        },
+        {
+          "name": "路径点判定",
+          "value_raw": "0.05",
+          "value_norm": "0.05",
+          "unit": "格",
+          "source_span": "路径点判定是0.05"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3421,
+          "end": 3436,
+          "quote": "他的路径点在中心点 零向下0.06格路径点判定是0.05"
+        },
+        {
+          "start": 3436,
+          "end": 3444,
+          "quote": "但是0.06刚好让它可以往下走一点"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3394,
+      "time": "56:34",
+      "text": "哎怎么这么多废"
+    },
+    {
+      "t": 3400,
+      "time": "56:40",
+      "text": "好多的费呀"
+    },
+    {
+      "t": 3421,
+      "time": "57:01",
+      "text": "黄江说啊 原来是这么打的吗 嗯哼这个那个怪 他的路径点在中心点 零向下0.06格路径点判定是0.05 如果小于0.05的话"
+    },
+    {
+      "t": 3436,
+      "time": "57:16",
+      "text": "他大概就会直接原地不动 直接踩了 但是0.06刚好让它可以往下走一点"
+    },
+    {
+      "t": 3444,
+      "time": "57:24",
+      "text": "这是一个很故意的设计"
+    },
+    {
+      "t": 3455,
+      "time": "57:35",
+      "text": "呃"
+    },
+    {
+      "t": 3458,
+      "time": "57:38",
+      "text": "24"
+    },
+    {
+      "t": 3466,
+      "time": "57:46",
+      "text": "四三"
+    },
+    {
+      "t": 3475,
+      "time": "57:55",
+      "text": "哎先放个老马吧"
+    }
+  ],
+  "source_sha256": "93aacf9eec6212bd65336ba1d2bbc1b2c994133150716db3ccf4a4a0fe987ad7"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_069",
+  "stem": "BV1N58nzbE8x_p3_31342726612",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "e66d41530e6b811e2a958084c7e6c5eb1e5195fcf07fe7a43a7fcfd387af628f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播纠正自己刚才对横向累积误差的认识：车的横向累积误差实际上会被内部消耗掉。",
+      "verdict": "reject",
+      "reason": "主播边算边改口，没有说明误差怎么被消耗，也没有说适用范围；紧接着仍在问「好奇怪啊 为什么」，结论没有闭合。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

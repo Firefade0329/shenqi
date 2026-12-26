@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_087",
+  "stem": "BV1rchxziEgz_p1_31429758635",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:25Z",
+  "source_sha256": "d0a2a92615f340e2f2726bcc227ef3687ada7d209cad5bd8e36d80777574b89f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "弹幕所发哨兵视频中，能天使转身的间隔没有问题，也没有推迟开枪，攻击看起来忽快忽慢是转身后的前摇在快慢之间变化，朝下时转身后的前摇特别短",
+      "verdict": "reject",
+      "reason": "看弹幕发来的视频边看边猜，中间说「感觉」「应该是」，最后说「我也看不懂这是什么情况」，没有定论，也不是自己实测。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "能天使转身代表索敌，索敌帧才是能天使攻击的真正间隔",
+      "verdict": "reject",
+      "reason": "与 qq_expansion:w000307:c01（攻击间隔就是索敌间隔，由索敌间隔决定）重复；用转身判断索敌也已有 fc1:索敌-20-12#r2。这里是看视频时的说法，没有新信息。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

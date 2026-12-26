@@ -1,0 +1,67 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_126",
+  "stem": "BV1rchxziEgz_p4_31430018160",
+  "batch": "20261226_backlog07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:29:33Z",
+  "source_sha256": "4cff080d6baa91ec37dbc456f50350dc9cc73ebc97752fa0826f47539c524278",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "艾拉联动活动里的弩手，索敌不无视迷彩，弹道碰撞却无视迷彩：它锁定维什戴尔旁边的召唤物（主播称「祖宗」）抬手后，弹道碰到迷彩中的维什戴尔也会命中。",
+      "subject": "艾拉联动活动里的弩手",
+      "condition": "弩手已锁定维什戴尔旁边的召唤物「祖宗」；维什戴尔处于迷彩状态，在弹道路径上",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "我我描述一下他的索敌是不无视迷彩的",
+          "t_start": 872,
+          "t_end": 888
+        },
+        {
+          "text": "但是它的弹道碰撞是无视迷彩的 所以他在锁定了祖宗之后抬手了 但是抬手之后 这个弹道碰撞到了正在迷彩的EW",
+          "t_start": 888,
+          "t_end": 902
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "爱说爱拉活动的弩手为什么能打",
+          "t_start": 858,
+          "t_end": 872
+        },
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "旁边有祖宗的EW艾拉活动不能打",
+          "t_start": 872,
+          "t_end": 888
+        },
+        {
+          "stem": "BV1rchxziEgz_p4_31430018160",
+          "text": "所以他在锁定了祖宗之后抬手了 但是抬手之后 这个弹道碰撞到了正在迷彩的EW",
+          "t_start": 888,
+          "t_end": 902
+        },
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "text": "但是维什戴尔是怕你顶掉那个祖宗 他出生状态机结束之后要放个祖宗的",
+          "t_start": 13614,
+          "t_end": 13625
+        }
+      ],
+      "reason": "弹幕问这个弩手为什么能打到旁边有祖宗的EW，主播逐步解释，语气确定。「EW」是维什戴尔，「祖宗」是她的召唤物。 提交前自查：「锁定旁边没有迷彩的目标」不是原话，而且读不出是谁旁边。原话是 [872秒]「旁边有祖宗的EW」、[888秒]「他在锁定了祖宗之后抬手了」，锁定的是维什戴尔自己的召唤物「祖宗」。",
+      "limitations": [
+        "主播没有报弩手的官方名，只说是艾拉活动的弩手。",
+        "没有当场演示。",
+        "「祖宗」是主播对维什戴尔召唤物的叫法，正式名在名称表里没有找到。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

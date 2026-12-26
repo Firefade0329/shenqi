@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2617,
+ "count": 2672,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -80553,6 +80553,3139 @@
       "time": "35:13",
       "t_start": 2113,
       "transcript_file": "transcripts_txt/BV1iFjS65EUs_p12_39345194549.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c01",
+   "text": "涉及对象：为崖图的车与车上的乘客（酒鬼）\n触发条件：为崖图；车载有乘客并死亡（包括掉坑死亡）\n机制：为崖图的车死亡时，会在以自己为中心、边长0.4格的正方形范围内随机放下车上的乘客（酒鬼）；乘客下不下坑和车下不下坑是相互独立的。",
+   "metadata": {
+    "claim": "为崖图的车死亡时，会在以自己为中心、边长0.4格的正方形范围内随机放下车上的乘客（酒鬼）；乘客下不下坑和车下不下坑是相互独立的。",
+    "subject": "为崖图的车与车上的乘客（酒鬼）",
+    "condition": "为崖图；车载有乘客并死亡（包括掉坑死亡）",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=1&t=235",
+    "quotes": [
+     {
+      "text": "车在死亡的时候会在以自己为中心 0.4边长正方形内随机放酒鬼 酒鬼下不下坑是一件和车独立的事情",
+      "time": "03:55",
+      "t_start": 235,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为他在坑杀之后 在自己死亡的为中心 0.4边长正方形内随机放人",
+      "time": "28:37",
+      "t_start": 1717,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_001:c02",
+   "text": "涉及对象：为崖图被车装走的酒鬼的入坑奖励\n触发条件：为崖图；酒鬼已上车，随后车掉进坑\n机制：为崖图里，酒鬼被车装走后车掉进坑，入坑奖励仍按酒鬼自己是否下坑来算：酒鬼下坑就给，不下坑就不给。",
+   "metadata": {
+    "claim": "为崖图里，酒鬼被车装走后车掉进坑，入坑奖励仍按酒鬼自己是否下坑来算：酒鬼下坑就给，不下坑就不给。",
+    "subject": "为崖图被车装走的酒鬼的入坑奖励",
+    "condition": "为崖图；酒鬼已上车，随后车掉进坑",
+    "category": "集成战略",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=1&t=248",
+    "quotes": [
+     {
+      "text": "所以酒鬼下坑就是给呗 不下坑就不给这个东西仍然是一样的",
+      "time": "04:08",
+      "t_start": 248,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "酒鬼下不下坑是一件和车独立的事情",
+      "time": "03:55",
+      "t_start": 235,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "废物沙包说酒鬼上车之后 车下去 奖励是按车下去 给环视全给",
+      "time": "03:41",
+      "t_start": 221,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_003:c01",
+   "text": "涉及对象：为崖图的车放下的乘客\n触发条件：为崖图；车正好在坑的边缘入坑\n机制：为崖图的车如果正好在坑的边缘掉坑，放下的每个乘客掉进坑的概率是50%：乘客随机落在以车为中心、边长0.4格的正方形里，一半在坑这边，一半在坑外。",
+   "metadata": {
+    "claim": "为崖图的车如果正好在坑的边缘掉坑，放下的每个乘客掉进坑的概率是50%：乘客随机落在以车为中心、边长0.4格的正方形里，一半在坑这边，一半在坑外。",
+    "subject": "为崖图的车放下的乘客",
+    "condition": "为崖图；车正好在坑的边缘入坑",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=1&t=1111",
+    "quotes": [
+     {
+      "text": "自己下去的概率是多少 50啊 五十五十很简单 一个道理 他在他以自己为中心 0.4边长正方形放人",
+      "time": "18:31",
+      "t_start": 1111,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话他刚好在坑的边缘入坑 那不就是上一半50 下一半50吗",
+      "time": "18:43",
+      "t_start": 1123,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "0.4边长正方形内随机放人 所以的话他在正好在坑那块边缘下坑的话 他就有一半概率放在上面 一半概率放在下面",
+      "time": "39:21",
+      "t_start": 2361,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他就有一半概率放在上面 一半概率放在下面 放在上面的话就能入坑",
+      "time": "39:21",
+      "t_start": 2361,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p1_31488016775:vod_wo_20261226_backlog07_004:c01",
+   "text": "涉及对象：界园肉鸽「先行一步」\n触发条件：在「先行一步」选择运走五星干员\n机制：界园肉鸽的「先行一步」运走五星干员，也能拿到两张票券。",
+   "metadata": {
+    "claim": "界园肉鸽的「先行一步」运走五星干员，也能拿到两张票券。",
+    "subject": "界园肉鸽「先行一步」",
+    "condition": "在「先行一步」选择运走五星干员",
+    "category": "集成战略",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=1&t=2202",
+    "quotes": [
+     {
+      "text": "然后先行一步 运五星也可以拿两票 这个是没有区别的",
+      "time": "36:42",
+      "t_start": 2202,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "盯着先行一步走之后的话 就是又有人又有票可以乱拐",
+      "time": "31:49",
+      "t_start": 1909,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我只有五票 只能怪一次",
+      "time": "01:06:46",
+      "t_start": 4006,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这又是两个票 用寻来寻兰是五星两个票",
+      "time": "01:40:36",
+      "t_start": 6036,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p1_31488016775.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "两票券今天开局很好 六票券",
+      "time": "01:29:43",
+      "t_start": 5383,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_010:c01",
+   "text": "涉及对象：为崖图的酒鬼\n触发条件：为崖图；酒鬼没有被车装走\n机制：为崖图共三波怪，有九个酒鬼会自己走进坑：第一波两个，第二波三个，第三波四个。",
+   "metadata": {
+    "claim": "为崖图共三波怪，有九个酒鬼会自己走进坑：第一波两个，第二波三个，第三波四个。",
+    "subject": "为崖图的酒鬼",
+    "condition": "为崖图；酒鬼没有被车装走",
+    "category": "寻路",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=2673",
+    "quotes": [
+     {
+      "text": "就是这个图三波怪 一共有九个酒鬼会自己会自己入坑 第一波是两只自己入坑 第二波是三只自己入坑",
+      "time": "44:33",
+      "t_start": 2673,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第三波是四只自己入",
+      "time": "44:45",
+      "t_start": 2685,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不能让他去装这两个酒鬼",
+      "time": "44:33",
+      "t_start": 2673,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他有九个酒鬼会自己下坑 然后有九个酒鬼他是不下坑",
+      "time": "01:32:08",
+      "t_start": 5528,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_010:c02",
+   "text": "涉及对象：为崖图的车与会自己下坑的酒鬼\n触发条件：为崖图；打全员入坑，前方有会自己下坑的酒鬼\n机制：为崖图要把车挡住、尽量拖一拖，等会自己下坑的酒鬼先走进坑，不让车把它们装走。",
+   "metadata": {
+    "claim": "为崖图要把车挡住、尽量拖一拖，等会自己下坑的酒鬼先走进坑，不让车把它们装走。",
+    "subject": "为崖图的车与会自己下坑的酒鬼",
+    "condition": "为崖图；打全员入坑，前方有会自己下坑的酒鬼",
+    "category": "打法",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=2660",
+    "quotes": [
+     {
+      "text": "然后这里挡住他是为了什么呢 是为了那个让他去躲过前两个酒鬼 前两个酒鬼会自己进坑的",
+      "time": "44:20",
+      "t_start": 2660,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不能让他去装这两个酒鬼",
+      "time": "44:33",
+      "t_start": 2673,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话车要尽量拖一拖 拖到那些会自己入坑的酒鬼自杀好吧",
+      "time": "53:13",
+      "t_start": 3193,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "否则的话他把那个酒鬼都带上车了 概率会下降很多",
+      "time": "45:10",
+      "t_start": 2710,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_014:c01",
+   "text": "涉及对象：敌人在画面上的前后叠放关系\n触发条件：几个敌人在画面上重叠；切换视角\n机制：切换视角会改变敌人之间谁叠在前面：切视角就是移动摄像头，摄像头和敌人都有前后坐标，离摄像头近的敌人会随视角不同而变化。",
+   "metadata": {
+    "claim": "切换视角会改变敌人之间谁叠在前面：切视角就是移动摄像头，摄像头和敌人都有前后坐标，离摄像头近的敌人会随视角不同而变化。",
+    "subject": "敌人在画面上的前后叠放关系",
+    "condition": "几个敌人在画面上重叠；切换视角",
+    "category": "表现",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=3150",
+    "quotes": [
+     {
+      "text": "你的摄像头本身是有那个就是坐标的呀 他这个就是敌人也是有前后坐标的",
+      "time": "52:30",
+      "t_start": 3150,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你不同视角的话 他们就会前后不一样 或者说离你摄像头近的那个会不一样 你换视角完全就是在调摄像头",
+      "time": "52:47",
+      "t_start": 3167,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "为什么换视角会改变敌人前后叠加关系",
+      "time": "52:17",
+      "t_start": 3137,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_015:c01",
+   "text": "涉及对象：选中干员时的摄像头位置\n触发条件：点选待部署区或场上的干员\n机制：点待部署区里的任何一个干员，摄像头都会移到同一个位置；点地图上不同位置的已部署干员，摄像头的位置会不一样。",
+   "metadata": {
+    "claim": "点待部署区里的任何一个干员，摄像头都会移到同一个位置；点地图上不同位置的已部署干员，摄像头的位置会不一样。",
+    "subject": "选中干员时的摄像头位置",
+    "condition": "点选待部署区或场上的干员",
+    "category": "表现",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=3221",
+    "quotes": [
+     {
+      "text": "你无论点再部署区哪一个摄像头 都是调到一个位置",
+      "time": "53:41",
+      "t_start": 3221,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是你点击地图上的不同地方 部署的干员摄像头的位置会不一样",
+      "time": "53:54",
+      "t_start": 3234,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是在待部署区这种子弹时间视角下",
+      "time": "46:58",
+      "t_start": 2818,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_017:c01",
+   "text": "涉及对象：为崖图从车上放下的敌人（乘客）\n触发条件：为崖图（坑在上方）；敌人上车前正向上走，下车后被挤到坑边缘\n机制：为崖图里，被车装走的敌人下车后速度仍有惯性：上车前向上走的，下车后又被挤到坑边缘时，会先往上走，再被逐帧修正速度，所以没有直接落进坑的也可能自己走进坑。",
+   "metadata": {
+    "claim": "为崖图里，被车装走的敌人下车后速度仍有惯性：上车前向上走的，下车后又被挤到坑边缘时，会先往上走，再被逐帧修正速度，所以没有直接落进坑的也可能自己走进坑。",
+    "subject": "为崖图从车上放下的敌人（乘客）",
+    "condition": "为崖图（坑在上方）；敌人上车前正向上走，下车后被挤到坑边缘",
+    "category": "寻路",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=3558",
+    "quotes": [
+     {
+      "text": "所以的话在上车之前 如果他是向上走的 被装上车 再然后他下车又被我挤到坑边缘",
+      "time": "59:18",
+      "t_start": 3558,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他会先往上走 然后才能被逐帧的修正速度",
+      "time": "59:29",
+      "t_start": 3569,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这就是我们这就是跳车入坑的基础",
+      "time": "59:37",
+      "t_start": 3577,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "存在跳车 杜林自己又走进坑里的情况吗 存在呀 那当然存在了 速度是有惯性的",
+      "time": "59:03",
+      "t_start": 3543,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "下车也是保留速度的 对吗 对呀哦 你想想上车是什么状态 是消失 消失等同于什么是传送门",
+      "time": "01:07:32",
+      "t_start": 4052,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "放在上面的话就能入坑",
+      "time": "39:21",
+      "t_start": 2361,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_027:c01",
+   "text": "涉及对象：依次被同一干员阻挡的第四、第五个敌人\n触发条件：五个敌人离得很近，依次被同一干员阻挡（例子是源石虫）\n机制：五个敌人依次被同一干员阻挡时，第四、第五个落在前三个之间的空隙里是正常结果：阻挡偏移按权重计算，第二、第三个被阻挡时周围敌人最少，偏转角度最规整，再往后就没有这么规则了。",
+   "metadata": {
+    "claim": "五个敌人依次被同一干员阻挡时，第四、第五个落在前三个之间的空隙里是正常结果：阻挡偏移按权重计算，第二、第三个被阻挡时周围敌人最少，偏转角度最规整，再往后就没有这么规则了。",
+    "subject": "依次被同一干员阻挡的第四、第五个敌人",
+    "condition": "五个敌人离得很近，依次被同一干员阻挡（例子是源石虫）",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=5280",
+    "quotes": [
+     {
+      "text": "第四第五本来就应该插进123的空气中间啊",
+      "time": "01:28:00",
+      "t_start": 5280,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我说了它是全重制的",
+      "time": "01:28:14",
+      "t_start": 5294,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在第二个第三个单位最少的时候 他的角度最干净",
+      "time": "01:28:19",
+      "t_start": 5299,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再往后的话 因为权重开始没那么鲜明了 他实际上并没有这么规则",
+      "time": "01:12:48",
+      "t_start": 4368,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第四第五直接插进123的空隙中间了",
+      "time": "01:27:39",
+      "t_start": 5259,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是一个权重制的",
+      "time": "01:12:36",
+      "t_start": 4356,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "当然这一切都建立在他们离得很近的基础上",
+      "time": "01:09:44",
+      "t_start": 4184,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_028:c01",
+   "text": "涉及对象：敌人的血条位置\n触发条件：只对同一个敌人成立\n机制：同一个敌人的血条位置和它的坐标是相对固定的。",
+   "metadata": {
+    "claim": "同一个敌人的血条位置和它的坐标是相对固定的。",
+    "subject": "敌人的血条位置",
+    "condition": "只对同一个敌人成立",
+    "category": "表现",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=5880",
+    "quotes": [
+     {
+      "text": "血条位置是和敌人的坐标固定相对的吗 对于同个怪而言是固定相对的 嗯我们只能说对于同个怪而言",
+      "time": "01:38:00",
+      "t_start": 5880,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_029:c01",
+   "text": "涉及对象：歌蕾蒂娅的聚怪拉力\n触发条件：歌蕾蒂娅三技能把敌人往中间聚\n机制：歌蕾蒂娅把敌人往中间聚时，不是拉到中心点，而是拉到中心0.05半径的圆内就不再动；圆内的敌人保持失衡但没有速度，所以聚完的敌人并不完全对齐。",
+   "metadata": {
+    "claim": "歌蕾蒂娅把敌人往中间聚时，不是拉到中心点，而是拉到中心0.05半径的圆内就不再动；圆内的敌人保持失衡但没有速度，所以聚完的敌人并不完全对齐。",
+    "subject": "歌蕾蒂娅的聚怪拉力",
+    "condition": "歌蕾蒂娅三技能把敌人往中间聚",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=6044",
+    "quotes": [
+     {
+      "text": "0.05中心内的敌人的话会保持失衡 但是无速度的状态",
+      "time": "01:40:44",
+      "t_start": 6044,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "而是拉它并不是拉到中心点 而是拉到中心那个0.05半径圆之内就不动 这两者是有区别的 所以割地距离也不齐",
+      "time": "01:41:00",
+      "t_start": 6060,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "割地的话他就是聚怪",
+      "time": "01:40:28",
+      "t_start": 6028,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说歌蒂歌蒂的三技能往中间聚的那个时候",
+      "time": "01:09:17",
+      "t_start": 4157,
+      "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1JotVzfEko_p2_31488150995:vod_wo_20261226_backlog07_031:c01",
+   "text": "涉及对象：阻挡偏移后敌人之间的距离\n触发条件：多个敌人被同一干员阻挡并发生阻挡偏移\n机制：阻挡偏移不保证被同一干员阻挡的敌人最终彼此相距0.1到0.4格：0.1和0.4只是决定权重用哪个公式的分界，落点算出来是多少就是多少，所以其他敌人给的权重拉不开距离时，会有两个敌人重叠。",
+   "metadata": {
+    "claim": "阻挡偏移不保证被同一干员阻挡的敌人最终彼此相距0.1到0.4格：0.1和0.4只是决定权重用哪个公式的分界，落点算出来是多少就是多少，所以其他敌人给的权重拉不开距离时，会有两个敌人重叠。",
+    "subject": "阻挡偏移后敌人之间的距离",
+    "condition": "多个敌人被同一干员阻挡并发生阻挡偏移",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-05",
+    "source_url": "https://www.bilibili.com/video/BV1JotVzfEko?p=2&t=6241",
+    "quotes": [
+     {
+      "text": "所以实际上阻挡阻挡的偏移的结果 不会让敌人不保证 让敌人相距在0.1到0.4之间",
+      "time": "01:44:01",
+      "t_start": 6241,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "计算是多少就是多少",
+      "time": "01:44:19",
+      "t_start": 6259,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "对的这个距离只是调用公式的分别",
+      "time": "01:45:06",
+      "t_start": 6306,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "简单来讲就是那两个重叠的结果是因为什么 是因为所有其他人给他的权重的和门把手的 就是无法拉开他俩的距离",
+      "time": "01:44:52",
+      "t_start": 6292,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "门把手的声音说挡五偏移完 但是两个敌人最终位置几乎完全重叠",
+      "time": "01:39:12",
+      "t_start": 5952,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而0.1到0.4之间的话 会以0.4减去他俩的距离 再乘以50 这样一个作为一个向量 这个是权重",
+      "time": "01:43:17",
+      "t_start": 6197,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_033:c01",
+   "text": "涉及对象：带有免疫失衡的敌人\n触发条件：用阻挡（而不是推拉）把敌人挤动或挤下坑\n机制：免疫失衡只抵抗推拉的力度和位移，与阻挡挤压不是同一套体系，所以免疫失衡的敌人仍可以被阻挡挤压入坑。",
+   "metadata": {
+    "claim": "免疫失衡只抵抗推拉的力度和位移，与阻挡挤压不是同一套体系，所以免疫失衡的敌人仍可以被阻挡挤压入坑。",
+    "subject": "带有免疫失衡的敌人",
+    "condition": "用阻挡（而不是推拉）把敌人挤动或挤下坑",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=831",
+    "quotes": [
+     {
+      "text": "免疫失衡能被挤压入坑吗 免疫失衡只是抵抗推拉的力度及位移 根本不是一套体系的 就是挤这个东西 几不是一套体系的",
+      "time": "13:51",
+      "t_start": 831,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有问题的",
+      "time": "14:07",
+      "t_start": 847,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所有干员都有位移啊 阻挡啊",
+      "time": "18:47",
+      "t_start": 1127,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_038:c01",
+   "text": "涉及对象：为崖的酒鬼\n触发条件：界园肉鸽的为崖\n机制：为崖共有18个酒鬼，其中九个不会自己走下坑，按波次分布为第一波一个、第二波三个、第三波五个。",
+   "metadata": {
+    "claim": "为崖共有18个酒鬼，其中九个不会自己走下坑，按波次分布为第一波一个、第二波三个、第三波五个。",
+    "subject": "为崖的酒鬼",
+    "condition": "界园肉鸽的为崖",
+    "category": "关卡数据",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=1535",
+    "quotes": [
+     {
+      "text": "就是第一波一个酒鬼",
+      "time": "25:35",
+      "t_start": 1535,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第二波三个酒鬼 第三波五个酒鬼对 是这个数量",
+      "time": "25:43",
+      "t_start": 1543,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后就是这么多酒鬼全都要车送下去",
+      "time": "26:03",
+      "t_start": 1563,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是如果你要装所有酒鬼 18个酒鬼包不出令怎么办",
+      "time": "29:58",
+      "t_start": 1798,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不能自己走下坑的酒鬼",
+      "time": "30:27",
+      "t_start": 1827,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "主要是他那九个不下坑的酒鬼路走的特别直",
+      "time": "27:21",
+      "t_start": 1641,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没牙坐窗 就是这个就是这个关卡的名字啊",
+      "time": "19:30",
+      "t_start": 1170,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "第一波是一个 第二波是三个 第三波是五个 没有什么问题",
+      "time": "01:40:21",
+      "t_start": 6021,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "酒鬼有九个可以自己下坑的 然后另外九个自己不下坑的",
+      "time": "13:36",
+      "t_start": 816,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是这个图三波怪 一共有九个酒鬼会自己会自己入坑 第一波是两只自己入坑 第二波是三只自己入坑",
+      "time": "44:33",
+      "t_start": 2673,
+      "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_040:c01",
+   "text": "涉及对象：为崖里不会自己下坑的九个酒鬼\n触发条件：界园肉鸽的为崖\n机制：为崖里不会自己下坑的九个酒鬼，路径点都设在格子正中心，所以走得横平竖直。",
+   "metadata": {
+    "claim": "为崖里不会自己下坑的九个酒鬼，路径点都设在格子正中心，所以走得横平竖直。",
+    "subject": "为崖里不会自己下坑的九个酒鬼",
+    "condition": "界园肉鸽的为崖",
+    "category": "寻路",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=1641",
+    "quotes": [
+     {
+      "text": "主要是他那九个不下坑的酒鬼路走的特别直 你知道吧 他那个路径点设的都是正的",
+      "time": "27:21",
+      "t_start": 1641,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后剩下九个的话 其实走的都是路径 点中心横平竖直的",
+      "time": "28:06",
+      "t_start": 1686,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没牙坐窗 就是这个就是这个关卡的名字啊",
+      "time": "19:30",
+      "t_start": 1170,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后有九个酒鬼他是不下坑 路线很正的",
+      "time": "01:32:08",
+      "t_start": 5528,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_040:c02",
+   "text": "涉及对象：为崖里会自己下坑的九个酒鬼\n触发条件：界园肉鸽的为崖\n机制：为崖里会自己下坑的酒鬼，路径点设置得偏离格子中心，所以走路歪斜；只有落在坑里的那个路径点在正中心。",
+   "metadata": {
+    "claim": "为崖里会自己下坑的酒鬼，路径点设置得偏离格子中心，所以走路歪斜；只有落在坑里的那个路径点在正中心。",
+    "subject": "为崖里会自己下坑的九个酒鬼",
+    "condition": "界园肉鸽的为崖",
+    "category": "寻路",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=1641",
+    "quotes": [
+     {
+      "text": "他那些下坑的酒鬼都是走路歪歪扭扭的",
+      "time": "27:21",
+      "t_start": 1641,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个路径点一看就是特殊设置 就往歪了射 往斜了射 然后有一个射在坑中心哎 对唯独在坑的那个是中心",
+      "time": "27:32",
+      "t_start": 1652,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "唯独坑里那个是在正中心",
+      "time": "27:45",
+      "t_start": 1665,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没牙坐窗 就是这个就是这个关卡的名字啊",
+      "time": "19:30",
+      "t_start": 1170,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "什么自杀的酒鬼 我知道啊 有九个自杀的",
+      "time": "45:42",
+      "t_start": 2742,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_044:c01",
+   "text": "涉及对象：用来把敌人挤下坑的阻挡单位\n触发条件：用阻挡偏移把敌人挤压入坑；部署后一帧就阻挡到敌人\n机制：用部署单位的阻挡把敌人挤下坑时，要过七帧才能撤退：一帧发生阻挡，六帧是阻挡偏移，要等阻挡偏移结束；撤早了，敌人可能会因为避障力开始走。",
+   "metadata": {
+    "claim": "用部署单位的阻挡把敌人挤下坑时，要过七帧才能撤退：一帧发生阻挡，六帧是阻挡偏移，要等阻挡偏移结束；撤早了，敌人可能会因为避障力开始走。",
+    "subject": "用来把敌人挤下坑的阻挡单位",
+    "condition": "用阻挡偏移把敌人挤压入坑；部署后一帧就阻挡到敌人",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=2928",
+    "quotes": [
+     {
+      "text": "挤下去过三帧车才行 要过七帧啊 要过七帧呢",
+      "time": "48:48",
+      "t_start": 2928,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一帧发生阻挡 六帧阻挡偏移到它结束的时候才能撤 否则的话他有可能会因为避障力开始走",
+      "time": "48:55",
+      "t_start": 2935,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "总时间一定持续六帧 无论是阻挡挤压还是阻挡偏移 还是既有偏移又有挤压 都是一样的",
+      "time": "13:58",
+      "t_start": 838,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "电弧怎么入坑呢 靠阻挡几吗 是啊 挤压",
+      "time": "01:50:16",
+      "t_start": 6616,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p1_31342462101:vod_wo_20261226_backlog07_046:c01",
+   "text": "涉及对象：为崖里被车装走的酒鬼\n触发条件：界园肉鸽的为崖；酒鬼已被车装走\n机制：为崖的车装走敌人，机制等同于传送门：被装走的酒鬼实际上仍隐形留在原地，所以用陷阱师看地块时，它原来所在的地块仍是黑的。",
+   "metadata": {
+    "claim": "为崖的车装走敌人，机制等同于传送门：被装走的酒鬼实际上仍隐形留在原地，所以用陷阱师看地块时，它原来所在的地块仍是黑的。",
+    "subject": "为崖里被车装走的酒鬼",
+    "condition": "界园肉鸽的为崖；酒鬼已被车装走",
+    "category": "寻路",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=1&t=3197",
+    "quotes": [
+     {
+      "text": "看见了吗 这个黑的地块左边这里为什么是黑的",
+      "time": "53:17",
+      "t_start": 3197,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为车等同于传送门的机制 它实际上敌人还是留在原地的",
+      "time": "53:34",
+      "t_start": 3214,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "陷阱 师 对对对 隐形的酒鬼",
+      "time": "53:34",
+      "t_start": 3214,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没牙坐窗 就是这个就是这个关卡的名字啊",
+      "time": "19:30",
+      "t_start": 1170,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他放下 陷阱时可以看坐标",
+      "time": "37:19",
+      "t_start": 2239,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "你想想上车是什么状态 是消失 消失等同于什么是传送门",
+      "time": "01:07:32",
+      "t_start": 4052,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p2_31342595942:vod_wo_20261226_backlog07_055:c01",
+   "text": "涉及对象：为崖里前一波没有入坑的敌人\n触发条件：界园肉鸽的为崖；不是最后一波；节奏掌控得好，能把敌人拖到后一波的车过来；累积没入坑的不超过三个\n机制：为崖里，前一波没入坑的敌人可以先用阻挡拖在原地，再由后一波的车装上运走。",
+   "metadata": {
+    "claim": "为崖里，前一波没入坑的敌人可以先用阻挡拖在原地，再由后一波的车装上运走。",
+    "subject": "为崖里前一波没有入坑的敌人",
+    "condition": "界园肉鸽的为崖；不是最后一波；节奏掌控得好，能把敌人拖到后一波的车过来；累积没入坑的不超过三个",
+    "category": "关卡机制",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=2&t=95",
+    "quotes": [
+     {
+      "text": "因为如果掌控好的话 前一波没入坑的都可以被后一波的车给接收对 只要节奏把握的好",
+      "time": "01:35",
+      "t_start": 95,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "前一波没入坑的就在那里阻挡着 就在那里阻挡着 然后的话被后一辆车哎运上来",
+      "time": "01:49",
+      "t_start": 109,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "围牙围牙座舱那一关",
+      "time": "17:01",
+      "t_start": 1021,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他其实是可以额反复上几辆车的",
+      "time": "26:16",
+      "t_start": 1576,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后他下车之后又被这个第二个车撞了",
+      "time": "39:31",
+      "t_start": 2371,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "第一是全程没入坑的 不能超过三个 不能累积出来超过三个",
+      "time": "01:59",
+      "t_start": 119,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后第二个问题就是最后一波必须要全入坑 因为他已经没刀了",
+      "time": "02:17",
+      "t_start": 137,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p2_31342595942:vod_wo_20261226_backlog07_057:c03",
+   "text": "涉及对象：为崖里不会自己下坑的九个酒鬼\n触发条件：界园肉鸽的为崖；不靠车带，用阻挡把酒鬼挤下坑；挤的位置在接近格子中心的路径点\n机制：为崖里不会自己下坑的酒鬼，要靠挤下坑的话，只能先在路径点位置挤，让酒鬼斜着走，再靠阻挡偏移挤下去；这样挤下去一个需要三个阻挡。",
+   "metadata": {
+    "claim": "为崖里不会自己下坑的酒鬼，要靠挤下坑的话，只能先在路径点位置挤，让酒鬼斜着走，再靠阻挡偏移挤下去；这样挤下去一个需要三个阻挡。",
+    "subject": "为崖里不会自己下坑的九个酒鬼",
+    "condition": "界园肉鸽的为崖；不靠车带，用阻挡把酒鬼挤下坑；挤的位置在接近格子中心的路径点",
+    "category": "位移",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=2&t=816",
+    "quotes": [
+     {
+      "text": "然后另外九个自己不下坑的 他们不好挤 他们只能靠在路径点那个位置挤回去 然后靠他斜着走",
+      "time": "13:36",
+      "t_start": 816,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后靠等二阻挡偏移几下去 这个方法的话 挤下去一个需要三个阻挡",
+      "time": "13:47",
+      "t_start": 827,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "围牙围牙座舱那一关",
+      "time": "17:01",
+      "t_start": 1021,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p2_31342595942.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "在接近格子中心路径点的位置 挤完之后 他不就开始斜着走了吗 斜着走之后 利用挡二那个阻挡偏移下去",
+      "time": "28:45",
+      "t_start": 1725,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个酒鬼我算了一下 根本就没有办法 两级入坑",
+      "time": "19:57",
+      "t_start": 1197,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1N58nzbE8x_p5_31342855009:vod_wo_20261226_backlog07_075:c01",
+   "text": "涉及对象：为崖图的入坑奖励\n触发条件：为崖图；敌人入坑才给奖励，全部入坑时拿满\n机制：为崖图的入坑奖励最多是75源石锭。",
+   "metadata": {
+    "claim": "为崖图的入坑奖励最多是75源石锭。",
+    "subject": "为崖图的入坑奖励",
+    "condition": "为崖图；敌人入坑才给奖励，全部入坑时拿满",
+    "category": "关卡数据",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-07-29",
+    "source_url": "https://www.bilibili.com/video/BV1N58nzbE8x?p=5&t=4046",
+    "quotes": [
+     {
+      "text": "是这关最多75块钱",
+      "time": "01:07:26",
+      "t_start": 4046,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p5_31342855009.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是几层四层 但是是普通VR",
+      "time": "55:49",
+      "t_start": 3349,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p5_31342855009.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为他奖励很多源石锭啊",
+      "time": "12:45",
+      "t_start": 765,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p4_31342791973.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "54有进步 现在已经坑下去18个了 总目标是75",
+      "time": "45:26",
+      "t_start": 2726,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "坑一个加三块 那个图坑满75块钱",
+      "time": "01:55:49",
+      "t_start": 6949,
+      "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_083:c02",
+   "text": "涉及对象：首次部署时给干员贴符的效果\n触发条件：干员首次部署，出生状态机结束时\n机制：首次部署时给干员贴符的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
+   "metadata": {
+    "claim": "首次部署时给干员贴符的效果，准确时机是在干员首次出生状态机结束之后；干员落地后如果赶在出生状态机结束之前撤退，躲不掉贴符，下次部署还会再贴。",
+    "subject": "首次部署时给干员贴符的效果",
+    "condition": "干员首次部署，出生状态机结束时",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=2710",
+    "quotes": [
+     {
+      "text": "呃但是这其实不完全准确 是首次出生状态机结束后会贴符 如果你落地在出生状态机结束之前就直接撤了 想这样躲福的话 那不好意思",
+      "time": "45:10",
+      "t_start": 2710,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他下次还会再提",
+      "time": "45:25",
+      "t_start": 2725,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的设计就是首次部署贴服啊",
+      "time": "44:56",
+      "t_start": 2696,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_085:c01",
+   "text": "涉及对象：伤心的大锁\n触发条件：全域通用\n机制：伤心的大锁（主播称「大锁」）入不了坑，只能打断。",
+   "metadata": {
+    "claim": "伤心的大锁（主播称「大锁」）入不了坑，只能打断。",
+    "subject": "伤心的大锁",
+    "condition": "全域通用",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=3786",
+    "quotes": [
+     {
+      "text": "大锁是入不了坑的 只能打断",
+      "time": "01:03:06",
+      "t_start": 3786,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他打断了 是重新转CD还是再也无法自爆啊",
+      "time": "01:03:35",
+      "t_start": 3815,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_090:c01",
+   "text": "涉及对象：为崖图的车；电弧的召唤物\n触发条件：为崖图；只靠电弧的召唤物挡车；二技能的召唤物只能挡二\n机制：为崖图的车占三个阻挡数，所以电弧挡车只能用一技能的召唤物，不能换成再部署更快的二技能。",
+   "metadata": {
+    "claim": "为崖图的车占三个阻挡数，所以电弧挡车只能用一技能的召唤物，不能换成再部署更快的二技能。",
+    "subject": "为崖图的车；电弧的召唤物",
+    "condition": "为崖图；只靠电弧的召唤物挡车；二技能的召唤物只能挡二",
+    "category": "阻挡",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=5360",
+    "quotes": [
+     {
+      "text": "对啊 车三阻挡",
+      "time": "01:29:20",
+      "t_start": 5360,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以我才只能用这个技能 我不能用再部署更快的二技能啊",
+      "time": "01:29:32",
+      "t_start": 5372,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一技能就是很肉啊 一技能就是用来抗伤的",
+      "time": "01:22:53",
+      "t_start": 4973,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "什么我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯电弧一技能的再部署还是太长了点 可惜二技能又挡不住怪挡二的",
+      "time": "02:45",
+      "t_start": 165,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_093:c01",
+   "text": "涉及对象：为崖图的冲浪教练\n触发条件：为崖图；冲浪教练开局时；路径点的到达判定为0.05格\n机制：为崖图的冲浪教练在出生位置下方0.06格处有一个路径点，所以开局会往下走，可以直接挤下坑。",
+   "metadata": {
+    "claim": "为崖图的冲浪教练在出生位置下方0.06格处有一个路径点，所以开局会往下走，可以直接挤下坑。",
+    "subject": "为崖图的冲浪教练",
+    "condition": "为崖图；冲浪教练开局时；路径点的到达判定为0.05格",
+    "category": "寻路",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=5542",
+    "quotes": [
+     {
+      "text": "然后的话冲浪教练是在出生位置下 0.06格有一个路径点 所以他开局往下走 可以直接挤下去",
+      "time": "01:32:22",
+      "t_start": 5542,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "什么我在打那个就是围牙座舱全员入坑",
+      "time": "01:01:01",
+      "t_start": 3661,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的路径点在中心点 零向下0.06格路径点判定是0.05 如果小于0.05的话",
+      "time": "57:01",
+      "t_start": 3421,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p5_31342855009.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他大概就会直接原地不动 直接踩了 但是0.06刚好让它可以往下走一点",
+      "time": "57:16",
+      "t_start": 3436,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p5_31342855009.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "格子中心向下0.60.06格的一个路径点 所以他会开局往下走两步",
+      "time": "38:58",
+      "t_start": 2338,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_097:c01",
+   "text": "涉及对象：便符；受符\n触发条件：全域通用\n机制：界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
+   "metadata": {
+    "claim": "界园里的符分两种：便符在飞，是空中单位；受符贴在干员身上，是地面单位。",
+    "subject": "便符；受符",
+    "condition": "全域通用",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=7097",
+    "quotes": [
+     {
+      "text": "符分为两个符 一个是受 一个是便服 一个是寿服 便服是在飞的",
+      "time": "01:58:17",
+      "t_start": 7097,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个寿服是贴在身上 那个便服是一个空中单位 受服是一个地面单位哦",
+      "time": "01:58:30",
+      "t_start": 7110,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_097:c02",
+   "text": "涉及对象：便符\n触发条件：便符接近干员到一定范围内\n机制：便符接近干员到一定范围内会索敌干员并发动一次攻击，这次攻击会在干员所在格的中心召唤受符。",
+   "metadata": {
+    "claim": "便符接近干员到一定范围内会索敌干员并发动一次攻击，这次攻击会在干员所在格的中心召唤受符。",
+    "subject": "便符",
+    "condition": "便符接近干员到一定范围内",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=7110",
+    "quotes": [
+     {
+      "text": "氟的作用机理是变服 在接近到干员一定范围内索敌干员",
+      "time": "01:58:30",
+      "t_start": 7110,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话发动一次攻击 这次攻击会召唤符 召唤兽符 这个寿服就召唤在干员的格子中心",
+      "time": "01:58:45",
+      "t_start": 7125,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_097:c03",
+   "text": "涉及对象：受符\n触发条件：受符检索不到要附着的干员\n机制：受符如果检索不到要附着的干员，就会自己死亡。",
+   "metadata": {
+    "claim": "受符如果检索不到要附着的干员，就会自己死亡。",
+    "subject": "受符",
+    "condition": "受符检索不到要附着的干员",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=7125",
+    "quotes": [
+     {
+      "text": "如果受服检索不到额 他要付的人 他就会自己去死",
+      "time": "01:58:45",
+      "t_start": 7125,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个寿服是贴在身上",
+      "time": "01:58:30",
+      "t_start": 7110,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p1_31429758635:vod_wo_20261226_backlog07_098:c01",
+   "text": "涉及对象：便符、受符与起飞的司霆惊蛰\n触发条件：司霆惊蛰处于起飞状态\n机制：司霆惊蛰起飞时，便符能索敌司霆惊蛰并在司霆惊蛰处召唤受符；但受符是地面单位，不能无视起飞的可选性，检索不到司霆惊蛰，所以贴不上。",
+   "metadata": {
+    "claim": "司霆惊蛰起飞时，便符能索敌司霆惊蛰并在司霆惊蛰处召唤受符；但受符是地面单位，不能无视起飞的可选性，检索不到司霆惊蛰，所以贴不上。",
+    "subject": "便符、受符与起飞的司霆惊蛰",
+    "condition": "司霆惊蛰处于起飞状态",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=1&t=7143",
+    "quotes": [
+     {
+      "text": "然后的话因为便服是一个空中单位 他在那个飞行状态下 他是可以索敌惊蛰的 他可以在惊蛰的地方召唤兽符 但是受符的话 他是一个地面单位",
+      "time": "01:59:03",
+      "t_start": 7143,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它是没有办法无视起飞的可选性的 所以它检索不到人",
+      "time": "01:59:15",
+      "t_start": 7155,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个寿服是贴在身上",
+      "time": "01:58:30",
+      "t_start": 7110,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "近卫近卫抓个惊蛰",
+      "time": "01:57:18",
+      "t_start": 7038,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个时候惊蛰的阻挡数是零对吧 这意味着他处于一个非技能状态 他有起飞的不可选中",
+      "time": "18:14",
+      "t_start": 1094,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p2_31429887457:vod_wo_20261226_backlog07_102:c01",
+   "text": "涉及对象：电弧天赋给召唤物的加成\n触发条件：召唤物受到电弧天赋的鼓舞\n机制：电弧天赋给召唤物的加成是鼓舞，数值按电弧自己属性的15%计算，不是让召唤物自身的属性提高15%。",
+   "metadata": {
+    "claim": "电弧天赋给召唤物的加成是鼓舞，数值按电弧自己属性的15%计算，不是让召唤物自身的属性提高15%。",
+    "subject": "电弧天赋给召唤物的加成",
+    "condition": "召唤物受到电弧天赋的鼓舞",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=2&t=1345",
+    "quotes": [
+     {
+      "text": "我知道我知道那个是鼓舞 那个不是加15% 是加自己的15%",
+      "time": "22:25",
+      "t_start": 1345,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "而且电弧天赋给召唤物加15%",
+      "time": "22:25",
+      "t_start": 1345,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "1843血乘以0.15",
+      "time": "01:20:17",
+      "t_start": 4817,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p2_31409506336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "192×0.15",
+      "time": "01:22:06",
+      "t_start": 4926,
+      "transcript_file": "transcripts_txt/BV1hL8SznEag_p2_31409506336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是那个红帝的鼓舞 是直接加算 和自身攻击力无关",
+      "time": "03:07:36",
+      "t_start": 11256,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p2_31429887457:vod_wo_20261226_backlog07_104:c03",
+   "text": "涉及对象：界园「卯」岁时\n触发条件：持有「卯」岁时；被晕的是我方单位\n机制：界园「卯」岁时的效果是有1%的概率晕1秒。",
+   "metadata": {
+    "claim": "界园「卯」岁时的效果是有1%的概率晕1秒。",
+    "subject": "界园「卯」岁时",
+    "condition": "持有「卯」岁时；被晕的是我方单位",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=2&t=3534",
+    "quotes": [
+     {
+      "text": "卯兔 卯兔就是兔子",
+      "time": "58:54",
+      "t_start": 3534,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这就是1%的概率 晕一秒",
+      "time": "58:54",
+      "t_start": 3534,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p2_31429887457.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "钱和碎石1%概率眩晕一秒",
+      "time": "42:34",
+      "t_start": 2554,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后他就晕了一秒怎么办",
+      "time": "42:50",
+      "t_start": 2570,
+      "transcript_file": "transcripts_txt/BV1JX8WzFEUU_p1_31284463292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后还有那个碎石不能晕的 带乌要是A着A着他就晕了的话",
+      "time": "01:10:27",
+      "t_start": 4227,
+      "transcript_file": "transcripts_txt/BV1N58nzbE8x_p1_31342462101.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_108:c01",
+   "text": "涉及对象：受诱导的单位\n触发条件：用是否挂上诱导标记来判断不受诱导的原因\n机制：单位有诱导抗性时，诱导标记挂不上；如果标记已经挂上、单位却没有前往，原因就不是诱导抗性，而是单位无法进入诱导寻路的状态。",
+   "metadata": {
+    "claim": "单位有诱导抗性时，诱导标记挂不上；如果标记已经挂上、单位却没有前往，原因就不是诱导抗性，而是单位无法进入诱导寻路的状态。",
+    "subject": "受诱导的单位",
+    "condition": "用是否挂上诱导标记来判断不受诱导的原因",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3302",
+    "quotes": [
+     {
+      "text": "他的标记已经挂上了 说明他没有诱导抗性 如果有诱导靠性的话 标记是挂不上的",
+      "time": "55:02",
+      "t_start": 3302,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是有标记而没有前往",
+      "time": "55:15",
+      "t_start": 3315,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是无法进入诱导寻路的状态",
+      "time": "55:20",
+      "t_start": 3320,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_109:c01",
+   "text": "涉及对象：界园的受符和便符\n触发条件：便符处于正常情况，没有被关卡另行限制移动\n机制：受符有诱导抗性；便符没有诱导抗性，正常情况下会移动，能被诱导拉走。",
+   "metadata": {
+    "claim": "受符有诱导抗性；便符没有诱导抗性，正常情况下会移动，能被诱导拉走。",
+    "subject": "界园的受符和便符",
+    "condition": "便符处于正常情况，没有被关卡另行限制移动",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3231",
+    "quotes": [
+     {
+      "text": "不对不对 寿服有诱导抗性 蝙蝠是没有的 那个是便服 不是寿服",
+      "time": "53:51",
+      "t_start": 3231,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是他不可能有诱导抗性 因为正常情况下绝对有拉过去的",
+      "time": "54:18",
+      "t_start": 3258,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "正常来讲都是会动 都是可以诱导的",
+      "time": "54:46",
+      "t_start": 3286,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那个便服是一个空中单位 受服是一个地面单位哦",
+      "time": "01:58:30",
+      "t_start": 7110,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p1_31429758635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_110:c01",
+   "text": "涉及对象：被诱导的单位\n触发条件：单位处在技能状态，期间不寻路\n机制：能让单位不受诱导影响的不只有自缚和束缚：单位处在技能状态、根本不寻路时，也会停着不动。",
+   "metadata": {
+    "claim": "能让单位不受诱导影响的不只有自缚和束缚：单位处在技能状态、根本不寻路时，也会停着不动。",
+    "subject": "被诱导的单位",
+    "condition": "单位处在技能状态，期间不寻路",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3114",
+    "quotes": [
+     {
+      "text": "只有自负和束缚才能不受引导影响吗 我想一下啊 门把手的声音不完全天生 比如说如果他正处在技能状态 根本不寻路的话",
+      "time": "51:54",
+      "t_start": 3114,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那也是可以停下来的 就好比走A被控住了那种感觉",
+      "time": "52:11",
+      "t_start": 3131,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_111:c01",
+   "text": "涉及对象：带有自缚或束缚的单位\n触发条件：单位同时受到恐惧或诱导\n机制：带有自缚或束缚的单位，恐惧和诱导都不能让它移动：恐惧和诱导只改变寻路光标，而自缚和束缚跳过了一部分寻路流程。",
+   "metadata": {
+    "claim": "带有自缚或束缚的单位，恐惧和诱导都不能让它移动：恐惧和诱导只改变寻路光标，而自缚和束缚跳过了一部分寻路流程。",
+    "subject": "带有自缚或束缚的单位",
+    "condition": "单位同时受到恐惧或诱导",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3434",
+    "quotes": [
+     {
+      "text": "是啊 如果他有自负的话 那恐惧也不能让他移动 因为恐惧和诱导改变的都是寻路光标 但是自负的话 束缚和自负都是跳过一定的寻路",
+      "time": "57:14",
+      "t_start": 3434,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小景峰XZN说恐惧是不是也不能让他移动吗",
+      "time": "57:08",
+      "t_start": 3428,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_112:c01",
+   "text": "涉及对象：望（敌人）的跟棋\n触发条件：对我方单位跟棋时\n机制：作为敌人的望（二哥）跟棋时看我方单位的可选性：单位可被选中就会被跟棋；处于无敌、落地隐、隐匿或起飞状态时，可以规避跟棋。",
+   "metadata": {
+    "claim": "作为敌人的望（二哥）跟棋时看我方单位的可选性：单位可被选中就会被跟棋；处于无敌、落地隐、隐匿或起飞状态时，可以规避跟棋。",
+    "subject": "望（敌人）的跟棋",
+    "condition": "对我方单位跟棋时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3469",
+    "quotes": [
+     {
+      "text": "跟齐的机制就是可选性",
+      "time": "57:49",
+      "t_start": 3469,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果一个单位可选的话 他就跟齐 所以无敌啊 落地啊 隐匿啊 这些东西可以规避更期 还有起飞也是",
+      "time": "58:04",
+      "t_start": 3484,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二哥是忘",
+      "time": "01:22:00",
+      "t_start": 4920,
+      "transcript_file": "transcripts_txt/BV1s5FHzpEXE_p1_35876507292.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "没有的话 他们落地就一定会跟齐的",
+      "time": "06:27",
+      "t_start": 387,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_113:c01",
+   "text": "涉及对象：雕伥与望（敌人）的跟棋\n触发条件：选取我方单位时\n机制：雕伥与望（敌人）的跟棋选目标的范围不同：雕伥不能选择职业为装置的单位，望的跟棋可以。",
+   "metadata": {
+    "claim": "雕伥与望（敌人）的跟棋选目标的范围不同：雕伥不能选择职业为装置的单位，望的跟棋可以。",
+    "subject": "雕伥与望（敌人）的跟棋",
+    "condition": "选取我方单位时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=3&t=3514",
+    "quotes": [
+     {
+      "text": "刁仓不能选择职业为装置的东西 但是跟骑那个东西",
+      "time": "58:34",
+      "t_start": 3514,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他可以选择职业为装置的东西",
+      "time": "58:48",
+      "t_start": 3528,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "歌姬说 二哥跟齐的机制是什么",
+      "time": "57:49",
+      "t_start": 3469,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "原来跟刁昌一个机制",
+      "time": "58:34",
+      "t_start": 3514,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_115:c01",
+   "text": "涉及对象：落地隐与隐匿\n触发条件：universal\n机制：落地隐和隐匿是两种不同的不可选中状态：落地隐不是隐匿，更严谨的叫法是「落地保护」。",
+   "metadata": {
+    "claim": "落地隐和隐匿是两种不同的不可选中状态：落地隐不是隐匿，更严谨的叫法是「落地保护」。",
+    "subject": "落地隐与隐匿",
+    "condition": "universal",
+    "category": "状态效果",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=49",
+    "quotes": [
+     {
+      "text": "落地隐是一种不可选中状态啊 然后的话那个隐匿也是一种不可选中状态",
+      "time": "00:49",
+      "t_start": 49,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是落地隐他根本就不是隐匿",
+      "time": "02:32",
+      "t_start": 152,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他和隐匿没有关系 但是很多人都落地隐匿这么叫了哦 我不这么叫 反正我只说落地 隐不说落地隐匿 说落地 如果如果我非要严谨一点的话",
+      "time": "02:40",
+      "t_start": 160,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我会说落地保护",
+      "time": "02:53",
+      "t_start": 173,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你可以理解为隐匿是其中一种不可选中 但是不可选中并不是隐匿",
+      "time": "59:44",
+      "t_start": 3584,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_117:c02",
+   "text": "涉及对象：孤星的敌人「交通警察」\n触发条件：隐匿中的交通警察被我方单位阻挡\n机制：孤星的敌人「交通警察」的隐匿与通常的隐匿不同：被阻挡时不会解除隐匿。",
+   "metadata": {
+    "claim": "孤星的敌人「交通警察」的隐匿与通常的隐匿不同：被阻挡时不会解除隐匿。",
+    "subject": "孤星的敌人「交通警察」",
+    "condition": "隐匿中的交通警察被我方单位阻挡",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=144",
+    "quotes": [
+     {
+      "text": "交通警察那个孤星爆的那个怪 那个隐匿不是正常的隐匿 因为他阻挡根本不会解除",
+      "time": "02:24",
+      "t_start": 144,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_118:c01",
+   "text": "涉及对象：蕾缪安三技能的弹道\n触发条件：目标已被三技能挂上标记，随后变为不可选中\n机制：蕾缪安三技能的标记挂上以后，目标就算变成不可选中，蕾缪安也不会丢失它的位置，弹道仍会打向目标所在的坐标。",
+   "metadata": {
+    "claim": "蕾缪安三技能的标记挂上以后，目标就算变成不可选中，蕾缪安也不会丢失它的位置，弹道仍会打向目标所在的坐标。",
+    "subject": "蕾缪安三技能的弹道",
+    "condition": "目标已被三技能挂上标记，随后变为不可选中",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=239",
+    "quotes": [
+     {
+      "text": "子弹能一直打下来 你为什么认为他抬上去就不在了呢 他坐标还是在原地的 只是变成了一种不可选中状态",
+      "time": "03:59",
+      "t_start": 239,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是雷缪恩不能因为怪恢复了不可选中状态 就丢位置啊",
+      "time": "04:09",
+      "t_start": 249,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是他三技能已经挂上那个呃 挂上那个标呃标记",
+      "time": "03:42",
+      "t_start": 222,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小景峰XCN说 雷缪安的弹道锁定大脚脚抬上去",
+      "time": "03:24",
+      "t_start": 204,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_118:c02",
+   "text": "涉及对象：蕾缪安三技能的弹道\n触发条件：敌人死亡前已被三技能挂上标记\n机制：蕾缪安三技能标记的敌人即使已经死亡、找不到了，弹道仍会在敌人原来的坐标打出来。",
+   "metadata": {
+    "claim": "蕾缪安三技能标记的敌人即使已经死亡、找不到了，弹道仍会在敌人原来的坐标打出来。",
+    "subject": "蕾缪安三技能的弹道",
+    "condition": "敌人死亡前已被三技能挂上标记",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=249",
+    "quotes": [
+     {
+      "text": "即使怪死了 真正的找不到了 他也得在那个原来的坐标 能把那个弹道打出来呀",
+      "time": "04:09",
+      "t_start": 249,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是他三技能已经挂上那个呃 挂上那个标呃标记",
+      "time": "03:42",
+      "t_start": 222,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "雷鸣丸三技能是一个附着型弹道 是附在敌人身上的一个弹道",
+      "time": "04:21",
+      "t_start": 261,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_119:c01",
+   "text": "涉及对象：蕾缪安三技能的弹道\n触发条件：universal\n机制：蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
+   "metadata": {
+    "claim": "蕾缪安三技能的弹道附着在敌人身上，分两段：消耗子弹时生成第一段弹道，关闭技能时由它生成第二段有持续时间的弹道；弹道一旦生成就一定会打出去。",
+    "subject": "蕾缪安三技能的弹道",
+    "condition": "universal",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=261",
+    "quotes": [
+     {
+      "text": "雷鸣丸三技能是一个附着型弹道 是附在敌人身上的一个弹道 这个我们姑且称为弹道一 它消耗子弹的时候生成弹道一",
+      "time": "04:21",
+      "t_start": 261,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后弹道一的话在关技能的时候会生成弹道二 弹道二有持续时间 所以说弹道生成了就一定会打出去",
+      "time": "04:35",
+      "t_start": 275,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小景峰XCN说 雷缪安的弹道锁定大脚脚抬上去",
+      "time": "03:24",
+      "t_start": 204,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_120:c01",
+   "text": "涉及对象：电弧的召唤物\n触发条件：召唤物部署时\n机制：电弧的召唤物有落地隐。",
+   "metadata": {
+    "claim": "电弧的召唤物有落地隐。",
+    "subject": "电弧的召唤物",
+    "condition": "召唤物部署时",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=356",
+    "quotes": [
+     {
+      "text": "那个就是电弧是有落地隐的 电弧是有落地隐的",
+      "time": "05:56",
+      "t_start": 356,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有落地动画的召唤物 比如电弧",
+      "time": "05:41",
+      "t_start": 341,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "召唤物没有落地隐 不对不对不对 那个他三技能的肯定是有的",
+      "time": "24:38",
+      "t_start": 1478,
+      "transcript_file": "transcripts_txt/BV1fM8gzQEbo_p1_31319392314.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_120:c02",
+   "text": "涉及对象：低星召唤师的召唤物\n触发条件：召唤物部署时；敌方有会跟棋的望\n机制：低星召唤师的召唤物没有落地隐，落地就一定会被敌方的望跟棋；这只限于低星召唤师，其他有召唤能力的干员要逐个看。",
+   "metadata": {
+    "claim": "低星召唤师的召唤物没有落地隐，落地就一定会被敌方的望跟棋；这只限于低星召唤师，其他有召唤能力的干员要逐个看。",
+    "subject": "低星召唤师的召唤物",
+    "condition": "召唤物部署时；敌方有会跟棋的望",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=372",
+    "quotes": [
+     {
+      "text": "低星召唤师确实没有落地 但是只限于低星召唤师哦",
+      "time": "06:12",
+      "t_start": 372,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "同样有召唤能力的其他职业 那也不好说 因人而异",
+      "time": "06:20",
+      "t_start": 380,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有的 就是地星召唤师啊 没有的话 他们落地就一定会跟齐的",
+      "time": "06:27",
+      "t_start": 387,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有落地动画的召唤物 比如电弧",
+      "time": "05:41",
+      "t_start": 341,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "歌姬说 二哥跟齐的机制是什么",
+      "time": "57:49",
+      "t_start": 3469,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p3_31429953938.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_121:c01",
+   "text": "涉及对象：缄默德克萨斯\n触发条件：部署后落地直接放技能\n机制：缄默德克萨斯没有落地隐，是因为她落地直接放的技能动画取代了落地动画。",
+   "metadata": {
+    "claim": "缄默德克萨斯没有落地隐，是因为她落地直接放的技能动画取代了落地动画。",
+    "subject": "缄默德克萨斯",
+    "condition": "部署后落地直接放技能",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=440",
+    "quotes": [
+     {
+      "text": "比如说异德和那个谁来着 伊斯不是异德和卡夫卡都没有落地 那他们都有一个特征 他们落地直接技能取代了",
+      "time": "07:20",
+      "t_start": 440,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "主要是被取代技能 动画取代了落地动画",
+      "time": "07:33",
+      "t_start": 453,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就像异德没有落地隐",
+      "time": "06:55",
+      "t_start": 415,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_122:c01",
+   "text": "涉及对象：寻澜的一技能\n触发条件：携带一技能部署\n机制：落地就放技能的干员不一定没有落地隐：寻澜一技能相当于落地放技能，但仍然有落地隐。",
+   "metadata": {
+    "claim": "落地就放技能的干员不一定没有落地隐：寻澜一技能相当于落地放技能，但仍然有落地隐。",
+    "subject": "寻澜的一技能",
+    "condition": "携带一技能部署",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=478",
+    "quotes": [
+     {
+      "text": "比如这个寻澜啊 他这个一技能看见没有 一技能一技能的话 他实际上就相当于一个落地放的技能 但是他是有落地的",
+      "time": "07:58",
+      "t_start": 478,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不是落地放技能 落地放技能并不一定 落地放技能并不一定",
+      "time": "07:50",
+      "t_start": 470,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_122:c02",
+   "text": "涉及对象：麒麟R夜刀的三技能\n触发条件：携带三技能部署\n机制：麒麟R夜刀的三技能没有落地隐。",
+   "metadata": {
+    "claim": "麒麟R夜刀的三技能没有落地隐。",
+    "subject": "麒麟R夜刀的三技能",
+    "condition": "携带三技能部署",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=492",
+    "quotes": [
+     {
+      "text": "夜刀也是落地放技能 那你得看几技能没有落地 他三技能没有落地",
+      "time": "08:12",
+      "t_start": 492,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "连刀三我记着是没有吧",
+      "time": "35:16",
+      "t_start": 2116,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_122:c03",
+   "text": "涉及对象：麒麟R夜刀的二技能\n触发条件：携带二技能部署\n机制：麒麟R夜刀的二技能会被延后，落地后足足晚一秒才放出技能：保留落地隐时，有一秒的时间不能做很多事。",
+   "metadata": {
+    "claim": "麒麟R夜刀的二技能会被延后，落地后足足晚一秒才放出技能：保留落地隐时，有一秒的时间不能做很多事。",
+    "subject": "麒麟R夜刀的二技能",
+    "condition": "携带二技能部署",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=505",
+    "quotes": [
+     {
+      "text": "所以他们就有一个问题 他们的技能会被延后 你像夜刀二的话",
+      "time": "08:25",
+      "t_start": 505,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "被自己的技能卡晚了足足一秒才放技能",
+      "time": "08:25",
+      "t_start": 505,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "落地隐通常来讲如果保留的话 那就有一秒的时间不能干很多很复杂的事情",
+      "time": "08:41",
+      "t_start": 521,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_123:c02",
+   "text": "涉及对象：寻澜的落地放技能\n触发条件：落地即进入技能状态，且技能不取代落地动画\n机制：寻澜这类干员落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
+   "metadata": {
+    "claim": "寻澜这类干员落地时已经进入技能状态，但仍要走完一秒的落地动画才开始攻击和回费，20秒的技能实际只有19秒有效。",
+    "subject": "寻澜的落地放技能",
+    "condition": "落地即进入技能状态，且技能不取代落地动画",
+    "category": "部署",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=567",
+    "quotes": [
+     {
+      "text": "这个时候开了技能却还在走落地动画 他就会亏技能的时长 比如说小哥和寻澜",
+      "time": "09:27",
+      "t_start": 567,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他们那个虽然落地就已经进入了技能状态 但是要等落地 所以他们就要等一秒钟的时间 然后才可以 那个就是开始攻击 开始回费",
+      "time": "09:37",
+      "t_start": 577,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那就相当于他们20秒的技能 实际上只有19秒",
+      "time": "09:48",
+      "t_start": 588,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "比如这个寻澜啊 他这个一技能看见没有",
+      "time": "07:58",
+      "t_start": 478,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_124:c01",
+   "text": "涉及对象：缄默德克萨斯\n触发条件：部署后落地放技能眩晕敌人\n机制：缄默德克萨斯落地后要经过20帧前摇才能晕住敌人，她经常被打死是因为这段前摇太长；即使有落地隐，也只是多等一秒再走这20帧前摇，不会更安全。",
+   "metadata": {
+    "claim": "缄默德克萨斯落地后要经过20帧前摇才能晕住敌人，她经常被打死是因为这段前摇太长；即使有落地隐，也只是多等一秒再走这20帧前摇，不会更安全。",
+    "subject": "缄默德克萨斯",
+    "condition": "部署后落地放技能眩晕敌人",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=588",
+    "quotes": [
+     {
+      "text": "异德经常死的原因只有一个 他的他的前摇太长了",
+      "time": "09:48",
+      "t_start": 588,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是即使他有了落地隐 如果他变成了等一秒落地隐之后 再给20帧前摇去晕人 还是现在这个样子",
+      "time": "10:02",
+      "t_start": 602,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的前腰有20帧",
+      "time": "10:02",
+      "t_start": 602,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_126:c01",
+   "text": "涉及对象：艾拉联动活动里的弩手\n触发条件：弩手已锁定维什戴尔旁边的召唤物「祖宗」；维什戴尔处于迷彩状态，在弹道路径上\n机制：艾拉联动活动里的弩手，索敌不无视迷彩，弹道碰撞却无视迷彩：它锁定维什戴尔旁边的召唤物（主播称「祖宗」）抬手后，弹道碰到迷彩中的维什戴尔也会命中。",
+   "metadata": {
+    "claim": "艾拉联动活动里的弩手，索敌不无视迷彩，弹道碰撞却无视迷彩：它锁定维什戴尔旁边的召唤物（主播称「祖宗」）抬手后，弹道碰到迷彩中的维什戴尔也会命中。",
+    "subject": "艾拉联动活动里的弩手",
+    "condition": "弩手已锁定维什戴尔旁边的召唤物「祖宗」；维什戴尔处于迷彩状态，在弹道路径上",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=872",
+    "quotes": [
+     {
+      "text": "我我描述一下他的索敌是不无视迷彩的",
+      "time": "14:32",
+      "t_start": 872,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是它的弹道碰撞是无视迷彩的 所以他在锁定了祖宗之后抬手了 但是抬手之后 这个弹道碰撞到了正在迷彩的EW",
+      "time": "14:48",
+      "t_start": 888,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "爱说爱拉活动的弩手为什么能打",
+      "time": "14:18",
+      "t_start": 858,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "旁边有祖宗的EW艾拉活动不能打",
+      "time": "14:32",
+      "t_start": 872,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以他在锁定了祖宗之后抬手了 但是抬手之后 这个弹道碰撞到了正在迷彩的EW",
+      "time": "14:48",
+      "t_start": 888,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是维什戴尔是怕你顶掉那个祖宗 他出生状态机结束之后要放个祖宗的",
+      "time": "03:46:54",
+      "t_start": 13614,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_127:c01",
+   "text": "涉及对象：Mon3tr的治疗\n触发条件：目标处于禁疗状态\n机制：Mon3tr的治疗和凯尔希一样可以无视禁疗，但索敌不无视禁疗，所以不能对禁疗中的目标抬手。",
+   "metadata": {
+    "claim": "Mon3tr的治疗和凯尔希一样可以无视禁疗，但索敌不无视禁疗，所以不能对禁疗中的目标抬手。",
+    "subject": "Mon3tr的治疗",
+    "condition": "目标处于禁疗状态",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=906",
+    "quotes": [
+     {
+      "text": "这就和那个就是M3 还有凯尔希",
+      "time": "15:06",
+      "t_start": 906,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的奶可以无视禁疗 但是他的索敌不无视禁疗一样 他不能抬手",
+      "time": "15:21",
+      "t_start": 921,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p4_31430018160:vod_wo_20261226_backlog07_128:c01",
+   "text": "涉及对象：艾拉联动活动里的弩手\n触发条件：弩手抬手发射弹道时\n机制：艾拉联动活动里的弩手按自身坐标索敌，弹道却从手上发射，离自身中心坐标偏得很远；子弹又带碰撞，所以它索敌时站在中间，子弹却可能打到旁边一排的单位。",
+   "metadata": {
+    "claim": "艾拉联动活动里的弩手按自身坐标索敌，弹道却从手上发射，离自身中心坐标偏得很远；子弹又带碰撞，所以它索敌时站在中间，子弹却可能打到旁边一排的单位。",
+    "subject": "艾拉联动活动里的弩手",
+    "condition": "弩手抬手发射弹道时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=4&t=971",
+    "quotes": [
+     {
+      "text": "他那个弹道发射在自己手上",
+      "time": "16:11",
+      "t_start": 971,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以比起自己的中心坐标有大幅的偏移量",
+      "time": "16:21",
+      "t_start": 981,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的索敌是和自己坐标相关的",
+      "time": "16:21",
+      "t_start": 981,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在很歪的位置上打了一发子弹 然后这个子弹又有碰撞 于是就打到了旁边一排的人",
+      "time": "16:35",
+      "t_start": 995,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "爱说爱拉活动的弩手为什么能打",
+      "time": "14:18",
+      "t_start": 858,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "它是左上偏零点 左0.2上0.2和中间和右0.2下0.2 然后碰撞半径0.5飞五格",
+      "time": "17:38",
+      "t_start": 1058,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "总之他这个碰撞很大 他这个弹道很歪 碰撞很大",
+      "time": "17:57",
+      "t_start": 1077,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog07:BV1rchxziEgz_p5_31430020042:vod_wo_20261226_backlog07_136:c01",
+   "text": "涉及对象：奎隆\n触发条件：截至2025年8月初的版本\n机制：奎隆早先可以用麻痹跳阶段，到2025年8月已经不行。",
+   "metadata": {
+    "claim": "奎隆早先可以用麻痹跳阶段，到2025年8月已经不行。",
+    "subject": "奎隆",
+    "condition": "截至2025年8月初的版本",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-08-02",
+    "source_url": "https://www.bilibili.com/video/BV1rchxziEgz?p=5&t=1522",
+    "quotes": [
+     {
+      "text": "之前麻痹可以跳 但是现在不行了",
+      "time": "25:22",
+      "t_start": 1522,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p5_31430020042.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "师之剑说能不能跳街",
+      "time": "25:04",
+      "t_start": 1504,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p5_31430020042.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "问一下奎龙每25%有强制锁血吗 小景峰XCN说 100当然有了 有无敌啊 师之剑说能不能跳街",
+      "time": "25:04",
+      "t_start": 1504,
+      "transcript_file": "transcripts_txt/BV1rchxziEgz_p5_31430020042.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

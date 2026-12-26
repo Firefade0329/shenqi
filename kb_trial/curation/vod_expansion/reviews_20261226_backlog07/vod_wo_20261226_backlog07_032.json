@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog07_032",
+  "batch": "20261226_backlog07",
+  "stem": "BV1JotVzfEko_p2_31488150995",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T01:26:16Z",
+  "source_sha256": "62551503924a278d123083ee89d6fb7e21410bf2f38e40d7fd4fdc6034b4d056",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "常规阻挡偏移的位移不可能超过0.2距离，因为方向向量最后要乘以0.2再加到坐标上；所以不会出现极端坐标让被阻挡敌人直接飞到干员另一个垂直方向0.5处的情况",
+      "verdict": "reject",
+      "reason": "与库内重复：vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01（归一化后乘0.2，把偏移限制在0.2范围内）、vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01；不会飞到干员另一侧是它的直接推论。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}
