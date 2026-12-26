@@ -1,0 +1,43 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_011",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "a0f9f1f35101a05c1ac8d995622957670e04fb5fbdc6f876345b6743741946f4",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "开启技能时，是从现有技力里减去这个技能需要的技力，不是把现有技力清零；例如40技力的技能减去40。",
+      "subject": "开启技能时的技力扣除",
+      "condition": "开启技能时",
+      "scope": "universal",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "就是我们开技能 比如说一个40技力的技能 他不是把我们现在的所有机率清零 而是减个40",
+          "t_start": 632,
+          "t_end": 642
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1oUYLz6Ek4_p1_32230737921",
+          "text": "在这个时瞬间如果被加1CSP 那么下次技能结束之后会怎么样呢 技能是从0.9开始的",
+          "t_start": 401,
+          "t_end": 418
+        }
+      ],
+      "reason": "神奇讲存技力时的补充，说得很肯定，随后有人应「对对」；同场演示的「39.9时加1，下一轮从0.9开始」正好印证。库内没有这一条。「机率」是技力的听写错字。 交审前依据检查：这句是谁说的字幕没有标出，却按神奇的话处理；说话人未确认的应写「会议讲解口径」，条件不能写 universal。 提交前自查：条件里的出处说明移到限制。",
+      "limitations": [
+        "只以40技力的技能为例。",
+        "说话人未确认：字幕不分说话人，这句紧接在神奇讲解之后，是补充说明，不能确认是主播本人。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

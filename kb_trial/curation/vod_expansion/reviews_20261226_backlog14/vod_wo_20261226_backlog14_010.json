@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_010",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "c5ac2a38c2e7faa53779bb06b591cc6721f4e0ba79903031289218054880678e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "酒神轴里只有一轮能存技力时，要把存下的技力留到需要的那一轮，每一轮都要在接近4N的时候技力刚好回满，开技能的间隔变成4N的整数倍，失去开技能的自由度，所以存技力的方案被放弃",
+      "verdict": "reject",
+      "reason": "只说明这套酒神轴为什么放弃存技力，属于排轴取舍，脱离这套轴不能使用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

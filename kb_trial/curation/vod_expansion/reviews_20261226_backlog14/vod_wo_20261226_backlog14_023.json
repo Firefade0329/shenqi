@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_023",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "40644e7975f40b734b8d955c3c656ce986c1c01f7290dba1bc30d53d38a88592",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "惊蛰踩的伤害过高时，可以提前踩、压技力，让平均伤害更低",
+      "verdict": "reject",
+      "reason": "与本批 022/c02 出自同一句，内容已并入那一条。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "八人用通用惊蛰轴实际打的时候，两轮技能之后伤害打得很高，把单位踩爆了；下一轮在中间插了一脚，用来压第二轮的伤害，偶尔也出问题，最后决定硬凹概率",
+      "verdict": "reject",
+      "reason": "一次实际打法的经过，最后靠凹概率通过，别人无法复用。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

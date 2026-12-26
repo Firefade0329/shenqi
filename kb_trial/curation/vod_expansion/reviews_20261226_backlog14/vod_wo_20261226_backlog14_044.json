@@ -1,0 +1,62 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_044",
+  "stem": "BV1K57M6mE8Z_p3_39321077015",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "5845d140228a182399cbc28e44918f66d76dcd9914f5406c215c4c5c0a98b328",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "Mon3tr（M3）自带攻速加成，因此对减攻速效果的抗性比一般的医疗干员更好。",
+      "subject": "Mon3tr（M3）",
+      "condition": "受到减攻速效果时；Mon3tr已经打出第一次普攻、获得自身的攻速加成",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "但是M3作为一个有攻速的医疗 本身对于攻速减攻速的抗性就是更好的",
+          "t_start": 1873,
+          "t_end": 1886
+        },
+        {
+          "text": "加攻速的医疗就是比一般的医疗更强",
+          "t_start": 1893,
+          "t_end": 1905
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1K57M6mE8Z_p3_39321077015",
+          "text": "M3部署之后不是减攻 是减攻速",
+          "t_start": 1867,
+          "t_end": 1873
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "还有就是他自己是A1下之后 给自己加那个攻速的",
+          "t_start": 4898,
+          "t_end": 4914
+        }
+      ],
+      "reason": "主播先纠正合约里M3部署后受的是减攻速而不是减攻，再给出判断：M3自带攻速，所以更能抵抗减攻速，比较对象是一般的医疗。道理也说得通：攻速加减是相加的，自带加成越多，减去同样的数值损失的比例越小。攻速加成要打出第一下才有，见 BV1VBiNBbEsA_p1 1:21:38，已写进条件。31:33 那一行后半是 Excel 教程旁白，没有引用。库内有M3攻速加成的时机条目，没有这个结论。",
+      "limitations": [
+        "没有给出数值，也没有实测对比。",
+        "原句是在说合约里部署后减攻速的tag；主播没有单独讨论其他来源的减攻速。",
+        "「加攻速的医疗比一般的医疗更强」是强度评价，前提「如果大家都去医疗的话」字幕不清，没有写进命题。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3 部署之后受到的不是减攻，是减攻速。",
+      "verdict": "reject",
+      "reason": "与已审条目 20261225_backlog02 的 vod_wo_20261225_backlog02_037:c01（弧光中，M3落地后的前10秒攻速降低30）是同一件事，那条还有时长和数值；医疗的减益是减速也见 vod_wo_20261226_backlog06_040:c01。没有新信息。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

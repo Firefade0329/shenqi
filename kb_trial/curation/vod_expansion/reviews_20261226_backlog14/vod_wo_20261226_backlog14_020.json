@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_020",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "3bee97e43800171813cd22811fd67b16d0655136785d01d9c166b8296404adca",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "推惊蛰轴时，以技能结束为零，中路或下路任何时间都可能有单位爆条、影响攻速，但可以确定的是27的时候惊蛰踩一脚，让单位在30抬手",
+      "verdict": "reject",
+      "reason": "只对这套惊蛰轴有用的时间点；01:05:16 说明屏幕上的轴是有一点错误的老版本。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "神奇更正：讲解惊蛰轴时屏幕右边显示的轴是最开始第一把的老版本，有一点错误，后来直接在左边的计算表格里改了",
+      "verdict": "reject",
+      "reason": "说的是展示材料的版本问题，不是机制结论。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

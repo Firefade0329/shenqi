@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_027",
+  "stem": "BV1oUYLz6Ek4_p2_32231524702",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "7f6d0636f7e397aae459cf1ad53b1503d43f2374c10c217a4c0327db56c3ec50",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "熊哥被砸了也没事，不吃晕。",
+      "verdict": "reject",
+      "reason": "闸门1、2：「熊哥」「熊」是口头外号，prts_entities.json 里没有含「熊」的敌人，前后文和同场 P1 也没有交代是哪个敌人，写不出明确主体。字幕是多人连麦且不分说话人，不能确认是主播说的。1:09:47 又有人说「熊波不吃晕」，同样没有点名。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

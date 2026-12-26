@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_019",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "63a536616b6c33ab02c779dea17f218f42c1ca7ca0672c2b2337e3a2397648de",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "酒神的笼子在把单位吸回去的时候存在随机，会导致三个警长的顺序发生变化，酒神攻击的主目标也会随之变化",
+      "verdict": "reject",
+      "reason": "与库内 vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_018:c01 重复（酒神的牢笼拉回多个敌人时位置随机，主目标也随机）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

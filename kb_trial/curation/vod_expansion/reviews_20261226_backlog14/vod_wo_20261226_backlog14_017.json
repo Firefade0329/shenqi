@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_017",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "a9cc9c4779ef2370ae30d9359fc7da184f31fc130c79413674cb01530b2aa067",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "没有铃兰的八人攻略里，要补上敌人脱控的两秒，可以把敌人束缚在某一个地方，或者找个人去骗A，骗A的时候敌人也会立在原地",
+      "verdict": "reject",
+      "reason": "处理两秒空档的打法。其中「敌人抬手时停在原地」库内已有：qq_expansion:w001356:c03；第十一批 018/c02 也写明交通亭抬手时停在原地不走。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "令不仅自己有束缚，还可以再派一个小龙出去再束缚",
+      "verdict": "reject",
+      "reason": "只是说令和她的召唤物都有束缚，属于技能说明，没有新的机制；令二技能束缚的时序见第十一批 014/c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
