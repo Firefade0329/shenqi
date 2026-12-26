@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_011",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "86ed3a1e919a1c3580656a3f0cbd8078cd1fb2dc458eac903f4fbe3d8973d0e5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "山在180秒九或十帧就印出来了，而诱导蛤蟆要到180秒11帧，山早已生成，蛤蟆会直接从左边过来，不会往回走。",
+      "verdict": "reject",
+      "reason": "一套没有采用的轴里的一次性时间点。背后的规则（诱导前已有的障碍物会被避开）已见 backlog15 回执 vod_wo_20261226_backlog15_017:c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

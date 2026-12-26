@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_048",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:19:48Z",
+ "source_sha256": "5e7f81afbedc4b273b72a8a3e6fd7430cf7ea687de5e2941b2785f55f60bd16e",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "攻击前摇比攻击持续长时, 逻辑帧会在攻击持续结束后强制触发事件帧出伤, 再进入一帧保底后摇, 变成以整个攻击间隔为前摇再加一帧保底后摇。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w000594:c02、c03（动画拉伸后事件帧没法触发，逻辑帧以攻击间隔为前摇，再加1帧保底后摇）以及 qq_expansion:w000030:c01 结论相同。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "大多数攻击流程和动画无关的干员, 都会以整个攻击间隔为前摇再加一帧保底后摇。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w000030:c01（动画未绑事件帧时以整个攻击间隔为前摇，加1帧保底后摇）结论相同；多出的只有「大多数」这个没有清单的概括。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

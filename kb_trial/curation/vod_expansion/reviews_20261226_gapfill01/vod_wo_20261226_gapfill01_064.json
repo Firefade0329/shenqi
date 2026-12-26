@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_064",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:48Z",
+  "source_sha256": "a236c2ff7b7a88022bda06e2055fd3dbd2af20ad681187db8b6b5a0df88196e1",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "维什戴尔在部署后第31帧的结算顺序是：先解除自己的落地隐匿，再生成魂灵之影（主播称「祖宗」），最后由魂灵之影给维什戴尔挂上迷彩；三步发生在同一帧。",
+      "subject": "维什戴尔部署后第31帧的结算顺序",
+      "condition": "以部署帧为第0帧",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "对祖宗生成帧是31帧 并且的话会在那个同帧把那个迷彩给挂上",
+          "t_start": 9211,
+          "t_end": 9220
+        },
+        {
+          "text": "但是是会在生成之后挂上",
+          "t_start": 9220,
+          "t_end": 9228
+        },
+        {
+          "text": "维什戴尔在31帧的结算顺序是这样的呃 自己解除落地隐匿 然后的话那个生成祖宗 再然后的话祖宗给他挂迷彩 一般来讲的话",
+          "t_start": 9228,
+          "t_end": 9241
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "落地保护是从部署帧直到下一秒的下一帧",
+          "t_start": 8837,
+          "t_end": 8843
+        }
+      ],
+      "reason": "主播在游戏里逐帧演示时给出的完整顺序，自称「结算顺序是这样的」。库内 qq_expansion:w000679:c01 只说同一回合内的解除落地隐匿与迷彩不等于无缝，没有维什戴尔的具体顺序。 提交前自查：顺序与 02:33:48 一致，没有写反。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+      "limitations": [
+        "只核对了文字稿，未核听音频、未看画面。",
+        "「祖宗」的正式名写作「魂灵之影」，已在 PRTS 维什戴尔页核对；主播群聊也说过「31帧获得祖宗并获得迷彩」（w000679）。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "一般来讲敌人的索敌早于维什戴尔解除落地隐匿, 所以敌人在31帧锁不到维什戴尔。",
+      "verdict": "reject",
+      "reason": "与同批 065 c01 重复：那一条同时写了敌人先结算锁不到、敌人后结算会锁到两种情况，本段原文已并入它的引文佐证。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了文字稿，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_044",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:54Z",
+ "source_sha256": "3aade8ad9b2195a318a5b84b875dfded2615ad74d289ec5036cc19efc6ae13d5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "从索敌到出伤的前摇由事件帧决定, 事件帧由骨架动画播放到位后通知逻辑帧打伤害; 逻辑帧和动画帧分开运算, 所以前摇会波动。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w000118:c01、vod_b2 556:c02、vod_b2 558:c01、fc1:索敌-16-10#r3 重复。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "明日方舟里波动的是攻击前摇, 不是攻击间隔; 索敌帧之类都由逻辑帧控制。",
+   "verdict": "reject",
+   "reason": "与库内 fc1:帧时序与计时器-13-9#r5（攻击间隔稳定，不稳定的只是出伤时间点）重复。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_010",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "cccc4bdd2492880108b35fccf32d13bfb2baa7cf39b5b96aafb5ff83439adbe8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "3号术士一旦早走36帧，就会改成斜走的路线，距离变远，所以抠出来的36帧实际上省不到36帧。",
+      "verdict": "reject",
+      "reason": "只对这套轴里3号术士的一条路线有用，「这里」「黄色的路线」都指画面，不能复用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "破山越早，术士斜走的距离越少、越快走到上面，但蛤蟆也会越早出去。",
+      "verdict": "reject",
+      "reason": "只对这一波的站位有用，依赖画面上的山、术士和蛤蟆的位置，不能复用。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。"
+}

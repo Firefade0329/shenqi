@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_022",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "11f146f873769310344eadf74e4ea6c6069a29e538fac83813c241caf696dd55",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人从传送门出生时，出黑影那一帧的上一帧是血条出现的帧，下一帧是敌人的索敌帧。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001028:c01（出传送门时第0帧出血条、第1帧出黑影、第2帧开始移动）和 qq_expansion:w000432:c02（1帧黑影贴图，2帧移动，2帧索敌），三个帧位完全对应。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

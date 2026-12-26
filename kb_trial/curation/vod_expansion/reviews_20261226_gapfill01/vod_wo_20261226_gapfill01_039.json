@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_039",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:54Z",
+ "source_sha256": "dc61c16f2c87991931b647c4ca1f45bd42a0d8055eec74206a59d19bc2476846",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播实测原文写作「升变」的干员的一个形态: 攻击力是66, 部署的零帧就可以到71, 天赋在部署操作之内就把流程处理完了。",
+   "verdict": "pending",
+   "reason": "「升变」是哪个干员的哪个形态、生效的是哪个天赋，原文没有说清（主播自己也在问「是不是有个什么天赋来着」「应该是全图光环吧」），66、71是当时画面上的读数。若能确认是全图光环加攻，结论「部署第0帧就生效」有价值。缺：画面里的干员形态、天赋名和加成数值。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "原文写作「墨」的天赋里, 全场减18在部署同帧就生效, 范围内减33在部署同帧不生效。",
+   "verdict": "reject",
+   "reason": "「墨」即莫斯提马，全场减18%、范围内减33%与库内 qq_expansion:w000213:c01（部署时全场-18%生效，部署后1帧范围内-33%生效）重复。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

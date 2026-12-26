@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill01_029",
+ "stem": "BV1g3NC6pEFt_p1_39902972402",
+ "batch": "20261226_gapfill01",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:20:54Z",
+ "source_sha256": "ab83968f28ecfd0c0c640cc40f99b6c4391edac7196a1851682912ccb7a7aa65",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "新的财鱼进入字格会带来一个新的鱼字, 字格里剩下的一堆鱼会抢走门票, 新的鱼进来, 旧的鱼就可以出去。",
+   "verdict": "reject",
+   "reason": "同批重复：001/c01（有新的鱼带来新的「鱼」字，格里被封住的鱼又能游走）和 001/c02（最早检测到「鱼」字的那条游走）已经完整包含这条，没有新增信息。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

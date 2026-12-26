@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_015",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "62eff94750c83a6ba18e632d691ca9471578f78dd274d4c59017b1675f91ca39",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "第二波第三个飞贼与第三波第一个飞贼的出门间隔理论上是80秒，实测是79秒27帧。",
+      "verdict": "reject",
+      "reason": "单一关卡两只指定敌人的一次性读数，只对这套真言轴有用，别人无法复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。"
+}

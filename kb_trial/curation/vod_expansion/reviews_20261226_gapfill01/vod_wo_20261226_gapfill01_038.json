@@ -1,0 +1,67 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_038",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "batch": "20261226_gapfill01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:20:54Z",
+  "source_sha256": "0702434acb1fe99bd300d1a3b290f3d01122f67129cff64e3539e2ac875cf421",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "温蒂的水炮还在飞时撤退温蒂，弹道会立即命中；这次命中不在逻辑帧上，而是直接强制结算。",
+      "subject": "温蒂的水炮弹道",
+      "condition": "手动撤退温蒂时，水炮还没有命中",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "比如说温蒂撤水炮吧 温蒂撤水炮",
+          "t_start": 6427,
+          "t_end": 6438
+        },
+        {
+          "text": "像那个这种操作 这种操作撤退弹道立即命中 这就是一个很典型的不在逻辑帧上 他直接强制结算的东西",
+          "t_start": 6500,
+          "t_end": 6516
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "可以在那个部署的结算之内就进行",
+          "t_start": 6421,
+          "t_end": 6427
+        },
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "text": "是因为命中帧这一帧的话 他没有办法去结算位移了 因为我们已经在逻辑帧之后才进行了 这个命中的结算",
+          "t_start": 3958,
+          "t_end": 3976
+        },
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "text": "但是温蒂并不是无弹道 温蒂即使撤了 也不是无弹道",
+          "t_start": 4020,
+          "t_end": 4030
+        },
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "text": "他是弹道立即命中",
+          "t_start": 4030,
+          "t_end": 4038
+        }
+      ],
+      "reason": "主播举为典型例子，另一场录播 BV1dVcbzFEdd_p1（01:05:44～01:07:10）实测时说法一致，且说明撤的是温蒂本人，据此改写了候选里的「撤水炮」。库内 fc1:伤害结算-12-9#r0 只讲真正的无弹道，明确排除了弹道立即命中。 第十四批退回后自查：限制里「一般弹道在撤退后会继续飞」补库内出处。",
+      "limitations": [
+        "手动撤退时，命中那一帧来不及结算位移；代理撤退的结算顺序不同（BV1dVcbzFEdd_p1 01:06:16）。",
+        "没有写明是哪个技能。",
+        "只说了温蒂，没有说其他干员撤退时弹道是否也立即命中；弹道是独立的数据包，干员撤退后一般仍会命中，见库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_347:c03。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill01_003",
+  "batch": "20261226_gapfill01",
+  "stem": "BV1g3NC6pEFt_p1_39902972402",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:30Z",
+  "source_sha256": "a5fa784459ba263df2a5b70c77ba15feaac7701631dbe87496d718b4bb134d7a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "塘里的鱼可以快速移动时，斜着走、路过3号格只有几帧的怪很可能在3号格因格子被占没有入水，再走到2号格时鱼又跑到左边去了。",
+      "verdict": "reject",
+      "reason": "2号格、3号格指画面上的位置，原话是「很可能产生一个现象」，只对这张图的这条斜线路径有用，不能复用。可复用的部分（间隔极短）已由 c01 保留。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "一个字格里封着很多条鱼时，从新的鱼游进这一格到旧的鱼游走一条，间隔极短。",
+      "verdict": "reject",
+      "reason": "提交前自查：没有独立价值，并入 001/c02：原话 [2016]「在这样一个机制下」就是接着 001/c02 往下推的，没有具体帧数，只多出「封的鱼很多时，新鱼进、旧鱼出的间隔极短」。要补的内容和两条引文已写进 001/c02。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。"
+}
