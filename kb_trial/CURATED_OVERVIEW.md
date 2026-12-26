@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->1308a6d69bdf6e4baac8e0f29061e7f7be24105160ab99b976ca66bbc066e238<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->579aa9d12b8d08ce37814eace96ea50e3c0e3c13916d81fee35c9a2dafffd3cd<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -97,15 +97,15 @@
 | `scope` | universal 1302、entity_mechanism 897、general_mechanism 589、instance 135、未标注 1 |
 | 类别 `category` | 436 种（其中 258 种仅 1 条）；前 10：寻路 405、帧时序 377、索敌 304、位移 290、伤害结算 256、状态效果 158、技能特例 87、帧时序与计时器 77、干员机制 40、拆包数据 30 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 363 |
+| 修订过的条目（`revisions`） | 378 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
-| 矛盾已定取舍的条目（`conflict`） | 4 |
+| 矛盾已定取舍的条目（`conflict`） | 19 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `1308a6d69bdf6e4baac8e0f29061e7f7be24105160ab99b976ca66bbc066e238` |
-| 同上（CRLF 工作区口径） | `b1085fa7b96de9b90562c2104ee2e6cfe7d1678a4747d7d92ea5035e89dc4f17` |
+| `curated_high_quality.json` sha256（LF） | `579aa9d12b8d08ce37814eace96ea50e3c0e3c13916d81fee35c9a2dafffd3cd` |
+| 同上（CRLF 工作区口径） | `06ea53c3b762049d68a8f190b1f88de22c6b335f1132404ad826d3eddf33e967` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
