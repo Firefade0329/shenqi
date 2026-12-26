@@ -62,7 +62,7 @@ shenqi/
 ├── merge_clusters.py       # [实验性/独立层] 跨批次议题归并(union-find确定合并+canonical门槛重跑)
 ├── enrich_atoms.py         # [实验性/独立层] 原子卡增强: claim_id/录制日期/PRTS实体挂接(纯本地)
 ├── rag_eval.py             # [实验性/独立层] RAG检索评测(纯本地BM25), 当前基线10/10
-├── pipeline/               # [生产] fetch_bili.py（列表与官方字幕抓取）、agent_extract.py（Claude 代理作答的抽取）、append_vod_expansion.py（仅追加入库）；云端每日/每周维护步骤见 pipeline/CLOUD_RUNBOOK.md
+├── pipeline/               # [生产] fetch_bili.py（列表与官方字幕抓取）、agent_extract.py（Claude 代理作答的抽取）、append_vod_expansion.py（仅追加入库）、apply_revisions.py（按清单修订旧卡片）；云端每日/每周维护步骤见 pipeline/CLOUD_RUNBOOK.md
 ├── KNOWLEDGE_PIPELINE.md   # [实验性/独立层] 知识库生产管线文档, 新视频入库按此操作
 ├── pilot_extract_claims.py # [实验性/独立层] 方案1固定窗口知识卡抽取试点脚本（对照组）
 ├── asr/audit_timeline.py   # [实验性/独立层] VAD采样时间轴 vs 原媒体时间轴审计，产出 cloud_clips/timeline_audit.json
@@ -73,7 +73,7 @@ shenqi/
 ├── asr/                    # [实验性/独立层] 本地/云端 ASR 脚本集中目录（2026-10 由根目录迁入）：local_asr_pipeline / batch_vad_analysis / batch_asr_transcribe / benchmark_ground_truth（需 funasr/numpy/av）、plan_cloud_clips / cut_cloud_clips / transcribe_cloud / retry_failed_clips / audit_timeline；一律从仓库根目录运行，如 `python asr/plan_cloud_clips.py`
 ├── qq/                     # [补充语料] QQ 群聊管线脚本集中目录（2026-10 由根目录迁入）：qq_clean_pipeline、qq_cards_*（export/pack/validate/repair/merge/ingest_* 等）、qq_drop_xiaoxiao、local_ids、xp_rank/xp_page；输入均在 qq_info/（gitignore），从仓库根目录运行，如 `python qq/qq_cards_validate.py`
 ├── tools/                  # [发布校验] stats.py（统一统计并刷新文档数字，--check 校验）、validate_release.py（只用已提交文件的结构+引文校验）、check_json.py（全库 JSON/JSONL 解析）、progress.py（每个分P处理到哪一步，由已提交文件推出；--pending 供定时任务判断能否结束）、check_inventory.py（字幕文件与登记是否一一对应）
-├── tests/                  # [发布校验] fetch_bili.py、progress.py、check_inventory.py 的回归测试：模拟 B 站接口，只写临时目录，CI 每次运行
+├── tests/                  # [发布校验] fetch_bili.py、progress.py、check_inventory.py、apply_revisions.py 的回归测试：模拟 B 站接口，只写临时目录，CI 每次运行
 ├── .github/workflows/ci.yml # [CI] 推送/PR 时跑上述校验 + py_compile + 清洗/词表可复现性
 ├── LICENSE                 # 代码许可：MIT
 ├── LICENSE-CONTENT         # 内容许可（知识库/逐字稿/词表/报告）：CC BY-NC-SA 4.0
@@ -145,23 +145,24 @@ shenqi/
 | 来源层 `source_layer` | 官方AI字幕 1500、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
 | 来源轨 `track` | vod_official 1500、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2325、user_verified 17 |
+| `review.status` | agent_verified 2326、user_verified 16 |
 | `evidence_review.status` | supported 2302、inherited_verified 40 |
-| `scope` | universal 1161、general_mechanism 590、entity_mechanism 510、instance 80、未标注 1 |
+| `scope` | universal 1158、general_mechanism 590、entity_mechanism 511、instance 82、未标注 1 |
 | 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 307、帧时序 250、位移 243、索敌 241、伤害结算 204、状态效果 107、帧时序与计时器 77、技能特例 45、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
+| 修订过的条目（`revisions`） | 74 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `27cb5f6195beadb3136a6d88d262ee5c55a83aea37ba80d2f093020e9782842e` |
-| 同上（CRLF 工作区口径） | `64cbcbc7622d898f4ca747c08cfd52c2166eb1d5d943206ae0ecc3bc2050a233` |
+| `curated_high_quality.json` sha256（LF） | `978a69380ffb7251c6c5fd8e0d28dcadda957afade765bf9b509e59f4dcb0b93` |
+| 同上（CRLF 工作区口径） | `546fac39ae798496c8be0e41796a7c265f4b45a234149a313030c05b2e8d7bde` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：
 
 1. **置信上限是 `text-source-supported`**：全部判定基于**转写文本**（官方 AI 字幕或云端 ASR）与 QQ 窗口片段逐条比对，**未核听原片音画、未做游戏内实测**。
-2. **官方字幕出现某字，不等于主播确实这么说**：字幕本身有 ASR 讹写（例：「寻路」→「驯鹿」、「伤判」→「商判」）。引文一律保留原始逐字文本不动；只在同源上下文可自证时订正派生 `claim`/`subject`/`condition`，并记录于 `derived_text_repairs`。
+2. **官方字幕出现某字，不等于主播确实这么说**：字幕本身有 ASR 讹写（例：「寻路」→「驯鹿」、「伤判」→「商判」）。引文一律保留原始逐字文本不动；只在同源上下文可自证时订正派生 `claim`/`subject`/`condition`，并记录于 `derived_text_repairs`。入库后的卡片需要改正时，写修订清单并用 `pipeline/apply_revisions.py` 应用，不直接手改（见 `pipeline/README.md`）；改动前后和原因记在条目的 `revisions`。
 3. **审核状态如实区分**：`user_verified` 仅限用户明确说「优秀」的整卡；「修改后可用」须降为 `agent_verified`。本版 `auto_screened` 为 0，未过审条目**隔离**在 `curation/curated_staging.json`，不静默丢弃也不入库。
 4. **`inherited_verified` 不等于核听**：它表示本条本轮未被重读，判定继承自上一轮的用户反馈与代理文本审核。
 5. **`--layer qq` 等过滤是硬过滤**，不回退到更宽的 `kb_trial` 层；QQ 引文已脱敏，不含群号、QQ 号与昵称。发布前必须跑 `scripts/privacy_gate.py`（密钥/手机号/真实 QQ+UID/花名残留全库扫描，0 命中才允许推送公开远端）；`kb_curation_qq_expansion_loader.py` 内的 `PUBLISH_REDACTIONS` 表保存发布期身份词映射，新增泄漏词只加映射并重跑 loader 链路，不直接手改产物。

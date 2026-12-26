@@ -56,6 +56,28 @@ python tools/validate_release.py
 - 新增条目写入 `evidence_review.status=supported`（置信上限 text-source-supported，`supports=vod_transcript_verbatim`），并在 `evidence_review_summary.vod_expansion_reverified` 单列计数；未运行 `kb_curation_evidence_apply.py`（其工单未入库）。
 - 条目 id：`vod_expansion:{batch}:{stem}:{workorder_id}:{local_id}`（`local_id` 只在单个工单内唯一）。
 
+- 写盘前重新应用 `kb_trial/curation/revisions/` 里的修订清单，所以重新生成的条目不会丢掉改正。
+
+## apply_revisions.py：按清单修订旧卡片
+
+旧卡片不直接手改：`append_vod_expansion.py` 每次都会从批次清单重新生成 `vod_expansion:*` 条目，手改的内容会丢。把改动写成 `kb_trial/curation/revisions/<日期>_<主题>.json`，再运行：
+
+```bash
+python pipeline/apply_revisions.py           # 应用并写回，可重复运行
+python pipeline/apply_revisions.py --check   # 只检查甄选层是否与清单一致，CI 会跑
+python tools/stats.py --write
+python rag_pack/build_rag_pack.py
+python tools/validate_release.py
+```
+
+- **清单里每张卡片写明**：改哪个字段、改之前和改之后的全文、原因（带 BV、分P 和时间）。格式见脚本开头的说明。
+- **原有引文不动**。需要新依据时用 `add_quotes` 补成佐证引文：脚本核对它逐字出自标注的那一行；也可以引用库内另一张卡片已有的引文。
+- **对不上就整体中止**：条目当前的文字和清单里的「改之前」不同，说明它被别的改动碰过，要先查清楚。
+- **已合并的清单不再改动**。再次修订同一张卡片时新建一批，文件名排在后面，「改之前」写上一批改完的文字。
+- **用户确认过的卡片**（`user_verified`）改了文字，就必须同时降为 `agent_verified`。
+- 起草和复核由不同的代理完成，复核方只看改后的文字和原文。修订单独开 PR，逐条写明原因。
+- 完整重跑 `kb_curation_build.py` 之后，也要再运行一次本脚本。
+
 ## agent_extract.py：由 Claude 代理作答的抽取与原子化
 
 代替外部 LLM 网关（`grok_client.py`），不需要 API 密钥。`chapter_extract_claims.py` 和 `atomize_claims.py` 的切窗、引文校验、去重、写盘照原样执行，只把调用模型的一步换成文件信箱：
