@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_004",
+  "batch": "20261225_backlog02",
+  "stem": "BV1wPuG6aEyY_p1_40720797532",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "1d9d859ed081a2d786503bcd8deb38931f76d8506b6cdeecfaa2164f8be0cb20",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻速加到233.6后复测，暮落二技能的攻击间隔是37帧，说明继续加攻速是有效果的，但是效果很差。",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:20261225_backlog01:BV1qReG6XE6W_p4_41898018468:vod_wo_20261225_backlog01_014:c01 已写明理论攻击间隔小于 25 帧时才能继续缩短，间隔为理论值加 16 帧；其审核理由已用到本处的 37 帧（21+16）。233.6 攻速下的 37 帧是这条规则的一个算例。主播在 [23:13] 还说「算清楚之前不能给不负责任的结论」，不宜把当场的判断另立一条。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

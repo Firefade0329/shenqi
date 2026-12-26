@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_036",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "72e7fca42cb30ea12585da18d5e7a616b1f3ffd6c556d26351c345ea7c42a2c7",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "M3的普攻动画被攻速加成压缩时，出弹道和弹道命中的时间也会提前；第1A途中获得的攻速加成从第2A起才有这个效果。",
+      "subject": "M3普攻的出弹道与命中时间",
+      "condition": "攻速加成在第1A抬手之后获得，且足以让第2A的动画被压缩",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "只不过从第2A开始的话 他的第2A的动画会被压缩 所以我们还是可以稍微看出来 他第2A的铺弹道的时间 和弹道命中的时间是更早了的",
+          "t_start": 4873,
+          "t_end": 4887
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "就是说即使DA的时候 他A到一半给自己加了攻速",
+          "t_start": 4837,
+          "t_end": 4850
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "索敌的时间和出弹道的时间",
+          "t_start": 4887,
+          "t_end": 4898
+        }
+      ],
+      "reason": "「第1A动画不变」库内已有（fc1:帧时序与计时器-47-7#r1），这里新增的是动画被压缩时出弹道和命中同步提前。「铺弹道」是「出弹道」的误听，同一段下一句就是「出弹道的时间」。",
+      "limitations": [
+        "提前多少帧没有给出，原话是「稍微看出来」",
+        "攻速仍低到理论冷却长于85帧时，第2A动画不会被压缩，不适用"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3第1A途中给自己加了攻速，也不会让第2A提前抬手，因为第1A抬手时动画长度已经确定是85帧",
+      "verdict": "reject",
+      "reason": "通用部分重复：fc1:帧时序与计时器-47-7#r1、qq_expansion:w000130:c01；85帧由同批 vod_wo_20261225_backlog02_022:c01 收录。另外「无论如何加攻速也不会提前第2A」说得过满：主播几分钟后的80攻速算例里，途中加攻速仍把冷却归零从理论约107帧提前到89帧，只是不能早于85帧动画结束。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

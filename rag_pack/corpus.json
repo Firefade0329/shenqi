@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2354,
+ "count": 2390,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -63487,6 +63487,2238 @@
       "time": "05:44",
       "t_start": 344,
       "transcript_file": "transcripts_txt/BV1aTeV6yENP_p1_41898214714.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_001:c01",
+   "text": "涉及对象：无动画机制、后摇只有一帧的治疗单位（如塞雷娅三技能）\n触发条件：目标被这一次治疗奶满血\n机制：无动画机制、后摇只有一帧的治疗单位把目标奶满血后，下一帧就会再次索敌；想让这次索敌成功，只有一帧的时间窗口。",
+   "metadata": {
+    "claim": "无动画机制、后摇只有一帧的治疗单位把目标奶满血后，下一帧就会再次索敌；想让这次索敌成功，只有一帧的时间窗口。",
+    "subject": "无动画机制、后摇只有一帧的治疗单位（如塞雷娅三技能）",
+    "condition": "目标被这一次治疗奶满血",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=140",
+    "quotes": [
+     {
+      "text": "不过是一个无动画机制",
+      "time": "02:20",
+      "t_start": 140,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "以及仅限一帧的后摇 奶完之后立刻索敌 索敌的时候 奶的下一帧奶的满同帧就满血 满血之后下一帧就索敌 导致他想要下次索敌成功的话",
+      "time": "02:36",
+      "t_start": 156,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "只有一帧的时间窗口",
+      "time": "02:53",
+      "t_start": 173,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后假设塞雷娅没口必定满血 请探究这个干员部署和塞雷娅如何开技能",
+      "time": "20:11",
+      "t_start": 1211,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "在出奶之后 满血之后 索敌之前 然后进行一次出伤 然后的话就可以让他无缝续起来了",
+      "time": "20:56",
+      "t_start": 1256,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "39帧奶到 然后的话在40帧索敌 然后的话发现满血了",
+      "time": "22:56",
+      "t_start": 1376,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塞雷娅三技能的机制 它是无动画机制",
+      "time": "44:53",
+      "t_start": 2693,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "无动化机制会以整个攻击间隔为前摇 加上一帧保底后摇",
+      "time": "45:33",
+      "t_start": 2733,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_002:c01",
+   "text": "涉及对象：暮落二技能\n触发条件：技能等级为四级或七级\n机制：暮落二技能的连发次数随技能等级变化：四级时为五连发，七级时为六连发。",
+   "metadata": {
+    "claim": "暮落二技能的连发次数随技能等级变化：四级时为五连发，七级时为六连发。",
+    "subject": "暮落二技能",
+    "condition": "技能等级为四级或七级",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=384",
+    "quotes": [
+     {
+      "text": "四级技能也是五连发 六连发",
+      "time": "06:24",
+      "t_start": 384,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "升到七级就是六连发",
+      "time": "06:35",
+      "t_start": 395,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "说幕落二技能是不是被攻击间隔",
+      "time": "05:40",
+      "t_start": 340,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是我又没有满配的暮落",
+      "time": "06:19",
+      "t_start": 379,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_005:c01",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）\n触发条件：以部署帧为第 0 帧；第 92 帧索敌时范围内还有能被索敌的目标\n机制：弑君者的技能第一次攻击为冷却制，第 32 帧索敌，第 32 帧和第 35 帧出伤；第二次攻击为动画制，第 92 帧索敌，第 93 帧和第 96 帧出伤。",
+   "metadata": {
+    "claim": "弑君者的技能第一次攻击为冷却制，第 32 帧索敌，第 32 帧和第 35 帧出伤；第二次攻击为动画制，第 92 帧索敌，第 93 帧和第 96 帧出伤。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+    "condition": "以部署帧为第 0 帧；第 92 帧索敌时范围内还有能被索敌的目标",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1517",
+    "quotes": [
+     {
+      "text": "第一次出生的话是32和35 然后第二次出伤的话是96和不是93和96",
+      "time": "25:17",
+      "t_start": 1517,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第一次的话是冷却值",
+      "time": "25:30",
+      "t_start": 1530,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第二次的话是动画制",
+      "time": "25:39",
+      "t_start": 1539,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的索敌帧在冷却制的情况下就是32 它在动画制的情况下是92",
+      "time": "25:53",
+      "t_start": 1553,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是零的时候 他部署下去了",
+      "time": "51:46",
+      "t_start": 3106,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "第一次出伤是一秒两帧 写为32",
+      "time": "52:20",
+      "t_start": 3140,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "首先他的技能是固定的 两秒的攻击间隔",
+      "time": "57:25",
+      "t_start": 3445,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "范围内要只有两个目标 第一个的话出伤是32",
+      "time": "00:19",
+      "t_start": 19,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后是35下一帧这一帧 然后的话看一下第2A是93和96",
+      "time": "00:30",
+      "t_start": 30,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_005:c02",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）\n触发条件：全域通用\n机制：弑君者的技能前摇为 1 帧，由逻辑帧控制；两段出伤之间的连击间隔为 3 帧。",
+   "metadata": {
+    "claim": "弑君者的技能前摇为 1 帧，由逻辑帧控制；两段出伤之间的连击间隔为 3 帧。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+    "condition": "全域通用",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1553",
+    "quotes": [
+     {
+      "text": "他是前摇一的情况",
+      "time": "25:53",
+      "t_start": 1553,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他这个是逻辑帧控制的前摇 所以是要赚的 然后的话导致他32帧就可以出生 然后进入三帧的那个连击间隔",
+      "time": "26:29",
+      "t_start": 1589,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "首先他的技能是固定的 两秒的攻击间隔",
+      "time": "57:25",
+      "t_start": 3445,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "导致他是一帧前摇",
+      "time": "59:41",
+      "t_start": 3581,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话三帧连击间隔",
+      "time": "59:53",
+      "t_start": 3593,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_006:c01",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）\n触发条件：目标受到该技能一次攻击的第二段伤害\n机制：弑君者的技能在第二段伤害出伤时给目标挂上持续 180 帧（6 秒）的 Buff，期间弑君者不能再索敌该目标；例如第 35 帧挂上，就持续到第 215 帧。",
+   "metadata": {
+    "claim": "弑君者的技能在第二段伤害出伤时给目标挂上持续 180 帧（6 秒）的 Buff，期间弑君者不能再索敌该目标；例如第 35 帧挂上，就持续到第 215 帧。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+    "condition": "目标受到该技能一次攻击的第二段伤害",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1517",
+    "quotes": [
+     {
+      "text": "第一次出生的话是32和35",
+      "time": "25:17",
+      "t_start": 1517,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再然后的话在35帧的时候挂上180秒 也就是180帧 也就是持续到215帧的时候",
+      "time": "26:38",
+      "t_start": 1598,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "的不可被攻击的Buff",
+      "time": "26:53",
+      "t_start": 1613,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话这个技能是拥有着六秒钟的 就是给敌人挂Buff 让敌人不被自己索敌这么一个机制的",
+      "time": "01:02:27",
+      "t_start": 3747,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是后面这次出生挂上了一个Buff",
+      "time": "01:03:24",
+      "t_start": 3804,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话不可被索敌的Buff 时间是持续到215",
+      "time": "05:04",
+      "t_start": 304,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_006:c02",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）给目标挂的禁止索敌 Buff\n触发条件：索敌发生在 Buff 结束的同一帧\n机制：弑君者的技能给目标挂的禁止索敌 Buff 在结束帧当帧仍然有效：Buff 持续到第 215 帧，则第 215 帧还不能索敌该目标；Buff 在第 276 帧结束，则第 276 帧的索敌也选不到该目标。",
+   "metadata": {
+    "claim": "弑君者的技能给目标挂的禁止索敌 Buff 在结束帧当帧仍然有效：Buff 持续到第 215 帧，则第 215 帧还不能索敌该目标；Buff 在第 276 帧结束，则第 276 帧的索敌也选不到该目标。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）给目标挂的禁止索敌 Buff",
+    "condition": "索敌发生在 Buff 结束的同一帧",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1660",
+    "quotes": [
+     {
+      "text": "由于215帧是不能索敌的 那么下一个可以被索敌的3N帧就是216",
+      "time": "27:40",
+      "t_start": 1660,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的不可被索敌Buff的结束时间是276帧 所以的话这一次就索敌不到 然后导致他还要再加四",
+      "time": "28:48",
+      "t_start": 1728,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以就是这样 同帧是不可以的 同帧是不可以的",
+      "time": "01:09:17",
+      "t_start": 4157,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话是两秒钟之后的十和13",
+      "time": "01:41",
+      "t_start": 101,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_008:c01",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）\n触发条件：范围内始终只有两个目标；以部署帧为第 0 帧\n机制：范围内只有两个目标时，弑君者的技能第三、四、五次攻击分别在第 216、280、401 帧以冷却制索敌，索敌同帧打出第一段伤害，再过 3 帧（第 219、283、404 帧）打出第二段。",
+   "metadata": {
+    "claim": "范围内只有两个目标时，弑君者的技能第三、四、五次攻击分别在第 216、280、401 帧以冷却制索敌，索敌同帧打出第一段伤害，再过 3 帧（第 219、283、404 帧）打出第二段。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+    "condition": "范围内始终只有两个目标；以部署帧为第 0 帧",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1613",
+    "quotes": [
+     {
+      "text": "所以如果我们只有两个单位的话",
+      "time": "26:53",
+      "t_start": 1613,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以都是冷却值触发 都是冷却制",
+      "time": "29:45",
+      "t_start": 1785,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "触发的话都是索敌同帧出生216和280 然后的话再过三帧",
+      "time": "29:56",
+      "t_start": 1796,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再过三帧的话进行第二次出伤",
+      "time": "30:09",
+      "t_start": 1809,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "401帧索敌第一目标",
+      "time": "31:54",
+      "t_start": 1914,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话这一下是冷却值",
+      "time": "32:19",
+      "t_start": 1939,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "401和404",
+      "time": "32:43",
+      "t_start": 1963,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是零的时候 他部署下去了",
+      "time": "51:46",
+      "t_start": 3106,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "范围内要只有两个目标",
+      "time": "00:19",
+      "t_start": 19,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "D3A是216和219",
+      "time": "01:01",
+      "t_start": 61,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话是两秒钟之后的十和13",
+      "time": "01:41",
+      "t_start": 101,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "再然后的话是11和是11 11和14",
+      "time": "02:08",
+      "t_start": 128,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1wPuG6aEyY_p1_40720797532:vod_wo_20261225_backlog02_008:c02",
+   "text": "涉及对象：弑君者的技能（每两秒攻击一次、每次两段伤害）\n触发条件：范围内始终只有两个目标；以部署帧为第 0 帧\n机制：范围内只有两个目标时，弑君者的技能在第五次攻击（第 401 帧）之后，第 461 帧的动画制索敌失败，加四帧到第 465 帧改由冷却制索敌，打出第六次攻击。",
+   "metadata": {
+    "claim": "范围内只有两个目标时，弑君者的技能在第五次攻击（第 401 帧）之后，第 461 帧的动画制索敌失败，加四帧到第 465 帧改由冷却制索敌，打出第六次攻击。",
+    "subject": "弑君者的技能（每两秒攻击一次、每次两段伤害）",
+    "condition": "范围内始终只有两个目标；以部署帧为第 0 帧",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-08",
+    "source_url": "https://www.bilibili.com/video/BV1wPuG6aEyY?p=1&t=1963",
+    "quotes": [
+     {
+      "text": "401和404 然后的话下一个目标下一个目标是461 动画制索敌失败 然后的话还要加四",
+      "time": "32:43",
+      "t_start": 1963,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "加四走冷却值",
+      "time": "32:56",
+      "t_start": 1976,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话这里变成465",
+      "time": "33:00",
+      "t_start": 1980,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以如果我们只有两个单位的话",
+      "time": "26:53",
+      "t_start": 1613,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p1_40720797532.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是零的时候 他部署下去了",
+      "time": "51:46",
+      "t_start": 3106,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "再然后的话是15和18 两秒钟之后的15和十八一秒",
+      "time": "02:35",
+      "t_start": 155,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他只打两个目标 当然只有这点 他是是他哪来的8A我搞错了 我算多了 根本就不可能有8A 就是每个人3A",
+      "time": "03:16",
+      "t_start": 196,
+      "transcript_file": "transcripts_txt/BV1wPuG6aEyY_p2_40722629133.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV14VZCB1EJR_p2_36120103154:vod_wo_20261225_backlog02_011:c01",
+   "text": "涉及对象：「天有四时」\n触发条件：「天有四时」生效时\n机制：「天有四时」的加成包含攻击、攻速、血量和技力四项。",
+   "metadata": {
+    "claim": "「天有四时」的加成包含攻击、攻速、血量和技力四项。",
+    "subject": "「天有四时」",
+    "condition": "「天有四时」生效时",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-17",
+    "source_url": "https://www.bilibili.com/video/BV14VZCB1EJR?p=2&t=449",
+    "quotes": [
+     {
+      "text": "天有40是攻击攻速血量和技力",
+      "time": "07:29",
+      "t_start": 449,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "天有四时地生五金",
+      "time": "01:30:42",
+      "t_start": 5442,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "难道没有四个碎的 天有40就不叫天有40了吗",
+      "time": "07:05",
+      "t_start": 425,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是包括天有40 每四秒加一",
+      "time": "13:59",
+      "t_start": 839,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我好像凑不出来四个岁",
+      "time": "14:24",
+      "t_start": 868,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV14VZCB1EJR_p2_36120103154:vod_wo_20261225_backlog02_014:c01",
+   "text": "涉及对象：交通亭的法抗\n触发条件：交通亭尚未被减抗\n机制：交通亭的法抗为 75；攻击力 3578、法术穿透 26 的史尔特尔第一下打交通亭，按 49 点法抗结算，造成 1825 伤害。",
+   "metadata": {
+    "claim": "交通亭的法抗为 75；攻击力 3578、法术穿透 26 的史尔特尔第一下打交通亭，按 49 点法抗结算，造成 1825 伤害。",
+    "subject": "交通亭的法抗",
+    "condition": "交通亭尚未被减抗",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-17",
+    "source_url": "https://www.bilibili.com/video/BV14VZCB1EJR?p=2&t=2503",
+    "quotes": [
+     {
+      "text": "这个史尔特尔打交通亭该是多少红字",
+      "time": "41:43",
+      "t_start": 2503,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们说啊交通亭是75法抗 我们这个四二有26法穿 也就是49的 然后的话3578×0.5",
+      "time": "42:05",
+      "t_start": 2525,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是如果是49法抗 就是1825",
+      "time": "42:57",
+      "t_start": 2577,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "1825没问题",
+      "time": "44:38",
+      "t_start": 2678,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV14VZCB1EJR_p2_36120103154:vod_wo_20261225_backlog02_015:c02",
+   "text": "涉及对象：交通亭的减抗叠层\n触发条件：交通亭被连续攻击\n机制：交通亭每被打一下叠一层减抗，每层减 1 点法抗；但叠到一层时按零层计算，叠到两层时恢复正常、减 2 点，所以只有第二下攻击吃不到应有的减抗，第三下起正常。",
+   "metadata": {
+    "claim": "交通亭每被打一下叠一层减抗，每层减 1 点法抗；但叠到一层时按零层计算，叠到两层时恢复正常、减 2 点，所以只有第二下攻击吃不到应有的减抗，第三下起正常。",
+    "subject": "交通亭的减抗叠层",
+    "condition": "交通亭被连续攻击",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-02-17",
+    "source_url": "https://www.bilibili.com/video/BV14VZCB1EJR?p=2&t=2642",
+    "quotes": [
+     {
+      "text": "75法抗是那个26法穿 所以是49 四十九零.51打一下减一点",
+      "time": "44:02",
+      "t_start": 2642,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "还是个1825",
+      "time": "44:47",
+      "t_start": 2687,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "1896",
+      "time": "44:56",
+      "t_start": 2696,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是它叠层一的时候也视为叠层零 但是叠层二的时候又正常了",
+      "time": "45:36",
+      "t_start": 2736,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是这个表现后面都是正常的 第四下什么的都是正常的",
+      "time": "45:49",
+      "t_start": 2749,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是只有第二下是特殊的 第二下按理会吃到一层减抗 但是没有吃到",
+      "time": "46:05",
+      "t_start": 2765,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个史尔特尔打交通亭该是多少红字",
+      "time": "41:43",
+      "t_start": 2503,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们说啊交通亭是75法抗",
+      "time": "42:05",
+      "t_start": 2525,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "1825没问题",
+      "time": "44:38",
+      "t_start": 2678,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "设计师怎么能给我每A1下掉一抗呢",
+      "time": "01:02:11",
+      "t_start": 3731,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p2_35969567370.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_017:c01",
+   "text": "涉及对象：M3普攻触发的攻速加成\n触发条件：M3普攻的治疗弹道奶到目标时\n机制：M3普攻触发的攻速加成从奶到目标时开始算，不是从出弹道时开始算。",
+   "metadata": {
+    "claim": "M3普攻触发的攻速加成从奶到目标时开始算，不是从出弹道时开始算。",
+    "subject": "M3普攻触发的攻速加成",
+    "condition": "M3普攻的治疗弹道奶到目标时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=356",
+    "quotes": [
+     {
+      "text": "有出奶攻速是从出奶算 技力是从出弹道算",
+      "time": "05:56",
+      "t_start": 356,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3的情况是一个比较麻烦的情况 他有前摇 有弹道",
+      "time": "05:46",
+      "t_start": 346,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "总之这一次是21帧命中 证明其前摇卫视还是三帧出奶",
+      "time": "08:31",
+      "t_start": 511,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "18帧三帧出奶加起来是21帧",
+      "time": "28:41",
+      "t_start": 1721,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后他奶自己之后是1.02的冷却 1.02的攻速",
+      "time": "01:24:55",
+      "t_start": 5095,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_021:c01",
+   "text": "涉及对象：伊内丝的三技能\n触发条件：三技能前摇阶段\n机制：伊内丝三技能的前摇阶段没有无敌，这段时间可以被打死。",
+   "metadata": {
+    "claim": "伊内丝三技能的前摇阶段没有无敌，这段时间可以被打死。",
+    "subject": "伊内丝的三技能",
+    "condition": "三技能前摇阶段",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=1349",
+    "quotes": [
+     {
+      "text": "伊内丝三技能确实前摇阶段是没有无敌的 他可以被打死",
+      "time": "22:29",
+      "t_start": 1349,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_022:c01",
+   "text": "涉及对象：M3的普攻动画\n触发条件：攻速没有把动画压短时；85帧也是这个动画的最长长度\n机制：M3普攻的动画长度为85帧。",
+   "metadata": {
+    "claim": "M3普攻的动画长度为85帧。",
+    "subject": "M3的普攻动画",
+    "condition": "攻速没有把动画压短时；85帧也是这个动画的最长长度",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=2253",
+    "quotes": [
+     {
+      "text": "这个人的动画长度是85帧",
+      "time": "37:33",
+      "t_start": 2253,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "普攻的动画长度85帧 普攻的前摇18帧",
+      "time": "01:07:54",
+      "t_start": 4074,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这里因为动画最长是85帧 他走不了动画机制",
+      "time": "01:37:31",
+      "t_start": 5851,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_023:c01",
+   "text": "涉及对象：M3的普攻前摇\n触发条件：普攻动画没有被加攻速压缩时\n机制：M3普攻的前摇（从索敌到出弹道）为18帧。",
+   "metadata": {
+    "claim": "M3普攻的前摇（从索敌到出弹道）为18帧。",
+    "subject": "M3的普攻前摇",
+    "condition": "普攻动画没有被加攻速压缩时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=1721",
+    "quotes": [
+     {
+      "text": "18帧三帧出奶加起来是21帧",
+      "time": "28:41",
+      "t_start": 1721,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "普攻前摇18帧 一格出奶13帧",
+      "time": "37:43",
+      "t_start": 2263,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "普攻的动画长度85帧 普攻的前摇18帧",
+      "time": "01:07:54",
+      "t_start": 4074,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "出伤或者出弹道的时间 这一段叫前摇",
+      "time": "01:31:59",
+      "t_start": 5519,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的第2A的动画会被压缩 所以我们还是可以稍微看出来 他第2A的铺弹道的时间 和弹道命中的时间是更早了的",
+      "time": "01:21:13",
+      "t_start": 4873,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_026:c01",
+   "text": "涉及对象：M3普攻的治疗弹道\n触发条件：目标与M3的相对位置不同，攻速条件相同\n机制：M3普攻奶不同相对位置的目标时，前摇时间固定，变化的是治疗弹道的飞行时间。",
+   "metadata": {
+    "claim": "M3普攻奶不同相对位置的目标时，前摇时间固定，变化的是治疗弹道的飞行时间。",
+    "subject": "M3普攻的治疗弹道",
+    "condition": "目标与M3的相对位置不同，攻速条件相同",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3055",
+    "quotes": [
+     {
+      "text": "是它往不同的地方奶 他的弹道有飞行时间",
+      "time": "50:55",
+      "t_start": 3055,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那你看他的前额前摇时间还是很固定的",
+      "time": "53:13",
+      "t_start": 3193,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "主要是出奶的时间 22",
+      "time": "53:18",
+      "t_start": 3198,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_026:c02",
+   "text": "涉及对象：M3的跳跃技能\n触发条件：开技能跳到目标格\n机制：M3开技能跳跃时，从开技能到落地为22帧，跳到不同的格子都一样。",
+   "metadata": {
+    "claim": "M3开技能跳跃时，从开技能到落地为22帧，跳到不同的格子都一样。",
+    "subject": "M3的跳跃技能",
+    "condition": "开技能跳到目标格",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3055",
+    "quotes": [
+     {
+      "text": "不是每一格跳不一样",
+      "time": "50:55",
+      "t_start": 3055,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "跳本身是一样的 你看从技能到落地是22帧 这个没有什么问题",
+      "time": "50:55",
+      "t_start": 3055,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_027:c01",
+   "text": "涉及对象：M3普攻的治疗弹道\n触发条件：目标格以M3所在格为基准，按画面的上下左右计\n机制：M3普攻治疗弹道的飞行时间：奶上二左一的目标为6帧，奶上一左一的目标为5帧，奶左下一格的目标为7帧。",
+   "metadata": {
+    "claim": "M3普攻治疗弹道的飞行时间：奶上二左一的目标为6帧，奶上一左一的目标为5帧，奶左下一格的目标为7帧。",
+    "subject": "M3普攻的治疗弹道",
+    "condition": "目标格以M3所在格为基准，按画面的上下左右计",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3095",
+    "quotes": [
+     {
+      "text": "上二上二 左一是六",
+      "time": "51:35",
+      "t_start": 3095,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "上衣左一是五",
+      "time": "51:39",
+      "t_start": 3099,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你看它向左下一格是七帧",
+      "time": "53:33",
+      "t_start": 3213,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "上二左一是60 左下一格是七",
+      "time": "53:43",
+      "t_start": 3223,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "上二左一和上一左一",
+      "time": "46:50",
+      "t_start": 2810,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "左地面左下地面",
+      "time": "44:21",
+      "t_start": 2661,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_027:c02",
+   "text": "涉及对象：M3普攻的治疗弹道\n触发条件：治疗目标是M3自己\n机制：M3普攻奶自己时，出弹道后2帧奶到。",
+   "metadata": {
+    "claim": "M3普攻奶自己时，出弹道后2帧奶到。",
+    "subject": "M3普攻的治疗弹道",
+    "condition": "治疗目标是M3自己",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3350",
+    "quotes": [
+     {
+      "text": "两帧奶到自己",
+      "time": "55:50",
+      "t_start": 3350,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯奶自己",
+      "time": "55:54",
+      "t_start": 3354,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "奶自己的话是两帧 就是18+2是20帧",
+      "time": "01:24:38",
+      "t_start": 5078,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_029:c01",
+   "text": "涉及对象：干员弹道的飞行时间\n触发条件：弹道从干员飞向目标单位\n机制：干员的弹道起点有三维坐标，高度真实存在，因此高台与地面的高低差会影响弹道飞行时间。",
+   "metadata": {
+    "claim": "干员的弹道起点有三维坐标，高度真实存在，因此高台与地面的高低差会影响弹道飞行时间。",
+    "subject": "干员弹道的飞行时间",
+    "condition": "弹道从干员飞向目标单位",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3596",
+    "quotes": [
+     {
+      "text": "干员的弹道起点其实是有三维坐标的",
+      "time": "59:56",
+      "t_start": 3596,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你看着他高 他就是真的高",
+      "time": "01:00:09",
+      "t_start": 3609,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以的话高台和地面是可以影响飞行时间的",
+      "time": "01:00:20",
+      "t_start": 3620,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他脱手的弹道飞到敌人身上 这是走一个三维的坐标变化的",
+      "time": "02:39:45",
+      "t_start": 9585,
+      "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_030:c01",
+   "text": "涉及对象：M3的弹道起点\n触发条件：全域通用\n机制：M3的弹道起点偏上。",
+   "metadata": {
+    "claim": "M3的弹道起点偏上。",
+    "subject": "M3的弹道起点",
+    "condition": "全域通用",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3747",
+    "quotes": [
+     {
+      "text": "你看M3经过各种测试 就可以明显发现 他的弹道起点是偏偏左和偏上的 对他是偏左和偏上的",
+      "time": "01:02:27",
+      "t_start": 3747,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_031:c01",
+   "text": "涉及对象：M3普攻的治疗弹道\n触发条件：目标在M3左侧的高台上\n机制：M3普攻奶左侧高台上的目标时，治疗弹道飞行4帧。",
+   "metadata": {
+    "claim": "M3普攻奶左侧高台上的目标时，治疗弹道飞行4帧。",
+    "subject": "M3普攻的治疗弹道",
+    "condition": "目标在M3左侧的高台上",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3821",
+    "quotes": [
+     {
+      "text": "这里是123 四没有问题 就是四帧",
+      "time": "01:03:41",
+      "t_start": 3821,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "左高台是四",
+      "time": "01:03:54",
+      "t_start": 3834,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_033:c01",
+   "text": "涉及对象：M3普攻的治疗弹道\n触发条件：目标在M3下方的高台上\n机制：M3普攻奶下方高台上的目标时，治疗弹道飞行5帧。",
+   "metadata": {
+    "claim": "M3普攻奶下方高台上的目标时，治疗弹道飞行5帧。",
+    "subject": "M3普攻的治疗弹道",
+    "condition": "目标在M3下方的高台上",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=3962",
+    "quotes": [
+     {
+      "text": "下高台是五帧",
+      "time": "01:06:02",
+      "t_start": 3962,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_036:c02",
+   "text": "涉及对象：M3普攻的出弹道与命中时间\n触发条件：攻速加成在第1A抬手之后获得，且足以让第2A的动画被压缩\n机制：M3的普攻动画被攻速加成压缩时，出弹道和弹道命中的时间也会提前；第1A途中获得的攻速加成从第2A起才有这个效果。",
+   "metadata": {
+    "claim": "M3的普攻动画被攻速加成压缩时，出弹道和弹道命中的时间也会提前；第1A途中获得的攻速加成从第2A起才有这个效果。",
+    "subject": "M3普攻的出弹道与命中时间",
+    "condition": "攻速加成在第1A抬手之后获得，且足以让第2A的动画被压缩",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=4873",
+    "quotes": [
+     {
+      "text": "只不过从第2A开始的话 他的第2A的动画会被压缩 所以我们还是可以稍微看出来 他第2A的铺弹道的时间 和弹道命中的时间是更早了的",
+      "time": "01:21:13",
+      "t_start": 4873,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是说即使DA的时候 他A到一半给自己加了攻速",
+      "time": "01:20:37",
+      "t_start": 4837,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "索敌的时间和出弹道的时间",
+      "time": "01:21:27",
+      "t_start": 4887,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_037:c01",
+   "text": "涉及对象：弧光中的M3\n触发条件：弧光，落地后的前10秒\n机制：弧光中，M3落地后的前10秒攻速降低30。",
+   "metadata": {
+    "claim": "弧光中，M3落地后的前10秒攻速降低30。",
+    "subject": "弧光中的M3",
+    "condition": "弧光，落地后的前10秒",
+    "category": "状态效果",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=4887",
+    "quotes": [
+     {
+      "text": "因为湖光这个图有一个什么特性",
+      "time": "01:21:27",
+      "t_start": 4887,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是落地的前十秒扣是扣一三十攻速的对吧",
+      "time": "01:21:38",
+      "t_start": 4898,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3有三个阶段 首先是常态 最高攻速有0.97攻速对吧 然后的话是前十秒有0.67攻速",
+      "time": "01:28:06",
+      "t_start": 5286,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对算上合约tag 不考虑其他任何加成",
+      "time": "01:27:48",
+      "t_start": 5268,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_042:c02",
+   "text": "涉及对象：攻击回复类技能的技力\n触发条件：技能为攻击回复\n机制：攻击回复类技能的技力在事件帧（出伤或出弹道的那一帧）回复。",
+   "metadata": {
+    "claim": "攻击回复类技能的技力在事件帧（出伤或出弹道的那一帧）回复。",
+    "subject": "攻击回复类技能的技力",
+    "condition": "技能为攻击回复",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=5535",
+    "quotes": [
+     {
+      "text": "那个出伤或者出弹道的时间就叫事件帧 他也是攻击技能额攻回技能技力回复的时间",
+      "time": "01:32:15",
+      "t_start": 5535,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是奶到前摇18帧的时候就可以出祭礼了",
+      "time": "01:35:10",
+      "t_start": 5710,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_043:c03",
+   "text": "涉及对象：M3（Mon3tr）的首次索敌\n触发条件：M3 三技能跳回落地后\n机制：M3 跳回落地后，第一次索敌在第 32 帧。",
+   "metadata": {
+    "claim": "M3 跳回落地后，第一次索敌在第 32 帧。",
+    "subject": "M3（Mon3tr）的首次索敌",
+    "condition": "M3 三技能跳回落地后",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=5324",
+    "quotes": [
+     {
+      "text": "首先落地32帧",
+      "time": "01:28:44",
+      "t_start": 5324,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是前摇落地32帧 第一次索敌",
+      "time": "01:28:49",
+      "t_start": 5329,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3跳回去之后多久能回到15季里来",
+      "time": "01:26:50",
+      "t_start": 5210,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说M3的三技能 在下地的时候",
+      "time": "14:35",
+      "t_start": 875,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_044:c02",
+   "text": "涉及对象：M3（Mon3tr）的普攻间隔\n触发条件：M3 攻速为 0.97，攻击全程攻速不变\n机制：M3 在 0.97 攻速下的普攻间隔是 90 帧：冷却超过 85 帧的最长动画，只能走冷却机制，冷却在第 89 帧归零，第 90 帧索敌。",
+   "metadata": {
+    "claim": "M3 在 0.97 攻速下的普攻间隔是 90 帧：冷却超过 85 帧的最长动画，只能走冷却机制，冷却在第 89 帧归零，第 90 帧索敌。",
+    "subject": "M3（Mon3tr）的普攻间隔",
+    "condition": "M3 攻速为 0.97，攻击全程攻速不变",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=5838",
+    "quotes": [
+     {
+      "text": "D这个向上五八十九帧 冷却归90帧 索敌",
+      "time": "01:37:18",
+      "t_start": 5838,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里因为动画最长是85帧 他走不了动画机制",
+      "time": "01:37:31",
+      "t_start": 5851,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "只能走冷却机制",
+      "time": "01:37:43",
+      "t_start": 5863,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "M3有三个阶段 首先是常态 最高攻速有0.97攻速对吧",
+      "time": "01:28:06",
+      "t_start": 5286,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个90是因为你看2.85×1",
+      "time": "01:37:00",
+      "t_start": 5820,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c01",
+   "text": "涉及对象：M3（Mon3tr）和伊内丝的攻速加成\n触发条件：M3 或伊内丝在攻击中触发自身攻速加成时\n机制：M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
+   "metadata": {
+    "claim": "M3 和伊内丝的攻速加成是在自己攻击过程的中途加上的。",
+    "subject": "M3（Mon3tr）和伊内丝的攻速加成",
+    "condition": "M3 或伊内丝在攻击中触发自身攻速加成时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=6080",
+    "quotes": [
+     {
+      "text": "所以我们说M3是一个特别麻烦的干员 M3并非不分段计算 但也并非能完全分段计算",
+      "time": "01:41:20",
+      "t_start": 6080,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "包括伊内斯之类的攻速计算",
+      "time": "01:41:32",
+      "t_start": 6092,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这种在自己攻击过程中的一半加的攻速 他们的计算是最麻烦的一种 需要考虑很多情况才能算准",
+      "time": "01:41:52",
+      "t_start": 6112,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以在M3这个问题上 我们就可以想到什么 就是说即使DA的时候 他A到一半给自己加了攻速",
+      "time": "01:20:37",
+      "t_start": 4837,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_048:c02",
+   "text": "涉及对象：忍冬的攻速加成\n触发条件：忍冬触发自身攻速加成时\n机制：忍冬的攻速加成在攻击结束前后计算，不是在命中帧加上的，因此计算忍冬的攻击间隔时不需要考虑攻击中途变速。",
+   "metadata": {
+    "claim": "忍冬的攻速加成在攻击结束前后计算，不是在命中帧加上的，因此计算忍冬的攻击间隔时不需要考虑攻击中途变速。",
+    "subject": "忍冬的攻速加成",
+    "condition": "忍冬触发自身攻速加成时",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=6092",
+    "quotes": [
+     {
+      "text": "还有那个就是忍冬啊 不忍冬不需要 因为忍冬是在那个攻击结束前后计算的",
+      "time": "01:41:32",
+      "t_start": 6092,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "忍冬不是命中帧接加的攻速",
+      "time": "01:41:48",
+      "t_start": 6108,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这种在自己攻击过程中的一半加的攻速 他们的计算是最麻烦的一种 需要考虑很多情况才能算准",
+      "time": "01:41:52",
+      "t_start": 6112,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_050:c02",
+   "text": "涉及对象：黍技能期间的攻击间隔\n触发条件：黍开启加 25 攻速的技能，没有其他攻速加成\n机制：黍在技能期间没有吃到其他攻速加成时，攻击间隔实测为 29 帧。",
+   "metadata": {
+    "claim": "黍在技能期间没有吃到其他攻速加成时，攻击间隔实测为 29 帧。",
+    "subject": "黍技能期间的攻击间隔",
+    "condition": "黍开启加 25 攻速的技能，没有其他攻速加成",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=6532",
+    "quotes": [
+     {
+      "text": "这一帧回血对吧 这一帧是20帧不 这是19帧 这是19帧",
+      "time": "01:48:52",
+      "t_start": 6532,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这这是哎这是18帧",
+      "time": "01:49:06",
+      "t_start": 6546,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是17帧对吧",
+      "time": "01:49:16",
+      "t_start": 6556,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是16帧 这29没有问题对吧",
+      "time": "01:49:25",
+      "t_start": 6565,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯首先第一遍测我们觉得没有问题 这里是29",
+      "time": "01:49:58",
+      "t_start": 6598,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "黍在开技能的时候的攻击间隔是多少",
+      "time": "01:44:11",
+      "t_start": 6251,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那请问在技能加25攻速",
+      "time": "01:44:53",
+      "t_start": 6293,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对的约等于29是吧 那我们实际看一下情况 首先这个是向左的 他没有吃到任何的其他攻速对吧",
+      "time": "01:46:18",
+      "t_start": 6378,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "OK那就承认结果是我以前测的不对",
+      "time": "01:58:23",
+      "t_start": 7103,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_051:c01",
+   "text": "涉及对象：黍的近战攻击与远程攻击\n触发条件：universal\n机制：黍的近战攻击和远程攻击是两套不同的攻击。",
+   "metadata": {
+    "claim": "黍的近战攻击和远程攻击是两套不同的攻击。",
+    "subject": "黍的近战攻击与远程攻击",
+    "condition": "universal",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=6703",
+    "quotes": [
+     {
+      "text": "他近战远程使用了两套 不同的就是他近战两程是两远两套不同的攻击",
+      "time": "01:51:43",
+      "t_start": 6703,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "对这是一些问题 远程和近战不是同一套动画",
+      "time": "02:06:57",
+      "t_start": 7617,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后的话逻辑也是不同的",
+      "time": "02:07:05",
+      "t_start": 7625,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "实际上黍的攻击动画长度 他的就是有一种攻击模式是36 另一种是39",
+      "time": "03:01:28",
+      "t_start": 10888,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个对应的是远程奶 而39这个对应的是近战奶",
+      "time": "03:01:41",
+      "t_start": 10901,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_051:c02",
+   "text": "涉及对象：黍的远程治疗\n触发条件：黍处于远程状态，抬手后原目标不再需要治疗\n机制：黍处于远程状态时在抬手时就选定治疗目标；若抬手后该目标不再缺血，这次前摇不会出奶。",
+   "metadata": {
+    "claim": "黍处于远程状态时在抬手时就选定治疗目标；若抬手后该目标不再缺血，这次前摇不会出奶。",
+    "subject": "黍的远程治疗",
+    "condition": "黍处于远程状态，抬手后原目标不再需要治疗",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=7109",
+    "quotes": [
+     {
+      "text": "他的远程是会就是进行抬手索敌的 比如说敌人 如果那个就是呃他要损奶的人",
+      "time": "01:58:29",
+      "t_start": 7109,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "掏奶的人在这一帧不扣血了 他是会撤退的啊 他是会前摇出不来的",
+      "time": "01:58:45",
+      "t_start": 7125,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "蜀其实也是一个很麻烦的干员",
+      "time": "01:43:32",
+      "t_start": 6212,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但他现在是远程状态 他就会重新抬手",
+      "time": "02:06:37",
+      "t_start": 7597,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_053:c01",
+   "text": "涉及对象：黍的近战治疗\n触发条件：黍处于近战状态\n机制：黍处于近战状态时，在命中帧才选择血量最低的目标治疗；抬手后撤退原本要奶的目标，不会吞掉这次治疗。",
+   "metadata": {
+    "claim": "黍处于近战状态时，在命中帧才选择血量最低的目标治疗；抬手后撤退原本要奶的目标，不会吞掉这次治疗。",
+    "subject": "黍的近战治疗",
+    "condition": "黍处于近战状态",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=7364",
+    "quotes": [
+     {
+      "text": "但是实际上他是命中帧奶的 他在命中帧的时候才会选择这个血",
+      "time": "02:02:44",
+      "t_start": 7364,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "最少不会说我撤了之后就吞奶 但是如果是远程就不一样了",
+      "time": "02:02:57",
+      "t_start": 7377,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "蜀其实也是一个很麻烦的干员",
+      "time": "01:43:32",
+      "t_start": 6212,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "注意这里是近战啊 这里是近战 这里是近战",
+      "time": "02:01:03",
+      "t_start": 7263,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_054:c01",
+   "text": "涉及对象：黍的技能地板名单\n触发条件：黍技能结束的那一帧，恰好有敌人切换到黍铺的地板上\n机制：黍技能结束的那一帧，若恰好有敌人切换格子、且切换后的格子是黍铺的地板，会触发一个 bug：黍用来记录地板上有人的名单会卡死，之后无法更新。",
+   "metadata": {
+    "claim": "黍技能结束的那一帧，若恰好有敌人切换格子、且切换后的格子是黍铺的地板，会触发一个 bug：黍用来记录地板上有人的名单会卡死，之后无法更新。",
+    "subject": "黍的技能地板名单",
+    "condition": "黍技能结束的那一帧，恰好有敌人切换到黍铺的地板上",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=7395",
+    "quotes": [
+     {
+      "text": "在技能结束帧恰好有怪 在这一帧切换格子 并且切换过后的格子是黍铺的地板",
+      "time": "02:03:15",
+      "t_start": 7395,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "哦对在触发这个Buff之后的话 他的那个就是记录填上 有人的名单就会彻底卡死",
+      "time": "02:05:02",
+      "t_start": 7502,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话他后续就没有办法更新这个名单了 对",
+      "time": "02:05:21",
+      "t_start": 7521,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没修黍在打哨兵那个bug 没有修 那个bug的触发条件是如果在技能结束 真恰好有怪在地板上",
+      "time": "02:03:04",
+      "t_start": 7384,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_055:c01",
+   "text": "涉及对象：黍开技能后的首次索敌\n触发条件：黍开启技能后，范围内有需要治疗的目标\n机制：黍开技能后第 7 帧索敌。",
+   "metadata": {
+    "claim": "黍开技能后第 7 帧索敌。",
+    "subject": "黍开技能后的首次索敌",
+    "condition": "黍开启技能后，范围内有需要治疗的目标",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2025-12-31",
+    "source_url": "https://www.bilibili.com/video/BV1VBiNBbEsA?p=1&t=7931",
+    "quotes": [
+     {
+      "text": "七帧抬手了对是七 七帧抬手了",
+      "time": "02:12:11",
+      "t_start": 7931,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "开技能后七帧索敌",
+      "time": "02:13:27",
+      "t_start": 8007,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "七帧索敌",
+      "time": "02:13:27",
+      "t_start": 8705,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是个这是个皮肤黍对吧",
+      "time": "02:37:53",
+      "t_start": 9473,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "首先是七帧 七帧索敌的话 下次索敌应该是43帧",
+      "time": "02:39:12",
+      "t_start": 9552,
+      "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

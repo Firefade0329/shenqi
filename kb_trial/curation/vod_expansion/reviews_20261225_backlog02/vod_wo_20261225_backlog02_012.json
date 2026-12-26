@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_012",
+  "batch": "20261225_backlog02",
+  "stem": "BV14VZCB1EJR_p2_36120103154",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "be90247dd2131278ceb409df48b9144b484b7636fe75467e323a225c63a24e2d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在主播这次的阵容里，如果没有天佑40带来的12血量，黍会被光剑一刀砍死。",
+      "verdict": "reject",
+      "reason": "「天佑40」是「天有四时」的听写错字。命题只是说主播这一次阵容里少了 12 血量黍会被光剑一刀打死，没有给出黍的血量、光剑的伤害和 12 的单位，属于一次性实战描述，不能复用。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

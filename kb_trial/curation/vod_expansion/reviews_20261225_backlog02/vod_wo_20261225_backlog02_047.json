@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_047",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "fe1377eafda34c00949f19c90d28efc2a60dc3c6b0e3e5768fee97854c8d06cf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻击动画结束时会检测剩余冷却是否小于0.5帧：小于0.5则舍掉、立刻可以抬手；不小于0.5则不能立刻抬手，完全走冷却机制",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000465:c01（剩余冷却小于 0.5 直接抬手，不小于 0.5 时向上取整再 +1）、qq_expansion:w000078:c01、qq_expansion:w000677:c02 结论相同。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "最长动画为85帧时，冷却85.4帧的攻击在85帧就能再次抬手（动画结束剩0.4帧冷却被舍掉），冷却86.4帧的攻击要到88帧才抬手（87帧归零、下一帧抬手）",
+      "verdict": "reject",
+      "reason": "重复：是 qq_expansion:w000465:c01 和 qq_expansion:w000677:c03 的换数字举例（库内例子为 28.4 帧冷却在 29 帧归零、30 帧抬手），85.4→85、86.4→88 可由库内规则直接算出，无新增规则。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,50 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_042",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "6b59478678c2270d80b820f00b831f299cb97a4b91dc0e8fd26db9452855f663",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "攻击回复类技能的技力在事件帧（出伤或出弹道的那一帧）回复。",
+      "subject": "攻击回复类技能的技力",
+      "condition": "技能为攻击回复",
+      "scope": "universal",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "那个出伤或者出弹道的时间就叫事件帧 他也是攻击技能额攻回技能技力回复的时间",
+          "t_start": 5535,
+          "t_end": 5547
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "他是奶到前摇18帧的时候就可以出祭礼了",
+          "t_start": 5710,
+          "t_end": 5719
+        }
+      ],
+      "reason": "主播给事件帧下定义后，直接说明这也是攻回技能回复技力的时间。事件帧的定义库里已有（fc1:索敌-16-10#r0），不重复收；库内 qq_expansion:w001693:c01 只讲远程干员靠产生弹道回技力，这里新增的是攻回时点统一落在事件帧。M3 的计算用的是同一口径：前摇 18 帧时就能出技力。",
+      "limitations": [
+        "逐字稿把「出技力」写作「出祭礼」。",
+        "没有说明连击、多段攻击等情况如何回复。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "从索敌到出伤或出弹道的时间叫前摇，从出伤或出弹道到动作结束的时间叫后摇",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000270:c03（抬手到事件帧叫前摇，事件帧到结束叫后摇）、qq_expansion:w000929:c02 已有相同定义。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

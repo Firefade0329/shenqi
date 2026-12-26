@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_019",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "556d091a16e30c89c3f1d0302d6bff3eb8ddec6d4fae353984312e06ab9a8c77",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3吃到加攻速时，攻击动画长度会被缩短",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-3#r0（抬手时按攻速确定动画长度，即动画吃攻速）、qq_expansion:w000270:c01（动画理论长度按 间隔/攻速 计算）。这里只是M3身上的一次观察，没有给出新的数值。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

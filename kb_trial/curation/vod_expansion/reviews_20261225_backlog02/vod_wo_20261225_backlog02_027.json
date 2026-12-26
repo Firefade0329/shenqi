@@ -1,0 +1,96 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_027",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "72dbbc6ec9495baa3dc29fab778c01cfcdc0bbff906f08a4c62db1b9979b5e0a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3普攻治疗弹道的飞行时间：奶上二左一的目标为6帧，奶上一左一的目标为5帧，奶左下一格的目标为7帧。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标格以M3所在格为基准，按画面的上下左右计",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "上二上二 左一是六",
+          "t_start": 3095,
+          "t_end": 3099
+        },
+        {
+          "text": "上衣左一是五",
+          "t_start": 3099,
+          "t_end": 3102
+        },
+        {
+          "text": "你看它向左下一格是七帧",
+          "t_start": 3213,
+          "t_end": 3218
+        },
+        {
+          "text": "上二左一是60 左下一格是七",
+          "t_start": 3223,
+          "t_end": 3236
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "上二左一和上一左一",
+          "t_start": 2810,
+          "t_end": 2829
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "左地面左下地面",
+          "t_start": 2661,
+          "t_end": 2671
+        }
+      ],
+      "reason": "三个相对位置各自给出帧数，22到29帧的读数与7帧相符，随后又复述了一遍。「上衣左一」是「上一左一」的误听，前文同样列出过「上二左一和上一左一」；「60」是「六」的误听，与前面「左一是六」一致。",
+      "limitations": [
+        "主播读帧实测，未回看原片核对",
+        "主播没有逐个说明目标在地面还是高台；测试清单把左下列为地面，高台位置是之后另测的"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "M3普攻奶自己时，出弹道后2帧奶到。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "治疗目标是M3自己",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "两帧奶到自己",
+          "t_start": 3350,
+          "t_end": 3354
+        },
+        {
+          "text": "嗯奶自己",
+          "t_start": 3354,
+          "t_end": 3359
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "奶自己的话是两帧 就是18+2是20帧",
+          "t_start": 5078,
+          "t_end": 5087
+        }
+      ],
+      "reason": "主播实测后连说两遍，后面的算例也按「奶自己的话是两帧 就是18+2是20帧」代入，前后一致。",
+      "limitations": [
+        "主播读帧实测，未回看原片核对"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,53 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_002",
+  "batch": "20261225_backlog02",
+  "stem": "BV1wPuG6aEyY_p1_40720797532",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "96c047b94036a7b711fc0f07fac856b5749e1e9651d88dc49a0abee365a037a0",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "暮落二技能的连发次数随技能等级变化：四级时为五连发，七级时为六连发。",
+      "subject": "暮落二技能",
+      "condition": "技能等级为四级或七级",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "四级技能也是五连发 六连发",
+          "t_start": 384,
+          "t_end": 395
+        },
+        {
+          "text": "升到七级就是六连发",
+          "t_start": 395,
+          "t_end": 423
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "说幕落二技能是不是被攻击间隔",
+          "t_start": 340,
+          "t_end": 351
+        },
+        {
+          "stem": "BV1wPuG6aEyY_p1_40720797532",
+          "text": "但是我又没有满配的暮落",
+          "t_start": 379,
+          "t_end": 384
+        }
+      ],
+      "reason": "主播对照满配与不满配的技能描述时读出。「幕落」「木落」是「暮落」的听写错字。库内 vod_wo_20261225_backlog01_013:c01、014:c01 只写「六连击」，没有写等级差别，这里只保留等级差别。",
+      "limitations": [
+        "五级、六级时是几连发，主播没有说。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

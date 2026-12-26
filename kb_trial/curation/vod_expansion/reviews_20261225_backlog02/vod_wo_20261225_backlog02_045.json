@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_045",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "813b3fdf2f8be22165e988bf453a6a3ad62e9048e07614eb95230dc00c395112",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "湖光中M3在297帧索敌的那次攻击，前3帧还在前十秒内吃0.67攻速，之后88帧吃0.97攻速，合计91帧；若改成4帧吃0.67攻速则是4+87，合计仍是91帧",
+      "verdict": "pending",
+      "reason": "算术本身成立：前 3 帧消耗 3×0.67，剩余 (85.5-2.01)÷0.97 约 86.07，87 帧归零、下一帧索敌，合计 3+88=91；改成 4 帧则为 4+87=91。但它依赖「攻击途中攻速变化时，冷却按当时攻速分段消耗」，与 qq_expansion:w001186:c01（「已有的冷却不会因攻击速度增加就变短」「反之亦然」，QQ 群聊 w001186）相反；本场出处为 BV1VBiNBbEsA_p1_35087188854 [01:38:08]-[01:38:44]「前三帧这个 然后后面的话就是86.07」「分段的攻速就是这么算的」。库内站在本场一边的有 qq_expansion:w000130:c01 和 vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02。缺：对这一冲突的裁决，或 M3 跨过第十秒那次攻击的实测间隔（主播这里只做了计算）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

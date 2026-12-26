@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_020",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "eaec745c5eb959f5fda74b407b434238b03a1992780ecb7305c0c8b51ea90848",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3攻速为1.07时，攻击间隔按2.85×30÷1.07算约80帧，从32帧起算，下次索敌在112帧",
+      "verdict": "reject",
+      "reason": "通用公式 间隔÷攻速×30 已由 qq_expansion:w000270:c01 收录，本条只是代入1.07攻速、从32帧起算的一次性推算，不能单独复用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "M3攻速1.07时，在推算的下次索敌帧前一帧撤退，M3没有抬手，与推算吻合",
+      "verdict": "reject",
+      "reason": "单次撤退测试的读数，依赖当场的起算帧，原文「81撤21撤」转写也不清。前一帧没有抬手只能说明索敌不早于推算帧，不构成独立规则。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

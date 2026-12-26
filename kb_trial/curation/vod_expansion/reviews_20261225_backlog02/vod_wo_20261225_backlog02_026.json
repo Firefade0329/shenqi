@@ -1,0 +1,70 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_026",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "bb136f8332e8809a86212ec9ac62dc17cfedff0fc661617ddfd687e417c5af85",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "M3普攻奶不同相对位置的目标时，前摇时间固定，变化的是治疗弹道的飞行时间。",
+      "subject": "M3普攻的治疗弹道",
+      "condition": "目标与M3的相对位置不同，攻速条件相同",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "是它往不同的地方奶 他的弹道有飞行时间",
+          "t_start": 3055,
+          "t_end": 3070
+        },
+        {
+          "text": "那你看他的前额前摇时间还是很固定的",
+          "t_start": 3193,
+          "t_end": 3198
+        },
+        {
+          "text": "主要是出奶的时间 22",
+          "t_start": 3198,
+          "t_end": 3213
+        }
+      ],
+      "reason": "主播先解释差异来自弹道飞行时间，换目标格实测后又确认前摇固定、变的是出奶时间。「前额前摇」是口误或转写重复，不影响意思。",
+      "limitations": [
+        "加攻速压缩动画时前摇会变，固定只针对目标位置变化而言"
+      ]
+    },
+    {
+      "local_id": "c02",
+      "claim": "M3开技能跳跃时，从开技能到落地为22帧，跳到不同的格子都一样。",
+      "subject": "M3的跳跃技能",
+      "condition": "开技能跳到目标格",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "不是每一格跳不一样",
+          "t_start": 3055,
+          "t_end": 3070
+        },
+        {
+          "text": "跳本身是一样的 你看从技能到落地是22帧 这个没有什么问题",
+          "t_start": 3055,
+          "t_end": 3070
+        }
+      ],
+      "reason": "主播明确否定「每一格跳不一样」，给出固定值22帧并确认没有问题。库内没有这个数值。",
+      "limitations": [
+        "主播没有报技能编号",
+        "只报了一次读数，没有说明起算帧记为第0帧还是第1帧",
+        "没有说明跳回时是否同为22帧"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "保留：c01、c02；排除：无。只核对了逐字稿文本，未核听音频、未看画面。"
+}

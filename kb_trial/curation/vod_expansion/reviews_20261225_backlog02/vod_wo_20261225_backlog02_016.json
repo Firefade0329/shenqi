@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_016",
+  "batch": "20261225_backlog02",
+  "stem": "BV14VZCB1EJR_p2_36120103154",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:39Z",
+  "source_sha256": "3563d3e5c465d0181a24b615d52647713f495900d835d50e9573dd3c081a8ae0",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播转述解包结果：交通亭有一个配置没有启动，所以只有第二下攻击吃不到减抗，后面几下都是正常的。",
+      "verdict": "reject",
+      "reason": "转述解包方的说法：主播没有说出配置名，自己也没有核对配置。能实测的部分（只有第二下吃不到减抗）已由 vod_wo_20261225_backlog02_015 的 c02 保留。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "老马也有同类的减抗叠层，和交通亭只差一个配置，就是一层计数的规则，老马应用的和交通亭不一样。",
+      "verdict": "pending",
+      "reason": "「老马」指哪个单位，逐字稿没有交代；「只差一个配置」承接的是解包信息，主播没有说出配置名，也没有给出老马的实测数据。缺：老马的正式名称、配置字段名，以及老马第二下是否正常减抗的实测。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（pending）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_041",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "1e344d1e75edce51fd8f541826f4414bf1509171f3edca0534cb5f16cde289fc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻击冷却和动画不同步结算、走冷却机制时，冷却归零的下一帧才进行下次索敌，计算攻击间隔要额外加一帧",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000677:c03（冷却彻底归零后的下一帧才能抬手，即向上取整再 +1 帧）、qq_expansion:w001685:c01（动画短于冷却时向上取整后再 +1 帧）结论相同，无新增信息。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,67 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_044",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:52:56Z",
+  "source_sha256": "09bedef7e25581cf871a3efdca3d0a9f9828d769f4b2ec09e321016c5c46e108",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "M3 在 0.97 攻速下的普攻间隔是 90 帧：冷却超过 85 帧的最长动画，只能走冷却机制，冷却在第 89 帧归零，第 90 帧索敌。",
+      "subject": "M3（Mon3tr）的普攻间隔",
+      "condition": "M3 攻速为 0.97，攻击全程攻速不变",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "D这个向上五八十九帧 冷却归90帧 索敌",
+          "t_start": 5838,
+          "t_end": 5851
+        },
+        {
+          "text": "这里因为动画最长是85帧 他走不了动画机制",
+          "t_start": 5851,
+          "t_end": 5863
+        },
+        {
+          "text": "只能走冷却机制",
+          "t_start": 5863,
+          "t_end": 5870
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "M3有三个阶段 首先是常态 最高攻速有0.97攻速对吧",
+          "t_start": 5286,
+          "t_end": 5311
+        },
+        {
+          "stem": "BV1VBiNBbEsA_p1_35087188854",
+          "text": "这个90是因为你看2.85×1",
+          "t_start": 5820,
+          "t_end": 5834
+        }
+      ],
+      "reason": "主播逐步解释 90 帧的来历。核算：2.85×30÷0.97 约为 88.14，向上取整 89 帧归零，下一帧即第 90 帧索敌，与原话一致。取整的一般规则库里已有（qq_expansion:w000677:c03），这里只收 M3 的具体结果。",
+      "limitations": [
+        "逐字稿 [01:37:18]「向上五八十九帧」按计算应为「向上取整 89 帧」。",
+        "85 帧是主播同场测得的 M3 普攻最长动画长度。",
+        "数值由计算得出，主播没有在这个攻速下单独实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "计算攻击间隔时，走冷却机制要向上取整再加一，走动画机制则四舍五入",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000677:c03（「动画匹配走四舍五入，动画太短，向上取整再+1」）、qq_expansion:w000677:c02、qq_expansion:w001685:c01 结论相同。"
+    }
+  ],
+  "review_note": "保留：c02；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

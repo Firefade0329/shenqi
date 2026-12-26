@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_028",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "3c80cf1e82bfa740a638bfc4c383bb62cbf3eb66ff799f11aad51113412507cf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "若目标被奶满、M3很久没奶使攻速加成断掉，另一个干员要等下一次扣血时才会再加上攻速",
+      "verdict": "reject",
+      "reason": "「假如说……什么时候加攻速呢」是自问自答的假设情形，没有演示。「下一次他扣血」也没说清是扣血时、索敌时还是奶到时；明确的口径（攻速从奶到时算）已由同批 vod_wo_20261225_backlog02_017:c01 收录，本条不能作规则（Gate 4）。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}

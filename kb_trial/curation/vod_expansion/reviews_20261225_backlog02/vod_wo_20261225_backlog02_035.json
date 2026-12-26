@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261225_backlog02_035",
+  "batch": "20261225_backlog02",
+  "stem": "BV1VBiNBbEsA_p1_35087188854",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-25T23:50:58Z",
+  "source_sha256": "8c8db9b0b0ff63d9c1659465b470f2a2031b3c2025d2fa311c6cc90f5e8e696e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻击动画的长度在抬手那一刻按当时的攻速确定，之后加攻速或减攻速都不会改变本次动画的长度",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-47-7#r0（动画长度在抬手时确定）、fc1:帧时序与计时器-47-7#r1（中途加减攻速不改变该次动画长度）、fc1:帧时序与计时器-13-3#r0，没有新增信息。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "抬手时按攻速算出的理论长度若超过最长动画长度，动画就取最长动画长度；若更短，动画会相应压缩",
+      "verdict": "reject",
+      "reason": "重复：fc1:帧时序与计时器-13-3#r1（动画长度有上下限）、fc1:帧时序与计时器-13-3#r2（范围内服从冷却理论值）、qq_expansion:w000270:c01（超出时以上下限为长度）。原文举例数值「85 45」转写不清。"
+    }
+  ],
+  "review_note": "保留：无；排除：c01（reject）、c02（reject）。只核对了逐字稿文本，未核听音频、未看画面。"
+}
