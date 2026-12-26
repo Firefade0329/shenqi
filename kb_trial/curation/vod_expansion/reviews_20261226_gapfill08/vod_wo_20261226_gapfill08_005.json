@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill08_005",
+  "stem": "BV1zAimBpEc4_p1_35250375861",
+  "batch": "20261226_gapfill08",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:35:23Z",
+  "source_sha256": "9b1dca246674b98f17832693d34aec99aac4208ddf5226f241fb6d841270af4f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "M3跳船时，除了碰撞帧当帧，碰撞帧之后的两帧也可以跳，一共有三帧的容错。",
+      "verdict": "reject",
+      "reason": "提交前自查：和漏段第五批 025/c02 说同一件事：那张已补上碰撞帧加之后两帧的完整窗口。并入那张。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

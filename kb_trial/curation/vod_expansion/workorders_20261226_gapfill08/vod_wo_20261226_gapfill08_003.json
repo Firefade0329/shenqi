@@ -1,0 +1,115 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill08_003",
+  "batch": "20261226_gapfill08",
+  "stem": "BV1qArGBPEQ8_p2_35297037660",
+  "bvid": "BV1qArGBPEQ8",
+  "recorded_at": "2026-01-10",
+  "parent_idx": 3,
+  "parent_topic": "缇缇三技能结束时的法术伤害与传染",
+  "chapter": {
+    "title": "还得加一个技能结束：有一次法术伤害，但是不能使周围敌人沉睡五秒",
+    "kind": "lecture",
+    "start": 1431,
+    "end": 1464
+  },
+  "window": {
+    "start": 1401,
+    "end": 1494
+  },
+  "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1qArGBPEQ8_p2_35297037660:p3:a0:051ac4b2",
+      "proposition": "缇缇三技能结束的时候，沉睡的敌人会受到一次法术伤害",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [
+        "技能结束时敌人处于沉睡",
+        "原文把这次伤害称作「这个施暴」"
+      ],
+      "applies_to": "缇缇三技能",
+      "parameters": [
+        {
+          "name": "技能结束时的法术伤害次数",
+          "value_raw": "一",
+          "value_norm": "1",
+          "unit": "次",
+          "source_span": "有一次法术伤害"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1464,
+          "end": 1464,
+          "quote": "技能结束的时候 有一次有一次法术伤害 这个施暴"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1qArGBPEQ8_p2_35297037660:p3:a1:5e781240",
+      "proposition": "缇缇三技能结束时沉睡敌人受到的那一次法术伤害，不能使周围敌人沉睡五秒",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [
+        "伤害发生在技能结束的时候"
+      ],
+      "applies_to": "缇缇三技能",
+      "parameters": [
+        {
+          "name": "不会施加给周围敌人的沉睡时长",
+          "value_raw": "五",
+          "value_norm": "5",
+          "unit": "秒",
+          "source_span": "并不能使周围敌人沉睡五秒"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1464,
+          "end": 1464,
+          "quote": "技能结束的时候 有一次有一次法术伤害 这个施暴 但是并不能使周围敌人沉睡五秒"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 1410,
+      "time": "23:30",
+      "text": "还不大你还放"
+    },
+    {
+      "t": 1431,
+      "time": "23:51",
+      "text": "这个还得加一个技能结束"
+    },
+    {
+      "t": 1436,
+      "time": "23:56",
+      "text": "全场敌人醒来或于沉睡中被击倒 不是或技能结束时"
+    },
+    {
+      "t": 1446,
+      "time": "24:06",
+      "text": "受到法术伤害 并使周围一名"
+    },
+    {
+      "t": 1453,
+      "time": "24:13",
+      "text": "其他敌人沉睡五秒"
+    },
+    {
+      "t": 1460,
+      "time": "24:20",
+      "text": "这个没有这个没有"
+    },
+    {
+      "t": 1464,
+      "time": "24:24",
+      "text": "技能结束的时候 有一次有一次法术伤害 这个施暴 但是并不能使周围敌人沉睡五秒"
+    }
+  ],
+  "source_sha256": "27014e62f5c2c04c6df63856e6ecc33faa942c574ee3731e37df6074fdd28145"
+}

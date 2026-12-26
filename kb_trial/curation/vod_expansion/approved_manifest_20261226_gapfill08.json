@@ -1,0 +1,290 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_gapfill08",
+  "status": "approved",
+  "entry_count": 3,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill08/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_gapfill08/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill08.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_gapfill08_001",
+      "batch": "20261226_gapfill08",
+      "stem": "BV1qArGBPEQ8_p2_35297037660",
+      "local_id": "c01",
+      "claim": "缇缇三技能一次5秒的沉睡里，可以让敌人受到6次一天赋的每秒法术伤害（dot），但条件很苛刻，一般不认为能做到。",
+      "subject": "缇缇三技能的一次沉睡里一天赋的每秒法术伤害次数",
+      "condition": "敌人只睡这一次5秒，中途没有被续睡；沉睡开始的时间要专门卡准",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-01-10",
+      "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "evidence": [
+        {
+          "text": "我测一下一次五秒的睡眠",
+          "t_start": 835,
+          "t_end": 846
+        },
+        {
+          "text": "可以做到六次dot 但是条件很苛刻 一般我们不认为可以做到",
+          "t_start": 928,
+          "t_end": 968
+        }
+      ],
+      "evidence_sha256": "162b84b7db426b564f3931beb1ab531ad467fb72948ca9ba436bfdb0abe18150",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说计算上可行（13:55），再专门卡沉睡开始的时间实测，逐次数到第六次后确认「可以做到」。「六次条」「出刀」都是「dot」的听写错，15:28 写的就是「六次dot」。「又一次轰炸」是三技能的起床伤害，说明这一次沉睡到这里结束。库内 vod_wo_20261226_backlog11_050:c01 只有一次沉睡5秒，051:c01 只有每秒伤害不需要开技能，都没有次数；待入库的 gapfill03_017:c01 讲的是 dot 在开技能后26帧出，不重复。 交审前依据检查：「每秒」「法术伤害」只见于宣传视频旁白，主播这里只说「dot」，限制没有交代。其余四点（方向、例外、主语、专名）已核，没有问题。 提交前自查：条件里的出处说明移到限制。 漏段第七批退回后自查：写明第26帧从哪里算起，和库内第三批的卡片对上。",
+      "corroboration": [
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "三技能旧日绽放",
+          "t_start": 693,
+          "t_end": 698
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "旧日绽放37技力",
+          "t_start": 981,
+          "t_end": 986
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p1_35288975300",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+          "recorded_at": "2026-01-10",
+          "text": "沉睡五秒",
+          "t_start": 992,
+          "t_end": 1026
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "对这个天赋一是不管技能的",
+          "t_start": 310,
+          "t_end": 318
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "全场沉睡的敌人每秒都会受到集体攻击力 以一定比例的法术伤害",
+          "t_start": 2721,
+          "t_end": 2737
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "他是26帧出刀的 那我就应该24帧挂上去",
+          "t_start": 859,
+          "t_end": 864
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill08_002",
+      "batch": "20261226_gapfill08",
+      "stem": "BV1qArGBPEQ8_p2_35297037660",
+      "local_id": "c01",
+      "claim": "缇缇三技能里，先醒来的敌人把沉睡传染给周围敌人时，传染范围是半径1.5格，按中点判定。",
+      "subject": "缇缇三技能的沉睡传染范围",
+      "condition": "敌人在缇缇三技能期间醒来，向周围传染沉睡时；中点判定指看周围敌人的坐标是否在半径内",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-01-10",
+      "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "evidence": [
+        {
+          "text": "终点判定1.5的中点判定",
+          "t_start": 1226,
+          "t_end": 1233
+        },
+        {
+          "text": "1.5终点判定",
+          "t_start": 1344,
+          "t_end": 1358
+        },
+        {
+          "text": "1.5半径内终点判定",
+          "t_start": 1358,
+          "t_end": 1371
+        },
+        {
+          "text": "但是因为一号先醒 他会传染给2号",
+          "t_start": 5741,
+          "t_end": 5753
+        },
+        {
+          "text": "我现在假设一二之间的距离小于1.5",
+          "t_start": 5725,
+          "t_end": 5735
+        }
+      ],
+      "evidence_sha256": "244996c87f22b0beb50547a10c5c02dcc762ce6342ea52587862ea9fb20ccf0d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测传染半径，看到有敌人爆炸后没有传染，前后三次给出同一结论。「终点判定」是「中点判定」的听写错：20:26 同一行里就写出了「中点判定」；主播在 BV1qReG6XE6W P1 44:09–44:58 说这个词会让人望文生义理解成怪物的「中心」，49:00 说一般指实体坐标判定；BV1RopJzsEZn P1 28:51–29:10 讲酒神溅射时也是同样写法，并说明不看碰撞箱。库内 qq_expansion:w000901:c01 同样把中点判定解释为判定敌人坐标。1.5 的单位按地图格计。库内 fc1:索敌-28-6#r0 只讲传染给仇恨最高的单位，没有范围。 交审前依据检查：「醒来的敌人传染给周围敌人」引文里没有，本场[5741秒]有原话，补进引文；「看周围敌人的坐标」只见于另一场录播，移到条件。自查：主播同场说传染只给仇恨最高的一个单位，原卡会读成半径内全部传染，补限制。 跨录播核对：限制里「按他在别场的说法写的」没写是哪一场：是佐证里的 BV1qReG6XE6W P1（2026-09-12，00:44:09–00:49:00）。 提交前自查：条件里的出处说明移到限制。",
+      "corroboration": [
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "这个传染",
+          "t_start": 973,
+          "t_end": 987
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "1.5半径",
+          "t_start": 987,
+          "t_end": 992
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "三技能旧日绽放",
+          "t_start": 693,
+          "t_end": 698
+        },
+        {
+          "stem": "BV17WquBEEdX_p2_35235760100",
+          "source_file": "transcripts_txt/BV17WquBEEdX_p2_35235760100.txt",
+          "recorded_at": "2026-01-07",
+          "text": "技能期间 全场敌人从沉睡状态醒来时 受到一次醒来的敌人",
+          "t_start": 1257,
+          "t_end": 1270
+        },
+        {
+          "stem": "BV1qReG6XE6W_p1_41897493495",
+          "source_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+          "recorded_at": "2026-09-15",
+          "text": "PRTS那个所谓的终点判定的描述 终点天然的带有一种让人望文生义",
+          "t_start": 2649,
+          "t_end": 2664
+        },
+        {
+          "stem": "BV1qReG6XE6W_p1_41897493495",
+          "source_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+          "recorded_at": "2026-09-15",
+          "text": "理解为他是怪物的中心",
+          "t_start": 2664,
+          "t_end": 2677
+        },
+        {
+          "stem": "BV1qReG6XE6W_p1_41897493495",
+          "source_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+          "recorded_at": "2026-09-15",
+          "text": "一般讲的终点判定指的都是实体坐标判定",
+          "t_start": 2940,
+          "t_end": 2954
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "他的传染是除该敌人外 仇恨最高的单位施加沉睡",
+          "t_start": 5524,
+          "t_end": 5532
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_gapfill08_004",
+      "batch": "20261226_gapfill08",
+      "stem": "BV1zAimBpEc4_p1_35250375861",
+      "local_id": "c01",
+      "claim": "M3跳船时，同一帧里固定是船先移动并结算碰撞，M3的跳跃后结算，和M3的部署先后无关；M3比船先创建，也不能抢在船移动之前跳。",
+      "subject": "M3（Mon3tr）跳船时，船（敌人「托生莲座」）的移动碰撞与M3跳跃的结算顺序",
+      "condition": "关卡里有「托生莲座」（主播叫「船」）：集成战略「萨卡兹的无终奇语」的「授法」，或2026年1月引航者里有这种船的图；船的移动碰撞与M3的跳跃在同一帧结算时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-01-08",
+      "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+      "evidence": [
+        {
+          "text": "无论部署顺序如何的话 船固定是先移动先结算 然后M3后结算",
+          "t_start": 1375,
+          "t_end": 1385
+        },
+        {
+          "text": "即使我先创建 也不能先跳",
+          "t_start": 1171,
+          "t_end": 1181
+        },
+        {
+          "text": "就是说敌人的移动碰撞和M3的跳船 到底是谁先结算",
+          "t_start": 1281,
+          "t_end": 1303
+        },
+        {
+          "text": "M3晚部署会不会产生同帧不一样的结果",
+          "t_start": 1303,
+          "t_end": 1318
+        }
+      ],
+      "evidence_sha256": "d31d8bba0c97f0ae8fdfb08c89a61586d0dd1be12351ea6501f1506360a56626",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测这个问题，M3先创建和后创建两种情况都试了，最后用「那就是了」下结论。「先创建」「后创建」没有说相对谁，按 21:21 问的是敌人和M3谁先结算，理解为相对船而言。库内搜「跳船」「船 移动 碰撞 结算」没有相同条目；待入库的 gapfill05_025:c02 只把这句话当佐证，没有单独收成结论。结论也能解释 gapfill05_024:c01（早一帧不行）和 025:c02（碰撞帧当帧可以跳）。 交审前依据检查：「同一帧里」引文里没有，补主播说明测试目的的两句。四点自查：先后方向与原话一致，例外和主语没有问题。 跨录播核对：卡片只写「跳船」「船」，没说船是什么、在哪一关，不了解背景的读者读不懂，也容易当成通用机制。BV1zAimBpEc4 P1 02:24:12「然后正好现在那个引航者有个船嘛」、00:20:33「这个跳船没什么不同 只是比肉鸽的好哦」，BV1qReG6XE6W P3 00:49:52「兽法跳船」（即「授法」）；船的0.3判定半径、0.4移速与 PRTS「托生莲座」一致。限制里「没有找到对应的正式名」已能补上。 漏段第七批退回后自查：主播在别的录播里说过「托生莲座」这个名字，只是没有和「船」对上，改成「本场没有说出官方名」。",
+      "corroboration": [
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "跳船是哪个东西 就是M3跳船啊",
+          "t_start": 7519,
+          "t_end": 7524
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "就是如果我M3先创建和M3后创建 是有没有区别",
+          "t_start": 868,
+          "t_end": 914
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "对这次是后创建",
+          "t_start": 1036,
+          "t_end": 1051
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "然后正好现在那个引航者有个船嘛",
+          "t_start": 8652,
+          "t_end": 8666
+        },
+        {
+          "stem": "BV1zAimBpEc4_p1_35250375861",
+          "source_file": "transcripts_txt/BV1zAimBpEc4_p1_35250375861.txt",
+          "recorded_at": "2026-01-08",
+          "text": "这个跳船没什么不同 只是比肉鸽的好哦",
+          "t_start": 1233,
+          "t_end": 1241
+        },
+        {
+          "stem": "BV1qReG6XE6W_p3_41897689954",
+          "source_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+          "recorded_at": "2026-09-15",
+          "text": "兽法跳船",
+          "t_start": 2992,
+          "t_end": 3006
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}
