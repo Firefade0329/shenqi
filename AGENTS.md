@@ -150,19 +150,21 @@ shenqi/
 | `scope` | universal 1164、general_mechanism 590、entity_mechanism 552、instance 83、未标注 1 |
 | 类别 `category` | 418 种（其中 253 种仅 1 条）；前 10：寻路 308、帧时序 280、位移 247、索敌 247、伤害结算 206、状态效果 109、帧时序与计时器 77、技能特例 48、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 74 |
+| 修订过的条目（`revisions`） | 174 |
+| 引文出自他人视频的条目（`attribution`） | 100 |
+| 矛盾已定取舍的条目（`conflict`） | 4 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `bb207d786776edb3b3f4226ed751740feaaae296b3e9061c016688ede4bbb1b0` |
-| 同上（CRLF 工作区口径） | `d73250561b1c1c4cdaa7ea2005b9c933f382a9d92c83080d7f681cd9a5279eec` |
+| `curated_high_quality.json` sha256（LF） | `e7ba6b16e2c9df0626743dd330e6a438517e17044513d367d79596aa655bdf41` |
+| 同上（CRLF 工作区口径） | `a18db70eae327cdf7501cbe98a7699c3ab193ae6a10624cc7ee2703b0d3d8802` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：
 
 1. **置信上限是 `text-source-supported`**：全部判定基于**转写文本**（官方 AI 字幕或云端 ASR）与 QQ 窗口片段逐条比对，**未核听原片音画、未做游戏内实测**。
-2. **官方字幕出现某字，不等于主播确实这么说**：字幕本身有 ASR 讹写（例：「寻路」→「驯鹿」、「伤判」→「商判」）。引文一律保留原始逐字文本不动；只在同源上下文可自证时订正派生 `claim`/`subject`/`condition`，并记录于 `derived_text_repairs`。入库后的卡片需要改正时，写修订清单并用 `pipeline/apply_revisions.py` 应用，不直接手改（见 `pipeline/README.md`）；改动前后和原因记在条目的 `revisions`。
+2. **官方字幕出现某字，不等于主播确实这么说**：字幕本身有 ASR 讹写（例：「寻路」→「驯鹿」、「伤判」→「商判」）。引文一律保留原始逐字文本不动；只在同源上下文可自证时订正派生 `claim`/`subject`/`condition`，并记录于 `derived_text_repairs`。入库后的卡片需要改正时，写修订清单并用 `pipeline/apply_revisions.py` 应用，不直接手改（见 `pipeline/README.md`）；改动前后和原因记在条目的 `revisions`。带 `attribution` 的条目，引文是主播播放的别人视频的旁白，不能当作主播的结论引用。
 3. **审核状态如实区分**：`user_verified` 仅限用户明确说「优秀」的整卡；「修改后可用」须降为 `agent_verified`。本版 `auto_screened` 为 0，未过审条目**隔离**在 `curation/curated_staging.json`，不静默丢弃也不入库。
 4. **`inherited_verified` 不等于核听**：它表示本条本轮未被重读，判定继承自上一轮的用户反馈与代理文本审核。
 5. **`--layer qq` 等过滤是硬过滤**，不回退到更宽的 `kb_trial` 层；QQ 引文已脱敏，不含群号、QQ 号与昵称。发布前必须跑 `scripts/privacy_gate.py`（密钥/手机号/真实 QQ+UID/花名残留全库扫描，0 命中才允许推送公开远端）；`kb_curation_qq_expansion_loader.py` 内的 `PUBLISH_REDACTIONS` 表保存发布期身份词映射，新增泄漏词只加映射并重跑 loader 链路，不直接手改产物。

@@ -208,6 +208,56 @@ class ApplyRevisionsTest(unittest.TestCase):
         self.assertEqual(self.run_main(), 0)
         self.assertEqual(self.entry('b')['review']['status'], 'agent_verified')
 
+    # ---- 出处和冲突说明 ----
+    def test_attribution_is_added_without_touching_text(self):
+        note = {'speaker': '某频道', 'work': '某系列', 'host_stance': 'agrees', 'host_note': '主播说「对」（0:00:05）。'}
+        self.batch('r1', revision('b', change('attribution', None, note)))
+        self.assertEqual(self.run_main(), 0)
+        e = self.entry('b')
+        self.assertEqual((e['attribution'], e['claim']), (note, '乙'))
+        self.assertEqual(e['review']['status'], 'user_verified', '没有改文字，不用降级')
+        first = self.text()
+        self.run_main()
+        self.assertEqual(self.text(), first)
+
+    def test_refuses_incomplete_attribution(self):
+        full = {'speaker': '某频道', 'work': '某系列', 'host_stance': 'disputes', 'host_note': '主播说「不对」（0:00:05）。'}
+        for field, value in (('speaker', None), ('work', None), ('host_stance', '不详'), ('host_note', None)):
+            with self.subTest(field):
+                note = {k: v for k, v in {**full, field: value}.items() if v}
+                self.batch('r1', revision('a', change('attribution', None, note)))
+                self.assert_refused('attribution 不完整')
+
+    @staticmethod
+    def side(eid, other, decision, without=None):
+        note = {'with': [other], 'decision': decision, 'needs_test': True,
+                'decided_by': '项目负责人', 'decided_at': '2026-12-25', 'note': '说明'}
+        note.pop(without, None)
+        return revision(eid, change('conflict', None, note))
+
+    def test_conflict_needs_both_sides(self):
+        self.batch('r1', self.side('a', 'c', 'adopted'))
+        self.assert_refused('没有对应的标记')
+        self.batch('r1', self.side('a', 'c', 'adopted'), self.side('c', 'a', 'adopted'))
+        self.assert_refused('没有对应的标记')
+        # a 指向 c，但 c 和 b 才是一对
+        self.batch('r1', self.side('a', 'c', 'adopted'), self.side('c', 'b', 'not_adopted'), self.side('b', 'c', 'adopted'))
+        self.assert_refused('a: 冲突的另一边 c 没有对应的标记')
+        self.batch('r1', self.side('a', 'c', 'adopted'), self.side('c', 'a', 'not_adopted'))
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual(self.entry('c')['conflict']['decision'], 'not_adopted')
+
+    def test_refuses_incomplete_conflict(self):
+        for field in ('with', 'decided_by', 'decided_at', 'note'):
+            with self.subTest(field):
+                self.batch('r1', self.side('a', 'c', 'adopted', without=field), self.side('c', 'a', 'not_adopted'))
+                self.assert_refused('a: conflict 不完整')
+
+    def test_new_fields_are_explained_in_legend(self):
+        self.batch('r1', revision('a', change('claim', '甲', '甲1')))
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual(json.loads(self.text())['field_legend'], apply_revisions.LEGENDS)
+
     def test_never_upgrades_review_status(self):
         self.batch('r1', revision('a', change('review.status', 'agent_verified', 'user_verified')))
         self.assert_refused('只能从 user_verified 改成 agent_verified')
