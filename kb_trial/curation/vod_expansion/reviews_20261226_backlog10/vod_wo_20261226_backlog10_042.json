@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog10_042",
+  "stem": "BV14b4k6qEXt_p1_41385461141",
+  "batch": "20261226_backlog10",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:17:05Z",
+  "source_sha256": "3ee9bb743422c94459c2d5858c3c0965a93cd93861ebfbc96c400778a8d74d83",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "裂空炮手部署后起飞，开启技能时降落。",
+      "subject": "裂空炮手",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "部署后起飞起飞只攻击技能开启时降落 且攻击造成群体物理伤害",
+          "t_start": 732,
+          "t_end": 741
+        },
+        {
+          "text": "落地开技能会落地",
+          "t_start": 741,
+          "t_end": 751
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "text": "我想下猎空炮手 猎空炮手是起飞吧",
+          "t_start": 713,
+          "t_end": 723
+        },
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "text": "猎空炮手",
+          "t_start": 727,
+          "t_end": 732
+        }
+      ],
+      "reason": "主播查到这个分支的特性说明后念出，接着用自己的话确认「开技能会落地」，与前面看画面判断「是起飞狙」一致。库内没有猎空炮手起飞、降落时机的条目。 交审前依据检查：「猎空炮手」没有注明未核对。 提交前自查：分支官方名是「裂空炮手」，「猎空」是同音听写；补上起飞后攻击对象的网页出处。",
+      "limitations": [
+        "依据是特性说明，主播没有进游戏实测。",
+        "「攻击造成群体物理伤害」没有收：念的是一句连着的话，看不出是平时就这样，还是只在降落后的技能期间这样。",
+        "「起飞只攻击」后面的对象没有念出来；PRTS 干员页（天空盒、埃癸斯）写的是起飞后只攻击空中敌人（网页资料，不是录播原话）。",
+        "「裂空炮手」是字幕「猎空炮手」的同音还原，官方分支名按 PRTS 天空盒、埃癸斯的干员页核对。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

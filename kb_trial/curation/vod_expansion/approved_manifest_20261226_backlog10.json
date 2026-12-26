@@ -1,0 +1,655 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_backlog10",
+  "status": "approved",
+  "entry_count": 10,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog10/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog10/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog10.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_006",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "结城理开技能后，能打输出的替身状态都没有阻挡。",
+      "subject": "结城理替身状态的阻挡",
+      "condition": "结城理开技能、处于替身状态时",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "因为他有输出的状态都没有阻挡 一碰上隐匿什么的都很麻烦",
+          "t_start": 1744,
+          "t_end": 1758
+        }
+      ],
+      "evidence_sha256": "addd52acb78fd25c70bea9fc82bc6355e08b0db56f05da422b57048306aea0d6",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，进游戏玩时边打边总结，用词是「都」，没有猜测语气。01:16:45 起他又看了一技能，结论是「也没有什么阻挡」（工单 018 并入本条）；01:38:03 说没有阻挡是模板带来的缺点。几天后 BV1UVeV66E7p_p1 23:31 到 23:51 带二技能时仍说「你说你又不阻挡在这里干啥呢」。「别城里」是「结城理」的听写错字。库内和第九批都没有写明替身状态不阻挡。 提交前自查：「有输出的状态都没有阻挡」读得比原话大。主播说的是开技能后的替身状态（前一句是「他开的话确实有点缺阻挡」29:00），不包括本体；第九批 026/c02、030/c01 又记录了结城理正在阻挡并吃到阻挡加攻。同场 23:53 还说过反面：「三阶段空有阻挡 没有输出」，结论里没写。 交审前依据检查：「三技能的后一段替身有阻挡，但没有输出」这半句只在佐证里，都是本场主播的话，移进引文。 最后一轮检查：后半句「三技能的后一段替身有阻挡，但没有输出」和同批 021/c01「第二条命能阻挡敌人」说的是同一件事。本卡只留「有输出的状态都没有阻挡」（BV1kqt26rEGB_p1 29:04），「有阻挡、没有输出」并到 021/c01，对应的两条引文和「三阶段」那条限制一起移过去。 跨录播核对：限制里的「工单 021 c01」「第九批工单 026、030」读者查不到，改成库内 id 和 BV 号。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "一技能也没有什么阻挡",
+          "t_start": 4616,
+          "t_end": 4624
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "别城里总感觉手感怪怪的",
+          "t_start": 4367,
+          "t_end": 4382
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "可能是因为没有阻挡",
+          "t_start": 4391,
+          "t_end": 4395
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "没有阻挡 是谁的缺点 那不是模板的缺点吗",
+          "t_start": 5883,
+          "t_end": 5907
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "他开的话确实有点缺阻挡",
+          "t_start": 1740,
+          "t_end": 1744
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_007",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "用结城理打需要靠阻挡来反隐的狗时，要在狗被阻挡而反隐时开技能，才能让它吃到开技能的停顿，否则会漏过去。",
+      "subject": "结城理开技能时的停顿",
+      "condition": "敌人是需要阻挡反隐的狗；狗正被阻挡而反隐时，结城理从本体开技能进入替身",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "打狗的话需要需要在狗阻挡反隐的时候开技能 让他吃到十秒停顿",
+          "t_start": 1758,
+          "t_end": 1771
+        },
+        {
+          "text": "否则会漏狗",
+          "t_start": 1771,
+          "t_end": 1779
+        }
+      ],
+      "evidence_sha256": "7d0dfd277421b36b885647f39b9faacd12138825edd585dd924abaa1f4b5f1eb",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，刚打完带狗的图后的总结，语气确定。「十秒」在 18:54 和本句各说了一次，补上了第九批工单 086 当时「停顿时长没有定论」的空缺（那时只看过宣传视频）。库内有隐匿敌人被阻挡后显形3秒的条目（vod_wo_vod_b2_690:c01），本条新增的是停顿时长，以及开技能的时机要对准反隐。 提交前自查：与 第九批 086/c01 对照后缺两点：十秒是上线后口头说的，上线前看视频没量出来；三技能中途切替身没有停顿（BV1iHtR69E7E_p2 01:43:20）。 跨录播核对：「停顿持续十秒」写成了固定值。2026-09-03 BV1iHtR69E7E_p2 1:46:01 主播说「本来是八秒 然后是猜九秒或者是十秒对吧」，时长随模组变化；PRTS 写的是精英二8秒，模组2级9秒、3级10秒。本场十秒只是口头说的。限制里的「第九批工单」也要改成库内 id。 提交前自查：结论已不写十秒，条件里不再需要「十秒不是固定值」；时长的说明在限制里。 第九批退回后自查：第九批 086/c01 把「切到第二段时没有停顿」移出结论，这里引用它的限制跟着改。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "这个停顿其实挺关键的 开技能地下停顿",
+          "t_start": 1125,
+          "t_end": 1134
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "有没有那十秒倒不是很重要",
+          "t_start": 1134,
+          "t_end": 1145
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "他去打隐匿怪是有点麻烦的",
+          "t_start": 1779,
+          "t_end": 1790
+        },
+        {
+          "stem": "BV1iHtR69E7E_p2_41550219361",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+          "recorded_at": "2026-09-03",
+          "text": "只有第一次切换有停顿",
+          "t_start": 6200,
+          "t_end": 6209
+        },
+        {
+          "stem": "BV1iHtR69E7E_p2_41550219361",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+          "recorded_at": "2026-09-03",
+          "text": "本来是八秒 然后是猜九秒或者是十秒对吧",
+          "t_start": 6361,
+          "t_end": 6384
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_009",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+      "subject": "结城理二技能的恐惧",
+      "condition": "敌人正处于结城理二技能造成的恐惧中",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "哎不对 要跑了要跑了",
+          "t_start": 1899,
+          "t_end": 1903
+        },
+        {
+          "text": "哎不对 这个恐惧不可阻挡",
+          "t_start": 1903,
+          "t_end": 1906
+        }
+      ],
+      "evidence_sha256": "c2e5dece89923ec29647f8aab713bb45cbb59fb10ecbb43157b7281d540251a0",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，实战中看到敌人跑掉时当场说出，是陈述句。01:14:34 又说希望结城理不要恐惧正被阻挡的敌人（「杰生理」是「结城理」的听写错字），几天后带二技能时说「你不阻挡还不让别人阻挡」，说的是同一个现象。库内有恐惧的寻路和选格条目，没有恐惧期间不可阻挡这一条。 提交前自查：恐惧只来自二技能，主语和条件没有写明技能；第九批 082/c01 写的就是「二技能的恐惧」。 跨录播核对：限制写「另有 2026-09-11 录播」没有 BV 号；另一分P还有一处恐惧后丢阻挡的说法，可以补进「是否所有恐惧都这样」那条。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "杰生理由是不恐惧阻挡的干员就好了",
+          "t_start": 4474,
+          "t_end": 4501
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "还是概率的恐惧 很容易出现惊吓",
+          "t_start": 4235,
+          "t_end": 4251
+        },
+        {
+          "stem": "BV1UVeV66E7p_p1_41896578635",
+          "source_file": "transcripts_txt/BV1UVeV66E7p_p1_41896578635.txt",
+          "recorded_at": "2026-09-15",
+          "text": "我好讨厌这个二技能啊",
+          "t_start": 1411,
+          "t_end": 1419
+        },
+        {
+          "stem": "BV1UVeV66E7p_p1_41896578635",
+          "source_file": "transcripts_txt/BV1UVeV66E7p_p1_41896578635.txt",
+          "recorded_at": "2026-09-15",
+          "text": "你不阻挡还不让别人阻挡",
+          "t_start": 1431,
+          "t_end": 1434
+        },
+        {
+          "stem": "BV1iHtR69E7E_p1_41546746106",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+          "recorded_at": "2026-09-03",
+          "text": "对数名敌人造成法术伤害 并且有一定概率恐惧敌人",
+          "t_start": 51,
+          "t_end": 67
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_011",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "带有「未开启时逐渐加攻」的藏品时，结城理每次开技能，这份加攻在转身动画的开启和结束时各被清掉一次，动画期间会重新开始叠。",
+      "subject": "「未开启时60秒内逐渐加攻」藏品对结城理的攻击力加成",
+      "condition": "集成战略中结城理带有该藏品（说明为「未开启时60秒内逐渐加攻至最高60%，每次技能结束失去该加成」），并开启技能",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "这是1025到现在叠成1056了",
+          "t_start": 3167,
+          "t_end": 3173
+        },
+        {
+          "text": "然后我一旦开技能清空叠层",
+          "t_start": 3173,
+          "t_end": 3180
+        },
+        {
+          "text": "他每一次开技能在转身动画期间会再叠 但是转身动画的开启和结束都会把那个Buff给清掉",
+          "t_start": 3496,
+          "t_end": 3529
+        }
+      ],
+      "evidence_sha256": "de32be78be5b2ef37202d525f10db5102595ff246998176f7c251df7190a7e85",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，进游戏专门测这件藏品，最后给出归纳。读数能对上：开技能前叠到1056，开技能后刚开始是1878，等于1015×1.85，说明开技能时叠层已经清空；31:20 到 31:28 另一次开技能后读到823再升到831，也符合「清掉后再叠」。c02 说的是其中的第一次清空，并入本条。第九批工单 030 也得出切形态有两段动画，但测的是阻挡加攻，本条是另一件藏品，两者相容。 交审前依据检查：结论里的「60秒」「最高60%」「技能结束失去该加成」是主播照念的藏品说明，只在佐证里，移到条件。 最后一轮检查：限制写「见工单 012」，但第十批 012 不在本批卡片里，库里也没有这一条。同场 53:12 主播其实说到了触发原因：「过两帧清空所有的bug 这个不是技能结束 这其实是转阶段」，应直接写出来。 跨录播核对：藏品名可以补上：主播念的效果与 PRTS 黑流树海藏品「黑色郁金香」一致。库内 vod_wo_20261226_backlog09_021:c02 讲的是同一件藏品，应互相注明。 第九批退回后自查：第九批 021/c02 已写明主播对重置原因的看法，这里「没有进一步说明」与之不符。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "未开启时60秒内逐渐加攻至最高60% 每次技能结束失去该加成",
+          "t_start": 1827,
+          "t_end": 1840
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "我有点好奇这个藏品在结城理身上的生效逻辑",
+          "t_start": 3135,
+          "t_end": 3147
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "过两帧清空所有的bug 这个不是技能结束 这其实是转阶段",
+          "t_start": 3192,
+          "t_end": 3212
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_013",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "2026年9月5日的实战里，结城理处于替身状态时攻击力提升85%，没有其他攻击力加成时即为原来的1.85倍。",
+      "subject": "结城理替身状态的攻击力加成",
+      "condition": "结城理带三技能、已进阶到精英二，开技能进入替身状态",
+      "scope": "entity_mechanism",
+      "category": "技能数值",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "刚开始1878",
+          "t_start": 3180,
+          "t_end": 3184
+        },
+        {
+          "text": "他现在开技能是1.85倍的攻击力",
+          "t_start": 3384,
+          "t_end": 3392
+        },
+        {
+          "text": "1015",
+          "t_start": 3392,
+          "t_end": 3399
+        },
+        {
+          "text": "就是1015",
+          "t_start": 3454,
+          "t_end": 3461
+        },
+        {
+          "text": "没问题",
+          "t_start": 3461,
+          "t_end": 3465
+        },
+        {
+          "text": "他这个能力理论上来讲是开技能直接进入替身状态",
+          "t_start": 1852,
+          "t_end": 1874
+        }
+      ],
+      "evidence_sha256": "4c095362f0ae3aa96984eef20bd1a181b3395d69341a4cc5867f6205f55d7370",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，进游戏读面板后反推：1015×1.85=1877.75，与1878相符；他先试过1025，得1896，不符，当场排除。几天后的录播又说「85的攻替身」，两场一致；那一场的读数也对得上，1031×（1＋1.04＋0.85）约为2980（BV1UVeV66E7p_p2 01:56:26）。第九批 vod_wo_20261226_backlog09_059:c01 记的是未升级模组80%、模组升级后95%，来自发布前看的资料；库内 vod_wo_vod_b2_350:c02 是更晚一场的1.95倍。三个数值应是练度不同，85%是这两场账号的实测值，不互相否定。 提交前自查：85%写成了通用数值。第九批 059/c01 是80%（模组升级后95%），上线后还有1.95倍的实测，三个数对应的练度不同。只看结论会以为替身固定是+85%。限制里「见理由」也没有指明出处。 交审前依据检查：「处于替身状态时」只在佐证里，是本场主播的话，移进引文；限制里有一条说的是结论中已经没有的「随练度变化」。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 跨录播核对：限制里的「第九批 059/c01」读者查不到，改成库内 id。 第九批退回后自查：补85%对应的潜能。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "在结城理身上的生效逻辑",
+          "t_start": 3135,
+          "t_end": 3147
+        },
+        {
+          "stem": "BV1UVeV66E7p_p3_41896971328",
+          "source_file": "transcripts_txt/BV1UVeV66E7p_p3_41896971328.txt",
+          "recorded_at": "2026-09-15",
+          "text": "0.95是什么呢 是85的攻替身",
+          "t_start": 3683,
+          "t_end": 3691
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "三技能还是很难死的 进二了哼",
+          "t_start": 2258,
+          "t_end": 2269
+        },
+        {
+          "stem": "BV1iHtR69E7E_p1_41546746106",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+          "recorded_at": "2026-09-03",
+          "text": "基础是攻击力加80% 生命值加35%",
+          "t_start": 4363,
+          "t_end": 4379
+        },
+        {
+          "stem": "BV1iHtR69E7E_p1_41546746106",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+          "recorded_at": "2026-09-03",
+          "text": "攻击力提升至95%",
+          "t_start": 4515,
+          "t_end": 4521
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p2_42226486217",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+          "recorded_at": "2026-09-26",
+          "text": "他这里的话攻击力是1.95倍 355和182就是1.95倍",
+          "t_start": 988,
+          "t_end": 1003
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_021",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "结城理三技能的第二条命能阻挡敌人，但没有输出。",
+      "subject": "结城理三技能的第二条命",
+      "condition": "使用三技能，第一条命受到致命伤或再次主动开技能，转到第二条命之后",
+      "scope": "entity_mechanism",
+      "category": "阻挡",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "带三技能打死了第一条命之后 然后转第二条命阻挡 阻挡之后也不会漏",
+          "t_start": 5100,
+          "t_end": 5110
+        },
+        {
+          "text": "嗯三阶段空有阻挡 没有输出",
+          "t_start": 1433,
+          "t_end": 1453
+        }
+      ],
+      "evidence_sha256": "80d604f8faa11c1227883e562bd1f49ffcd96dac2e24ce35cc65bec646e4efd7",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，复盘二技能打不过羊时说明三技能的流程，语气确定。第九批 vod_wo_20261226_backlog09_098:c01 只讲两条命和切换时约0.7秒无敌，本条新增的是第二条命能阻挡，与官方技能介绍「俄尔普斯 自身能阻挡敌人」一致。「别城里」是「结城理」的听写错字。 最后一轮检查：和 006/c01 的后半句重复；「第一条命被打死后转第二条命」又和第九批 098/c01 重叠。改成只讲第二条命的性质，并接收 006 移来的「没有输出」：BV1kqt26rEGB_p1 23:53「三阶段空有阻挡 没有输出」，27:13「他在生存强的时候是不能打输出的」。 跨录播核对：条件只写了第一条命被打死这一种进入方式。2026-09-03 BV1iHtR69E7E_p1 4:06 念的官方介绍是「如果受到致命伤或主动开启技能会改为召唤 俄尔普斯 自身能阻挡敌人」，再次主动开技能也能进入。「工单 006 c01」改成库内 id。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "别城里总感觉手感怪怪的",
+          "t_start": 4367,
+          "t_end": 4382
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "看看他能不能打得过羊",
+          "t_start": 4976,
+          "t_end": 4981
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "他在生存强的时候是不能打输出的",
+          "t_start": 1633,
+          "t_end": 1643
+        },
+        {
+          "stem": "BV1iHtR69E7E_p1_41546746106",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+          "recorded_at": "2026-09-03",
+          "text": "如果受到致命伤或主动开启技能会改为召唤 俄尔普斯 自身能阻挡敌人",
+          "t_start": 246,
+          "t_end": 252
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_024",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p1_41606643960",
+      "local_id": "c01",
+      "claim": "结城理替身状态的攻击范围是剑雨范围，比同模板的归溟幽灵鲨的九宫格范围大。",
+      "subject": "结城理替身状态的攻击范围",
+      "condition": "结城理处于替身状态；与同为傀儡师的归溟幽灵鲨的替身比较",
+      "scope": "entity_mechanism",
+      "category": "攻击范围",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "evidence": [
+        {
+          "text": "那那他在他模板里还算大的呢对吧",
+          "t_start": 5883,
+          "t_end": 5907
+        },
+        {
+          "text": "他在他的模板里头还是个剑雨范围 归山还是个十字范围 不是还是个九宫格范围的",
+          "t_start": 5907,
+          "t_end": 5917
+        }
+      ],
+      "evidence_sha256": "4e0cc91705cb94cbad305add2480873a7c2835238411f011dec85161b1f625f1",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说话人是主播，进游戏玩了一个多小时后和同职业分支的干员比较；归溟幽灵鲨的范围先说十字，当场改口为九宫格，以改口后的为准。「归山」「龟杀」是归溟幽灵鲨俗称「归鲨」的听写错字，由佐证里「傀儡师」「和幽灵鲨一样」确定。结城理的剑雨范围在发布前看视频时也说过（BV1iHtR69E7E_p2 01:48:53）。库内没有两人的范围。 交审前依据检查：条件写全域通用，限制却写没有区分本体、替身状态和精英化阶段，移进条件；「同为傀儡师」引文只说「在他模板里」。 跨录播核对：「结城理的攻击范围」没说是替身，会读成本体也有剑雨范围。2026-08-29 BV14b4k6qEXt_p1 8:00、8:25 看宣传片时说的剑雨范围是「技能期间」；PRTS 写本体精英零到精英二的范围都只有身前一格，替身范围才是曼哈顿两格，归溟幽灵鲨的九宫格同样是替身范围。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "感觉玩了半天 结城理唯一的优点就是费很低",
+          "t_start": 5797,
+          "t_end": 5808
+        },
+        {
+          "stem": "BV1kqt26rEGB_p1_41606643960",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+          "recorded_at": "2026-09-05",
+          "text": "他比龟杀强了不少",
+          "t_start": 5945,
+          "t_end": 5948
+        },
+        {
+          "stem": "BV1iHtR69E7E_p3_41551136503",
+          "source_file": "transcripts_txt/BV1iHtR69E7E_p3_41551136503.txt",
+          "recorded_at": "2026-09-03",
+          "text": "那个傀儡师是和自己本体一样 龟杀是和幽灵鲨一样五的出动的一个象征性",
+          "t_start": 1298,
+          "t_end": 1313
+        },
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+          "recorded_at": "2026-08-29",
+          "text": "也就是说技能期间持续是剑雨范围吗",
+          "t_start": 505,
+          "t_end": 517
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_026",
+      "batch": "20261226_backlog10",
+      "stem": "BV1kqt26rEGB_p2_41609793324",
+      "local_id": "c01",
+      "claim": "黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
+      "subject": "多边贸易分队",
+      "condition": "黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有",
+      "scope": "entity_mechanism",
+      "category": "资源机制",
+      "recorded_at": "2026-09-05",
+      "source_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+      "evidence": [
+        {
+          "text": "每卖三个零件 给八块钱 进商店 给一个苔藓球",
+          "t_start": 1220,
+          "t_end": 1241
+        },
+        {
+          "text": "商店对每卖三个给八块钱",
+          "t_start": 1669,
+          "t_end": 1679
+        }
+      ],
+      "evidence_sha256": "770f1b6a99e076ff8712026b0663576086c0acfa3ea463dd9787672bd08594d9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播自己打黑流树海时查出分队效果并念出来，七分钟后又用自己的话重复「每卖三个给八块钱」。18:28 问「商店队是什么效果来着」，19:41 说「多边贸易分队效果是啥」，两个叫法指同一个分队。「上限加四」就是零件容量加4格，库内已有（vod_expansion:vod_b2 工单 013 c01、015 c01「多边贸易自带4格」），不再收，只留新的两项。 交审前依据检查：「多边贸易分队」「苔藓球」没有注明未核对。 跨录播核对：分队名和苔藓球在 PRTS 都能查到（多边贸易分队、枯苔藓球），限制说查不到。PRTS 还写明要在同一个行商节点里卖出3个零件，给的是源石锭，进商店给枯苔藓球是每次都给、且只属于其中一种强化。 第九批退回后自查：「进商店得苔藓球」不是分队的固定效果，这个前提原来只在限制里，写进条件。",
+      "corroboration": [
+        {
+          "stem": "BV1kqt26rEGB_p2_41609793324",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+          "recorded_at": "2026-09-05",
+          "text": "商店队是什么效果来着",
+          "t_start": 1108,
+          "t_end": 1130
+        },
+        {
+          "stem": "BV1kqt26rEGB_p2_41609793324",
+          "source_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+          "recorded_at": "2026-09-05",
+          "text": "他也没写多边贸易分队效果是啥",
+          "t_start": 1181,
+          "t_end": 1209
+        },
+        {
+          "stem": "BV1PJeF6FETX_p1_41936683336",
+          "source_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+          "recorded_at": "2026-09-16",
+          "text": "黑流树海有很多种增加零件容量的方式",
+          "t_start": 3442,
+          "t_end": 3458
+        },
+        {
+          "stem": "BV1PJeF6FETX_p1_41936683336",
+          "source_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+          "recorded_at": "2026-09-16",
+          "text": "多边贸易自带四格子",
+          "t_start": 3458,
+          "t_end": 3469
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_042",
+      "batch": "20261226_backlog10",
+      "stem": "BV14b4k6qEXt_p1_41385461141",
+      "local_id": "c01",
+      "claim": "裂空炮手部署后起飞，开启技能时降落。",
+      "subject": "裂空炮手",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-08-29",
+      "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "evidence": [
+        {
+          "text": "部署后起飞起飞只攻击技能开启时降落 且攻击造成群体物理伤害",
+          "t_start": 732,
+          "t_end": 741
+        },
+        {
+          "text": "落地开技能会落地",
+          "t_start": 741,
+          "t_end": 751
+        }
+      ],
+      "evidence_sha256": "ae71f30adfd525633c46d00e232303b606ab75884d157589592698a90aa0a4f4",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播查到这个分支的特性说明后念出，接着用自己的话确认「开技能会落地」，与前面看画面判断「是起飞狙」一致。库内没有猎空炮手起飞、降落时机的条目。 交审前依据检查：「猎空炮手」没有注明未核对。 提交前自查：分支官方名是「裂空炮手」，「猎空」是同音听写；补上起飞后攻击对象的网页出处。",
+      "corroboration": [
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+          "recorded_at": "2026-08-29",
+          "text": "我想下猎空炮手 猎空炮手是起飞吧",
+          "t_start": 713,
+          "t_end": 723
+        },
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+          "recorded_at": "2026-08-29",
+          "text": "猎空炮手",
+          "t_start": 727,
+          "t_end": 732
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog10_044",
+      "batch": "20261226_backlog10",
+      "stem": "BV14b4k6qEXt_p1_41385461141",
+      "local_id": "c02",
+      "claim": "「触发型效果」是文案上的术语，表示这类效果在文案和设计思路上有相似的特性；不同触发型效果的实现方式不同，代码上可能并不属于同一类。",
+      "subject": "触发型效果",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "状态效果",
+      "recorded_at": "2026-08-29",
+      "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "evidence": [
+        {
+          "text": "不同触发型效果之间实现方式大相径庭 这是鹰角的规定 术语属于文案术语 就是说代码上可能并不属于同一类",
+          "t_start": 811,
+          "t_end": 821
+        },
+        {
+          "text": "但是在文案和设计师的设计思路上 有着相似的特性 所以文案会写成一个术语啊",
+          "t_start": 821,
+          "t_end": 835
+        }
+      ],
+      "evidence_sha256": "a4ad0975de0b2762a33d0b9a54a185422492daa833db6eb53858b9b772cd4043",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播本人的解释，语气确定，说明不能因为都叫触发型效果就按同一套机制处理。库内没有触发型效果的条目。定义部分（c01）只作佐证。 最后一轮检查：BV14b4k6qEXt_p1 13:31 同一行里，「实现方式大相径庭」紧接着被主播自己解释成「就是说代码上可能并不属于同一类」，带「可能」，也没有看代码。结论却写成「差别很大」的定论，限制又说带「可能」的那句没有收。应把「可能」写进结论。 提交前自查：限制没写清说法来源：「实现方式大相径庭」是 PRTS 术语释义页备注的用语，不是主播看资料得出的判断。",
+      "corroboration": [
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+          "recorded_at": "2026-08-29",
+          "text": "触发型效果按PRTS的描述 它是一个分类 就是有一类增益都可以被归类为触发型效果",
+          "t_start": 751,
+          "t_end": 768
+        },
+        {
+          "stem": "BV14b4k6qEXt_p1_41385461141",
+          "source_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+          "recorded_at": "2026-08-29",
+          "text": "施加于敌方或者友方单位的一次性增益 减益效果满足特定条件时触发",
+          "t_start": 640,
+          "t_end": 661
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}

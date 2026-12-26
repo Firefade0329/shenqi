@@ -1,0 +1,96 @@
+{
+  "batch": "20261226_backlog10",
+  "recordings": {
+    "BV1kqt26rEGB": "【神祇读神奇】玩玩结城理│20260905直播（P1–P6）",
+    "BV14b4k6qEXt": "【神祇读神奇】看看女神异闻录│20260829直播（P1）",
+    "BV1GhrFB4EY7": "【神奇】测下闪烁的狗│20260110直播（P1）"
+  },
+  "stems": [
+    "BV14b4k6qEXt_p1_41385461141",
+    "BV1GhrFB4EY7_p1_35326725101",
+    "BV1kqt26rEGB_p1_41606643960",
+    "BV1kqt26rEGB_p2_41609793324",
+    "BV1kqt26rEGB_p3_41643934079",
+    "BV1kqt26rEGB_p4_41644066646",
+    "BV1kqt26rEGB_p5_41618768372",
+    "BV1kqt26rEGB_p6_41620409020"
+  ],
+  "purpose": "旧录播积压第十批：玩结城理的实战、女神异闻录联动前瞻、黑流树海比赛插话",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 47,
+    "candidates": 55,
+    "verdicts": {
+      "pending": 8,
+      "reject": 37,
+      "keep": 10
+    },
+    "converge_errors": 0,
+    "approved_entries": 10,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 4 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 6 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 4 张"
+  },
+  "counts": {
+    "BV14b4k6qEXt_p1_41385461141": {
+      "chapters": 6,
+      "claims": 7,
+      "atoms": 14
+    },
+    "BV1GhrFB4EY7_p1_35326725101": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1kqt26rEGB_p1_41606643960": {
+      "chapters": 18,
+      "claims": 32,
+      "atoms": 39
+    },
+    "BV1kqt26rEGB_p2_41609793324": {
+      "chapters": 8,
+      "claims": 5,
+      "atoms": 6
+    },
+    "BV1kqt26rEGB_p3_41643934079": {
+      "chapters": 15,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1kqt26rEGB_p4_41644066646": {
+      "chapters": 22,
+      "claims": 6,
+      "atoms": 8
+    },
+    "BV1kqt26rEGB_p5_41618768372": {
+      "chapters": 15,
+      "claims": 5,
+      "atoms": 6
+    },
+    "BV1kqt26rEGB_p6_41620409020": {
+      "chapters": 6,
+      "claims": 4,
+      "atoms": 7
+    }
+  },
+  "notes": [
+    "BV1kqt26rEGB P2 后半到 P5 是看仙术杯比赛转播，解说和主播的话混在一起，分不清说话人的没有收；P3 没有卡片。",
+    "BV1GhrFB4EY7 P1 的字幕只有游戏语音，没有主播的话，0 张卡；要音频才能确认。"
+  ],
+  "followups": [
+    "012/c01 开技能时加攻由转阶段还是技能结束清掉，与 qq_expansion:w002005:c01 说法不同，缺逐帧数据",
+    "036/c01 生命回复是否受治疗加成影响，缺效果主体和说话人"
+  ]
+}

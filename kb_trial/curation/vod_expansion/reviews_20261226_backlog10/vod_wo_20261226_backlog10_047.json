@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_047",
+ "stem": "BV14b4k6qEXt_p1_41385461141",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "0cab97e6691bbca4466391515cbd4b445a510917dc6d3451a7878848658c3e0f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "技能画面里的结城理正在阻挡敌人，主播据阻挡判断画面里是本体，不是替身",
+   "verdict": "reject",
+   "reason": "上线前看画面的推断，主播前面刚说「有可能他自己有流血」，没有定论。结论也站不住：画面里是带恐惧的攻击，第九批工单 082 c01、061 c01 查明那是二技能，而二技能期间结城理处于替身状态；工单 030 c01 又记载切换形态时仍处在阻挡状态，所以不能用「正在阻挡」判断是本体。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

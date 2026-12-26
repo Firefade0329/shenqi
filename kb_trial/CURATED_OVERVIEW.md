@@ -6,7 +6,7 @@
 **状态**：本地甄选草稿层（`schema_version: curated-1.0`，`status: draft_curated`）。
 **未部署、未发布、未提交**；本文件不构成发布许可判断，是否对外发布由项目负责人决定。
 
-**一句话**：<!-- stat:card_count -->2710<!-- /stat --> 条机制规则（含 <!-- stat:card_qq -->797<!-- /stat --> 条 QQ 群聊轨），每条都带可定位引文（字幕文件+秒 / 已脱敏 QQ 窗口片段），
+**一句话**：<!-- stat:card_count -->2720<!-- /stat --> 条机制规则（含 <!-- stat:card_qq -->797<!-- /stat --> 条 QQ 群聊轨），每条都带可定位引文（字幕文件+秒 / 已脱敏 QQ 窗口片段），
 **可直接接 RAG 检索使用**；但每条的置信上限是**「有文本出处支持这句表述」**，
 **不是「游戏内真值已验证」**——本层没有做过原片音画核听。
 
@@ -62,7 +62,7 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `kb_trial/curated_high_quality.json` | **主产物**。单个 JSON 对象，`entries` 数组即 <!-- stat:card_count -->2710<!-- /stat --> 条规则 |
+| `kb_trial/curated_high_quality.json` | **主产物**。单个 JSON 对象，`entries` 数组即 <!-- stat:card_count -->2720<!-- /stat --> 条规则 |
 | `kb_trial/curation/qq_claim_overlay.json` | 8 条 QQ 条目 claim 的重写记录（原值→新值+理由，逐条可 diff） |
 | `kb_trial/curation/qq_claim_held_out.json` | 3 条 QQ 窗口的隔离记录（span 无法确定主张，不进交付集） |
 | `kb_trial/curation/curated_staging.json` | **6 条**被隔离条目（**3 条 QQ + 3 条 VOD**），含保留理由 |
@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->782bbfe91863e1d1a1692f6e8a2294e5a23fbb8b176705296f7de2d3292d7d6d<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->24387409272ce6a524c7fe20869bde2d316cdf8bcb7b6b86f78ed4a059851156<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -88,14 +88,14 @@
 
 | 维度 | 实测值 |
 | --- | --- |
-| 甄选知识卡条数（`entries`） | **2710**（`entry_count` 字段 2710） |
-| 来源层 `source_layer` | 官方AI字幕 1868、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
-| 来源轨 `track` | vod_official 1868、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
+| 甄选知识卡条数（`entries`） | **2720**（`entry_count` 字段 2720） |
+| 来源层 `source_layer` | 官方AI字幕 1878、QQ群聊 797、云端ASR重转写(无官方字幕分P) 28、官方AI字幕+云端ASR重转写 17 |
+| 来源轨 `track` | vod_official 1878、qq_chat 789、vod_cloud 28、mixed_or_unknown 17、qq 8 |
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
-| `review.status` | agent_verified 2694、user_verified 16 |
-| `evidence_review.status` | supported 2670、inherited_verified 40 |
-| `scope` | universal 1238、entity_mechanism 764、general_mechanism 589、instance 118、未标注 1 |
-| 类别 `category` | 436 种（其中 260 种仅 1 条）；前 10：寻路 372、帧时序 314、索敌 278、位移 269、伤害结算 238、状态效果 144、帧时序与计时器 77、技能特例 74、干员机制 40、拆包数据 29 |
+| `review.status` | agent_verified 2704、user_verified 16 |
+| `evidence_review.status` | supported 2680、inherited_verified 40 |
+| `scope` | universal 1239、entity_mechanism 773、general_mechanism 589、instance 118、未标注 1 |
+| 类别 `category` | 436 种（其中 258 种仅 1 条）；前 10：寻路 372、帧时序 314、索敌 278、位移 269、伤害结算 238、状态效果 147、帧时序与计时器 77、技能特例 75、干员机制 40、拆包数据 29 |
 | 含 `derived_text_repairs` 的条目 | 75 |
 | 修订过的条目（`revisions`） | 339 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
@@ -104,8 +104,8 @@
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 181、确认无字幕 24 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 181 / 181 / 181 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `782bbfe91863e1d1a1692f6e8a2294e5a23fbb8b176705296f7de2d3292d7d6d` |
-| 同上（CRLF 工作区口径） | `c84a81eb2f3719e48e3de6588f5b3bdf3ebb2db6217c69e2f7de71582657f1bc` |
+| `curated_high_quality.json` sha256（LF） | `24387409272ce6a524c7fe20869bde2d316cdf8bcb7b6b86f78ed4a059851156` |
+| 同上（CRLF 工作区口径） | `69b2c20448dfebbca824d13ff6b4b36690fd595d45ce115ce7f521e839433c00` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
@@ -166,7 +166,7 @@
 
 | 状态 | 条数 | 含义 |
 | --- | --- | --- |
-| `agent_verified` | <!-- stat:agent_verified -->2694<!-- /stat --> | 代理逐条读源（文本层）后确认该句有出处支持。**不等于已证实** |
+| `agent_verified` | <!-- stat:agent_verified -->2704<!-- /stat --> | 代理逐条读源（文本层）后确认该句有出处支持。**不等于已证实** |
 | `user_verified` | <!-- stat:user_verified -->16<!-- /stat --> | 用户明确说过「优秀」的整卡，继承到其未被改写的规则句 |
 | `auto_screened` | 0 | 本版交付集内为空；未过审的条目全部隔离在 `curated_staging.json` |
 

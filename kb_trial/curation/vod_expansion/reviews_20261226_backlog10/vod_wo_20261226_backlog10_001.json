@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_001",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "b4140c55320e8095d4ffa970397ab38a7a898fb039a04a0da34515521019f441",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理的恐惧是35概率触发",
+   "verdict": "pending",
+   "reason": "「也是35概率」前后都是干员语音，没有点名是谁的恐惧，也没说「也是」和谁比、技能等级是多少。数值也有冲突：发布前按宣传视频估过「恐惧40%概率」（BV1iHtR69E7E_p2 01:10:20）和「我还是认为恐惧概率50%」（同P 01:23:48），与35不一致；第九批 vod_wo_20261226_backlog09_082:c01 因此没有收概率。本句是进游戏后说的，时间更晚，但像是低练度下的数值，无法判断是谁错还是技能等级不同。缺：主体、技能编号和对应的技能等级。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

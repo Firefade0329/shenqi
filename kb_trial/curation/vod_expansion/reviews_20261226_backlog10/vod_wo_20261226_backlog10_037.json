@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_037",
+ "stem": "BV1kqt26rEGB_p5_41618768372",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "25fe5cd6c5c24e2eebe232333dcc3ffb231cd2792c37169464836697cec5ca07",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "粽子这一把开追忆之后重新进了一遍四层，第二遍的四层有一个狭路相逢。",
+   "verdict": "reject",
+   "reason": "只描述一名选手这一把的地图，不能复用。用追忆可以再进第四层，库内已有（vod_expansion:vod_b2 工单 039 c04）。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

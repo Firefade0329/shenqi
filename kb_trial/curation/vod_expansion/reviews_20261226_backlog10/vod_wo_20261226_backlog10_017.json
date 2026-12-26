@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_017",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "8426a43d22c8b9e3f5acc11af87c92523ce3ea83887202f1b0c04b9400399d00",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "疗养体验卡是落地十秒加攻速，主播由此推出结城理切技能的话攻速会提升",
+   "verdict": "reject",
+   "reason": "重复：疗养卡在重生（切形态）时会重新触发，已见 vod_wo_vod_b2_294:c01；结城理切形态后攻速加成仍在，已见第九批 vod_wo_20261226_backlog09_023:c01。本句是测清楚之前的推断。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

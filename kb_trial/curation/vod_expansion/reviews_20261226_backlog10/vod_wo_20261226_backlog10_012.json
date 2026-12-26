@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_012",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "b85099b5a85c6af536d4e6f325e0ac8e7509767932fc7a9789ff5cc7c58b7b89",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理开技能后过两帧清空所有的Buff，清空的时机不是技能结束，其实是转阶段",
+   "verdict": "pending",
+   "reason": "「开技能时会清空」已写进工单 011 c01，剩下的新说法是「过两帧清空，不是技能结束，是转阶段」。这与别处对不上：库内 qq_expansion:w002005:c01 说结城理开技能当帧就被切替身打断而触发技能结束；几天后 BV1UVeV66E7p_p2 01:50:38 主播自己也说「对技能结束时加二技力直接在刚开技能触发 因为现在已经结束了」。两处可能都对（当帧触发技能结束，两帧后转阶段再清一次），但原文没有逐帧数据。第九批工单 029 的清Buff帧数也因起算帧不明而搁置。缺：从开技能帧起算，加攻归零是在当帧还是两帧后，以及是哪个事件触发的。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

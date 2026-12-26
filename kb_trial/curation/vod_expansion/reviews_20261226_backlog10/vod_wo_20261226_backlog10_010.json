@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_010",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "73bc5f04664e0d86a23b0a2030643b423118d86bb857d841c0c69fdc554b16ad",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理带三技能还是很难死的",
+   "verdict": "reject",
+   "reason": "「还是很难死的」是强度评价，没有数值。三技能有两条命已见第九批 vod_wo_20261226_backlog09_098:c01。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "结城理不精二时，下一个奶也是可以活的",
+   "verdict": "reject",
+   "reason": "那一局的生存强度评价（「也是可以活的」），没有条件和数值，不是机制规则。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

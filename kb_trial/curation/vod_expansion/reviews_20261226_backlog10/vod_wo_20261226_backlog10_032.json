@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_032",
+ "stem": "BV1kqt26rEGB_p4_41644066646",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "cced5d985b49ebb36315da99a8070c081197c97553e05e66ac3aa32365787f26",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "杰哥能不能阻挡一个飞机，取决于飞机本身能不能被阻挡；有些飞机不可阻挡，例如飞机托生莲座，杰哥就挡不了。",
+   "verdict": "pending",
+   "reason": "前半句「能不能挡取决于飞机能不能被阻挡」等于没说，只有「托生莲座不可阻挡」有内容。像是主播在答弹幕，但同一行里有解说的话（「有小八戒一会儿要定」），分不清是谁说的；主播在别的录播里谈托生莲座时没有提过不可阻挡。缺：核听确认说话人，并核对托生莲座的可阻挡属性。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

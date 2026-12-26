@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_035",
+ "stem": "BV1kqt26rEGB_p4_41644066646",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "f1c3a4e6925db602ceb46fe718da110e0ac570504df88410047f29711aad0fa1",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "同欲共存这张图里，单位传送之后寻路不会改。",
+   "verdict": "reject",
+   "reason": "原句「传送之后寻路是不改有的特征」听写残缺，解说和主播的话混在同一行，分不清是谁说的。能读懂的部分与库内 qq_expansion:w001258:c01（传送与寻路互相独立）、qq_expansion:w001259:c01（传送只是重写坐标）是同一结论。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

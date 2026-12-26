@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_023",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "22b29e37a6a73bbd907d13526b756dc7e3888dab5ba7acf951e270227a5ead47",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理如果放在奶里头，回转就会变成15；如果不放在奶里面，会有点容易死",
+   "verdict": "pending",
+   "reason": "「回转就会变成15」没有说是哪个技能，也没有说单位是秒还是技力，以及没有奶时是多少。后半句「有点容易死」是评价。缺：技能编号、15的单位和计算方式。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

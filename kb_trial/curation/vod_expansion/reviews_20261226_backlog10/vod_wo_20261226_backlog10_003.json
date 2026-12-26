@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_003",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "fbc26843d07e3dd226aa8d542fd21dcc1e50c2b7ab6e3f1033cb64ccf6084c9d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "结城理开技能时的停顿主要是得有对应开技能前摇的那两秒，十秒倒不是很重要；如果没有两秒停顿，范围内的怪会在结城理开技能时直接走掉",
+   "verdict": "reject",
+   "reason": "讲的是手感和价值判断（「不是很重要」「手感会很奇怪」），「没有停顿就走了」是假设，没有实测。其中可用的部分另有条目：停顿十秒见工单 007 c01，停顿只管开技能时在范围内的敌人见第九批 vod_wo_20261226_backlog09_086:c01。「两秒的前摇」只有这一句口头说法，没有量帧，也没说是哪个技能，不单独收。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

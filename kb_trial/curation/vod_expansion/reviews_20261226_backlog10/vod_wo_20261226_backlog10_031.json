@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_031",
+ "stem": "BV1kqt26rEGB_p4_41644066646",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "e9a0e11edcda11142288595949642af5d83852f18926312eedce7cfc48baea6d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "起飞的干员阻挡半径统一是0.8944，杰哥起飞去挡飞机时也是0.8944，没有凯尔希的阻挡半径大。",
+   "verdict": "reject",
+   "reason": "与库内 qq_expansion:w001727:c02「起飞的阻挡半径0.8944」重复；凯尔希（天猫）更大也已有 qq_expansion:w001727:c03（1.1001）。这里没有新信息，而且解说和主播的话混在同一行，分不清是谁说的。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

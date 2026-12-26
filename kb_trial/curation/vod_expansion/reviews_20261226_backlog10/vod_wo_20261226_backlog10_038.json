@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_038",
+ "stem": "BV1kqt26rEGB_p6_41620409020",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "64f1b7a587fc39478e6c5e3a3cc9f20b7801c3132f44e51375c67ebc6890765f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播自己建的表总共刚好100个记录，其中浪花三个（分别是玉米、无根草、坎诺特）、树13个、板藤九个、大果三个、小八戒三个、一次性八个、老妈妈的溶血八个",
+   "verdict": "reject",
+   "reason": "主播数比赛录像得到的一次性样本：各项加起来不到100，其余没有念出来，几个名字听写不清，窗口里也没有说清统计的是哪种节点。主播随后自己说「数据量太低」（工单 039），不能当作掉率。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

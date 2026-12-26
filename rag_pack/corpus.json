@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2710,
+ "count": 2720,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -88038,6 +88038,788 @@
       "time": "01:40:04",
       "t_start": 6004,
       "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_006:c01",
+   "text": "涉及对象：结城理替身状态的阻挡\n触发条件：结城理开技能、处于替身状态时\n机制：结城理开技能后，能打输出的替身状态都没有阻挡。",
+   "metadata": {
+    "claim": "结城理开技能后，能打输出的替身状态都没有阻挡。",
+    "subject": "结城理替身状态的阻挡",
+    "condition": "结城理开技能、处于替身状态时",
+    "category": "阻挡",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=1744",
+    "quotes": [
+     {
+      "text": "因为他有输出的状态都没有阻挡 一碰上隐匿什么的都很麻烦",
+      "time": "29:04",
+      "t_start": 1744,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一技能也没有什么阻挡",
+      "time": "01:16:56",
+      "t_start": 4616,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "别城里总感觉手感怪怪的",
+      "time": "01:12:47",
+      "t_start": 4367,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "可能是因为没有阻挡",
+      "time": "01:13:11",
+      "t_start": 4391,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "没有阻挡 是谁的缺点 那不是模板的缺点吗",
+      "time": "01:38:03",
+      "t_start": 5883,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他开的话确实有点缺阻挡",
+      "time": "29:00",
+      "t_start": 1740,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_007:c01",
+   "text": "涉及对象：结城理开技能时的停顿\n触发条件：敌人是需要阻挡反隐的狗；狗正被阻挡而反隐时，结城理从本体开技能进入替身\n机制：用结城理打需要靠阻挡来反隐的狗时，要在狗被阻挡而反隐时开技能，才能让它吃到开技能的停顿，否则会漏过去。",
+   "metadata": {
+    "claim": "用结城理打需要靠阻挡来反隐的狗时，要在狗被阻挡而反隐时开技能，才能让它吃到开技能的停顿，否则会漏过去。",
+    "subject": "结城理开技能时的停顿",
+    "condition": "敌人是需要阻挡反隐的狗；狗正被阻挡而反隐时，结城理从本体开技能进入替身",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=1758",
+    "quotes": [
+     {
+      "text": "打狗的话需要需要在狗阻挡反隐的时候开技能 让他吃到十秒停顿",
+      "time": "29:18",
+      "t_start": 1758,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "否则会漏狗",
+      "time": "29:31",
+      "t_start": 1771,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个停顿其实挺关键的 开技能地下停顿",
+      "time": "18:45",
+      "t_start": 1125,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "有没有那十秒倒不是很重要",
+      "time": "18:54",
+      "t_start": 1134,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他去打隐匿怪是有点麻烦的",
+      "time": "29:39",
+      "t_start": 1779,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "只有第一次切换有停顿",
+      "time": "01:43:20",
+      "t_start": 6200,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "本来是八秒 然后是猜九秒或者是十秒对吧",
+      "time": "01:46:01",
+      "t_start": 6361,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p2_41550219361.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_009:c01",
+   "text": "涉及对象：结城理二技能的恐惧\n触发条件：敌人正处于结城理二技能造成的恐惧中\n机制：被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+   "metadata": {
+    "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+    "subject": "结城理二技能的恐惧",
+    "condition": "敌人正处于结城理二技能造成的恐惧中",
+    "category": "阻挡",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=1899",
+    "quotes": [
+     {
+      "text": "哎不对 要跑了要跑了",
+      "time": "31:39",
+      "t_start": 1899,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "哎不对 这个恐惧不可阻挡",
+      "time": "31:43",
+      "t_start": 1903,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "杰生理由是不恐惧阻挡的干员就好了",
+      "time": "01:14:34",
+      "t_start": 4474,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "还是概率的恐惧 很容易出现惊吓",
+      "time": "01:10:35",
+      "t_start": 4235,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我好讨厌这个二技能啊",
+      "time": "23:31",
+      "t_start": 1411,
+      "transcript_file": "transcripts_txt/BV1UVeV66E7p_p1_41896578635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "你不阻挡还不让别人阻挡",
+      "time": "23:51",
+      "t_start": 1431,
+      "transcript_file": "transcripts_txt/BV1UVeV66E7p_p1_41896578635.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对数名敌人造成法术伤害 并且有一定概率恐惧敌人",
+      "time": "00:51",
+      "t_start": 51,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_011:c01",
+   "text": "涉及对象：「未开启时60秒内逐渐加攻」藏品对结城理的攻击力加成\n触发条件：集成战略中结城理带有该藏品（说明为「未开启时60秒内逐渐加攻至最高60%，每次技能结束失去该加成」），并开启技能\n机制：带有「未开启时逐渐加攻」的藏品时，结城理每次开技能，这份加攻在转身动画的开启和结束时各被清掉一次，动画期间会重新开始叠。",
+   "metadata": {
+    "claim": "带有「未开启时逐渐加攻」的藏品时，结城理每次开技能，这份加攻在转身动画的开启和结束时各被清掉一次，动画期间会重新开始叠。",
+    "subject": "「未开启时60秒内逐渐加攻」藏品对结城理的攻击力加成",
+    "condition": "集成战略中结城理带有该藏品（说明为「未开启时60秒内逐渐加攻至最高60%，每次技能结束失去该加成」），并开启技能",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=3167",
+    "quotes": [
+     {
+      "text": "这是1025到现在叠成1056了",
+      "time": "52:47",
+      "t_start": 3167,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后我一旦开技能清空叠层",
+      "time": "52:53",
+      "t_start": 3173,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他每一次开技能在转身动画期间会再叠 但是转身动画的开启和结束都会把那个Buff给清掉",
+      "time": "58:16",
+      "t_start": 3496,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "未开启时60秒内逐渐加攻至最高60% 每次技能结束失去该加成",
+      "time": "30:27",
+      "t_start": 1827,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我有点好奇这个藏品在结城理身上的生效逻辑",
+      "time": "52:15",
+      "t_start": 3135,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "过两帧清空所有的bug 这个不是技能结束 这其实是转阶段",
+      "time": "53:12",
+      "t_start": 3192,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_013:c01",
+   "text": "涉及对象：结城理替身状态的攻击力加成\n触发条件：结城理带三技能、已进阶到精英二，开技能进入替身状态\n机制：2026年9月5日的实战里，结城理处于替身状态时攻击力提升85%，没有其他攻击力加成时即为原来的1.85倍。",
+   "metadata": {
+    "claim": "2026年9月5日的实战里，结城理处于替身状态时攻击力提升85%，没有其他攻击力加成时即为原来的1.85倍。",
+    "subject": "结城理替身状态的攻击力加成",
+    "condition": "结城理带三技能、已进阶到精英二，开技能进入替身状态",
+    "category": "技能数值",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=3180",
+    "quotes": [
+     {
+      "text": "刚开始1878",
+      "time": "53:00",
+      "t_start": 3180,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他现在开技能是1.85倍的攻击力",
+      "time": "56:24",
+      "t_start": 3384,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "1015",
+      "time": "56:32",
+      "t_start": 3392,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是1015",
+      "time": "57:34",
+      "t_start": 3454,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没问题",
+      "time": "57:41",
+      "t_start": 3461,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他这个能力理论上来讲是开技能直接进入替身状态",
+      "time": "30:52",
+      "t_start": 1852,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在结城理身上的生效逻辑",
+      "time": "52:15",
+      "t_start": 3135,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "0.95是什么呢 是85的攻替身",
+      "time": "01:01:23",
+      "t_start": 3683,
+      "transcript_file": "transcripts_txt/BV1UVeV66E7p_p3_41896971328.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三技能还是很难死的 进二了哼",
+      "time": "37:38",
+      "t_start": 2258,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "基础是攻击力加80% 生命值加35%",
+      "time": "01:12:43",
+      "t_start": 4363,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "攻击力提升至95%",
+      "time": "01:15:15",
+      "t_start": 4515,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这里的话攻击力是1.95倍 355和182就是1.95倍",
+      "time": "16:28",
+      "t_start": 988,
+      "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_021:c01",
+   "text": "涉及对象：结城理三技能的第二条命\n触发条件：使用三技能，第一条命受到致命伤或再次主动开技能，转到第二条命之后\n机制：结城理三技能的第二条命能阻挡敌人，但没有输出。",
+   "metadata": {
+    "claim": "结城理三技能的第二条命能阻挡敌人，但没有输出。",
+    "subject": "结城理三技能的第二条命",
+    "condition": "使用三技能，第一条命受到致命伤或再次主动开技能，转到第二条命之后",
+    "category": "阻挡",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=5100",
+    "quotes": [
+     {
+      "text": "带三技能打死了第一条命之后 然后转第二条命阻挡 阻挡之后也不会漏",
+      "time": "01:25:00",
+      "t_start": 5100,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯三阶段空有阻挡 没有输出",
+      "time": "23:53",
+      "t_start": 1433,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "别城里总感觉手感怪怪的",
+      "time": "01:12:47",
+      "t_start": 4367,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "看看他能不能打得过羊",
+      "time": "01:22:56",
+      "t_start": 4976,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他在生存强的时候是不能打输出的",
+      "time": "27:13",
+      "t_start": 1633,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果受到致命伤或主动开启技能会改为召唤 俄尔普斯 自身能阻挡敌人",
+      "time": "04:06",
+      "t_start": 246,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p1_41546746106.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_024:c01",
+   "text": "涉及对象：结城理替身状态的攻击范围\n触发条件：结城理处于替身状态；与同为傀儡师的归溟幽灵鲨的替身比较\n机制：结城理替身状态的攻击范围是剑雨范围，比同模板的归溟幽灵鲨的九宫格范围大。",
+   "metadata": {
+    "claim": "结城理替身状态的攻击范围是剑雨范围，比同模板的归溟幽灵鲨的九宫格范围大。",
+    "subject": "结城理替身状态的攻击范围",
+    "condition": "结城理处于替身状态；与同为傀儡师的归溟幽灵鲨的替身比较",
+    "category": "攻击范围",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=1&t=5883",
+    "quotes": [
+     {
+      "text": "那那他在他模板里还算大的呢对吧",
+      "time": "01:38:03",
+      "t_start": 5883,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他在他的模板里头还是个剑雨范围 归山还是个十字范围 不是还是个九宫格范围的",
+      "time": "01:38:27",
+      "t_start": 5907,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "感觉玩了半天 结城理唯一的优点就是费很低",
+      "time": "01:36:37",
+      "t_start": 5797,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他比龟杀强了不少",
+      "time": "01:39:05",
+      "t_start": 5945,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个傀儡师是和自己本体一样 龟杀是和幽灵鲨一样五的出动的一个象征性",
+      "time": "21:38",
+      "t_start": 1298,
+      "transcript_file": "transcripts_txt/BV1iHtR69E7E_p3_41551136503.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是说技能期间持续是剑雨范围吗",
+      "time": "08:25",
+      "t_start": 505,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01",
+   "text": "涉及对象：多边贸易分队\n触发条件：黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有\n机制：黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
+   "metadata": {
+    "claim": "黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
+    "subject": "多边贸易分队",
+    "condition": "黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有",
+    "category": "资源机制",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-09-05",
+    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=2&t=1220",
+    "quotes": [
+     {
+      "text": "每卖三个零件 给八块钱 进商店 给一个苔藓球",
+      "time": "20:20",
+      "t_start": 1220,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "商店对每卖三个给八块钱",
+      "time": "27:49",
+      "t_start": 1669,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "商店队是什么效果来着",
+      "time": "18:28",
+      "t_start": 1108,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他也没写多边贸易分队效果是啥",
+      "time": "19:41",
+      "t_start": 1181,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "黑流树海有很多种增加零件容量的方式",
+      "time": "57:22",
+      "t_start": 3442,
+      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "多边贸易自带四格子",
+      "time": "57:38",
+      "t_start": 3458,
+      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_042:c01",
+   "text": "涉及对象：裂空炮手\n触发条件：universal\n机制：裂空炮手部署后起飞，开启技能时降落。",
+   "metadata": {
+    "claim": "裂空炮手部署后起飞，开启技能时降落。",
+    "subject": "裂空炮手",
+    "condition": "universal",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-29",
+    "source_url": "https://www.bilibili.com/video/BV14b4k6qEXt?p=1&t=732",
+    "quotes": [
+     {
+      "text": "部署后起飞起飞只攻击技能开启时降落 且攻击造成群体物理伤害",
+      "time": "12:12",
+      "t_start": 732,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "落地开技能会落地",
+      "time": "12:21",
+      "t_start": 741,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我想下猎空炮手 猎空炮手是起飞吧",
+      "time": "11:53",
+      "t_start": 713,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "猎空炮手",
+      "time": "12:07",
+      "t_start": 727,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_044:c02",
+   "text": "涉及对象：触发型效果\n触发条件：universal\n机制：「触发型效果」是文案上的术语，表示这类效果在文案和设计思路上有相似的特性；不同触发型效果的实现方式不同，代码上可能并不属于同一类。",
+   "metadata": {
+    "claim": "「触发型效果」是文案上的术语，表示这类效果在文案和设计思路上有相似的特性；不同触发型效果的实现方式不同，代码上可能并不属于同一类。",
+    "subject": "触发型效果",
+    "condition": "universal",
+    "category": "状态效果",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-08-29",
+    "source_url": "https://www.bilibili.com/video/BV14b4k6qEXt?p=1&t=811",
+    "quotes": [
+     {
+      "text": "不同触发型效果之间实现方式大相径庭 这是鹰角的规定 术语属于文案术语 就是说代码上可能并不属于同一类",
+      "time": "13:31",
+      "t_start": 811,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是在文案和设计师的设计思路上 有着相似的特性 所以文案会写成一个术语啊",
+      "time": "13:41",
+      "t_start": 821,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "触发型效果按PRTS的描述 它是一个分类 就是有一类增益都可以被归类为触发型效果",
+      "time": "12:31",
+      "t_start": 751,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "施加于敌方或者友方单位的一次性增益 减益效果满足特定条件时触发",
+      "time": "10:40",
+      "t_start": 640,
+      "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

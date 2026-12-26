@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_016",
+ "stem": "BV1kqt26rEGB_p1_41606643960",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:18:19Z",
+ "source_sha256": "9007c09346caff7bbc285a4c89c1cc83238b40818641e54419127d9f2ee64ff0",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播读到结城理的攻击间隔是36帧，觉得结城理当时吃到了疗养体验卡",
+   "verdict": "reject",
+   "reason": "单次读数；「吃到疗养体验卡了吧」是猜测，36帧也没有和攻速核对，14帧指什么没有说明。结城理切形态能吃到疗养卡，已见 vod_wo_vod_b2_294:c01 和第九批 vod_wo_20261226_backlog09_023:c01，后者有完整的攻速核算。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

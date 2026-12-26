@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_033",
+ "stem": "BV1kqt26rEGB_p4_41644066646",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "bae0cc161c416561bda5c07b4e188912265b6a51c406976a87291762c987d16f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "隐匿的飞机可以被阻挡。",
+   "verdict": "reject",
+   "reason": "隐匿敌人可以被阻挡，库内已有：fc1:帧时序与计时器-35-0#r7（进入隐匿后仍可被阻挡），vod_expansion:vod_b2 工单 690 c01、671 c02（阻挡会解除隐匿3秒）。说到隐匿飞机时后面又接「有可能是结果不可不可以」，飞行单位这一点没有定论，且分不清是谁说的。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog10_028",
+ "stem": "BV1kqt26rEGB_p2_41609793324",
+ "batch": "20261226_backlog10",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:17:05Z",
+ "source_sha256": "cb018d26de732b23854a7639295d65bdce62215f06859d096b9edd54500dd317",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播解读李雪的统计：遥控器的3%指的是狭路相逢里的「可选性」（原文写法），不代表遥控器的总出率是3%；主播接着说30个狭路相逢会出一个遥控器。",
+   "verdict": "reject",
+   "reason": "3%是别人（李雪）的统计，主播没有验证，还在反问「遥控器真的有3%吗」。同一行混着比赛解说的话，「30个狭路相逢会出一个」是按3%折算，不是新数据。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
