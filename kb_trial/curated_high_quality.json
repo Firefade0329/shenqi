@@ -146829,7 +146829,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_002:c01",
-   "claim": "孤星的重力机制下，敌人停驻后起步的前几帧会吃到加速 Buff，横着走的敌人也不例外；按全程没有移速 Buff 计算会算不准。",
+   "claim": "孤星的重力机制下，敌人停驻后起步的前几帧仍按面向上计算，会吃到重力 Buff：重力向上时是加速，重力向下时是减速。横着走的敌人也不例外，所以按全程没有移速 Buff 计算会算不准。",
    "subject": "停驻后起步的敌人与孤星重力 Buff",
    "condition": "孤星重力机制；敌人停驻后起步（停驻时默认面向上）",
    "scope": "entity_mechanism",
@@ -146891,11 +146891,56 @@
       }
      ],
      "_upstream_quote": "这个加速和减速它实际上是判定面向的 这导致他在停驻或者说出生的时候 实际上是会有几帧吃到加速的 即使它是横着走"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_002:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "重力下如果面向上的话 他就会吃减速的",
+       "t_start": 8525,
+       "t_end": 8550,
+       "t_start_upstream": 8525,
+       "t_start_line": 8525,
+       "t_line_label": "02:22:05"
+      }
+     ],
+     "_upstream_quote": "重力下如果面向上的话 他就会吃减速的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_002:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "面向上的话 然后他就那个加速",
+       "t_start": 8550,
+       "t_end": 8575,
+       "t_start_upstream": 8550,
+       "t_start_line": 8550,
+       "t_line_label": "02:22:30"
+      }
+     ],
+     "_upstream_quote": "面向上的话 然后他就那个加速"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
-    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt"
+    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt"
    ],
    "origin": {
     "batch": "20261226_backlog03",
@@ -146909,14 +146954,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。",
+    "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。 PR 审核后修改：补上重力方向，向上才是加速，向下是减速（BV1RuiiBUEfT P1 [02:22:05]、[02:22:30]）。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。",
+    "reason": "「停驻时默认面向上、停驻单位吃到向上重力加成」库内已有（qq_expansion:w000089:c01），这里只保留新的部分：停驻结束后起步的前几帧仍受影响，且横着走也会。主播在 2025-09-13 的录播里说法一致。 PR 审核后修改：补上重力方向，向上才是加速，向下是减速（BV1RuiiBUEfT P1 [02:22:05]、[02:22:30]）。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -148160,9 +148205,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_026:c01",
-   "claim": "被酒神牢笼困住的敌人要往外走多远才会离开牢笼，取决于牢笼 0 到 0.2 格的随机偏移：偏移为 0 时要走 0.7071 格，偏移为 0.2 格时只要走 0.5071 格。",
+   "claim": "被酒神牢笼困住的敌人，相对牢笼中心有 0 到 0.2 格的随机偏移，要往外走多远才会离开牢笼取决于这个偏移：偏移为 0 时要走 0.7071 格；偏移 0.2 格且正好朝着离开的方向时，只要走 0.5071 格。",
    "subject": "被酒神牢笼困住的敌人的脱离距离",
-   "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算",
+   "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算。偏移方向与离开方向相反时，要走的距离比 0.7071 格更远",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2026-01",
@@ -148230,11 +148275,78 @@
       }
      ],
      "_upstream_quote": "而牢笼的阻挡半径是0.7071"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_026:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+     "bvid_stem": "BV1j4KC6KEse_p2_40109932632",
+     "recorded_at": "2026-07-20",
+     "quotes": [
+      {
+       "text": "他是就是零到它要重置到零到0.2 它是一个就是在那个向量方向",
+       "t_start": 2251,
+       "t_end": 2260,
+       "t_start_upstream": 2251,
+       "t_start_line": 2251,
+       "t_line_label": "37:31"
+      }
+     ],
+     "_upstream_quote": "他是就是零到它要重置到零到0.2 它是一个就是在那个向量方向"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_026:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+     "bvid_stem": "BV1j4KC6KEse_p2_40109932632",
+     "recorded_at": "2026-07-20",
+     "quotes": [
+      {
+       "text": "与格心连线的夹角角度不变 角度不变 角度不变 只改长度",
+       "t_start": 2260,
+       "t_end": 2275,
+       "t_start_upstream": 2260,
+       "t_start_line": 2260,
+       "t_line_label": "37:40"
+      }
+     ],
+     "_upstream_quote": "与格心连线的夹角角度不变 角度不变 角度不变 只改长度"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_026:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+     "bvid_stem": "BV1FLvSBFEeQ_p1_35120024376",
+     "recorded_at": "2026-01-01",
+     "quotes": [
+      {
+       "text": "取决于之前牢笼捆的位置 如果这三个中最右的实在是太偏右了呃",
+       "t_start": 4980,
+       "t_end": 4993,
+       "t_start_upstream": 4980,
+       "t_start_line": 4980,
+       "t_line_label": "01:23:00"
+      }
+     ],
+     "_upstream_quote": "取决于之前牢笼捆的位置 如果这三个中最右的实在是太偏右了呃"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
-    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt"
+    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+    "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt"
    ],
    "origin": {
     "batch": "20261226_backlog03",
@@ -148248,14 +148360,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。",
+    "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。 PR 审核后修改：偏的是敌人相对牢笼中心的位置，不是牢笼；0.5071 格只在偏移朝着离开方向时成立。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。",
+    "reason": "0.2 的随机偏移（qq_expansion:w001235:c01、w000075:c01）和 0.7071 的阻挡半径（qq_expansion:w001461:c01）库内已有，只保留新的部分：由此得到的脱离距离。0.7071-0.2=0.5071，验算相符。 PR 审核后修改：偏的是敌人相对牢笼中心的位置，不是牢笼；0.5071 格只在偏移朝着离开方向时成立。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -148268,9 +148380,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_027:c01",
-   "claim": "惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
-   "subject": "惊蛰的战栗",
-   "condition": "同时踩到的目标离惊蛰的距离不同（例如一个两格、一个三格）",
+   "claim": "司霆惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
+   "subject": "司霆惊蛰的战栗",
+   "condition": "同时踩到的目标离司霆惊蛰的距离不同（例如一个两格、一个三格）",
    "scope": "entity_mechanism",
    "category": "帧时序",
    "recorded_ym": "2026-01",
@@ -148396,6 +148508,28 @@
       }
      ],
      "_upstream_quote": "后呢惊蛰有五次战栗"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_027:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "这个时候惊蛰的阻挡数是零对吧 这意味着他处于一个非技能状态 他有起飞的不可选中",
+       "t_start": 1094,
+       "t_end": 1107,
+       "t_start_upstream": 1094,
+       "t_start_line": 1094,
+       "t_line_label": "18:14"
+      }
+     ],
+     "_upstream_quote": "这个时候惊蛰的阻挡数是零对吧 这意味着他处于一个非技能状态 他有起飞的不可选中"
     }
    ],
    "source_files": [
@@ -148416,14 +148550,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "字幕「战力」「站立」是「战栗」：BV14VZCB1EJR_p1 [01:19:10] 同一条轴写作「惊蛰有五次战栗」。上游候选写成「站立时间」，已改正。距离条件取自 2025-09-13 和 2026-01-09 两场录播，三场说法一致。库内 qq_expansion:w000597:c03 只说开技能后第 3 帧出战栗，没有区分距离。",
+    "reason": "字幕「战力」「站立」是「战栗」：BV14VZCB1EJR_p1 [01:19:10] 同一条轴写作「惊蛰有五次战栗」。上游候选写成「站立时间」，已改正。距离条件取自 2025-09-13 和 2026-01-09 两场录播，三场说法一致。库内 qq_expansion:w000597:c03 只说开技能后第 3 帧出战栗，没有区分距离。 自查：主播说的「惊蛰」会起飞、踩一脚让敌人战栗，是近卫干员司霆惊蛰；实体表里「惊蛰」是另一名干员。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "字幕「战力」「站立」是「战栗」：BV14VZCB1EJR_p1 [01:19:10] 同一条轴写作「惊蛰有五次战栗」。上游候选写成「站立时间」，已改正。距离条件取自 2025-09-13 和 2026-01-09 两场录播，三场说法一致。库内 qq_expansion:w000597:c03 只说开技能后第 3 帧出战栗，没有区分距离。",
+    "reason": "字幕「战力」「站立」是「战栗」：BV14VZCB1EJR_p1 [01:19:10] 同一条轴写作「惊蛰有五次战栗」。上游候选写成「站立时间」，已改正。距离条件取自 2025-09-13 和 2026-01-09 两场录播，三场说法一致。库内 qq_expansion:w000597:c03 只说开技能后第 3 帧出战栗，没有区分距离。 自查：主播说的「惊蛰」会起飞、踩一脚让敌人战栗，是近卫干员司霆惊蛰；实体表里「惊蛰」是另一名干员。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -148436,8 +148570,8 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_031:c01",
-   "claim": "弧光里的狗，攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
-   "subject": "弧光里的狗的攻击动画",
+   "claim": "弧光里的军用猎狗（主播称「狗」），攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
+   "subject": "弧光里军用猎狗的攻击动画",
    "condition": "攻击间隔被减攻速拉长时",
    "scope": "entity_mechanism",
    "category": "帧时序",
@@ -148550,11 +148684,34 @@
       }
      ],
      "_upstream_quote": "动画长度大于等于53 狗不可能被爆条"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_031:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
+     "bvid_stem": "BV14VZCB1EJR_p2_36120103154",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "因为我和女孩子说话的经历只在湖光作战里 军用猎狗的粘人 肇事者的冷静 交通亭的沉静 十字路口的活泼",
+       "t_start": 488,
+       "t_end": 500,
+       "t_start_upstream": 488,
+       "t_start_line": 488,
+       "t_line_label": "08:08"
+      }
+     ],
+     "_upstream_quote": "因为我和女孩子说话的经历只在湖光作战里 军用猎狗的粘人 肇事者的冷静 交通亭的沉静 十字路口的活泼"
     }
    ],
    "source_files": [
     "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
-    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt"
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+    "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt"
    ],
    "origin": {
     "batch": "20261226_backlog03",
@@ -148568,14 +148725,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。",
+    "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。 PR 审核后修改：「狗」补上正式名「军用猎狗」，依据是 BV14VZCB1EJR P2 [08:08] 列举弧光敌人时的叫法。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。",
+    "reason": "「PRTS 的动画帧数只是规定值，实际还会拉伸压缩」库内已有（vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_568:c01），只保留狗的具体数值。主播查看后把先前记的 45 帧改成 32 帧，以改口后的为准。次日录播逐个列弧光敌人时，对狗仍说「动画长度大于等于53」。 PR 审核后修改：「狗」补上正式名「军用猎狗」，依据是 BV14VZCB1EJR P2 [08:08] 列举弧光敌人时的叫法。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -149012,7 +149169,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_074:c01",
-   "claim": "娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能充满；先放装置、后放干员，干员会少充最后一点技力。",
+   "claim": "娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能吃满装置给的技力；先放装置、后放干员，干员会少充最后一点技力。",
    "subject": "娜斯提二技能的装置",
    "condition": "比较受充干员与装置的部署先后",
    "scope": "entity_mechanism",
@@ -149196,14 +149353,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播在干员部署前、部署后各放一个装置作对比，先部署的「叔叔」正常，后部署的「桃子」不正常。主播前半场曾说与部署顺序无关，后来改口；次日又说明唯一一次相反的结果是看错了：那一帧刚好触发娜斯提第二天赋的技力，并重申先部署干员才能充上。以改口后的为准。",
+    "reason": "主播在干员部署前、部署后各放一个装置作对比，先部署的「叔叔」正常，后部署的「桃子」不正常。主播前半场曾说与部署顺序无关，后来改口；次日又说明唯一一次相反的结果是看错了：那一帧刚好触发娜斯提第二天赋的技力，并重申先部署干员才能充上。以改口后的为准。 PR 审核后修改：「充满」会被读成技力回满，改为「吃满装置给的技力」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播在干员部署前、部署后各放一个装置作对比，先部署的「叔叔」正常，后部署的「桃子」不正常。主播前半场曾说与部署顺序无关，后来改口；次日又说明唯一一次相反的结果是看错了：那一帧刚好触发娜斯提第二天赋的技力，并重申先部署干员才能充上。以改口后的为准。",
+    "reason": "主播在干员部署前、部署后各放一个装置作对比，先部署的「叔叔」正常，后部署的「桃子」不正常。主播前半场曾说与部署顺序无关，后来改口；次日又说明唯一一次相反的结果是看错了：那一帧刚好触发娜斯提第二天赋的技力，并重申先部署干员才能充上。以改口后的为准。 PR 审核后修改：「充满」会被读成技力回满，改为「吃满装置给的技力」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -149216,9 +149373,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_080:c01",
-   "claim": "娜斯提的高台如果在装置形态时就放在原石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
+   "claim": "娜斯提的高台如果在装置形态时就放在活性源石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
    "subject": "娜斯提三技能的高台（由装置形态升级而来）",
-   "condition": "高台处于装置形态时就已经在原石地板上",
+   "condition": "高台处于装置形态时就已经在活性源石地板（主播称「源石地板」）上",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2025-12",
@@ -149414,14 +149571,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播当场进图演示，不冒红光、不扣血两个现象都有原话，并给出「不刷新」的原因。黍铺田的情况主播后来改口另有原因，但改口时仍以「不像那个原始地板」对照，原石地板这一条没有改。",
+    "reason": "主播当场进图演示，不冒红光、不扣血两个现象都有原话，并给出「不刷新」的原因。黍铺田的情况主播后来改口另有原因，但改口时仍以「不像那个原始地板」对照，原石地板这一条没有改。 PR 审核后修改：地板正式名称是「活性源石」（增加攻击和攻速、持续掉血），与「冒红光」「扣血」相符；字幕写作「原石地板」「原始地板」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播当场进图演示，不冒红光、不扣血两个现象都有原话，并给出「不刷新」的原因。黍铺田的情况主播后来改口另有原因，但改口时仍以「不像那个原始地板」对照，原石地板这一条没有改。",
+    "reason": "主播当场进图演示，不冒红光、不扣血两个现象都有原话，并给出「不刷新」的原因。黍铺田的情况主播后来改口另有原因，但改口时仍以「不像那个原始地板」对照，原石地板这一条没有改。 PR 审核后修改：地板正式名称是「活性源石」（增加攻击和攻速、持续掉血），与「冒红光」「扣血」相符；字幕写作「原石地板」「原始地板」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -149436,7 +149593,7 @@
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_082:c02",
    "claim": "娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
    "subject": "娜斯提的高台",
-   "condition": "高台形态；效果在装置形态时就已判定、之后不再刷新的除外",
+   "condition": "高台形态。两种情况除外：效果在装置形态时就已判定、之后不再刷新；高台上有干员，而效果在同一地块只能选一个单位（如黍铺田）",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2025-12",
@@ -149554,6 +149711,28 @@
       }
      ],
      "_upstream_quote": "同一个东西的两种形态"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_082:c02#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+     "bvid_stem": "BV1d12nBNEwc_p1_34534195877",
+     "recorded_at": "2025-12-06",
+     "quotes": [
+      {
+       "text": "铺田的瞬间只能索敌一个单位",
+       "t_start": 12521,
+       "t_end": 12546,
+       "t_start_upstream": 12521,
+       "t_start_line": 12521,
+       "t_line_label": "03:28:41"
+      }
+     ],
+     "_upstream_quote": "铺田的瞬间只能索敌一个单位"
     }
    ],
    "source_files": [
@@ -149572,14 +149751,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。",
+    "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。 PR 审核后修改：补上黍铺田的例外（见同批 085/c02）。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。",
+    "reason": "主播以肯定语气给出归类。12 月 3 日的录播也说这个高台是召唤物，本场稍后又说它除了能放干员就是一个普通的召唤物。例外由同场的原石地板和全图光环实测给出。库内没有娜斯提高台单位归类的条目。 PR 审核后修改：补上黍铺田的例外（见同批 085/c02）。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -149592,9 +149771,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_084:c01",
-   "claim": "装置没有吃到铭痕，是时间先后的问题，不是装置绝对不吃铭痕；地块效果都是这样，能刷新时装置就能吃到。",
-   "subject": "装置与铭痕等地块效果",
-   "condition": "装置部署时铭痕已经存在，且地块效果没有刷新",
+   "claim": "娜斯提的高台处于装置形态时没有吃到溟痕，是时间先后的问题，不是绝对不吃溟痕；地块效果都是这样，地块能刷新时它就能吃到。",
+   "subject": "娜斯提的高台（装置形态）与溟痕等地块效果",
+   "condition": "高台以装置形态部署时溟痕已经存在，且地块效果没有刷新",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2025-12",
@@ -149676,6 +149855,28 @@
       }
      ],
      "_upstream_quote": "对 不刷新导致的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_084:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+     "bvid_stem": "BV1d12nBNEwc_p1_34534195877",
+     "recorded_at": "2025-12-06",
+     "quotes": [
+      {
+       "text": "毕竟他除了能风干员 也就是一个普通的召唤物",
+       "t_start": 12179,
+       "t_end": 12195,
+       "t_start_upstream": 12179,
+       "t_start_line": 12179,
+       "t_line_label": "03:22:59"
+      }
+     ],
+     "_upstream_quote": "毕竟他除了能风干员 也就是一个普通的召唤物"
     }
    ],
    "source_files": [
@@ -149693,14 +149894,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播连说两遍「这是时间问题」，明确否定「装置绝对不吃铭痕」。主播 12 月 3 日在干员上线前曾猜装置不吃铭痕，那时说还要测，以本场为准。与同场原石地板、全图光环「不刷新」的实测一致。",
+    "reason": "主播连说两遍「这是时间问题」，明确否定「绝对不吃」。主播 12 月 3 日在干员上线前曾猜装置不吃溟痕，那时说还要测，以本场为准。与同场活性源石地板、全图光环「不刷新」的实测一致。 PR 审核后修改：「铭痕」「明恒」是「溟痕」的听写错字，溟痕是 PRTS 收录的正式装置名；主语写明是娜斯提的高台，依据是紧接着的 [03:22:59]。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播连说两遍「这是时间问题」，明确否定「装置绝对不吃铭痕」。主播 12 月 3 日在干员上线前曾猜装置不吃铭痕，那时说还要测，以本场为准。与同场原石地板、全图光环「不刷新」的实测一致。",
+    "reason": "主播连说两遍「这是时间问题」，明确否定「绝对不吃」。主播 12 月 3 日在干员上线前曾猜装置不吃溟痕，那时说还要测，以本场为准。与同场活性源石地板、全图光环「不刷新」的实测一致。 PR 审核后修改：「铭痕」「明恒」是「溟痕」的听写错字，溟痕是 PRTS 收录的正式装置名；主语写明是娜斯提的高台，依据是紧接着的 [03:22:59]。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -149713,7 +149914,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_085:c02",
-   "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台吃不到黍铺田的缓回是这个原因，不是装置形态造成的。",
+   "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台上有干员时，高台吃不到黍铺田的缓回，是这个原因，不是装置形态造成的。",
    "subject": "黍的铺田",
    "condition": "铺田的地块上同时有高台和高台上的干员",
    "scope": "entity_mechanism",
@@ -149822,14 +150023,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。",
+    "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。 PR 审核后修改：把「高台上有干员时」写进结论。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。",
+    "reason": "主播实测后改口：先前以为高台吃不到黍的缓回与原石地板一样是装置不刷新，测完确认是铺田瞬间只索敌一个单位。「应该是」之后又用肯定句给出规则。「数」「属」是「黍」的听写错字。 PR 审核后修改：把「高台上有干员时」写进结论。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -150560,8 +150761,8 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p2_34534199096:vod_wo_20261226_backlog03_090:c02",
-   "claim": "visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
-   "subject": "寻路配置 visitTileCenter、visitNodeCenter",
+   "claim": "visitEveryTileCenter 和 visitEveryNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+   "subject": "寻路配置 visitEveryTileCenter、visitEveryNodeCenter（主播简称 tile center、node center）",
    "condition": "universal",
    "scope": "universal",
    "category": "寻路",
@@ -150641,14 +150842,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写，全名取自上述条目；「files」前面刚说「写成true」，是「false」的听写。",
+    "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写；「files」前面刚说「写成true」，是「false」的听写。 PR 审核后修改：字段全名按公开关卡数据改为 visitEveryTileCenter、visitEveryNodeCenter（两项都是 false，由 PR 审核方核对），字幕只念到「Tail center node center」。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写，全名取自上述条目；「files」前面刚说「写成true」，是「false」的听写。",
+    "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写；「files」前面刚说「写成true」，是「false」的听写。 PR 审核后修改：字段全名按公开关卡数据改为 visitEveryTileCenter、visitEveryNodeCenter（两项都是 false，由 PR 审核方核对），字幕只念到「Tail center node center」。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog03：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",

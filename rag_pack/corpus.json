@@ -65794,9 +65794,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_002:c01",
-   "text": "涉及对象：停驻后起步的敌人与孤星重力 Buff\n触发条件：孤星重力机制；敌人停驻后起步（停驻时默认面向上）\n机制：孤星的重力机制下，敌人停驻后起步的前几帧会吃到加速 Buff，横着走的敌人也不例外；按全程没有移速 Buff 计算会算不准。",
+   "text": "涉及对象：停驻后起步的敌人与孤星重力 Buff\n触发条件：孤星重力机制；敌人停驻后起步（停驻时默认面向上）\n机制：孤星的重力机制下，敌人停驻后起步的前几帧仍按面向上计算，会吃到重力 Buff：重力向上时是加速，重力向下时是减速。横着走的敌人也不例外，所以按全程没有移速 Buff 计算会算不准。",
    "metadata": {
-    "claim": "孤星的重力机制下，敌人停驻后起步的前几帧会吃到加速 Buff，横着走的敌人也不例外；按全程没有移速 Buff 计算会算不准。",
+    "claim": "孤星的重力机制下，敌人停驻后起步的前几帧仍按面向上计算，会吃到重力 Buff：重力向上时是加速，重力向下时是减速。横着走的敌人也不例外，所以按全程没有移速 Buff 计算会算不准。",
     "subject": "停驻后起步的敌人与孤星重力 Buff",
     "condition": "孤星重力机制；敌人停驻后起步（停驻时默认面向上）",
     "category": "位移",
@@ -65832,6 +65832,24 @@
       "time": "02:47:19",
       "t_start": 10039,
       "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "重力下如果面向上的话 他就会吃减速的",
+      "time": "02:22:05",
+      "t_start": 8525,
+      "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "面向上的话 然后他就那个加速",
+      "time": "02:22:30",
+      "t_start": 8550,
+      "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -66409,11 +66427,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_026:c01",
-   "text": "涉及对象：被酒神牢笼困住的敌人的脱离距离\n触发条件：敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算\n机制：被酒神牢笼困住的敌人要往外走多远才会离开牢笼，取决于牢笼 0 到 0.2 格的随机偏移：偏移为 0 时要走 0.7071 格，偏移为 0.2 格时只要走 0.5071 格。",
+   "text": "涉及对象：被酒神牢笼困住的敌人的脱离距离\n触发条件：敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算。偏移方向与离开方向相反时，要走的距离比 0.7071 格更远\n机制：被酒神牢笼困住的敌人，相对牢笼中心有 0 到 0.2 格的随机偏移，要往外走多远才会离开牢笼取决于这个偏移：偏移为 0 时要走 0.7071 格；偏移 0.2 格且正好朝着离开的方向时，只要走 0.5071 格。",
    "metadata": {
-    "claim": "被酒神牢笼困住的敌人要往外走多远才会离开牢笼，取决于牢笼 0 到 0.2 格的随机偏移：偏移为 0 时要走 0.7071 格，偏移为 0.2 格时只要走 0.5071 格。",
+    "claim": "被酒神牢笼困住的敌人，相对牢笼中心有 0 到 0.2 格的随机偏移，要往外走多远才会离开牢笼取决于这个偏移：偏移为 0 时要走 0.7071 格；偏移 0.2 格且正好朝着离开的方向时，只要走 0.5071 格。",
     "subject": "被酒神牢笼困住的敌人的脱离距离",
-    "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算",
+    "condition": "敌人被酒神牢笼阻挡；按牢笼 0.7071 格的阻挡半径推算。偏移方向与离开方向相反时，要走的距离比 0.7071 格更远",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -66458,6 +66476,33 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "他是就是零到它要重置到零到0.2 它是一个就是在那个向量方向",
+      "time": "37:31",
+      "t_start": 2251,
+      "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "与格心连线的夹角角度不变 角度不变 角度不变 只改长度",
+      "time": "37:40",
+      "t_start": 2260,
+      "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "取决于之前牢笼捆的位置 如果这三个中最右的实在是太偏右了呃",
+      "time": "01:23:00",
+      "t_start": 4980,
+      "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -66465,11 +66510,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_027:c01",
-   "text": "涉及对象：惊蛰的战栗\n触发条件：同时踩到的目标离惊蛰的距离不同（例如一个两格、一个三格）\n机制：惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
+   "text": "涉及对象：司霆惊蛰的战栗\n触发条件：同时踩到的目标离司霆惊蛰的距离不同（例如一个两格、一个三格）\n机制：司霆惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
    "metadata": {
-    "claim": "惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
-    "subject": "惊蛰的战栗",
-    "condition": "同时踩到的目标离惊蛰的距离不同（例如一个两格、一个三格）",
+    "claim": "司霆惊蛰的战栗对距离不同的目标开始时间不同，先后差几帧：八人弧光轴里，上路和中路的目标就不是同时进入战栗。",
+    "subject": "司霆惊蛰的战栗",
+    "condition": "同时踩到的目标离司霆惊蛰的距离不同（例如一个两格、一个三格）",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -66533,6 +66578,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "这个时候惊蛰的阻挡数是零对吧 这意味着他处于一个非技能状态 他有起飞的不可选中",
+      "time": "18:14",
+      "t_start": 1094,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -66540,10 +66594,10 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_031:c01",
-   "text": "涉及对象：弧光里的狗的攻击动画\n触发条件：攻击间隔被减攻速拉长时\n机制：弧光里的狗，攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
+   "text": "涉及对象：弧光里军用猎狗的攻击动画\n触发条件：攻击间隔被减攻速拉长时\n机制：弧光里的军用猎狗（主播称「狗」），攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
    "metadata": {
-    "claim": "弧光里的狗，攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
-    "subject": "弧光里的狗的攻击动画",
+    "claim": "弧光里的军用猎狗（主播称「狗」），攻击动画设定长度只有 32 帧，但实际可以拉伸到至少 53 帧。",
+    "subject": "弧光里军用猎狗的攻击动画",
     "condition": "攻击间隔被减攻速拉长时",
     "category": "帧时序",
     "scope": "entity_mechanism",
@@ -66604,6 +66658,15 @@
       "time": "33:59",
       "t_start": 2039,
       "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为我和女孩子说话的经历只在湖光作战里 军用猎狗的粘人 肇事者的冷静 交通亭的沉静 十字路口的活泼",
+      "time": "08:08",
+      "t_start": 488,
+      "transcript_file": "transcripts_txt/BV14VZCB1EJR_p2_36120103154.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
@@ -66819,9 +66882,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_074:c01",
-   "text": "涉及对象：娜斯提二技能的装置\n触发条件：比较受充干员与装置的部署先后\n机制：娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能充满；先放装置、后放干员，干员会少充最后一点技力。",
+   "text": "涉及对象：娜斯提二技能的装置\n触发条件：比较受充干员与装置的部署先后\n机制：娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能吃满装置给的技力；先放装置、后放干员，干员会少充最后一点技力。",
    "metadata": {
-    "claim": "娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能充满；先放装置、后放干员，干员会少充最后一点技力。",
+    "claim": "娜斯提二技能的装置给干员充技力时，干员要先于装置部署才能吃满装置给的技力；先放装置、后放干员，干员会少充最后一点技力。",
     "subject": "娜斯提二技能的装置",
     "condition": "比较受充干员与装置的部署先后",
     "category": "帧时序",
@@ -66919,11 +66982,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_080:c01",
-   "text": "涉及对象：娜斯提三技能的高台（由装置形态升级而来）\n触发条件：高台处于装置形态时就已经在原石地板上\n机制：娜斯提的高台如果在装置形态时就放在原石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
+   "text": "涉及对象：娜斯提三技能的高台（由装置形态升级而来）\n触发条件：高台处于装置形态时就已经在活性源石地板（主播称「源石地板」）上\n机制：娜斯提的高台如果在装置形态时就放在活性源石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
    "metadata": {
-    "claim": "娜斯提的高台如果在装置形态时就放在原石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
+    "claim": "娜斯提的高台如果在装置形态时就放在活性源石地板上，变成高台形态后也吃不到地板效果，头上不冒红光、也不扣血，因为地板效果不会重新刷新。",
     "subject": "娜斯提三技能的高台（由装置形态升级而来）",
-    "condition": "高台处于装置形态时就已经在原石地板上",
+    "condition": "高台处于装置形态时就已经在活性源石地板（主播称「源石地板」）上",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -67020,11 +67083,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_082:c02",
-   "text": "涉及对象：娜斯提的高台\n触发条件：高台形态；效果在装置形态时就已判定、之后不再刷新的除外\n机制：娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
+   "text": "涉及对象：娜斯提的高台\n触发条件：高台形态。两种情况除外：效果在装置形态时就已判定、之后不再刷新；高台上有干员，而效果在同一地块只能选一个单位（如黍铺田）\n机制：娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
    "metadata": {
     "claim": "娜斯提的高台属于召唤物，召唤物能吃到的效果，高台都能吃到。",
     "subject": "娜斯提的高台",
-    "condition": "高台形态；效果在装置形态时就已判定、之后不再刷新的除外",
+    "condition": "高台形态。两种情况除外：效果在装置形态时就已判定、之后不再刷新；高台上有干员，而效果在同一地块只能选一个单位（如黍铺田）",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -67080,6 +67143,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "铺田的瞬间只能索敌一个单位",
+      "time": "03:28:41",
+      "t_start": 12521,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -67087,11 +67159,11 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_084:c01",
-   "text": "涉及对象：装置与铭痕等地块效果\n触发条件：装置部署时铭痕已经存在，且地块效果没有刷新\n机制：装置没有吃到铭痕，是时间先后的问题，不是装置绝对不吃铭痕；地块效果都是这样，能刷新时装置就能吃到。",
+   "text": "涉及对象：娜斯提的高台（装置形态）与溟痕等地块效果\n触发条件：高台以装置形态部署时溟痕已经存在，且地块效果没有刷新\n机制：娜斯提的高台处于装置形态时没有吃到溟痕，是时间先后的问题，不是绝对不吃溟痕；地块效果都是这样，地块能刷新时它就能吃到。",
    "metadata": {
-    "claim": "装置没有吃到铭痕，是时间先后的问题，不是装置绝对不吃铭痕；地块效果都是这样，能刷新时装置就能吃到。",
-    "subject": "装置与铭痕等地块效果",
-    "condition": "装置部署时铭痕已经存在，且地块效果没有刷新",
+    "claim": "娜斯提的高台处于装置形态时没有吃到溟痕，是时间先后的问题，不是绝对不吃溟痕；地块效果都是这样，地块能刷新时它就能吃到。",
+    "subject": "娜斯提的高台（装置形态）与溟痕等地块效果",
+    "condition": "高台以装置形态部署时溟痕已经存在，且地块效果没有刷新",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -67137,6 +67209,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "毕竟他除了能风干员 也就是一个普通的召唤物",
+      "time": "03:22:59",
+      "t_start": 12179,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p1_34534195877.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -67144,9 +67225,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p1_34534195877:vod_wo_20261226_backlog03_085:c02",
-   "text": "涉及对象：黍的铺田\n触发条件：铺田的地块上同时有高台和高台上的干员\n机制：黍铺田的瞬间，同一个地块只能索敌一个单位；高台吃不到黍铺田的缓回是这个原因，不是装置形态造成的。",
+   "text": "涉及对象：黍的铺田\n触发条件：铺田的地块上同时有高台和高台上的干员\n机制：黍铺田的瞬间，同一个地块只能索敌一个单位；高台上有干员时，高台吃不到黍铺田的缓回，是这个原因，不是装置形态造成的。",
    "metadata": {
-    "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台吃不到黍铺田的缓回是这个原因，不是装置形态造成的。",
+    "claim": "黍铺田的瞬间，同一个地块只能索敌一个单位；高台上有干员时，高台吃不到黍铺田的缓回，是这个原因，不是装置形态造成的。",
     "subject": "黍的铺田",
     "condition": "铺田的地块上同时有高台和高台上的干员",
     "category": "索敌",
@@ -67550,10 +67631,10 @@
   },
   {
    "id": "vod_expansion:20261226_backlog03:BV1d12nBNEwc_p2_34534199096:vod_wo_20261226_backlog03_090:c02",
-   "text": "涉及对象：寻路配置 visitTileCenter、visitNodeCenter\n触发条件：universal\n机制：visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+   "text": "涉及对象：寻路配置 visitEveryTileCenter、visitEveryNodeCenter（主播简称 tile center、node center）\n触发条件：universal\n机制：visitEveryTileCenter 和 visitEveryNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
    "metadata": {
-    "claim": "visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
-    "subject": "寻路配置 visitTileCenter、visitNodeCenter",
+    "claim": "visitEveryTileCenter 和 visitEveryNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+    "subject": "寻路配置 visitEveryTileCenter、visitEveryNodeCenter（主播简称 tile center、node center）",
     "condition": "universal",
     "category": "寻路",
     "scope": "universal",

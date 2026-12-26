@@ -70,8 +70,8 @@
     },
     {
       "local_id": "c02",
-      "claim": "visitTileCenter 和 visitNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
-      "subject": "寻路配置 visitTileCenter、visitNodeCenter",
+      "claim": "visitEveryTileCenter 和 visitEveryNodeCenter 两个寻路配置是可选配置，要在解包的 JSON 文件里把对应属性写成 true 才会启动，而鹰角一直写的是 false。",
+      "subject": "寻路配置 visitEveryTileCenter、visitEveryNodeCenter（主播简称 tile center、node center）",
       "condition": "universal",
       "scope": "universal",
       "category": "寻路",
@@ -102,7 +102,7 @@
           "t_end": 884
         }
       ],
-      "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写，全名取自上述条目；「files」前面刚说「写成true」，是「false」的听写。",
+      "reason": "两个配置的作用和「没人用过」库里已有（qq_expansion:w001122:c02），本条只新增启动方式：属性写成 true 才启动，现有文件写的是 false。「Tail center」是「tile center」的听写；「files」前面刚说「写成true」，是「false」的听写。 PR 审核后修改：字段全名按公开关卡数据改为 visitEveryTileCenter、visitEveryNodeCenter（两项都是 false，由 PR 审核方核对），字幕只念到「Tail center node center」。",
       "limitations": [
         "「从来写的都是 false」是主播 2025 年 12 月的说法，之后的关卡是否启用未核对。"
       ]
