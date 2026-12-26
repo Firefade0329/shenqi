@@ -84,7 +84,7 @@ def verify_vod_entry(item: dict, batch: str, workorders_dir: Path, reviews_dir: 
         elif dec.get('verdict') != 'keep':
             errs.append(f'{wid}/{lid}: audit verdict is {dec.get("verdict")!r}, not keep')
 
-    # 引文和佐证引文都必须逐字存在于各自的源文件
+    # 引文和佐证引文都不能为空，且必须逐字存在于各自的源文件
     quotes = [(item['source_file'], ev.get('text', '')) for ev in item.get('evidence') or []]
     quotes += [(c['source_file'], c.get('text', '')) for c in item.get('corroboration') or []]
     texts = {}
@@ -94,7 +94,9 @@ def verify_vod_entry(item: dict, batch: str, workorders_dir: Path, reviews_dir: 
         else:
             texts[src] = _norm((ROOT / src).read_text(encoding='utf-8'))
     for src, text in quotes:
-        if src in texts and _norm(text) not in texts[src]:
+        if not _norm(text or ''):
+            errs.append(f'{wid}/{lid}: empty quote in {src}')
+        elif src in texts and _norm(text) not in texts[src]:
             errs.append(f'{wid}/{lid}: quote not traceable in {src}')
 
     return errs

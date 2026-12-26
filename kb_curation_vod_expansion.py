@@ -6,13 +6,14 @@
      与 transcripts_txt/{stem}.txt 导出审查工单与任务卡
      python kb_curation_vod_expansion.py export --stem <STEM> --batch <BATCH_ID> [--limit N]
 
-  2. converge: 汇总 reviews_{batch}/ 下的审查回执, 验证 source_sha256 与引文字符级对齐,
+  2. converge: 汇总 reviews_{batch}/ 下的审查回执, 验证 source_sha256、引文字符级对齐和引文时间戳,
      产出 audit_decisions_{batch}.json 与 approved_manifest_{batch}.json
      python kb_curation_vod_expansion.py converge --batch <BATCH_ID> [--approve]
 
 完全本地运行, 不调用任何外部 API.
 """
 import argparse
+import functools
 import hashlib
 import json
 import os
@@ -28,6 +29,7 @@ PILOT_DIR = ROOT / "knowledge_pilot"
 TRANSCRIPTS_DIR = ROOT / "transcripts_txt"
 CLOUD_ASR_DIR = ROOT / "cloud_clips" / "asr_cloud"
 EXPANSION_DIR = ROOT / "kb_trial" / "curation" / "vod_expansion"
+QUOTE_DRIFT = 15  # 引文的 t_start 与所在行最多相差的秒数
 
 # BVID -> 发布日期缓存
 VIDEOS_FILE = ROOT / "all_search_videos.json"
@@ -107,6 +109,41 @@ def load_transcript(stem: str) -> tuple[str, list[dict], str]:
         return f"cloud_clips/asr_cloud/{stem}.jsonl", lines, raw_text
 
     return "", [], ""
+
+
+def norm_quote(s: str) -> str:
+    return re.sub(r"[\s，。、；：()（）,.;:！？、]", "", s)
+
+
+@functools.lru_cache(maxsize=None)
+def transcript_rows(stem: str) -> tuple[tuple[int, str], ...]:
+    """逐字稿每一行的 (秒数, 归一化原文)，用于核对引文和它的时间戳。"""
+    source_file, _, raw_text = load_transcript(stem)
+    if source_file.endswith(".jsonl"):
+        items = [json.loads(line) for line in raw_text.splitlines() if line.strip()]
+        return tuple((int(i.get("t_start", i.get("start", 0))), norm_quote(i.get("text", ""))) for i in items)
+    rows = []
+    for line in raw_text.splitlines():
+        m = re.match(r"^\[(\d+:\d+(?::\d+)?)\]\s*(.*)$", line.strip())
+        if m:
+            rows.append((parse_ts(m.group(1)), norm_quote(m.group(2))))
+        elif rows:
+            rows[-1] = (rows[-1][0], rows[-1][1] + norm_quote(line))
+    return tuple(rows)
+
+
+def quote_error(stem: str, quote: dict) -> str:
+    """引文须逐字出现在某一行，且 t_start 与该行相差不超过 QUOTE_DRIFT 秒。返回错误说明，通过则为空串。"""
+    text, t_start = quote.get("text") or "", quote.get("t_start")
+    norm = norm_quote(text)
+    if not norm:
+        return "引文为空"
+    hits = [t for t, row in transcript_rows(stem) if norm in row]
+    if not hits:
+        return f"在 {stem} 中未找到逐字匹配: {text[:30]}..."
+    if not isinstance(t_start, (int, float)) or min(abs(t - t_start) for t in hits) > QUOTE_DRIFT:
+        return f"t_start={t_start} 与引文所在行（{hits[0]} 秒）不符: {text[:30]}..."
+    return ""
 
 
 def is_candidate_atom(atom: dict) -> bool:
@@ -338,10 +375,6 @@ def converge_batch(batch: str, approve: bool = False):
 
         reviewer_model = rv.get("reviewer_model") or "unknown_reviewer"
 
-        # 校验逐字稿
-        _, _, raw_text = load_transcript(wo["stem"])
-        norm_raw = re.sub(r"[\s，。、；：()（）,.;:！？、]", "", raw_text)
-
         # 检查 accepted claims
         for cl in rv.get("claims", []):
             lid = cl.get("local_id")
@@ -358,41 +391,27 @@ def converge_batch(batch: str, approve: bool = False):
                 errors.append(f"{wid}/{lid}: 无引文 evidence")
                 continue
 
-            # 校验引文逐字存在
-            quote_ok = True
-            for q in quotes:
-                qtext = q.get("text", "")
-                norm_q = re.sub(r"[\s，。、；：()（）,.;:！？、]", "", qtext)
-                if norm_q not in norm_raw:
-                    quote_ok = False
-                    errors.append(f"{wid}/{lid}: 引文在逐字稿中未找到逐字匹配: {qtext[:30]}...")
+            # 引文和佐证引文都须逐字存在，时间戳须对得上；佐证引文可来自其他分P，只补主体、条件或口径
+            corro = cl.get("corroboration") or []
+            problems = [f"引文{e}" for e in (quote_error(wo["stem"], q) for q in quotes) if e]
+            problems += [f"佐证引文{e}" for e in (quote_error(q.get("stem") or "", q) for q in corro) if e]
+            errors += [f"{wid}/{lid}: {p}" for p in problems]
+            corroboration = [{
+                "stem": q["stem"],
+                "source_file": load_transcript(q["stem"])[0],
+                "recorded_at": BVID_DATE.get(q["stem"].split("_")[0]),
+                "text": q["text"],
+                "t_start": q["t_start"],
+                "t_end": q.get("t_end"),
+            } for q in corro] if not problems else []
 
-            # 佐证引文：来自其他分P，只补主体、条件或口径，同样须逐字存在
-            corroboration = []
-            for q in cl.get("corroboration", []):
-                c_stem, qtext = q.get("stem", ""), q.get("text", "")
-                c_src, _, c_raw = load_transcript(c_stem)
-                norm_q = re.sub(r"[\s，。、；：()（）,.;:！？、]", "", qtext)
-                if not norm_q or norm_q not in re.sub(r"[\s，。、；：()（）,.;:！？、]", "", c_raw):
-                    quote_ok = False
-                    errors.append(f"{wid}/{lid}: 佐证引文在 {c_stem} 中未找到逐字匹配: {qtext[:30]}...")
-                    continue
-                corroboration.append({
-                    "stem": c_stem,
-                    "source_file": c_src,
-                    "recorded_at": BVID_DATE.get(c_stem.split("_")[0]),
-                    "text": qtext,
-                    "t_start": q.get("t_start"),
-                    "t_end": q.get("t_end"),
-                })
-
-            if not quote_ok:
+            if problems:
                 decisions.append({
                     "workorder": wid,
                     "local_id": lid,
                     "stem": wo["stem"],
                     "verdict": "reject",
-                    "reason": "引文未能在转写中逐字核验",
+                    "reason": "引文未能在转写中逐字核验，或时间戳不符",
                     "reviewer_model": reviewer_model,
                 })
                 continue

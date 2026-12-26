@@ -79,9 +79,10 @@ def render(hit):
              hit['claim'],
              f"  主语: {hit['subject']} | 条件: {hit['condition']} | 范围: {hit['scope']} | 类别: {hit['category']}"]
     for c in hit['citations']:
+        label = '佐证引文（只补主体、条件或口径）' if c.get('role') == 'corroboration' else '引文'
         for q in c.get('quotes') or []:
             loc = f"{c.get('transcript_file')}@{q.get('t_start')}s" if c.get('transcript_file') else c['id']
-            lines.append(f"  引文: {loc} 「{(q.get('text') or '')[:110]}」")
+            lines.append(f"  {label}: {loc} 「{(q.get('text') or '')[:110]}」")
     lines.append(f"  审核: {hit['review']['reason']}")
     return '\n'.join(lines)
 
