@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2720,
+ "entry_count": 2719,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2720,
+  "released": 2719,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1332,
+  "vod_expansion_reverified": 1331,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -911,7 +911,7 @@
    "20261226_backlog07": 55,
    "20261226_backlog08": 13,
    "20261226_backlog09": 25,
-   "20261226_backlog10": 10,
+   "20261226_backlog10": 9,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1369,7 +1369,7 @@
  "vod_expansion_manifest_20261226_backlog10": {
   "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog10.json",
   "manifest_status": "approved",
-  "appended": 10,
+  "appended": 9,
   "entry_ids": [
    "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_006:c01",
    "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_007:c01",
@@ -1378,7 +1378,6 @@
    "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_013:c01",
    "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_021:c01",
    "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_024:c01",
-   "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01",
    "vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_042:c01",
    "vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_044:c02"
   ],
@@ -195067,14 +195066,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "说话人是主播，刚打完带狗的图后的总结，语气确定。「十秒」在 18:54 和本句各说了一次，补上了第九批工单 086 当时「停顿时长没有定论」的空缺（那时只看过宣传视频）。库内有隐匿敌人被阻挡后显形3秒的条目（vod_wo_vod_b2_690:c01），本条新增的是停顿时长，以及开技能的时机要对准反隐。 提交前自查：与 第九批 086/c01 对照后缺两点：十秒是上线后口头说的，上线前看视频没量出来；三技能中途切替身没有停顿（BV1iHtR69E7E_p2 01:43:20）。 跨录播核对：「停顿持续十秒」写成了固定值。2026-09-03 BV1iHtR69E7E_p2 1:46:01 主播说「本来是八秒 然后是猜九秒或者是十秒对吧」，时长随模组变化；PRTS 写的是精英二8秒，模组2级9秒、3级10秒。本场十秒只是口头说的。限制里的「第九批工单」也要改成库内 id。 提交前自查：结论已不写十秒，条件里不再需要「十秒不是固定值」；时长的说明在限制里。 第九批退回后自查：第九批 086/c01 把「切到第二段时没有停顿」移出结论，这里引用它的限制跟着改。",
+    "reason": "说话人是主播，刚打完带狗的图后的总结，语气确定。「十秒」在 18:54 和本句各说了一次，补上了第九批工单 086 当时「停顿时长没有定论」的空缺（那时只看过宣传视频）。库内有隐匿敌人被阻挡后显形3秒的条目（vod_wo_vod_b2_690:c01），本条新增的是停顿时长，以及开技能的时机要对准反隐。 提交前自查：与 第九批 086/c01 对照后缺两点：十秒是上线后口头说的，上线前看视频没量出来；三技能中途切替身没有停顿（BV1iHtR69E7E_p2 01:43:20）。 跨录播核对：「停顿持续十秒」写成了固定值。2026-09-03 BV1iHtR69E7E_p2 1:46:01 主播说「本来是八秒 然后是猜九秒或者是十秒对吧」，时长随模组变化；PRTS 写的是精英二8秒，模组2级9秒、3级10秒。本场十秒只是口头说的。限制里的「第九批工单」也要改成库内 id。 提交前自查：结论已不写十秒，条件里不再需要「十秒不是固定值」；时长的说明在限制里。 第九批退回后自查：第九批 086/c01 把「切到第二段时没有停顿」移出结论，这里引用它的限制跟着改。 审核退回：「模组后」不是原话；十秒不只在上线后说过。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "说话人是主播，刚打完带狗的图后的总结，语气确定。「十秒」在 18:54 和本句各说了一次，补上了第九批工单 086 当时「停顿时长没有定论」的空缺（那时只看过宣传视频）。库内有隐匿敌人被阻挡后显形3秒的条目（vod_wo_vod_b2_690:c01），本条新增的是停顿时长，以及开技能的时机要对准反隐。 提交前自查：与 第九批 086/c01 对照后缺两点：十秒是上线后口头说的，上线前看视频没量出来；三技能中途切替身没有停顿（BV1iHtR69E7E_p2 01:43:20）。 跨录播核对：「停顿持续十秒」写成了固定值。2026-09-03 BV1iHtR69E7E_p2 1:46:01 主播说「本来是八秒 然后是猜九秒或者是十秒对吧」，时长随模组变化；PRTS 写的是精英二8秒，模组2级9秒、3级10秒。本场十秒只是口头说的。限制里的「第九批工单」也要改成库内 id。 提交前自查：结论已不写十秒，条件里不再需要「十秒不是固定值」；时长的说明在限制里。 第九批退回后自查：第九批 086/c01 把「切到第二段时没有停顿」移出结论，这里引用它的限制跟着改。",
+    "reason": "说话人是主播，刚打完带狗的图后的总结，语气确定。「十秒」在 18:54 和本句各说了一次，补上了第九批工单 086 当时「停顿时长没有定论」的空缺（那时只看过宣传视频）。库内有隐匿敌人被阻挡后显形3秒的条目（vod_wo_vod_b2_690:c01），本条新增的是停顿时长，以及开技能的时机要对准反隐。 提交前自查：与 第九批 086/c01 对照后缺两点：十秒是上线后口头说的，上线前看视频没量出来；三技能中途切替身没有停顿（BV1iHtR69E7E_p2 01:43:20）。 跨录播核对：「停顿持续十秒」写成了固定值。2026-09-03 BV1iHtR69E7E_p2 1:46:01 主播说「本来是八秒 然后是猜九秒或者是十秒对吧」，时长随模组变化；PRTS 写的是精英二8秒，模组2级9秒、3级10秒。本场十秒只是口头说的。限制里的「第九批工单」也要改成库内 id。 提交前自查：结论已不写十秒，条件里不再需要「十秒不是固定值」；时长的说明在限制里。 第九批退回后自查：第九批 086/c01 把「切到第二段时没有停顿」移出结论，这里引用它的限制跟着改。 审核退回：「模组后」不是原话；十秒不只在上线后说过。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog10：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -195087,7 +195086,7 @@
   },
   {
    "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_009:c01",
-   "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+   "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，可能趁机从干员身边跑过去造成漏怪。",
    "subject": "结城理二技能的恐惧",
    "condition": "敌人正处于结城理二技能造成的恐惧中",
    "scope": "entity_mechanism",
@@ -195124,6 +195123,14 @@
        "t_start_upstream": 1903,
        "t_start_line": 1903,
        "t_line_label": "31:43"
+      },
+      {
+       "text": "然后恐惧再E再一恐惧 直接让他过去了",
+       "t_start": 3873,
+       "t_end": 3883,
+       "t_start_upstream": 3873,
+       "t_start_line": 3873,
+       "t_line_label": "01:04:33"
       }
      ],
      "_upstream_quote": "哎不对 要跑了要跑了"
@@ -195256,14 +195263,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "说话人是主播，实战中看到敌人跑掉时当场说出，是陈述句。01:14:34 又说希望结城理不要恐惧正被阻挡的敌人（「杰生理」是「结城理」的听写错字），几天后带二技能时说「你不阻挡还不让别人阻挡」，说的是同一个现象。库内有恐惧的寻路和选格条目，没有恐惧期间不可阻挡这一条。 提交前自查：恐惧只来自二技能，主语和条件没有写明技能；第九批 082/c01 写的就是「二技能的恐惧」。 跨录播核对：限制写「另有 2026-09-11 录播」没有 BV 号；另一分P还有一处恐惧后丢阻挡的说法，可以补进「是否所有恐惧都这样」那条。",
+    "reason": "说话人是主播，实战中看到敌人跑掉时当场说出，是陈述句。01:14:34 又说希望结城理不要恐惧正被阻挡的敌人（「杰生理」是「结城理」的听写错字），几天后带二技能时说「你不阻挡还不让别人阻挡」，说的是同一个现象。库内有恐惧的寻路和选格条目，没有恐惧期间不可阻挡这一条。 提交前自查：恐惧只来自二技能，主语和条件没有写明技能；第九批 082/c01 写的就是「二技能的恐惧」。 跨录播核对：限制写「另有 2026-09-11 录播」没有 BV 号；另一分P还有一处恐惧后丢阻挡的说法，可以补进「是否所有恐惧都这样」那条。 审核退回：「会直接跑过去」说得过死，恐惧的移动方向不固定；漏怪那半句补原话。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "说话人是主播，实战中看到敌人跑掉时当场说出，是陈述句。01:14:34 又说希望结城理不要恐惧正被阻挡的敌人（「杰生理」是「结城理」的听写错字），几天后带二技能时说「你不阻挡还不让别人阻挡」，说的是同一个现象。库内有恐惧的寻路和选格条目，没有恐惧期间不可阻挡这一条。 提交前自查：恐惧只来自二技能，主语和条件没有写明技能；第九批 082/c01 写的就是「二技能的恐惧」。 跨录播核对：限制写「另有 2026-09-11 录播」没有 BV 号；另一分P还有一处恐惧后丢阻挡的说法，可以补进「是否所有恐惧都这样」那条。",
+    "reason": "说话人是主播，实战中看到敌人跑掉时当场说出，是陈述句。01:14:34 又说希望结城理不要恐惧正被阻挡的敌人（「杰生理」是「结城理」的听写错字），几天后带二技能时说「你不阻挡还不让别人阻挡」，说的是同一个现象。库内有恐惧的寻路和选格条目，没有恐惧期间不可阻挡这一条。 提交前自查：恐惧只来自二技能，主语和条件没有写明技能；第九批 082/c01 写的就是「二技能的恐惧」。 跨录播核对：限制写「另有 2026-09-11 录播」没有 BV 号；另一分P还有一处恐惧后丢阻挡的说法，可以补进「是否所有恐惧都这样」那条。 审核退回：「会直接跑过去」说得过死，恐惧的移动方向不固定；漏怪那半句补原话。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog10：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -195407,14 +195414,14 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "说话人是主播，进游戏专门测这件藏品，最后给出归纳。读数能对上：开技能前叠到1056，开技能后刚开始是1878，等于1015×1.85，说明开技能时叠层已经清空；31:20 到 31:28 另一次开技能后读到823再升到831，也符合「清掉后再叠」。c02 说的是其中的第一次清空，并入本条。第九批工单 030 也得出切形态有两段动画，但测的是阻挡加攻，本条是另一件藏品，两者相容。 交审前依据检查：结论里的「60秒」「最高60%」「技能结束失去该加成」是主播照念的藏品说明，只在佐证里，移到条件。 最后一轮检查：限制写「见工单 012」，但第十批 012 不在本批卡片里，库里也没有这一条。同场 53:12 主播其实说到了触发原因：「过两帧清空所有的bug 这个不是技能结束 这其实是转阶段」，应直接写出来。 跨录播核对：藏品名可以补上：主播念的效果与 PRTS 黑流树海藏品「黑色郁金香」一致。库内 vod_wo_20261226_backlog09_021:c02 讲的是同一件藏品，应互相注明。 第九批退回后自查：第九批 021/c02 已写明主播对重置原因的看法，这里「没有进一步说明」与之不符。",
+    "reason": "说话人是主播，进游戏专门测这件藏品，最后给出归纳。读数能对上：开技能前叠到1056，开技能后刚开始是1878，等于1015×1.85，说明开技能时叠层已经清空；31:20 到 31:28 另一次开技能后读到823再升到831，也符合「清掉后再叠」。c02 说的是其中的第一次清空，并入本条。第九批工单 030 也得出切形态有两段动画，但测的是阻挡加攻，本条是另一件藏品，两者相容。 交审前依据检查：结论里的「60秒」「最高60%」「技能结束失去该加成」是主播照念的藏品说明，只在佐证里，移到条件。 最后一轮检查：限制写「见工单 012」，但第十批 012 不在本批卡片里，库里也没有这一条。同场 53:12 主播其实说到了触发原因：「过两帧清空所有的bug 这个不是技能结束 这其实是转阶段」，应直接写出来。 跨录播核对：藏品名可以补上：主播念的效果与 PRTS 黑流树海藏品「黑色郁金香」一致。库内 vod_wo_20261226_backlog09_021:c02 讲的是同一件藏品，应互相注明。 第九批退回后自查：第九批 021/c02 已写明主播对重置原因的看法，这里「没有进一步说明」与之不符。 审核退回：补主播后来说时点还要再确定。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "说话人是主播，进游戏专门测这件藏品，最后给出归纳。读数能对上：开技能前叠到1056，开技能后刚开始是1878，等于1015×1.85，说明开技能时叠层已经清空；31:20 到 31:28 另一次开技能后读到823再升到831，也符合「清掉后再叠」。c02 说的是其中的第一次清空，并入本条。第九批工单 030 也得出切形态有两段动画，但测的是阻挡加攻，本条是另一件藏品，两者相容。 交审前依据检查：结论里的「60秒」「最高60%」「技能结束失去该加成」是主播照念的藏品说明，只在佐证里，移到条件。 最后一轮检查：限制写「见工单 012」，但第十批 012 不在本批卡片里，库里也没有这一条。同场 53:12 主播其实说到了触发原因：「过两帧清空所有的bug 这个不是技能结束 这其实是转阶段」，应直接写出来。 跨录播核对：藏品名可以补上：主播念的效果与 PRTS 黑流树海藏品「黑色郁金香」一致。库内 vod_wo_20261226_backlog09_021:c02 讲的是同一件藏品，应互相注明。 第九批退回后自查：第九批 021/c02 已写明主播对重置原因的看法，这里「没有进一步说明」与之不符。",
+    "reason": "说话人是主播，进游戏专门测这件藏品，最后给出归纳。读数能对上：开技能前叠到1056，开技能后刚开始是1878，等于1015×1.85，说明开技能时叠层已经清空；31:20 到 31:28 另一次开技能后读到823再升到831，也符合「清掉后再叠」。c02 说的是其中的第一次清空，并入本条。第九批工单 030 也得出切形态有两段动画，但测的是阻挡加攻，本条是另一件藏品，两者相容。 交审前依据检查：结论里的「60秒」「最高60%」「技能结束失去该加成」是主播照念的藏品说明，只在佐证里，移到条件。 最后一轮检查：限制写「见工单 012」，但第十批 012 不在本批卡片里，库里也没有这一条。同场 53:12 主播其实说到了触发原因：「过两帧清空所有的bug 这个不是技能结束 这其实是转阶段」，应直接写出来。 跨录播核对：藏品名可以补上：主播念的效果与 PRTS 黑流树海藏品「黑色郁金香」一致。库内 vod_wo_20261226_backlog09_021:c02 讲的是同一件藏品，应互相注明。 第九批退回后自查：第九批 021/c02 已写明主播对重置原因的看法，这里「没有进一步说明」与之不符。 审核退回：补主播后来说时点还要再确定。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog10：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
@@ -195984,186 +195991,20 @@
    "review": {
     "status": "agent_verified",
     "reviewer_model": "claude-opus-5-6",
-    "reason": "说话人是主播，进游戏玩了一个多小时后和同职业分支的干员比较；归溟幽灵鲨的范围先说十字，当场改口为九宫格，以改口后的为准。「归山」「龟杀」是归溟幽灵鲨俗称「归鲨」的听写错字，由佐证里「傀儡师」「和幽灵鲨一样」确定。结城理的剑雨范围在发布前看视频时也说过（BV1iHtR69E7E_p2 01:48:53）。库内没有两人的范围。 交审前依据检查：条件写全域通用，限制却写没有区分本体、替身状态和精英化阶段，移进条件；「同为傀儡师」引文只说「在他模板里」。 跨录播核对：「结城理的攻击范围」没说是替身，会读成本体也有剑雨范围。2026-08-29 BV14b4k6qEXt_p1 8:00、8:25 看宣传片时说的剑雨范围是「技能期间」；PRTS 写本体精英零到精英二的范围都只有身前一格，替身范围才是曼哈顿两格，归溟幽灵鲨的九宫格同样是替身范围。",
+    "reason": "说话人是主播，进游戏玩了一个多小时后和同职业分支的干员比较；归溟幽灵鲨的范围先说十字，当场改口为九宫格，以改口后的为准。「归山」「龟杀」是归溟幽灵鲨俗称「归鲨」的听写错字，由佐证里「傀儡师」「和幽灵鲨一样」确定。结城理的剑雨范围在发布前看视频时也说过（BV1iHtR69E7E_p2 01:48:53）。库内没有两人的范围。 交审前依据检查：条件写全域通用，限制却写没有区分本体、替身状态和精英化阶段，移进条件；「同为傀儡师」引文只说「在他模板里」。 跨录播核对：「结城理的攻击范围」没说是替身，会读成本体也有剑雨范围。2026-08-29 BV14b4k6qEXt_p1 8:00、8:25 看宣传片时说的剑雨范围是「技能期间」；PRTS 写本体精英零到精英二的范围都只有身前一格，替身范围才是曼哈顿两格，归溟幽灵鲨的九宫格同样是替身范围。 审核退回：把疑问句写成了断言；字幕里的干员名没有还原。",
     "not_authoritative": true
    },
    "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
    "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
    "evidence_review": {
     "status": "supported",
-    "reason": "说话人是主播，进游戏玩了一个多小时后和同职业分支的干员比较；归溟幽灵鲨的范围先说十字，当场改口为九宫格，以改口后的为准。「归山」「龟杀」是归溟幽灵鲨俗称「归鲨」的听写错字，由佐证里「傀儡师」「和幽灵鲨一样」确定。结城理的剑雨范围在发布前看视频时也说过（BV1iHtR69E7E_p2 01:48:53）。库内没有两人的范围。 交审前依据检查：条件写全域通用，限制却写没有区分本体、替身状态和精英化阶段，移进条件；「同为傀儡师」引文只说「在他模板里」。 跨录播核对：「结城理的攻击范围」没说是替身，会读成本体也有剑雨范围。2026-08-29 BV14b4k6qEXt_p1 8:00、8:25 看宣传片时说的剑雨范围是「技能期间」；PRTS 写本体精英零到精英二的范围都只有身前一格，替身范围才是曼哈顿两格，归溟幽灵鲨的九宫格同样是替身范围。",
+    "reason": "说话人是主播，进游戏玩了一个多小时后和同职业分支的干员比较；归溟幽灵鲨的范围先说十字，当场改口为九宫格，以改口后的为准。「归山」「龟杀」是归溟幽灵鲨俗称「归鲨」的听写错字，由佐证里「傀儡师」「和幽灵鲨一样」确定。结城理的剑雨范围在发布前看视频时也说过（BV1iHtR69E7E_p2 01:48:53）。库内没有两人的范围。 交审前依据检查：条件写全域通用，限制却写没有区分本体、替身状态和精英化阶段，移进条件；「同为傀儡师」引文只说「在他模板里」。 跨录播核对：「结城理的攻击范围」没说是替身，会读成本体也有剑雨范围。2026-08-29 BV14b4k6qEXt_p1 8:00、8:25 看宣传片时说的剑雨范围是「技能期间」；PRTS 写本体精英零到精英二的范围都只有身前一格，替身范围才是曼哈顿两格，归溟幽灵鲨的九宫格同样是替身范围。 审核退回：把疑问句写成了断言；字幕里的干员名没有还原。",
     "reviewer_type": "agent",
     "confidence": "text-source-supported",
     "review_basis": "录播扩展 20261226_backlog10：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
     "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog10/vod_wo_20261226_backlog10_024.json",
-    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog10.json",
-    "reviewer_model": "claude-opus-5-6"
-   }
-  },
-  {
-   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01",
-   "claim": "黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
-   "subject": "多边贸易分队",
-   "condition": "黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有",
-   "scope": "entity_mechanism",
-   "category": "资源机制",
-   "recorded_ym": "2026-09",
-   "source_layer": "官方AI字幕",
-   "source_layers": [
-    "official"
-   ],
-   "track": "vod_official",
-   "citations": [
-    {
-     "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01",
-     "status": "resolved_atom",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-     "bvid_stem": "BV1kqt26rEGB_p2_41609793324",
-     "recorded_at": "2026-09-05",
-     "quotes": [
-      {
-       "text": "每卖三个零件 给八块钱 进商店 给一个苔藓球",
-       "t_start": 1220,
-       "t_end": 1241,
-       "t_start_upstream": 1220,
-       "t_start_line": 1220,
-       "t_line_label": "20:20"
-      },
-      {
-       "text": "商店对每卖三个给八块钱",
-       "t_start": 1669,
-       "t_end": 1679,
-       "t_start_upstream": 1669,
-       "t_start_line": 1669,
-       "t_line_label": "27:49"
-      }
-     ],
-     "_upstream_quote": "每卖三个零件 给八块钱 进商店 给一个苔藓球"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01#corroboration1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-     "bvid_stem": "BV1kqt26rEGB_p2_41609793324",
-     "recorded_at": "2026-09-05",
-     "quotes": [
-      {
-       "text": "商店队是什么效果来着",
-       "t_start": 1108,
-       "t_end": 1130,
-       "t_start_upstream": 1108,
-       "t_start_line": 1108,
-       "t_line_label": "18:28"
-      }
-     ],
-     "_upstream_quote": "商店队是什么效果来着"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01#corroboration2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-     "bvid_stem": "BV1kqt26rEGB_p2_41609793324",
-     "recorded_at": "2026-09-05",
-     "quotes": [
-      {
-       "text": "他也没写多边贸易分队效果是啥",
-       "t_start": 1181,
-       "t_end": 1209,
-       "t_start_upstream": 1181,
-       "t_start_line": 1181,
-       "t_line_label": "19:41"
-      }
-     ],
-     "_upstream_quote": "他也没写多边贸易分队效果是啥"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01#corroboration3",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
-     "bvid_stem": "BV1PJeF6FETX_p1_41936683336",
-     "recorded_at": "2026-09-16",
-     "quotes": [
-      {
-       "text": "黑流树海有很多种增加零件容量的方式",
-       "t_start": 3442,
-       "t_end": 3458,
-       "t_start_upstream": 3442,
-       "t_start_line": 3442,
-       "t_line_label": "57:22"
-      }
-     ],
-     "_upstream_quote": "黑流树海有很多种增加零件容量的方式"
-    },
-    {
-     "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01#corroboration4",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
-     "bvid_stem": "BV1PJeF6FETX_p1_41936683336",
-     "recorded_at": "2026-09-16",
-     "quotes": [
-      {
-       "text": "多边贸易自带四格子",
-       "t_start": 3458,
-       "t_end": 3469,
-       "t_start_upstream": 3458,
-       "t_start_line": 3458,
-       "t_line_label": "57:38"
-      }
-     ],
-     "_upstream_quote": "多边贸易自带四格子"
-    }
-   ],
-   "source_files": [
-    "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-    "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt"
-   ],
-   "origin": {
-    "batch": "20261226_backlog10",
-    "stem": "BV1kqt26rEGB_p2_41609793324",
-    "workorder_id": "vod_wo_20261226_backlog10_026",
-    "trial_doc_id": "vod_wo_20261226_backlog10_026",
-    "trial_rule_idx": "c01",
-    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog10.json",
-    "card_section": "规则"
-   },
-   "review": {
-    "status": "agent_verified",
-    "reviewer_model": "claude-opus-5-6",
-    "reason": "主播自己打黑流树海时查出分队效果并念出来，七分钟后又用自己的话重复「每卖三个给八块钱」。18:28 问「商店队是什么效果来着」，19:41 说「多边贸易分队效果是啥」，两个叫法指同一个分队。「上限加四」就是零件容量加4格，库内已有（vod_expansion:vod_b2 工单 013 c01、015 c01「多边贸易自带4格」），不再收，只留新的两项。 交审前依据检查：「多边贸易分队」「苔藓球」没有注明未核对。 跨录播核对：分队名和苔藓球在 PRTS 都能查到（多边贸易分队、枯苔藓球），限制说查不到。PRTS 还写明要在同一个行商节点里卖出3个零件，给的是源石锭，进商店给枯苔藓球是每次都给、且只属于其中一种强化。 第九批退回后自查：「进商店得苔藓球」不是分队的固定效果，这个前提原来只在限制里，写进条件。",
-    "not_authoritative": true
-   },
-   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
-   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
-   "evidence_review": {
-    "status": "supported",
-    "reason": "主播自己打黑流树海时查出分队效果并念出来，七分钟后又用自己的话重复「每卖三个给八块钱」。18:28 问「商店队是什么效果来着」，19:41 说「多边贸易分队效果是啥」，两个叫法指同一个分队。「上限加四」就是零件容量加4格，库内已有（vod_expansion:vod_b2 工单 013 c01、015 c01「多边贸易自带4格」），不再收，只留新的两项。 交审前依据检查：「多边贸易分队」「苔藓球」没有注明未核对。 跨录播核对：分队名和苔藓球在 PRTS 都能查到（多边贸易分队、枯苔藓球），限制说查不到。PRTS 还写明要在同一个行商节点里卖出3个零件，给的是源石锭，进商店给枯苔藓球是每次都给、且只属于其中一种强化。 第九批退回后自查：「进商店得苔藓球」不是分队的固定效果，这个前提原来只在限制里，写进条件。",
-    "reviewer_type": "agent",
-    "confidence": "text-source-supported",
-    "review_basis": "录播扩展 20261226_backlog10：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
-    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
-    "supports": "vod_transcript_verbatim",
-    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog10/vod_wo_20261226_backlog10_026.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog10.json",
     "reviewer_model": "claude-opus-5-6"
    }

@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2720,
+ "count": 2719,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -88208,9 +88208,9 @@
   },
   {
    "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p1_41606643960:vod_wo_20261226_backlog10_009:c01",
-   "text": "涉及对象：结城理二技能的恐惧\n触发条件：敌人正处于结城理二技能造成的恐惧中\n机制：被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+   "text": "涉及对象：结城理二技能的恐惧\n触发条件：敌人正处于结城理二技能造成的恐惧中\n机制：被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，可能趁机从干员身边跑过去造成漏怪。",
    "metadata": {
-    "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，会直接跑过去。",
+    "claim": "被结城理二技能恐惧的敌人处于不可阻挡的状态，拦不住，可能趁机从干员身边跑过去造成漏怪。",
     "subject": "结城理二技能的恐惧",
     "condition": "敌人正处于结城理二技能造成的恐惧中",
     "category": "阻挡",
@@ -88237,6 +88237,14 @@
       "text": "哎不对 这个恐惧不可阻挡",
       "time": "31:43",
       "t_start": 1903,
+      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后恐惧再E再一恐惧 直接让他过去了",
+      "time": "01:04:33",
+      "t_start": 3873,
       "transcript_file": "transcripts_txt/BV1kqt26rEGB_p1_41606643960.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
@@ -88631,81 +88639,6 @@
       "time": "08:25",
       "t_start": 505,
       "transcript_file": "transcripts_txt/BV14b4k6qEXt_p1_41385461141.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     }
-    ],
-    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
-   }
-  },
-  {
-   "id": "vod_expansion:20261226_backlog10:BV1kqt26rEGB_p2_41609793324:vod_wo_20261226_backlog10_026:c01",
-   "text": "涉及对象：多边贸易分队\n触发条件：黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有\n机制：黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
-   "metadata": {
-    "claim": "黑流树海的多边贸易分队每卖出三个零件获得8块钱，进商店时获得一个苔藓球。",
-    "subject": "多边贸易分队",
-    "condition": "黑流树海中选用多边贸易分队；「进商店时获得一个苔藓球」以主播这一局的分队强化为准，不是每局都有",
-    "category": "资源机制",
-    "scope": "entity_mechanism",
-    "scope_zh": "entity_mechanism",
-    "source_layer": "官方AI字幕",
-    "track": "vod_official",
-    "review_status": "agent_verified",
-    "review_zh": "代理核读",
-    "evidence_status": "supported",
-    "confidence": "text-source-supported",
-    "recorded_at": "2026-09-05",
-    "source_url": "https://www.bilibili.com/video/BV1kqt26rEGB?p=2&t=1220",
-    "quotes": [
-     {
-      "text": "每卖三个零件 给八块钱 进商店 给一个苔藓球",
-      "time": "20:20",
-      "t_start": 1220,
-      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "商店对每卖三个给八块钱",
-      "time": "27:49",
-      "t_start": 1669,
-      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom"
-     },
-     {
-      "text": "商店队是什么效果来着",
-      "time": "18:28",
-      "t_start": 1108,
-      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "他也没写多边贸易分队效果是啥",
-      "time": "19:41",
-      "t_start": 1181,
-      "transcript_file": "transcripts_txt/BV1kqt26rEGB_p2_41609793324.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "黑流树海有很多种增加零件容量的方式",
-      "time": "57:22",
-      "t_start": 3442,
-      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
-      "window_id": null,
-      "citation_status": "resolved_atom",
-      "role": "corroboration"
-     },
-     {
-      "text": "多边贸易自带四格子",
-      "time": "57:38",
-      "t_start": 3458,
-      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
