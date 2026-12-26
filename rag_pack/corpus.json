@@ -205,9 +205,9 @@
   },
   {
    "id": "B069-dir-to-radial#r0",
-   "text": "涉及对象：方向力转径向力的条件、力度衰减与技能豁免（见行者二技能、初雪）\n触发条件：施加方向力且距离过近或角度过大时\n机制：方向力在过近或角度过大时转换成径向力，力度减二。见行者二技能和初雪（源字幕作「出血」）不会因距离过近或角度过大做该转换。径向力沿连线；方向力由干员朝向决定。",
+   "text": "涉及对象：方向力转径向力的条件、力度衰减与技能豁免（见行者二技能、初雪）\n触发条件：施加方向力且距离过近或角度过大时\n机制：方向力在过近或角度过大时转换成径向力，力度减二。见行者二技能和初雪不会因距离过近或角度过大做该转换。径向力沿连线；方向力由干员朝向决定。",
    "metadata": {
-    "claim": "方向力在过近或角度过大时转换成径向力，力度减二。见行者二技能和初雪（源字幕作「出血」）不会因距离过近或角度过大做该转换。径向力沿连线；方向力由干员朝向决定。",
+    "claim": "方向力在过近或角度过大时转换成径向力，力度减二。见行者二技能和初雪不会因距离过近或角度过大做该转换。径向力沿连线；方向力由干员朝向决定。",
     "subject": "方向力转径向力的条件、力度衰减与技能豁免（见行者二技能、初雪）",
     "condition": "施加方向力且距离过近或角度过大时",
     "category": "技能特例",
@@ -243,6 +243,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：这里说的是干员「见行者」（prts_entities.json 干员表），「践行者」是敌人「泥岩小队践行者」。原文 BV1qReG6XE6W_p1 1:04:37「践行者二技能和初雪」、58:53「基于干员部署方向的 比如说践行者」讲的都是有二技能、由干员朝向决定方向的推力。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "结论里的「（源字幕作「出血」）」是出处说明，去掉。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -1998,10 +2002,10 @@
   },
   {
    "id": "fc1:位移-1-0#r3",
-   "text": "涉及对象：寻路\n触发条件：处于阻挡偏移期间\n机制：阻挡偏移期间，寻路被无效化。",
+   "text": "涉及对象：阻挡偏移期间的寻路\n触发条件：处于阻挡偏移期间\n机制：阻挡偏移期间，寻路被无效化，指的是寻路走不出去：敌人没有因阻挡抬手时，仍在移动状态机里寻路，格判也可能随之更新，但每帧都会被阻挡偏移强制拉回规定的落点。",
    "metadata": {
-    "claim": "阻挡偏移期间，寻路被无效化。",
-    "subject": "寻路",
+    "claim": "阻挡偏移期间，寻路被无效化，指的是寻路走不出去：敌人没有因阻挡抬手时，仍在移动状态机里寻路，格判也可能随之更新，但每帧都会被阻挡偏移强制拉回规定的落点。",
+    "subject": "阻挡偏移期间的寻路",
     "condition": "处于阻挡偏移期间",
     "category": "位移",
     "scope": "universal",
@@ -2022,6 +2026,39 @@
       "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它在按照寻路状态机移动 但是无法按照寻路状态机产生位移",
+      "time": "09:21",
+      "t_start": 561,
+      "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "甚至阻挡偏移和巡逻也不是冲突的 阻挡偏移的持续过程中 敌人是可以同时的进行寻路",
+      "time": "01:01:50",
+      "t_start": 3710,
+      "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "明明格判已经更新了 但是他被阻挡偏移拉回来了",
+      "time": "20:54",
+      "t_start": 1254,
+      "transcript_file": "transcripts_txt/BV14gby6LEni_p3_40944668620.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "措辞过头，读成阻挡偏移期间不寻路。同一场 BV14gby6LEni_p3 0:09:03–0:09:21 接着解释：没有抬手时敌人仍在移动状态机，「在按照寻路状态机移动，但是无法按照寻路状态机产生位移」；BV1GVeb6dEVw_p2 1:01:50–1:02:03 也说偏移过程中敌人同时在寻路，然后被拉回来。 18:30–20:54 说寻路会走、格判也会更新，只是每帧被阻挡偏移拉回规定的落点，不是没有位移。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -4622,11 +4659,11 @@
   },
   {
    "id": "fc1:位移-29-6#r0",
-   "text": "涉及对象：敌人\n触发条件：敌人处于存在理论移速的寻路/刹车过程中\n机制：敌人用理论移速减去实际移速，得到的是向量差。",
+   "text": "涉及对象：敌人\n触发条件：敌人处于存在目标移速的寻路/刹车过程中\n机制：敌人用目标移速减去实际移速，得到的是向量差。",
    "metadata": {
-    "claim": "敌人用理论移速减去实际移速，得到的是向量差。",
+    "claim": "敌人用目标移速减去实际移速，得到的是向量差。",
     "subject": "敌人",
-    "condition": "敌人处于存在理论移速的寻路/刹车过程中",
+    "condition": "敌人处于存在目标移速的寻路/刹车过程中",
     "category": "位移",
     "scope": "universal",
     "scope_zh": "通用",
@@ -4646,6 +4683,21 @@
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的理论速度是他的目标速度是零",
+      "time": "02:40:51",
+      "t_start": 9651,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "同一录播 1:41:12、2:40:51 主播把这里的「理论移速」改口为「目标移速」，与 fc1:寻路-28-5#r0 一致。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -4653,9 +4705,9 @@
   },
   {
    "id": "fc1:位移-29-6#r3",
-   "text": "涉及对象：敌人（刹车）\n触发条件：敌人按上述加速度规则逐步收敛速度\n机制：敌人刹车时（理论移速减去实际移速的差乘以八倍等于这一帧的加速度，加速度除以30；地面敌人是八，飞行敌人是20），这一帧的速度变化量是一个等比数列递减式的过程",
+   "text": "涉及对象：敌人（刹车）\n触发条件：敌人按上述加速度规则逐步收敛速度\n机制：敌人刹车时，这一帧的速度变化量是一个等比数列递减式的过程：目标移速减去实际移速的差乘以加速度倍率，等于这一帧的加速度，再除以30就是速度变化量。倍率要看具体敌人，常见的是八倍，也有20倍。",
    "metadata": {
-    "claim": "敌人刹车时（理论移速减去实际移速的差乘以八倍等于这一帧的加速度，加速度除以30；地面敌人是八，飞行敌人是20），这一帧的速度变化量是一个等比数列递减式的过程",
+    "claim": "敌人刹车时，这一帧的速度变化量是一个等比数列递减式的过程：目标移速减去实际移速的差乘以加速度倍率，等于这一帧的加速度，再除以30就是速度变化量。倍率要看具体敌人，常见的是八倍，也有20倍。",
     "subject": "敌人（刹车）",
     "condition": "敌人按上述加速度规则逐步收敛速度",
     "category": "位移",
@@ -4693,6 +4745,30 @@
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
       "window_id": null,
       "citation_status": "resolved_inline_evidence"
+     },
+     {
+      "text": "普遍把飞行敌人设置为20 把地面敌人设置为八",
+      "time": "01:11:09",
+      "t_start": 4269,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20",
+      "time": "01:12:04",
+      "t_start": 4324,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「地面敌人是八，飞行敌人是20」已被主播自己更正（BV1kRbQ6tEG9_p1 1:11:09–1:12:04）：那是游戏早期的普遍设置，现在很多飞行敌人是8倍，也有地面敌人是20倍。 刹车时归零的是目标移速：同一录播 1:41:12、2:40:51 把两个概念分开并改了口，式子里的「理论移速」改为「目标移速」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -8865,11 +8941,11 @@
   },
   {
    "id": "fc1:寻路-21-9#r6",
-   "text": "涉及对象：斜走\n触发条件：靠近墙触发避障力\n机制：会斜走都是因为靠近墙触发避障力。",
+   "text": "涉及对象：敌人斜走的原因\n触发条件：敌人拐弯、切格子后切换寻路方向时；或寻路目标在敌人的斜方向时\n机制：敌人拐弯时，切格子之后就切换寻路方向；这时如果靠近墙触发避障力，就会斜走。另一种斜走来自寻路目标本身在斜方向：敌人的速度要指向自己的寻路目标，所以会斜着走。",
    "metadata": {
-    "claim": "会斜走都是因为靠近墙触发避障力。",
-    "subject": "斜走",
-    "condition": "靠近墙触发避障力",
+    "claim": "敌人拐弯时，切格子之后就切换寻路方向；这时如果靠近墙触发避障力，就会斜走。另一种斜走来自寻路目标本身在斜方向：敌人的速度要指向自己的寻路目标，所以会斜着走。",
+    "subject": "敌人斜走的原因",
+    "condition": "敌人拐弯、切格子后切换寻路方向时；或寻路目标在敌人的斜方向时",
     "category": "寻路",
     "scope": "universal",
     "scope_zh": "通用",
@@ -8889,6 +8965,48 @@
       "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "拐弯的时候的寻路怎么生成的",
+      "time": "39:25",
+      "t_start": 2365,
+      "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "切格子之后就切寻路的方向",
+      "time": "39:35",
+      "t_start": 2375,
+      "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "斜走的原因就是因为它是指向这里的",
+      "time": "19:29",
+      "t_start": 1169,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的速度要指向自己的这个寻路目标",
+      "time": "19:38",
+      "t_start": 1178,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了「拐弯」这个前提，读成所有斜走都来自避障力。BV1j4KC6KEse_p2 0:39:25 的问题是「拐弯的时候的寻路怎么生成的」，0:39:35 回答的是切格子后切换寻路方向时的斜走。不靠墙也会斜走：库内 vod_wo_20261226_backlog03_087:c01 讲敌人从开阔处走向通道口时会走大斜线。 寻路目标本身在斜方向时也会斜走（BV1TomVBBEK1_p1 19:29–19:38），与避障力无关，结论不能写成「都是」。 只写原话说了的：速度指向寻路目标；不写「不是避障力造成的」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -10034,9 +10152,9 @@
   },
   {
    "id": "fc1:寻路-28-5#r0",
-   "text": "涉及对象：寻路加速度（寻路力）与 steering factor\n机制：寻路加速度为移速差（目标速度与实际速度之差）的 steering factor 倍（地面敌人一般为 8 倍，飞行敌人普遍为 20 倍）。",
+   "text": "涉及对象：寻路加速度（寻路力）与 steering factor\n机制：寻路加速度为移速差（目标速度与实际速度之差）的 steering factor 倍。游戏早期普遍把地面敌人设为 8 倍、飞行敌人设为 20 倍，但现在很多飞行敌人也是 8 倍，也有地面敌人是 20 倍，倍数要看具体敌人。",
    "metadata": {
-    "claim": "寻路加速度为移速差（目标速度与实际速度之差）的 steering factor 倍（地面敌人一般为 8 倍，飞行敌人普遍为 20 倍）。",
+    "claim": "寻路加速度为移速差（目标速度与实际速度之差）的 steering factor 倍。游戏早期普遍把地面敌人设为 8 倍、飞行敌人设为 20 倍，但现在很多飞行敌人也是 8 倍，也有地面敌人是 20 倍，倍数要看具体敌人。",
     "subject": "寻路加速度（寻路力）与 steering factor",
     "condition": "未标注",
     "category": "寻路",
@@ -10066,6 +10184,39 @@
       "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     },
+     {
+      "text": "鹰角在游戏早期的时候 普遍把飞行敌人设置为20 把地面敌人设置为八",
+      "time": "01:11:09",
+      "t_start": 4269,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个现在很多的飞行敌人 他其实也是八",
+      "time": "01:11:28",
+      "t_start": 4288,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那个孤星的球作为一个地面敌人 但是他的加速度倍数是20",
+      "time": "01:12:04",
+      "t_start": 4324,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了紧接着的更正。BV1kRbQ6tEG9_p1 1:10:57 说完「一般来讲是八倍 飞行敌人普遍来讲是20」，1:11:09 马上说「这个说法也是有问题的」：那是游戏早期的普遍设置，现在很多飞行敌人也是八倍（1:11:28 举托生莲座等例），1:12:04 又举了孤星的球，是地面敌人但倍数为 20，结论是具体情况具体分析。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -10237,9 +10388,9 @@
   },
   {
    "id": "fc1:寻路-3-3#r5",
-   "text": "涉及对象：完整寻路过程\n触发条件：上述部分逐步往上叠加时\n机制：在移动状态机的运行阶段会执行更新函数（设置目标移速、计算避障力向量、三帧一判）并改变位移。",
+   "text": "涉及对象：完整寻路过程\n触发条件：上述部分逐步往上叠加时\n机制：先是逐帧改写自己的坐标实现寻路，再加入判定离坑、障碍物、不可通行地块有多近、计算避障力向量、三帧一判等部分，这些逐步往上叠加，形成完整的寻路过程。",
    "metadata": {
-    "claim": "在移动状态机的运行阶段会执行更新函数（设置目标移速、计算避障力向量、三帧一判）并改变位移。",
+    "claim": "先是逐帧改写自己的坐标实现寻路，再加入判定离坑、障碍物、不可通行地块有多近、计算避障力向量、三帧一判等部分，这些逐步往上叠加，形成完整的寻路过程。",
     "subject": "完整寻路过程",
     "condition": "上述部分逐步往上叠加时",
     "category": "寻路",
@@ -10277,6 +10428,12 @@
       "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
       "window_id": null,
       "citation_status": "resolved_inline_evidence"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论换成了「移动状态机的运行阶段会执行更新函数」，这段原文没有提到状态机的运行阶段和更新函数。引文出自 BV14y8269EbS_p1 33:41–34:04，说的是逐帧改写坐标实现寻路，再加入判定离坑、障碍物、不可通行地块有多近、计算避障力向量、三帧一判，「这些东西逐步的往上加上去」形成完整的寻路过程；条件写的「上述部分」也是指这些。按引文改回，术语用避障力向量、三帧一判。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -11056,11 +11213,11 @@
   },
   {
    "id": "fc1:寻路-32-9#r1",
-   "text": "涉及对象：卡墙跳路径点\n触发条件：寻路断绝;从高台向目标地面格寻路\n机制：卡墙跳路径点可以保证：即使发生寻路断绝，单位也能回到自己的正路上。",
+   "text": "涉及对象：卡墙跳路径点\n触发条件：寻路断绝\n机制：卡墙跳路径点可以保证：即使发生寻路断绝，单位也能回到自己的正路上。",
    "metadata": {
     "claim": "卡墙跳路径点可以保证：即使发生寻路断绝，单位也能回到自己的正路上。",
     "subject": "卡墙跳路径点",
-    "condition": "寻路断绝;从高台向目标地面格寻路",
+    "condition": "寻路断绝",
     "category": "寻路",
     "scope": "universal",
     "scope_zh": "通用",
@@ -11080,6 +11237,12 @@
       "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p3_40974353533.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "条件里的「从高台向目标地面格寻路」没有依据。BV1kRbQ6tEG9_p3 1:31:03–1:31:40 举的例子是老鼠这类单位被传送到寻路断绝的地方，再通过传送门回去；整份逐字稿没有出现「高台」。删掉这半句。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -11313,11 +11476,11 @@
   },
   {
    "id": "fc1:寻路-36-2#r0",
-   "text": "涉及对象：敌人\n触发条件：敌人根据寻路状态和寻路目标决定理论移速时\n机制：敌人会根据自己的寻路状态和寻路目标设置一个理论移速。",
+   "text": "涉及对象：敌人\n触发条件：敌人根据寻路状态和寻路目标决定目标移速时\n机制：敌人会根据自己的寻路状态和寻路目标设置一个目标移速。",
    "metadata": {
-    "claim": "敌人会根据自己的寻路状态和寻路目标设置一个理论移速。",
+    "claim": "敌人会根据自己的寻路状态和寻路目标设置一个目标移速。",
     "subject": "敌人",
-    "condition": "敌人根据寻路状态和寻路目标决定理论移速时",
+    "condition": "敌人根据寻路状态和寻路目标决定目标移速时",
     "category": "寻路",
     "scope": "universal",
     "scope_zh": "通用",
@@ -11337,6 +11500,21 @@
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的理论速度是他的目标速度是零",
+      "time": "02:40:51",
+      "t_start": 9651,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "和 fc1:寻路-36-2#r1 是前后两句，说的是同一个量；同一录播 1:41:12、2:40:51 主播把它改口为「目标移速」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -11344,9 +11522,9 @@
   },
   {
    "id": "fc1:寻路-36-2#r1",
-   "text": "涉及对象：敌人\n触发条件：停驻状态;没有寻路目标\n机制：在停驻状态下，理论移速应为零，因为该状态下没有寻路目标。",
+   "text": "涉及对象：敌人\n触发条件：停驻状态;没有寻路目标\n机制：在停驻状态下，目标移速为零，因为该状态下没有寻路目标。",
    "metadata": {
-    "claim": "在停驻状态下，理论移速应为零，因为该状态下没有寻路目标。",
+    "claim": "在停驻状态下，目标移速为零，因为该状态下没有寻路目标。",
     "subject": "敌人",
     "condition": "停驻状态;没有寻路目标",
     "category": "寻路",
@@ -11368,12 +11546,25 @@
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他的理论速度是他的目标速度是零",
+      "time": "02:40:51",
+      "t_start": 9651,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "状态名听写错字：「停住」应为「停驻」。引文在 BV1TomVBBEK1_p1 0:10:07。本卡引文就写「在停驻这种状态下」。glossary.json 的正词是「停驻」，「停住」列为它的转写讹写；群聊打字也写「停驻」（qq_expansion:w001313:c01、w001315:c01）。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "同一录播 1:41:12、2:40:51 主播把「理论移速」改口为「目标移速」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -11567,9 +11758,9 @@
   },
   {
    "id": "fc1:寻路-37-10#r0",
-   "text": "涉及对象：避障力\n触发条件：单位处于停驻状态\n机制：在停驻状态下，避障力只能垂直于寻路方向。",
+   "text": "涉及对象：避障力\n触发条件：单位处于停驻状态\n机制：避障力只能垂直于寻路方向；停驻时寻路方向为零，任何方向都算它的垂直方向，所以这时避障力可以朝任何方向。",
    "metadata": {
-    "claim": "在停驻状态下，避障力只能垂直于寻路方向。",
+    "claim": "避障力只能垂直于寻路方向；停驻时寻路方向为零，任何方向都算它的垂直方向，所以这时避障力可以朝任何方向。",
     "subject": "避障力",
     "condition": "单位处于停驻状态",
     "category": "寻路",
@@ -11591,12 +11782,25 @@
       "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以任何方向均可通过",
+      "time": "02:25:50",
+      "t_start": 8750,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "状态名听写错字：「停住」应为「停驻」。引文在 BV1TomVBBEK1_p1 2:25:17。本卡引文就写「在停驻状态下」。glossary.json 的正词是「停驻」，「停住」列为它的转写讹写；群聊打字也写「停驻」（qq_expansion:w001313:c01、w001315:c01）。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "只截了半句。2:25:35–2:25:50 的结论是停驻时寻路方向为零，任何方向都算垂直方向。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -13870,9 +14074,9 @@
   },
   {
    "id": "fc1:帧时序与计时器-27-3#r1",
-   "text": "涉及对象：半帧轴（空费帧开的部署）\n触发条件：空费帧开的部署\n机制：空费帧开的部署（半帧轴）比慢一帧开要早一帧落地，但没有早到两帧。",
+   "text": "涉及对象：半帧轴（空费帧开的部署）\n触发条件：空费帧开的部署\n机制：半帧轴都说是空费帧开的部署，却会出现两种表现，是因为说的人不知道空费帧有两帧。",
    "metadata": {
-    "claim": "空费帧开的部署（半帧轴）比慢一帧开要早一帧落地，但没有早到两帧。",
+    "claim": "半帧轴都说是空费帧开的部署，却会出现两种表现，是因为说的人不知道空费帧有两帧。",
     "subject": "半帧轴（空费帧开的部署）",
     "condition": "空费帧开的部署",
     "category": "帧时序与计时器",
@@ -13902,6 +14106,12 @@
       "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论换成了「比慢一帧开早一帧落地，但没有早到两帧」，引文和前后文都没有这个说法。引文出自 BV1aTeV6yENP_p4 56:24–56:39：半帧轴都说是空费帧开的部署，却出现两个表现，是因为他们不知道空费帧有两帧。按引文改回。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -13987,9 +14197,9 @@
   },
   {
    "id": "fc1:帧时序与计时器-27-7#r7",
-   "text": "涉及对象：避障\n触发条件：退出寻路状态;眩晕\n机制：当该段可移动时长为九帧（包含三个寻路帧）时，实际移动只有八帧，因为第一帧的速度仍是上一阶段的旧速度。",
+   "text": "涉及对象：避障\n触发条件：退出寻路状态;眩晕\n机制：避障每三个寻路帧应用一次，退出寻路状态时避障冷却不计算，因此眩晕前后的三个寻路帧会拼接起来。",
    "metadata": {
-    "claim": "当该段可移动时长为九帧（包含三个寻路帧）时，实际移动只有八帧，因为第一帧的速度仍是上一阶段的旧速度。",
+    "claim": "避障每三个寻路帧应用一次，退出寻路状态时避障冷却不计算，因此眩晕前后的三个寻路帧会拼接起来。",
     "subject": "避障",
     "condition": "退出寻路状态;眩晕",
     "category": "帧时序与计时器",
@@ -14019,6 +14229,21 @@
       "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "它是一个典型的每三个寻路帧一应用",
+      "time": "01:09:58",
+      "t_start": 4198,
+      "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论和引文说的不是一件事。两条引文出自 BV1CZ8t6wEyr_p1 1:10:23、1:10:34–1:10:47，说的是退出寻路状态时避障冷却不计算，眩晕前后的三个寻路帧会拼接；现在的结论写成「九帧里实际只移动八帧、第一帧仍是旧速度」，这段原文前后都没有这个说法。改回引文的意思，并补上 1:09:58「每三个寻路帧一应用」说明「三个」指什么。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -14461,11 +14686,11 @@
   },
   {
    "id": "fc1:帧时序与计时器-35-0#r7",
-   "text": "涉及对象：鱼\n触发条件：敌人踩到鱼字格;被攻击后进入隐匿\n机制：敌人踩到界园「鱼」字格进入隐匿后，仍可被阻挡，阻挡会破隐匿。",
+   "text": "涉及对象：界园的鱼\n触发条件：鱼入水\n机制：界园的鱼入水后再过8帧，所在字格变成「鱼」字，才正式开始周期检测。",
    "metadata": {
-    "claim": "敌人踩到界园「鱼」字格进入隐匿后，仍可被阻挡，阻挡会破隐匿。",
-    "subject": "鱼",
-    "condition": "敌人踩到鱼字格;被攻击后进入隐匿",
+    "claim": "界园的鱼入水后再过8帧，所在字格变成「鱼」字，才正式开始周期检测。",
+    "subject": "界园的鱼",
+    "condition": "鱼入水",
     "category": "帧时序与计时器",
     "scope": "universal",
     "scope_zh": "通用",
@@ -14493,6 +14718,21 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     },
+     {
+      "text": "这个入水是八帧 然后的话入水成自形态的时候才是正式开始 每四秒一次检测",
+      "time": "23:33",
+      "t_start": 1413,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「踩到鱼字格进入隐匿后仍可被阻挡」在原文里没有依据。引文 BV1g3NC6pEFt_p1 0:23:20–0:23:33 说的是鱼入水八帧、变成「鱼」字形态后才开始每四秒一次的检测。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -14500,10 +14740,10 @@
   },
   {
    "id": "fc1:帧时序与计时器-36-5#r0",
-   "text": "涉及对象：界园「占」字格与「鱼」字格\n触发条件：鱼入水\n机制：界园汉字机制中，「占」字格在敌人进入格子时直接判定生效；「鱼」字格走独立的周期检测，而非进格瞬间触发。",
+   "text": "涉及对象：界园的鱼入水时对所在字格的改写\n触发条件：鱼入水\n机制：界园的鱼入水时，先把所在字格改成「占」字，8帧后再改成「鱼」字；改成「鱼」字之后，才开始每120帧一次的游动检测。",
    "metadata": {
-    "claim": "界园汉字机制中，「占」字格在敌人进入格子时直接判定生效；「鱼」字格走独立的周期检测，而非进格瞬间触发。",
-    "subject": "界园「占」字格与「鱼」字格",
+    "claim": "界园的鱼入水时，先把所在字格改成「占」字，8帧后再改成「鱼」字；改成「鱼」字之后，才开始每120帧一次的游动检测。",
+    "subject": "界园的鱼入水时对所在字格的改写",
     "condition": "鱼入水",
     "category": "帧时序与计时器",
     "scope": "universal",
@@ -14524,6 +14764,30 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后八帧之后会把这个字格改成余字格 再过120帧的时候 它开始闪现的时候",
+      "time": "27:44",
+      "t_start": 1664,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "把站字改成余字 然后改成余字之后 再过120帧尝试游动到香菱鱼塘",
+      "time": "01:37:22",
+      "t_start": 5842,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片把「占」「鱼」两种字格写成对进格敌人判定方式不同，原文没有这个说法。引文 BV1g3NC6pEFt_p1 0:27:26–0:27:44 讲的是鱼入水时先把所在字格改成「占」字，8帧后改成「鱼」字；1:37:22–1:37:37 说改成「鱼」字才是检测计时的零点，再过120帧尝试游动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -14531,11 +14795,11 @@
   },
   {
    "id": "fc1:帧时序与计时器-36-5#r3",
-   "text": "涉及对象：鱼\n触发条件：敌人进入鱼字格\n机制：敌人刚进入界园「鱼」字格时，若尚未撞上「鱼」字格自身的周期检测点，则不会立刻隐匿。",
+   "text": "涉及对象：界园的鱼游动时对字格的改写\n触发条件：鱼游动到新的字格时\n机制：界园的鱼游动时，把离开的字格从「鱼」字改成空字，把到达的字格从空字改成「鱼」字。",
    "metadata": {
-    "claim": "敌人刚进入界园「鱼」字格时，若尚未撞上「鱼」字格自身的周期检测点，则不会立刻隐匿。",
-    "subject": "鱼",
-    "condition": "敌人进入鱼字格",
+    "claim": "界园的鱼游动时，把离开的字格从「鱼」字改成空字，把到达的字格从空字改成「鱼」字。",
+    "subject": "界园的鱼游动时对字格的改写",
+    "condition": "鱼游动到新的字格时",
     "category": "帧时序与计时器",
     "scope": "universal",
     "scope_zh": "通用",
@@ -14555,6 +14819,21 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "会把自己闪现前的资格从余字格改成空字格",
+      "time": "27:44",
+      "t_start": 1664,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「未撞上检测点则不会立刻隐匿」在原文里没有依据。引文 BV1g3NC6pEFt_p1 0:27:44–0:27:57 说的是鱼闪现前后对字格的改写。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -14788,11 +15067,11 @@
   },
   {
    "id": "fc1:帧时序与计时器-45-12#r0",
-   "text": "涉及对象：实例特定干员的出生帧（以帧对齐为节点）\n触发条件：在某固定条件下；特定关卡/干员对局实例（以帧对齐为节点）\n机制：在该对局实例的固定条件下，该干员的出生帧恒为四帧循环中的第三帧（以帧对齐为节点）。",
+   "text": "涉及对象：用蛤蟆的出生帧推算破箱帧\n触发条件：蛤蟆的寻路中途没有受过影响；已知蛤蟆的出生帧和抛两个硬币的时间\n机制：在主播举的一个排轴案例里，如果蛤蟆的寻路中途没有受过影响，可以直接用蛤蟆的出生帧加上抛两个硬币的时间，算出是哪一帧破箱子。",
    "metadata": {
-    "claim": "在该对局实例的固定条件下，该干员的出生帧恒为四帧循环中的第三帧（以帧对齐为节点）。",
-    "subject": "实例特定干员的出生帧（以帧对齐为节点）",
-    "condition": "在某固定条件下；特定关卡/干员对局实例（以帧对齐为节点）",
+    "claim": "在主播举的一个排轴案例里，如果蛤蟆的寻路中途没有受过影响，可以直接用蛤蟆的出生帧加上抛两个硬币的时间，算出是哪一帧破箱子。",
+    "subject": "用蛤蟆的出生帧推算破箱帧",
+    "condition": "蛤蟆的寻路中途没有受过影响；已知蛤蟆的出生帧和抛两个硬币的时间",
     "category": "帧时序与计时器",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -14828,6 +15107,12 @@
       "transcript_file": "transcripts_txt/BV1j4KC6KEse_p2_40109932632.txt",
       "window_id": null,
       "citation_status": "resolved_inline_evidence"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论、主语、条件都和引文无关。引文出自 BV1j4KC6KEse_p2 13:44–13:53：计算组先问清蛤蟆中间有没有影响过寻路，没有的话，就用蛤蟆的出生帧加上抛两个硬币的时间，直接算出哪一帧破箱子。现在写的「出生帧恒为四帧循环中的第三帧」在这一份逐字稿里找不到。按引文改回；这是单个关卡的排轴例子，范围仍为 instance。 逐字稿没报关卡名，写「主播举的一个排轴案例」；问的是蛤蟆自己的寻路有没有受影响（13:44）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -14866,14 +15151,14 @@
   },
   {
    "id": "fc1:帧时序与计时器-46-14#r1",
-   "text": "涉及对象：冷却制索敌（索敌计时器）\n触发条件：冷却制索敌在特定帧触发时场上无目标\n机制：冷却制索敌若在触发的那一帧没索到人，则会重新开始冷却，等待下一个周期（例如 3 帧或 5 帧）再索敌。",
+   "text": "涉及对象：弑君者的技能\n触发条件：由冷却制索敌触发；改由动画制索敌触发时有一帧前摇\n机制：弑君者的技能由冷却制索敌触发时，索敌和出伤在同一帧。",
    "metadata": {
-    "claim": "冷却制索敌若在触发的那一帧没索到人，则会重新开始冷却，等待下一个周期（例如 3 帧或 5 帧）再索敌。",
-    "subject": "冷却制索敌（索敌计时器）",
-    "condition": "冷却制索敌在特定帧触发时场上无目标",
+    "claim": "弑君者的技能由冷却制索敌触发时，索敌和出伤在同一帧。",
+    "subject": "弑君者的技能",
+    "condition": "由冷却制索敌触发；改由动画制索敌触发时有一帧前摇",
     "category": "帧时序与计时器",
-    "scope": "universal",
-    "scope_zh": "通用",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
     "source_layer": "官方AI字幕",
     "track": "vod_official",
     "review_status": "agent_verified",
@@ -14890,6 +15175,30 @@
       "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是他这里的话因为冷却制索敌可以在同帧之内全部发生",
+      "time": "59:31",
+      "t_start": 3571,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以导致的话他同帧就已经出伤了",
+      "time": "59:41",
+      "t_start": 3581,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论换成了「没索到人就重新冷却」，和引文无关。引文出自 BV1jd3m68E6f_p1 1:00:11，说的是冷却制索敌发生时索敌和出伤同帧。这一段从 51:40 起讲的都是弑君者的技能；59:31–59:41 解释原因是冷却制索敌可以在同帧之内全部发生，下一次改由动画制索敌，就有一帧前摇。前摇更长的干员不会同帧出伤（同场 48:47–49:03 的塞雷娅，冷却制下前摇是 29 帧），所以主语限定为弑君者的技能，范围改为 entity_mechanism。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16469,11 +16778,11 @@
   },
   {
    "id": "fc1:状态效果-10-5#r0",
-   "text": "涉及对象：鱼\n触发条件：先获得占字格的隐匿，再踩界园「鱼」字格\n机制：敌人若先获得「占」字格的隐匿，再踩到界园「鱼」字格，隐匿的消散仍以「鱼」字格的周期检测为准。",
+   "text": "涉及对象：界园的鱼\n触发条件：鱼尝试游动时\n机制：界园的鱼游动前，要检测自己所在字格是不是「鱼」字。",
    "metadata": {
-    "claim": "敌人若先获得「占」字格的隐匿，再踩到界园「鱼」字格，隐匿的消散仍以「鱼」字格的周期检测为准。",
-    "subject": "鱼",
-    "condition": "先获得占字格的隐匿，再踩界园「鱼」字格",
+    "claim": "界园的鱼游动前，要检测自己所在字格是不是「鱼」字。",
+    "subject": "界园的鱼",
+    "condition": "鱼尝试游动时",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16503,16 +16812,22 @@
       "citation_status": "resolved_timestamp_window"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「占字格隐匿的消散以鱼字格周期检测为准」在原文里没有依据。引文 BV1g3NC6pEFt_p1 0:29:10 说的是「鱼的游动是要检测自己头上是不是鱼字的」。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "fc1:状态效果-10-5#r1",
-   "text": "涉及对象：界园「鱼」字格隐匿与「占」字格隐匿\n触发条件：鱼字格隐匿与占字格隐匿同时作用或先后叠加\n机制：界园「鱼」字格的隐匿与「占」字格的隐匿本质上是同一个隐匿状态，可以互相刷新（覆盖）。",
+   "text": "涉及对象：界园的鱼\n触发条件：鱼检测时，所在字格是「鱼」字\n机制：界园的鱼检测到自己所在字格是「鱼」字时，就会尝试游动。",
    "metadata": {
-    "claim": "界园「鱼」字格的隐匿与「占」字格的隐匿本质上是同一个隐匿状态，可以互相刷新（覆盖）。",
-    "subject": "界园「鱼」字格隐匿与「占」字格隐匿",
-    "condition": "鱼字格隐匿与占字格隐匿同时作用或先后叠加",
+    "claim": "界园的鱼检测到自己所在字格是「鱼」字时，就会尝试游动。",
+    "subject": "界园的鱼",
+    "condition": "鱼检测时，所在字格是「鱼」字",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16542,16 +16857,22 @@
       "citation_status": "resolved_timestamp_window"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「两种隐匿可以互相刷新」在原文里没有依据。引文 BV1g3NC6pEFt_p1 0:29:21 说的是「当它检测到自己头上是鱼字，那他就走了」。 同一帧抢同一格时可能移动失败（1:42:29），所以写「尝试」。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "fc1:状态效果-10-5#r2",
-   "text": "涉及对象：鱼\n触发条件：敌人离开鱼字格\n机制：敌人离开界园「鱼」字格后，会在下一次「鱼」字周期检测时直接移除身上的隐匿状态（连同「占」字格赋予的同名隐匿一并移除）。",
+   "text": "涉及对象：界园的鱼\n触发条件：鱼检测时，所在字格不是「鱼」字\n机制：界园的鱼到了检测的时候，如果所在字格不是「鱼」字（是空字，或已被改成别的字），就不能游动。",
    "metadata": {
-    "claim": "敌人离开界园「鱼」字格后，会在下一次「鱼」字周期检测时直接移除身上的隐匿状态（连同「占」字格赋予的同名隐匿一并移除）。",
-    "subject": "鱼",
-    "condition": "敌人离开鱼字格",
+    "claim": "界园的鱼到了检测的时候，如果所在字格不是「鱼」字（是空字，或已被改成别的字），就不能游动。",
+    "subject": "界园的鱼",
+    "condition": "鱼检测时，所在字格不是「鱼」字",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16579,6 +16900,30 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     },
+     {
+      "text": "这里有鱼 但是没有鱼字 鱼就动不了",
+      "time": "32:25",
+      "t_start": 1945,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "只要不是余字 他就不会出去",
+      "time": "01:36:39",
+      "t_start": 5799,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「离开鱼字格后在下一次检测时移除隐匿」在原文里没有依据，方向也相反。引文 BV1g3NC6pEFt_p1 0:29:21–0:29:34 说的是鱼检测到自己所在格是空字或别的字，就「没有门票不能走」；0:32:25、1:36:39 说法相同。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16586,11 +16931,11 @@
   },
   {
    "id": "fc1:状态效果-10-6#r0",
-   "text": "涉及对象：界园「鱼」字格入水检测\n触发条件：未指明确切前提\n机制：界园「鱼」字格的周期检测本质上是敌人的「入水检测」。",
+   "text": "涉及对象：界园「鱼」字与鱼（敌人）的关系\n触发条件：界园里靠「鱼」字游动的鱼\n机制：界园的「鱼」字和鱼（敌人）不是绑定的：「鱼」字是鱼在地块上改写出来的标记，一格有没有鱼和这一格有没有「鱼」字是两回事。",
    "metadata": {
-    "claim": "界园「鱼」字格的周期检测本质上是敌人的「入水检测」。",
-    "subject": "界园「鱼」字格入水检测",
-    "condition": "未指明确切前提",
+    "claim": "界园的「鱼」字和鱼（敌人）不是绑定的：「鱼」字是鱼在地块上改写出来的标记，一格有没有鱼和这一格有没有「鱼」字是两回事。",
+    "subject": "界园「鱼」字与鱼（敌人）的关系",
+    "condition": "界园里靠「鱼」字游动的鱼",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16610,6 +16955,30 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "是这个怪把地块的一个标记给改写了",
+      "time": "30:26",
+      "t_start": 1826,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "有作为怪的鱼 不一定要有字 可以是空的",
+      "time": "01:36:24",
+      "t_start": 5784,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「周期检测本质上是入水检测」与引文无关。引文 BV1g3NC6pEFt_p1 0:30:26 说的是「鱼字和怪不是绑定的，是这个怪把地块的一个标记给改写了」，0:31:13 说一格有没有鱼和有没有鱼字是两回事，1:36:24 说有鱼的格子可以是空的。 条件「未指明确切前提」是审读备注，改成适用范围。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16617,11 +16986,11 @@
   },
   {
    "id": "fc1:状态效果-10-6#r1",
-   "text": "涉及对象：界园「鱼」字格入水检测\n触发条件：鱼在游动时\n机制：界园「鱼」字格的入水检测周期为每隔一定帧数（15帧/0.5秒）检查一次当前脚下地块是否有「鱼」字。",
+   "text": "涉及对象：界园的鱼对「鱼」字的周期检测\n触发条件：鱼入水8帧、所在字格改成「鱼」字之后开始计时；第三次检测会多1帧\n机制：界园的鱼入水后每隔120帧（4秒）检测一次自己所在地块是否有「鱼」字：有就尝试游动，没有就不动。两条鱼同一帧要去同一格时，后结算的那条移动失败。",
    "metadata": {
-    "claim": "界园「鱼」字格的入水检测周期为每隔一定帧数（15帧/0.5秒）检查一次当前脚下地块是否有「鱼」字。",
-    "subject": "界园「鱼」字格入水检测",
-    "condition": "鱼在游动时",
+    "claim": "界园的鱼入水后每隔120帧（4秒）检测一次自己所在地块是否有「鱼」字：有就尝试游动，没有就不动。两条鱼同一帧要去同一格时，后结算的那条移动失败。",
+    "subject": "界园的鱼对「鱼」字的周期检测",
+    "condition": "鱼入水8帧、所在字格改成「鱼」字之后开始计时；第三次检测会多1帧",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16641,6 +17010,57 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再然后每120帧检测一次 是否游动到其他格",
+      "time": "08:12",
+      "t_start": 492,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是先加八再加120 每120检测一次 然后第三次检测变成121 再然后每120一次",
+      "time": "23:48",
+      "t_start": 1428,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "鱼入水之后是每四秒检测一次 自己头顶上有没有鱼刺 有就动 没有就不动",
+      "time": "01:34:42",
+      "t_start": 5682,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "当然有就动的话 也会受到其他规则的影响",
+      "time": "01:34:56",
+      "t_start": 5696,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "才轮到另一个鱼的结算后结算移动失败",
+      "time": "01:42:29",
+      "t_start": 6149,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「15帧/0.5秒」在原文里没有，周期应为120帧。BV1g3NC6pEFt_p1 0:08:12「每120帧检测一次」，0:23:48「先加八再加120，每120检测一次，第三次检测变成121」，1:34:42「每四秒检测一次，有就动，没有就不动」。 1:34:56 主播接着说动不动还受其他规则影响，1:42:03–1:42:29 说两条鱼同一帧去同一格时后结算的移动失败，一并写进结论。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16648,11 +17068,11 @@
   },
   {
    "id": "fc1:状态效果-10-6#r2",
-   "text": "涉及对象：界园「鱼」字格入水检测\n触发条件：入水检测判定当前地块有鱼字\n机制：当入水检测判定当前脚下地块有「鱼」字时，赋予敌人入水/隐匿状态。",
+   "text": "涉及对象：界园的书刀\n触发条件：书刀抠字时\n机制：界园的书刀抠字，就是把地块上原来的字改成空字。",
    "metadata": {
-    "claim": "当入水检测判定当前脚下地块有「鱼」字时，赋予敌人入水/隐匿状态。",
-    "subject": "界园「鱼」字格入水检测",
-    "condition": "入水检测判定当前地块有鱼字",
+    "claim": "界园的书刀抠字，就是把地块上原来的字改成空字。",
+    "subject": "界园的书刀",
+    "condition": "书刀抠字时",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16672,6 +17092,21 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我说刀抠这个行为是把兵字再改成了空字",
+      "time": "29:10",
+      "t_start": 1750,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「有鱼字时赋予入水/隐匿状态」在原文里没有依据。引文 BV1g3NC6pEFt_p1 0:30:48 讲的是书刀改写地块，0:29:10 说抠字是把字改成空字。 写入新字靠的是放字，不是书刀，书刀只是把字改空，原来的前半句去掉。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16679,11 +17114,11 @@
   },
   {
    "id": "fc1:状态效果-10-6#r3",
-   "text": "涉及对象：界园「鱼」字格入水检测\n触发条件：入水检测判定当前地块无鱼字\n机制：当入水检测判定当前脚下地块没有「鱼」字时，移除敌人的入水/隐匿状态。",
+   "text": "涉及对象：在界园的空字格上放字\n触发条件：放字时该格没有字\n机制：在界园的空字格上放字，会在下一个逻辑帧把该地块改写成放下的那个字；如果鱼在同一帧里先把这一格改成了「占」字或「鱼」字，放下的字后结算，会把它盖掉。盖掉的如果是鱼入水时的「占」字，8帧后鱼仍会把这一格改成「鱼」字。",
    "metadata": {
-    "claim": "当入水检测判定当前脚下地块没有「鱼」字时，移除敌人的入水/隐匿状态。",
-    "subject": "界园「鱼」字格入水检测",
-    "condition": "入水检测判定当前地块无鱼字",
+    "claim": "在界园的空字格上放字，会在下一个逻辑帧把该地块改写成放下的那个字；如果鱼在同一帧里先把这一格改成了「占」字或「鱼」字，放下的字后结算，会把它盖掉。盖掉的如果是鱼入水时的「占」字，8帧后鱼仍会把这一格改成「鱼」字。",
+    "subject": "在界园的空字格上放字",
+    "condition": "放字时该格没有字",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -16703,6 +17138,48 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "把这一格从余字改成了我下的那个字",
+      "time": "28:54",
+      "t_start": 1734,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为放字只能在这一格没有字的时候",
+      "time": "01:42:51",
+      "t_start": 6171,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "下一个逻辑帧同帧后结算把这个字给更改掉",
+      "time": "01:38:39",
+      "t_start": 5919,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后他在八帧的时候又把这个兵字改成了余字",
+      "time": "01:40:29",
+      "t_start": 6029,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「没有鱼字就移除敌人的入水/隐匿状态」在原文里没有依据，而且原文说的是没有「鱼」字时鱼不能游动、留在水里（BV1g3NC6pEFt_p1 0:29:21–0:29:34）。引文 0:30:48 讲的是放字可以把地块改写成新的字，0:28:54 举的例子是把「鱼」字改成了自己下的字。 放字的前提是这一格没有字（1:42:51）；鱼在同一帧先把空格改成「鱼」或「占」，放下的字后结算才盖掉它（28:33–28:54、1:39:09–1:39:21）；盖掉的是入水时的「占」字时，8帧后又被改回（1:40:29）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -16710,10 +17187,10 @@
   },
   {
    "id": "fc1:状态效果-10-6#r5",
-   "text": "涉及对象：界园「鱼」字格入水检测周期\n触发条件：书刀抠字时\n机制：界园「鱼」字格的入水检测（检查脚下是否有「鱼」字）每 0.5 秒（15 帧）执行一次。",
+   "text": "涉及对象：界园的书刀抠字\n触发条件：书刀抠字时\n机制：书刀抠字时，格子上是什么字就能抠出什么字；抠到「鱼」字，就能秒杀这一格的鱼。",
    "metadata": {
-    "claim": "界园「鱼」字格的入水检测（检查脚下是否有「鱼」字）每 0.5 秒（15 帧）执行一次。",
-    "subject": "界园「鱼」字格入水检测周期",
+    "claim": "书刀抠字时，格子上是什么字就能抠出什么字；抠到「鱼」字，就能秒杀这一格的鱼。",
+    "subject": "界园的书刀抠字",
     "condition": "书刀抠字时",
     "category": "状态效果",
     "scope": "universal",
@@ -16734,6 +17211,21 @@
       "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "什么字是鱼字的话 就可以秒杀掉这一格的鱼",
+      "time": "31:01",
+      "t_start": 1861,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "卡片写的「每0.5秒（15帧）检测一次」与引文无关，原文也没有这个数值。引文 BV1g3NC6pEFt_p1 0:31:01 讲的是书刀：格子上是什么字就抠出什么字，是「鱼」字就能秒杀这一格的鱼。检测周期实为120帧（0:08:12），写在 fc1:状态效果-10-6#r1。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -17482,9 +17974,9 @@
   },
   {
    "id": "fc1:状态效果-22-15#r0",
-   "text": "涉及对象：群愈师、疗养师\n触发条件：持有收藏品「护愈之手」\n机制：收藏品「护愈之手」使群愈师、疗养师获得状态免疫（免疫可抵抗异常状态）及晕眩/冻结/寒冷反制。",
+   "text": "涉及对象：群愈师、疗养师\n触发条件：持有收藏品「护愈之手」\n机制：收藏品「护愈之手」使群愈师、疗养师免疫异常状态。",
    "metadata": {
-    "claim": "收藏品「护愈之手」使群愈师、疗养师获得状态免疫（免疫可抵抗异常状态）及晕眩/冻结/寒冷反制。",
+    "claim": "收藏品「护愈之手」使群愈师、疗养师免疫异常状态。",
     "subject": "群愈师、疗养师",
     "condition": "持有收藏品「护愈之手」",
     "category": "状态效果",
@@ -17516,14 +18008,20 @@
       "citation_status": "resolved_timestamp_window"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "结论多写了引文没有的内容。BV1wPuG6aEyY_p3 1:16:15–1:16:22 只说群愈师、疗养师「免疫异常状态」，没有提到晕眩、冻结、寒冷反制，也没有「可抵抗」的限定。删去多出的部分。那些内容出自群聊窗口 w001163，这张卡片没有引用它，那个窗口也没有收进甄选层。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "fc1:状态效果-3-10#r0",
-   "text": "涉及对象：控制时长计算\n触发条件：计算实际控制时长或理论控制时长时\n机制：理论控制时长与实际控制时长的区别仅在于是否考虑加速度（理论控制时长不考虑加速度，实际控制时长只多考虑加速度，而非在刹车过程中额外施加减速）。",
+   "text": "涉及对象：控制时长计算\n触发条件：计算实际控制时长或理论控制时长时\n机制：理论控制时长与实际控制时长的区别在于是否考虑加速度：理论控制时长按纸面数据算，不考虑加速度；实际控制时长经过精算，把加速过程逐帧算进去。两者都不涉及在刹车过程中再施加减速的计算。",
    "metadata": {
-    "claim": "理论控制时长与实际控制时长的区别仅在于是否考虑加速度（理论控制时长不考虑加速度，实际控制时长只多考虑加速度，而非在刹车过程中额外施加减速）。",
+    "claim": "理论控制时长与实际控制时长的区别在于是否考虑加速度：理论控制时长按纸面数据算，不考虑加速度；实际控制时长经过精算，把加速过程逐帧算进去。两者都不涉及在刹车过程中再施加减速的计算。",
     "subject": "控制时长计算",
     "condition": "计算实际控制时长或理论控制时长时",
     "category": "状态效果",
@@ -17553,6 +18051,39 @@
       "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     },
+     {
+      "text": "指的是不经过我们的真正理论精算 用这种很原始的纸面数据进行计算的结果",
+      "time": "38:49",
+      "t_start": 2329,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个实际控概率覆盖控制覆盖率说的是什么 精算之后的精算之后",
+      "time": "41:09",
+      "t_start": 2469,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "只有在这个加速过程中 我们会逐帧的计算它的移速",
+      "time": "01:31:18",
+      "t_start": 5478,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "现在的结论和自己的引文方向相反：BV14y8269EbS_p3 1:08:55 的原话是「实际控制时长不考虑加速度 理论控制时长只考虑加速度」。但主播在别处把定义讲得很清楚：BV1kRbQ6tEG9_p2 38:49 说「理论」是不经过精算、用纸面数据算的结果，41:09 起说「实际」是精算之后的结果；BV14y8269EbS_p1 1:31:18 说停顿的帧数直接按 0.2 倍算，只有加速过程才逐帧算移速。所以 1:08:55 应是口误，结论的方向不变，补上这三处依据，并把「只多考虑加速度」写具体。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -17599,11 +18130,11 @@
   },
   {
    "id": "fc1:状态效果-3-10#r3",
-   "text": "涉及对象：停住的怪\n触发条件：怪已刹车停住\n机制：在干员测评／控制覆盖率的数值理解中，对已刹车停住的怪不再计算控制覆盖率（源句限定：至少对于这个东西而言）",
+   "text": "涉及对象：停驻的怪\n触发条件：怪处于停驻状态且已刹车完毕\n机制：在干员测评／控制覆盖率的数值理解中，对已经停驻、刹车完毕的怪，不再计算减速等控制的覆盖率。",
    "metadata": {
-    "claim": "在干员测评／控制覆盖率的数值理解中，对已刹车停住的怪不再计算控制覆盖率（源句限定：至少对于这个东西而言）",
-    "subject": "停住的怪",
-    "condition": "怪已刹车停住",
+    "claim": "在干员测评／控制覆盖率的数值理解中，对已经停驻、刹车完毕的怪，不再计算减速等控制的覆盖率。",
+    "subject": "停驻的怪",
+    "condition": "怪处于停驻状态且已刹车完毕",
     "category": "状态效果",
     "scope": "universal",
     "scope_zh": "通用",
@@ -17639,6 +18170,12 @@
       "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「停住」应为「停驻」（1:09:06、1:09:14、1:09:28）；「源句限定」是审读备注，去掉。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -18006,9 +18543,9 @@
   },
   {
    "id": "fc1:状态效果-9-4#r0",
-   "text": "涉及对象：停驻（罚站）触发隐匿类的单位\n触发条件：目标移速为零\n机制：停驻（罚站）触发隐匿的判定条件是目标自身移速为零。",
+   "text": "涉及对象：停驻（罚站）触发隐匿类的单位\n触发条件：目标移速为零\n机制：停驻（罚站）触发隐匿的判定条件是目标移速（寻路的目标速度）为零，不是自身的实际移速为零。",
    "metadata": {
-    "claim": "停驻（罚站）触发隐匿的判定条件是目标自身移速为零。",
+    "claim": "停驻（罚站）触发隐匿的判定条件是目标移速（寻路的目标速度）为零，不是自身的实际移速为零。",
     "subject": "停驻（罚站）触发隐匿类的单位",
     "condition": "目标移速为零",
     "category": "状态效果",
@@ -18038,6 +18575,30 @@
       "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
       "window_id": null,
       "citation_status": "resolved_timestamp_window"
+     },
+     {
+      "text": "它会因为避障力的推动而匀速移动",
+      "time": "01:25:24",
+      "t_start": 5124,
+      "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "停驻不是速度为零的状态 是目标速度为零的状态",
+      "time": "01:51:58",
+      "t_start": 6718,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "原文是「目标移速为零」（BV1CZ8t6wEyr_p1 1:39:05），这里的目标移速是寻路里的目标速度，不是「目标自身的移速」。同场 1:25:24 说罚站时会被避障力推着匀速移动，自身移速并不为零；BV1kRbQ6tEG9_p1 1:51:58 说停驻「不是速度为零的状态 是目标速度为零的状态」。现在的写法会读成要等敌人真正停下才隐匿，意思相反。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -20941,11 +21502,11 @@
   },
   {
    "id": "fc1:索敌-27-6#r0",
-   "text": "涉及对象：缇缇二技能（格判睡眠/丰护索敌）\n触发条件：缇缇二技能（格判，非光环）对范围内干员进行索敌\n机制：缇缇二技能的睡眠（丰护）属于格判而非光环，优先选择范围内生命比例最低的干员；如果是同生命比例，则看仇恨。",
+   "text": "涉及对象：缇缇二技能（格判睡眠；友方封护的选人）\n触发条件：缇缇二技能开启时\n机制：缇缇二技能的睡眠属于格判而非光环。开技能时给友方干员的封护不是睡眠，它优先选择范围内生命比例最低的干员；如果是同生命比例，则看仇恨。",
    "metadata": {
-    "claim": "缇缇二技能的睡眠（丰护）属于格判而非光环，优先选择范围内生命比例最低的干员；如果是同生命比例，则看仇恨。",
-    "subject": "缇缇二技能（格判睡眠/丰护索敌）",
-    "condition": "缇缇二技能（格判，非光环）对范围内干员进行索敌",
+    "claim": "缇缇二技能的睡眠属于格判而非光环。开技能时给友方干员的封护不是睡眠，它优先选择范围内生命比例最低的干员；如果是同生命比例，则看仇恨。",
+    "subject": "缇缇二技能（格判睡眠；友方封护的选人）",
+    "condition": "缇缇二技能开启时",
     "category": "索敌",
     "scope": "universal",
     "scope_zh": "通用",
@@ -21005,6 +21566,48 @@
       "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
       "window_id": null,
       "citation_status": "resolved_inline_evidence"
+     },
+     {
+      "text": "待会看一下三技能 现在先看二技能",
+      "time": "19:04",
+      "t_start": 1144,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "生命比例最低 他比例最低了",
+      "time": "25:43",
+      "t_start": 1543,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p1_35288975300.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "并立即使自身和攻击范围围内 生命值比例最低的干员陷入沉睡",
+      "time": "02:15:19",
+      "t_start": 8119,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为这个东西它根本就不是睡眠",
+      "time": "50:04",
+      "t_start": 2982,
+      "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "把两个效果并成了一个。「丰护」应为「封护」，而封护不是睡眠（BV1qArGBPEQ8_p2 0:49:03–0:50:04）。格判、不是光环说的是睡眠（BV1qArGBPEQ8_p1 0:40:57–0:41:22、0:50:06）；按生命比例、再按仇恨选人，说的是开技能时给友方干员的那个效果：0:25:35、0:34:05–0:35:18 主播看到它落在友方身上，BV1qArGBPEQ8_p2 2:15:19 念的文案是「使自身和攻击范围内生命值比例最低的干员陷入沉睡」，而 BV1qArGBPEQ8_p1 0:17:06–0:17:15 说实际给的是封护而非沉睡。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -25663,11 +26266,11 @@
   },
   {
    "id": "qq_expansion:w001356:c01",
-   "text": "涉及对象：传送的落点约束\n触发条件：传送的终点格不可通行时\n机制：从演示效果上，当前版本只有传送可以做到他的表现；主播的判断是「传送终点若为不可通行地块则不传送」（当前版本口径）。",
+   "text": "涉及对象：传送带的落点约束\n触发条件：传送带的传送终点落在不可通行地块（坑洞除外）时\n机制：从演示效果上，当前版本只有传送可以做到传送带的表现；主播当时的判断是「传送终点若为不可通行地块则不传送」。后来查明要分方向：垂直方向的落点不可通行时取消传送，水平方向的落点不可通行时改为传送到该地块边缘外 0.2 格。",
    "metadata": {
-    "claim": "从演示效果上，当前版本只有传送可以做到他的表现；主播的判断是「传送终点若为不可通行地块则不传送」（当前版本口径）。",
-    "subject": "传送的落点约束",
-    "condition": "传送的终点格不可通行时",
+    "claim": "从演示效果上，当前版本只有传送可以做到传送带的表现；主播当时的判断是「传送终点若为不可通行地块则不传送」。后来查明要分方向：垂直方向的落点不可通行时取消传送，水平方向的落点不可通行时改为传送到该地块边缘外 0.2 格。",
+    "subject": "传送带的落点约束",
+    "condition": "传送带的传送终点落在不可通行地块（坑洞除外）时",
     "category": "位移/传送",
     "scope": "general_mechanism",
     "scope_zh": "general_mechanism",
@@ -25695,6 +26298,39 @@
       "transcript_file": null,
       "window_id": "w001356",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "受传送效果影响的单位会每帧沿传送带方向获得0.8/30格的{{特殊机制|传送带矢量}}（累加时合成）\n特殊机制：传送带矢量\n赋予单位的传送带矢量不会直接产生位移，在该帧该单位主动移动后生效，此时单位会被尝试传送至 当前位置 + 矢量 的位置<br>若目的地点位于'''非坑洞类'''且'''不可通行'''的地块中（格子判定，下方简述为非法地块），则尝试拆分为垂直矢量与水平矢量进行传送：<br>①先尝试传送至 当前位置 + 垂直矢量 的位置；若该点位于非法地块中，取消本次传送（水平矢量不再处理）<br>②随后再尝试传送至 当前位置 + 水平矢量；若该点位于非法地块中，改为将自身传送至当前位置同一水片线上，位于该地块边缘外0.2格的位置",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001789",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果传送的目标点会进入这个墙或者是不可通行地块的话 他就不传送了",
+      "time": "01:39:17",
+      "t_start": 5957,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后我发现那个他在左右拉的时候 还差0.2的时候",
+      "time": "59:42",
+      "t_start": 3582,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了对象和方向。群聊 w001356（2026-07-29）讨论的是传送带的位移，不是所有传送；「不传送」是当时的判断，主播 8 月 1 日仍这样讲（BV1jd3m68E6f_p1 1:39:17）。8 月 26 日的群聊 w001789 给出完整规则：垂直方向落入不可通行地块就取消传送，水平方向改为传送到该地块边缘外 0.2 格；主播 9 月 12 日在 BV1qReG6XE6W_p3 0:59:42–0:59:51 也说左右拉时差 0.2 就停。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -29086,11 +29722,11 @@
   },
   {
    "id": "qq_expansion:w001122:c02",
-   "text": "涉及对象：visitnodecenter / visittilecenter 两个未实装配置\n触发条件：本条只写配置存在与效果，不声称有任何敌人实装\n机制：底层存在两个强制走格心的配置：visitnodecenter 启动后会强制进入拐角格 0.05 半径之内；visittilecenter 启动后每个路过的格子都要走中心 0.05（相当于无处不是检查点）。这两种框架本窗的说法是「有写好的框架没人用过」。",
+   "text": "涉及对象：visitEveryNodeCenter / visitEveryTileCenter 两个未实装配置\n触发条件：对应配置启用（写成 true）时\n机制：底层存在两个强制走格心的配置：visitEveryNodeCenter（原文写作 visitnodecenter）启动后会强制进入拐角格 0.05 半径之内；visitEveryTileCenter（原文写作 visittilecenter）启动后每个路过的格子都要走中心 0.05（相当于无处不是检查点）。这两种框架本窗的说法是「有写好的框架没人用过」。",
    "metadata": {
-    "claim": "底层存在两个强制走格心的配置：visitnodecenter 启动后会强制进入拐角格 0.05 半径之内；visittilecenter 启动后每个路过的格子都要走中心 0.05（相当于无处不是检查点）。这两种框架本窗的说法是「有写好的框架没人用过」。",
-    "subject": "visitnodecenter / visittilecenter 两个未实装配置",
-    "condition": "本条只写配置存在与效果，不声称有任何敌人实装",
+    "claim": "底层存在两个强制走格心的配置：visitEveryNodeCenter（原文写作 visitnodecenter）启动后会强制进入拐角格 0.05 半径之内；visitEveryTileCenter（原文写作 visittilecenter）启动后每个路过的格子都要走中心 0.05（相当于无处不是检查点）。这两种框架本窗的说法是「有写好的框架没人用过」。",
+    "subject": "visitEveryNodeCenter / visitEveryTileCenter 两个未实装配置",
+    "condition": "对应配置启用（写成 true）时",
     "category": "寻路/配置（拆包）",
     "scope": "general_mechanism",
     "scope_zh": "general_mechanism",
@@ -29190,6 +29826,39 @@
       "transcript_file": null,
       "window_id": "w001122",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "Tail center node center",
+      "time": "13:02",
+      "t_start": 782,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p2_34534199096.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对这俩是可选配置",
+      "time": "13:21",
+      "t_start": 801,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p2_34534199096.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "它才能启动 写成true",
+      "time": "14:20",
+      "t_start": 860,
+      "transcript_file": "transcripts_txt/BV1d12nBNEwc_p2_34534199096.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "字段名不完整，按原文搜不到公开数据里的字段。群聊 w001122 里是随手写的简称；库内 vod_wo_20261226_backlog03_090:c02（BV1d12nBNEwc_p2 0:13:02–0:14:26，同样说这两个配置从未启用）用的完整字段名是 visitEveryNodeCenter、visitEveryTileCenter。结论注明原文写法，机制不改。 条件原来是审读备注，改成配置启用（写成 true）时才有这种效果。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -32576,11 +33245,11 @@
   },
   {
    "id": "qq_expansion:w000597:c03",
-   "text": "涉及对象：惊蛰技能的战栗生效帧与喷火兵可抬手帧\n触发条件：惊蛰按第 0 帧开技能计时，喷火兵在对应窗口内索敌\n机制：惊蛰开技能后第 3 帧出战栗，因此喷火兵在第 4 帧及之后无法抬手，原文据此称「只有 2 帧可以抬手」。主播说明按 0 帧开技能计，并拒绝把「落地」当基准。",
+   "text": "涉及对象：司霆惊蛰技能的战栗生效帧与喷火兵可抬手帧\n触发条件：司霆惊蛰按第 0 帧开技能计时，喷火兵在对应窗口内索敌\n机制：司霆惊蛰（原文简称「惊蛰」）开技能后第 3 帧出战栗，因此喷火兵在第 4 帧及之后无法抬手，原文据此称「只有 2 帧可以抬手」。主播说明按 0 帧开技能计，并拒绝把「落地」当基准。战栗开始的帧数随目标距离变化，两格远是 5 帧、三格远是 9 帧，第 3 帧这个数不适用于这些距离。",
    "metadata": {
-    "claim": "惊蛰开技能后第 3 帧出战栗，因此喷火兵在第 4 帧及之后无法抬手，原文据此称「只有 2 帧可以抬手」。主播说明按 0 帧开技能计，并拒绝把「落地」当基准。",
-    "subject": "惊蛰技能的战栗生效帧与喷火兵可抬手帧",
-    "condition": "惊蛰按第 0 帧开技能计时，喷火兵在对应窗口内索敌",
+    "claim": "司霆惊蛰（原文简称「惊蛰」）开技能后第 3 帧出战栗，因此喷火兵在第 4 帧及之后无法抬手，原文据此称「只有 2 帧可以抬手」。主播说明按 0 帧开技能计，并拒绝把「落地」当基准。战栗开始的帧数随目标距离变化，两格远是 5 帧、三格远是 9 帧，第 3 帧这个数不适用于这些距离。",
+    "subject": "司霆惊蛰技能的战栗生效帧与喷火兵可抬手帧",
+    "condition": "司霆惊蛰按第 0 帧开技能计时，喷火兵在对应窗口内索敌",
     "category": "帧时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -32664,6 +33333,30 @@
       "transcript_file": null,
       "window_id": "w000597",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "是惊蛰的战力有时间差",
+      "time": "01:23:32",
+      "t_start": 5012,
+      "transcript_file": "transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "两格远是五帧 三格远是九帧",
+      "time": "02:52:17",
+      "t_start": 10337,
+      "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「惊蛰」和「司霆惊蛰」是两名干员，这里说的是后者。原文 w000597 只写简称；技能会让敌人战栗的是司霆惊蛰，库内 BV1FLvSBFEeQ_p1 1:23:32 的同一机制已写明是司霆惊蛰，主播录播里的「惊蛰」也用来称呼司霆惊蛰（BV1cmaa6VEPR_p1 1:16:20 先称「小姨」，1:21:36 改称「惊蛰」）。帧数不改。 战栗开始的帧数随目标距离变化（BV1RopJzsEZn_p1 2:52:03–2:52:17），补上这个限制。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -34446,11 +35139,11 @@
   },
   {
    "id": "qq_expansion:w001585:c01",
-   "text": "涉及对象：传送落点在不可通行地块时的目的地修正\n触发条件：传送落点位于不可通行地块上时\n机制：当传送落点位于不可通行地块上时，把传送目的地设置为格子边缘加半身宽数据。",
+   "text": "涉及对象：传送带水平落点在不可通行地块时的目的地修正\n触发条件：传送带传送，落点位于非坑洞类且不可通行的地块上时\n机制：传送带传送单位时，如果水平方向的落点位于不可通行地块上，就把传送目的地设置为格子边缘加半身宽数据；垂直方向的落点位于不可通行地块上时直接取消本次传送，不做这个修正。",
    "metadata": {
-    "claim": "当传送落点位于不可通行地块上时，把传送目的地设置为格子边缘加半身宽数据。",
-    "subject": "传送落点在不可通行地块时的目的地修正",
-    "condition": "传送落点位于不可通行地块上时",
+    "claim": "传送带传送单位时，如果水平方向的落点位于不可通行地块上，就把传送目的地设置为格子边缘加半身宽数据；垂直方向的落点位于不可通行地块上时直接取消本次传送，不做这个修正。",
+    "subject": "传送带水平落点在不可通行地块时的目的地修正",
+    "condition": "传送带传送，落点位于非坑洞类且不可通行的地块上时",
     "category": "寻路",
     "scope": "general_mechanism",
     "scope_zh": "general_mechanism",
@@ -34470,6 +35163,21 @@
       "transcript_file": null,
       "window_id": "w001585",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "受传送效果影响的单位会每帧沿传送带方向获得0.8/30格的{{特殊机制|传送带矢量}}（累加时合成）\n特殊机制：传送带矢量\n赋予单位的传送带矢量不会直接产生位移，在该帧该单位主动移动后生效，此时单位会被尝试传送至 当前位置 + 矢量 的位置<br>若目的地点位于'''非坑洞类'''且'''不可通行'''的地块中（格子判定，下方简述为非法地块），则尝试拆分为垂直矢量与水平矢量进行传送：<br>①先尝试传送至 当前位置 + 垂直矢量 的位置；若该点位于非法地块中，取消本次传送（水平矢量不再处理）<br>②随后再尝试传送至 当前位置 + 水平矢量；若该点位于非法地块中，改为将自身传送至当前位置同一水片线上，位于该地块边缘外0.2格的位置",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001789",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了适用范围。这句话（2026-08-10）解释的是传送带的拆包方法 CanConveyorEnterGrid，原卡片写成所有传送都这样处理。同一话题后来的完整整理（w001789，2026-08-26）说明传送带矢量会拆成垂直和水平两部分：垂直方向的落点在非坑洞类且不可通行的地块里，就取消本次传送；只有水平方向的落点在这种地块里，才改到地块边缘外。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -35181,14 +35889,14 @@
   },
   {
    "id": "qq_expansion:w000254:c01",
-   "text": "涉及对象：元素爆条伤害\n触发条件：目标被爆条时\n机制：元素爆条造成的伤害是固定的 6000。",
+   "text": "涉及对象：酒神的元素爆条（神经损伤）伤害\n触发条件：目标被酒神爆条时\n机制：酒神打出的元素爆条（神经损伤）造成的伤害是固定的 6000；其他元素爆条的数值不一定相同。",
    "metadata": {
-    "claim": "元素爆条造成的伤害是固定的 6000。",
-    "subject": "元素爆条伤害",
-    "condition": "目标被爆条时",
+    "claim": "酒神打出的元素爆条（神经损伤）造成的伤害是固定的 6000；其他元素爆条的数值不一定相同。",
+    "subject": "酒神的元素爆条（神经损伤）伤害",
+    "condition": "目标被酒神爆条时",
     "category": "伤害结算",
-    "scope": "general_mechanism",
-    "scope_zh": "general_mechanism",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
     "source_layer": "QQ群聊",
     "track": "qq_chat",
     "review_status": "agent_verified",
@@ -35213,6 +35921,48 @@
       "transcript_file": null,
       "window_id": "w000254",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "因为他那个神经损伤会减攻速吗",
+      "time": "56:11",
+      "t_start": 3371,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他那个爆条不是立刻打1万2 他是要拖个15秒才12秒才打1万2 唉15秒才打1万2对吧",
+      "time": "01:24:19",
+      "t_start": 5059,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "吃满这个塑心的dot",
+      "time": "01:25:54",
+      "t_start": 5154,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p3_41169782383.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "直接加算5000点 无来源元素普通伤害 这就是侵蚀的敌人",
+      "time": "01:30:22",
+      "t_start": 5422,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "漏了范围，读成所有元素爆条都是6000。群聊 w000254 的语境是酒神给一个 6000 血、0 元素抗性的目标爆条（「被酒神爆条稳定0血」）；酒神打的是神经损伤（库内 vod_wo_20261226_backlog05_016:c01）。其他元素不是这个数：BV14y8269EbS_p3 1:24:19、1:25:54 说塑心的爆条拖 15 秒打 1.2 万，BV1LU3u6DExt_p1 1:30:22 念的侵蚀损伤是 5000 点。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -36799,10 +37549,10 @@
   },
   {
    "id": "qq_expansion:w000956:c01",
-   "text": "涉及对象：异格银灰反隐的持续时间与落地隐匿被锁成因\n触发条件：针对落地隐匿被锁的现象\n机制：异格银灰（原文简称「银灰」）技能附带的反隐只有 1 秒——这是落地隐匿会被锁的原因之一（引文「落地隐秘」为「落地隐匿」同音错字）。",
+   "text": "涉及对象：凛御银灰反隐的持续时间与落地隐匿被锁成因\n触发条件：针对落地隐匿被锁的现象\n机制：凛御银灰（原文简称「银灰」）的反隐只有 1 秒——这是落地隐匿会被锁的原因之一（引文「落地隐秘」为「落地隐匿」同音错字）。",
    "metadata": {
-    "claim": "异格银灰（原文简称「银灰」）技能附带的反隐只有 1 秒——这是落地隐匿会被锁的原因之一（引文「落地隐秘」为「落地隐匿」同音错字）。",
-    "subject": "异格银灰反隐的持续时间与落地隐匿被锁成因",
+    "claim": "凛御银灰（原文简称「银灰」）的反隐只有 1 秒——这是落地隐匿会被锁的原因之一（引文「落地隐秘」为「落地隐匿」同音错字）。",
+    "subject": "凛御银灰反隐的持续时间与落地隐匿被锁成因",
     "condition": "针对落地隐匿被锁的现象",
     "category": "干员机制",
     "scope": "entity_mechanism",
@@ -36831,6 +37581,12 @@
       "transcript_file": null,
       "window_id": "w000956",
       "citation_status": "resolved_qq_span"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「技能附带的」是卡片加上去的，引文只说「银灰的反隐只有1秒」。群聊 w000956 同一窗口讨论的是「把风雪之眼丢上去」「风雪之眼是每0.5秒获得1秒隐匿免疫」，没有说是技能效果。干员名同时改成官方名称凛御银灰。时长不改。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -47375,11 +48131,11 @@
   },
   {
    "id": "qq_expansion:w001530:c01",
-   "text": "涉及对象：隐匿免疫结束时的强制抬手与银灰反隐叠加造成的抽搐\n触发条件：敌方处于反隐（银灰技能）覆盖下、隐匿免疫反复结束与恢复时\n机制：怪抽搐的原理是：隐匿免疫结束时强制抬手，哪怕打断自己已经抬手的攻击；而银灰每 0.5s 挂 1s 的反隐，会反复触发该强制抬手。",
+   "text": "涉及对象：隐匿免疫结束时的强制抬手与银灰反隐叠加造成的抽搐\n触发条件：敌方处于银灰的反隐覆盖下、隐匿免疫反复结束与恢复时\n机制：怪抽搐的原理是：隐匿免疫结束时强制抬手，哪怕打断自己已经抬手的攻击；而银灰每 0.5s 挂 1s 的反隐，会反复触发该强制抬手。",
    "metadata": {
     "claim": "怪抽搐的原理是：隐匿免疫结束时强制抬手，哪怕打断自己已经抬手的攻击；而银灰每 0.5s 挂 1s 的反隐，会反复触发该强制抬手。",
     "subject": "隐匿免疫结束时的强制抬手与银灰反隐叠加造成的抽搐",
-    "condition": "敌方处于反隐（银灰技能）覆盖下、隐匿免疫反复结束与恢复时",
+    "condition": "敌方处于银灰的反隐覆盖下、隐匿免疫反复结束与恢复时",
     "category": "索敌",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -47415,6 +48171,21 @@
       "transcript_file": null,
       "window_id": "w001530",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "在部署的下一帧银灰会创建一个碰撞箱 然后的话这个碰撞箱和敌人的结算顺序还是同帧后结算的 就是说他在部署下一帧挂上反隐",
+      "time": "45:27",
+      "t_start": 2727,
+      "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "条件里的「银灰技能」没有依据。群聊窗口 w001530 只说「银灰每0.5s挂1s的反隐」，没有说来自技能；BV1gpp46QEwe_p2 45:20–45:27、50:18 说银灰的反隐是部署后下一帧创建碰撞箱的光环，不需要开技能。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -49708,11 +50479,11 @@
   },
   {
    "id": "qq_expansion:w000873:c01",
-   "text": "涉及对象：银灰天赋的技力给予方式\n触发条件：银灰在场/部署时为其天赋范围内干员提供技力时\n机制：银灰（风雪之眼）的天赋不是「增加初始技力」，而是在部署后给予技力增加。",
+   "text": "涉及对象：凛御银灰天赋的技力给予方式\n触发条件：凛御银灰在场期间曾位于风雪之眼左侧的部署区干员，下次部署时\n机制：凛御银灰（风雪之眼）的天赋不是「增加初始技力」，而是在部署后给予技力增加。",
    "metadata": {
-    "claim": "银灰（风雪之眼）的天赋不是「增加初始技力」，而是在部署后给予技力增加。",
-    "subject": "银灰天赋的技力给予方式",
-    "condition": "银灰在场/部署时为其天赋范围内干员提供技力时",
+    "claim": "凛御银灰（风雪之眼）的天赋不是「增加初始技力」，而是在部署后给予技力增加。",
+    "subject": "凛御银灰天赋的技力给予方式",
+    "condition": "凛御银灰在场期间曾位于风雪之眼左侧的部署区干员，下次部署时",
     "category": "干员机制",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -49740,6 +50511,21 @@
       "transcript_file": null,
       "window_id": "w000873",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "本身费用要比风雪眼底",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w000873",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "干员名写错。群聊 w000873 同一窗口讨论的是「风雪眼」，即凛御银灰的「风雪之眼」（见 vod_wo_20261226_backlog04_041:c01、w002030:c01），原文简称「银灰」。只改名字。 条件「天赋范围内」没有依据：看的是部署区里是否位于风雪之眼左侧（BV1L4ez6oEcc_p1 1:28:09、1:31:55）。 条件同样补上「在场期间」，并写「下次部署」，不排除第一次部署。 天赋说明见 https://prts.wiki/w/凛御银灰 ：精英2时原文是「初始技力+4，下次再部署时间-20%」，该页注明「初始技力」实际是「于部署时技力」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -49747,11 +50533,11 @@
   },
   {
    "id": "qq_expansion:w000873:c02",
-   "text": "涉及对象：银灰天赋技力加成的触发前置\n触发条件：目标干员在银灰部署后经历过撤退与再部署时\n机制：银灰天赋的技力加成要求被加技力的干员费用低于风雪之眼；另有群友报告，只有按“银灰—小猫”交替再部署才会出现 27 费的小猫仍吃到技力、中途不再部署银灰就吃不到——该现象同窗被复现者本人称为“更像bug”，也有说法称天赋效果是一次性给的，成因未定。",
+   "text": "涉及对象：凛御银灰天赋技力加成的触发前置\n触发条件：目标干员在凛御银灰部署后经历过撤退与再部署时\n机制：凛御银灰天赋的技力加成给的是部署区里位于风雪之眼左侧的干员；部署区按费用排序时，左侧就是费用低于风雪之眼的干员。群友报告，按“银灰—小猫”交替再部署，27 费的小猫也能吃到技力，中途不再部署凛御银灰就吃不到。后来主播用能天使演示了同样的情况并说明成因：凛御银灰不在场时部署区不重新排序，费用已经变高的干员仍留在风雪之眼左侧；凛御银灰再次部署时先加技力、再排序，所以能吃到。",
    "metadata": {
-    "claim": "银灰天赋的技力加成要求被加技力的干员费用低于风雪之眼；另有群友报告，只有按“银灰—小猫”交替再部署才会出现 27 费的小猫仍吃到技力、中途不再部署银灰就吃不到——该现象同窗被复现者本人称为“更像bug”，也有说法称天赋效果是一次性给的，成因未定。",
-    "subject": "银灰天赋技力加成的触发前置",
-    "condition": "目标干员在银灰部署后经历过撤退与再部署时",
+    "claim": "凛御银灰天赋的技力加成给的是部署区里位于风雪之眼左侧的干员；部署区按费用排序时，左侧就是费用低于风雪之眼的干员。群友报告，按“银灰—小猫”交替再部署，27 费的小猫也能吃到技力，中途不再部署凛御银灰就吃不到。后来主播用能天使演示了同样的情况并说明成因：凛御银灰不在场时部署区不重新排序，费用已经变高的干员仍留在风雪之眼左侧；凛御银灰再次部署时先加技力、再排序，所以能吃到。",
+    "subject": "凛御银灰天赋技力加成的触发前置",
+    "condition": "目标干员在凛御银灰部署后经历过撤退与再部署时",
     "category": "干员机制",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -49827,6 +50613,39 @@
       "transcript_file": null,
       "window_id": "w000873",
       "citation_status": "resolved_qq_span"
+     },
+     {
+      "text": "是要先加技力再排序的",
+      "time": "01:28:48",
+      "t_start": 5328,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个时候的能天使仍然在风雪之间 左边序是没有改变的",
+      "time": "01:30:28",
+      "t_start": 5428,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "但是的话他把高费的能天使给拐到了",
+      "time": "01:32:28",
+      "t_start": 5548,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "干员名写错。引文里「本身费用要比风雪眼底」说的是凛御银灰的「风雪之眼」（见 vod_wo_20261226_backlog04_041:c01、w002030:c01），原文简称「银灰」。只改名字。 「要求费用低于风雪之眼」「成因未定」已被后来的录播推翻：BV1L4ez6oEcc_p1（2026-09-20）1:28:48–1:32:28 用能天使演示并说明了成因，看的是在部署区里的位置，不是当前费用。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -85085,11 +85904,11 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_014:c02",
-   "text": "涉及对象：认真的阿咬与第一条浪里悬调之间的出生/刷怪间隔\n触发条件：第二个兵团刚开始的这一波；两只怪出生前存在两条路线和一个牌子；由第一兵团转换到第二兵团\n机制：在第二个兵团刚开始的这一波中，认真的阿咬与第一条浪里悬调出生前有两条路线和一个牌子；两条路线各占两帧、牌子占一帧，合计五帧；再加上第一兵团转换到第二兵团额外多出的一帧，因此两者出生间隔共额外多出六帧。",
+   "text": "涉及对象：认真的阿咬到第二条浪里玄条之间的出生间隔\n触发条件：第二个兵团刚开始的这一波；两条路线排在第一条浪里玄条之前，牌子排在第一条与第二条之间；由第一兵团转换到第二兵团\n机制：在第二个兵团刚开始的这一波中，从认真的阿咬到第二条浪里玄条，出生间隔一共额外多出六帧：认真的阿咬与第一条浪里玄条之间多五帧，来自画面上的两条路线（每条由两段路线预演拼成，每段占一帧，所以一条占两帧），加上第一兵团转换到第二兵团的一帧；第一条与第二条浪里玄条之间多一帧，来自排在中间的一个牌子。",
    "metadata": {
-    "claim": "在第二个兵团刚开始的这一波中，认真的阿咬与第一条浪里悬调出生前有两条路线和一个牌子；两条路线各占两帧、牌子占一帧，合计五帧；再加上第一兵团转换到第二兵团额外多出的一帧，因此两者出生间隔共额外多出六帧。",
-    "subject": "认真的阿咬与第一条浪里悬调之间的出生/刷怪间隔",
-    "condition": "第二个兵团刚开始的这一波；两只怪出生前存在两条路线和一个牌子；由第一兵团转换到第二兵团",
+    "claim": "在第二个兵团刚开始的这一波中，从认真的阿咬到第二条浪里玄条，出生间隔一共额外多出六帧：认真的阿咬与第一条浪里玄条之间多五帧，来自画面上的两条路线（每条由两段路线预演拼成，每段占一帧，所以一条占两帧），加上第一兵团转换到第二兵团的一帧；第一条与第二条浪里玄条之间多一帧，来自排在中间的一个牌子。",
+    "subject": "认真的阿咬到第二条浪里玄条之间的出生间隔",
+    "condition": "第二个兵团刚开始的这一波；两条路线排在第一条浪里玄条之前，牌子排在第一条与第二条之间；由第一兵团转换到第二兵团",
     "category": "帧时序",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -85133,6 +85952,39 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这两个路线在两个怪之前出生 然后加上一个波次之间的间隔 不是兵团之间的间隔 是一共多占五帧",
+      "time": "26:39",
+      "t_start": 1599,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后这俩之间因为多一个牌子而占那个 而占两帧",
+      "time": "26:51",
+      "t_start": 1611,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "只是它是两段拼接出来的东西 这个和这个是两条路线预演",
+      "time": "21:47",
+      "t_start": 1307,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "敌人名是同音误识。BV1cmaa6VEPR_p1 0:23:57 的字幕「浪里悬调」，官方名为「浪里玄条」（prts_entities.json 敌人表有「浪里玄条」，没有「浪里悬调」）。只改名字，帧数不动。 六帧是从认真的阿咬到第二条浪里玄条的合计（23:57）。26:39–26:51 主播看完实际出生顺序后更正：前一段多占五帧，来自两条路线和兵团转换；牌子的一帧在两条浪里玄条之间。原卡片把牌子也算进前一段，和库内 vod_wo_vod_b1_017:c01 矛盾。 一条路线占两帧，是因为画面上的一条由两段路线预演拼成、每段一帧（21:47–22:27），写明后和 vod_wo_vod_b2_162:c01「每条占1帧」不矛盾。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -85171,9 +86023,9 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_017:c01",
-   "text": "涉及对象：路线参与出怪排序的帧时序\n触发条件：两条路线先于两只怪出生，且叠加一个兵团之间的间隔\n机制：在出怪排序中，当两条路线（各占2帧）先于两只怪出生，并叠加一个兵团之间的间隔（1帧）时，合计多占 5 帧；该额外间隔属于兵团之间的间隔，而非波次之间的间隔。",
+   "text": "涉及对象：路线参与出怪排序的帧时序\n触发条件：两条路线先于两只怪出生，且叠加一个兵团之间的间隔\n机制：在出怪排序中，当画面上的两条路线（每条由两段路线预演拼成，每段占1帧，所以一条占2帧）先于两只怪出生，并叠加一个兵团之间的间隔（1帧）时，合计多占 5 帧；该额外间隔属于兵团之间的间隔，而非波次之间的间隔。",
    "metadata": {
-    "claim": "在出怪排序中，当两条路线（各占2帧）先于两只怪出生，并叠加一个兵团之间的间隔（1帧）时，合计多占 5 帧；该额外间隔属于兵团之间的间隔，而非波次之间的间隔。",
+    "claim": "在出怪排序中，当画面上的两条路线（每条由两段路线预演拼成，每段占1帧，所以一条占2帧）先于两只怪出生，并叠加一个兵团之间的间隔（1帧）时，合计多占 5 帧；该额外间隔属于兵团之间的间隔，而非波次之间的间隔。",
     "subject": "路线参与出怪排序的帧时序",
     "condition": "两条路线先于两只怪出生，且叠加一个兵团之间的间隔",
     "category": "帧时序",
@@ -85222,12 +86074,25 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "只是它是两段拼接出来的东西 这个和这个是两条路线预演",
+      "time": "21:47",
+      "t_start": 1307,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "原卡片把波次和兵团写反。BV1cmaa6VEPR_p1 0:26:39「波次之间的间隔 不是兵团之间的间隔」是口误后的自我更正，0:24:11、0:24:39 对同一处转换明说是一兵团到二兵团多一帧，0:30:40 再次确认。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「两条路线各占2帧」没说明画面上的一条路线由两段路线预演拼成、每段一帧（21:47–22:27），和 vod_wo_vod_b2_162:c01「每条占1帧」字面矛盾。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -87717,10 +88582,10 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_069:c01",
-   "text": "涉及对象：惊蛰二技能\n触发条件：高低地块只分为高地和低地两种\n机制：惊蛰二技能文案中的「近战地块」指的是低地。",
+   "text": "涉及对象：司霆惊蛰二技能\n触发条件：高低地块只分为高地和低地两种\n机制：司霆惊蛰二技能文案中的「近战地块」指的是低地。",
    "metadata": {
-    "claim": "惊蛰二技能文案中的「近战地块」指的是低地。",
-    "subject": "惊蛰二技能",
+    "claim": "司霆惊蛰二技能文案中的「近战地块」指的是低地。",
+    "subject": "司霆惊蛰二技能",
     "condition": "高低地块只分为高地和低地两种",
     "category": "地块判定",
     "scope": "entity_mechanism",
@@ -87757,6 +88622,21 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小姨技能描述里这个近战地块和高台到底是啥",
+      "time": "01:16:20",
+      "t_start": 4580,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「惊蛰」和「司霆惊蛰」是两名干员，这里说的是后者。BV1cmaa6VEPR_p1 1:16:20–1:16:42 先提出「小姨技能描述里这个近战地块和高台到底是啥」并说「以小姨为引」，1:21:36 回答时简称「惊蛰」；「小姨」是司霆惊蛰的别名（prts_entities.json）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -87764,10 +88644,10 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_069:c02",
-   "text": "涉及对象：惊蛰三技能\n触发条件：高低地块只分为高地和低地两种\n机制：惊蛰三技能对应的是高地。",
+   "text": "涉及对象：司霆惊蛰三技能\n触发条件：高低地块只分为高地和低地两种\n机制：司霆惊蛰三技能对应的是高地。",
    "metadata": {
-    "claim": "惊蛰三技能对应的是高地。",
-    "subject": "惊蛰三技能",
+    "claim": "司霆惊蛰三技能对应的是高地。",
+    "subject": "司霆惊蛰三技能",
     "condition": "高低地块只分为高地和低地两种",
     "category": "地块判定",
     "scope": "entity_mechanism",
@@ -87804,6 +88684,21 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小姨技能描述里这个近战地块和高台到底是啥",
+      "time": "01:16:20",
+      "t_start": 4580,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「惊蛰」和「司霆惊蛰」是两名干员，这里说的是后者。BV1cmaa6VEPR_p1 1:16:20–1:16:42 先提出「小姨技能描述里这个近战地块和高台到底是啥」并说「以小姨为引」，1:21:36 回答时简称「惊蛰」；「小姨」是司霆惊蛰的别名（prts_entities.json）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -90683,11 +91578,11 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_124:c01",
-   "text": "涉及对象：娜斯提PV演示中的技能装置\n触发条件：在娜斯提PV演示中装置以斜向贴合敌人的方式移动时\n机制：娜斯提PV演示中出现的技能装置不能改变敌人的寻路路径；其表现是装置以斜向贴合敌人的方式移动，而这种形态不符合改路径机制应有的表现。",
+   "text": "涉及对象：娜斯提PV演示中的技能装置\n触发条件：在娜斯提PV演示中敌人斜着贴着装置走过时\n机制：娜斯提PV演示中出现的技能装置不能改变敌人的寻路路径；其表现是敌人（狗）斜着贴着装置走过去，而这种走法不符合改路径机制应有的表现。",
    "metadata": {
-    "claim": "娜斯提PV演示中出现的技能装置不能改变敌人的寻路路径；其表现是装置以斜向贴合敌人的方式移动，而这种形态不符合改路径机制应有的表现。",
+    "claim": "娜斯提PV演示中出现的技能装置不能改变敌人的寻路路径；其表现是敌人（狗）斜着贴着装置走过去，而这种走法不符合改路径机制应有的表现。",
     "subject": "娜斯提PV演示中的技能装置",
-    "condition": "在娜斯提PV演示中装置以斜向贴合敌人的方式移动时",
+    "condition": "在娜斯提PV演示中敌人斜着贴着装置走过时",
     "category": "寻路",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -90723,6 +91618,39 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里你看会在看见这个狗 这个狗是这样斜着过来的",
+      "time": "02:58:09",
+      "t_start": 10689,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那么这里实际上在寻路上对角格是不连通的 这里是有一个障碍的",
+      "time": "02:58:40",
+      "t_start": 10720,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "正因为这个高台他没有阻挡前进的主力 所以开通了全部从上面过来的这个狗子",
+      "time": "02:59:14",
+      "t_start": 10754,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "把走动的主体写反了，斜着贴过去的是敌人，不是装置。BV1cmaa6VEPR_p2 0:04:13 只说「这样斜着贴着他过去」，没有点名；主播上线前分析同一段PV时说得很清楚：BV19N28BWEcV_p1 2:58:09「这个狗是这样斜着过来的」，2:58:40–2:59:14 解释装置若是障碍物，对角格就不连通，狗不会这样斜着过来。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -90979,14 +91907,14 @@
   },
   {
    "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_134:c01",
-   "text": "涉及对象：涤墨关卡中由可部署地面生成的高台装置\n触发条件：在涤墨关卡中，可部署地面生成高台装置时\n机制：涤墨的可部署地面会生成高台装置，高台装置全场最多存在一个。",
+   "text": "涉及对象：娜斯提三技能生成的高台装置\n触发条件：娜斯提携带三技能并部署装置时\n机制：娜斯提三技能的装置会在其前方可部署地面生成高台装置，高台装置全场最多存在一个。",
    "metadata": {
-    "claim": "涤墨的可部署地面会生成高台装置，高台装置全场最多存在一个。",
-    "subject": "涤墨关卡中由可部署地面生成的高台装置",
-    "condition": "在涤墨关卡中，可部署地面生成高台装置时",
+    "claim": "娜斯提三技能的装置会在其前方可部署地面生成高台装置，高台装置全场最多存在一个。",
+    "subject": "娜斯提三技能生成的高台装置",
+    "condition": "娜斯提携带三技能并部署装置时",
     "category": "装置限制",
-    "scope": "instance",
-    "scope_zh": "单次实例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
     "source_layer": "官方AI字幕",
     "track": "vod_official",
     "review_status": "agent_verified",
@@ -91011,6 +91939,39 @@
       "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能七角D携带此技能时 装置可建造并升级",
+      "time": "14:16",
+      "t_start": 856,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "一个可以放置远程干员 并为其提供增益的特殊高台装置 部署时为小工程师形态 会在其前方可部署地面 生成高台装置",
+      "time": "14:24",
+      "t_start": 864,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "高台装置全场最多存在一个",
+      "time": "01:10",
+      "t_start": 70,
+      "transcript_file": "transcripts_txt/BV19N28BWEcV_p1_34484781137.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "张冠李戴：这句是娜斯提三技能的说明，不是涤墨关卡的机制。BV1cmaa6VEPR_p2 0:12:56 提到涤墨，是在举「干员自带障碍物会破坏哪些图的设计」的例子，0:13:07 念的是技能文案，0:13:22 接着说「涤墨也差不多 如果直接就可以封一边的话」；同一句文案在 BV19N28BWEcV_p1 0:01:10、0:14:16–0:14:30 念娜斯提三技能时逐字出现。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -92217,9 +93178,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_019:c02",
-   "text": "涉及对象：失与得节点的SR零件交换机制\n触发条件：使用SR零件进行交换\n机制：在失与得节点用SR零件交换时，可以换出5个SR零件，并有概率换出涂装概念体、服装概念体、喷气背包这三种物品。",
+   "text": "涉及对象：失与得节点的SR零件交换机制\n触发条件：使用SR零件进行交换\n机制：在失与得节点用SR零件交换时，可以换出5个SR零件，并有概率换出喷气背包或三种涂装概念体。",
    "metadata": {
-    "claim": "在失与得节点用SR零件交换时，可以换出5个SR零件，并有概率换出涂装概念体、服装概念体、喷气背包这三种物品。",
+    "claim": "在失与得节点用SR零件交换时，可以换出5个SR零件，并有概率换出喷气背包或三种涂装概念体。",
     "subject": "失与得节点的SR零件交换机制",
     "condition": "使用SR零件进行交换",
     "category": "事件机制/掉落机制",
@@ -92260,6 +93221,10 @@
      {
       "date": "2026-12-26",
       "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:01:06-1:01:21 旁白讲失与得的交换规则，主播未接话。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "原文（1:01:21）是「三种涂装概念体 服装概念体 喷气背包」，「服装概念体」是「涂装概念体」的重复听写，「三种」修饰的是涂装概念体（PRTS 引擎配件目录正好有三种涂装）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -93604,11 +94569,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
-   "text": "涉及对象：险路尽头节点\n触发条件：萨卡兹肉鸽（黑流树海）地图生成\n机制：在萨卡兹肉鸽（黑流树海）地图生成中，险路尽头节点只会出现在第1、2、4层；其中第1层有1到2个，第2层固定为2个，第4层为3个。",
+   "text": "涉及对象：险路尽头节点\n触发条件：黑流树海地图生成\n机制：在黑流树海地图生成中，险路尽头节点只会出现在第1、2、4层；其中第1层有1到2个，第2层固定为2个，第4层为3个。",
    "metadata": {
-    "claim": "在萨卡兹肉鸽（黑流树海）地图生成中，险路尽头节点只会出现在第1、2、4层；其中第1层有1到2个，第2层固定为2个，第4层为3个。",
+    "claim": "在黑流树海地图生成中，险路尽头节点只会出现在第1、2、4层；其中第1层有1到2个，第2层固定为2个，第4层为3个。",
     "subject": "险路尽头节点",
-    "condition": "萨卡兹肉鸽（黑流树海）地图生成",
+    "condition": "黑流树海地图生成",
     "category": "地图生成",
     "scope": "universal",
     "scope_zh": "通用",
@@ -93651,6 +94616,10 @@
      {
       "date": "2026-12-26",
       "reason": "「显露尽头」是听写错字，官方名是「险路尽头」（PRTS 词条）。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "引文前后（1:35:37–1:36:47）说的是黑流树海，没有提到萨卡兹肉鸽，两者是不同的集成战略主题。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -93758,10 +94727,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_037:c01",
-   "text": "涉及对象：巨人摇篮、迪斯科狂热、已知浩劫、孤立石林（四种石托邦）\n触发条件：位于树洞内\n机制：在树洞中，巨人摇篮、迪斯科狂热、已知浩劫、孤立石林这四种石托邦只会在四种地图构型中随机生成，这四种构型分别是一字形、中字形、三角形和田字形。",
+   "text": "涉及对象：巨人摇篮、迪斯科狂热、已知浩劫、孤立石林（四种乌托邦）\n触发条件：位于树洞内\n机制：在树洞中，巨人摇篮、迪斯科狂热、已知浩劫、孤立石林这四种乌托邦只会在四种地图构型中随机生成，这四种构型分别是一字形、中字形、三角形和田字形。",
    "metadata": {
-    "claim": "在树洞中，巨人摇篮、迪斯科狂热、已知浩劫、孤立石林这四种石托邦只会在四种地图构型中随机生成，这四种构型分别是一字形、中字形、三角形和田字形。",
-    "subject": "巨人摇篮、迪斯科狂热、已知浩劫、孤立石林（四种石托邦）",
+    "claim": "在树洞中，巨人摇篮、迪斯科狂热、已知浩劫、孤立石林这四种乌托邦只会在四种地图构型中随机生成，这四种构型分别是一字形、中字形、三角形和田字形。",
+    "subject": "巨人摇篮、迪斯科狂热、已知浩劫、孤立石林（四种乌托邦）",
     "condition": "位于树洞内",
     "category": "机制类别/地图生成",
     "scope": "entity_mechanism",
@@ -93805,6 +94774,10 @@
      {
       "date": "2026-12-26",
       "reason": "「异知浩劫」是听写错字，官方名是「已知浩劫」（PRTS 词条）。 「孤立异石林」是听写错字，官方名是「孤立石林」（PRTS 词条）。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "原文（1:37:37）说的是「这四种乌托邦」，「石托邦」（实托邦）是另一类理想域，写错了类别。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -94896,11 +95869,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c01",
-   "text": "涉及对象：萨米洛格模式普通/紧急作战节点的秘文掉落\n触发条件：萨米洛格对应集成战略模式；按普通作战/紧急作战节点区分\n机制：在萨米洛格（逐字稿称法，指对应集成战略模式）中，普通作战的秘文掉率为40%，紧急作战为80%；紧急作战有概率将秘文掉率提升到100%。",
+   "text": "涉及对象：萨米密文板与界园通宝在普通/紧急作战节点的掉率\n触发条件：按集成战略主题（萨米、界园）和普通作战/紧急作战节点区分\n机制：萨米集成战略中，普通作战掉落密文板的概率为40%，紧急作战为80%；界园集成战略中，紧急作战掉落通宝的概率为100%，普通作战只有紧急作战的一半。",
    "metadata": {
-    "claim": "在萨米洛格（逐字稿称法，指对应集成战略模式）中，普通作战的秘文掉率为40%，紧急作战为80%；紧急作战有概率将秘文掉率提升到100%。",
-    "subject": "萨米洛格模式普通/紧急作战节点的秘文掉落",
-    "condition": "萨米洛格对应集成战略模式；按普通作战/紧急作战节点区分",
+    "claim": "萨米集成战略中，普通作战掉落密文板的概率为40%，紧急作战为80%；界园集成战略中，紧急作战掉落通宝的概率为100%，普通作战只有紧急作战的一半。",
+    "subject": "萨米密文板与界园通宝在普通/紧急作战节点的掉率",
+    "condition": "按集成战略主题（萨米、界园）和普通作战/紧急作战节点区分",
     "category": "资源掉落/节点收益",
     "scope": "universal",
     "scope_zh": "通用",
@@ -94928,6 +95901,15 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在晋源紧急作战调通有概率上升到100% 但普通的待遇只有几级一半",
+      "time": "01:49:20",
+      "t_start": 6560,
+      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "attribution": {
@@ -94939,6 +95921,10 @@
      {
       "date": "2026-12-26",
       "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:15-1:49:20 旁白作往期对比，主播未就此表态。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "100%说的是界园紧急作战掉通宝（字幕「晋源」「通有」），不是萨米的密文板（1:49:15–1:49:20）。按读音和上下文判断，没有核听原片。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -95590,10 +96576,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c02",
-   "text": "涉及对象：误入奇境事件中的事件类型出现层数（诗意的洞、源石之城、消耗螺旋）\n触发条件：在误入奇境事件池中，按事件类型出现层数判定\n机制：在误入奇境事件中，诗意的洞只会在第三层出现，不会在第四层和第五层出现；源石之城和消耗螺旋只会在第四层出现。",
+   "text": "涉及对象：误入奇境事件中的事件类型出现层数（失与得、源石之城、消耗螺旋）\n触发条件：在误入奇境事件池中，按事件类型出现层数判定\n机制：在误入奇境事件中，失与得只会在第三层出现，不会在第四层和第五层出现；源石之城和消耗螺旋只会在第四层出现。",
    "metadata": {
-    "claim": "在误入奇境事件中，诗意的洞只会在第三层出现，不会在第四层和第五层出现；源石之城和消耗螺旋只会在第四层出现。",
-    "subject": "误入奇境事件中的事件类型出现层数（诗意的洞、源石之城、消耗螺旋）",
+    "claim": "在误入奇境事件中，失与得只会在第三层出现，不会在第四层和第五层出现；源石之城和消耗螺旋只会在第四层出现。",
+    "subject": "误入奇境事件中的事件类型出现层数（失与得、源石之城、消耗螺旋）",
     "condition": "在误入奇境事件池中，按事件类型出现层数判定",
     "category": "地图生成/节点构造",
     "scope": "universal",
@@ -95622,6 +96608,15 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "追溯本源是失与得",
+      "time": "01:31:41",
+      "t_start": 5501,
+      "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "attribution": {
@@ -95637,6 +96632,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：「原石之城」应为「源石之城」。原文 BV1PJeF6FETX_p1 1:51:48 字幕写「原石之城」。prts_entities.json 里「源石」有数十条（源石虫、源石冰晶等），「原石」一条也没有；同场 1:31:09 字幕把货币写作「源石锭」；glossary.json 有词条「源石之城」。节点名本身不在实体表里。引文不动。 节点的官方名是「误入奇境」（PRTS），「误入其境」是听写错字；同一录播 BV1PJeF6FETX_p1 1:51:43 重复同一句时字幕就写作「误入奇境」。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「诗意的洞」不是树洞的名称，是「失与得」的听写错字：同一录播 1:31:41 说「追溯本源是失与得」。按读音和同场列举判断，没有核听原片。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -101263,11 +102262,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_141:c01",
-   "text": "涉及对象：乌尔比安的传送机制\n触发条件：乌尔比安技能触发传送效果时\n机制：乌尔比安技能的传送落点分布机制为：在以目标格子为中心的边长0.9格正方形内，去除中间宽度0.6格的十字形区域后，落点在四角剩余的四个边长0.15格的小正方形区域内按面积均匀（即等概率）随机分布。",
+   "text": "涉及对象：余的传送机制\n触发条件：余技能触发传送效果时\n机制：余技能的传送落点分布机制为：在以目标格子为中心的边长0.9格正方形内，去除中间宽度0.6格的十字形区域后，落点在四角剩余的四个边长0.15格的小正方形区域内按面积均匀（即等概率）随机分布。",
    "metadata": {
-    "claim": "乌尔比安技能的传送落点分布机制为：在以目标格子为中心的边长0.9格正方形内，去除中间宽度0.6格的十字形区域后，落点在四角剩余的四个边长0.15格的小正方形区域内按面积均匀（即等概率）随机分布。",
-    "subject": "乌尔比安的传送机制",
-    "condition": "乌尔比安技能触发传送效果时",
+    "claim": "余技能的传送落点分布机制为：在以目标格子为中心的边长0.9格正方形内，去除中间宽度0.6格的十字形区域后，落点在四角剩余的四个边长0.15格的小正方形区域内按面积均匀（即等概率）随机分布。",
+    "subject": "余的传送机制",
+    "condition": "余技能触发传送效果时",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -101303,6 +102302,30 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就比如说黍鱼珊比这种传送对吧",
+      "time": "05:10",
+      "t_start": 310,
+      "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "鱼时装的时候又写了一个免疫余传 然后并且写鱼的传送在检测到黍的时候是失效的",
+      "time": "01:42:58",
+      "t_start": 6178,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「鱼」是干员「余」的同音误识，不是乌尔比安。BV1GVeb6dEVw_p3 0:05:10 列的干员传送是「黍鱼珊比」，全场没有提到乌尔比安；BV1jd3m68E6f_p1 1:42:58 说「鱼」实装时新写了「免疫余传」，写明「鱼的传送」就是余传。落点数值与 0:06:13–0:08:34 一致，不改。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -101310,11 +102333,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_142:c01",
-   "text": "涉及对象：珊比的传送\n触发条件：珊比处于所属格内时\n机制：珊比的传送以格判为基础；当珊比处于所属格内时，其传送的单帧位移量为 0.8÷30，约 0.026 格。",
+   "text": "涉及对象：珊比的传送\n触发条件：敌人的所属格在珊比的传送带上时\n机制：珊比的传送以格判为基础；当敌人的所属格在珊比的传送带上时，其被传送的单帧位移量为 0.8÷30，约 0.026 格。",
    "metadata": {
-    "claim": "珊比的传送以格判为基础；当珊比处于所属格内时，其传送的单帧位移量为 0.8÷30，约 0.026 格。",
+    "claim": "珊比的传送以格判为基础；当敌人的所属格在珊比的传送带上时，其被传送的单帧位移量为 0.8÷30，约 0.026 格。",
     "subject": "珊比的传送",
-    "condition": "珊比处于所属格内时",
+    "condition": "敌人的所属格在珊比的传送带上时",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -101342,6 +102365,39 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "珊比是根据什么进行传送的 珊比是根据所属格进行传送的",
+      "time": "01:53:20",
+      "t_start": 6800,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "珊比判定他还在这个格所属 然后的话把它向上拉",
+      "time": "01:56:21",
+      "t_start": 6981,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "珊比的传送带是怎么实现的\n对传送带上的敌人每帧传送0.8/30格吗[图片]",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001424",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "所属格的主体写错了，判定的是敌人的所属格，不是珊比自己的。BV1GVeb6dEVw_p3 0:10:02 只说「在这个所属格的时候」，没有说是珊比；BV14y8269EbS_p2 1:53:20–1:56:21 演示时说的是「珊比判定他（狗）还在这个格所属，然后把它向上拉」，群聊 w001424 也说是对传送带上的敌人每帧传送 0.8/30 格。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -103936,11 +104992,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_182:c01",
-   "text": "涉及对象：宝藏钱箱（包含召唤怪物的特殊宝箱）\n触发条件：使用障碍物将其所有可行进寻路路径完全封死\n机制：在萨米集成战略关卡「背山面水」中，若在宝藏钱箱周围使用障碍物将其完全封死，钱箱将不会被激活行动（被召唤的敌人不激活移动且击倒后不掉落10源石锭，仅有保底1源石锭）。",
+   "text": "涉及对象：宝藏钱箱\n触发条件：用三个箱子把宝藏钱箱封住\n机制：在界园集成战略关卡「背山面水」中，用三个箱子把宝藏钱箱封住后，钱箱到蓝门的寻路距离超过1000，被判为不可达，不会激活，也不会召唤出怪，因此拿不到10源石锭；击倒钱箱本身只有保底的1源石锭。",
    "metadata": {
-    "claim": "在萨米集成战略关卡「背山面水」中，若在宝藏钱箱周围使用障碍物将其完全封死，钱箱将不会被激活行动（被召唤的敌人不激活移动且击倒后不掉落10源石锭，仅有保底1源石锭）。",
-    "subject": "宝藏钱箱（包含召唤怪物的特殊宝箱）",
-    "condition": "使用障碍物将其所有可行进寻路路径完全封死",
+    "claim": "在界园集成战略关卡「背山面水」中，用三个箱子把宝藏钱箱封住后，钱箱到蓝门的寻路距离超过1000，被判为不可达，不会激活，也不会召唤出怪，因此拿不到10源石锭；击倒钱箱本身只有保底的1源石锭。",
+    "subject": "宝藏钱箱",
+    "condition": "用三个箱子把宝藏钱箱封住",
     "category": "寻路",
     "scope": "instance",
     "scope_zh": "单次实例",
@@ -103968,6 +105024,30 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "封了三个箱子之后 他的巡逻距离超过1000了 然后导致他到蓝门不可达",
+      "time": "01:36:09",
+      "t_start": 5769,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "如果他不召唤这个怪的话 就没有那十源石锭 这个箱子杀了只有一元石",
+      "time": "01:36:33",
+      "t_start": 5793,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "原话是「界园三层」「背山面水」（BV1L4ez6oEcc_p1 26:27–26:55），整个分 P 没有提到萨米；与库内几张「界园钱箱」卡片统一。 封住后钱箱没有激活、没有召唤出怪，1源石锭是钱箱自己的保底（28:44、1:36:33）；原因是寻路距离超过1000，不是路被完全封死（29:30–29:42、1:36:09）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -106063,11 +107143,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_229:c01",
-   "text": "涉及对象：银灰的天赋机制（风雪之眼）部署区排序\n触发条件：银灰在场且部署区进行费用排序时\n机制：银灰在场时，风雪之眼对部署区卡牌按费用进行排序，且属于同值不交换的稳定排序：费用相同的干员在排序后保持其原始相对顺序不变。",
+   "text": "涉及对象：凛御银灰的天赋机制（风雪之眼）部署区排序\n触发条件：凛御银灰在场且部署区进行费用排序时\n机制：凛御银灰在场时，风雪之眼对部署区卡牌按费用进行排序，且属于同值不交换的稳定排序：费用相同的干员在排序后保持其原始相对顺序不变。",
    "metadata": {
-    "claim": "银灰在场时，风雪之眼对部署区卡牌按费用进行排序，且属于同值不交换的稳定排序：费用相同的干员在排序后保持其原始相对顺序不变。",
-    "subject": "银灰的天赋机制（风雪之眼）部署区排序",
-    "condition": "银灰在场且部署区进行费用排序时",
+    "claim": "凛御银灰在场时，风雪之眼对部署区卡牌按费用进行排序，且属于同值不交换的稳定排序：费用相同的干员在排序后保持其原始相对顺序不变。",
+    "subject": "凛御银灰的天赋机制（风雪之眼）部署区排序",
+    "condition": "凛御银灰在场且部署区进行费用排序时",
     "category": "部署区排序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -106095,6 +107175,21 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰的描述是在场时向部署区中加入风雪之眼",
+      "time": "01:28:09",
+      "t_start": 5289,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「风雪之眼」是凛御银灰的，不是银灰的；两人在 prts_entities.json 里是两名干员。主播在 BV1L4ez6oEcc_p1 1:28:09 念的描述是「在场时向部署区中加入风雪之眼」，口头简称「银灰」；库内 vod_wo_20261226_backlog04_041:c01 和 w002030:c01 也都写明风雪之眼属于凛御银灰。只改名字，机制不动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -106102,11 +107197,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_230:c01",
-   "text": "涉及对象：银灰在场期间的风雪之眼排序机制\n触发条件：银灰在场，且部署区费用发生变化\n机制：银灰在场期间，部署区每发生一次费用变化，风雪之眼就会对部署区重新排序一次。",
+   "text": "涉及对象：凛御银灰在场期间的风雪之眼排序机制\n触发条件：凛御银灰在场，且部署区费用发生变化\n机制：凛御银灰在场期间，部署区每发生一次费用变化，风雪之眼就会对部署区重新排序一次。",
    "metadata": {
-    "claim": "银灰在场期间，部署区每发生一次费用变化，风雪之眼就会对部署区重新排序一次。",
-    "subject": "银灰在场期间的风雪之眼排序机制",
-    "condition": "银灰在场，且部署区费用发生变化",
+    "claim": "凛御银灰在场期间，部署区每发生一次费用变化，风雪之眼就会对部署区重新排序一次。",
+    "subject": "凛御银灰在场期间的风雪之眼排序机制",
+    "condition": "凛御银灰在场，且部署区费用发生变化",
     "category": "触发条件/时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -106134,6 +107229,21 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰的描述是在场时向部署区中加入风雪之眼",
+      "time": "01:28:09",
+      "t_start": 5289,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「风雪之眼」是凛御银灰的，不是银灰的；两人在 prts_entities.json 里是两名干员。主播在 BV1L4ez6oEcc_p1 1:28:09 念的描述是「在场时向部署区中加入风雪之眼」，口头简称「银灰」；库内 vod_wo_20261226_backlog04_041:c01 和 w002030:c01 也都写明风雪之眼属于凛御银灰。只改名字，机制不动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -106141,11 +107251,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_230:c02",
-   "text": "涉及对象：银灰不在场时的部署区卡片位置与排序\n触发条件：银灰不在场\n机制：银灰不在场时，部署区卡片的位置和排序固定不变，费用的增长不会改变固定的原始序。",
+   "text": "涉及对象：凛御银灰不在场时的部署区卡片位置与排序\n触发条件：凛御银灰不在场\n机制：凛御银灰不在场时，部署区卡片的位置和排序固定不变，费用的增长不会改变固定的原始序。",
    "metadata": {
-    "claim": "银灰不在场时，部署区卡片的位置和排序固定不变，费用的增长不会改变固定的原始序。",
-    "subject": "银灰不在场时的部署区卡片位置与排序",
-    "condition": "银灰不在场",
+    "claim": "凛御银灰不在场时，部署区卡片的位置和排序固定不变，费用的增长不会改变固定的原始序。",
+    "subject": "凛御银灰不在场时的部署区卡片位置与排序",
+    "condition": "凛御银灰不在场",
     "category": "触发条件/时序",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -106173,6 +107283,21 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰的描述是在场时向部署区中加入风雪之眼",
+      "time": "01:28:09",
+      "t_start": 5289,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「风雪之眼」是凛御银灰的，不是银灰的；两人在 prts_entities.json 里是两名干员。主播在 BV1L4ez6oEcc_p1 1:28:09 念的描述是「在场时向部署区中加入风雪之眼」，口头简称「银灰」；库内 vod_wo_20261226_backlog04_041:c01 和 w002030:c01 也都写明风雪之眼属于凛御银灰。只改名字，机制不动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -106180,11 +107305,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_231:c01",
-   "text": "涉及对象：风雪之眼机制\n触发条件：部署区干员有任意一瞬间位于风雪之眼左侧\n机制：异格银灰（初雪/银灰等体系装置）的风雪之眼加技力与减再部署机制判定规则为：部署区干员只要有任何一瞬间位于风雪之眼左侧，就会使其下次部署获得初始技力增加4点，且再部署时间减少20秒；即使后续排序被换至右侧，只要曾经位于左侧该效果依然生效。",
+   "text": "涉及对象：凛御银灰的风雪之眼机制\n触发条件：凛御银灰在场期间（包括刚部署、还没重新排序的那一瞬间），部署区干员有任意一瞬间位于风雪之眼左侧；4点和20%是精英2、没有升到X模组2级时的数值\n机制：凛御银灰的风雪之眼加技力与减再部署机制判定规则为：凛御银灰在场期间，部署区干员只要有任何一瞬间位于风雪之眼左侧，就会使其下次部署时多4点技力（天赋说明写作「初始技力」），且再部署时间减少20%；即使后续排序被换至右侧，只要在凛御银灰在场期间曾经位于左侧，该效果依然生效。",
    "metadata": {
-    "claim": "异格银灰（初雪/银灰等体系装置）的风雪之眼加技力与减再部署机制判定规则为：部署区干员只要有任何一瞬间位于风雪之眼左侧，就会使其下次部署获得初始技力增加4点，且再部署时间减少20秒；即使后续排序被换至右侧，只要曾经位于左侧该效果依然生效。",
-    "subject": "风雪之眼机制",
-    "condition": "部署区干员有任意一瞬间位于风雪之眼左侧",
+    "claim": "凛御银灰的风雪之眼加技力与减再部署机制判定规则为：凛御银灰在场期间，部署区干员只要有任何一瞬间位于风雪之眼左侧，就会使其下次部署时多4点技力（天赋说明写作「初始技力」），且再部署时间减少20%；即使后续排序被换至右侧，只要在凛御银灰在场期间曾经位于左侧，该效果依然生效。",
+    "subject": "凛御银灰的风雪之眼机制",
+    "condition": "凛御银灰在场期间（包括刚部署、还没重新排序的那一瞬间），部署区干员有任意一瞬间位于风雪之眼左侧；4点和20%是精英2、没有升到X模组2级时的数值",
     "category": "状态效果/技力",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -106212,6 +107337,48 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰的描述是在场时向部署区中加入风雪之眼",
+      "time": "01:28:09",
+      "t_start": 5289,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为什么银灰那个就是他乘完之后还要取整的",
+      "time": "03:33:50",
+      "t_start": 12830,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他不在场的时候都不应该能Q吃到Buff",
+      "time": "01:28:25",
+      "t_start": 5305,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "任何一瞬间 并且当且仅当银灰在场时",
+      "time": "01:31:55",
+      "t_start": 5515,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「风雪之眼」是凛御银灰的，不是银灰的；两人在 prts_entities.json 里是两名干员。主播在 BV1L4ez6oEcc_p1 1:28:09 念的描述是「在场时向部署区中加入风雪之眼」，口头简称「银灰」；库内 vod_wo_20261226_backlog04_041:c01 和 w002030:c01 也都写明风雪之眼属于凛御银灰。原文没有「初雪/银灰等体系装置」这种说法，删去。1:31:45–1:31:55 的规则和数值不改。 「减少20秒」的单位没有依据：1:31:55 只说「再部署时间减20」；BV1yaFXz3EYN_p1 3:33:38–3:33:50 说银灰的减再部署是相乘后再取整，不是减秒数，PRTS 的天赋说明也是 -20%。「初始技力」是天赋说明的写法，实际在部署时给，见 qq_expansion:w000873:c01，两张卡片的说法因此统一。 补上前提：只有凛御银灰在场期间（含刚部署、还没重新排序的一瞬间）才算（1:28:25、1:31:55），否则和 qq_expansion:w000873:c02「中途不再部署就吃不到」矛盾。 天赋说明见 https://prts.wiki/w/凛御银灰 ：精英2时原文是「初始技力+4，下次再部署时间-20%」，该页注明「初始技力」实际是「于部署时技力」。升到X模组2级以后再部署时间减少25%，条件里写明数值的前提。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -106219,11 +107386,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_232:c02",
-   "text": "涉及对象：银灰（风雪之眼机制）与部署区排序/技力加成\n触发条件：干员相对顺序位于风雪之眼左侧，且在银灰离场后重新回手并在银灰再部署时结算\n机制：银灰部署时风雪之眼在排序前后均会向其左侧的干员赋予技力增益；当银灰不在场时，部署区卡片相对顺序保持不变，因此干员在银灰撤退后回手仍保留在风雪之眼左侧的相对顺序，再次部署银灰时依然能在排序前判定吃到技力增益。",
+   "text": "涉及对象：凛御银灰（风雪之眼机制）与部署区排序/技力加成\n触发条件：干员相对顺序位于风雪之眼左侧，且在凛御银灰离场后重新回手并在凛御银灰再部署时结算\n机制：凛御银灰部署时风雪之眼在排序前后均会向其左侧的干员赋予技力增益；当凛御银灰不在场时，部署区卡片相对顺序保持不变，因此干员在凛御银灰撤退后回手仍保留在风雪之眼左侧的相对顺序，再次部署凛御银灰时依然能在排序前判定吃到技力增益。",
    "metadata": {
-    "claim": "银灰部署时风雪之眼在排序前后均会向其左侧的干员赋予技力增益；当银灰不在场时，部署区卡片相对顺序保持不变，因此干员在银灰撤退后回手仍保留在风雪之眼左侧的相对顺序，再次部署银灰时依然能在排序前判定吃到技力增益。",
-    "subject": "银灰（风雪之眼机制）与部署区排序/技力加成",
-    "condition": "干员相对顺序位于风雪之眼左侧，且在银灰离场后重新回手并在银灰再部署时结算",
+    "claim": "凛御银灰部署时风雪之眼在排序前后均会向其左侧的干员赋予技力增益；当凛御银灰不在场时，部署区卡片相对顺序保持不变，因此干员在凛御银灰撤退后回手仍保留在风雪之眼左侧的相对顺序，再次部署凛御银灰时依然能在排序前判定吃到技力增益。",
+    "subject": "凛御银灰（风雪之眼机制）与部署区排序/技力加成",
+    "condition": "干员相对顺序位于风雪之眼左侧，且在凛御银灰离场后重新回手并在凛御银灰再部署时结算",
     "category": "部署区排序/加技力",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -106259,6 +107426,21 @@
       "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "银灰的描述是在场时向部署区中加入风雪之眼",
+      "time": "01:28:09",
+      "t_start": 5289,
+      "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「风雪之眼」是凛御银灰的，不是银灰的；两人在 prts_entities.json 里是两名干员。主播在 BV1L4ez6oEcc_p1 1:28:09 念的描述是「在场时向部署区中加入风雪之眼」，口头简称「银灰」；库内 vod_wo_20261226_backlog04_041:c01 和 w002030:c01 也都写明风雪之眼属于凛御银灰。只改名字，机制不动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -113005,11 +114187,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_400:c01",
-   "text": "涉及对象：克莱门莎的二技能单次攻击伤害\n触发条件：克莱门莎开启二技能后，单次攻击造成伤害并结算时\n机制：克莱门莎二技能的单次攻击伤害计算中包含1.35倍的加成乘区",
+   "text": "涉及对象：克莱门莎的二技能单次攻击伤害\n触发条件：克莱门莎开启二技能后，单次攻击触发第一天赋并结算伤害时\n机制：克莱门莎二技能的单次攻击触发第一天赋时，伤害里会多乘第一天赋的1.35倍。",
    "metadata": {
-    "claim": "克莱门莎二技能的单次攻击伤害计算中包含1.35倍的加成乘区",
+    "claim": "克莱门莎二技能的单次攻击触发第一天赋时，伤害里会多乘第一天赋的1.35倍。",
     "subject": "克莱门莎的二技能单次攻击伤害",
-    "condition": "克莱门莎开启二技能后，单次攻击造成伤害并结算时",
+    "condition": "克莱门莎开启二技能后，单次攻击触发第一天赋并结算伤害时",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -113043,6 +114225,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "1.35倍是第一天赋的倍率（库内 vod_wo_vod_b2_391:c01），触发时才有：BV1BCpw6cENH_p1 55:57–56:25 看伤害数字时也是逐次判断有没有触发。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -114787,11 +115973,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_472:c01",
-   "text": "涉及对象：克莱门莎技能三「与海为敌」造成的物理伤害\n触发条件：克莱门莎开启技能三「与海为敌」并造成物理伤害时\n机制：克莱门莎技能三「与海为敌」造成的物理伤害会受克莱门莎第一天赋的影响。",
+   "text": "涉及对象：克莱门莎二技能漩涡造成的物理伤害\n触发条件：克莱门莎二技能的漩涡存在期间\n机制：克莱门莎二技能「风暴潮」的漩涡造成的物理伤害会受克莱门莎第一天赋的影响。",
    "metadata": {
-    "claim": "克莱门莎技能三「与海为敌」造成的物理伤害会受克莱门莎第一天赋的影响。",
-    "subject": "克莱门莎技能三「与海为敌」造成的物理伤害",
-    "condition": "克莱门莎开启技能三「与海为敌」并造成物理伤害时",
+    "claim": "克莱门莎二技能「风暴潮」的漩涡造成的物理伤害会受克莱门莎第一天赋的影响。",
+    "subject": "克莱门莎二技能漩涡造成的物理伤害",
+    "condition": "克莱门莎二技能的漩涡存在期间",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -114811,12 +115997,25 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p3_42516023078.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "漩涡造成的物理伤害也会受到第一天赋的影响 技能三与海为敌",
+      "time": "04:01",
+      "t_start": 241,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "引文断句错了：完整说明（BV1BCpw6cENH_p1 3:48–4:01）里，「物理伤害也会受到第一天赋的影响」说的是二技能的漩涡，「技能三与海为敌」是下一段的标题。改完与 vod_wo_vod_b2_475:c02 意思相同；修订流程不能撤卡，先改正。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -114909,11 +116108,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_475:c01",
-   "text": "涉及对象：克莱门莎开启技能后的攻击与召唤的流放旋涡\n触发条件：克莱门莎开启技能后（攻击）；流放旋涡存在期间（旋涡持续伤害）\n机制：开启技能后，克莱门莎的攻击造成物理溅射伤害，召唤的流放旋涡持续造成侵蚀损伤与物理伤害。",
+   "text": "涉及对象：克莱门莎二技能「风暴潮」的攻击与漩涡\n触发条件：克莱门莎开启二技能后（攻击）；漩涡存在期间（持续伤害）\n机制：克莱门莎开启二技能「风暴潮」后，攻击造成物理溅射伤害；召唤的浮游放逐舱会产生漩涡，漩涡持续造成侵蚀损伤与物理伤害。",
    "metadata": {
-    "claim": "开启技能后，克莱门莎的攻击造成物理溅射伤害，召唤的流放旋涡持续造成侵蚀损伤与物理伤害。",
-    "subject": "克莱门莎开启技能后的攻击与召唤的流放旋涡",
-    "condition": "克莱门莎开启技能后（攻击）；流放旋涡存在期间（旋涡持续伤害）",
+    "claim": "克莱门莎开启二技能「风暴潮」后，攻击造成物理溅射伤害；召唤的浮游放逐舱会产生漩涡，漩涡持续造成侵蚀损伤与物理伤害。",
+    "subject": "克莱门莎二技能「风暴潮」的攻击与漩涡",
+    "condition": "克莱门莎开启二技能后（攻击）；漩涡存在期间（持续伤害）",
     "category": "技能特例",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -114939,6 +116138,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「流放旋涡」是听写错字：完整说明是「召唤的浮游放逐舱可以推走敌人并产生漩涡」（BV1BCpw6cENH_p1 3:48），并写明是二技能。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -114946,10 +116149,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_475:c02",
-   "text": "涉及对象：克莱门莎召唤的流放旋涡造成的物理伤害\n触发条件：第一天赋生效时\n机制：克莱门莎召唤的流放旋涡造成的物理伤害受到第一天赋的影响。",
+   "text": "涉及对象：克莱门莎二技能「风暴潮」漩涡造成的物理伤害\n触发条件：第一天赋生效时\n机制：克莱门莎二技能「风暴潮」的漩涡造成的物理伤害受到第一天赋的影响。",
    "metadata": {
-    "claim": "克莱门莎召唤的流放旋涡造成的物理伤害受到第一天赋的影响。",
-    "subject": "克莱门莎召唤的流放旋涡造成的物理伤害",
+    "claim": "克莱门莎二技能「风暴潮」的漩涡造成的物理伤害受到第一天赋的影响。",
+    "subject": "克莱门莎二技能「风暴潮」漩涡造成的物理伤害",
     "condition": "第一天赋生效时",
     "category": "天赋联动",
     "scope": "entity_mechanism",
@@ -114976,6 +116179,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「流放旋涡」是听写错字，应为浮游放逐舱产生的漩涡（BV1BCpw6cENH_p1 3:48–4:01）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -115582,11 +116789,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_492:c01",
-   "text": "涉及对象：引痕者\n触发条件：引痕者进行攻击时\n机制：引痕者的攻击力为800，物理伤害为800，法术伤害为140。",
+   "text": "涉及对象：深溟引痕者\n触发条件：潮汐作战不朽厅堂关卡中，深溟引痕者进行攻击时\n机制：深溟引痕者的攻击力为800。",
    "metadata": {
-    "claim": "引痕者的攻击力为800，物理伤害为800，法术伤害为140。",
-    "subject": "引痕者",
-    "condition": "引痕者进行攻击时",
+    "claim": "深溟引痕者的攻击力为800。",
+    "subject": "深溟引痕者",
+    "condition": "潮汐作战不朽厅堂关卡中，深溟引痕者进行攻击时",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -115644,6 +116851,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：「隐痕者」应为「引痕者」，见 prts_entities.json 敌人表的「深溟引痕者」。原文 BV1BCpw6cENH_p3 1:19:28 字幕先写对了「老头引痕者」，1:19:34 重复时写成「隐痕者」；攻击力 800 也与 vod_wo_vod_b2_389:c02 一致。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「法术伤害140」不是引痕者的数值：攻击力800的单位，百分之百法伤不可能是140；同一分P 1:41:32、1:41:51 说巢涌者是140攻击力、百分百法伤，库内 vod_wo_vod_b2_499:c01 已收。全名按库内 vod_wo_vod_b2_389 写作「深溟引痕者」。 「物理伤害800」只来自孤立的一句「误伤800」，没说减伤前还是减伤后，不写。改完与 vod_wo_vod_b2_389:c02 意思相同；修订流程不能撤卡，先改正。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -116570,11 +117781,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_527:c01",
-   "text": "涉及对象：推退二技能（逐字稿中先推出并造成70减速的二技能）与珊比减速的交替组合\n触发条件：敌人数量不多且能及时击杀；推退二技能与珊比减速按序交替，且珊比减速结束时推退二技能已冷却\n机制：在敌人数量不多且可被及时击杀的前提下，推退二技能造成70减速与珊比减速交替使用：先由该二技能将敌人推出并减速，随后珊比开技能接续减速；当珊比减速结束、敌人接近时，该二技能已冷却完毕并可再次推出敌人，形成交替减速的控制循环。",
+   "text": "涉及对象：克莱门莎二技能与珊比减速的交替组合\n触发条件：敌人数量不多且能及时击杀；克莱门莎二技能与珊比减速按序交替，且珊比减速结束时克莱门莎二技能已冷却\n机制：在敌人数量不多且可被及时击杀的前提下，克莱门莎二技能造成70减速与珊比减速交替使用：先由该二技能将敌人推出并减速，随后珊比开技能接续减速；当珊比减速结束、敌人接近时，该二技能已冷却完毕并可再次推出敌人，形成交替减速的控制循环。",
    "metadata": {
-    "claim": "在敌人数量不多且可被及时击杀的前提下，推退二技能造成70减速与珊比减速交替使用：先由该二技能将敌人推出并减速，随后珊比开技能接续减速；当珊比减速结束、敌人接近时，该二技能已冷却完毕并可再次推出敌人，形成交替减速的控制循环。",
-    "subject": "推退二技能（逐字稿中先推出并造成70减速的二技能）与珊比减速的交替组合",
-    "condition": "敌人数量不多且能及时击杀；推退二技能与珊比减速按序交替，且珊比减速结束时推退二技能已冷却",
+    "claim": "在敌人数量不多且可被及时击杀的前提下，克莱门莎二技能造成70减速与珊比减速交替使用：先由该二技能将敌人推出并减速，随后珊比开技能接续减速；当珊比减速结束、敌人接近时，该二技能已冷却完毕并可再次推出敌人，形成交替减速的控制循环。",
+    "subject": "克莱门莎二技能与珊比减速的交替组合",
+    "condition": "敌人数量不多且能及时击杀；克莱门莎二技能与珊比减速按序交替，且珊比减速结束时克莱门莎二技能已冷却",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -116618,6 +117829,30 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我个人的意见是可能二比较配二 珊比较配三",
+      "time": "20:53",
+      "t_start": 1253,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "半径1.5减速70",
+      "time": "15:09",
+      "t_start": 909,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「推退二技能」不是技能名，指的是克莱门莎的二技能。这一场是克莱门莎的专题直播，BV1BCpw6cENH_p4 20:53–21:21 讨论的是这名干员和珊比「二配二、三配三」，「他先推出去70减速」的「他」就是克莱门莎；22:03 说这个二技能对重量总和有要求，也和放逐仓的描述一致；P2 15:03–15:24 讲放逐仓时说的也是「半径1.5减速70」。只换名称，其余不动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -116625,10 +117860,10 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_530:c01",
-   "text": "涉及对象：珊比二技能的减速循环\n触发条件：敌人死亡速度足够快\n机制：珊比二技能的减速循环要实现永控，前提是敌人死得足够快。",
+   "text": "涉及对象：克莱门莎二技能与珊比交替的减速循环\n触发条件：敌人死亡速度足够快\n机制：克莱门莎二技能与珊比交替的减速循环要实现永控，前提是敌人死得足够快。",
    "metadata": {
-    "claim": "珊比二技能的减速循环要实现永控，前提是敌人死得足够快。",
-    "subject": "珊比二技能的减速循环",
+    "claim": "克莱门莎二技能与珊比交替的减速循环要实现永控，前提是敌人死得足够快。",
+    "subject": "克莱门莎二技能与珊比交替的减速循环",
     "condition": "敌人死亡速度足够快",
     "category": "状态效果",
     "scope": "entity_mechanism",
@@ -116659,15 +117894,21 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "主语写错：BV1BCpw6cENH_p4 21:08–22:31 说的是克莱门莎二技能推出去减速、珊比接着减速的循环，不是珊比二技能单独的循环。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_530:c02",
-   "text": "涉及对象：珊比二技能的减速循环\n触发条件：单波来敌数量过多\n机制：珊比二技能的减速循环在单波来敌数量过多时无法维持永控。",
+   "text": "涉及对象：克莱门莎二技能与珊比交替的减速循环\n触发条件：单波来敌数量过多\n机制：克莱门莎二技能与珊比交替的减速循环，在单波来敌数量过多时无法维持永控。",
    "metadata": {
-    "claim": "珊比二技能的减速循环在单波来敌数量过多时无法维持永控。",
-    "subject": "珊比二技能的减速循环",
+    "claim": "克莱门莎二技能与珊比交替的减速循环，在单波来敌数量过多时无法维持永控。",
+    "subject": "克莱门莎二技能与珊比交替的减速循环",
     "condition": "单波来敌数量过多",
     "category": "状态效果",
     "scope": "entity_mechanism",
@@ -116698,16 +117939,22 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "主语写错：同 530:c01（BV1BCpw6cENH_p4 21:08–22:31）；22:03 还说这个二技能对重量总和有要求，打不了太多单位。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
-   "text": "涉及对象：奎隆\n触发条件：奎隆具有传送免疫\n机制：奎隆具有传送免疫，因此无法被推动。",
+   "text": "涉及对象：奎隆\n触发条件：用克莱门莎二技能放逐舱等传送类效果推奎隆时\n机制：奎隆具有传送免疫，克莱门莎二技能放逐舱这类靠传送推人的效果推不动奎隆。",
    "metadata": {
-    "claim": "奎隆具有传送免疫，因此无法被推动。",
+    "claim": "奎隆具有传送免疫，克莱门莎二技能放逐舱这类靠传送推人的效果推不动奎隆。",
     "subject": "奎隆",
-    "condition": "奎隆具有传送免疫",
+    "condition": "用克莱门莎二技能放逐舱等传送类效果推奎隆时",
     "category": "位移",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -116741,6 +117988,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：「奎龙」应为「奎隆」，见 prts_entities.json 敌人表的「奎隆，摩诃萨埵权化」；库内 qq_expansion:w000263:c01 等三张卡片也写「奎隆」。原文 BV1BCpw6cENH_p4 22:50 字幕同一句里还写过「葵龙」。引文不动。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "传送免疫只说明推不动它的是传送类效果；BV1BCpw6cENH_p4 22:50 说的是克莱门莎二技能的推人，不是所有推动。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -116748,11 +117999,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_533:c01",
-   "text": "涉及对象：克莱门莎的爆炸\n触发条件：克莱门莎触发爆炸时\n机制：克莱门莎的爆炸造成物理伤害和元素伤害，爆炸范围为四格。",
+   "text": "涉及对象：克莱门莎三技能轰炸\n触发条件：克莱门莎三技能触发轰炸时\n机制：克莱门莎三技能的每次轰炸，对目标敌人所在位置及其周围四格的所有地面敌人造成物理伤害和元素伤害。",
    "metadata": {
-    "claim": "克莱门莎的爆炸造成物理伤害和元素伤害，爆炸范围为四格。",
-    "subject": "克莱门莎的爆炸",
-    "condition": "克莱门莎触发爆炸时",
+    "claim": "克莱门莎三技能的每次轰炸，对目标敌人所在位置及其周围四格的所有地面敌人造成物理伤害和元素伤害。",
+    "subject": "克莱门莎三技能轰炸",
+    "condition": "克莱门莎三技能触发轰炸时",
     "category": "伤害结算",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -116772,12 +118023,25 @@
       "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "每次轰炸对该位置及其周围四格 所有地面敌人造成物理伤害和元素伤害",
+      "time": "04:28",
+      "t_start": 268,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
      }
     ],
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「范围为四格」不准，也没写明是三技能：完整说明是「每次轰炸对该位置及其周围四格 所有地面敌人」（BV1BCpw6cENH_p1 4:28）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -117269,11 +118533,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_546:c01",
-   "text": "涉及对象：克莱门莎的普通攻击\n触发条件：该干员普通攻击生效时\n机制：上下文中提及的克莱门莎的普通攻击不是真群攻。",
+   "text": "涉及对象：克莱门莎的普通攻击\n触发条件：克莱门莎普通攻击时\n机制：克莱门莎的普通攻击不是真群攻。",
    "metadata": {
-    "claim": "上下文中提及的克莱门莎的普通攻击不是真群攻。",
+    "claim": "克莱门莎的普通攻击不是真群攻。",
     "subject": "克莱门莎的普通攻击",
-    "condition": "该干员普通攻击生效时",
+    "condition": "克莱门莎普通攻击时",
     "category": "索敌",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -117299,6 +118563,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「上下文中提及的」是审读备注，去掉。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -118243,14 +119511,14 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_562:c01",
-   "text": "涉及对象：假日威龙陈（火陈）\n触发条件：计入克罗希尔提供的攻击力加成\n机制：在计入名为“克罗希尔”的加攻击力效果后，假日威龙陈的攻击力核算值为858。",
+   "text": "涉及对象：赤刃明霄陈（火陈）的攻击力\n触发条件：满潜能并计入模组；不计天赋和可露希尔的加攻击力\n机制：赤刃明霄陈（火陈）的攻击力为858，这是满潜能并计入模组的数值，不含天赋和可露希尔提供的攻击力加成。",
    "metadata": {
-    "claim": "在计入名为“克罗希尔”的加攻击力效果后，假日威龙陈的攻击力核算值为858。",
-    "subject": "假日威龙陈（火陈）",
-    "condition": "计入克罗希尔提供的攻击力加成",
+    "claim": "赤刃明霄陈（火陈）的攻击力为858，这是满潜能并计入模组的数值，不含天赋和可露希尔提供的攻击力加成。",
+    "subject": "赤刃明霄陈（火陈）的攻击力",
+    "condition": "满潜能并计入模组；不计天赋和可露希尔的加攻击力",
     "category": "伤害结算",
-    "scope": "instance",
-    "scope_zh": "单次实例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
     "source_layer": "官方AI字幕",
     "track": "vod_official",
     "review_status": "agent_verified",
@@ -118275,6 +119543,57 @@
       "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后是火陈",
+      "time": "53:01",
+      "t_start": 3181,
+      "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "1064",
+      "time": "53:18",
+      "t_start": 3198,
+      "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "火柴有可炉加工这些算了",
+      "time": "01:05:38",
+      "t_start": 3938,
+      "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "770830之前是没有潜能 有模组 那么现在就是830+28是850",
+      "time": "03:32",
+      "t_start": 212,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是858的攻击力 1.16倍的天赋",
+      "time": "01:45:47",
+      "t_start": 6347,
+      "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "干员和含义都写错了。「火陈」是赤刃明霄陈，不是假日威龙陈（水陈）；「克罗希尔」「可炉」是可露希尔的误识。858 也不是加攻之后的数值：BV1yaFXz3EYN_p1 0:03:32–0:03:48、1:45:47 算出满潜能加模组是 858，天赋 1.16 倍另乘；BV1KtHX6nEZS_p1 0:53:18 实际代入的是 1064，0:53:55–0:54:15 用它乘 2.1 减 1000 防御得 1234（858 乘 2.1 减 1000 只有 802），0:53:37–0:53:43 说的是 858 与代入值之间差在可露希尔的加攻击力。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -118937,11 +120256,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_605:c02",
-   "text": "涉及对象：地块属性「高低地」\n触发条件：用于火陈的龙与惊蛰二、三技能进行地块判定时\n机制：地块属性「高低地」参与火陈的龙与惊蛰二三技能的判定。",
+   "text": "涉及对象：地块属性「高低地」\n触发条件：用于火陈的龙与司霆惊蛰二、三技能进行地块判定时\n机制：地块属性「高低地」参与火陈的龙与司霆惊蛰二三技能的判定。",
    "metadata": {
-    "claim": "地块属性「高低地」参与火陈的龙与惊蛰二三技能的判定。",
+    "claim": "地块属性「高低地」参与火陈的龙与司霆惊蛰二三技能的判定。",
     "subject": "地块属性「高低地」",
-    "condition": "用于火陈的龙与惊蛰二、三技能进行地块判定时",
+    "condition": "用于火陈的龙与司霆惊蛰二、三技能进行地块判定时",
     "category": "地块属性/技能判定",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -118961,6 +120280,21 @@
       "transcript_file": "transcripts_txt/BV1gpp46QEwe_p1_42591784930.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "小姨技能描述里这个近战地块和高台到底是啥",
+      "time": "01:16:20",
+      "t_start": 4580,
+      "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「惊蛰」和「司霆惊蛰」是两名干员，这里说的是后者。BV1gpp46QEwe_p1 0:08:14–0:08:30 讲的是惊蛰二三技能文案里的「近战地块」「高台」，与 BV1cmaa6VEPR_p1 1:16:20、1:21:36 讲「小姨」技能的是同一件事；「小姨」是司霆惊蛰的别名（prts_entities.json）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -121305,11 +122639,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_688:c02",
-   "text": "涉及对象：银灰的反隐效果\n触发条件：漩涡尚未生成且目标处于无敌状态\n机制：银灰的反隐效果对尚未生成且处于无敌状态的漩涡目标不生效。",
+   "text": "涉及对象：银灰的反隐效果\n触发条件：敌人正被放逐舱推动，漩涡尚未生成\n机制：敌人被放逐舱推动、漩涡还没生成时处于无敌状态，银灰的反隐此时对它不生效。",
    "metadata": {
-    "claim": "银灰的反隐效果对尚未生成且处于无敌状态的漩涡目标不生效。",
+    "claim": "敌人被放逐舱推动、漩涡还没生成时处于无敌状态，银灰的反隐此时对它不生效。",
     "subject": "银灰的反隐效果",
-    "condition": "漩涡尚未生成且目标处于无敌状态",
+    "condition": "敌人正被放逐舱推动，漩涡尚未生成",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -121329,6 +122663,21 @@
       "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我们说他在那个推动期间是有无敌的对吧 而无敌期间是不可选中的 同样也包含着挂不上Buff",
+      "time": "18:09",
+      "t_start": 1089,
+      "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "无敌的主体写错了。漩涡是放逐仓停下后生成的，不是反隐的目标；无敌的是正被放逐仓推动的敌人。BV1gpp46QEwe_p2 18:09 说推动期间敌人有无敌，不可选中，也挂不上 Buff；42:06 说「这是无敌呢 他照个屁呢」「漩涡还没生成呢」，是指照的时候敌人还在推动途中。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -121717,14 +123066,14 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_699:c01",
-   "text": "涉及对象：自负单位\n触发条件：目标单位具有自负属性\n机制：自负单位不会被挂上传送效果。",
+   "text": "涉及对象：自缚单位与克莱门莎的传送\n触发条件：克莱门莎的传送命中具有自缚的单位时\n机制：自缚单位不会被挂上克莱门莎的传送。",
    "metadata": {
-    "claim": "自负单位不会被挂上传送效果。",
-    "subject": "自负单位",
-    "condition": "目标单位具有自负属性",
+    "claim": "自缚单位不会被挂上克莱门莎的传送。",
+    "subject": "自缚单位与克莱门莎的传送",
+    "condition": "克莱门莎的传送命中具有自缚的单位时",
     "category": "状态效果",
-    "scope": "universal",
-    "scope_zh": "通用",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
     "source_layer": "官方AI字幕",
     "track": "vod_official",
     "review_status": "agent_verified",
@@ -121741,6 +123090,21 @@
       "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "自缚，缚地都一样",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001315",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "「自负」是状态「自缚」的同音误识，依据同 vod_wo_vod_b2_700:c01（BV1gpp46QEwe_p2 0:55:26；群聊 w001315、w001730 写作「自缚」）。 原话是「不会被挂上这个传送」，说的是克莱门莎的传送；各干员传送的限制不同，黍的传送不受自缚限制（BV1GVeb6dEVw_p3 10:42–11:15），所以收窄主语和范围。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -121748,11 +123112,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_699:c02",
-   "text": "涉及对象：大锁\n触发条件：大锁具有自负属性\n机制：大锁具有自负，不会被挂上传送，因此克莱门莎无法打断大锁的自爆。",
+   "text": "涉及对象：大锁\n触发条件：大锁具有自缚属性\n机制：大锁具有自缚，不会被挂上传送，因此克莱门莎无法打断大锁的自爆。",
    "metadata": {
-    "claim": "大锁具有自负，不会被挂上传送，因此克莱门莎无法打断大锁的自爆。",
+    "claim": "大锁具有自缚，不会被挂上传送，因此克莱门莎无法打断大锁的自爆。",
     "subject": "大锁",
-    "condition": "大锁具有自负属性",
+    "condition": "大锁具有自缚属性",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -121789,6 +123153,15 @@
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"
+     },
+     {
+      "text": "自缚，缚地都一样",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001315",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
      }
     ],
     "revisions": [
@@ -121799,6 +123172,10 @@
      {
       "date": "2026-12-26",
       "reason": "听写错字：干员名「克莱门沙」应为「克莱门莎」。依据是 2026-10-06 直播 BV1BCpw6cENH 的标题「【神祇读神奇】克莱门莎│20261006直播」和 P1–P4 的分P标题「…-克莱门莎」；prts_entities.json 更新于 2026-09-15，还没有收录这个干员，没有实体表条目可对。只改名字，引文照字幕原样保留。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "「自负」是状态「自缚」的同音误识，依据同 vod_wo_vod_b2_700:c01（BV1gpp46QEwe_p2 0:55:26；群聊 w001315、w001730 写作「自缚」）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -121806,11 +123183,11 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_700:c01",
-   "text": "涉及对象：剧情boss（敌方剧情首领）\n触发条件：讨论语境限定为当前版本；历史版本作为例外\n机制：当前版本中，剧情boss均带有自负状态；历史上曾存在不带自负状态的剧情boss。",
+   "text": "涉及对象：巨型boss\n触发条件：当前版本\n机制：当前版本中，巨型boss均带有自缚状态；历史上曾存在不带自缚状态的巨型boss。",
    "metadata": {
-    "claim": "当前版本中，剧情boss均带有自负状态；历史上曾存在不带自负状态的剧情boss。",
-    "subject": "剧情boss（敌方剧情首领）",
-    "condition": "讨论语境限定为当前版本；历史版本作为例外",
+    "claim": "当前版本中，巨型boss均带有自缚状态；历史上曾存在不带自缚状态的巨型boss。",
+    "subject": "巨型boss",
+    "condition": "当前版本",
     "category": "状态效果",
     "scope": "entity_mechanism",
     "scope_zh": "entity_mechanism",
@@ -121830,6 +123207,39 @@
       "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "正常来讲矩形单位都是有自负的",
+      "time": "01:18:37",
+      "t_start": 4717,
+      "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "现在巨型boss应对传送是怎么做的",
+      "time": "37:54",
+      "t_start": 2274,
+      "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "自缚，缚地都一样",
+      "time": null,
+      "t_start": null,
+      "transcript_file": null,
+      "window_id": "w001315",
+      "citation_status": "resolved_qq_span",
+      "role": "corroboration"
+     }
+    ],
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "两处同音误识。「自负」是状态「自缚」：群聊 w001315、w001730 写的都是「自缚」，归在束缚一类；「剧情boss」是「巨型boss」：BV1CQtPz3Efy_p2 0:37:54–0:41:13 讲同一话题时字幕在「巨型boss」和「剧情boss」之间来回变，1:18:37 的「矩形单位都是有自负的」说的也是巨型单位。BV1gpp46QEwe_p2 0:55:26–0:55:42 的前后文同样在讲自缚单位不会被传送。 条件原来写的是审读备注，改成适用范围。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"

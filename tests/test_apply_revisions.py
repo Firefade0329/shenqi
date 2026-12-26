@@ -96,6 +96,33 @@ class ApplyRevisionsTest(unittest.TestCase):
         self.assertEqual({x['id']: x for x in json.loads(self.text())['entries']}['c'], self.cards[2], '没修订的条目不变')
         self.assertEqual((self.root / 'curated_high_quality.json').read_text(encoding='utf-8'), self.text())
 
+    def test_quote_from_recording_without_cards_gets_publish_date(self):
+        """录播还没有卡片时，佐证日期取视频登记表；以后这场录播入库，旧卡片不会因为补日期而变。"""
+        new = 'transcripts_txt/BVnew_p1_21.txt'
+        self.write(new, '[00:07] 新录播里的依据\n')
+        self.write('all_search_videos.json', json.dumps([
+            {'bvid': 'BVnew', 'created': 1785513600}, {'bvid': 'BVtest', 'created': 0}]))  # 2026-08-01 00:00 北京时间
+        self.batch('r1', revision('a', change('claim', '甲', '甲1'), add_quotes=[{'transcript_file': new, 't': 7, 'text': '新录播里的依据'}]))
+        self.assertEqual(self.run_main(), 0)
+        before = self.entry('a')
+        self.assertEqual(before['citations'][1]['recorded_at'], '2026-08-01')
+        later = card('d', '丁', transcript=new, quote='新录播里的依据')
+        later['citations'][0]['recorded_at'] = '2026-08-01'
+        self.save_cards(self.cards + [later])
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual(self.entry('a'), before)
+
+    def test_quote_date_stays_empty_when_unknown(self):
+        """库里没有这场录播的卡片，登记表里也查不到：日期留空，不猜。"""
+        new = 'transcripts_txt/BVnew_p1_21.txt'
+        self.write(new, '[00:07] 新录播里的依据\n')
+        for registry in (None, [{'bvid': 'BVother', 'created': 1785513600}]):
+            if registry is not None:
+                self.write('all_search_videos.json', json.dumps(registry))
+            self.batch('r1', revision('a', change('claim', '甲', '甲1'), add_quotes=[{'transcript_file': new, 't': 7, 'text': '新录播里的依据'}]))
+            self.assertEqual(self.run_main(), 0)
+            self.assertIsNone(self.entry('a')['citations'][1]['recorded_at'])
+
     def test_rerun_changes_nothing(self):
         self.batch('r1', revision('a', change('claim', '甲', '甲1'), add_quotes=[{'transcript_file': OTHER, 't': 3723, 'text': '依据'}]))
         self.run_main()

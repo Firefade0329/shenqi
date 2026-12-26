@@ -38,6 +38,7 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -113,6 +114,18 @@ def check_notes(by_id):
                     raise RevisionError(f'{eid}: 冲突的另一边 {other} 没有对应的标记')
 
 
+def publish_dates():
+    """{BV 号: 发布日期}，与 kb_curation_vod_expansion.BVID_DATE 同一口径。库里还没有卡片的录播靠它得到日期。"""
+    path = ROOT / 'all_search_videos.json'
+    if not path.is_file():
+        return {}
+    videos = json.loads(path.read_text(encoding='utf-8'))
+    videos = videos if isinstance(videos, list) else videos.get('videos', [])
+    beijing = timezone(timedelta(hours=8))
+    return {v['bvid']: datetime.fromtimestamp(v['created'], tz=beijing).strftime('%Y-%m-%d')
+            for v in videos if v.get('bvid') and v.get('created')}
+
+
 def timed_lines(rel, cache):
     if rel not in cache:
         path = ROOT / rel
@@ -141,7 +154,7 @@ def transcript_citation(quote, recorded, cache):
         'source_layers': ['official'],
         'transcript_file': rel,
         'bvid_stem': stem,
-        'recorded_at': recorded.get(stem),
+        'recorded_at': recorded.get(stem) or recorded.get(stem.split('_')[0]),
         'quotes': [{'text': text, 't_start': quote['t'], 't_end': None, 't_start_upstream': quote['t'],
                     't_start_line': quote['t'], 't_line_label': hits[0][2]}],
     }
@@ -175,7 +188,7 @@ def apply(payload):
     by_id = {e['id']: e for e in payload['entries']}
     for e in payload['entries']:
         strip(e)
-    recorded = {}
+    recorded = publish_dates()
     for e in payload['entries']:
         for c in e['citations']:
             if c.get('bvid_stem') and c.get('recorded_at'):
