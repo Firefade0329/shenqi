@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_007",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "ec90b26875f504eb29be524e346dde796db53112cc7d76ba77fd9752d33e17d0",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播核对避障轴时，按移动531帧加六推格子变黑的时机，逐帧看到28时说验证没有什么问题；先前在加六之外再加一，结果对不上",
+      "verdict": "reject",
+      "reason": "闸门3：只对为崖图这一套轴有用的帧数核对，数字转写也前后对不上（531加六写成「五百三十吧」），无法复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

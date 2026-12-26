@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2750,
+ "entry_count": 2773,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2750,
+  "released": 2773,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1362,
+  "vod_expansion_reverified": 1385,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -914,6 +914,7 @@
    "20261226_backlog10": 9,
    "20261226_backlog11": 28,
    "20261226_backlog12": 3,
+   "20261226_backlog13": 23,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1433,6 +1434,38 @@
    "vod_expansion:20261226_backlog12:BV1tp8Sz1ELy_p1_31409438863:vod_wo_20261226_backlog12_031:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_backlog12 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_backlog13": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+  "manifest_status": "approved",
+  "appended": 23,
+  "entry_ids": [
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_001:c01",
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_009:c01",
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01",
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01",
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01",
+   "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_026:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_034:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_042:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_043:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_048:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_049:c02",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c02",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c01",
+   "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c02"
+  ],
+  "note": "录播轨增量扩展批次 20261226_backlog13 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -200558,6 +200591,3325 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog12/vod_wo_20261226_backlog12_031.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog12.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_001:c01",
+   "claim": "界园肉鸽的N0难度有一个隐藏的减成：敌人的生命值降低20%。",
+   "subject": "界园肉鸽N0难度的敌人",
+   "condition": "界园肉鸽，难度为N0",
+   "scope": "instance",
+   "category": "关卡数据",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "说起来接元的N灵也和萨卡兹一样 有个隐藏的减20血",
+       "t_start": 132,
+       "t_end": 143,
+       "t_start_upstream": 132,
+       "t_start_line": 132,
+       "t_line_label": "02:12"
+      },
+      {
+       "text": "啊减20血",
+       "t_start": 243,
+       "t_end": 246,
+       "t_start_upstream": 243,
+       "t_start_line": 243,
+       "t_line_label": "04:03"
+      },
+      {
+       "text": "只有N0-20 写12变成9.6 才是这个表现",
+       "t_start": 2422,
+       "t_end": 2475,
+       "t_start_upstream": 2422,
+       "t_start_line": 2422,
+       "t_line_label": "40:22"
+      }
+     ],
+     "_upstream_quote": "说起来接元的N灵也和萨卡兹一样 有个隐藏的减20血"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_001:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+     "bvid_stem": "BV1tp8Sz1ELy_p1_31409438863",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "而且N0血量太低了 好像不好操作",
+       "t_start": 3023,
+       "t_end": 3038,
+       "t_start_upstream": 3023,
+       "t_start_line": 3023,
+       "t_line_label": "50:23"
+      }
+     ],
+     "_upstream_quote": "而且N0血量太低了 好像不好操作"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+    "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p1_31365074901",
+    "workorder_id": "vod_wo_20261226_backlog13_001",
+    "trial_doc_id": "vod_wo_20261226_backlog13_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。 审核退回：补网页资料里同一难度的攻击力减成。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。 审核退回：补网页资料里同一难度的攻击力减成。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_009:c01",
+   "claim": "界园肉鸽的「常乐」节点里遇到的人定下来之后不会变，再进去不会换人。",
+   "subject": "界园肉鸽的「常乐」节点",
+   "condition": "该「常乐」节点里遇到的人已经定了，之后再次进入",
+   "scope": "instance",
+   "category": "关卡节点",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "嗯长乐是不会变的",
+       "t_start": 5845,
+       "t_end": 5892,
+       "t_start_upstream": 5845,
+       "t_start_line": 5845,
+       "t_line_label": "01:37:25"
+      },
+      {
+       "text": "OK可以确定常乐就是不会变",
+       "t_start": 5910,
+       "t_end": 6126,
+       "t_start_upstream": 5910,
+       "t_start_line": 5910,
+       "t_line_label": "01:38:30"
+      },
+      {
+       "text": "长乐这个东西定了之后进去不会换人是吗",
+       "t_start": 1784,
+       "t_end": 1796,
+       "t_start_upstream": 1784,
+       "t_start_line": 1784,
+       "t_line_label": "29:44"
+      }
+     ],
+     "_upstream_quote": "嗯长乐是不会变的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "说正经的 长乐这个东西定了之后进去不会换人是吗",
+       "t_start": 1784,
+       "t_end": 1796,
+       "t_start_upstream": 1784,
+       "t_start_line": 1784,
+       "t_line_label": "29:44"
+      }
+     ],
+     "_upstream_quote": "说正经的 长乐这个东西定了之后进去不会换人是吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p1_31365074901",
+    "workorder_id": "vod_wo_20261226_backlog13_009",
+    "trial_doc_id": "vod_wo_20261226_backlog13_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "29:34 起主播先提出「定了之后再进去不会换人是吧」「我确定一下」，弹幕答「是的」；01:35 到 01:38 主播在同一局里再看已走过的节点，亲自确认「可以确定常乐就是不会变」，不是单纯转述弹幕。「长乐」「常乐」是同一节点的两种转写，这里用后一句引文的写法。 交审前依据检查：引文只说「常乐不会变」；「遇到的人」「再进去不会换人」只在佐证的提问里，应进引文，并写明那句是提问。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "29:34 起主播先提出「定了之后再进去不会换人是吧」「我确定一下」，弹幕答「是的」；01:35 到 01:38 主播在同一局里再看已走过的节点，亲自确认「可以确定常乐就是不会变」，不是单纯转述弹幕。「长乐」「常乐」是同一节点的两种转写，这里用后一句引文的写法。 交审前依据检查：引文只说「常乐不会变」；「遇到的人」「再进去不会换人」只在佐证的提问里，应进引文，并写明那句是提问。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01",
+   "claim": "为崖图每让一个敌人入坑，奖励3源石锭。",
+   "subject": "为崖图的入坑奖励",
+   "condition": "界园肉鸽的为崖图；敌人入坑",
+   "scope": "instance",
+   "category": "关卡数据",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "你坑的越多 给你的源石锭越多 坑一个加三块 那个图坑满75块钱",
+       "t_start": 6949,
+       "t_end": 6977,
+       "t_start_upstream": 6949,
+       "t_start_line": 6949,
+       "t_line_label": "01:55:49"
+      }
+     ],
+     "_upstream_quote": "你坑的越多 给你的源石锭越多 坑一个加三块 那个图坑满75块钱"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "54有进步 现在已经坑下去18个了 总目标是75",
+       "t_start": 2726,
+       "t_end": 2735,
+       "t_start_upstream": 2726,
+       "t_start_line": 2726,
+       "t_line_label": "45:26"
+      }
+     ],
+     "_upstream_quote": "54有进步 现在已经坑下去18个了 总目标是75"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p2_31409506336.txt",
+     "bvid_stem": "BV1hL8SznEag_p2_31409506336",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "看一下这把多少源石锭 57哎 现在基本上是这个水平",
+       "t_start": 7133,
+       "t_end": 7141,
+       "t_start_upstream": 7133,
+       "t_start_line": 7133,
+       "t_line_label": "01:58:53"
+      }
+     ],
+     "_upstream_quote": "看一下这把多少源石锭 57哎 现在基本上是这个水平"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p1_31365074901:vod_wo_20261226_backlog13_012:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "围牙坐舱那个全是坑的奖励图",
+       "t_start": 6934,
+       "t_end": 6949,
+       "t_start_upstream": 6934,
+       "t_start_line": 6934,
+       "t_line_label": "01:55:34"
+      }
+     ],
+     "_upstream_quote": "围牙坐舱那个全是坑的奖励图"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1hL8SznEag_p2_31409506336.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p1_31365074901",
+    "workorder_id": "vod_wo_20261226_backlog13_012",
+    "trial_doc_id": "vod_wo_20261226_backlog13_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「坑满75」已有 vod_wo_20261226_backlog07_075:c01，这里只保留新增的单个奖励数。三处能对上：本场直接说「坑一个加三块」；7月31日主播说坑下去18个时是54；75÷3=25，也等于库内记的18个酒鬼、六辆车加冲浪教练。「围牙坐舱」是「为崖」一关的听写错字。 提交前自查：结论正确，依据够，建议保留并把算术依据写进限制。7月31日[45:26]「54有进步 现在已经坑下去18个了 总目标是75」，54÷18=3；同日另一把结算为57；75、57都是3的倍数而且是奇数，每个2块凑不出来。所以「一个进坑是两块钱」只能是口误。第七批075/c01的结论只写了最多75，没有收「两块钱」，两卡不矛盾。 交审前依据检查：「为崖图」在引文和佐证里都看不到，引文只说「那个图」；上一句点了名（字幕误作「围牙」），补进佐证。 跨录播核对：条件没写是界园肉鸽（录播标题「凹一下电弧全员界园入坑奖励图」）；「第七批001/c02」「7月31日的说法」没有写成 id 和 BV 号。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「坑满75」已有 vod_wo_20261226_backlog07_075:c01，这里只保留新增的单个奖励数。三处能对上：本场直接说「坑一个加三块」；7月31日主播说坑下去18个时是54；75÷3=25，也等于库内记的18个酒鬼、六辆车加冲浪教练。「围牙坐舱」是「为崖」一关的听写错字。 提交前自查：结论正确，依据够，建议保留并把算术依据写进限制。7月31日[45:26]「54有进步 现在已经坑下去18个了 总目标是75」，54÷18=3；同日另一把结算为57；75、57都是3的倍数而且是奇数，每个2块凑不出来。所以「一个进坑是两块钱」只能是口误。第七批075/c01的结论只写了最多75，没有收「两块钱」，两卡不矛盾。 交审前依据检查：「为崖图」在引文和佐证里都看不到，引文只说「那个图」；上一句点了名（字幕误作「围牙」），补进佐证。 跨录播核对：条件没写是界园肉鸽（录播标题「凹一下电弧全员界园入坑奖励图」）；「第七批001/c02」「7月31日的说法」没有写成 id 和 BV 号。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01",
+   "claim": "先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
+   "subject": "敌人对先后部署的干员和召唤物的索敌",
+   "condition": "干员和召唤物都有落地隐，且先后部署；用召唤物引敌人的第一次攻击",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p3_31365271408.txt",
+     "bvid_stem": "BV1W38zzVEDX_p3_31365271408",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "第一次攻击也稳定所召唤物吗 嗯不稳定啊 当然不稳定啦 看他的索敌帧呢",
+       "t_start": 886,
+       "t_end": 902,
+       "t_start_upstream": 886,
+       "t_start_line": 886,
+       "t_line_label": "14:46"
+      },
+      {
+       "text": "当然存在先部署那个先解除隐匿之后 就直接被锁了的情况了 这个没有办法",
+       "t_start": 915,
+       "t_end": 926,
+       "t_start_upstream": 915,
+       "t_start_line": 915,
+       "t_line_label": "15:15"
+      },
+      {
+       "text": "但是对验证过的单位是稳定的",
+       "t_start": 926,
+       "t_end": 934,
+       "t_start_upstream": 926,
+       "t_start_line": 926,
+       "t_line_label": "15:26"
+      },
+      {
+       "text": "是大盘鸡的出生帧决定的 索敌帧决定的 他第一次攻击不在那一帧",
+       "t_start": 902,
+       "t_end": 915,
+       "t_start_upstream": 902,
+       "t_start_line": 902,
+       "t_line_label": "15:02"
+      }
+     ],
+     "_upstream_quote": "第一次攻击也稳定所召唤物吗 嗯不稳定啊 当然不稳定啦 看他的索敌帧呢"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p3_31365271408.txt",
+     "bvid_stem": "BV1W38zzVEDX_p3_31365271408",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "就是3+2帧的干员3+3帧的召唤物",
+       "t_start": 809,
+       "t_end": 828,
+       "t_start_upstream": 809,
+       "t_start_line": 809,
+       "t_line_label": "13:29"
+      }
+     ],
+     "_upstream_quote": "就是3+2帧的干员3+3帧的召唤物"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p3_31365271408.txt",
+     "bvid_stem": "BV1W38zzVEDX_p3_31365271408",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "看他就可以锁召唤物",
+       "t_start": 828,
+       "t_end": 846,
+       "t_start_upstream": 828,
+       "t_start_line": 828,
+       "t_line_label": "13:48"
+      }
+     ],
+     "_upstream_quote": "看他就可以锁召唤物"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p3_31365271408:vod_wo_20261226_backlog13_021:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "bvid_stem": "BV1rchxziEgz_p4_31430018160",
+     "recorded_at": "2025-08-02",
+     "quotes": [
+      {
+       "text": "但是我认为不能用落地 落地隐匿这个词是绝对不行的",
+       "t_start": 184,
+       "t_end": 194,
+       "t_start_upstream": 184,
+       "t_start_line": 184,
+       "t_line_label": "03:04"
+      }
+     ],
+     "_upstream_quote": "但是我认为不能用落地 落地隐匿这个词是绝对不行的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p3_31365271408.txt",
+    "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p3_31365271408",
+    "workorder_id": "vod_wo_20261226_backlog13_021",
+    "trial_doc_id": "vod_wo_20261226_backlog13_021",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。 审核退回：条件里的帧数口径和同批 020/c01 的待定理由对不上，删掉；补「大盘鸡」那句引文。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。 审核退回：条件里的帧数口径和同批 020/c01 的待定理由对不上，删掉；补「大盘鸡」那句引文。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_021.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01",
+   "claim": "界园肉鸽里，带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
+   "subject": "界园肉鸽里电弧的召唤物数量",
+   "condition": "界园肉鸽；电弧带有增加召唤物数量的模组；刚落地时",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+     "bvid_stem": "BV1W38zzVEDX_p4_31386832074",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "就是他落地不是五个吗 然后的话他那个是一帧后模组生效 然后才变成十个的",
+       "t_start": 3002,
+       "t_end": 3014,
+       "t_start_upstream": 3002,
+       "t_start_line": 3002,
+       "t_line_label": "50:02"
+      },
+      {
+       "text": "这说明他不是加五 而是改写为十",
+       "t_start": 3031,
+       "t_end": 3046,
+       "t_start_upstream": 3031,
+       "t_start_line": 3031,
+       "t_line_label": "50:31"
+      }
+     ],
+     "_upstream_quote": "就是他落地不是五个吗 然后的话他那个是一帧后模组生效 然后才变成十个的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "他可以直接省下一个召唤物 就是第一帧部署的话",
+       "t_start": 1362,
+       "t_end": 1377,
+       "t_start_upstream": 1362,
+       "t_start_line": 1362,
+       "t_line_label": "22:42"
+      }
+     ],
+     "_upstream_quote": "他可以直接省下一个召唤物 就是第一帧部署的话"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "就是生效之后下一帧才补到十 这样的话我就相当于多一个",
+       "t_start": 1377,
+       "t_end": 1389,
+       "t_start_upstream": 1377,
+       "t_start_line": 1377,
+       "t_line_label": "22:57"
+      }
+     ],
+     "_upstream_quote": "就是生效之后下一帧才补到十 这样的话我就相当于多一个"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "一个10+1个召唤物是九费乘以18",
+       "t_start": 5670,
+       "t_end": 5716,
+       "t_start_upstream": 5670,
+       "t_start_line": 5670,
+       "t_line_label": "01:34:30"
+      }
+     ],
+     "_upstream_quote": "一个10+1个召唤物是九费乘以18"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+     "bvid_stem": "BV1W38zzVEDX_p4_31386832074",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "失之剑说我给你发了个电弧的特性",
+       "t_start": 2699,
+       "t_end": 2727,
+       "t_start_upstream": 2699,
+       "t_start_line": 2699,
+       "t_line_label": "44:59"
+      }
+     ],
+     "_upstream_quote": "失之剑说我给你发了个电弧的特性"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "说起来接元的N灵也和萨卡兹一样",
+       "t_start": 132,
+       "t_end": null,
+       "t_start_upstream": 132,
+       "t_start_line": 132,
+       "t_line_label": "02:12"
+      }
+     ],
+     "_upstream_quote": "说起来接元的N灵也和萨卡兹一样"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_023:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "那个图坑满75块钱 然后打电弧单人全入坑",
+       "t_start": 6949,
+       "t_end": 6977,
+       "t_start_upstream": 6949,
+       "t_start_line": 6949,
+       "t_line_label": "01:55:49"
+      }
+     ],
+     "_upstream_quote": "那个图坑满75块钱 然后打电弧单人全入坑"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p4_31386832074",
+    "workorder_id": "vod_wo_20261226_backlog13_023",
+    "trial_doc_id": "vod_wo_20261226_backlog13_023",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。 审核退回：增加召唤物的模组只在界园生效，主语、条件和结论都写明界园肉鸽，并补佐证。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。 审核退回：增加召唤物的模组只在界园生效，主语、条件和结论都写明界园肉鸽，并补佐证。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_023.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_026:c01",
+   "claim": "藏品「封神令」的地面特效不会出现在空袭侵入点周围。",
+   "subject": "藏品「封神令」",
+   "condition": "界园肉鸽，持有封神令；关卡里有空袭侵入点",
+   "scope": "instance",
+   "category": "地块判定",
+   "recorded_ym": "2025-07",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_026:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+     "bvid_stem": "BV1W38zzVEDX_p4_31386832074",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "这个空袭侵入点 周围没有封神令",
+       "t_start": 3917,
+       "t_end": 3924,
+       "t_start_upstream": 3917,
+       "t_start_line": 3917,
+       "t_line_label": "01:05:17"
+      },
+      {
+       "text": "看这个蓝的没有 这是封神岭 但是顶上没有",
+       "t_start": 3924,
+       "t_end": 3943,
+       "t_start_upstream": 3924,
+       "t_start_line": 3924,
+       "t_line_label": "01:05:24"
+      }
+     ],
+     "_upstream_quote": "这个空袭侵入点 周围没有封神令"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1W38zzVEDX_p4_31386832074:vod_wo_20261226_backlog13_026:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt",
+     "bvid_stem": "BV1W38zzVEDX_p1_31365074901",
+     "recorded_at": "2025-07-31",
+     "quotes": [
+      {
+       "text": "哇原来红门这个也有这个环呐 原来这个封神令是有特效的",
+       "t_start": 551,
+       "t_end": 567,
+       "t_start_upstream": 551,
+       "t_start_line": 551,
+       "t_line_label": "09:11"
+      }
+     ],
+     "_upstream_quote": "哇原来红门这个也有这个环呐 原来这个封神令是有特效的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1W38zzVEDX_p4_31386832074.txt",
+    "transcripts_txt/BV1W38zzVEDX_p1_31365074901.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1W38zzVEDX_p4_31386832074",
+    "workorder_id": "vod_wo_20261226_backlog13_026",
+    "trial_doc_id": "vod_wo_20261226_backlog13_026",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当场对着画面指出：别处能看到封神令的蓝色特效，空袭侵入点周围没有；同日前一段直播说明红门周围有这个环。「封神岭」是「封神令」的听写错字。库内只有 qq_expansion:w000353:c01（封神令不加阻挡），内容不同。 交审前依据检查：「会出现在红门周围」只见于另一份录播（同日P1）的佐证，不能进结论；主播看到的是地面特效，不是实测范围。 跨录播核对：「封神令」是界园肉鸽的藏品，条件没写玩法（录播标题「凹一下电弧全员界园入坑奖励图」，BV1W38zzVEDX_p1 [02:12] 也说「接元」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当场对着画面指出：别处能看到封神令的蓝色特效，空袭侵入点周围没有；同日前一段直播说明红门周围有这个环。「封神岭」是「封神令」的听写错字。库内只有 qq_expansion:w000353:c01（封神令不加阻挡），内容不同。 交审前依据检查：「会出现在红门周围」只见于另一份录播（同日P1）的佐证，不能进结论；主播看到的是地面特效，不是实测范围。 跨录播核对：「封神令」是界园肉鸽的藏品，条件没写玩法（录播标题「凹一下电弧全员界园入坑奖励图」，BV1W38zzVEDX_p1 [02:12] 也说「接元」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_026.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_034:c01",
+   "claim": "敌人没有「传送抗性」这种抗性；敌人免疫传送靠的是给该敌人单独写的免疫，不属于抗性。",
+   "subject": "敌人的传送免疫",
+   "condition": "截至2025年8月",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_034:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "免疫传送呃 你应该理解为他是天赋 反正他肯定不是抗性 因为没有这个抗性",
+       "t_start": 2367,
+       "t_end": 2387,
+       "t_start_upstream": 2367,
+       "t_start_line": 2367,
+       "t_line_label": "39:27"
+      },
+      {
+       "text": "就是他一定不是抗性 因为目前没有这种抗性天赋",
+       "t_start": 2424,
+       "t_end": 2436,
+       "t_start_upstream": 2424,
+       "t_start_line": 2424,
+       "t_line_label": "40:24"
+      },
+      {
+       "text": "传送 不是抗性 这两者是有本质区别的 传送只是给每个怪单独写的免疫而已",
+       "t_start": 2625,
+       "t_end": 2640,
+       "t_start_upstream": 2625,
+       "t_start_line": 2625,
+       "t_line_label": "43:45"
+      }
+     ],
+     "_upstream_quote": "免疫传送呃 你应该理解为他是天赋 反正他肯定不是抗性 因为没有这个抗性"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_034",
+    "trial_doc_id": "vod_wo_20261226_backlog13_034",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "弹幕问巨型 boss 免疫传送算异常抗性还是天赋，主播三次重申不是抗性，并说明是逐个敌人单独写的。库内 qq_expansion:w001360:c01、vod_b2_710:c01 讲传送免疫有哪几种、互相怎么覆盖，qq_expansion:w001951:c01 讲抗性是免疫的快捷写法，都没有说传送免疫不在抗性之列，本条只补这一点。 跨录播核对：「主播另有录播（2026年）」没有写是哪一场。是 BV1jd3m68E6f_p1 [1:42:32]「这个吃传送抗性吧」「目前以前拥有的两种抗性」、[1:42:45]「一个是免疫黍传 一个是免疫余传」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "弹幕问巨型 boss 免疫传送算异常抗性还是天赋，主播三次重申不是抗性，并说明是逐个敌人单独写的。库内 qq_expansion:w001360:c01、vod_b2_710:c01 讲传送免疫有哪几种、互相怎么覆盖，qq_expansion:w001951:c01 讲抗性是免疫的快捷写法，都没有说传送免疫不在抗性之列，本条只补这一点。 跨录播核对：「主播另有录播（2026年）」没有写是哪一场。是 BV1jd3m68E6f_p1 [1:42:32]「这个吃传送抗性吧」「目前以前拥有的两种抗性」、[1:42:45]「一个是免疫黍传 一个是免疫余传」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_034.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01",
+   "claim": "不同巨型 boss 对传送的免疫设置并不统一，不能只凭「巨型单位」这个标签判断它免不免疫传送。",
+   "subject": "巨型 boss 的传送免疫",
+   "condition": "判断巨型 boss 会不会被传送时",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "你不要只写了剧情单位 你要说是谁写了剧情单位 因为剧情boss和剧情boss也不一样啊 他们也不是都一个设置啊",
+       "t_start": 2473,
+       "t_end": 2487,
+       "t_start_upstream": 2473,
+       "t_start_line": 2473,
+       "t_line_label": "41:13"
+      },
+      {
+       "text": "巨型boss有好几种 可以不被说没有 只写了巨型单位",
+       "t_start": 2463,
+       "t_end": 2473,
+       "t_start_upstream": 2463,
+       "t_start_line": 2463,
+       "t_line_label": "41:03"
+      },
+      {
+       "text": "那个PRTS最开始不就可以被那个鱼传送吗",
+       "t_start": 2487,
+       "t_end": 2499,
+       "t_start_upstream": 2487,
+       "t_start_line": 2487,
+       "t_line_label": "41:27"
+      }
+     ],
+     "_upstream_quote": "你不要只写了剧情单位 你要说是谁写了剧情单位 因为剧情boss和剧情boss也不一样啊 他们也不是都一个设置啊"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "巨型boss应对传送是怎么做的",
+       "t_start": 2274,
+       "t_end": 2288,
+       "t_start_upstream": 2274,
+       "t_start_line": 2274,
+       "t_line_label": "37:54"
+      }
+     ],
+     "_upstream_quote": "巨型boss应对传送是怎么做的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "就是免疫蜀传二有免疫",
+       "t_start": 2296,
+       "t_end": 2302,
+       "t_start_upstream": 2296,
+       "t_start_line": 2296,
+       "t_line_label": "38:16"
+      }
+     ],
+     "_upstream_quote": "就是免疫蜀传二有免疫"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+     "bvid_stem": "BV1gpp46QEwe_p2_42593356669",
+     "recorded_at": "2026-10-09",
+     "quotes": [
+      {
+       "text": "所有自负 所以不会被挂上传送",
+       "t_start": 3326,
+       "t_end": 3342,
+       "t_start_upstream": 3326,
+       "t_start_line": 3326,
+       "t_line_label": "55:26"
+      }
+     ],
+     "_upstream_quote": "所有自负 所以不会被挂上传送"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_036:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+     "bvid_stem": "BV1gpp46QEwe_p2_42593356669",
+     "recorded_at": "2026-10-09",
+     "quotes": [
+      {
+       "text": "剧情boss都有自负 曾经也存在过没有的",
+       "t_start": 3342,
+       "t_end": 3360,
+       "t_start_upstream": 3342,
+       "t_start_line": 3342,
+       "t_line_label": "55:42"
+      }
+     ],
+     "_upstream_quote": "剧情boss都有自负 曾经也存在过没有的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_036",
+    "trial_doc_id": "vod_wo_20261226_backlog13_036",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "弹幕说条目里只写了「巨型单位」，主播反驳要看具体是谁，因为各巨型 boss 的设置不同。前后两行都在说巨型 boss，字幕「剧情boss」是「巨型boss」的误识。「抵抗传送有黍传免疫、余传免疫几种」库里已有（qq_expansion:w001360:c01、vod_b2_710:c01），本条只留各 boss 设置不统一这一点。 提交前自查：漏了主播先说的一般情况：[38:08]至[38:22]先答一般的巨型 boss 是有传送免疫的，之后才说各个 boss 设置不同；单看本卡会以为没有常见情况。后来的录播[BV1gpp46QEwe_p2 55:26]又说带自缚的单位不会被挂上克莱门沙的传送，而巨型 boss 都有自缚。 交审前依据检查：引文没有提到传送，「不能只凭巨型单位标签判断」也只在佐证里；都是主播同场的话，应进引文。结论随版本变化，条件不宜写 universal。 最后一轮检查：第一条和最后一条限制都在交代 PRTS（主线 boss）这个例子只是举例，内容重复，删最后一条。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 交审前检查：限制里「克莱门沙」是「克莱门莎」的听写错字。 跨录播核对：「主播2026年10月9日另说」没有写 BV 号和库内条目 id。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "弹幕说条目里只写了「巨型单位」，主播反驳要看具体是谁，因为各巨型 boss 的设置不同。前后两行都在说巨型 boss，字幕「剧情boss」是「巨型boss」的误识。「抵抗传送有黍传免疫、余传免疫几种」库里已有（qq_expansion:w001360:c01、vod_b2_710:c01），本条只留各 boss 设置不统一这一点。 提交前自查：漏了主播先说的一般情况：[38:08]至[38:22]先答一般的巨型 boss 是有传送免疫的，之后才说各个 boss 设置不同；单看本卡会以为没有常见情况。后来的录播[BV1gpp46QEwe_p2 55:26]又说带自缚的单位不会被挂上克莱门沙的传送，而巨型 boss 都有自缚。 交审前依据检查：引文没有提到传送，「不能只凭巨型单位标签判断」也只在佐证里；都是主播同场的话，应进引文。结论随版本变化，条件不宜写 universal。 最后一轮检查：第一条和最后一条限制都在交代 PRTS（主线 boss）这个例子只是举例，内容重复，删最后一条。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 交审前检查：限制里「克莱门沙」是「克莱门莎」的听写错字。 跨录播核对：「主播2026年10月9日另说」没有写 BV 号和库内条目 id。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01",
+   "claim": "敌人同时带有多个恐惧 Buff 时，这些 Buff 都存在、都在生效，但只有最后挂上的那个决定寻路方向。",
+   "subject": "同时带有多个恐惧 Buff 的敌人",
+   "condition": "敌人身上同时有多个恐惧 Buff；2025年8月时的版本",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "哦OK是最晚的最晚的 我查了一下 是最晚的",
+       "t_start": 3478,
+       "t_end": 3488,
+       "t_start_upstream": 3478,
+       "t_start_line": 3478,
+       "t_line_label": "57:58"
+      },
+      {
+       "text": "所以所有的恐惧Buff都是存在的",
+       "t_start": 3488,
+       "t_end": 3501,
+       "t_start_upstream": 3488,
+       "t_start_line": 3488,
+       "t_line_label": "58:08"
+      },
+      {
+       "text": "而且都是在生效的 只是只有最后一个挂上的 拥有资格去决定寻路的方向",
+       "t_start": 3501,
+       "t_end": 3512,
+       "t_start_upstream": 3501,
+       "t_start_line": 3501,
+       "t_line_label": "58:21"
+      }
+     ],
+     "_upstream_quote": "哦OK是最晚的最晚的 我查了一下 是最晚的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "维基最晚创建的恐惧Buff等",
+       "t_start": 3472,
+       "t_end": 3478,
+       "t_start_upstream": 3472,
+       "t_start_line": 3472,
+       "t_line_label": "57:52"
+      }
+     ],
+     "_upstream_quote": "维基最晚创建的恐惧Buff等"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "然后恐惧和恐惧之间的话是后覆盖的",
+       "t_start": 4223,
+       "t_end": 4229,
+       "t_start_upstream": 4223,
+       "t_start_line": 4223,
+       "t_line_label": "01:10:23"
+      }
+     ],
+     "_upstream_quote": "然后恐惧和恐惧之间的话是后覆盖的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "可以决定寻路方向",
+       "t_start": 4229,
+       "t_end": 4234,
+       "t_start_upstream": 4229,
+       "t_start_line": 4229,
+       "t_line_label": "01:10:29"
+      }
+     ],
+     "_upstream_quote": "可以决定寻路方向"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_037:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+     "bvid_stem": "BV1WKrFBCEQL_p1_35327705131",
+     "recorded_at": "2026-01-12",
+     "quotes": [
+      {
+       "text": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+       "t_start": 6458,
+       "t_end": 6481,
+       "t_start_upstream": 6458,
+       "t_start_line": 6458,
+       "t_line_label": "01:47:38"
+      }
+     ],
+     "_upstream_quote": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_037",
+    "trial_doc_id": "vod_wo_20261226_backlog13_037",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。 审核退回：53:23 之后主播马上起疑，要补上；诱导「同理」没有单独查证。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。 审核退回：53:23 之后主播马上起疑，要补上；诱导「同理」没有单独查证。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_037.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01",
+   "claim": "敌人同时受到恐惧和诱导时，恐惧的优先级比诱导高：无论先挂上哪一个，都先按恐惧走。",
+   "subject": "同时受到恐惧和诱导的敌人",
+   "condition": "敌人身上同时有恐惧和诱导；2025年8月时的版本",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "你这意思不就是恐惧都先吗 无论是谁先谁后 都是恐惧先",
+       "t_start": 3875,
+       "t_end": 3895,
+       "t_start_upstream": 3875,
+       "t_start_line": 3875,
+       "t_line_label": "01:04:35"
+      },
+      {
+       "text": "哦找到了是恐惧 优先级比诱导高",
+       "t_start": 4197,
+       "t_end": 4204,
+       "t_start_upstream": 4197,
+       "t_start_line": 4197,
+       "t_line_label": "01:09:57"
+      },
+      {
+       "text": "恐惧的优先级比诱导高 就这样",
+       "t_start": 4213,
+       "t_end": 4223,
+       "t_start_upstream": 4213,
+       "t_start_line": 4213,
+       "t_line_label": "01:10:13"
+      },
+      {
+       "text": "是解包是确定的唉 但是我没记住",
+       "t_start": 4204,
+       "t_end": 4213,
+       "t_start_upstream": 4204,
+       "t_start_line": 4204,
+       "t_line_label": "01:10:04"
+      }
+     ],
+     "_upstream_quote": "你这意思不就是恐惧都先吗 无论是谁先谁后 都是恐惧先"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "先创建的先生效 先挂上的先生效",
+       "t_start": 3203,
+       "t_end": 3212,
+       "t_start_upstream": 3203,
+       "t_start_line": 3203,
+       "t_line_label": "53:23"
+      }
+     ],
+     "_upstream_quote": "先创建的先生效 先挂上的先生效"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_040:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+     "bvid_stem": "BV1WKrFBCEQL_p1_35327705131",
+     "recorded_at": "2026-01-12",
+     "quotes": [
+      {
+       "text": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+       "t_start": 6458,
+       "t_end": 6481,
+       "t_start_upstream": 6458,
+       "t_start_line": 6458,
+       "t_line_label": "01:47:38"
+      }
+     ],
+     "_upstream_quote": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_040",
+    "trial_doc_id": "vod_wo_20261226_backlog13_040",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。 审核退回：53:23 之后主播马上起疑，要补上；「弹幕测试不作为依据」与引文自相矛盾，改成如实说明；「是解包是确定的」从佐证移进引文。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。 审核退回：53:23 之后主播马上起疑，要补上；「弹幕测试不作为依据」与引文自相矛盾，改成如实说明；「是解包是确定的」从佐证移进引文。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_040.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01",
+   "claim": "敌人同时带有多个恐惧 Buff 时，任何一个恐惧生成或结束，所有恐惧都会刷新一次自己的目标；因此一个不决定方向的恐惧结束时，正在决定方向的恐惧也会换目标，敌人还没走到原目标点就改往下一个目标点走。",
+   "subject": "同时带有多个恐惧 Buff 的敌人",
+   "condition": "敌人身上同时有多个恐惧 Buff，决定方向的那个还没结束；2025年8月时的版本",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "然后每个恐惧在生成和结束的时候 所有恐惧都会决定一下自己的方向",
+       "t_start": 4234,
+       "t_end": 4245,
+       "t_start_upstream": 4234,
+       "t_start_line": 4234,
+       "t_line_label": "01:10:34"
+      },
+      {
+       "text": "呃应该说都会刷新一次恐惧路径点",
+       "t_start": 4245,
+       "t_end": 4259,
+       "t_start_upstream": 4245,
+       "t_start_line": 4245,
+       "t_line_label": "01:10:45"
+      },
+      {
+       "text": "对就可以让那个恐惧在还没结束的时候 还没走到路径点 目标点的时候 就重新往下一个目标点走 因为他被刷新了",
+       "t_start": 4274,
+       "t_end": 4314,
+       "t_start_upstream": 4274,
+       "t_start_line": 4274,
+       "t_line_label": "01:11:14"
+      },
+      {
+       "text": "所有的恐惧Buff都会刷新自己的目标 所以一个看起来没生效的Buff 恐惧Buff结束了 他也会刷新那个正在生效",
+       "t_start": 4334,
+       "t_end": 4346,
+       "t_start_upstream": 4334,
+       "t_start_line": 4334,
+       "t_line_label": "01:12:14"
+      },
+      {
+       "text": "还没结束的恐惧Buff",
+       "t_start": 4346,
+       "t_end": 4374,
+       "t_start_upstream": 4346,
+       "t_start_line": 4346,
+       "t_line_label": "01:12:26"
+      }
+     ],
+     "_upstream_quote": "然后每个恐惧在生成和结束的时候 所有恐惧都会决定一下自己的方向"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "就是任何一个恐惧Buff开始结束的时候 都会更新一下恐惧的目标地块",
+       "t_start": 3488,
+       "t_end": 3501,
+       "t_start_upstream": 3488,
+       "t_start_line": 3488,
+       "t_line_label": "58:08"
+      }
+     ],
+     "_upstream_quote": "就是任何一个恐惧Buff开始结束的时候 都会更新一下恐惧的目标地块"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p1_35992570681",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "一个路径点踩完了之后再决定下一个路径点",
+       "t_start": 12748,
+       "t_end": 12769,
+       "t_start_upstream": 12748,
+       "t_start_line": 12748,
+       "t_line_label": "03:32:28"
+      }
+     ],
+     "_upstream_quote": "一个路径点踩完了之后再决定下一个路径点"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_041:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt",
+     "bvid_stem": "BV1WKrFBCEQL_p1_35327705131",
+     "recorded_at": "2026-01-12",
+     "quotes": [
+      {
+       "text": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的",
+       "t_start": 6458,
+       "t_end": 6481,
+       "t_start_upstream": 6458,
+       "t_start_line": 6458,
+       "t_line_label": "01:47:38"
+      }
+     ],
+     "_upstream_quote": "现在的话 在诱导和恐惧这种覆盖寻路的结算完毕之前 他是不会那个进不会完成原来的路径的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+    "transcripts_txt/BV1WKrFBCEQL_p1_35327705131.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_041",
+    "trial_doc_id": "vod_wo_20261226_backlog13_041",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播58:08第一次说，1:10:34和1:12:14两次展开，前后一致。库内 fc1:状态效果-9-10#r1「一个路径点踩完了之后再决定下一个」讲的是单个恐惧，本条是多个恐惧并存时的例外，不矛盾。039:c01 并入本条。 提交前自查：后来的录播有补充，没有推翻：2026年2月11日[BV1dVcbzFEdd_p1 03:32:28]说恐惧持续期间「一个路径点踩完了之后再决定下一个路径点」，这是没有别的恐惧来刷新时的常规，本条是多个恐惧并存时的例外。库内fc1:状态效果-9-10#r1已收常规，要写明两条的关系。 跨录播核对：「2026年2月11日的说法」「1月11日实测」没有写 BV 号；「主播后来那次」不清楚是哪次。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播58:08第一次说，1:10:34和1:12:14两次展开，前后一致。库内 fc1:状态效果-9-10#r1「一个路径点踩完了之后再决定下一个」讲的是单个恐惧，本条是多个恐惧并存时的例外，不矛盾。039:c01 并入本条。 提交前自查：后来的录播有补充，没有推翻：2026年2月11日[BV1dVcbzFEdd_p1 03:32:28]说恐惧持续期间「一个路径点踩完了之后再决定下一个路径点」，这是没有别的恐惧来刷新时的常规，本条是多个恐惧并存时的例外。库内fc1:状态效果-9-10#r1已收常规，要写明两条的关系。 跨录播核对：「2026年2月11日的说法」「1月11日实测」没有写 BV 号；「主播后来那次」不清楚是哪次。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_041.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_042:c01",
+   "claim": "敌人没有「不可移动」这样一种机制；动不了要落实到免疫失衡、自缚、停驻等具体机制，而且一种形式的不可移动不等于其他形式也动不了。",
+   "subject": "敌人的「不可移动」",
+   "condition": "universal",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_042:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "因为根本没有不可移动这样的东西不能这么写",
+       "t_start": 4588,
+       "t_end": 4596,
+       "t_start_upstream": 4588,
+       "t_start_line": 4588,
+       "t_line_label": "01:16:28"
+      },
+      {
+       "text": "就是要么你写免疫失衡 写自负 写那个就是停驻呃 停驻不写也行 那个东西是那个map的事",
+       "t_start": 4596,
+       "t_end": 4612,
+       "t_start_upstream": 4596,
+       "t_start_line": 4596,
+       "t_line_label": "01:16:36"
+      },
+      {
+       "text": "然后的话一种形式的不可移动 未必可以满足另一种形式的",
+       "t_start": 4829,
+       "t_end": 4841,
+       "t_start_upstream": 4829,
+       "t_start_line": 4829,
+       "t_line_label": "01:20:29"
+      }
+     ],
+     "_upstream_quote": "因为根本没有不可移动这样的东西不能这么写"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_042",
+    "trial_doc_id": "vod_wo_20261226_backlog13_042",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播纠正资料里「不可移动」的写法，从1:16:16到1:22:23反复确认不存在这种机制，并给出应当拆成哪几种。「自负」是「自缚」的误识。寻路、失衡、阻挡偏移、传送互不相通库里已有（fc1:位移-22-3#r1），本条只留「不可移动不是一种机制」这条勘误。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播纠正资料里「不可移动」的写法，从1:16:16到1:22:23反复确认不存在这种机制，并给出应当拆成哪几种。「自负」是「自缚」的误识。寻路、失衡、阻挡偏移、传送互不相通库里已有（fc1:位移-22-3#r1），本条只留「不可移动不是一种机制」这条勘误。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_042.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_043:c01",
+   "claim": "巨型单位正常情况下除了带有自缚，路线的检查点上也设有停驻。",
+   "subject": "巨型单位",
+   "condition": "正常情况",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_043:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "正常来讲矩形单位都是有自负的 他们也是有停驻的 检查点也是有停驻的",
+       "t_start": 4717,
+       "t_end": 4731,
+       "t_start_upstream": 4717,
+       "t_start_line": 4717,
+       "t_line_label": "01:18:37"
+      }
+     ],
+     "_upstream_quote": "正常来讲矩形单位都是有自负的 他们也是有停驻的 检查点也是有停驻的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_043:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "停驻不写也行 那个东西是那个map的事",
+       "t_start": 4596,
+       "t_end": 4612,
+       "t_start_upstream": 4596,
+       "t_start_line": 4596,
+       "t_line_label": "01:16:36"
+      }
+     ],
+     "_upstream_quote": "停驻不写也行 那个东西是那个map的事"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_043:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "然后巨型单位后跟了个不可移动哦",
+       "t_start": 4563,
+       "t_end": 4576,
+       "t_start_upstream": 4563,
+       "t_start_line": 4563,
+       "t_line_label": "01:16:03"
+      }
+     ],
+     "_upstream_quote": "然后巨型单位后跟了个不可移动哦"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_043",
+    "trial_doc_id": "vod_wo_20261226_backlog13_043",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "接在弹幕提到「巨型单位后跟了个不可移动」之后，「矩形单位」是「巨型单位」、「自负」是「自缚」的误识。带自缚这一半库里已有（vod_b2_700:c01，那条写成「剧情boss」「自负」），本条新增的是停驻。 跨录播核对：库内 vod_b2_700:c01 写「当前版本中，巨型boss均带有自缚状态」，本条限制却写「主播另说过曾有巨型 boss 不带自缚」，没写日期和出处，也没有把两条分开；「同场」的例子没有给时间。原话：BV1gpp46QEwe_p2 [55:42]「剧情boss都有自负 曾经也存在过没有的」；BV1CQtPz3Efy_p2 [25:14]「正常来讲这个脚的路径是停驻啊 首先他没有自负」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "接在弹幕提到「巨型单位后跟了个不可移动」之后，「矩形单位」是「巨型单位」、「自负」是「自缚」的误识。带自缚这一半库里已有（vod_b2_700:c01，那条写成「剧情boss」「自负」），本条新增的是停驻。 跨录播核对：库内 vod_b2_700:c01 写「当前版本中，巨型boss均带有自缚状态」，本条限制却写「主播另说过曾有巨型 boss 不带自缚」，没写日期和出处，也没有把两条分开；「同场」的例子没有给时间。原话：BV1gpp46QEwe_p2 [55:42]「剧情boss都有自负 曾经也存在过没有的」；BV1CQtPz3Efy_p2 [25:14]「正常来讲这个脚的路径是停驻啊 首先他没有自负」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_043.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01",
+   "claim": "界园的岁脚碰撞箱没有向上偏移；PRTS 条目曾写的「碰撞箱向上偏移二」是错的。",
+   "subject": "界园的岁脚",
+   "condition": "界园里的岁脚",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "他把那个碎角碎角复制粘贴了以前的怪的写法",
+       "t_start": 4887,
+       "t_end": 4901,
+       "t_start_upstream": 4887,
+       "t_start_line": 4887,
+       "t_line_label": "01:21:27"
+      },
+      {
+       "text": "写了个碰撞箱向上偏移二 还有一个什么 还有一个不可阻挡",
+       "t_start": 4901,
+       "t_end": 4918,
+       "t_start_upstream": 4901,
+       "t_start_line": 4901,
+       "t_line_label": "01:21:41"
+      },
+      {
+       "text": "首先他那个性碰撞箱向上偏移 二肯定是净胡扯的 那玩意根本没偏移",
+       "t_start": 4918,
+       "t_end": 4930,
+       "t_start_upstream": 4918,
+       "t_start_line": 4918,
+       "t_line_label": "01:21:58"
+      },
+      {
+       "text": "PRTS有一个严谨性问题",
+       "t_start": 4943,
+       "t_end": 4957,
+       "t_start_upstream": 4943,
+       "t_start_line": 4943,
+       "t_line_label": "01:22:23"
+      }
+     ],
+     "_upstream_quote": "他把那个碎角碎角复制粘贴了以前的怪的写法"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "bvid_stem": "BV1rchxziEgz_p4_31430018160",
+     "recorded_at": "2025-08-02",
+     "quotes": [
+      {
+       "text": "之前借元刚开的时候 碎角写的是根据锁定对象的阻挡数加哦",
+       "t_start": 1758,
+       "t_end": 1770,
+       "t_start_upstream": 1758,
+       "t_start_line": 1758,
+       "t_line_label": "29:18"
+      }
+     ],
+     "_upstream_quote": "之前借元刚开的时候 碎角写的是根据锁定对象的阻挡数加哦"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "这不比什么无藏二结局的碎角需要卡帧",
+       "t_start": 4537,
+       "t_end": 4557,
+       "t_start_upstream": 4537,
+       "t_start_line": 4537,
+       "t_line_label": "01:15:37"
+      }
+     ],
+     "_upstream_quote": "这不比什么无藏二结局的碎角需要卡帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "碰撞向偏移没了 但是不可阻挡还没改",
+       "t_start": 5008,
+       "t_end": 5022,
+       "t_start_upstream": 5008,
+       "t_start_line": 5008,
+       "t_line_label": "01:23:28"
+      }
+     ],
+     "_upstream_quote": "碰撞向偏移没了 但是不可阻挡还没改"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_044",
+    "trial_doc_id": "vod_wo_20261226_backlog13_044",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播明确否定条目写法并给出正确情况，属于勘误。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件不宜写 universal。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播明确否定条目写法并给出正确情况，属于勘误。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件不宜写 universal。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_044.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02",
+   "claim": "界园的岁脚可以被阻挡；PRTS 条目写的「不可阻挡」是错的。",
+   "subject": "界园的岁脚",
+   "condition": "卡在特定帧把干员部署下去时",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "写了个碰撞箱向上偏移二 还有一个什么 还有一个不可阻挡",
+       "t_start": 4901,
+       "t_end": 4918,
+       "t_start_upstream": 4901,
+       "t_start_line": 4901,
+       "t_line_label": "01:21:41"
+      },
+      {
+       "text": "是不可阻挡是不存在的 实际上它可以阻挡",
+       "t_start": 4918,
+       "t_end": 4930,
+       "t_start_upstream": 4918,
+       "t_start_line": 4918,
+       "t_line_label": "01:21:58"
+      },
+      {
+       "text": "现在不是那个有什么碎角在多少帧吓人 他可以部署下去吗 然后还发现可以阻挡",
+       "t_start": 4930,
+       "t_end": 4943,
+       "t_start_upstream": 4930,
+       "t_start_line": 4930,
+       "t_line_label": "01:22:10"
+      },
+      {
+       "text": "PRTS有一个严谨性问题",
+       "t_start": 4943,
+       "t_end": 4957,
+       "t_start_upstream": 4943,
+       "t_start_line": 4943,
+       "t_line_label": "01:22:23"
+      }
+     ],
+     "_upstream_quote": "写了个碰撞箱向上偏移二 还有一个什么 还有一个不可阻挡"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "bvid_stem": "BV1rchxziEgz_p4_31430018160",
+     "recorded_at": "2025-08-02",
+     "quotes": [
+      {
+       "text": "之前借元刚开的时候 碎角写的是根据锁定对象的阻挡数加哦",
+       "t_start": 1758,
+       "t_end": 1770,
+       "t_start_upstream": 1758,
+       "t_start_line": 1758,
+       "t_line_label": "29:18"
+      }
+     ],
+     "_upstream_quote": "之前借元刚开的时候 碎角写的是根据锁定对象的阻挡数加哦"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "这不比什么无藏二结局的碎角需要卡帧",
+       "t_start": 4537,
+       "t_end": 4557,
+       "t_start_upstream": 4537,
+       "t_start_line": 4537,
+       "t_line_label": "01:15:37"
+      }
+     ],
+     "_upstream_quote": "这不比什么无藏二结局的碎角需要卡帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_044:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "碰撞向偏移没了 但是不可阻挡还没改",
+       "t_start": 5008,
+       "t_end": 5022,
+       "t_start_upstream": 5008,
+       "t_start_line": 5008,
+       "t_line_label": "01:23:28"
+      }
+     ],
+     "_upstream_quote": "碰撞向偏移没了 但是不可阻挡还没改"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_044",
+    "trial_doc_id": "vod_wo_20261226_backlog13_044",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。 审核退回：「可以阻挡」是转述近期的发现，不是当场实测。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。 审核退回：「可以阻挡」是转述近期的发现，不是当场实测。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_044.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01",
+   "claim": "萨卡兹肉鸽的排风口里，萨卡兹穿刺手的路线在 (7, 2) 这一格有一个坐标为 (7.37, 1.82) 的路径点，即比格子中心右偏0.37格、下偏0.18格；萨卡兹穿刺手走到这个点才拐弯，移速合适时会掉进坑里。",
+   "subject": "排风口的萨卡兹穿刺手",
+   "condition": "萨卡兹肉鸽的排风口；入坑要求移速合适",
+   "scope": "instance",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "然后的话这一个就是那个穿刺手的路线 7.371.82",
+       "t_start": 6391,
+       "t_end": 6408,
+       "t_start_upstream": 6391,
+       "t_start_line": 6391,
+       "t_line_label": "01:46:31"
+      },
+      {
+       "text": "这是七二格 七二格 右偏0.37 下偏0.18",
+       "t_start": 6424,
+       "t_end": 6437,
+       "t_start_upstream": 6424,
+       "t_start_line": 6424,
+       "t_line_label": "01:47:04"
+      },
+      {
+       "text": "一个位置有个路径点 所以穿刺手就会走到这个位置 然后才拐弯 如果移速合适的话 他就会入坑了",
+       "t_start": 6437,
+       "t_end": 6448,
+       "t_start_upstream": 6437,
+       "t_start_line": 6437,
+       "t_line_label": "01:47:17"
+      }
+     ],
+     "_upstream_quote": "然后的话这一个就是那个穿刺手的路线 7.371.82"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "集成战略的那个呃 萨卡兹的",
+       "t_start": 6013,
+       "t_end": 6028,
+       "t_start_upstream": 6013,
+       "t_start_line": 6013,
+       "t_line_label": "01:40:13"
+      }
+     ],
+     "_upstream_quote": "集成战略的那个呃 萨卡兹的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "排风口 排风口首先map自己就有一定的功能啊 你看他自己就可以看出来 这个地方是有一个偏右的路径点的",
+       "t_start": 6028,
+       "t_end": 6047,
+       "t_start_upstream": 6028,
+       "t_start_line": 6028,
+       "t_line_label": "01:40:28"
+      }
+     ],
+     "_upstream_quote": "排风口 排风口首先map自己就有一定的功能啊 你看他自己就可以看出来 这个地方是有一个偏右的路径点的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "就可以解释路神那个排风口给他减速 他反而可以进坑嗯",
+       "t_start": 2629,
+       "t_end": 2645,
+       "t_start_upstream": 2629,
+       "t_start_line": 2629,
+       "t_line_label": "43:49"
+      }
+     ],
+     "_upstream_quote": "就可以解释路神那个排风口给他减速 他反而可以进坑嗯"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "右偏0.37 1.82 下偏0.18",
+       "t_start": 2782,
+       "t_end": 2794,
+       "t_start_upstream": 2782,
+       "t_start_line": 2782,
+       "t_line_label": "46:22"
+      }
+     ],
+     "_upstream_quote": "右偏0.37 1.82 下偏0.18"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "1.6875每格 0.0563每帧 这是它的移动数值",
+       "t_start": 3084,
+       "t_end": 3094,
+       "t_start_upstream": 3084,
+       "t_start_line": 3084,
+       "t_line_label": "51:24"
+      }
+     ],
+     "_upstream_quote": "1.6875每格 0.0563每帧 这是它的移动数值"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "如果他某帧直接踩在右半边儿",
+       "t_start": 3164,
+       "t_end": 3172,
+       "t_start_upstream": 3164,
+       "t_start_line": 3164,
+       "t_line_label": "52:44"
+      }
+     ],
+     "_upstream_quote": "如果他某帧直接踩在右半边儿"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "那么从这里刹车 他就会在下坑",
+       "t_start": 3172,
+       "t_end": 3178,
+       "t_start_upstream": 3172,
+       "t_start_line": 3172,
+       "t_line_label": "52:52"
+      }
+     ],
+     "_upstream_quote": "那么从这里刹车 他就会在下坑"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "得在他前面减速",
+       "t_start": 3288,
+       "t_end": 3293,
+       "t_start_upstream": 3288,
+       "t_start_line": 3288,
+       "t_line_label": "54:48"
+      }
+     ],
+     "_upstream_quote": "得在他前面减速"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_046:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "如果在这里减速的话 会减少它的刹车距离 他就根本不可能下坑了",
+       "t_start": 3293,
+       "t_end": 3304,
+       "t_start_upstream": 3293,
+       "t_start_line": 3293,
+       "t_line_label": "54:53"
+      }
+     ],
+     "_upstream_quote": "如果在这里减速的话 会减少它的刹车距离 他就根本不可能下坑了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_046",
+    "trial_doc_id": "vod_wo_20261226_backlog13_046",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "数值由主播当场用程序从地图文件读出，两次念出一致。1:47:01主播一度切错图，随后找回排风口再指认同一格。穿刺手的正式名是「萨卡兹穿刺手」。库内没有排风口路径点的条目。 提交前自查：数值和方向都对，2025年12月11日的录播又读出同一组坐标。那一场还补充了移速条件：[BV1TomVBBEK1_p2 43:49]「排风口给他减速 他反而可以进坑」，本卡限制只写了没有说合适的移速。 交审前依据检查：「排风口」在 prts_entities.json 里查不到，限制没有注明。 最后一轮检查：旧限制说2025年12月11日那场「仍没有给出具体移速」，不实。同一场 BV1TomVBBEK1_p2 [51:24] 报出「1.6875每格 0.0563每帧 这是它的移动数值」，[52:44] 起讲了入坑条件（那一帧踩在右半边、从那里刹车才会下坑），[53:43] 至 [54:53] 讲了减速要在路径点前面，在路径点上减速反而不可能下坑。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "数值由主播当场用程序从地图文件读出，两次念出一致。1:47:01主播一度切错图，随后找回排风口再指认同一格。穿刺手的正式名是「萨卡兹穿刺手」。库内没有排风口路径点的条目。 提交前自查：数值和方向都对，2025年12月11日的录播又读出同一组坐标。那一场还补充了移速条件：[BV1TomVBBEK1_p2 43:49]「排风口给他减速 他反而可以进坑」，本卡限制只写了没有说合适的移速。 交审前依据检查：「排风口」在 prts_entities.json 里查不到，限制没有注明。 最后一轮检查：旧限制说2025年12月11日那场「仍没有给出具体移速」，不实。同一场 BV1TomVBBEK1_p2 [51:24] 报出「1.6875每格 0.0563每帧 这是它的移动数值」，[52:44] 起讲了入坑条件（那一帧踩在右半边、从那里刹车才会下坑），[53:43] 至 [54:53] 讲了减速要在路径点前面，在路径点上减速反而不可能下坑。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_046.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_048:c01",
+   "claim": "每个敌人的坐标相对于贴图的偏移都可以单独设置，所以按截图里贴图的位置量像素，得到的敌人位置不一定准。",
+   "subject": "敌人坐标与贴图的相对位置",
+   "condition": "用截图量像素的办法估算敌人坐标时",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_048:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "比如直接截图量距离 截图不是很准 截图不是很准",
+       "t_start": 6717,
+       "t_end": 6735,
+       "t_start_upstream": 6717,
+       "t_start_line": 6717,
+       "t_line_label": "01:51:57"
+      },
+      {
+       "text": "因为每一个怪都可以独立的调整他的坐标 相对于他的贴图的偏移",
+       "t_start": 6735,
+       "t_end": 6745,
+       "t_start_upstream": 6735,
+       "t_start_line": 6735,
+       "t_line_label": "01:52:15"
+      }
+     ],
+     "_upstream_quote": "比如直接截图量距离 截图不是很准 截图不是很准"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_048:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p8_39345130981.txt",
+     "bvid_stem": "BV1iFjS65EUs_p8_39345130981",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "足坐标和贴图的坐标实际上是因每个怪而异的",
+       "t_start": 77,
+       "t_end": 94,
+       "t_start_upstream": 77,
+       "t_start_line": 77,
+       "t_line_label": "01:17"
+      }
+     ],
+     "_upstream_quote": "足坐标和贴图的坐标实际上是因每个怪而异的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_048:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p8_39345130981.txt",
+     "bvid_stem": "BV1iFjS65EUs_p8_39345130981",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "它的贴图的坐标是右偏0.086",
+       "t_start": 17,
+       "t_end": 31,
+       "t_start_upstream": 17,
+       "t_start_line": 17,
+       "t_line_label": "00:17"
+      }
+     ],
+     "_upstream_quote": "它的贴图的坐标是右偏0.086"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+    "transcripts_txt/BV1iFjS65EUs_p8_39345130981.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_048",
+    "trial_doc_id": "vod_wo_20261226_backlog13_048",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。 审核退回：「只求大概时仍可以用」说的是量 PRTS map 的线条，不是量敌人贴图。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。 审核退回：「只求大概时仍可以用」说的是量 PRTS map 的线条，不是量敌人贴图。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_048.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_049:c02",
+   "claim": "敌人设有出生偏移时，即使路径点都不在坑里，实际位置加上这个偏移后也可能落进坑里，敌人可能因此自己入坑。",
+   "subject": "设有出生偏移的敌人",
+   "condition": "敌人设有出生偏移；路径点本身不在坑里",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_049:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "他是通过这样的方法实现偏移 出生偏移的 也就导致了他后面所有的巡逻过程 都会有一个偏移 也就导致了他那个能入坑的",
+       "t_start": 6983,
+       "t_end": 6996,
+       "t_start_upstream": 6983,
+       "t_start_line": 6983,
+       "t_line_label": "01:56:23"
+      },
+      {
+       "text": "就是本来你看着他的路径路径点不在坑里 但是如果算上这个偏移 他就可能在坑里就会出现这样一个情况",
+       "t_start": 6996,
+       "t_end": 7009,
+       "t_start_upstream": 6996,
+       "t_start_line": 6996,
+       "t_line_label": "01:56:36"
+      },
+      {
+       "text": "里面会有一个怪是会自动入坑的 这个怪的情况是什么样子呢 就是他有一个叫出生偏移的东西",
+       "t_start": 6876,
+       "t_end": 6889,
+       "t_start_upstream": 6876,
+       "t_start_line": 6876,
+       "t_line_label": "01:54:36"
+      }
+     ],
+     "_upstream_quote": "他是通过这样的方法实现偏移 出生偏移的 也就导致了他后面所有的巡逻过程 都会有一个偏移 也就导致了他那个能入坑的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_049:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "但是它的偏移的做法是把实体坐标偏移了",
+       "t_start": 6970,
+       "t_end": 6983,
+       "t_start_upstream": 6970,
+       "t_start_line": 6970,
+       "t_line_label": "01:56:10"
+      }
+     ],
+     "_upstream_quote": "但是它的偏移的做法是把实体坐标偏移了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_049",
+    "trial_doc_id": "vod_wo_20261226_backlog13_049",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "出生偏移会让实体坐标一直偏离寻路坐标，库里已有；本条是它对入坑的影响，库内没有。「巡逻过程」应为「寻路过程」。 交审前依据检查：引文截短，整张卡看不到「出生偏移」四个字；原话是「可能」，结论写成「会因此自己入坑」偏强；条件「路线靠近坑」没有原话。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "出生偏移会让实体坐标一直偏离寻路坐标，库里已有；本条是它对入坑的影响，库内没有。「巡逻过程」应为「寻路过程」。 交审前依据检查：引文截短，整张卡看不到「出生偏移」四个字；原话是「可能」，结论写成「会因此自己入坑」偏强；条件「路线靠近坑」没有原话。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_049.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c01",
+   "claim": "PRTS map 显示的敌人路径不计出生偏移，所以带出生偏移、实际会入坑的敌人，从图上看不出会下坑。",
+   "subject": "PRTS map 显示的敌人路径",
+   "condition": "敌人设有出生偏移；2025年8月时的 PRTS map",
+   "scope": "universal",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "但是如果算上这个偏移 他就可能在坑里就会出现这样一个情况 而map他不会考虑这种东西",
+       "t_start": 6996,
+       "t_end": 7009,
+       "t_start_upstream": 6996,
+       "t_start_line": 6996,
+       "t_line_label": "01:56:36"
+      },
+      {
+       "text": "他不会取他的路径显示 一定是不会下坑",
+       "t_start": 7009,
+       "t_end": 7017,
+       "t_start_upstream": 7009,
+       "t_start_line": 7009,
+       "t_line_label": "01:56:49"
+      },
+      {
+       "text": "他是通过这样的方法实现偏移 出生偏移的",
+       "t_start": 6983,
+       "t_end": 6996,
+       "t_start_upstream": 6983,
+       "t_start_line": 6983,
+       "t_line_label": "01:56:23"
+      }
+     ],
+     "_upstream_quote": "但是如果算上这个偏移 他就可能在坑里就会出现这样一个情况 而map他不会考虑这种东西"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "但是问题是就是因为考虑了那个寻路的光标 在寻路的光标是在格子中心的",
+       "t_start": 6955,
+       "t_end": 6970,
+       "t_start_upstream": 6955,
+       "t_start_line": 6955,
+       "t_line_label": "01:55:55"
+      }
+     ],
+     "_upstream_quote": "但是问题是就是因为考虑了那个寻路的光标 在寻路的光标是在格子中心的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_050",
+    "trial_doc_id": "vod_wo_20261226_backlog13_050",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "说的是资料的口径，会直接影响判断敌人入不入坑，不是软件操作步骤，因此保留。实例见 c02。 交审前依据检查：引文「map他不会考虑这种东西」没有说明「这种东西」是出生偏移，同一行前半句和上一行才有，应延长并补上。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "说的是资料的口径，会直接影响判断敌人入不入坑，不是软件操作步骤，因此保留。实例见 c02。 交审前依据检查：引文「map他不会考虑这种东西」没有说明「这种东西」是出生偏移，同一行前半句和上一行才有，应延长并补上。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_050.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c02",
+   "claim": "萨米肉鸽的死囚之夜里，有一个敌人因为设有出生偏移会自己入坑；在 PRTS map 上看，它的路径不在坑里。",
+   "subject": "死囚之夜里带出生偏移的敌人",
+   "condition": "集成战略「探索者的银凇止境」的死囚之夜",
+   "scope": "instance",
+   "category": "寻路",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "这一条实际上在坑里面",
+       "t_start": 6847,
+       "t_end": 6854,
+       "t_start_upstream": 6847,
+       "t_start_line": 6847,
+       "t_line_label": "01:54:07"
+      },
+      {
+       "text": "敌人的寻路之中有一个叫出生偏移的东西嗯",
+       "t_start": 6860,
+       "t_end": 6876,
+       "t_start_upstream": 6860,
+       "t_start_line": 6860,
+       "t_line_label": "01:54:20"
+      },
+      {
+       "text": "里面会有一个怪是会自动入坑的 这个怪的情况是什么样子呢 就是他有一个叫出生偏移的东西 他让自己不出生在格子中心",
+       "t_start": 6876,
+       "t_end": 6889,
+       "t_start_upstream": 6876,
+       "t_start_line": 6876,
+       "t_line_label": "01:54:36"
+      },
+      {
+       "text": "这些路径我们看了一遍之后 有哪个在坑里面吗",
+       "t_start": 6828,
+       "t_end": 6838,
+       "t_start_upstream": 6828,
+       "t_start_line": 6828,
+       "t_line_label": "01:53:48"
+      },
+      {
+       "text": "没有吧",
+       "t_start": 6838,
+       "t_end": 6841,
+       "t_start_upstream": 6838,
+       "t_start_line": 6838,
+       "t_line_label": "01:53:58"
+      },
+      {
+       "text": "就是map有一个什么问题",
+       "t_start": 6854,
+       "t_end": 6860,
+       "t_start_upstream": 6854,
+       "t_start_line": 6854,
+       "t_line_label": "01:54:14"
+      }
+     ],
+     "_upstream_quote": "这一条实际上在坑里面"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "集成战略的探索者的吟松止境 死囚之夜这个关卡",
+       "t_start": 6799,
+       "t_end": 6808,
+       "t_start_upstream": 6799,
+       "t_start_line": 6799,
+       "t_line_label": "01:53:19"
+      }
+     ],
+     "_upstream_quote": "集成战略的探索者的吟松止境 死囚之夜这个关卡"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p2_31532647134:vod_wo_20261226_backlog13_050:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p2_31532647134",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "你可以找一下萨米死仇之夜的那个视频啊",
+       "t_start": 6860,
+       "t_end": 6876,
+       "t_start_upstream": 6860,
+       "t_start_line": 6860,
+       "t_line_label": "01:54:20"
+      }
+     ],
+     "_upstream_quote": "你可以找一下萨米死仇之夜的那个视频啊"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p2_31532647134",
+    "workorder_id": "vod_wo_20261226_backlog13_050",
+    "trial_doc_id": "vod_wo_20261226_backlog13_050",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐条看过死囚之夜的路径，指出其中一条实际在坑里，原因是出生偏移。字幕两处分别写作「死囚之夜」「死仇之夜」，按前者；「吟松止境」是「银凇止境」的误识。 交审前依据检查：后半句「在 PRTS map 上看，路径不在坑里」只有佐证里的一句提问，引文没有；主播自问自答的几句应进引文。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐条看过死囚之夜的路径，指出其中一条实际在坑里，原因是出生偏移。字幕两处分别写作「死囚之夜」「死仇之夜」，按前者；「吟松止境」是「银凇止境」的误识。 交审前依据检查：后半句「在 PRTS map 上看，路径不在坑里」只有佐证里的一句提问，引文没有；主播自问自答的几句应进引文。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_050.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01",
+   "claim": "装置按角色类算，受击碰撞半径是0.25格，普通敌人一般是0.1格，所以同一个攻击能不能打到装置，和能不能打到普通敌人，结果可以不同。",
+   "subject": "装置与普通敌人的受击判定",
+   "condition": "攻击按碰撞判定命中；普通敌人为一般情况",
+   "scope": "universal",
+   "category": "索敌",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "就是角色类和敌人类是不一样的 角色类0.25 敌人类0.10点呃",
+       "t_start": 216,
+       "t_end": 228,
+       "t_start_upstream": 216,
+       "t_start_line": 216,
+       "t_line_label": "03:36"
+      },
+      {
+       "text": "这些一般是0.1 所以你能不能打到装置和能不能打到那个 就是一个普通的敌人 本来也是有差异的",
+       "t_start": 228,
+       "t_end": 244,
+       "t_start_upstream": 228,
+       "t_start_line": 228,
+       "t_line_label": "03:48"
+      },
+      {
+       "text": "角色类就是这种部署在格子中心不会动的 他们没有路径设置",
+       "t_start": 132,
+       "t_end": 146,
+       "t_start_upstream": 132,
+       "t_start_line": 132,
+       "t_line_label": "02:12"
+      }
+     ],
+     "_upstream_quote": "就是角色类和敌人类是不一样的 角色类0.25 敌人类0.10点呃"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "bvid_stem": "BV1rchxziEgz_p4_31430018160",
+     "recorded_at": "2025-08-02",
+     "quotes": [
+      {
+       "text": "如果打装置的话 装置自己还有0.25的射击半径",
+       "t_start": 1077,
+       "t_end": 1090,
+       "t_start_upstream": 1077,
+       "t_start_line": 1077,
+       "t_line_label": "17:57"
+      }
+     ],
+     "_upstream_quote": "如果打装置的话 装置自己还有0.25的射击半径"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "作为受击碰撞箱 敌人是0.1大小的圆",
+       "t_start": 2256,
+       "t_end": 2309,
+       "t_start_upstream": 2256,
+       "t_start_line": 2256,
+       "t_line_label": "37:36"
+      }
+     ],
+     "_upstream_quote": "作为受击碰撞箱 敌人是0.1大小的圆"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "一般是一样的 但是你不能排除鹰角 偶尔就给你搞一些特殊",
+       "t_start": 113,
+       "t_end": 132,
+       "t_start_upstream": 113,
+       "t_start_line": 113,
+       "t_line_label": "01:53"
+      }
+     ],
+     "_upstream_quote": "一般是一样的 但是你不能排除鹰角 偶尔就给你搞一些特殊"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "它的受击半径有0.4",
+       "t_start": 8687,
+       "t_end": 8724,
+       "t_start_upstream": 8687,
+       "t_start_line": 8687,
+       "t_line_label": "02:24:47"
+      }
+     ],
+     "_upstream_quote": "它的受击半径有0.4"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "所以我还是建议这种东西 直接去从碰撞上去考虑",
+       "t_start": 244,
+       "t_end": 259,
+       "t_start_upstream": 244,
+       "t_start_line": 244,
+       "t_line_label": "04:04"
+      }
+     ],
+     "_upstream_quote": "所以我还是建议这种东西 直接去从碰撞上去考虑"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "行星碎屑受击 判定区域半径0.4",
+       "t_start": 4003,
+       "t_end": 4020,
+       "t_start_upstream": 4003,
+       "t_start_line": 4003,
+       "t_line_label": "01:06:43"
+      }
+     ],
+     "_upstream_quote": "行星碎屑受击 判定区域半径0.4"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p1_35992570681",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "所有的装置都是角色类单位",
+       "t_start": 3279,
+       "t_end": 3288,
+       "t_start_upstream": 3279,
+       "t_start_line": 3279,
+       "t_line_label": "54:39"
+      }
+     ],
+     "_upstream_quote": "所有的装置都是角色类单位"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+    "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+    "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p3_31532650343",
+    "workorder_id": "vod_wo_20261226_backlog13_053",
+    "trial_doc_id": "vod_wo_20261226_backlog13_053",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "两个半径的数值库里分别已有（qq_expansion:w000127:c03 角色类0.25，vod_b2_257:c01 普通敌人0.1），本条只留由此得出的装置与普通敌人打得到、打不到会不同这一结论。装置属于角色类见 fc1:索敌-9-15#r3，佐证引文是主播另一场直接说装置的半径为0.25。 提交前自查：「碰撞半径」没说是哪一种。主播后来把受击碰撞箱和物理碰撞箱分开讲（[BV1qReG6XE6W_p1 37:36]「作为受击碰撞箱 敌人是0.1大小的圆」「而物理碰撞箱是一个胶囊型的碰撞箱」），本卡讲的是受击。原话[03:36]给的分类是「角色类0.25」，装置是因为属于角色类才是0.25，也应写明。 交审前依据检查：「装置按角色类算」在引文里没有依据，同场[02:12]有解释；条件「按碰撞判定」在引文和佐证里看不到，下一行有原话；本场没有说0.25是哪种半径，限制没有写明。 最后一轮检查：旧限制说受击半径0.4的单位「没有点名」，不实。同一场 BV1RuiiBUEfT_p1 [01:06:43] 点名「行星碎屑受击 判定区域半径0.4」，是「普通敌人一般0.1」的明确例外。另外结论里「装置按角色类算」在本条引文里没有直说，补一条直接说到的佐证 BV1dVcbzFEdd_p1 [54:39]。 跨录播核对：「主播后来说」「另两场录播」没有写日期和 BV 号。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "两个半径的数值库里分别已有（qq_expansion:w000127:c03 角色类0.25，vod_b2_257:c01 普通敌人0.1），本条只留由此得出的装置与普通敌人打得到、打不到会不同这一结论。装置属于角色类见 fc1:索敌-9-15#r3，佐证引文是主播另一场直接说装置的半径为0.25。 提交前自查：「碰撞半径」没说是哪一种。主播后来把受击碰撞箱和物理碰撞箱分开讲（[BV1qReG6XE6W_p1 37:36]「作为受击碰撞箱 敌人是0.1大小的圆」「而物理碰撞箱是一个胶囊型的碰撞箱」），本卡讲的是受击。原话[03:36]给的分类是「角色类0.25」，装置是因为属于角色类才是0.25，也应写明。 交审前依据检查：「装置按角色类算」在引文里没有依据，同场[02:12]有解释；条件「按碰撞判定」在引文和佐证里看不到，下一行有原话；本场没有说0.25是哪种半径，限制没有写明。 最后一轮检查：旧限制说受击半径0.4的单位「没有点名」，不实。同一场 BV1RuiiBUEfT_p1 [01:06:43] 点名「行星碎屑受击 判定区域半径0.4」，是「普通敌人一般0.1」的明确例外。另外结论里「装置按角色类算」在本条引文里没有直说，补一条直接说到的佐证 BV1dVcbzFEdd_p1 [54:39]。 跨录播核对：「主播后来说」「另两场录播」没有写日期和 BV 号。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_053.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c01",
+   "claim": "残党萨克斯手的弹道发射点在自身坐标偏下的脚底位置，所以看上去弹道和身体有错位；肉眼看到的弹道与实际碰撞位置基本相符。",
+   "subject": "残党萨克斯手的弹道",
+   "condition": "残党萨克斯手远程攻击时",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "萨克斯那个是有碰撞的呀 他的问题在于它的弹道发射点是自己坐标偏下",
+       "t_start": 524,
+       "t_end": 539,
+       "t_start_upstream": 524,
+       "t_start_line": 524,
+       "t_line_label": "08:44"
+      },
+      {
+       "text": "呃但是他其实那个视觉上你能看到的弹道 其实还是挺符合的 挺符合它的碰撞位置的",
+       "t_start": 539,
+       "t_end": 553,
+       "t_start_upstream": 539,
+       "t_start_line": 539,
+       "t_line_label": "08:59"
+      },
+      {
+       "text": "就是他发射弹道的中心在自己脚底下 所以你会感觉有一种错位感",
+       "t_start": 553,
+       "t_end": 568,
+       "t_start_upstream": 553,
+       "t_start_line": 553,
+       "t_line_label": "09:13"
+      }
+     ],
+     "_upstream_quote": "萨克斯那个是有碰撞的呀 他的问题在于它的弹道发射点是自己坐标偏下"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "三血三盾说萨克斯远程打不到人啊",
+       "t_start": 524,
+       "t_end": 539,
+       "t_start_upstream": 524,
+       "t_start_line": 524,
+       "t_line_label": "08:44"
+      }
+     ],
+     "_upstream_quote": "三血三盾说萨克斯远程打不到人啊"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p3_31532650343",
+    "workorder_id": "vod_wo_20261226_backlog13_056",
+    "trial_doc_id": "vod_wo_20261226_backlog13_056",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "弹幕说萨克斯远程打不到人，主播解释原因在弹道发射点偏下。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。库内没有该敌人的条目。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "弹幕说萨克斯远程打不到人，主播解释原因在弹道发射点偏下。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。库内没有该敌人的条目。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_056.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c02",
+   "claim": "残党萨克斯手的弹道带有碰撞箱，按弹道有没有碰到干员来判定命中，没碰到就打不到人。",
+   "subject": "残党萨克斯手的弹道",
+   "condition": "残党萨克斯手远程攻击时",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2025-08",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "萨克斯那个是有碰撞的呀",
+       "t_start": 524,
+       "t_end": 539,
+       "t_start_upstream": 524,
+       "t_start_line": 524,
+       "t_line_label": "08:44"
+      },
+      {
+       "text": "他自己也有一个碰撞箱 如果没碰到的话",
+       "t_start": 553,
+       "t_end": 568,
+       "t_start_upstream": 553,
+       "t_start_line": 553,
+       "t_line_label": "09:13"
+      },
+      {
+       "text": "就打不到人 就这么简单",
+       "t_start": 568,
+       "t_end": 588,
+       "t_start_upstream": 568,
+       "t_start_line": 568,
+       "t_line_label": "09:28"
+      },
+      {
+       "text": "他看和干员重叠 不重叠就没了",
+       "t_start": 568,
+       "t_end": 588,
+       "t_start_upstream": 568,
+       "t_start_line": 568,
+       "t_line_label": "09:28"
+      }
+     ],
+     "_upstream_quote": "萨克斯那个是有碰撞的呀"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt",
+     "bvid_stem": "BV1CQtPz3Efy_p3_31532650343",
+     "recorded_at": "2025-08-07",
+     "quotes": [
+      {
+       "text": "三血三盾说萨克斯远程打不到人啊",
+       "t_start": 524,
+       "t_end": 539,
+       "t_start_upstream": 524,
+       "t_start_line": 524,
+       "t_line_label": "08:44"
+      }
+     ],
+     "_upstream_quote": "三血三盾说萨克斯远程打不到人啊"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1CQtPz3Efy_p3_31532650343.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog13",
+    "stem": "BV1CQtPz3Efy_p3_31532650343",
+    "workorder_id": "vod_wo_20261226_backlog13_056",
+    "trial_doc_id": "vod_wo_20261226_backlog13_056",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog13.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播用来解释为什么远程会打不到人，与 c01 是两件事：c01 讲从哪里发射，本条讲怎么判定命中。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播用来解释为什么远程会打不到人，与 c01 是两件事：c01 讲从哪里发射，本条讲怎么判定命中。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog13：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_056.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

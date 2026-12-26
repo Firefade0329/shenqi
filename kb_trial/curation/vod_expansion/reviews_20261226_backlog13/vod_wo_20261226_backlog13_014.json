@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_014",
+  "stem": "BV1W38zzVEDX_p2_31365268153",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "6d9d8632ad33dce4ba2dba79d3957b8d3f06e6cfe8c75bb2e6ee7ab10da2d106",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人移速慢时，避障力系数取 max，移速比理论移速保底取 0.5。",
+      "verdict": "reject",
+      "reason": "重复：移速因子（惯性向量大小÷理论移速）与0.5取大，已有 fc1:位移-15-6#r0。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "避障力向量默认是一，和 0.5 的系数一起得出实际避障力。",
+      "verdict": "reject",
+      "reason": "重复且原话不完整：实际避障力等于避障力向量乘移速因子，已有 fc1:位移-15-6#r0；「让利向量」转写不清，「默认是一」紧接着就被主播自己限定为目标在周围四格时才成立，单独收会误导。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

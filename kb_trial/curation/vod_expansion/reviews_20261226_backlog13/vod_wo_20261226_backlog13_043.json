@@ -1,0 +1,49 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_043",
+  "stem": "BV1CQtPz3Efy_p2_31532647134",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:33:13Z",
+  "source_sha256": "e01813ad7ebb17be66344be9cde795704dc168da14fed69ff2bca64cc7dfa6e6",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "巨型单位正常情况下除了带有自缚，路线的检查点上也设有停驻。",
+      "subject": "巨型单位",
+      "condition": "正常情况",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "正常来讲矩形单位都是有自负的 他们也是有停驻的 检查点也是有停驻的",
+          "t_start": 4717,
+          "t_end": 4731
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1CQtPz3Efy_p2_31532647134",
+          "text": "停驻不写也行 那个东西是那个map的事",
+          "t_start": 4596,
+          "t_end": 4612
+        },
+        {
+          "stem": "BV1CQtPz3Efy_p2_31532647134",
+          "text": "然后巨型单位后跟了个不可移动哦",
+          "t_start": 4563,
+          "t_end": 4576
+        }
+      ],
+      "reason": "接在弹幕提到「巨型单位后跟了个不可移动」之后，「矩形单位」是「巨型单位」、「自负」是「自缚」的误识。带自缚这一半库里已有（vod_b2_700:c01，那条写成「剧情boss」「自负」），本条新增的是停驻。 跨录播核对：库内 vod_b2_700:c01 写「当前版本中，巨型boss均带有自缚状态」，本条限制却写「主播另说过曾有巨型 boss 不带自缚」，没写日期和出处，也没有把两条分开；「同场」的例子没有给时间。原话：BV1gpp46QEwe_p2 [55:42]「剧情boss都有自负 曾经也存在过没有的」；BV1CQtPz3Efy_p2 [25:14]「正常来讲这个脚的路径是停驻啊 首先他没有自负」。",
+      "limitations": [
+        "「正常来讲」表示有例外：同场（2025年8月6日 BV1CQtPz3Efy_p2 [25:14]）说界园的大脚没有自缚、只是停驻。",
+        "2026年10月9日 BV1gpp46QEwe_p2 [55:42] 说巨型 boss 都有自缚、曾经存在过没有的；库内 vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_700:c01 据此写「当前版本中，巨型boss均带有自缚状态」。那条讲2026年10月时的巨型 boss，本条是2025年8月6日对巨型单位的一般说法，两条不矛盾。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_027",
+  "stem": "BV1W38zzVEDX_p4_31386832074",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "25d4cbefc6935446cabdb756ceea9e14b9805ff6b476e330f4ab07aea136ad5a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播列出的界园肉鸽统计：网上有 28 杠 78、4 杠 34 和零杠 19 几组数据，主播自己得到一杠 17。",
+      "verdict": "reject",
+      "reason": "闸门3：令的出货统计，样本小，只记录当时的数据，不是可复用的规则。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播自己的一杠 17 更接近 4 杠 34 和零杠 19，没法支持 28 杠 78，主播因此认为各组数据的差异可以排除是难度问题。",
+      "verdict": "reject",
+      "reason": "闸门3、4：由几组小样本推断出货率差异与难度无关，属于概率统计，不收。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

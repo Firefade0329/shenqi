@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_010",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "33bbc89682c4a66af558182a748dea18a3ff40f1486b83abfd54cec58bb9d32a",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "打去汇（原文也写作「学会」）地图时不能开拉狗，否则拉狗会把自爆沉默掉",
+      "verdict": "pending",
+      "reason": "「去汇」是一张界园关卡的听写写法，正式关卡名在 prts_entities.json 里查不到；「拉狗」没有说是拉普兰德还是荒芜拉普兰德，「那个自爆」也没有说是谁的自爆。缺：关卡名、具体干员和技能、自爆的敌人或装置。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

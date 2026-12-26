@@ -1,0 +1,73 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_036",
+  "stem": "BV1CQtPz3Efy_p2_31532647134",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:33:13Z",
+  "source_sha256": "c2eab4f049179d529240389aa44ee1d94e05928e12b2fbd0f2e4a4ccf787cd94",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "不同巨型 boss 对传送的免疫设置并不统一，不能只凭「巨型单位」这个标签判断它免不免疫传送。",
+      "subject": "巨型 boss 的传送免疫",
+      "condition": "判断巨型 boss 会不会被传送时",
+      "scope": "universal",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "你不要只写了剧情单位 你要说是谁写了剧情单位 因为剧情boss和剧情boss也不一样啊 他们也不是都一个设置啊",
+          "t_start": 2473,
+          "t_end": 2487
+        },
+        {
+          "text": "巨型boss有好几种 可以不被说没有 只写了巨型单位",
+          "t_start": 2463,
+          "t_end": 2473
+        },
+        {
+          "text": "那个PRTS最开始不就可以被那个鱼传送吗",
+          "t_start": 2487,
+          "t_end": 2499
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1CQtPz3Efy_p2_31532647134",
+          "text": "巨型boss应对传送是怎么做的",
+          "t_start": 2274,
+          "t_end": 2288
+        },
+        {
+          "stem": "BV1CQtPz3Efy_p2_31532647134",
+          "text": "就是免疫蜀传二有免疫",
+          "t_start": 2296,
+          "t_end": 2302
+        },
+        {
+          "stem": "BV1gpp46QEwe_p2_42593356669",
+          "text": "所有自负 所以不会被挂上传送",
+          "t_start": 3326,
+          "t_end": 3342
+        },
+        {
+          "stem": "BV1gpp46QEwe_p2_42593356669",
+          "text": "剧情boss都有自负 曾经也存在过没有的",
+          "t_start": 3342,
+          "t_end": 3360
+        }
+      ],
+      "reason": "弹幕说条目里只写了「巨型单位」，主播反驳要看具体是谁，因为各巨型 boss 的设置不同。前后两行都在说巨型 boss，字幕「剧情boss」是「巨型boss」的误识。「抵抗传送有黍传免疫、余传免疫几种」库里已有（qq_expansion:w001360:c01、vod_b2_710:c01），本条只留各 boss 设置不统一这一点。 提交前自查：漏了主播先说的一般情况：[38:08]至[38:22]先答一般的巨型 boss 是有传送免疫的，之后才说各个 boss 设置不同；单看本卡会以为没有常见情况。后来的录播[BV1gpp46QEwe_p2 55:26]又说带自缚的单位不会被挂上克莱门沙的传送，而巨型 boss 都有自缚。 交审前依据检查：引文没有提到传送，「不能只凭巨型单位标签判断」也只在佐证里；都是主播同场的话，应进引文。结论随版本变化，条件不宜写 universal。 最后一轮检查：第一条和最后一条限制都在交代 PRTS（主线 boss）这个例子只是举例，内容重复，删最后一条。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 交审前检查：限制里「克莱门沙」是「克莱门莎」的听写错字。 跨录播核对：「主播2026年10月9日另说」没有写 BV 号和库内条目 id。",
+      "limitations": [
+        "主播举的例子是 PRTS（主线 boss）最初可以被余传送，但也说不知道现在改了没有，因此没有写进命题",
+        "同场[38:08]至[38:22]主播先说一般的巨型 boss 有传送免疫（字幕不清），本条讲的是各个 boss 的设置有差别。",
+        "按2025年8月6日直播时的说法，之后有没有改动没有核对。",
+        "2026年10月9日 BV1gpp46QEwe_p2 [55:26]、[55:42] 另说：带自缚的单位不会被挂上克莱门莎的传送，巨型 boss 都有自缚、只是曾经有过没有的（库内 vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_699:c01、vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_700:c01）。这是另一条限制，与是否写了传送免疫无关。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

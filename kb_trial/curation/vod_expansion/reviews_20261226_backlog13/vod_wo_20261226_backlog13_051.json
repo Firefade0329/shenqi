@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog13_051",
+ "stem": "BV1CQtPz3Efy_p2_31532647134",
+ "batch": "20261226_backlog13",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:33:13Z",
+ "source_sha256": "7cfc9f44e68166dc51e5182048e1ff36bbcba9e9e22e15d29312864b884b2539",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "赛特（原文写法）不能理解成打五格中间，严格来说要从弹道的坐标位置、偏移量和碰撞半径（原文写作「碰撞半啊」）去理解",
+   "verdict": "reject",
+   "reason": "与 052:c01 是同一段话的前半截，主播在下一个分P开头又说了一遍，只处理 052。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

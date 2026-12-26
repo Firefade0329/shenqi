@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_005",
+  "stem": "BV1W38zzVEDX_p1_31365074901",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "c1832a2aca1a6f78e5e2e14f8e4b86ebfa369541174687b88ecf82bc2dcad38e",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "界园肉鸽里「三秒钟之后又是一条好运命线」（原文写法）的效果是：敌人死亡给周围回血，死一个300血",
+      "verdict": "pending",
+      "reason": "「又是一条好运命线」辨认不出是哪个藏品或效果，prts_entities.json 里没有对应名称；「给周围回血」的对象是敌方还是我方也没有说。缺：效果的正式名称、回血对象、300是固定值还是随属性变化。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

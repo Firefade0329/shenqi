@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_015",
+  "stem": "BV1W38zzVEDX_p2_31365268153",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "b01b9e61244f434ef9c62910a3777b0b8e3f316b5e464ca27153cc3d0caed039",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "怪物卡墙时避障力并不总是一：前往的目标是周围四格时是一，地块之间是对角关系时就不是一。",
+      "verdict": "reject",
+      "reason": "重复：不可通行地块直接取本格与目标格的坐标差、不作归一化，斜角相邻时模长大于1，已有 qq_expansion:w001756:c01 和 fc1:寻路-38-4#r2；「周围四格是一、对角不是一」是同一结论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

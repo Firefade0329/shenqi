@@ -1,0 +1,765 @@
+{
+  "batch": "20261226_backlog13",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 57,
+  "decisions_count": 80,
+  "keep_count": 23,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_backlog13_001",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "keep",
+      "claim": "界园肉鸽的N0难度有一个隐藏的减成：敌人的生命值降低20%。",
+      "subject": "界园肉鸽N0难度的敌人",
+      "condition": "界园肉鸽，难度为N0",
+      "scope": "instance",
+      "category": "关卡数据",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播进N0后看到敌人血量明显偏低，直接说出「隐藏的减20血」；03:57 先口误成「减80血」，04:03 自己改回 20。「20」是百分比：同场 40:22 用「12变成9.6」来对，12×0.8=9.6。主体是敌人：次日录播说「N0血量太低了」「这个酒鬼看来还是为他的血量不能打N0」。「接元的N灵」是「界园的N0」的听写错字。库内没有N0减成的条目。 提交前自查：限制写「没有给出实测数值」，但[40:22]主播给过一组数：「只有N0-20 写12变成9.6 才是这个表现」，正好是乘0.8。 交审前依据检查：引文只说「减20血」，「20%」要靠同场[40:22]的「12变成9.6」才能确定，那句现在只在佐证里，应进引文。 审核退回：补网页资料里同一难度的攻击力减成。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_002",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "闸门1、4：讲的是客户端代码与服务器下发，属于客户端资源和解包情况，不在收录范围；也没有战斗或关卡机制可复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_003",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "「这个符」没有说是便符还是受符，也没有说12、9.6是什么量；主播先说「好像也吃到了」，再用减20%去对。推测是数击破次数（12×0.8=9.6，数到十），但引文不足以确认。缺：符的种类、12这个数的含义。N0减20%本身已由工单001收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_004",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "「从怪移动的第一帧开始第一次计算避障力」是主播的假设：能对上右上角三辆车，对不上左下角的车，原因当场没有找到，还说「没有确信把握」。库内 vod_wo_20261226_backlog06_115:c01 用的是相近的前提（各车从停驻起步的那一帧都是避障判定帧），同样写明是假设。缺：左下角车对不上的原因，以及第一次计算时机的实测结果。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_005",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "「又是一条好运命线」辨认不出是哪个藏品或效果，prts_entities.json 里没有对应名称；「给周围回血」的对象是敌方还是我方也没有说。缺：效果的正式名称、回血对象、300是固定值还是随属性变化。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_006",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "闸门3：只对为崖图这一套轴有用的单次读数（16帧切格子），没有说是哪辆车，离开这套轴无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_007",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "闸门3：只对为崖图这一套轴有用的帧数核对，数字转写也前后对不上（531加六写成「五百三十吧」），无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_008",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "闸门3：只对为崖图这一套轴有用的操作帧（21帧下阻挡、29帧格子变黑），没有说明从哪里开始数，无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_009",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "keep",
+      "claim": "界园肉鸽的「常乐」节点里遇到的人定下来之后不会变，再进去不会换人。",
+      "subject": "界园肉鸽的「常乐」节点",
+      "condition": "该「常乐」节点里遇到的人已经定了，之后再次进入",
+      "scope": "instance",
+      "category": "关卡节点",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "29:34 起主播先提出「定了之后再进去不会换人是吧」「我确定一下」，弹幕答「是的」；01:35 到 01:38 主播在同一局里再看已走过的节点，亲自确认「可以确定常乐就是不会变」，不是单纯转述弹幕。「长乐」「常乐」是同一节点的两种转写，这里用后一句引文的写法。 交审前依据检查：引文只说「常乐不会变」；「遇到的人」「再进去不会换人」只在佐证的提问里，应进引文，并写明那句是提问。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_010",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "「去汇」是一张界园关卡的听写写法，正式关卡名在 prts_entities.json 里查不到；「拉狗」没有说是拉普兰德还是荒芜拉普兰德，「那个自爆」也没有说是谁的自爆。缺：关卡名、具体干员和技能、自爆的敌人或装置。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_011",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "「吴世祖回」「巫师祖回」大概是「无视阻回」，但「推王那个」没有说是哪个天赋或技能的回技力；主播是拿来和一个没点名的干员比较时顺口说的，没有实测，库内和其他录播也没有佐证。缺：推进之王的哪一项回技力、「无视阻回」的音频核听。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_011",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "pending",
+      "reason": "同一句里先写「莱伊」、后写「莱茵」，人名转写不稳；也没有说是哪个天赋或技能、在技能结束后怎样回技力。缺：人名核听、对应的天赋或技能。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_012",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "keep",
+      "claim": "为崖图每让一个敌人入坑，奖励3源石锭。",
+      "subject": "为崖图的入坑奖励",
+      "condition": "界园肉鸽的为崖图；敌人入坑",
+      "scope": "instance",
+      "category": "关卡数据",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「坑满75」已有 vod_wo_20261226_backlog07_075:c01，这里只保留新增的单个奖励数。三处能对上：本场直接说「坑一个加三块」；7月31日主播说坑下去18个时是54；75÷3=25，也等于库内记的18个酒鬼、六辆车加冲浪教练。「围牙坐舱」是「为崖」一关的听写错字。 提交前自查：结论正确，依据够，建议保留并把算术依据写进限制。7月31日[45:26]「54有进步 现在已经坑下去18个了 总目标是75」，54÷18=3；同日另一把结算为57；75、57都是3的倍数而且是奇数，每个2块凑不出来。所以「一个进坑是两块钱」只能是口误。第七批075/c01的结论只写了最多75，没有收「两块钱」，两卡不矛盾。 交审前依据检查：「为崖图」在引文和佐证里都看不到，引文只说「那个图」；上一句点了名（字幕误作「围牙」），补进佐证。 跨录播核对：条件没写是界园肉鸽（录播标题「凹一下电弧全员界园入坑奖励图」）；「第七批001/c02」「7月31日的说法」没有写成 id 和 BV 号。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_013",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "重复：有的酒鬼自己下坑、有的不会，已有 vod_wo_20261226_backlog07_010:c01 和 07_038:c01；靠车带下坑已有 07_001:c01、07_055:c01，而且比这里具体。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_013",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p1_31365074901",
+      "verdict": "reject",
+      "reason": "重复：乘客掉进坑的概率为50%，已有 vod_wo_20261226_backlog07_003:c01（写明了车正好在坑边缘的条件和由来）；乘客随机放下已有 07_001:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_014",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复：移速因子（惯性向量大小÷理论移速）与0.5取大，已有 fc1:位移-15-6#r0。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_014",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复且原话不完整：实际避障力等于避障力向量乘移速因子，已有 fc1:位移-15-6#r0；「让利向量」转写不清，「默认是一」紧接着就被主播自己限定为目标在周围四格时才成立，单独收会误导。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_015",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复：不可通行地块直接取本格与目标格的坐标差、不作归一化，斜角相邻时模长大于1，已有 qq_expansion:w001756:c01 和 fc1:寻路-38-4#r2；「周围四格是一、对角不是一」是同一结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_016",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "pending",
+      "reason": "与库内条目和主播自己的前文对不上：这里说在不可通行地块内部，影响避障力大小的只有自己的移速；qq_expansion:w001756:c01 说不可通行地块的避障力向量是本格与目标格的坐标差，大小随目标是否在对角而变，主播一分钟前（19:17）也说周围四格才是一。原句断句混乱，可能默认了目标在四邻格。缺：这句话的前提和音频核听。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_016",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复：单位在可通行地块上接近不可通行地块时受避障力，已有 fc1:位移-30-7#r2 和 fc1:寻路-37-9#r3。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_017",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复：停驻的单位接近不可通行地块时会被避障力推着缓慢移动，已有 fc1:位移-30-7#r2 和 fc1:寻路-14-16#r5；「走两步」没有给出距离等新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_017",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p2_31365268153",
+      "verdict": "reject",
+      "reason": "重复：用坐标向下偏移0.2格的足坐标做避障判定，已有 vod_wo_20261226_backlog06_133:c01 和 06_135:c01，范围也更完整；检查重叠已有 fc1:寻路-16-0#r0。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_018",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "reject",
+      "reason": "闸门3、4：只是主播个人三次经历的统计，属于出货情况，不是可复用的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_019",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "pending",
+      "reason": "「司南」「四难」「司难」是哪个节点、关卡或道具辨认不出，prts_entities.json 里没有对应名称；另一种「打一个怪就完事」的也没有说名字。缺：正式名称，以及两种分别是什么。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_020",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "pending",
+      "reason": "「3+2帧的干员3+3帧的召唤物」没有说帧数从哪里算起，「看他就可以锁召唤物」指哪个敌人也不清楚，迷迭香在这里只是举例，不能写成迷迭香的机制。其中能说清的部分（第一次攻击不稳定、先解除隐匿的先被锁）已收在工单021。缺：帧数口径和适用的敌人。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_021",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "keep",
+      "claim": "先后部署干员和召唤物、想让敌人锁召唤物时，敌人的第一次攻击不一定锁到召唤物，要看这个敌人的索敌帧：先部署的一方先解除落地隐，会有直接被敌人锁定的情况。对已经验证过的敌人，结果是稳定的。",
+      "subject": "敌人对先后部署的干员和召唤物的索敌",
+      "condition": "干员和召唤物都有落地隐，且先后部署；用召唤物引敌人的第一次攻击",
+      "scope": "universal",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕问「第一次攻击也稳定锁召唤物吗」，从「嗯不稳定啊」起是主播的回答，语气肯定，并给出原因和例外。合并了本单 c01 和 c03。「所召唤物」是「锁召唤物」的听写错字；「隐匿」指部署后的落地隐匿。库内有落地隐匿和部署仇恨的条目，没有「先解除的一方先被锁」这一条。 提交前自查：「落地隐匿」用词会让人读错。主播三天后（8月1日）在[BV1rchxziEgz_p4 03:04]明确说「落地隐匿这个词是绝对不行的」「绝对绝对不能描述为隐匿」，库内第七批115/c01也写了落地隐不是隐匿。本场原话[15:15]只说「先解除隐匿」，指的是落地隐。 交审前依据检查：范围写 universal，限制里却说没有落地隐匿的召唤物不适用，前提应进条件；引文也截掉了「第一次攻击」「锁召唤物」。 跨录播核对：「库内第七批115/c01」改成库内条目 id。 审核退回：条件里的帧数口径和同批 020/c01 的待定理由对不上，删掉；补「大盘鸡」那句引文。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_021",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "reject",
+      "reason": "闸门3：只描述当时那一次大盘鸡的攻击，「不在那一帧」指哪一帧没有说；可复用的部分（取决于敌人索敌帧）已并入 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_021",
+      "local_id": "c03",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "reject",
+      "reason": "并入本单 c01，不重复收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_022",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p3_31365271408",
+      "verdict": "reject",
+      "reason": "闸门1、3：主播对当时一局里「四难」是哪一种的当场改口，名称转写不清（Dial 四难），只对那一次有用；「打一个」「打四个」的区分见工单019，已判 pending。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_023",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "keep",
+      "claim": "界园肉鸽里，带模组的电弧落地时召唤物是五个，一帧后模组生效才变成十个；模组是把数量改写为十，不是在原来的数量上加五。",
+      "subject": "界园肉鸽里电弧的召唤物数量",
+      "condition": "界园肉鸽；电弧带有增加召唤物数量的模组；刚落地时",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看完别人发来的录像后自己解释原理，语气肯定。「五个」「十个」指召唤物，本段没有说，由7月31日录播（BV1hL8SznEag_p1）补足：主播照做时说第一帧部署可以「省下一个召唤物」，因为模组「生效之后下一帧才补到十」，之后算费用又说「10+1个召唤物」。先用掉一个再改写成十，正好多一个，也印证「改写」而不是「加五」。合并了 c01 和 c02。vod_wo_20261226_backlog08_005:c01 收的是同一时机下再部署不减半，数量这一点是新的。 跨录播核对：「另一场录播」没有写是哪一场（BV1hL8SznEag_p1 [22:42]、[22:57]）；库内 backlog08_005:c01 讲同一个「模组晚一帧生效」的另一个后果，没有提到。 审核退回：增加召唤物的模组只在界园生效，主语、条件和结论都写明界园肉鸽，并补佐证。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_023",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "并入本单 c01，不重复收录。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_024",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "pending",
+      "reason": "主播是拿多萝西来类比，「重置一下自己的那个」没有说清重置什么；50:46 又自问「有那个冷却的重置吗」，接着说自己没怎么玩过多萝西，没有给出结论。缺：多萝西落地后地雷数量和冷却是否重置的实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_024",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "闸门1、3：只说「很多东西都有一些模组的延迟生效」，没有说是哪些干员、延迟多久，无法复用。具体例子已有 vod_wo_20261226_backlog08_005:c01（电弧）和 qq_expansion:w001065:c02（白面鸮）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_025",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "pending",
+      "reason": "「冷却没有重置」没有说是召唤物的再部署冷却还是别的冷却，「不用同帧」没有说是谁和谁不用同帧部署；与7月31日录播里要在电弧落地第一帧部署召唤物的说法（见 vod_wo_20261226_backlog08_005:c01）怎样对应也不清楚。缺：冷却的对象、允许的帧数，需要看画面。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_026",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "keep",
+      "claim": "藏品「封神令」的地面特效不会出现在空袭侵入点周围。",
+      "subject": "藏品「封神令」",
+      "condition": "界园肉鸽，持有封神令；关卡里有空袭侵入点",
+      "scope": "instance",
+      "category": "地块判定",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场对着画面指出：别处能看到封神令的蓝色特效，空袭侵入点周围没有；同日前一段直播说明红门周围有这个环。「封神岭」是「封神令」的听写错字。库内只有 qq_expansion:w000353:c01（封神令不加阻挡），内容不同。 交审前依据检查：「会出现在红门周围」只见于另一份录播（同日P1）的佐证，不能进结论；主播看到的是地面特效，不是实测范围。 跨录播核对：「封神令」是界园肉鸽的藏品，条件没写玩法（录播标题「凹一下电弧全员界园入坑奖励图」，BV1W38zzVEDX_p1 [02:12] 也说「接元」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_026",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "闸门4：弹幕问为什么时主播给的推测性解释（没有加空袭侵入点的名字），没有验证；已写进 c01 的 limitations。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_026",
+      "local_id": "c03",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "重复：红门只有标识效果、与出生起点没有真正关系，已有 B020-endpoints-not-gates#r0；红门是一种地块类型，已有 vod_wo_vod_b1_087:c01。引文里的「切入点」是否专指空袭侵入点也不明确。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_027",
+      "local_id": "c01",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "闸门3：令的出货统计，样本小，只记录当时的数据，不是可复用的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_027",
+      "local_id": "c02",
+      "stem": "BV1W38zzVEDX_p4_31386832074",
+      "verdict": "reject",
+      "reason": "闸门3、4：由几组小样本推断出货率差异与难度无关，属于概率统计，不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_028",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p1_31532581954",
+      "verdict": "reject",
+      "reason": "主播自己那套轴在五层、六层能不能过，取决于个人阵容和操作，轴的内容也没有给出，别人无法复用；属于只对一次具体打法有用的内容。「维牙」指界园的「为崖」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_029",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p1_31532581954",
+      "verdict": "reject",
+      "reason": "一次操作读数：1700、1.74、1.3 各来自什么加成主播没有说明，这把以外无法复用。属性结算顺序（先局外、取整、再局内）库里已有 vod_b2_285:c01、fc1:帧时序与计时器-29-6#r0。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_029",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p1_31532581954",
+      "verdict": "pending",
+      "reason": "主播用部署后3845这个读数否定「一半局内、一半局外」，结论本身有价值，但说的是哪一项加成没有交代。前文「位置仪器」是听写，对不上可核对的藏品名，1.74 与 1.3 哪个来自它也没说。缺：藏品正式名、它的生命加成数值、进图面板的准确读数（字幕只有「295吧」）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_030",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "主播只补了一句大脚也是敌方单位，用来解释别人视频里钓鱼佬钓到大脚的现象；视频主播只说「听说过看过」，没有验证，「钓鱼佬」是谁也没说清。剩下「大脚是敌方单位」只是归类，没有可复用的机制内容。后面关于脚为什么会飞走的解释，主播明说「只是我的猜想」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_031",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "讲的是券该不该省着用的打法建议；「每一层都会掉」是打到一半的印象，没有说掉落来源和概率，不是可核对的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_032",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "pending",
+      "reason": "主播确认酒神提前开技能是因为突然加了20技力（字幕作「20技能」），但触发物「立待机远」是听写（后文又写作「待机元」），在 prts_entities.json 里找不到对应名称，什么时候给、给谁、给几次也没说。缺：正式名称、触发条件和生效对象。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_033",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "讲的是客户端卡顿和算力占用，不是游戏机制；卡的原因也是主播随口归因，没有验证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_034",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人没有「传送抗性」这种抗性；敌人免疫传送靠的是给该敌人单独写的免疫，不属于抗性。",
+      "subject": "敌人的传送免疫",
+      "condition": "截至2025年8月",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕问巨型 boss 免疫传送算异常抗性还是天赋，主播三次重申不是抗性，并说明是逐个敌人单独写的。库内 qq_expansion:w001360:c01、vod_b2_710:c01 讲传送免疫有哪几种、互相怎么覆盖，qq_expansion:w001951:c01 讲抗性是免疫的快捷写法，都没有说传送免疫不在抗性之列，本条只补这一点。 跨录播核对：「主播另有录播（2026年）」没有写是哪一场。是 BV1jd3m68E6f_p1 [1:42:32]「这个吃传送抗性吧」「目前以前拥有的两种抗性」、[1:42:45]「一个是免疫黍传 一个是免疫余传」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_035",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "重复。qq_expansion:w001951:c01 已有「抗性是免疫的快捷键（写法）：写成抗性以后就可以只用 01 控制有没有免疫」，与「布尔变量、快捷键、方便批量调整」是同一结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_036",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "不同巨型 boss 对传送的免疫设置并不统一，不能只凭「巨型单位」这个标签判断它免不免疫传送。",
+      "subject": "巨型 boss 的传送免疫",
+      "condition": "判断巨型 boss 会不会被传送时",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕说条目里只写了「巨型单位」，主播反驳要看具体是谁，因为各巨型 boss 的设置不同。前后两行都在说巨型 boss，字幕「剧情boss」是「巨型boss」的误识。「抵抗传送有黍传免疫、余传免疫几种」库里已有（qq_expansion:w001360:c01、vod_b2_710:c01），本条只留各 boss 设置不统一这一点。 提交前自查：漏了主播先说的一般情况：[38:08]至[38:22]先答一般的巨型 boss 是有传送免疫的，之后才说各个 boss 设置不同；单看本卡会以为没有常见情况。后来的录播[BV1gpp46QEwe_p2 55:26]又说带自缚的单位不会被挂上克莱门沙的传送，而巨型 boss 都有自缚。 交审前依据检查：引文没有提到传送，「不能只凭巨型单位标签判断」也只在佐证里；都是主播同场的话，应进引文。结论随版本变化，条件不宜写 universal。 最后一轮检查：第一条和最后一条限制都在交代 PRTS（主线 boss）这个例子只是举例，内容重复，删最后一条。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 交审前检查：限制里「克莱门沙」是「克莱门莎」的听写错字。 跨录播核对：「主播2026年10月9日另说」没有写 BV 号和库内条目 id。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_037",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人同时带有多个恐惧 Buff 时，这些 Buff 都存在、都在生效，但只有最后挂上的那个决定寻路方向。",
+      "subject": "同时带有多个恐惧 Buff 的敌人",
+      "condition": "敌人身上同时有多个恐惧 Buff；2025年8月时的版本",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在53:23先说「先挂上的先生效」，随后去查资料，在57:58改口为最晚的，1:10:23又重申「恐惧和恐惧之间的话是后覆盖的」，以改口后的为准。库内没有多个恐惧并存时谁决定方向的条目。 提交前自查：漏了同场的改口，也没有指向同批041/c01给出的例外。[53:23]主播先说「先创建的先生效 先挂上的先生效」，[57:58]查过资料后改为「是最晚的」。另外按041/c01，不决定方向的恐惧在生成或结束时，也会让正在决定方向的恐惧换目标。后来的录播没有推翻本条。 跨录播核对：「同批041/c01」改成库内条目 id；「2026年1月11日实测」补 BV 号。 审核退回：53:23 之后主播马上起疑，要补上；诱导「同理」没有单独查证。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_037",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "pending",
+      "reason": "依据只有[58:32]「放到诱导上也是同理」：主播查的是恐惧的资料，诱导没有查，也没有测。类推的前提主播自己后来也不确定：BV1WKrFBCEQL_p1 [1:25:34]「恐惧以前应该是和那个诱导不一样的 但是现在的话诱导变了 我不敢保证恐惧什么样」，同场[13:50]「恐惧按理来讲和诱导是同样的逻辑 但是我现在无法确定」。等有诱导并存的实测或资料再定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_038",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "与 037:c01 重复：多个恐惧或诱导都存在、都在生效、只有一个决定方向，那里已经写全。本条的引文又出自主播改口之前，当时说的谁先谁后是反的（「后面那个并不是消失」）；「时间不一样长会有别的现象」的具体内容见 041:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_039",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "与 041:c01 重复。那里主播讲得更完整：任何一个恐惧生成或结束，所有恐惧都会刷新自己的目标，并说明了后果。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_040",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人同时受到恐惧和诱导时，恐惧的优先级比诱导高：无论先挂上哪一个，都先按恐惧走。",
+      "subject": "同时受到恐惧和诱导的敌人",
+      "condition": "敌人身上同时有恐惧和诱导；2025年8月时的版本",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先顺着弹幕的测试归纳成「都是恐惧先」，再翻聊天记录找到结论，两次确认恐惧优先级高于诱导。库内 vod_expansion 07_111:c01、qq_expansion:w001359:c01 讲恐惧和诱导改写寻路光标，没有两者并存时的先后。 提交前自查：漏了同场的改口。[53:23]弹幕问的正是「诱导和恐惧是看先后顺序生效吗」，主播当时答「先创建的先生效 先挂上的先生效」，与本条相反；[01:04:35]和[01:09:57]才改成恐惧优先。后来的录播没有推翻本条。 交审前依据检查：库内第十一批075/c01记录诱导在2025年10月9日更新时改过，本条是改动前的说法，限制里没有写。 跨录播核对：「1月11日实测」没有写 BV 号；「第十一批075/c01」改成库内条目 id。 审核退回：53:23 之后主播马上起疑，要补上；「弹幕测试不作为依据」与引文自相矛盾，改成如实说明；「是解包是确定的」从佐证移进引文。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_041",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人同时带有多个恐惧 Buff 时，任何一个恐惧生成或结束，所有恐惧都会刷新一次自己的目标；因此一个不决定方向的恐惧结束时，正在决定方向的恐惧也会换目标，敌人还没走到原目标点就改往下一个目标点走。",
+      "subject": "同时带有多个恐惧 Buff 的敌人",
+      "condition": "敌人身上同时有多个恐惧 Buff，决定方向的那个还没结束；2025年8月时的版本",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播58:08第一次说，1:10:34和1:12:14两次展开，前后一致。库内 fc1:状态效果-9-10#r1「一个路径点踩完了之后再决定下一个」讲的是单个恐惧，本条是多个恐惧并存时的例外，不矛盾。039:c01 并入本条。 提交前自查：后来的录播有补充，没有推翻：2026年2月11日[BV1dVcbzFEdd_p1 03:32:28]说恐惧持续期间「一个路径点踩完了之后再决定下一个路径点」，这是没有别的恐惧来刷新时的常规，本条是多个恐惧并存时的例外。库内fc1:状态效果-9-10#r1已收常规，要写明两条的关系。 跨录播核对：「2026年2月11日的说法」「1月11日实测」没有写 BV 号；「主播后来那次」不清楚是哪次。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_042",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人没有「不可移动」这样一种机制；动不了要落实到免疫失衡、自缚、停驻等具体机制，而且一种形式的不可移动不等于其他形式也动不了。",
+      "subject": "敌人的「不可移动」",
+      "condition": "universal",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播纠正资料里「不可移动」的写法，从1:16:16到1:22:23反复确认不存在这种机制，并给出应当拆成哪几种。「自负」是「自缚」的误识。寻路、失衡、阻挡偏移、传送互不相通库里已有（fc1:位移-22-3#r1），本条只留「不可移动不是一种机制」这条勘误。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_042",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "重复。fc1:位移-22-3#r1「寻路、失衡、阻挡偏移、传送这四种能力各不相通」、fc1:其他-1-17#r2、vod_b2_709:c01 已有同一分类；「满足一种不代表满足另一种」已并入 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_042",
+      "local_id": "c03",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "主播只说这些传送「都不一样」，没有说差在哪里，单独成条没有可用内容。黍传、余传的区别和免疫规则库里已有（qq_expansion:w001360:c01、vod_b2_710:c01），传送门见 fc1:寻路-2-4#r1。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_043",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "巨型单位正常情况下除了带有自缚，路线的检查点上也设有停驻。",
+      "subject": "巨型单位",
+      "condition": "正常情况",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "接在弹幕提到「巨型单位后跟了个不可移动」之后，「矩形单位」是「巨型单位」、「自负」是「自缚」的误识。带自缚这一半库里已有（vod_b2_700:c01，那条写成「剧情boss」「自负」），本条新增的是停驻。 跨录播核对：库内 vod_b2_700:c01 写「当前版本中，巨型boss均带有自缚状态」，本条限制却写「主播另说过曾有巨型 boss 不带自缚」，没写日期和出处，也没有把两条分开；「同场」的例子没有给时间。原话：BV1gpp46QEwe_p2 [55:42]「剧情boss都有自负 曾经也存在过没有的」；BV1CQtPz3Efy_p2 [25:14]「正常来讲这个脚的路径是停驻啊 首先他没有自负」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_044",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "界园的岁脚碰撞箱没有向上偏移；PRTS 条目曾写的「碰撞箱向上偏移二」是错的。",
+      "subject": "界园的岁脚",
+      "condition": "界园里的岁脚",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确否定条目写法并给出正确情况，属于勘误。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件不宜写 universal。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_044",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "界园的岁脚可以被阻挡；PRTS 条目写的「不可阻挡」是错的。",
+      "subject": "界园的岁脚",
+      "condition": "卡在特定帧把干员部署下去时",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播明确说条目错了、实际可以阻挡，并提到是在卡帧部署时发现的。「吓人」是「下人」（部署干员）的误识。字幕「碎角」是「岁脚」的误识，库内 qq_expansion:w000792:c01、w001280:c03 用「岁脚」；佐证引文说明它出自界园（字幕作「借元」）。 交审前依据检查：「PRTS 条目写的」在引文和佐证里都没有出现 PRTS；同场后一句点了名，应补进引文。条目写法有时间性，条件里没有写。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 提交前自查：限制里的内部文件名改成读者能看懂的说法。 审核退回：「可以阻挡」是转述近期的发现，不是当场实测。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_045",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "主播凭回忆讲 PRTS 旧页面的错误，前后说过100万和1000两个数，又在「寻路权重」和「距离」之间改口，只说「单位搞错了」，没有给出正确的单位。正确数值库里已有：vod_b1_079:c01（坑相当于100万格）、vod_b1_079:c02（障碍物1000）、qq_expansion:w000864:c01（一格等于1000权值）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_045",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "与主播后来的结论相反，以后来的为准：vod_b1_079:c01「坑在一般规则下属于可通行地块」、vod_b1_081:c01「坑地块在通用习惯写法下一般默认可通行」，个别关卡（如3-3，vod_b1_081:c02）才设成不可通行；qq_expansion:w001858:c01 同。本条只是谈条目措辞时顺口一说，没有展开。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_046",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "萨卡兹肉鸽的排风口里，萨卡兹穿刺手的路线在 (7, 2) 这一格有一个坐标为 (7.37, 1.82) 的路径点，即比格子中心右偏0.37格、下偏0.18格；萨卡兹穿刺手走到这个点才拐弯，移速合适时会掉进坑里。",
+      "subject": "排风口的萨卡兹穿刺手",
+      "condition": "萨卡兹肉鸽的排风口；入坑要求移速合适",
+      "scope": "instance",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "数值由主播当场用程序从地图文件读出，两次念出一致。1:47:01主播一度切错图，随后找回排风口再指认同一格。穿刺手的正式名是「萨卡兹穿刺手」。库内没有排风口路径点的条目。 提交前自查：数值和方向都对，2025年12月11日的录播又读出同一组坐标。那一场还补充了移速条件：[BV1TomVBBEK1_p2 43:49]「排风口给他减速 他反而可以进坑」，本卡限制只写了没有说合适的移速。 交审前依据检查：「排风口」在 prts_entities.json 里查不到，限制没有注明。 最后一轮检查：旧限制说2025年12月11日那场「仍没有给出具体移速」，不实。同一场 BV1TomVBBEK1_p2 [51:24] 报出「1.6875每格 0.0563每帧 这是它的移动数值」，[52:44] 起讲了入坑条件（那一帧踩在右半边、从那里刹车才会下坑），[53:43] 至 [54:53] 讲了减速要在路径点前面，在路径点上减速反而不可能下坑。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_047",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "讲的是怎么用网页开发者工具和程序读地图文件，属于工具用法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_047",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "讲的是地图文件的字段写法，属于客户端数据和工具用法；「一纳姆」「work」是听写，字段名也不准。路线索引库里已有 vod_b2_369:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_048",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "每个敌人的坐标相对于贴图的偏移都可以单独设置，所以按截图里贴图的位置量像素，得到的敌人位置不一定准。",
+      "subject": "敌人坐标与贴图的相对位置",
+      "condition": "用截图量像素的办法估算敌人坐标时",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕问能不能直接截图量距离，主播给出不准的机制原因。库内 qq_expansion:w000105:c01 讲的是受击碰撞箱与实体坐标的区别，不是贴图。 提交前自查：结论正确。2026年6月22日的录播有更具体的说法和实例：「足坐标和贴图的坐标实际上是因每个怪而异的」，并举了一种术士贴图右偏0.086格，可以补上本卡「没有举出偏移明显的敌人」的缺口。 跨录播核对：「第六批138/c01、139/c01」改成库内条目 id；「同场」紧跟在2026年6月22日的例子后面，指的是 BV1iFjS65EUs_p8 [3:27]，容易误读成本卡这场。 审核退回：「只求大概时仍可以用」说的是量 PRTS map 的线条，不是量敌人贴图。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_049",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "敌人设有出生偏移时，即使路径点都不在坑里，实际位置加上这个偏移后也可能落进坑里，敌人可能因此自己入坑。",
+      "subject": "设有出生偏移的敌人",
+      "condition": "敌人设有出生偏移；路径点本身不在坑里",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "出生偏移会让实体坐标一直偏离寻路坐标，库里已有；本条是它对入坑的影响，库内没有。「巡逻过程」应为「寻路过程」。 交审前依据检查：引文截短，整张卡看不到「出生偏移」四个字；原话是「可能」，结论写成「会因此自己入坑」偏强；条件「路线靠近坑」没有原话。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_049",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "重复。fc1:寻路-2-1#r1（出生点偏移量决定实体坐标和光标坐标的偏移）、fc1:寻路-39-7#r6（寻路坐标一定出生在格子中心）、fc1:寻路-21-5#r0（出生偏移多少就会一直这样歪下去）、fc1:寻路-39-7#r3 合起来就是本条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_050",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "PRTS map 显示的敌人路径不计出生偏移，所以带出生偏移、实际会入坑的敌人，从图上看不出会下坑。",
+      "subject": "PRTS map 显示的敌人路径",
+      "condition": "敌人设有出生偏移；2025年8月时的 PRTS map",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "说的是资料的口径，会直接影响判断敌人入不入坑，不是软件操作步骤，因此保留。实例见 c02。 交审前依据检查：引文「map他不会考虑这种东西」没有说明「这种东西」是出生偏移，同一行前半句和上一行才有，应延长并补上。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_050",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "keep",
+      "claim": "萨米肉鸽的死囚之夜里，有一个敌人因为设有出生偏移会自己入坑；在 PRTS map 上看，它的路径不在坑里。",
+      "subject": "死囚之夜里带出生偏移的敌人",
+      "condition": "集成战略「探索者的银凇止境」的死囚之夜",
+      "scope": "instance",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐条看过死囚之夜的路径，指出其中一条实际在坑里，原因是出生偏移。字幕两处分别写作「死囚之夜」「死仇之夜」，按前者；「吟松止境」是「银凇止境」的误识。 交审前依据检查：后半句「在 PRTS map 上看，路径不在坑里」只有佐证里的一句提问，引文没有；主播自问自答的几句应进引文。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_051",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p2_31532647134",
+      "verdict": "reject",
+      "reason": "与 052:c01 是同一段话的前半截，主播在下一个分P开头又说了一遍，只处理 052。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_052",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "pending",
+      "reason": "主播只说「建议按碰撞坐标理解」「不能说不对，只是很片面」，没有给出弹道坐标、偏移量和碰撞半径；「赛科」「赛特」对不上任何官方名。第七批 129 号工单同一主体也因此 pending。缺：该单位的正式名称和弹道参数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_053",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "keep",
+      "claim": "装置按角色类算，受击碰撞半径是0.25格，普通敌人一般是0.1格，所以同一个攻击能不能打到装置，和能不能打到普通敌人，结果可以不同。",
+      "subject": "装置与普通敌人的受击判定",
+      "condition": "攻击按碰撞判定命中；普通敌人为一般情况",
+      "scope": "universal",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两个半径的数值库里分别已有（qq_expansion:w000127:c03 角色类0.25，vod_b2_257:c01 普通敌人0.1），本条只留由此得出的装置与普通敌人打得到、打不到会不同这一结论。装置属于角色类见 fc1:索敌-9-15#r3，佐证引文是主播另一场直接说装置的半径为0.25。 提交前自查：「碰撞半径」没说是哪一种。主播后来把受击碰撞箱和物理碰撞箱分开讲（[BV1qReG6XE6W_p1 37:36]「作为受击碰撞箱 敌人是0.1大小的圆」「而物理碰撞箱是一个胶囊型的碰撞箱」），本卡讲的是受击。原话[03:36]给的分类是「角色类0.25」，装置是因为属于角色类才是0.25，也应写明。 交审前依据检查：「装置按角色类算」在引文里没有依据，同场[02:12]有解释；条件「按碰撞判定」在引文和佐证里看不到，下一行有原话；本场没有说0.25是哪种半径，限制没有写明。 最后一轮检查：旧限制说受击半径0.4的单位「没有点名」，不实。同一场 BV1RuiiBUEfT_p1 [01:06:43] 点名「行星碎屑受击 判定区域半径0.4」，是「普通敌人一般0.1」的明确例外。另外结论里「装置按角色类算」在本条引文里没有直说，补一条直接说到的佐证 BV1dVcbzFEdd_p1 [54:39]。 跨录播核对：「主播后来说」「另两场录播」没有写日期和 BV 号。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_053",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "reject",
+      "reason": "重复。qq_expansion:w000142:c01「装置是角色类；敌人类是满地跑的；敌人是阵营。炮台是敌方单位，不是敌人类」、qq_expansion:w001182:c02「判定为角色类的依据是没有路径设置」已覆盖。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_054",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "reject",
+      "reason": "「一般一样」库里已有具体数值（vod_b2_257:c01，普通敌人受击半径0.1格）；「不能排除有特殊」是没有实例的保留说法，不构成结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_055",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "reject",
+      "reason": "只是举了个例子，没有说巨型单位的体型是多少、怎么判定。巨型 boss 的碰撞箱覆盖多格、都归为所属格，库里已有 qq_expansion:w000901:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_056",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "keep",
+      "claim": "残党萨克斯手的弹道发射点在自身坐标偏下的脚底位置，所以看上去弹道和身体有错位；肉眼看到的弹道与实际碰撞位置基本相符。",
+      "subject": "残党萨克斯手的弹道",
+      "condition": "残党萨克斯手远程攻击时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "弹幕说萨克斯远程打不到人，主播解释原因在弹道发射点偏下。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。库内没有该敌人的条目。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_056",
+      "local_id": "c02",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "keep",
+      "claim": "残党萨克斯手的弹道带有碰撞箱，按弹道有没有碰到干员来判定命中，没碰到就打不到人。",
+      "subject": "残党萨克斯手的弹道",
+      "condition": "残党萨克斯手远程攻击时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用来解释为什么远程会打不到人，与 c01 是两件事：c01 讲从哪里发射，本条讲怎么判定命中。字幕「萨克斯」对应的敌人名是「残党萨克斯手」（prts_entities.json）。 交审前依据检查：条件「远程攻击时」在引文和佐证里看不到，同一行开头弹幕说了「远程打不到人」；主播只说「萨克斯」，全名没有注明是对应出来的。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog13_057",
+      "local_id": "c01",
+      "stem": "BV1CQtPz3Efy_p3_31532650343",
+      "verdict": "reject",
+      "reason": "80甲变2000甲是弹幕报的数，主播只是跟着感叹，没有说明移山难怎么加、加多少；属于一次读数，无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

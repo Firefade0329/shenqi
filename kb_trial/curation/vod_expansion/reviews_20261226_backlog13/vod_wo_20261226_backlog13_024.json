@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog13_024",
+  "stem": "BV1W38zzVEDX_p4_31386832074",
+  "batch": "20261226_backlog13",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:31:50Z",
+  "source_sha256": "a9c71d07cb58edf9de614354ab1435c87fc4dc5972af6ef36a764e19909103ae",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "多萝西落地时会重置自己、放一颗雷，并且重置雷的冷却，和电弧落地一帧后模组才生效是一个道理。",
+      "verdict": "pending",
+      "reason": "主播是拿多萝西来类比，「重置一下自己的那个」没有说清重置什么；50:46 又自问「有那个冷却的重置吗」，接着说自己没怎么玩过多萝西，没有给出结论。缺：多萝西落地后地雷数量和冷却是否重置的实测。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "模组延迟生效不只出现在多萝西身上，很多单位的模组都有延迟生效。",
+      "verdict": "reject",
+      "reason": "闸门1、3：只说「很多东西都有一些模组的延迟生效」，没有说是哪些干员、延迟多久，无法复用。具体例子已有 vod_wo_20261226_backlog08_005:c01（电弧）和 qq_expansion:w001065:c02（白面鸮）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

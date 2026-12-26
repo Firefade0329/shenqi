@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_backlog13_055",
+ "stem": "BV1CQtPz3Efy_p3_31532650343",
+ "batch": "20261226_backlog13",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T02:33:13Z",
+ "source_sha256": "1b944e1b3ff1ebd366983dfd2f34ff2f6a09058d1d645dd3e3e745438e9ba161",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "说明敌人体型可以不一样，最好的例子是巨型单位",
+   "verdict": "reject",
+   "reason": "只是举了个例子，没有说巨型单位的体型是多少、怎么判定。巨型 boss 的碰撞箱覆盖多格、都归为所属格，库里已有 qq_expansion:w000901:c02。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
