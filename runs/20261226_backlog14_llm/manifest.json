@@ -1,0 +1,115 @@
+{
+  "batch": "20261226_backlog14",
+  "recordings": {
+    "BV1oUYLz6Ek4": "【神奇】随便聊聊等组会│20250831直播",
+    "BV1K57M6mE8Z": "【神奇】学习回，涤墨要开了，学学excel│20260621直播",
+    "BV17tEG67E16": "【神奇】高考回│20260607直播"
+  },
+  "stems": [
+    "BV17tEG67E16_p1_38963120204",
+    "BV17tEG67E16_p2_38963318745",
+    "BV17tEG67E16_p3_38963380665",
+    "BV17tEG67E16_p4_38963381298",
+    "BV17tEG67E16_p5_38963381205",
+    "BV17tEG67E16_p6_38963381317",
+    "BV1K57M6mE8Z_p1_39321011321",
+    "BV1K57M6mE8Z_p2_39321076991",
+    "BV1K57M6mE8Z_p3_39321077015",
+    "BV1oUYLz6Ek4_p1_32230737921",
+    "BV1oUYLz6Ek4_p2_32231524702"
+  ],
+  "purpose": "旧录播积压第十四批：弧光八人会议复盘、涤墨开放前的合约讨论；另登记一部没有机制内容的录播",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 44,
+    "candidates": 61,
+    "verdicts": {
+      "keep": 14,
+      "reject": 36,
+      "pending": 11
+    },
+    "converge_errors": 0,
+    "approved_entries": 14,
+    "post_review": "提交前自查：另派没参与过的 Opus 子代理逐张核对方向、例外、主语大小和专名，改了 4 张，合并或撤下 2 张；交审前依据检查：再派没参与过的 Opus 子代理逐张核对「结论的每半句都在引文里、条件的每一项都看得到」，改了 5 张；最后一轮检查：又派没参与过的 Opus 子代理按第五批退回的三类问题（条件里的数能否算出结论、前提有没有被后面推翻、条件里有没有出处说明）逐张再查，改了 2 张"
+  },
+  "counts": {
+    "BV17tEG67E16_p1_38963120204": {
+      "chapters": 15,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV17tEG67E16_p2_38963318745": {
+      "chapters": 2,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV17tEG67E16_p3_38963380665": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV17tEG67E16_p4_38963381298": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV17tEG67E16_p5_38963381205": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV17tEG67E16_p6_38963381317": {
+      "chapters": 4,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1K57M6mE8Z_p1_39321011321": {
+      "chapters": 8,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1K57M6mE8Z_p2_39321076991": {
+      "chapters": 1,
+      "claims": 0,
+      "atoms": 0
+    },
+    "BV1K57M6mE8Z_p3_39321077015": {
+      "chapters": 11,
+      "claims": 5,
+      "atoms": 8
+    },
+    "BV1oUYLz6Ek4_p1_32230737921": {
+      "chapters": 21,
+      "claims": 26,
+      "atoms": 42
+    },
+    "BV1oUYLz6Ek4_p2_32231524702": {
+      "chapters": 10,
+      "claims": 17,
+      "atoms": 21
+    }
+  },
+  "notes": [
+    "BV1oUYLz6Ek4 P1 是多人会议，字幕不分说话人；能确认是主播讲的段落约 05:43–10:52 和 1:00:01–1:04:51，其余收入的卡片都写明「会议讲解口径」和说话人未确认。",
+    "BV1oUYLz6Ek4 P2 是多人连麦看敌人自动对战，分不清说话人，没有收。",
+    "BV1K57M6mE8Z P1、P2 和 BV17tEG67E16 P1–P6 是学表格、聊高考，抽取 0 条，登记为已处理。"
+  ],
+  "followups": [
+    "024/c01、009/c02 缺听音和逐帧读数",
+    "交通亭攻击间隔 5S01 帧（BV14VZCB1EJR P1 1:18:26、2:40:54）可另出一张"
+  ]
+}

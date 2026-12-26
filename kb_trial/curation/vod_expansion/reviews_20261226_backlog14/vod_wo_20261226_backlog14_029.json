@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_029",
+  "stem": "BV1oUYLz6Ek4_p2_32231524702",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "cfabb34e926648196c903d54cc21110f5af19bd67a470aa9175999d12c9fc502",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "闪盾有嘲讽，会把仇恨吸走。",
+      "verdict": "reject",
+      "reason": "闸门1：「闪盾」「闪」对不上正式敌人名（库里带「盾」的敌人有十来个），前后文没有说明。多人连麦看对战时的感叹，不能确认是主播说的。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "闪盾攻击很低，双抗很高。",
+      "verdict": "reject",
+      "reason": "闸门1、4：「闪盾」对不上正式敌人名，「攻击好低」「双抗很高」没有数值，也不能确认是主播说的。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

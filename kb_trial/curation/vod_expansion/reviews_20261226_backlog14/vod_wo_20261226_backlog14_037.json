@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_037",
+  "stem": "BV1oUYLz6Ek4_p2_32231524702",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "58c6c81133b8e0104018184a19914adf743f8b17e1ee3587580bbf22fbed3b05",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「你小队」的盾只加血，不加防御。",
+      "verdict": "pending",
+      "reason": "「你小队」结合同场 P1 的「聂小队」「李彦小队」，应是泥岩小队，但正式敌人有泥岩小队掷能者、掷能者组长、践行者、践行者组长四个，原文没说是哪个；多人连麦，字幕不分说话人。缺：具体敌人；盾只加血、不加防御的画面或实测；说话人确认。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "「你小队」有800防。",
+      "verdict": "pending",
+      "reason": "同 c01：泥岩小队有四个正式敌人，800防对应哪个没说。说这个数之前先有人问「你小队才多少防啊」，说完又问「这是提防吗」（应是「这是几防」），口气不确定，也没说是不是这个模式里改过的数值。缺：具体敌人、数值来源和口径。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2773,
+ "entry_count": 2787,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2773,
+  "released": 2787,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1385,
+  "vod_expansion_reverified": 1399,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -915,6 +915,7 @@
    "20261226_backlog11": 28,
    "20261226_backlog12": 3,
    "20261226_backlog13": 23,
+   "20261226_backlog14": 14,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1466,6 +1467,29 @@
    "vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_056:c02"
   ],
   "note": "录播轨增量扩展批次 20261226_backlog13 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_backlog14": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+  "manifest_status": "approved",
+  "appended": 14,
+  "entry_ids": [
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_007:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_009:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_011:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_012:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_022:c02",
+   "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_025:c01",
+   "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01",
+   "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_044:c02"
+  ],
+  "note": "录播轨增量扩展批次 20261226_backlog14 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -203910,6 +203934,1950 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog13/vod_wo_20261226_backlog13_056.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog13.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01",
+   "claim": "酒神开技能时，已经爆条的敌人对周围敌人的那次损伤溅射，发生在开技能后2帧，打出的是酒神第一天赋的损伤。",
+   "subject": "酒神开技能时，已爆条敌人触发的损伤溅射",
+   "condition": "酒神开三技能；溅射源的敌人在酒神范围内，开技能之前已经爆条；其他敌人在它周围1.3格半径内",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "就这里就是说这个球在酒神开技能之前 处于暴条状态 然后这个球周围有三个交通亭 那么在酒神开技能后两帧",
+       "t_start": 93,
+       "t_end": 102,
+       "t_start_upstream": 93,
+       "t_start_line": 93,
+       "t_line_label": "01:33"
+      },
+      {
+       "text": "这三个交通亭就会立马立即受到酒神一次 第一天赋的损伤",
+       "t_start": 102,
+       "t_end": 114,
+       "t_start_upstream": 102,
+       "t_start_line": 102,
+       "t_line_label": "01:42"
+      }
+     ],
+     "_upstream_quote": "就这里就是说这个球在酒神开技能之前 处于暴条状态 然后这个球周围有三个交通亭 那么在酒神开技能后两帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "就是酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻 这次伪普攻会对这个敌人周围",
+       "t_start": 1986,
+       "t_end": 2001,
+       "t_start_upstream": 1986,
+       "t_start_line": 1986,
+       "t_line_label": "33:06"
+      }
+     ],
+     "_upstream_quote": "就是酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻 这次伪普攻会对这个敌人周围"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "1.3半径内的所有其他敌人",
+       "t_start": 2001,
+       "t_end": 2019,
+       "t_start_upstream": 2001,
+       "t_start_line": 2001,
+       "t_line_label": "33:21"
+      }
+     ],
+     "_upstream_quote": "1.3半径内的所有其他敌人"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_001:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "什么酒神山 他那个牢笼的位移是自己的随机",
+       "t_start": 4229,
+       "t_end": 4239,
+       "t_start_upstream": 4229,
+       "t_start_line": 4229,
+       "t_line_label": "01:10:29"
+      }
+     ],
+     "_upstream_quote": "什么酒神山 他那个牢笼的位移是自己的随机"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+    "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_001",
+    "trial_doc_id": "vod_wo_20261226_backlog14_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "库内 qq_expansion:w001236:c01（开技能时已爆条单位对1.3半径溅射一次）和第十一批 006/c01（对已爆条单位做一次类似普攻的判定）已有这个机制，这里只保留新的部分：时点是开技能后2帧，损伤来自第一天赋。讲者说完当场确认「没错就是这样」。主播后来在 BV14VZCB1EJR_p1 [33:06] 把同一机制又讲了一遍，内容相符。 跨录播核对：没写是哪个技能，也没写「周围」有多大、溅射源要在酒神范围内。本卡佐证 BV14VZCB1EJR_p1 [33:06]「酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻」、[33:21]「1.3半径内的所有其他敌人」给出了范围；同一次开技能会生成牢笼，牢笼是三技能的（BV1TomVBBEK1_p2 [1:10:29]）。另外库内 qq_expansion:w001236:c01 已收同一机制，限制没有提到。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "库内 qq_expansion:w001236:c01（开技能时已爆条单位对1.3半径溅射一次）和第十一批 006/c01（对已爆条单位做一次类似普攻的判定）已有这个机制，这里只保留新的部分：时点是开技能后2帧，损伤来自第一天赋。讲者说完当场确认「没错就是这样」。主播后来在 BV14VZCB1EJR_p1 [33:06] 把同一机制又讲了一遍，内容相符。 跨录播核对：没写是哪个技能，也没写「周围」有多大、溅射源要在酒神范围内。本卡佐证 BV14VZCB1EJR_p1 [33:06]「酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻」、[33:21]「1.3半径内的所有其他敌人」给出了范围；同一次开技能会生成牢笼，牢笼是三技能的（BV1TomVBBEK1_p2 [1:10:29]）。另外库内 qq_expansion:w001236:c01 已收同一机制，限制没有提到。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01",
+   "claim": "行星碎屑属于敌方单位，能满足黍的技能「地面敌人处于播种地块」的条件：播种地块上只有行星碎屑、没有其他敌人时，黍的技能照样提供25%攻击力和25攻速。",
+   "subject": "黍的技能对行星碎屑的判定",
+   "condition": "行星碎屑处于黍的播种地块上",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "所以说这个球它属于敌方单位",
+       "t_start": 225,
+       "t_end": 232,
+       "t_start_upstream": 225,
+       "t_start_line": 225,
+       "t_line_label": "03:45"
+      },
+      {
+       "text": "符合这个黍的技能描述里的这个有敌有地面 敌人处于播种地块时 所以他可以相当于就算没有一个真正的敌人 在这个田里面",
+       "t_start": 232,
+       "t_end": 241,
+       "t_start_upstream": 232,
+       "t_start_line": 232,
+       "t_line_label": "03:52"
+      },
+      {
+       "text": "他也可以提供25的攻击力和25的攻速",
+       "t_start": 241,
+       "t_end": 248,
+       "t_start_upstream": 241,
+       "t_start_line": 241,
+       "t_line_label": "04:01"
+      },
+      {
+       "text": "反正这个球居然也算敌方单位 我的我的数的范围里虽然没有敌人 但是有一个球在这里",
+       "t_start": 275,
+       "t_end": 282,
+       "t_start_upstream": 275,
+       "t_start_line": 275,
+       "t_line_label": "04:35"
+      },
+      {
+       "text": "所以依旧可以吃到黍",
+       "t_start": 282,
+       "t_end": 295,
+       "t_start_upstream": 282,
+       "t_start_line": 282,
+       "t_line_label": "04:42"
+      }
+     ],
+     "_upstream_quote": "所以说这个球它属于敌方单位"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "好在我们孤星有球啊 我们孤星有球 可以无条件加攻速 我们可以把这个种到球上",
+       "t_start": 6325,
+       "t_end": 6344,
+       "t_start_upstream": 6325,
+       "t_start_line": 6325,
+       "t_line_label": "01:45:25"
+      }
+     ],
+     "_upstream_quote": "好在我们孤星有球啊 我们孤星有球 可以无条件加攻速 我们可以把这个种到球上"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+     "bvid_stem": "BV1qArGBPEQ8_p2_35297037660",
+     "recorded_at": "2026-01-10",
+     "quotes": [
+      {
+       "text": "那个孤星的重力球 它叫什么来着 行星碎屑",
+       "t_start": 8555,
+       "t_end": 8576,
+       "t_start_upstream": 8555,
+       "t_start_line": 8555,
+       "t_line_label": "02:22:35"
+      }
+     ],
+     "_upstream_quote": "那个孤星的重力球 它叫什么来着 行星碎屑"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_002:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "然后的话那个M3攻击是583 他乘以那个黍拐之下的攻击力是乘以4.55 属0.25",
+       "t_start": 2072,
+       "t_end": 2085,
+       "t_start_upstream": 2072,
+       "t_start_line": 2072,
+       "t_line_label": "34:32"
+      }
+     ],
+     "_upstream_quote": "然后的话那个M3攻击是583 他乘以那个黍拐之下的攻击力是乘以4.55 属0.25"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+    "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_002",
+    "trial_doc_id": "vod_wo_20261226_backlog14_002",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主讲先给结论，随后另一名成员说自己发现攻速不对，去测过，结果一致。主播在 BV1VBiNBbEsA_p1 [01:45:25] 也说「可以无条件加攻速 我们可以把这个种到球上」，并在有球的条件下测了黍的攻击间隔。「球」的正式名称是主播在 BV1qArGBPEQ8_p2 [02:22:35] 说的「行星碎屑」，与 prts_entities.json 相符。攻击力的25是百分比，按 BV14VZCB1EJR_p1 [34:32] 的算式（攻击力乘4.55，其中黍占0.25）确定。库内没有这一条。 跨录播核对：「主播另一场录播」没有写是哪一场。是 BV1VBiNBbEsA_p1 [1:45:25]「可以无条件加攻速 我们可以把这个种到球上」。 提交前自查：条件里的出处说明移到限制。 第九批退回后自查：补25%和25攻速对应的技能和等级。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主讲先给结论，随后另一名成员说自己发现攻速不对，去测过，结果一致。主播在 BV1VBiNBbEsA_p1 [01:45:25] 也说「可以无条件加攻速 我们可以把这个种到球上」，并在有球的条件下测了黍的攻击间隔。「球」的正式名称是主播在 BV1qArGBPEQ8_p2 [02:22:35] 说的「行星碎屑」，与 prts_entities.json 相符。攻击力的25是百分比，按 BV14VZCB1EJR_p1 [34:32] 的算式（攻击力乘4.55，其中黍占0.25）确定。库内没有这一条。 跨录播核对：「主播另一场录播」没有写是哪一场。是 BV1VBiNBbEsA_p1 [1:45:25]「可以无条件加攻速 我们可以把这个种到球上」。 提交前自查：条件里的出处说明移到限制。 第九批退回后自查：补25%和25攻速对应的技能和等级。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_007:c01",
+   "claim": "干员的技力回到39.9（离40技力的技能回满只差0.1）时，如果被额外加1点技力，多出的0.9会存下来：之后不论什么时候开技能，技能结束后的下一轮技力都从0.9开始。",
+   "subject": "技力将满时被额外加1点技力的干员",
+   "condition": "技能需要40技力；额外的1点技力正好在39.9时加上",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "在这个时瞬间如果被加1CSP 那么下次技能结束之后会怎么样呢 技能是从0.9开始的",
+       "t_start": 401,
+       "t_end": 418,
+       "t_start_upstream": 401,
+       "t_start_line": 401,
+       "t_line_label": "06:41"
+      },
+      {
+       "text": "下一呃 下一帧瞬间就脱了一管条 再下一帧诶 就变成一了 所以在这种呃 在他记忆力到达39.9的时候加一",
+       "t_start": 418,
+       "t_end": 432,
+       "t_start_upstream": 418,
+       "t_start_line": 418,
+       "t_line_label": "06:58"
+      },
+      {
+       "text": "然后的话开技能 在这之后你任何时间开技能 再下一轮的话都会就是从这个0.9开始",
+       "t_start": 432,
+       "t_end": 443,
+       "t_start_upstream": 432,
+       "t_start_line": 432,
+       "t_line_label": "07:12"
+      }
+     ],
+     "_upstream_quote": "在这个时瞬间如果被加1CSP 那么下次技能结束之后会怎么样呢 技能是从0.9开始的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_007:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "如果我们常规理解一个干员的技力 是从0~40 比如说酒神记力是从0~40吧 那么在记力在39.9 这个时候呃",
+       "t_start": 383,
+       "t_end": 397,
+       "t_start_upstream": 383,
+       "t_start_line": 383,
+       "t_line_label": "06:23"
+      }
+     ],
+     "_upstream_quote": "如果我们常规理解一个干员的技力 是从0~40 比如说酒神记力是从0~40吧 那么在记力在39.9 这个时候呃"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_007",
+    "trial_doc_id": "vod_wo_20261226_backlog14_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "05:30 之后由神奇本人共享屏幕讲解，对着自己录的录像演示，技能结束后下一帧技力条就接近满格、再下一帧变成1。库内 qq_expansion:w000584:c01、w000564:c02 只说技力是整数加冷却进度，没有「进度会跨技能保留」这一条。「CSP」「记忆力」是 SP、技力的听写错字。 跨录播核对：「技力回到39.9」「从0.9开始」和库内 qq_expansion:w000584:c01「常规情况下技力只有整数没有小数，冷却进度攒满兑换1技力」字面相反，限制没有说明。两条不是真矛盾：qq_expansion:w000564:c02 说技力条显示的是技力值加冷却进度。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "05:30 之后由神奇本人共享屏幕讲解，对着自己录的录像演示，技能结束后下一帧技力条就接近满格、再下一帧变成1。库内 qq_expansion:w000584:c01、w000564:c02 只说技力是整数加冷却进度，没有「进度会跨技能保留」这一条。「CSP」「记忆力」是 SP、技力的听写错字。 跨录播核对：「技力回到39.9」「从0.9开始」和库内 qq_expansion:w000584:c01「常规情况下技力只有整数没有小数，冷却进度攒满兑换1技力」字面相反，限制没有说明。两条不是真矛盾：qq_expansion:w000564:c02 说技力条显示的是技力值加冷却进度。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01",
+   "claim": "技能所需技力是5的倍数、并且每4秒固定回5点技力时，不能靠「技力只差0.1就满时加1点」来存技力。以40技力为例：要在39.9时加1点，往前倒推就要在4.9时也加过1点，再往前4秒则要从-0.1加到0.9，这不可能。",
+   "subject": "所需技力为5的倍数的技能，能否在将满时加1点来存技力",
+   "condition": "这一轮技力从0开始回；每4秒固定多回1点技力；不计技力精度多出1帧的那一轮",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "那么我往前对吧 每四秒是回五祭礼 那我往前倒推的话 我是4.9的时候加一了",
+       "t_start": 467,
+       "t_end": 478,
+       "t_start_upstream": 467,
+       "t_start_line": 467,
+       "t_line_label": "07:47"
+      },
+      {
+       "text": "前四秒0.9的时候 这怎么可能加一 他不可能从-0.1+1上去啊 对吧哦 所以然后我们突然就想通了这个方法",
+       "t_start": 478,
+       "t_end": 492,
+       "t_start_upstream": 478,
+       "t_start_line": 478,
+       "t_line_label": "07:58"
+      },
+      {
+       "text": "对五的整倍数的单位是用不了的",
+       "t_start": 492,
+       "t_end": 506,
+       "t_start_upstream": 492,
+       "t_start_line": 492,
+       "t_line_label": "08:12"
+      },
+      {
+       "text": "如果我要39.9的时候回一个祭礼",
+       "t_start": 455,
+       "t_end": 467,
+       "t_start_upstream": 455,
+       "t_start_line": 455,
+       "t_line_label": "07:35"
+      }
+     ],
+     "_upstream_quote": "那么我往前对吧 每四秒是回五祭礼 那我往前倒推的话 我是4.9的时候加一了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+     "bvid_stem": "BV1g3NC6pEFt_p1_39902972402",
+     "recorded_at": "2026-07-13",
+     "quotes": [
+      {
+       "text": "就是包括天有40 每四秒加一",
+       "t_start": 839,
+       "t_end": 855,
+       "t_start_upstream": 839,
+       "t_start_line": 839,
+       "t_line_label": "13:59"
+      }
+     ],
+     "_upstream_quote": "就是包括天有40 每四秒加一"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "确实让令的那个天有40一定要吃到",
+       "t_start": 4883,
+       "t_end": 4893,
+       "t_start_upstream": 4883,
+       "t_start_line": 4883,
+       "t_line_label": "01:21:23"
+      }
+     ],
+     "_upstream_quote": "确实让令的那个天有40一定要吃到"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "多一帧 就意味着我在这一轮有办法在头一帧和尾一帧 存下来祭礼",
+       "t_start": 530,
+       "t_end": 542,
+       "t_start_upstream": 530,
+       "t_start_line": 530,
+       "t_line_label": "08:50"
+      }
+     ],
+     "_upstream_quote": "多一帧 就意味着我在这一轮有办法在头一帧和尾一帧 存下来祭礼"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_008:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "比如说酒神记力是从0~40吧 那么在记力在39.9",
+       "t_start": 383,
+       "t_end": 397,
+       "t_start_upstream": 383,
+       "t_start_line": 383,
+       "t_line_label": "06:23"
+      }
+     ],
+     "_upstream_quote": "比如说酒神记力是从0~40吧 那么在记力在39.9"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_008",
+    "trial_doc_id": "vod_wo_20261226_backlog14_008",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "神奇本人讲的推导，逐步可以复核：每4秒回5点，40技力正好32秒回满，加点时刻永远落不到39.9。条件里的例外来自他紧接着的话（08:26–08:50）：某一轮多出1帧时可以绕过。「祭礼」是技力的听写错字。 交审前依据检查：结论括号里「自然回复4点，外加天有四时的1点」来自另一场录播，不能进结论（限制里已有说明）；「39.9」「40技力」在引文和佐证里都看不到，同场有原话。 跨录播核对：「39.9时加1点」「从-0.1加到0.9」和库内 qq_expansion:w000584:c01「技力只有整数没有小数」字面相反，限制没有说明；另外「另一场录播」没有写是哪一场（是 BV1g3NC6pEFt_p1 [13:59]「就是包括天有40 每四秒加一」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "神奇本人讲的推导，逐步可以复核：每4秒回5点，40技力正好32秒回满，加点时刻永远落不到39.9。条件里的例外来自他紧接着的话（08:26–08:50）：某一轮多出1帧时可以绕过。「祭礼」是技力的听写错字。 交审前依据检查：结论括号里「自然回复4点，外加天有四时的1点」来自另一场录播，不能进结论（限制里已有说明）；「39.9」「40技力」在引文和佐证里都看不到，同场有原话。 跨录播核对：「39.9时加1点」「从-0.1加到0.9」和库内 qq_expansion:w000584:c01「技力只有整数没有小数」字面相反，限制没有说明；另外「另一场录播」没有写是哪一场（是 BV1g3NC6pEFt_p1 [13:59]「就是包括天有40 每四秒加一」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_009:c01",
+   "claim": "干员回复技力时，第10点到第11点之间隔31帧，比平常多1帧，原因是技力计时的精度。",
+   "subject": "干员的技力回复",
+   "condition": "每秒自然回复1点技力",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "就是实际上因为记力精度的问题 在一个干员回的第10SP到第11SP之间 是31帧",
+       "t_start": 506,
+       "t_end": 516,
+       "t_start_upstream": 506,
+       "t_start_line": 506,
+       "t_line_label": "08:26"
+      },
+      {
+       "text": "也就是说他在那一轮是会多一帧",
+       "t_start": 516,
+       "t_end": 530,
+       "t_start_upstream": 516,
+       "t_start_line": 516,
+       "t_line_label": "08:36"
+      }
+     ],
+     "_upstream_quote": "就是实际上因为记力精度的问题 在一个干员回的第10SP到第11SP之间 是31帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+     "bvid_stem": "BV1g3NC6pEFt_p1_39902972402",
+     "recorded_at": "2026-07-13",
+     "quotes": [
+      {
+       "text": "不是每10S差一帧 是仅在D10S到D11S之间差一帧",
+       "t_start": 907,
+       "t_end": 920,
+       "t_start_upstream": 907,
+       "t_start_line": 907,
+       "t_line_label": "15:07"
+      }
+     ],
+     "_upstream_quote": "不是每10S差一帧 是仅在D10S到D11S之间差一帧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+     "bvid_stem": "BV1g3NC6pEFt_p1_39902972402",
+     "recorded_at": "2026-07-13",
+     "quotes": [
+      {
+       "text": "D10S到D11S之间差一帧 无论是费用技力",
+       "t_start": 920,
+       "t_end": 941,
+       "t_start_upstream": 920,
+       "t_start_line": 920,
+       "t_line_label": "15:20"
+      }
+     ],
+     "_upstream_quote": "D10S到D11S之间差一帧 无论是费用技力"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_009",
+    "trial_doc_id": "vod_wo_20261226_backlog14_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "神奇本人讲解。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 说的是冷却计时器在10到11秒之间多1帧，没有提技力，这里只保留技力这一部分。主播后来在 BV1g3NC6pEFt_p1 [15:07] 起进游戏演示，说法一致。 交审前依据检查：「比平常多1帧」同场下一行有原话，可以进引文；条件「每秒自然回复1点」没有原话，是对照两场得出的，限制里没有写。 跨录播核对：「主播另一场」没有写是哪一场。是 BV1g3NC6pEFt_p1 [15:07]「不是每10S差一帧 是仅在D10S到D11S之间差一帧」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "神奇本人讲解。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 说的是冷却计时器在10到11秒之间多1帧，没有提技力，这里只保留技力这一部分。主播后来在 BV1g3NC6pEFt_p1 [15:07] 起进游戏演示，说法一致。 交审前依据检查：「比平常多1帧」同场下一行有原话，可以进引文；条件「每秒自然回复1点」没有原话，是对照两场得出的，限制里没有写。 跨录播核对：「主播另一场」没有写是哪一场。是 BV1g3NC6pEFt_p1 [15:07]「不是每10S差一帧 是仅在D10S到D11S之间差一帧」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_011:c01",
+   "claim": "开启技能时，是从现有技力里减去这个技能需要的技力，不是把现有技力清零；例如40技力的技能减去40。",
+   "subject": "开启技能时的技力扣除",
+   "condition": "开启技能时",
+   "scope": "universal",
+   "category": "技力",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_011:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "就是我们开技能 比如说一个40技力的技能 他不是把我们现在的所有机率清零 而是减个40",
+       "t_start": 632,
+       "t_end": 642,
+       "t_start_upstream": 632,
+       "t_start_line": 632,
+       "t_line_label": "10:32"
+      }
+     ],
+     "_upstream_quote": "就是我们开技能 比如说一个40技力的技能 他不是把我们现在的所有机率清零 而是减个40"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_011:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "在这个时瞬间如果被加1CSP 那么下次技能结束之后会怎么样呢 技能是从0.9开始的",
+       "t_start": 401,
+       "t_end": 418,
+       "t_start_upstream": 401,
+       "t_start_line": 401,
+       "t_line_label": "06:41"
+      }
+     ],
+     "_upstream_quote": "在这个时瞬间如果被加1CSP 那么下次技能结束之后会怎么样呢 技能是从0.9开始的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_011",
+    "trial_doc_id": "vod_wo_20261226_backlog14_011",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "神奇讲存技力时的补充，说得很肯定，随后有人应「对对」；同场演示的「39.9时加1，下一轮从0.9开始」正好印证。库内没有这一条。「机率」是技力的听写错字。 交审前依据检查：这句是谁说的字幕没有标出，却按神奇的话处理；说话人未确认的应写「会议讲解口径」，条件不能写 universal。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "神奇讲存技力时的补充，说得很肯定，随后有人应「对对」；同场演示的「39.9时加1，下一轮从0.9开始」正好印证。库内没有这一条。「机率」是技力的听写错字。 交审前依据检查：这句是谁说的字幕没有标出，却按神奇的话处理；说话人未确认的应写「会议讲解口径」，条件不能写 universal。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_012:c01",
+   "claim": "弧光地图把重力方向改成向下后，敌人往上走会减速，往下走会加速。",
+   "subject": "弧光地图重力对敌人移动速度的影响",
+   "condition": "重力方向为向下；敌人的面向和移动方向一致",
+   "scope": "instance",
+   "category": "位移",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "就是把朝向改成down嘛 长按改成down 让所有人向上走 减速向上向下走 加速",
+       "t_start": 901,
+       "t_end": 910,
+       "t_start_upstream": 901,
+       "t_start_line": 901,
+       "t_line_label": "15:01"
+      }
+     ],
+     "_upstream_quote": "就是把朝向改成down嘛 长按改成down 让所有人向上走 减速向上向下走 加速"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+     "bvid_stem": "BV1RuiiBUEfT_p1_35160786936",
+     "recorded_at": "2026-01-03",
+     "quotes": [
+      {
+       "text": "重力下如果面向上的话 他就会吃减速的",
+       "t_start": 8525,
+       "t_end": 8550,
+       "t_start_upstream": 8525,
+       "t_start_line": 8525,
+       "t_line_label": "02:22:05"
+      }
+     ],
+     "_upstream_quote": "重力下如果面向上的话 他就会吃减速的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+     "bvid_stem": "BV1RopJzsEZn_p1_32365412486",
+     "recorded_at": "2025-09-14",
+     "quotes": [
+      {
+       "text": "这个加速和减速它实际上是判定面向的",
+       "t_start": 10039,
+       "t_end": 10053,
+       "t_start_upstream": 10039,
+       "t_start_line": 10039,
+       "t_line_label": "02:47:19"
+      }
+     ],
+     "_upstream_quote": "这个加速和减速它实际上是判定面向的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1RuiiBUEfT_p1_35160786936.txt",
+    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_012",
+    "trial_doc_id": "vod_wo_20261226_backlog14_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "库内 vod_wo_20261226_backlog05_066:c01 只说弧光地图的重力加速按面向判定、每三帧判一次，没有加速和减速的方向，这里只保留方向。主播在 BV1RuiiBUEfT_p1 [02:22:05] 的说法一致。原候选后半「利好妮芙的恐惧」属于这套思路的用法，已去掉。 提交前自查：条件里的出处说明移到限制。 第十批退回后自查：「按敌人的面向判定」原来只在限制里，写进条件，并补主播原话。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "库内 vod_wo_20261226_backlog05_066:c01 只说弧光地图的重力加速按面向判定、每三帧判一次，没有加速和减速的方向，这里只保留方向。主播在 BV1RuiiBUEfT_p1 [02:22:05] 的说法一致。原候选后半「利好妮芙的恐惧」属于这套思路的用法，已去掉。 提交前自查：条件里的出处说明移到限制。 第十批退回后自查：「按敌人的面向判定」原来只在限制里，写进条件，并补主播原话。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01",
+   "claim": "交通亭攻击时会把手缩回去；如果正好在这时爆炸，原本会被炸到的干员可能不会被炸死。",
+   "subject": "交通亭的爆炸位置",
+   "condition": "交通亭爆炸时正处在攻击抬手状态",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "他会他会把他的手缩回去",
+       "t_start": 1306,
+       "t_end": 1316,
+       "t_start_upstream": 1306,
+       "t_start_line": 1306,
+       "t_line_label": "21:46"
+      },
+      {
+       "text": "然后呢但是呢他刚好他攻击了一下久诚 那就把手手缩回去了 然后就导致他明明朝右却没有炸死久诚",
+       "t_start": 1316,
+       "t_end": 1324,
+       "t_start_upstream": 1316,
+       "t_start_line": 1316,
+       "t_line_label": "21:56"
+      },
+      {
+       "text": "是刚就是我们看视频才知道他原来是搜了手 当时就没想到他是个原因 当时我们从第一天我就说过 抬手是有影响的呀",
+       "t_start": 1332,
+       "t_end": 1339,
+       "t_start_upstream": 1332,
+       "t_start_line": 1332,
+       "t_line_label": "22:12"
+      },
+      {
+       "text": "你们可以看这个右边的这个他的这个模型啊 他攻击的时候",
+       "t_start": 1298,
+       "t_end": 1306,
+       "t_start_upstream": 1298,
+       "t_start_line": 1298,
+       "t_line_label": "21:38"
+      }
+     ],
+     "_upstream_quote": "他会他会把他的手缩回去"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "就是如果那个交通亭正处在攻击抬手状态之中 他的那个偏移就不是静态的 0.53了",
+       "t_start": 5849,
+       "t_end": 5866,
+       "t_start_upstream": 5849,
+       "t_start_line": 5849,
+       "t_line_label": "01:37:29"
+      }
+     ],
+     "_upstream_quote": "就是如果那个交通亭正处在攻击抬手状态之中 他的那个偏移就不是静态的 0.53了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "就会缩回来",
+       "t_start": 5866,
+       "t_end": 5878,
+       "t_start_upstream": 5866,
+       "t_start_line": 5866,
+       "t_line_label": "01:37:46"
+      }
+     ],
+     "_upstream_quote": "就会缩回来"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_013:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "就是这个这个当时是这个交通灵 他朝右",
+       "t_start": 1306,
+       "t_end": 1316,
+       "t_start_upstream": 1306,
+       "t_start_line": 1306,
+       "t_line_label": "21:46"
+      }
+     ],
+     "_upstream_quote": "就是这个这个当时是这个交通灵 他朝右"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_013",
+    "trial_doc_id": "vod_wo_20261226_backlog14_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "会上是看回放后得出的结论。主播后来在 BV14VZCB1EJR_p1 [01:37:29] 以「缩手轴」为名讲了同一机制，明确抬手时偏移不再是静态的0.53。库内 backlog03_001:c01 和第十一批 039/c01 只给出静止时的偏移，后者的条件正是「没有处在攻击抬手状态」。「久诚」是酒神，「交通灵」是交通亭，「搜了手」是缩了手。 交审前依据检查：「爆炸位置随手缩回、不再是静止时的偏移位置」只见于另一场录播，本场引文只说缩手后没有炸死干员，这半句移到限制。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "会上是看回放后得出的结论。主播后来在 BV14VZCB1EJR_p1 [01:37:29] 以「缩手轴」为名讲了同一机制，明确抬手时偏移不再是静态的0.53。库内 backlog03_001:c01 和第十一批 039/c01 只给出静止时的偏移，后者的条件正是「没有处在攻击抬手状态」。「久诚」是酒神，「交通灵」是交通亭，「搜了手」是缩了手。 交审前依据检查：「爆炸位置随手缩回、不再是静止时的偏移位置」只见于另一场录播，本场引文只说缩手后没有炸死干员，这半句移到限制。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02",
+   "claim": "酒神的牢笼持续30秒；技能冷却比30秒长时（例如32秒），中间会有一段时间（例中为2秒）敌人不受牢笼控制。",
+   "subject": "酒神的牢笼",
+   "condition": "牢笼没有提前被敌人打破；30秒从酒神技能结束开始计",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "笼子持续30秒嘛是没有问题的",
+       "t_start": 3138,
+       "t_end": 3147,
+       "t_start_upstream": 3138,
+       "t_start_line": 3138,
+       "t_line_label": "52:18"
+      },
+      {
+       "text": "但是呢这个铃兰走了以后 然后整只会32秒的CD 然后这样子有两秒它是完全这个脱控的状态",
+       "t_start": 3147,
+       "t_end": 3155,
+       "t_start_upstream": 3147,
+       "t_start_line": 3147,
+       "t_line_label": "52:27"
+      }
+     ],
+     "_upstream_quote": "笼子持续30秒嘛是没有问题的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iHtR69E7E_p3_41551136503.txt",
+     "bvid_stem": "BV1iHtR69E7E_p3_41551136503",
+     "recorded_at": "2026-09-03",
+     "quotes": [
+      {
+       "text": "是技能结束后 牢笼还可以持续30秒",
+       "t_start": 1464,
+       "t_end": 1479,
+       "t_start_upstream": 1464,
+       "t_start_line": 1464,
+       "t_line_label": "24:24"
+      }
+     ],
+     "_upstream_quote": "是技能结束后 牢笼还可以持续30秒"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+     "bvid_stem": "BV1RopJzsEZn_p1_32365412486",
+     "recorded_at": "2025-09-14",
+     "quotes": [
+      {
+       "text": "这个就是控制问题对吧 我们想一下我酒神脱控真空期是两秒",
+       "t_start": 3002,
+       "t_end": 3017,
+       "t_start_upstream": 3002,
+       "t_start_line": 3002,
+       "t_line_label": "50:02"
+      }
+     ],
+     "_upstream_quote": "这个就是控制问题对吧 我们想一下我酒神脱控真空期是两秒"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "然后这个时候呢就是你要么就是说想个办法啊 把它束缚在某一个地方 要么就是找个人去骗A啊 偏A的时候 他也会立在原地嘛",
+       "t_start": 3155,
+       "t_end": 3163,
+       "t_start_upstream": 3155,
+       "t_start_line": 3155,
+       "t_line_label": "52:35"
+      }
+     ],
+     "_upstream_quote": "然后这个时候呢就是你要么就是说想个办法啊 把它束缚在某一个地方 要么就是找个人去骗A啊 偏A的时候 他也会立在原地嘛"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_016:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p3_39373309080.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p3_39373309080",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "如果同时捆的怪过多 攻速要过快的话 他会直接把这个牢笼打碎 然后会跑出去",
+       "t_start": 113,
+       "t_end": 126,
+       "t_start_upstream": 113,
+       "t_start_line": 113,
+       "t_line_label": "01:53"
+      }
+     ],
+     "_upstream_quote": "如果同时捆的怪过多 攻速要过快的话 他会直接把这个牢笼打碎 然后会跑出去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1iHtR69E7E_p3_41551136503.txt",
+    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p3_39373309080.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_016",
+    "trial_doc_id": "vod_wo_20261226_backlog14_016",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "候选里的32秒和「空两秒」只对这套没有铃兰的阵容成立，改写成一般的规则。主播在 BV1iHtR69E7E_p3 [24:24] 说「技能结束后 牢笼还可以持续30秒」，计时起点按这句补。库内没有牢笼持续时间的条目（qq_expansion:w001168:c01 只顺带提到30秒）。 提交前自查：一般规则没有写大：30秒有两处原话，另一场录播也说「我酒神脱控真空期是两秒」。但「敌人不受控制」比原话大，这里只指酒神的牢笼断了：讲者紧接着[52:35]说可以把它「束缚在某一个地方」，或者骗它抬手让它「立在原地」。「两次技能之间的间隔」也没有写明从哪里算到哪里。 交审前依据检查：「技能结束后还能持续30秒」的起算点只见于另一场录播，移到条件；引文只有「持续30秒」和「32秒CD、有两秒脱控」。条件「没有提前被打破」没有依据，补佐证。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "候选里的32秒和「空两秒」只对这套没有铃兰的阵容成立，改写成一般的规则。主播在 BV1iHtR69E7E_p3 [24:24] 说「技能结束后 牢笼还可以持续30秒」，计时起点按这句补。库内没有牢笼持续时间的条目（qq_expansion:w001168:c01 只顺带提到30秒）。 提交前自查：一般规则没有写大：30秒有两处原话，另一场录播也说「我酒神脱控真空期是两秒」。但「敌人不受控制」比原话大，这里只指酒神的牢笼断了：讲者紧接着[52:35]说可以把它「束缚在某一个地方」，或者骗它抬手让它「立在原地」。「两次技能之间的间隔」也没有写明从哪里算到哪里。 交审前依据检查：「技能结束后还能持续30秒」的起算点只见于另一场录播，移到条件；引文只有「持续30秒」和「32秒CD、有两秒脱控」。条件「没有提前被打破」没有依据，补佐证。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_016.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01",
+   "claim": "敌人被酒神打出一次损伤爆条后，会在10秒内减24攻速，这10秒累计会让这个敌人的抬手推迟2.4秒。",
+   "subject": "酒神的损伤爆条对敌人抬手时间的影响",
+   "condition": "酒神不在技能期间，爆条持续满10秒；按敌人原本攻速100、没有其他攻速增减计算",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "嗯在他一次呃在一次暴桥之后 他加的攻击间隔是二二十四二.4帧 因为它是24 攻速持续十秒嘛对吧",
+       "t_start": 3663,
+       "t_end": 3677,
+       "t_start_upstream": 3663,
+       "t_start_line": 3663,
+       "t_line_label": "01:01:03"
+      },
+      {
+       "text": "所以的话他就是会延长2.4攻击间隔",
+       "t_start": 3677,
+       "t_end": 3686,
+       "t_start_upstream": 3677,
+       "t_start_line": 3677,
+       "t_line_label": "01:01:17"
+      }
+     ],
+     "_upstream_quote": "嗯在他一次呃在一次暴桥之后 他加的攻击间隔是二二十四二.4帧 因为它是24 攻速持续十秒嘛对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "这个一次爆条是十秒乘以0.2 四的攻速是延后一个单位的抬手2.4秒 如果在技能期间的话 加速50%",
+       "t_start": 4670,
+       "t_end": 4686,
+       "t_start_upstream": 4670,
+       "t_start_line": 4670,
+       "t_line_label": "01:17:50"
+      }
+     ],
+     "_upstream_quote": "这个一次爆条是十秒乘以0.2 四的攻速是延后一个单位的抬手2.4秒 如果在技能期间的话 加速50%"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "第151帧我才会抬手 所以他是151 然后的话如果比如说我有一个减24的攻速 0.76对吧",
+       "t_start": 9760,
+       "t_end": 9777,
+       "t_start_upstream": 9760,
+       "t_start_line": 9760,
+       "t_line_label": "02:42:40"
+      }
+     ],
+     "_upstream_quote": "第151帧我才会抬手 所以他是151 然后的话如果比如说我有一个减24的攻速 0.76对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_021:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "最后的结果就是199帧 这是有酒神减攻速的敌人的攻击间隔",
+       "t_start": 9791,
+       "t_end": 9803,
+       "t_start_upstream": 9791,
+       "t_start_line": 9791,
+       "t_line_label": "02:43:11"
+      }
+     ],
+     "_upstream_quote": "最后的结果就是199帧 这是有酒神减攻速的敌人的攻击间隔"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_021",
+    "trial_doc_id": "vod_wo_20261226_backlog14_021",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "神奇本人讲解，算式成立：10秒×24%＝2.4秒。原文先说「2.4帧」是口误，主播在 BV14VZCB1EJR_p1 [01:17:50] 用同一算式说明是「延后一个单位的抬手2.4秒」。库内 backlog05_016:c01 只说爆条越长、减攻速的时间越长，没有减24攻速和推迟2.4秒这两个数。结论与展示的老版本轴无关。 提交前自查：「这个敌人的下一次抬手会推迟2.4秒」写错了对象。原话[61:17]只说「他就是会延长2.4攻击间隔」，BV14VZCB1EJR_p1 [1:17:50]说的是「一次爆条是十秒乘以0.2四的攻速 是延后一个单位的抬手2.4秒」，都没有说是「下一次」。2.4秒是10秒减攻速累计的量，要10秒全部吃满才有。同一场录播[2:42:40]起给出：交通亭平时隔151帧抬手，减24攻速后隔199帧，单次只多48帧（1.6秒），所以攻击间隔短于10秒的敌人，下一次抬手推迟不到2.4秒。 最后一轮检查：2.4秒=10秒×0.24，前提是敌人原本攻速为100、只有这一个减攻速（佐证 BV14VZCB1EJR_p1 [02:42:40]「减24的攻速 0.76对吧」），条件没写。 跨录播核对：「另一场录播」没有写是哪一场（BV14VZCB1EJR_p1 [1:17:50]）；「减24攻速」是主播直接用的数值，没有说明对应的练度，限制没有提。 第九批退回后自查：补减24攻速对应的模组等级和潜能。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "神奇本人讲解，算式成立：10秒×24%＝2.4秒。原文先说「2.4帧」是口误，主播在 BV14VZCB1EJR_p1 [01:17:50] 用同一算式说明是「延后一个单位的抬手2.4秒」。库内 backlog05_016:c01 只说爆条越长、减攻速的时间越长，没有减24攻速和推迟2.4秒这两个数。结论与展示的老版本轴无关。 提交前自查：「这个敌人的下一次抬手会推迟2.4秒」写错了对象。原话[61:17]只说「他就是会延长2.4攻击间隔」，BV14VZCB1EJR_p1 [1:17:50]说的是「一次爆条是十秒乘以0.2四的攻速 是延后一个单位的抬手2.4秒」，都没有说是「下一次」。2.4秒是10秒减攻速累计的量，要10秒全部吃满才有。同一场录播[2:42:40]起给出：交通亭平时隔151帧抬手，减24攻速后隔199帧，单次只多48帧（1.6秒），所以攻击间隔短于10秒的敌人，下一次抬手推迟不到2.4秒。 最后一轮检查：2.4秒=10秒×0.24，前提是敌人原本攻速为100、只有这一个减攻速（佐证 BV14VZCB1EJR_p1 [02:42:40]「减24的攻速 0.76对吧」），条件没写。 跨录播核对：「另一场录播」没有写是哪一场（BV14VZCB1EJR_p1 [1:17:50]）；「减24攻速」是主播直接用的数值，没有说明对应的练度，限制没有提。 第九批退回后自查：补减24攻速对应的模组等级和潜能。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_021.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_022:c02",
+   "claim": "司霆惊蛰踩一脚的伤害和当时的技力有关：技力越满，踩出的伤害越高；提前踩、让技力保持在较低水平，平均伤害会更低。",
+   "subject": "司霆惊蛰踩一脚的伤害",
+   "condition": "连续多次开技能踩",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_022:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "但是我353的话 我可以把记力拉的更均匀 更均匀的话 我就是记忆力可以更满",
+       "t_start": 3715,
+       "t_end": 3726,
+       "t_start_upstream": 3715,
+       "t_start_line": 3715,
+       "t_line_label": "01:01:55"
+      },
+      {
+       "text": "踩的伤害也更高 如果伤害过高的话 我也可以就是去那个提前踩 然后压祭礼让平均伤害更低",
+       "t_start": 3726,
+       "t_end": 3738,
+       "t_start_upstream": 3726,
+       "t_start_line": 3726,
+       "t_line_label": "01:02:06"
+      }
+     ],
+     "_upstream_quote": "但是我353的话 我可以把记力拉的更均匀 更均匀的话 我就是记忆力可以更满"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_022:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+     "bvid_stem": "BV1RopJzsEZn_p1_32365412486",
+     "recorded_at": "2025-09-14",
+     "quotes": [
+      {
+       "text": "多踩一脚 浪费一点技力 然后把技力平均压下去 提前开始降层",
+       "t_start": 5400,
+       "t_end": 5415,
+       "t_start_upstream": 5400,
+       "t_start_line": 5400,
+       "t_line_label": "01:30:00"
+      }
+     ],
+     "_upstream_quote": "多踩一脚 浪费一点技力 然后把技力平均压下去 提前开始降层"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_022:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt",
+     "bvid_stem": "BV1RopJzsEZn_p1_32365412486",
+     "recorded_at": "2025-09-14",
+     "quotes": [
+      {
+       "text": "那个惊蛰拉的很开 然后伤害踩得很满足 足有五角都是满叠层的",
+       "t_start": 5385,
+       "t_end": 5400,
+       "t_start_upstream": 5385,
+       "t_start_line": 5385,
+       "t_line_label": "01:29:45"
+      }
+     ],
+     "_upstream_quote": "那个惊蛰拉的很开 然后伤害踩得很满足 足有五角都是满叠层的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1RopJzsEZn_p1_32365412486.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_022",
+    "trial_doc_id": "vod_wo_20261226_backlog14_022",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "神奇本人讲解。原候选写的是「353比335更好」，那只对这套轴有用，这里只保留可以单独使用的部分。主播在 BV1RopJzsEZn_p1 [01:30:00] 又讲了一遍：多踩一脚把技力压下去，就会提前降层。库内没有惊蛰伤害与技力关系的条目。「记力」「记忆力」「祭礼」都是技力的听写错字。 提交前自查：规则本身没有写大：「记忆力可以更满 踩的伤害也更高」「压祭礼让平均伤害更低」都是直接说的，BV1RopJzsEZn_p1 [1:30:00]也一致。只是没有提示伤害有叠层上限：同一处佐证说「五角都是满叠层的」，读者会以为伤害随技力一直涨。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "神奇本人讲解。原候选写的是「353比335更好」，那只对这套轴有用，这里只保留可以单独使用的部分。主播在 BV1RopJzsEZn_p1 [01:30:00] 又讲了一遍：多踩一脚把技力压下去，就会提前降层。库内没有惊蛰伤害与技力关系的条目。「记力」「记忆力」「祭礼」都是技力的听写错字。 提交前自查：规则本身没有写大：「记忆力可以更满 踩的伤害也更高」「压祭礼让平均伤害更低」都是直接说的，BV1RopJzsEZn_p1 [1:30:00]也一致。只是没有提示伤害有叠层上限：同一处佐证说「五角都是满叠层的」，读者会以为伤害随技力一直涨。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_022.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_025:c01",
+   "claim": "弧光地图里，干员的朝向与重力方向相反时，会被减攻速。",
+   "subject": "弧光地图重力对干员攻速的影响",
+   "condition": "干员朝向与当前重力方向相反",
+   "scope": "instance",
+   "category": "状态效果",
+   "recorded_ym": "2025-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_025:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+     "bvid_stem": "BV1oUYLz6Ek4_p1_32230737921",
+     "recorded_at": "2025-09-08",
+     "quotes": [
+      {
+       "text": "这个鱼是朝下的 逆逆重力减攻速的情况下",
+       "t_start": 4569,
+       "t_end": 4581,
+       "t_start_upstream": 4569,
+       "t_start_line": 4569,
+       "t_line_label": "01:16:09"
+      }
+     ],
+     "_upstream_quote": "这个鱼是朝下的 逆逆重力减攻速的情况下"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_025:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "首先现在是下重力方向对吧",
+       "t_start": 4315,
+       "t_end": 4321,
+       "t_start_upstream": 4315,
+       "t_start_line": 4315,
+       "t_line_label": "01:11:55"
+      }
+     ],
+     "_upstream_quote": "首先现在是下重力方向对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1oUYLz6Ek4_p1_32230737921:vod_wo_20261226_backlog14_025:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "朝上是吃到这个慢攻速的",
+       "t_start": 4321,
+       "t_end": 4329,
+       "t_start_upstream": 4321,
+       "t_start_line": 4321,
+       "t_line_label": "01:12:01"
+      }
+     ],
+     "_upstream_quote": "朝上是吃到这个慢攻速的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1oUYLz6Ek4_p1_32230737921.txt",
+    "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1oUYLz6Ek4_p1_32230737921",
+    "workorder_id": "vod_wo_20261226_backlog14_025",
+    "trial_doc_id": "vod_wo_20261226_backlog14_025",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "原候选只写录像里「鱼」这一次，改写成它依据的规则。主播在 BV1VBiNBbEsA_p1 [01:11:55] 进游戏测攻速时先确认重力向下，再说朝上部署会吃到慢攻速，与「逆重力减攻速」一致。库内只有重力对敌人移速的条目（backlog05_066:c01、backlog03_002:c01），没有干员攻速。「鱼」指余。 提交前自查：条件里的出处说明移到限制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "原候选只写录像里「鱼」这一次，改写成它依据的规则。主播在 BV1VBiNBbEsA_p1 [01:11:55] 进游戏测攻速时先确认重力向下，再说朝上部署会吃到慢攻速，与「逆重力减攻速」一致。库内只有重力对敌人移速的条目（backlog05_066:c01、backlog03_002:c01），没有干员攻速。「鱼」指余。 提交前自查：条件里的出处说明移到限制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_025.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01",
+   "claim": "弧光合约带有减伤tag时，元素伤害和真实伤害相当于被减伤的伤害的2.5倍。",
+   "subject": "弧光合约减伤tag下的元素伤害和真实伤害",
+   "condition": "弧光合约，带有减伤tag，按减伤60%计算",
+   "scope": "instance",
+   "category": "伤害结算",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+     "bvid_stem": "BV1K57M6mE8Z_p3_39321077015",
+     "recorded_at": "2026-06-22",
+     "quotes": [
+      {
+       "text": "是那个减伤tag 减伤tag让元素啊 还有那个真伤啊 都相当于多了2.5倍的增幅",
+       "t_start": 1087,
+       "t_end": 1102,
+       "t_start_upstream": 1087,
+       "t_start_line": 1087,
+       "t_line_label": "18:07"
+      }
+     ],
+     "_upstream_quote": "是那个减伤tag 减伤tag让元素啊 还有那个真伤啊 都相当于多了2.5倍的增幅"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+     "bvid_stem": "BV1K57M6mE8Z_p3_39321077015",
+     "recorded_at": "2026-06-22",
+     "quotes": [
+      {
+       "text": "就上次合约而言的话 酒神其实一方面是交通体",
+       "t_start": 1073,
+       "t_end": 1087,
+       "t_start_upstream": 1073,
+       "t_start_line": 1073,
+       "t_line_label": "17:53"
+      }
+     ],
+     "_upstream_quote": "就上次合约而言的话 酒神其实一方面是交通体"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "高攻击间隔也就只有一个交通亭",
+       "t_start": 12513,
+       "t_end": 12523,
+       "t_start_upstream": 12513,
+       "t_start_line": 12513,
+       "t_line_label": "03:28:33"
+      }
+     ],
+     "_upstream_quote": "高攻击间隔也就只有一个交通亭"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "真伤本身他不吃减伤的DEBUFF 就相当于吃增益了",
+       "t_start": 12903,
+       "t_end": 12911,
+       "t_start_upstream": 12903,
+       "t_start_line": 12903,
+       "t_line_label": "03:35:03"
+      }
+     ],
+     "_upstream_quote": "真伤本身他不吃减伤的DEBUFF 就相当于吃增益了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p1_42591784930.txt",
+     "bvid_stem": "BV1gpp46QEwe_p1_42591784930",
+     "recorded_at": "2026-10-09",
+     "quotes": [
+      {
+       "text": "60减伤还是有点太夸张了",
+       "t_start": 5602,
+       "t_end": 5619,
+       "t_start_upstream": 5602,
+       "t_start_line": 5602,
+       "t_line_label": "01:33:22"
+      }
+     ],
+     "_upstream_quote": "60减伤还是有点太夸张了"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_041:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+     "bvid_stem": "BV1Q1jo6dEG8_p4_39373309748",
+     "recorded_at": "2026-06-24",
+     "quotes": [
+      {
+       "text": "如果没有减伤的话 真伤就没有明显的优势",
+       "t_start": 6319,
+       "t_end": 6347,
+       "t_start_upstream": 6319,
+       "t_start_line": 6319,
+       "t_line_label": "01:45:19"
+      }
+     ],
+     "_upstream_quote": "如果没有减伤的话 真伤就没有明显的优势"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+    "transcripts_txt/BV1gpp46QEwe_p1_42591784930.txt",
+    "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1K57M6mE8Z_p3_39321077015",
+    "workorder_id": "vod_wo_20261226_backlog14_041",
+    "trial_doc_id": "vod_wo_20261226_backlog14_041",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播把减伤tag和酒神控交通亭并列，说明上次合约的环境，语气确定。「上次合约」是弧光合约：同一句前半讲的「交通体」即交通亭，酒神在弧光合约里控交通亭见 BV14VZCB1EJR_p1（录播标题「看弧光7人」）3:28:21 到 3:28:33；录这场时涤墨合约还没开。2.5倍与主播后来说的「60减伤」对得上：物理和法术伤害只剩40%，不吃这层减伤的伤害相对就是 1÷0.4=2.5倍。前后几分钟里的 Excel 教程旁白与这两行无关。库内没有减伤tag的数值条目。 提交前自查：和两处后来的说法对得上：BV1gpp46QEwe_p1 [1:33:22]说「60减伤」，1÷(1−0.6)＝2.5；真实伤害一项，BV14VZCB1EJR_p1 [3:35:03]说「真伤本身他不吃减伤的DEBUFF 就相当于吃增益了」。（3:28:21那一行讲的是酒神适合高攻击间隔的敌人，不讲减伤；现有佐证里[12513–12523秒]「高攻击间隔也就只有一个交通亭」与本卡无关，建议去掉。）但结论单独看，容易读成减伤tag真的给这两类伤害加了增幅，或读成多250%（3.5倍）；比较对象应写进结论。 最后一轮检查：结论的2.5倍由60%减伤算出（1÷(1−0.6)=2.5），但条件只写「带有减伤tag」，60%只在限制里。60%见已有佐证 BV1gpp46QEwe_p1 [01:33:22]「60减伤还是有点太夸张了」，那里说的是「这两期」，来源说明保留在限制里。 提交前自查：「有2.5倍的增幅」会读成再多出250%，按限制里的换算写成比值。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播把减伤tag和酒神控交通亭并列，说明上次合约的环境，语气确定。「上次合约」是弧光合约：同一句前半讲的「交通体」即交通亭，酒神在弧光合约里控交通亭见 BV14VZCB1EJR_p1（录播标题「看弧光7人」）3:28:21 到 3:28:33；录这场时涤墨合约还没开。2.5倍与主播后来说的「60减伤」对得上：物理和法术伤害只剩40%，不吃这层减伤的伤害相对就是 1÷0.4=2.5倍。前后几分钟里的 Excel 教程旁白与这两行无关。库内没有减伤tag的数值条目。 提交前自查：和两处后来的说法对得上：BV1gpp46QEwe_p1 [1:33:22]说「60减伤」，1÷(1−0.6)＝2.5；真实伤害一项，BV14VZCB1EJR_p1 [3:35:03]说「真伤本身他不吃减伤的DEBUFF 就相当于吃增益了」。（3:28:21那一行讲的是酒神适合高攻击间隔的敌人，不讲减伤；现有佐证里[12513–12523秒]「高攻击间隔也就只有一个交通亭」与本卡无关，建议去掉。）但结论单独看，容易读成减伤tag真的给这两类伤害加了增幅，或读成多250%（3.5倍）；比较对象应写进结论。 最后一轮检查：结论的2.5倍由60%减伤算出（1÷(1−0.6)=2.5），但条件只写「带有减伤tag」，60%只在限制里。60%见已有佐证 BV1gpp46QEwe_p1 [01:33:22]「60减伤还是有点太夸张了」，那里说的是「这两期」，来源说明保留在限制里。 提交前自查：「有2.5倍的增幅」会读成再多出250%，按限制里的换算写成比值。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_041.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_044:c02",
+   "claim": "Mon3tr（M3）自带攻速加成，因此对减攻速效果的抗性比一般的医疗干员更好。",
+   "subject": "Mon3tr（M3）",
+   "condition": "受到减攻速效果时；Mon3tr已经打出第一次普攻、获得自身的攻速加成",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-06",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_044:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+     "bvid_stem": "BV1K57M6mE8Z_p3_39321077015",
+     "recorded_at": "2026-06-22",
+     "quotes": [
+      {
+       "text": "但是M3作为一个有攻速的医疗 本身对于攻速减攻速的抗性就是更好的",
+       "t_start": 1873,
+       "t_end": 1886,
+       "t_start_upstream": 1873,
+       "t_start_line": 1873,
+       "t_line_label": "31:13"
+      },
+      {
+       "text": "加攻速的医疗就是比一般的医疗更强",
+       "t_start": 1893,
+       "t_end": 1905,
+       "t_start_upstream": 1893,
+       "t_start_line": 1893,
+       "t_line_label": "31:33"
+      }
+     ],
+     "_upstream_quote": "但是M3作为一个有攻速的医疗 本身对于攻速减攻速的抗性就是更好的"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_044:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+     "bvid_stem": "BV1K57M6mE8Z_p3_39321077015",
+     "recorded_at": "2026-06-22",
+     "quotes": [
+      {
+       "text": "M3部署之后不是减攻 是减攻速",
+       "t_start": 1867,
+       "t_end": 1873,
+       "t_start_upstream": 1867,
+       "t_start_line": 1867,
+       "t_line_label": "31:07"
+      }
+     ],
+     "_upstream_quote": "M3部署之后不是减攻 是减攻速"
+    },
+    {
+     "id": "vod_expansion:20261226_backlog14:BV1K57M6mE8Z_p3_39321077015:vod_wo_20261226_backlog14_044:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+     "bvid_stem": "BV1VBiNBbEsA_p1_35087188854",
+     "recorded_at": "2025-12-31",
+     "quotes": [
+      {
+       "text": "还有就是他自己是A1下之后 给自己加那个攻速的",
+       "t_start": 4898,
+       "t_end": 4914,
+       "t_start_upstream": 4898,
+       "t_start_line": 4898,
+       "t_line_label": "01:21:38"
+      }
+     ],
+     "_upstream_quote": "还有就是他自己是A1下之后 给自己加那个攻速的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1K57M6mE8Z_p3_39321077015.txt",
+    "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt"
+   ],
+   "origin": {
+    "batch": "20261226_backlog14",
+    "stem": "BV1K57M6mE8Z_p3_39321077015",
+    "workorder_id": "vod_wo_20261226_backlog14_044",
+    "trial_doc_id": "vod_wo_20261226_backlog14_044",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_backlog14.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先纠正合约里M3部署后受的是减攻速而不是减攻，再给出判断：M3自带攻速，所以更能抵抗减攻速，比较对象是一般的医疗。道理也说得通：攻速加减是相加的，自带加成越多，减去同样的数值损失的比例越小。攻速加成要打出第一下才有，见 BV1VBiNBbEsA_p1 1:21:38，已写进条件。31:33 那一行后半是 Excel 教程旁白，没有引用。库内有M3攻速加成的时机条目，没有这个结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先纠正合约里M3部署后受的是减攻速而不是减攻，再给出判断：M3自带攻速，所以更能抵抗减攻速，比较对象是一般的医疗。道理也说得通：攻速加减是相加的，自带加成越多，减去同样的数值损失的比例越小。攻速加成要打出第一下才有，见 BV1VBiNBbEsA_p1 1:21:38，已写进条件。31:33 那一行后半是 Excel 教程旁白，没有引用。库内有M3攻速加成的时机条目，没有这个结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_backlog14：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_backlog14/vod_wo_20261226_backlog14_044.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog14.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

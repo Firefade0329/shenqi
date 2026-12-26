@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_030",
+  "stem": "BV1oUYLz6Ek4_p2_32231524702",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "948a589c812caeae458d824f1657904ea77327fffd3a2bab4c11d9421d736788",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人离得过近时，寻路力里的分离力会把敌人挤开，能让敌人进墙。",
+      "verdict": "pending",
+      "reason": "前半「分离力让离得过近的敌人相互远离」与库内 fc1:位移-30-6#r2、fc1:寻路-38-3#r2 重复。新的部分只有「分离力能让敌人进墙」，这一句（「对会让他们有会让他们进墙」）夹在多人连麦里，字幕不分说话人，像是一问一答，不能确认是主播的结论；主播单独讲分离力的几场（BV1TomVBBEK1_p1 2:24:04、2:39:29，BV1kRbQ6tEG9_p1 1:13:21 到 1:15:05）都没有提到进墙，后一场还说没有研究过分离力。缺：说话人确认，以及斗蛐蛐模式里敌人被挤进墙的画面或实测。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_043",
+  "stem": "BV1K57M6mE8Z_p3_39321077015",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "03acf6d77b96fd21de0282de8efdd7aafc3531f03f8b5051d668f86ab86a81e6",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「资格眩晕」是针对所有干员的，不是只针对「九」。",
+      "verdict": "pending",
+      "reason": "「资格」是「字格」的误识别（涤墨活动的特殊地块，BV1Q1jo6dEG8_p4 1:47:16 起的讲解有定义）；主播两天后在 BV1Q1jo6dEG8_p4 1:13:15 看涤墨合约预告时念到「自格眩晕 自格减技力恢复」，本句多半说的是同一个tag。「帧对九的」应是「针对酒神的」。但这是合约开放前的议论，主播没有说触发条件、眩晕时长和判断依据，逐字稿里也找不到开放后的确认。缺：涤墨合约里字格眩晕tag的正式描述或实测，确认是不是对所有干员生效。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

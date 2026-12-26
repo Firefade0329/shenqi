@@ -1,0 +1,568 @@
+{
+  "batch": "20261226_backlog14",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 44,
+  "decisions_count": 61,
+  "keep_count": 14,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261226_backlog14_001",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "酒神开技能时，已经爆条的敌人对周围敌人的那次损伤溅射，发生在开技能后2帧，打出的是酒神第一天赋的损伤。",
+      "subject": "酒神开技能时，已爆条敌人触发的损伤溅射",
+      "condition": "酒神开三技能；溅射源的敌人在酒神范围内，开技能之前已经爆条；其他敌人在它周围1.3格半径内",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 qq_expansion:w001236:c01（开技能时已爆条单位对1.3半径溅射一次）和第十一批 006/c01（对已爆条单位做一次类似普攻的判定）已有这个机制，这里只保留新的部分：时点是开技能后2帧，损伤来自第一天赋。讲者说完当场确认「没错就是这样」。主播后来在 BV14VZCB1EJR_p1 [33:06] 把同一机制又讲了一遍，内容相符。 跨录播核对：没写是哪个技能，也没写「周围」有多大、溅射源要在酒神范围内。本卡佐证 BV14VZCB1EJR_p1 [33:06]「酒神开技能 给范围内所有的以暴条的怪生成牢笼 这个行为相当于一次伪普攻」、[33:21]「1.3半径内的所有其他敌人」给出了范围；同一次开技能会生成牢笼，牢笼是三技能的（BV1TomVBBEK1_p2 [1:10:29]）。另外库内 qq_expansion:w001236:c01 已收同一机制，限制没有提到。 提交前自查：条件里的出处说明移到限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_001",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只描述一段录像里的现象；机制与 c01 及库内 qq_expansion:w001236:c01 相同，没有新的信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_002",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "行星碎屑属于敌方单位，能满足黍的技能「地面敌人处于播种地块」的条件：播种地块上只有行星碎屑、没有其他敌人时，黍的技能照样提供25%攻击力和25攻速。",
+      "subject": "黍的技能对行星碎屑的判定",
+      "condition": "行星碎屑处于黍的播种地块上",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主讲先给结论，随后另一名成员说自己发现攻速不对，去测过，结果一致。主播在 BV1VBiNBbEsA_p1 [01:45:25] 也说「可以无条件加攻速 我们可以把这个种到球上」，并在有球的条件下测了黍的攻击间隔。「球」的正式名称是主播在 BV1qArGBPEQ8_p2 [02:22:35] 说的「行星碎屑」，与 prts_entities.json 相符。攻击力的25是百分比，按 BV14VZCB1EJR_p1 [34:32] 的算式（攻击力乘4.55，其中黍占0.25）确定。库内没有这一条。 跨录播核对：「主播另一场录播」没有写是哪一场。是 BV1VBiNBbEsA_p1 [1:45:25]「可以无条件加攻速 我们可以把这个种到球上」。 提交前自查：条件里的出处说明移到限制。 第九批退回后自查：补25%和25攻速对应的技能和等级。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_003",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只对这套八人轴有用的打法。里面的机制（酒神开技能时，已爆条的球对周围多造成一次损伤）与本批 001/c01 及库内 qq_expansion:w001236:c01 重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_004",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只对9到11人方案有用的控球打法，没有可以单独使用的机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_004",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "说的是八人方案选用什么打法，机制与本批 001/c01 重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_005",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只说球在一套打法里「提供了非常多的弹药补充」，没有讲补充的机制和数值；「鱼拉黄」里的干员名也无法确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_006",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "「因为是boss所以能错开」当场被反驳（「普通单位他也一样可以错开啊」），「2000对2500」没有说清指什么。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_007",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "干员的技力回到39.9（离40技力的技能回满只差0.1）时，如果被额外加1点技力，多出的0.9会存下来：之后不论什么时候开技能，技能结束后的下一轮技力都从0.9开始。",
+      "subject": "技力将满时被额外加1点技力的干员",
+      "condition": "技能需要40技力；额外的1点技力正好在39.9时加上",
+      "scope": "universal",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "05:30 之后由神奇本人共享屏幕讲解，对着自己录的录像演示，技能结束后下一帧技力条就接近满格、再下一帧变成1。库内 qq_expansion:w000584:c01、w000564:c02 只说技力是整数加冷却进度，没有「进度会跨技能保留」这一条。「CSP」「记忆力」是 SP、技力的听写错字。 跨录播核对：「技力回到39.9」「从0.9开始」和库内 qq_expansion:w000584:c01「常规情况下技力只有整数没有小数，冷却进度攒满兑换1技力」字面相反，限制没有说明。两条不是真矛盾：qq_expansion:w000564:c02 说技力条显示的是技力值加冷却进度。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_008",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "技能所需技力是5的倍数、并且每4秒固定回5点技力时，不能靠「技力只差0.1就满时加1点」来存技力。以40技力为例：要在39.9时加1点，往前倒推就要在4.9时也加过1点，再往前4秒则要从-0.1加到0.9，这不可能。",
+      "subject": "所需技力为5的倍数的技能，能否在将满时加1点来存技力",
+      "condition": "这一轮技力从0开始回；每4秒固定多回1点技力；不计技力精度多出1帧的那一轮",
+      "scope": "universal",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "神奇本人讲的推导，逐步可以复核：每4秒回5点，40技力正好32秒回满，加点时刻永远落不到39.9。条件里的例外来自他紧接着的话（08:26–08:50）：某一轮多出1帧时可以绕过。「祭礼」是技力的听写错字。 交审前依据检查：结论括号里「自然回复4点，外加天有四时的1点」来自另一场录播，不能进结论（限制里已有说明）；「39.9」「40技力」在引文和佐证里都看不到，同场有原话。 跨录播核对：「39.9时加1点」「从-0.1加到0.9」和库内 qq_expansion:w000584:c01「技力只有整数没有小数」字面相反，限制没有说明；另外「另一场录播」没有写是哪一场（是 BV1g3NC6pEFt_p1 [13:59]「就是包括天有40 每四秒加一」）。 提交前自查：名称已在 PRTS 核对，限制里「查不到」的说法过时。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_009",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "干员回复技力时，第10点到第11点之间隔31帧，比平常多1帧，原因是技力计时的精度。",
+      "subject": "干员的技力回复",
+      "condition": "每秒自然回复1点技力",
+      "scope": "universal",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "神奇本人讲解。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 说的是冷却计时器在10到11秒之间多1帧，没有提技力，这里只保留技力这一部分。主播后来在 BV1g3NC6pEFt_p1 [15:07] 起进游戏演示，说法一致。 交审前依据检查：「比平常多1帧」同场下一行有原话，可以进引文；条件「每秒自然回复1点」没有原话，是对照两场得出的，限制里没有写。 跨录播核对：「主播另一场」没有写是哪一场。是 BV1g3NC6pEFt_p1 [15:07]「不是每10S差一帧 是仅在D10S到D11S之间差一帧」。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_009",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "pending",
+      "reason": "神奇有录像演示，但没有讲清多出的1帧属于哪一个计时器（技力回复还是「天有四时」的每4秒加1），也没有讲清为什么只有酒神第一轮八秒技能之后的那一轮才有。缺：两个计时器各自的起点和逐帧读数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_010",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只说明这套酒神轴为什么放弃存技力，属于排轴取舍，脱离这套轴不能使用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_011",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "开启技能时，是从现有技力里减去这个技能需要的技力，不是把现有技力清零；例如40技力的技能减去40。",
+      "subject": "开启技能时的技力扣除",
+      "condition": "开启技能时",
+      "scope": "universal",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "神奇讲存技力时的补充，说得很肯定，随后有人应「对对」；同场演示的「39.9时加1，下一轮从0.9开始」正好印证。库内没有这一条。「机率」是技力的听写错字。 交审前依据检查：这句是谁说的字幕没有标出，却按神奇的话处理；说话人未确认的应写「会议讲解口径」，条件不能写 universal。 提交前自查：条件里的出处说明移到限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_012",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "弧光地图把重力方向改成向下后，敌人往上走会减速，往下走会加速。",
+      "subject": "弧光地图重力对敌人移动速度的影响",
+      "condition": "重力方向为向下；敌人的面向和移动方向一致",
+      "scope": "instance",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 vod_wo_20261226_backlog05_066:c01 只说弧光地图的重力加速按面向判定、每三帧判一次，没有加速和减速的方向，这里只保留方向。主播在 BV1RuiiBUEfT_p1 [02:22:05] 的说法一致。原候选后半「利好妮芙的恐惧」属于这套思路的用法，已去掉。 提交前自查：条件里的出处说明移到限制。 第十批退回后自查：「按敌人的面向判定」原来只在限制里，写进条件，并补主播原话。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_012",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "会上随口估的数量，从「十几个」改到「五个」再到「最多六个」，没有说明依据，只对这套后来放弃的思路有用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_012",
+      "local_id": "c03",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "说的是一套已放弃思路缺人手，没有给出持续时间或机制，脱离这套思路不能使用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_013",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "交通亭攻击时会把手缩回去；如果正好在这时爆炸，原本会被炸到的干员可能不会被炸死。",
+      "subject": "交通亭的爆炸位置",
+      "condition": "交通亭爆炸时正处在攻击抬手状态",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "会上是看回放后得出的结论。主播后来在 BV14VZCB1EJR_p1 [01:37:29] 以「缩手轴」为名讲了同一机制，明确抬手时偏移不再是静态的0.53。库内 backlog03_001:c01 和第十一批 039/c01 只给出静止时的偏移，后者的条件正是「没有处在攻击抬手状态」。「久诚」是酒神，「交通灵」是交通亭，「搜了手」是缩了手。 交审前依据检查：「爆炸位置随手缩回、不再是静止时的偏移位置」只见于另一场录播，本场引文只说缩手后没有炸死干员，这半句移到限制。 提交前自查：条件里的出处说明移到限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_013",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "讲者说的是「我记得」，内容是一次撤笼子引交通亭攻击再引爆的操作，只对那套轴有用；机制部分已由 c01 覆盖。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_014",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "pending",
+      "reason": "提交前自查：依据不够。唯一出处是[46:35]会上播放的作战录像里队员的指挥喊话「你可别急着踩隐匿 踩不到对 踩不到 别急着踩 踩了没有用」。说话人、技能编号、被踩的是哪种敌人都没有交代；录像里没有出现「踩了、确实没打到」的过程，[47:17]只说「好像慢慢显了 是不是可以踩了吧 可以踩了」。全库逐字稿里搜不到主播自己讲司霆惊蛰踩不到隐匿的说法。直接写成「司霆惊蛰的技能踩不到处于隐匿的敌人」会被当成主播确认过的通则。 缺：主播本人的说法或一次实测，以及是哪一个技能。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_015",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "九人录像里某一波的操作顺序，讲者说的是「我记得」并当场改口，只对那一波有用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_015",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "「我记得」的一次测量，10和20没有单位，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_016",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "酒神的牢笼持续30秒；技能冷却比30秒长时（例如32秒），中间会有一段时间（例中为2秒）敌人不受牢笼控制。",
+      "subject": "酒神的牢笼",
+      "condition": "牢笼没有提前被敌人打破；30秒从酒神技能结束开始计",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "候选里的32秒和「空两秒」只对这套没有铃兰的阵容成立，改写成一般的规则。主播在 BV1iHtR69E7E_p3 [24:24] 说「技能结束后 牢笼还可以持续30秒」，计时起点按这句补。库内没有牢笼持续时间的条目（qq_expansion:w001168:c01 只顺带提到30秒）。 提交前自查：一般规则没有写大：30秒有两处原话，另一场录播也说「我酒神脱控真空期是两秒」。但「敌人不受控制」比原话大，这里只指酒神的牢笼断了：讲者紧接着[52:35]说可以把它「束缚在某一个地方」，或者骗它抬手让它「立在原地」。「两次技能之间的间隔」也没有写明从哪里算到哪里。 交审前依据检查：「技能结束后还能持续30秒」的起算点只见于另一场录播，移到条件；引文只有「持续30秒」和「32秒CD、有两秒脱控」。条件「没有提前被打破」没有依据，补佐证。 提交前自查：条件里的出处说明移到限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_016",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "24秒是讲者「我记得」的数，而且只对有铃兰的这套循环成立；其中「牢笼持续30秒」已并入 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_017",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "处理两秒空档的打法。其中「敌人抬手时停在原地」库内已有：qq_expansion:w001356:c03；第十一批 018/c02 也写明交通亭抬手时停在原地不走。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_017",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只是说令和她的召唤物都有束缚，属于技能说明，没有新的机制；令二技能束缚的时序见第十一批 014/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_018",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "与本批 003/c01、001/c01 是同一件事，机制在库内 qq_expansion:w001236:c01 已有；这里又说成「两次伤害」，与前面的「多造成一次损伤」口径不一。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_019",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "与库内 vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_018:c01 重复（酒神的牢笼拉回多个敌人时位置随机，主目标也随机）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_020",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只对这套惊蛰轴有用的时间点；01:05:16 说明屏幕上的轴是有一点错误的老版本。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_020",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "说的是展示材料的版本问题，不是机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_021",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "敌人被酒神打出一次损伤爆条后，会在10秒内减24攻速，这10秒累计会让这个敌人的抬手推迟2.4秒。",
+      "subject": "酒神的损伤爆条对敌人抬手时间的影响",
+      "condition": "酒神不在技能期间，爆条持续满10秒；按敌人原本攻速100、没有其他攻速增减计算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "神奇本人讲解，算式成立：10秒×24%＝2.4秒。原文先说「2.4帧」是口误，主播在 BV14VZCB1EJR_p1 [01:17:50] 用同一算式说明是「延后一个单位的抬手2.4秒」。库内 backlog05_016:c01 只说爆条越长、减攻速的时间越长，没有减24攻速和推迟2.4秒这两个数。结论与展示的老版本轴无关。 提交前自查：「这个敌人的下一次抬手会推迟2.4秒」写错了对象。原话[61:17]只说「他就是会延长2.4攻击间隔」，BV14VZCB1EJR_p1 [1:17:50]说的是「一次爆条是十秒乘以0.2四的攻速 是延后一个单位的抬手2.4秒」，都没有说是「下一次」。2.4秒是10秒减攻速累计的量，要10秒全部吃满才有。同一场录播[2:42:40]起给出：交通亭平时隔151帧抬手，减24攻速后隔199帧，单次只多48帧（1.6秒），所以攻击间隔短于10秒的敌人，下一次抬手推迟不到2.4秒。 最后一轮检查：2.4秒=10秒×0.24，前提是敌人原本攻速为100、只有这一个减攻速（佐证 BV14VZCB1EJR_p1 [02:42:40]「减24的攻速 0.76对吧」），条件没写。 跨录播核对：「另一场录播」没有写是哪一场（BV14VZCB1EJR_p1 [1:17:50]）；「减24攻速」是主播直接用的数值，没有说明对应的练度，限制没有提。 第九批退回后自查：补减24攻速对应的模组等级和潜能。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_021",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只对这套惊蛰轴有用的时间点（17、14）；01:05:16 说明屏幕上的轴是有一点错误的老版本。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_022",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "司霆惊蛰踩一脚的伤害和当时的技力有关：技力越满，踩出的伤害越高；提前踩、让技力保持在较低水平，平均伤害会更低。",
+      "subject": "司霆惊蛰踩一脚的伤害",
+      "condition": "连续多次开技能踩",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "神奇本人讲解。原候选写的是「353比335更好」，那只对这套轴有用，这里只保留可以单独使用的部分。主播在 BV1RopJzsEZn_p1 [01:30:00] 又讲了一遍：多踩一脚把技力压下去，就会提前降层。库内没有惊蛰伤害与技力关系的条目。「记力」「记忆力」「祭礼」都是技力的听写错字。 提交前自查：规则本身没有写大：「记忆力可以更满 踩的伤害也更高」「压祭礼让平均伤害更低」都是直接说的，BV1RopJzsEZn_p1 [1:30:00]也一致。只是没有提示伤害有叠层上限：同一处佐证说「五角都是满叠层的」，读者会以为伤害随技力一直涨。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_022",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "只对这套惊蛰轴有用的踩法间隔（353和335）；01:05:16 说明屏幕上的轴是有一点错误的老版本。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_023",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "与本批 022/c02 出自同一句，内容已并入那一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_023",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "一次实际打法的经过，最后靠凹概率通过，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_024",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "pending",
+      "reason": "神奇本人说的，但一句带过：没有点明是哪个敌人，也没有说清0.5秒的站立来自麻痹打断、攻击后摇还是别的原因。缺：敌人名称，以及带麻痹和不带麻痹时抬手后停留时间的对比。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_025",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "keep",
+      "claim": "弧光地图里，干员的朝向与重力方向相反时，会被减攻速。",
+      "subject": "弧光地图重力对干员攻速的影响",
+      "condition": "干员朝向与当前重力方向相反",
+      "scope": "instance",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原候选只写录像里「鱼」这一次，改写成它依据的规则。主播在 BV1VBiNBbEsA_p1 [01:11:55] 进游戏测攻速时先确认重力向下，再说朝上部署会吃到慢攻速，与「逆重力减攻速」一致。库内只有重力对敌人移速的条目（backlog05_066:c01、backlog03_002:c01），没有干员攻速。「鱼」指余。 提交前自查：条件里的出处说明移到限制。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_026",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p1_32230737921",
+      "verdict": "reject",
+      "reason": "复盘某一把里提前开年技能的失误，只是一次操作的结果，没有讲盾的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_027",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1、2：「熊哥」「熊」是口头外号，prts_entities.json 里没有含「熊」的敌人，前后文和同场 P1 也没有交代是哪个敌人，写不出明确主体。字幕是多人连麦且不分说话人，不能确认是主播说的。1:09:47 又有人说「熊波不吃晕」，同样没有点名。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_028",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "「便宜」应是「平A」的误识别，「空降兵」也对得上正式敌人名，但同名系敌人还有「空降组长」，没说清是哪一个。原句是连麦里答别人问题，紧挨着的另一句是「不知道你们好像只单单只是特效」，字幕不分说话人，不能确认是主播说的，也没有实测。缺：说话人（需听原片）；带紫色特效的是「空降兵」还是「空降组长」；它在这个模式里的普攻伤害类型。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_029",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1：「闪盾」「闪」对不上正式敌人名（库里带「盾」的敌人有十来个），前后文没有说明。多人连麦看对战时的感叹，不能确认是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_029",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1、4：「闪盾」对不上正式敌人名，「攻击好低」「双抗很高」没有数值，也不能确认是主播说的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_030",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "前半「分离力让离得过近的敌人相互远离」与库内 fc1:位移-30-6#r2、fc1:寻路-38-3#r2 重复。新的部分只有「分离力能让敌人进墙」，这一句（「对会让他们有会让他们进墙」）夹在多人连麦里，字幕不分说话人，像是一问一答，不能确认是主播的结论；主播单独讲分离力的几场（BV1TomVBBEK1_p1 2:24:04、2:39:29，BV1kRbQ6tEG9_p1 1:13:21 到 1:15:05）都没有提到进墙，后一场还说没有研究过分离力。缺：说话人确认，以及斗蛐蛐模式里敌人被挤进墙的画面或实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_031",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1：会分裂的敌人只称「分裂」，前后文和 P1 都没有点名，对不上正式敌人名。「32个算16个」是对这一局人数的折算，说话人也不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_032",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "与库内 fc1:位移-30-6#r2（分离力是让敌人和敌人之间倾向于相互远离的力）是同一结论；适用范围（只在斗蛐蛐里有）见 fc1:寻路-38-3#r2。没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_033",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "「传传奇杰」按前后文应是杰斯顿·威廉姆斯，但这句在多人连麦里，字幕不分说话人，没有解释也没有实测。同场 31:15 又有人说杰斯顿「不继承」前一阶段的东西（「杰斯顿会继承继承两阶段的方法 1V1了1V1 不继承不继承 不继承」），与「不清任何Buff」方向不一致，「方法」指什么也不清楚。缺：说话人确认；转阶段时哪些Buff保留、哪些不保留的实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_034",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "敌人名对得上（杰斯顿·威廉姆斯），但原句没说是什么时候没有无敌时间（转阶段时，还是整场都没有），补不出条件；同场 26:31 又有人连说「杰斯顿无敌」（可能只是夸强度）。多人连麦，字幕不分说话人。缺：说话人确认，以及指的是哪个时间点。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_035",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1：「锤哥」对不上正式敌人名（带「锤」的敌人有破胄之锤、重锤补给员、锈锤战士等好几个），盾是什么效果也没说明；原话「没法伤 破不了」是在说这一局选边的阵容，说话人不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_036",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1：「飞雪」「废水」「费雪」「废血」几种写法都对不上正式敌人名，叠的是什么也没有说。多人连麦，说话人不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_037",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "「你小队」结合同场 P1 的「聂小队」「李彦小队」，应是泥岩小队，但正式敌人有泥岩小队掷能者、掷能者组长、践行者、践行者组长四个，原文没说是哪个；多人连麦，字幕不分说话人。缺：具体敌人；盾只加血、不加防御的画面或实测；说话人确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_037",
+      "local_id": "c02",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "同 c01：泥岩小队有四个正式敌人，800防对应哪个没说。说这个数之前先有人问「你小队才多少防啊」，说完又问「这是提防吗」（应是「这是几防」），口气不确定，也没说是不是这个模式里改过的数值。缺：具体敌人、数值来源和口径。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_038",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门4：看几局对战得出的印象，先是有人问「这空降兵什么时候落呀」，再有人接「好纯随机的」，没有随机范围、规则或可复现的条件，说话人也不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_039",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "pending",
+      "reason": "同一段里说法互相矛盾：先说「几乎没有法抗 他既没有护甲 没有法抗」，再说「没有物抗 法抗是50减法抗啊 没有法抗 50 法抗50」，最后说「50+50抗不偏科」，还夹着「在这个模式里是减半」。主播在 BV1s5FHzpEXE_p1 51:08 说过「驼兽是50法抗」，法抗50有旁证，防御50没有。名为「驮兽」的正式敌人也有好几个。缺：具体是哪个驮兽；防御的准确数值；50是减半前还是减半后；说话人确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_040",
+      "local_id": "c01",
+      "stem": "BV1oUYLz6Ek4_p2_32231524702",
+      "verdict": "reject",
+      "reason": "闸门1：「野猪」对不上正式敌人名（敌人名里没有带「猪」的），「贯穿伤害」怎么判定也没有说。多人连麦，说话人不能确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_041",
+      "local_id": "c01",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "keep",
+      "claim": "弧光合约带有减伤tag时，元素伤害和真实伤害相当于被减伤的伤害的2.5倍。",
+      "subject": "弧光合约减伤tag下的元素伤害和真实伤害",
+      "condition": "弧光合约，带有减伤tag，按减伤60%计算",
+      "scope": "instance",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把减伤tag和酒神控交通亭并列，说明上次合约的环境，语气确定。「上次合约」是弧光合约：同一句前半讲的「交通体」即交通亭，酒神在弧光合约里控交通亭见 BV14VZCB1EJR_p1（录播标题「看弧光7人」）3:28:21 到 3:28:33；录这场时涤墨合约还没开。2.5倍与主播后来说的「60减伤」对得上：物理和法术伤害只剩40%，不吃这层减伤的伤害相对就是 1÷0.4=2.5倍。前后几分钟里的 Excel 教程旁白与这两行无关。库内没有减伤tag的数值条目。 提交前自查：和两处后来的说法对得上：BV1gpp46QEwe_p1 [1:33:22]说「60减伤」，1÷(1−0.6)＝2.5；真实伤害一项，BV14VZCB1EJR_p1 [3:35:03]说「真伤本身他不吃减伤的DEBUFF 就相当于吃增益了」。（3:28:21那一行讲的是酒神适合高攻击间隔的敌人，不讲减伤；现有佐证里[12513–12523秒]「高攻击间隔也就只有一个交通亭」与本卡无关，建议去掉。）但结论单独看，容易读成减伤tag真的给这两类伤害加了增幅，或读成多250%（3.5倍）；比较对象应写进结论。 最后一轮检查：结论的2.5倍由60%减伤算出（1÷(1−0.6)=2.5），但条件只写「带有减伤tag」，60%只在限制里。60%见已有佐证 BV1gpp46QEwe_p1 [01:33:22]「60减伤还是有点太夸张了」，那里说的是「这两期」，来源说明保留在限制里。 提交前自查：「有2.5倍的增幅」会读成再多出250%，按限制里的换算写成比值。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_042",
+      "local_id": "c02",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "reject",
+      "reason": "「精罪」是净罪合约的听写错字，不是敌人名，候选把合约当成了敌人。更正后这句是评价酒神在净罪合约里好不好用（血太厚、敌人攻击间隔短、牢笼困不住），没有数值，也没说是哪个敌人，属于合约强度评价；其中「攻击间隔长才适合酒神永控」的道理已写进同单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_042",
+      "local_id": "c01",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "reject",
+      "reason": "提交前自查：只有打法评价，没有机制内容。原话[17:53]是「他那个攻击间隔比较长 打永控酒神打永控比较合适」，唯一的事实「攻击间隔比较长」没有数值，其余是「合适不合适」的评价，属于审读说明第12条不收的强度比较。交通亭的攻击间隔在 BV14VZCB1EJR_p1 [1:18:26]和[2:40:54]有明确数值「5S01帧」，要收应从那里单独出卡，不能靠改写本卡得到。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_043",
+      "local_id": "c01",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "pending",
+      "reason": "「资格」是「字格」的误识别（涤墨活动的特殊地块，BV1Q1jo6dEG8_p4 1:47:16 起的讲解有定义）；主播两天后在 BV1Q1jo6dEG8_p4 1:13:15 看涤墨合约预告时念到「自格眩晕 自格减技力恢复」，本句多半说的是同一个tag。「帧对九的」应是「针对酒神的」。但这是合约开放前的议论，主播没有说触发条件、眩晕时长和判断依据，逐字稿里也找不到开放后的确认。缺：涤墨合约里字格眩晕tag的正式描述或实测，确认是不是对所有干员生效。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_044",
+      "local_id": "c02",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "keep",
+      "claim": "Mon3tr（M3）自带攻速加成，因此对减攻速效果的抗性比一般的医疗干员更好。",
+      "subject": "Mon3tr（M3）",
+      "condition": "受到减攻速效果时；Mon3tr已经打出第一次普攻、获得自身的攻速加成",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先纠正合约里M3部署后受的是减攻速而不是减攻，再给出判断：M3自带攻速，所以更能抵抗减攻速，比较对象是一般的医疗。道理也说得通：攻速加减是相加的，自带加成越多，减去同样的数值损失的比例越小。攻速加成要打出第一下才有，见 BV1VBiNBbEsA_p1 1:21:38，已写进条件。31:33 那一行后半是 Excel 教程旁白，没有引用。库内有M3攻速加成的时机条目，没有这个结论。"
+    },
+    {
+      "workorder": "vod_wo_20261226_backlog14_044",
+      "local_id": "c01",
+      "stem": "BV1K57M6mE8Z_p3_39321077015",
+      "verdict": "reject",
+      "reason": "与已审条目 20261225_backlog02 的 vod_wo_20261225_backlog02_037:c01（弧光中，M3落地后的前10秒攻速降低30）是同一件事，那条还有时长和数值；医疗的减益是减速也见 vod_wo_20261226_backlog06_040:c01。没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

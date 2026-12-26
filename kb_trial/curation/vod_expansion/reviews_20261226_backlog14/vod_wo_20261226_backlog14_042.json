@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_042",
+  "stem": "BV1K57M6mE8Z_p3_39321077015",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:23Z",
+  "source_sha256": "a6f3777092d8f7cca5d843ecbef349612ad0fb5abfa7a9cb2008cca3425a750a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "让酒神打精罪完全打不了：精罪的血太厚，酒神那一点元素没有什么用，牢笼也困不住精罪。",
+      "verdict": "reject",
+      "reason": "「精罪」是净罪合约的听写错字，不是敌人名，候选把合约当成了敌人。更正后这句是评价酒神在净罪合约里好不好用（血太厚、敌人攻击间隔短、牢笼困不住），没有数值，也没说是哪个敌人，属于合约强度评价；其中「攻击间隔长才适合酒神永控」的道理已写进同单 c01。"
+    },
+    {
+      "local_id": "c01",
+      "topic": "弧光合约里，交通亭的攻击间隔比较长，比较适合用酒神来永控。",
+      "verdict": "reject",
+      "reason": "提交前自查：只有打法评价，没有机制内容。原话[17:53]是「他那个攻击间隔比较长 打永控酒神打永控比较合适」，唯一的事实「攻击间隔比较长」没有数值，其余是「合适不合适」的评价，属于审读说明第12条不收的强度比较。交通亭的攻击间隔在 BV14VZCB1EJR_p1 [1:18:26]和[2:40:54]有明确数值「5S01帧」，要收应从那里单独出卡，不能靠改写本卡得到。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 1 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,62 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_012",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "818747e48ed5df67fbaf14d214a2e764df336350d5dc5fde48405b6500bf2754",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "弧光地图把重力方向改成向下后，敌人往上走会减速，往下走会加速。",
+      "subject": "弧光地图重力对敌人移动速度的影响",
+      "condition": "重力方向为向下；敌人的面向和移动方向一致",
+      "scope": "instance",
+      "category": "位移",
+      "evidence": [
+        {
+          "text": "就是把朝向改成down嘛 长按改成down 让所有人向上走 减速向上向下走 加速",
+          "t_start": 901,
+          "t_end": 910
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1RuiiBUEfT_p1_35160786936",
+          "text": "重力下如果面向上的话 他就会吃减速的",
+          "t_start": 8525,
+          "t_end": 8550
+        },
+        {
+          "stem": "BV1RopJzsEZn_p1_32365412486",
+          "text": "这个加速和减速它实际上是判定面向的",
+          "t_start": 10039,
+          "t_end": 10053
+        }
+      ],
+      "reason": "库内 vod_wo_20261226_backlog05_066:c01 只说弧光地图的重力加速按面向判定、每三帧判一次，没有加速和减速的方向，这里只保留方向。主播在 BV1RuiiBUEfT_p1 [02:22:05] 的说法一致。原候选后半「利好妮芙的恐惧」属于这套思路的用法，已去掉。 提交前自查：条件里的出处说明移到限制。 第十批退回后自查：「按敌人的面向判定」原来只在限制里，写进条件，并补主播原话。",
+      "limitations": [
+        "说话人未确认：字幕不分说话人，这一段由会议主讲讲解，不能确认是主播本人。",
+        "加速、减速实际按敌人的面向判定；停驻和刚出生时面向可能和移动方向不一致，这时以面向为准（BV1RopJzsEZn_p1 02:47:19）。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "朝向改成down的雷蛇加妮芙思路里，妮芙一个人最多能控六个单位；有人先说能控十几个交通亭，当场改口",
+      "verdict": "reject",
+      "reason": "会上随口估的数量，从「十几个」改到「五个」再到「最多六个」，没有说明依据，只对这套后来放弃的思路有用。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "朝向改成down的雷蛇加妮芙思路里，妮芙没法一直控住敌人，需要一直有人打输出",
+      "verdict": "reject",
+      "reason": "说的是一套已放弃思路缺人手，没有给出持续时间或机制，脱离这套思路不能使用。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 1 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

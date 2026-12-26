@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog14_015",
+  "stem": "BV1oUYLz6Ek4_p1_32230737921",
+  "batch": "20261226_backlog14",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:56:48Z",
+  "source_sha256": "38ea5b3f0d0a5a97dd1ba130e10b86c6e341d820f69d50e6846e6a713e8d26af",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "九人录像那一波，撤掉牢笼以后，在爆炸出伤害前放重构体，在出伤害的时候让M3跳下去阻挡警长；讲者先说成出伤害以后再放重构体，随即更正",
+      "verdict": "reject",
+      "reason": "九人录像里某一波的操作顺序，讲者说的是「我记得」并当场改口，只对那一波有用。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "九人录像那一波的时机是在会议里现场测的，讲者记得下限算出来是10、上限算出来是20，都测了一遍（没有说单位）",
+      "verdict": "reject",
+      "reason": "「我记得」的一次测量，10和20没有单位，别人无法复用。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
