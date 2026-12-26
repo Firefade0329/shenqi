@@ -3133,37 +3133,26 @@
  },
  "revision_manifest_20261227_small_fixes": {
   "source": "kb_trial/curation/revisions/20261227_small_fixes.json",
-  "revised": 27,
+  "revised": 16,
   "entry_ids": [
    "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
    "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_024:c01",
    "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_024:c02",
-   "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_693:c01",
    "vod_expansion:20261226_backlog08:BV1hL8SznEag_p1_31409504545:vod_wo_20261226_backlog08_005:c01",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_398:c02",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_447:c01",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_453:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c03",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c02",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_464:c02",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_468:c02",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c02",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_511:c01",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_518:c01",
    "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_518:c02",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_519:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_520:c01",
-   "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_542:c01",
    "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_029:c01",
    "qq_expansion:w000595:c01",
-   "qq_expansion:w000595:c02"
+   "qq_expansion:w000595:c02",
+   "qq_expansion:w001194:c03"
   ],
-  "note": "零散发现的旧卡片错误：听写错字、主语张冠李戴、漏了适用范围。只依据录播逐字稿和库内已有引文改正，原有引文不动；起草和复核由不同的代理完成，复核方看不到起草理由。用到网页资料的地方在原因里注明。未核听原片，未做游戏内实测。"
+  "note": "零散发现的旧卡片小修正：听写错字、专名写全、补适用范围和条件、去掉一个错的数、点明技能名。只依据录播逐字稿和库内已有引文改正，原有引文不动。用到网页资料的地方在原因里注明。未核听原片，未做游戏内实测。"
  },
  "entries": [
   {
@@ -82811,9 +82800,9 @@
   },
   {
    "id": "qq_expansion:w001194:c03",
-   "claim": "该技能能不能a是碰撞判定，找人选择弹道的角度是格判（技能名原文未点名；「找人」按原字保留）。「银灰」二字不在这句里，来自同线程另一发言者「银灰的这个技能是中点判定来着」；该句写的是「中点判定」，只作先行词，不能当成「格判」的依据，且不是同一人的自我修正。",
-   "subject": "银灰技能的能不能a判定与弹道角度判定（「银灰」来自同线程另一发言者，不在判定句本身）",
-   "condition": "另一发言者所述「范围里有敌人但敌人不在范围的地块里，大概这样」",
+   "claim": "凛御银灰三技能能不能抬手攻击是碰撞判定，找人选择弹道的角度是格判。",
+   "subject": "凛御银灰三技能的抬手触发判定与弹道方向判定",
+   "condition": "凛御银灰三技能期间攻击时",
    "scope": "entity_mechanism",
    "category": "索敌",
    "recorded_ym": "202607",
@@ -82856,9 +82845,53 @@
       }
      ],
      "note": "QQ 群聊原文片段，已脱敏：仅保留消息文本与窗口标识，不含群号、QQ 号或昵称。分段与时间戳见 origin.message_seqs。"
+    },
+    {
+     "id": "qq_expansion:w001194:c03#revision:20261227_small_fixes:1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+     "bvid_stem": "BV1iFjS65EUs_p9_39345131450",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "一银三不是完全格判啊 他那个攻击呃 抬手的触发是看碰撞箱的 只是他那个决定往哪个方向射",
+       "t_start": 247,
+       "t_end": null,
+       "t_start_upstream": 247,
+       "t_start_line": 247,
+       "t_line_label": "04:07"
+      }
+     ]
+    },
+    {
+     "id": "qq_expansion:w001194:c03#revision:20261227_small_fixes:2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt",
+     "bvid_stem": "BV1iFjS65EUs_p9_39345131450",
+     "recorded_at": "2026-06-23",
+     "quotes": [
+      {
+       "text": "弹道是不看碰撞箱的",
+       "t_start": 265,
+       "t_end": null,
+       "t_start_upstream": 265,
+       "t_start_line": 265,
+       "t_line_label": "04:25"
+      }
+     ]
     }
    ],
-   "source_files": [],
+   "source_files": [
+    "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt"
+   ],
    "origin": {
     "trial_doc_id": "w001194",
     "trial_rule_idx": "c03",
@@ -82918,7 +82951,34 @@
     "issues": [],
     "reason": "格判句出自主播本人（源窗msg59），中点判定句为另一发言者先行回忆，claim对证据边界与不同人表述的自注准确",
     "reviewer_type": "agent (external adversarial pass, qq_semantic_review)"
-   }
+   },
+   "revisions": [
+    {
+     "batch": "20261227_small_fixes",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "claim",
+       "from": "该技能能不能a是碰撞判定，找人选择弹道的角度是格判（技能名原文未点名；「找人」按原字保留）。「银灰」二字不在这句里，来自同线程另一发言者「银灰的这个技能是中点判定来着」；该句写的是「中点判定」，只作先行词，不能当成「格判」的依据，且不是同一人的自我修正。",
+       "to": "凛御银灰三技能能不能抬手攻击是碰撞判定，找人选择弹道的角度是格判。"
+      },
+      {
+       "field": "subject",
+       "from": "银灰技能的能不能a判定与弹道角度判定（「银灰」来自同线程另一发言者，不在判定句本身）",
+       "to": "凛御银灰三技能的抬手触发判定与弹道方向判定"
+      },
+      {
+       "field": "condition",
+       "from": "另一发言者所述「范围里有敌人但敌人不在范围的地块里，大概这样」",
+       "to": "凛御银灰三技能期间攻击时"
+      }
+     ],
+     "reason": "原卡片没有点明是哪个技能，结论里留着整理时的备注。BV1iFjS65EUs P9 04:07–04:25（2026-06-22）主播说的是同一件事：抬手的触发看碰撞箱，决定往哪个方向射弹道不看碰撞箱。字幕「一银三」和上一句的「意淫三」是「异银三」（凛御银灰三技能）的同音错字：同一段伊内丝写作「伊内斯」（03:27），主播还说有抬手的是她的二技能和普攻；凛御银灰三技能期间的攻击改为朝目标方向发射弹道（PRTS，网页资料，不是录播原话）。把技能名写进结论，补上录播引文，候选 20261226_backlog06 工单 148/c01 不再另立新卡。群聊里更早的两句说的是「中点判定」，后来的一句改说「格判」（见库内这张卡片的审读回执），结论取后来的说法；原有引文都保留。录播和群聊都没有实测。",
+     "source_files_added": [
+      "transcripts_txt/BV1iFjS65EUs_p9_39345131450.txt"
+     ]
+    }
+   ]
   },
   {
    "id": "qq_expansion:w001255:c01",
@@ -295195,9 +295255,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c01",
-   "claim": "主播逐帧看克莱门莎二技能打泥岩小队践行者和泥岩巨像的录像：第845帧的漩涡伤害之后，下一次伤害在第854帧，主播先误报成第848帧。",
-   "subject": "克莱门莎二技能录像里的一次伤害",
-   "condition": "克莱门莎二技能打泥岩小队践行者和泥岩巨像；帧号按主播逐帧看的那段录像计",
+   "claim": "在践行者与石头人的战斗时间线中，下一次伤害发生于时间点854；848为先前误报。",
+   "subject": "践行者与石头人战斗中的下一次伤害时间点",
+   "condition": "在践行者与石头人的战斗时间线中",
    "scope": "instance",
    "category": "帧时序",
    "recorded_ym": "2026-10",
@@ -295243,48 +295303,6 @@
       }
      ],
      "_upstream_quote": "下次伤害在"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "技能二风暴潮",
-       "t_start": 3229,
-       "t_end": null,
-       "t_start_upstream": 3229,
-       "t_start_line": 3229,
-       "t_line_label": "53:49"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c01#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "835的一次dot 836的一次攻击 然后是845的一次dot",
-       "t_start": 5287,
-       "t_end": null,
-       "t_start_upstream": 5287,
-       "t_start_line": 5287,
-       "t_line_label": "01:28:07"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -295318,37 +295336,13 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_457.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "在践行者与石头人的战斗时间线中，下一次伤害发生于时间点854；848为先前误报。",
-       "to": "主播逐帧看克莱门莎二技能打泥岩小队践行者和泥岩巨像的录像：第845帧的漩涡伤害之后，下一次伤害在第854帧，主播先误报成第848帧。"
-      },
-      {
-       "field": "subject",
-       "from": "践行者与石头人战斗中的下一次伤害时间点",
-       "to": "克莱门莎二技能录像里的一次伤害"
-      },
-      {
-       "field": "condition",
-       "from": "在践行者与石头人的战斗时间线中",
-       "to": "克莱门莎二技能打泥岩小队践行者和泥岩巨像；帧号按主播逐帧看的那段录像计"
-      }
-     ],
-     "reason": "这一段（P2 0:54–1:59）是主播逐帧看录像，数克莱门莎二技能打泥岩小队践行者和石头人时每一下的伤害：18帧一次的是她的攻击，每秒一次的是漩涡的 dot（1:05:16「18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害」）。石头人是挨打的一方，原卡片把打人的写反了。854、872 是录像里的帧数，每秒30帧。「石头人」写成官方名泥岩巨像：单次伤害1875等于2.5倍攻击力减700防御，与该敌人的防御一致。画面是他逐帧看的一段录像，不是他当场做的测试，所以不写「实测」。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c03",
-   "claim": "主播逐帧看克莱门莎二技能打泥岩小队践行者和泥岩巨像的录像：第872帧的伤害是克莱门莎的一次范围攻击。",
-   "subject": "克莱门莎二技能录像里的一次伤害",
-   "condition": "克莱门莎二技能打泥岩小队践行者和泥岩巨像；帧号按主播逐帧看的那段录像计",
+   "claim": "在践行者与石头人的战斗中，872处发生的伤害为一次AOE。",
+   "subject": "践行者与石头人战斗中872处发生的伤害",
+   "condition": "在践行者与石头人的战斗时间线中，872处",
    "scope": "instance",
    "category": "帧时序",
    "recorded_ym": "2026-10",
@@ -295378,48 +295372,6 @@
       }
      ],
      "_upstream_quote": "然后872的话是一次AOE"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c03#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "技能二风暴潮",
-       "t_start": 3229,
-       "t_end": null,
-       "t_start_upstream": 3229,
-       "t_start_line": 3229,
-       "t_line_label": "53:49"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_457:c03#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "1775和1875 看见没有 这是1775和1875这样两个红字",
-       "t_start": 6085,
-       "t_end": null,
-       "t_start_upstream": 6085,
-       "t_start_line": 6085,
-       "t_line_label": "01:41:25"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -295453,37 +295405,13 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_457.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "在践行者与石头人的战斗中，872处发生的伤害为一次AOE。",
-       "to": "主播逐帧看克莱门莎二技能打泥岩小队践行者和泥岩巨像的录像：第872帧的伤害是克莱门莎的一次范围攻击。"
-      },
-      {
-       "field": "subject",
-       "from": "践行者与石头人战斗中872处发生的伤害",
-       "to": "克莱门莎二技能录像里的一次伤害"
-      },
-      {
-       "field": "condition",
-       "from": "在践行者与石头人的战斗时间线中，872处",
-       "to": "克莱门莎二技能打泥岩小队践行者和泥岩巨像；帧号按主播逐帧看的那段录像计"
-      }
-     ],
-     "reason": "这一段（P2 0:54–1:59）是主播逐帧看录像，数克莱门莎二技能打泥岩小队践行者和石头人时每一下的伤害：18帧一次的是她的攻击，每秒一次的是漩涡的 dot（1:05:16「18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害」）。石头人是挨打的一方，原卡片把打人的写反了。854、872 是录像里的帧数，每秒30帧。「石头人」写成官方名泥岩巨像：单次伤害1875等于2.5倍攻击力减700防御，与该敌人的防御一致。画面是他逐帧看的一段录像，不是他当场做的测试，所以不写「实测」。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c01",
-   "claim": "克莱门莎二技能期间每18帧攻击一次。",
-   "subject": "克莱门莎二技能期间的攻击",
-   "condition": "克莱门莎二技能期间；放逐舱消失、能攻击之后",
+   "claim": "石头人的普通攻击间隔为18帧，即每18帧触发一次普攻。",
+   "subject": "石头人的普通攻击",
+   "condition": "universal",
    "scope": "entity_mechanism",
    "category": "帧时序",
    "recorded_ym": "2026-10",
@@ -295537,48 +295465,6 @@
       }
      ],
      "_upstream_quote": "然后到后头的话就是每18帧一次的攻击 和每呃五秒一次的dot呃 每一秒一次的dot"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "18阵攻击间隔的话 本源是一个什么模板",
-       "t_start": 1465,
-       "t_end": null,
-       "t_start_upstream": 1465,
-       "t_start_line": 1465,
-       "t_line_label": "24:25"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c01#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "加攻速的是二技能是吧 攻击范围扩大 攻击速度提升",
-       "t_start": 1202,
-       "t_end": null,
-       "t_start_upstream": 1202,
-       "t_start_line": 1202,
-       "t_line_label": "20:02"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -295612,37 +295498,13 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_460.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "石头人的普通攻击间隔为18帧，即每18帧触发一次普攻。",
-       "to": "克莱门莎二技能期间每18帧攻击一次。"
-      },
-      {
-       "field": "subject",
-       "from": "石头人的普通攻击",
-       "to": "克莱门莎二技能期间的攻击"
-      },
-      {
-       "field": "condition",
-       "from": "universal",
-       "to": "克莱门莎二技能期间；放逐舱消失、能攻击之后"
-      }
-     ],
-     "reason": "这一段（P2 0:54–1:59）是主播逐帧看录像，数克莱门莎二技能打泥岩小队践行者和石头人时每一下的伤害：18帧一次的是她的攻击，每秒一次的是漩涡的 dot（1:05:16「18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害」）。石头人是挨打的一方，原卡片把打人的写反了。27:52 说放逐舱消失之前不能攻击，补进条件。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c02",
-   "claim": "克莱门莎二技能的漩涡每秒对其中的敌人造成一次伤害；主播先口误说成5秒，随后改口为1秒。",
-   "subject": "克莱门莎二技能的漩涡",
-   "condition": "敌人处于克莱门莎二技能的漩涡中",
+   "claim": "石头人的DOT伤害触发间隔为1秒；直播中主播先将间隔口述为5秒，随后改口为1秒。",
+   "subject": "石头人的DOT伤害",
+   "condition": "universal",
    "scope": "entity_mechanism",
    "category": "帧时序",
    "recorded_ym": "2026-10",
@@ -295680,48 +295542,6 @@
       }
      ],
      "_upstream_quote": "和每呃五秒一次的dot呃 每一秒一次的dot"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c02#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "漩涡也会持续造成侵蚀损伤与物理伤害",
-       "t_start": 2358,
-       "t_end": null,
-       "t_start_upstream": 2358,
-       "t_start_line": 2358,
-       "t_line_label": "39:18"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_460:c02#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害",
-       "t_start": 3916,
-       "t_end": null,
-       "t_start_upstream": 3916,
-       "t_start_line": 3916,
-       "t_line_label": "01:05:16"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -295755,38 +295575,14 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_460.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "石头人的DOT伤害触发间隔为1秒；直播中主播先将间隔口述为5秒，随后改口为1秒。",
-       "to": "克莱门莎二技能的漩涡每秒对其中的敌人造成一次伤害；主播先口误说成5秒，随后改口为1秒。"
-      },
-      {
-       "field": "subject",
-       "from": "石头人的DOT伤害",
-       "to": "克莱门莎二技能的漩涡"
-      },
-      {
-       "field": "condition",
-       "from": "universal",
-       "to": "敌人处于克莱门莎二技能的漩涡中"
-      }
-     ],
-     "reason": "这一段（P2 0:54–1:59）是主播逐帧看录像，数克莱门莎二技能打泥岩小队践行者和石头人时每一下的伤害：18帧一次的是她的攻击，每秒一次的是漩涡的 dot（1:05:16「18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害」）。石头人是挨打的一方，原卡片把打人的写反了。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_464:c02",
-   "claim": "主播逐帧统计克莱门莎第一天赋的触发次数时，有一组四下伤害里触发了一次（主播说「四爆一」），第五下打在已经减防的敌人身上，不计入统计。",
-   "subject": "克莱门莎第一天赋触发次数的一次统计",
-   "condition": "克莱门莎二技能录像的一次统计；只计敌人未处于减防状态时的伤害",
-   "scope": "instance",
+   "claim": "浮游放逐舱的爆炸计数为「四爆一」：累计命中 4 次触发一次爆炸，第 5 次命中不计入触发计数。",
+   "subject": "浮游放逐舱的爆炸计数",
+   "condition": "浮游放逐舱累计受到命中时",
+   "scope": "entity_mechanism",
    "category": "技能特例",
    "recorded_ym": "2026-10",
    "source_layer": "官方AI字幕",
@@ -295823,27 +295619,6 @@
       }
      ],
      "_upstream_quote": "这个是四爆一 第五下不能算"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_464:c02#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "已经打在减防上了 不能算",
-       "t_start": 6416,
-       "t_end": null,
-       "t_start_upstream": 6416,
-       "t_start_line": 6416,
-       "t_line_label": "01:46:56"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -295900,33 +295675,6 @@
       }
      ],
      "reason": "克莱门莎二技能召唤物的官方名是「放逐舱」（PRTS 技能说明），库内原有「放逐仓」「放逐舱」两种写法，统一。"
-    },
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "浮游放逐舱的爆炸计数为「四爆一」：累计命中 4 次触发一次爆炸，第 5 次命中不计入触发计数。",
-       "to": "主播逐帧统计克莱门莎第一天赋的触发次数时，有一组四下伤害里触发了一次（主播说「四爆一」），第五下打在已经减防的敌人身上，不计入统计。"
-      },
-      {
-       "field": "subject",
-       "from": "浮游放逐舱的爆炸计数",
-       "to": "克莱门莎第一天赋触发次数的一次统计"
-      },
-      {
-       "field": "condition",
-       "from": "浮游放逐舱累计受到命中时",
-       "to": "克莱门莎二技能录像的一次统计；只计敌人未处于减防状态时的伤害"
-      },
-      {
-       "field": "scope",
-       "from": "entity_mechanism",
-       "to": "instance"
-      }
-     ],
-     "reason": "「爆」指第一天赋触发（暴击），不是爆炸。主播在统计天赋触发率：每打几下触发几下，1:45:02、1:46:56 说打在减防目标上的那一下「不能算」。原卡片把统计读成了放逐舱的机制。「四爆一」说的是这一组四下里触发了一次，不是固定每四下触发一次；漩涡伤害也算在这批数据里（1:54:45），所以写「伤害」不写「攻击」。只是一次统计，范围改为 instance。"
     }
    ]
   },
@@ -296118,9 +295866,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_468:c02",
-   "claim": "克莱门莎二技能打泥岩巨像的录像里，敌人还没减防时，单次伤害高于2500就是第一天赋触发了（暴击），低于2500就是没有触发。",
-   "subject": "克莱门莎二技能打泥岩巨像的伤害",
-   "condition": "克莱门莎二技能打泥岩巨像的那段录像；敌人未处于减防状态",
+   "claim": "在本次对局中，石头人的伤害数值高于2500时可判断为暴击，低于2500时可判断为非暴击。",
+   "subject": "石头人的伤害数值（本次对局）",
+   "condition": "伤害数值高于2500或低于2500",
    "scope": "instance",
    "category": "伤害结算",
    "recorded_ym": "2026-10",
@@ -296166,48 +295914,6 @@
       }
      ],
      "_upstream_quote": "看比2500高还是比2500低 就可以看是不是暴击了"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_468:c02#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "技能二风暴潮",
-       "t_start": 3229,
-       "t_end": null,
-       "t_start_upstream": 3229,
-       "t_start_line": 3229,
-       "t_line_label": "53:49"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_468:c02#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p2_42513075262.txt",
-     "bvid_stem": "BV1BCpw6cENH_p2_42513075262",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "2510是这个是这个已经打在减防上了",
-       "t_start": 6427,
-       "t_end": null,
-       "t_start_upstream": 6427,
-       "t_start_line": 6427,
-       "t_line_label": "01:47:07"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -296241,31 +295947,7 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_468.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "在本次对局中，石头人的伤害数值高于2500时可判断为暴击，低于2500时可判断为非暴击。",
-       "to": "克莱门莎二技能打泥岩巨像的录像里，敌人还没减防时，单次伤害高于2500就是第一天赋触发了（暴击），低于2500就是没有触发。"
-      },
-      {
-       "field": "subject",
-       "from": "石头人的伤害数值（本次对局）",
-       "to": "克莱门莎二技能打泥岩巨像的伤害"
-      },
-      {
-       "field": "condition",
-       "from": "伤害数值高于2500或低于2500",
-       "to": "克莱门莎二技能打泥岩巨像的那段录像；敌人未处于减防状态"
-      }
-     ],
-     "reason": "这一段（P2 0:54–1:59）是主播逐帧看录像，数克莱门莎二技能打泥岩小队践行者和石头人时每一下的伤害：18帧一次的是她的攻击，每秒一次的是漩涡的 dot（1:05:16「18帧进行一次攻击是这个伤害 然后每一秒进行一次dot是这个伤害」）。石头人是挨打的一方，原卡片把打人的写反了。1:52:14「石头人的话是1875和239」说的是石头人受到的不触发天赋时的两种伤害。「石头人」写成官方名泥岩巨像：单次伤害1875等于2.5倍攻击力减700防御，与该敌人的防御一致。画面是他逐帧看的一段录像，不是他当场做的测试，所以不写「实测」。1:47:07 说减防之后没触发也会超过2500（2510），所以「未减防」这个条件要留。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_472:c01",
@@ -299244,9 +298926,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c01",
-   "claim": "克莱门莎三技能期间，第一次爆条要先打三次普攻（3A）。",
-   "subject": "克莱门莎三技能「与海为敌」的爆条周期",
-   "condition": "克莱门莎三技能期间；还没有爆过条",
+   "claim": "轰炸攻击首次触发元素爆条需要累计3次攻击（3A）。",
+   "subject": "轰炸攻击的元素爆条机制",
+   "condition": "首次触发元素爆条",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2026-10",
@@ -299284,27 +298966,6 @@
       }
      ],
      "_upstream_quote": "3A爆条"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
-       "t_start": 613,
-       "t_end": null,
-       "t_start_upstream": 613,
-       "t_start_line": 613,
-       "t_line_label": "10:13"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -299338,37 +298999,13 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_509.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "轰炸攻击首次触发元素爆条需要累计3次攻击（3A）。",
-       "to": "克莱门莎三技能期间，第一次爆条要先打三次普攻（3A）。"
-      },
-      {
-       "field": "subject",
-       "from": "轰炸攻击的元素爆条机制",
-       "to": "克莱门莎三技能「与海为敌」的爆条周期"
-      },
-      {
-       "field": "condition",
-       "from": "首次触发元素爆条",
-       "to": "克莱门莎三技能期间；还没有爆过条"
-      }
-     ],
-     "reason": "这一段（P4 0:00–12:50）从头到尾在给克莱门莎三技能「与海为敌」排理想总伤：十发弹药、30发轰炸、普攻2.35倍，原卡片把主语写丢了或写错了。「3A」是三次普攻，不是三次轰炸。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c02",
-   "claim": "克莱门莎三技能期间，第一次爆条之后，每9次普攻（9A）爆条一次：其中6次打在上一次爆条的爆发期间，之后3次再次打出爆条。",
-   "subject": "克莱门莎三技能「与海为敌」的爆条周期",
-   "condition": "克莱门莎三技能期间；已经爆过一次条；爆条只靠克莱门莎自己的普攻打出",
+   "claim": "轰炸攻击在首次元素爆条之后，后续一个完整爆条周期由6次攻击加3次攻击构成，合计9次攻击；即此后每9次攻击触发一次爆条。",
+   "subject": "轰炸攻击的元素爆条机制",
+   "condition": "首次元素爆条之后",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2026-10",
@@ -299422,27 +299059,6 @@
       }
      ],
      "_upstream_quote": "然后接下来6A打在进京期间 一个周期的话是6+3=10等于九 一个周期是9A"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_509:c02#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
-       "t_start": 613,
-       "t_end": null,
-       "t_start_upstream": 613,
-       "t_start_line": 613,
-       "t_line_label": "10:13"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -299476,31 +299092,7 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_509.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "轰炸攻击在首次元素爆条之后，后续一个完整爆条周期由6次攻击加3次攻击构成，合计9次攻击；即此后每9次攻击触发一次爆条。",
-       "to": "克莱门莎三技能期间，第一次爆条之后，每9次普攻（9A）爆条一次：其中6次打在上一次爆条的爆发期间，之后3次再次打出爆条。"
-      },
-      {
-       "field": "subject",
-       "from": "轰炸攻击的元素爆条机制",
-       "to": "克莱门莎三技能「与海为敌」的爆条周期"
-      },
-      {
-       "field": "condition",
-       "from": "首次元素爆条之后",
-       "to": "克莱门莎三技能期间；已经爆过一次条；爆条只靠克莱门莎自己的普攻打出"
-      }
-     ],
-     "reason": "这一段（P4 0:00–12:50）从头到尾在给克莱门莎三技能「与海为敌」排理想总伤：十发弹药、30发轰炸、普攻2.35倍，原卡片把主语写丢了或写错了。「6A」「9A」都是普攻次数：6次打在上一次爆条的侵蚀爆发期间，之后再打3次才又爆条。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_511:c01",
@@ -300010,9 +299602,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_519:c01",
-   "claim": "克莱门莎三技能十发弹药的那十次轰炸，必定有的伤害约20万：元素伤害约10万，轰炸的物理伤害约10万。",
-   "subject": "克莱门莎三技能「与海为敌」的十次轰炸",
-   "condition": "克莱门莎三技能的十发弹药全部消耗掉；攻击力按1030计算",
+   "claim": "珊比的十次轰炸中必定发生的伤害为20万",
+   "subject": "珊比的十次轰炸",
+   "condition": "十次轰炸全部发生时",
    "scope": "entity_mechanism",
    "category": "伤害结算",
    "recorded_ym": "2026-10",
@@ -300050,48 +299642,6 @@
       }
      ],
      "_upstream_quote": "珊比那个对克的帮助是挺大的 主要是提升DPS啊 总伤是会降低的 但是DPS会迅速上涨很多"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_519:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "元素10万轰炸10万",
-       "t_start": 305,
-       "t_end": null,
-       "t_start_upstream": 305,
-       "t_start_line": 305,
-       "t_line_label": "05:05"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_519:c01#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "也就是可以直接按照30×1030乘以",
-       "t_start": 269,
-       "t_end": null,
-       "t_start_upstream": 269,
-       "t_start_line": 269,
-       "t_line_label": "04:29"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -300125,37 +299675,13 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_519.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "珊比的十次轰炸中必定发生的伤害为20万",
-       "to": "克莱门莎三技能十发弹药的那十次轰炸，必定有的伤害约20万：元素伤害约10万，轰炸的物理伤害约10万。"
-      },
-      {
-       "field": "subject",
-       "from": "珊比的十次轰炸",
-       "to": "克莱门莎三技能「与海为敌」的十次轰炸"
-      },
-      {
-       "field": "condition",
-       "from": "十次轰炸全部发生时",
-       "to": "克莱门莎三技能的十发弹药全部消耗掉；攻击力按1030计算"
-      }
-     ],
-     "reason": "这一段（P4 0:00–12:50）从头到尾在给克莱门莎三技能「与海为敌」排理想总伤：十发弹药、30发轰炸、普攻2.35倍，原卡片把主语写丢了或写错了。「那十次轰炸」是克莱门莎三技能的十发弹药，不是珊比的；20万＝元素10万加轰炸物理10万（5:05），12:41 说普攻伤害算「假伤害」。这个数按攻击力 1030 估算（4:29），写进条件。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_520:c01",
-   "claim": "用珊比二技能配合克莱门莎三技能打完弹药时，珊比二技能持续很短，不能按同一处爆条十次来算，要按两个相邻格子的敌人各爆条五次来算。",
-   "subject": "珊比二技能配合克莱门莎三技能的爆条次数",
-   "condition": "珊比二技能配合克莱门莎三技能；敌人分站两个相邻格子",
+   "claim": "珊比二技能持续时间很短，因此不能按同一格承受十次爆炸来计算伤害，而应让珊比二技能在两个相邻格子各爆炸五次。",
+   "subject": "珊比二技能的爆炸伤害计算",
+   "condition": "珊比二技能持续时间很短，且伤害计算场景涉及两个相邻格子",
    "scope": "entity_mechanism",
    "category": "技能特例",
    "recorded_ym": "2026-10",
@@ -300193,48 +299719,6 @@
       }
      ],
      "_upstream_quote": "他是0.7秒可以哎 但是珊比二持续又很短 珊比二持续是很短的 你不能算报十次 你得让他爆五次"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_520:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "网页B站直接写三技能 这个就是算是一个最高的总伤吧",
-       "t_start": 613,
-       "t_end": null,
-       "t_start_upstream": 613,
-       "t_start_line": 613,
-       "t_line_label": "10:13"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_520:c01#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "还是得去和珊比一起算那个爆发",
-       "t_start": 679,
-       "t_end": null,
-       "t_start_upstream": 679,
-       "t_start_line": 679,
-       "t_line_label": "11:19"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -300268,31 +299752,7 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_520.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "珊比二技能持续时间很短，因此不能按同一格承受十次爆炸来计算伤害，而应让珊比二技能在两个相邻格子各爆炸五次。",
-       "to": "用珊比二技能配合克莱门莎三技能打完弹药时，珊比二技能持续很短，不能按同一处爆条十次来算，要按两个相邻格子的敌人各爆条五次来算。"
-      },
-      {
-       "field": "subject",
-       "from": "珊比二技能的爆炸伤害计算",
-       "to": "珊比二技能配合克莱门莎三技能的爆条次数"
-      },
-      {
-       "field": "condition",
-       "from": "珊比二技能持续时间很短，且伤害计算场景涉及两个相邻格子",
-       "to": "珊比二技能配合克莱门莎三技能；敌人分站两个相邻格子"
-      }
-     ],
-     "reason": "「报」「爆」都是爆条，不是珊比二技能爆炸。这一段在算珊比配合克莱门莎三技能打完十发弹药要多久：珊比二技能持续很短，敌人来不及在里面爆十次条，所以按两个相邻格子的敌人各爆五次条来算。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_523:c02",
@@ -301882,9 +301342,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_542:c01",
-   "claim": "珊比配合克莱门莎时，珊比三技能也只能管60秒，主播反问剩下的55秒怎么办。",
-   "subject": "珊比三技能配合克莱门莎的覆盖时间",
-   "condition": "珊比三技能与克莱门莎同队配合",
+   "claim": "即使全都三中，珊比的山壁控场也只能维持60秒。",
+   "subject": "珊比的山壁控场",
+   "condition": "全都三中",
    "scope": "entity_mechanism",
    "category": "状态效果",
    "recorded_ym": "2026-10",
@@ -301914,48 +301374,6 @@
       }
      ],
      "_upstream_quote": "全都三中的话 山壁也只能管 就是60秒"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_542:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "剩下55秒怎么办",
-       "t_start": 1729,
-       "t_end": null,
-       "t_start_upstream": 1729,
-       "t_start_line": 1729,
-       "t_line_label": "28:49"
-      }
-     ]
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_542:c01#revision:20261227_small_fixes:2",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
-     "bvid_stem": "BV1BCpw6cENH_p4_42517005027",
-     "recorded_at": "2026-10-06",
-     "quotes": [
-      {
-       "text": "就是珊比三技能 然后和他的话直接一起开 打60秒的打60秒的输出",
-       "t_start": 1196,
-       "t_end": null,
-       "t_start_upstream": 1196,
-       "t_start_line": 1196,
-       "t_line_label": "19:56"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -301989,31 +301407,7 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_542.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "即使全都三中，珊比的山壁控场也只能维持60秒。",
-       "to": "珊比配合克莱门莎时，珊比三技能也只能管60秒，主播反问剩下的55秒怎么办。"
-      },
-      {
-       "field": "subject",
-       "from": "珊比的山壁控场",
-       "to": "珊比三技能配合克莱门莎的覆盖时间"
-      },
-      {
-       "field": "condition",
-       "from": "全都三中",
-       "to": "珊比三技能与克莱门莎同队配合"
-      }
-     ],
-     "reason": "「山壁」是「珊比」的听写错字，不是一种控场效果；同一句后半是「剩下55秒怎么办」，说的是珊比和克莱门莎配合时覆盖不满。「全都三中」听写不清，不写进结论。60秒是珊比三技能的持续时间（19:56）。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_544:c01",
@@ -311352,9 +310746,9 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_693:c01",
-   "claim": "克莱门莎二技能的漩涡对敌人造成过一次伤害后，敌人再进入隐匿也会继续受到漩涡的伤害。",
-   "subject": "克莱门莎二技能的漩涡",
-   "condition": "漩涡已经对该敌人造成过至少一次伤害；敌人之后才进入隐匿",
+   "claim": "漩涡的反隐不属于阻挡反隐；漩涡只要对敌人造成一次伤害即可触发反隐，敌人是否处于隐匿状态不影响触发。",
+   "subject": "漩涡的反隐机制",
+   "condition": "漩涡对敌人造成至少一次伤害；不要求阻挡，敌人是否隐匿不作为触发前提",
    "scope": "entity_mechanism",
    "category": "状态效果/反隐",
    "recorded_ym": "2026-10",
@@ -311400,27 +310794,6 @@
       }
      ],
      "_upstream_quote": "也就是说这个反隐只要不是阻挡反隐"
-    },
-    {
-     "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_693:c01#revision:20261227_small_fixes:1",
-     "status": "resolved_atom",
-     "role": "corroboration",
-     "source_layers": [
-      "official"
-     ],
-     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
-     "bvid_stem": "BV1gpp46QEwe_p2_42593356669",
-     "recorded_at": "2026-10-09",
-     "quotes": [
-      {
-       "text": "他应该进入隐匿了 但他被漩涡烫到过 他还会被烫到没",
-       "t_start": 2984,
-       "t_end": null,
-       "t_start_upstream": 2984,
-       "t_start_line": 2984,
-       "t_line_label": "49:44"
-      }
-     ]
     }
    ],
    "source_files": [
@@ -311454,31 +310827,7 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_693.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   },
-   "revisions": [
-    {
-     "batch": "20261227_small_fixes",
-     "date": "2026-12-26",
-     "changes": [
-      {
-       "field": "claim",
-       "from": "漩涡的反隐不属于阻挡反隐；漩涡只要对敌人造成一次伤害即可触发反隐，敌人是否处于隐匿状态不影响触发。",
-       "to": "克莱门莎二技能的漩涡对敌人造成过一次伤害后，敌人再进入隐匿也会继续受到漩涡的伤害。"
-      },
-      {
-       "field": "subject",
-       "from": "漩涡的反隐机制",
-       "to": "克莱门莎二技能的漩涡"
-      },
-      {
-       "field": "condition",
-       "from": "漩涡对敌人造成至少一次伤害；不要求阻挡，敌人是否隐匿不作为触发前提",
-       "to": "漩涡已经对该敌人造成过至少一次伤害；敌人之后才进入隐匿"
-      }
-     ],
-     "reason": "把「隐匿不影响继续受伤」读成了「漩涡会反隐」。原话是先推出漩涡、等它造成第一次伤害，之后敌人隐匿不隐匿都行（48:26–49:10），49:44 看画面说「他应该进入隐匿了 但他被漩涡烫到过 他还会被烫到」。「反隐只要不是阻挡反隐」说的是测试时用来让敌人先吃到第一次伤害的反隐手段。与库内 vod_wo_vod_b2_623:c01 一致。"
-    }
-   ]
+   }
   },
   {
    "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_694:c01",
