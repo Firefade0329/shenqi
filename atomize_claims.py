@@ -30,10 +30,6 @@ ROOT = Path(__file__).parent
 OUT_DIR = ROOT / "knowledge_pilot"
 
 NOISE_CATEGORIES = {"学习方法", "机制方法论"}
-MECH_HINT = re.compile(
-    r"帧|索敌|寻路|平整|仇恨|技力|冷却|部署|前摇|后摇|避障|阻挡|位移|"
-    r"攻速|费用|判定|过滤器|同帧|出伤|沉睡|眩晕"
-)
 CN_NUM = {
     "零": 0, "一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5,
     "六": 6, "七": 7, "八": 8, "九": 9, "十": 10,
@@ -95,13 +91,10 @@ def lesson_kind(card: dict) -> str:
 def is_noise(card: dict) -> str | None:
     cat = card.get("category") or ""
     kind = (card.get("chapter") or {}).get("kind") or ""
-    blob = json.dumps(card, ensure_ascii=False)
     if cat in NOISE_CATEGORIES:
         return "noise_category"
     if kind == "warmup":
         return "warmup"
-    if kind == "other" and not MECH_HINT.search(blob):
-        return "other_no_mechanism"
     if not card.get("core_conclusions"):
         return "no_conclusion"
     return None
