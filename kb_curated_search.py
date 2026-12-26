@@ -84,6 +84,11 @@ def render(hit):
             loc = f"{c.get('transcript_file')}@{q.get('t_start')}s" if c.get('transcript_file') else c['id']
             lines.append(f"  {label}: {loc} 「{(q.get('text') or '')[:110]}」")
     lines.append(f"  审核: {hit['review']['reason']}")
+    a, x = hit.get('attribution'), hit.get('conflict')
+    if a:
+        lines.append(f"  说话人: 不是主播，是主播播放的视频 {a['speaker']}{a['work']}；{a['host_stance']} {a.get('host_note', '')}".rstrip())
+    if x:
+        lines.append(f"  矛盾取舍: {x['decision']}，另一边 {'、'.join(x['with'])}；{x['note']}")
     for r in hit.get('revisions') or []:
         lines.append(f"  修订 {r['date']}: {r['reason']}")
     return '\n'.join(lines)

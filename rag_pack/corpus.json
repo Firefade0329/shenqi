@@ -54098,7 +54098,7 @@
   },
   {
    "id": "qq_expansion:w001186:c01",
-   "text": "涉及对象：攻击过程中攻速变化的冷却结算时机\n触发条件：已获得冷却之后攻速发生变化时\n机制：攻击间隔与攻速是在每次获得冷却时才处理的：已有的冷却不会因为攻击速度增加就变短，反之亦然。",
+   "text": "涉及对象：攻击过程中攻速变化的冷却结算时机\n触发条件：已获得冷却之后攻速发生变化时\n机制：攻击间隔与攻速是在每次获得冷却时才处理的：已有的冷却不会因为攻击速度增加就变短，反之亦然。\n取舍：以直播的说法为准：抬手之后加的攻速会缩短正在走的冷却；本条「已有的冷却不会变短」的说法不采用，只保留备查。这一点还没有实测。",
    "metadata": {
     "claim": "攻击间隔与攻速是在每次获得冷却时才处理的：已有的冷却不会因为攻击速度增加就变短，反之亦然。",
     "subject": "攻击过程中攻速变化的冷却结算时机",
@@ -54138,6 +54138,22 @@
       "transcript_file": null,
       "window_id": "w001186",
       "citation_status": "resolved_qq_span"
+     }
+    ],
+    "conflict": {
+     "with": [
+      "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02"
+     ],
+     "decision": "not_adopted",
+     "needs_test": true,
+     "decided_by": "项目负责人",
+     "decided_at": "2026-12-25",
+     "note": "以直播的说法为准：抬手之后加的攻速会缩短正在走的冷却；本条「已有的冷却不会变短」的说法不采用，只保留备查。这一点还没有实测。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：以直播为准，标为待实测。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -60712,7 +60728,7 @@
   },
   {
    "id": "qq_expansion:w001763:c01",
-   "text": "涉及对象：阻挡/范围判定所用的距离度量\n触发条件：判定半径为 0.8 的圆形范围与四个角落是否重叠时\n机制：半径 0.8 的圆挡不到四个角；专家由该现象反推阻挡判定按曼哈顿距离而非开根号的欧氏距离计算（系由现象推断，get_canUseAbility 的实现对应关系未证实）。",
+   "text": "涉及对象：阻挡/范围判定所用的距离度量\n触发条件：判定半径为 0.8 的圆形范围与四个角落是否重叠时\n机制：半径 0.8 的圆挡不到四个角；专家由该现象反推阻挡判定按曼哈顿距离而非开根号的欧氏距离计算（系由现象推断，get_canUseAbility 的实现对应关系未证实）。\n取舍：以直播的说法为准，阻挡按直线距离判定；本条「按曼哈顿距离」的推断不采用，只保留备查。",
    "metadata": {
     "claim": "半径 0.8 的圆挡不到四个角；专家由该现象反推阻挡判定按曼哈顿距离而非开根号的欧氏距离计算（系由现象推断，get_canUseAbility 的实现对应关系未证实）。",
     "subject": "阻挡/范围判定所用的距离度量",
@@ -60744,6 +60760,22 @@
       "transcript_file": null,
       "window_id": "w001763",
       "citation_status": "resolved_qq_span"
+     }
+    ],
+    "conflict": {
+     "with": [
+      "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02"
+     ],
+     "decision": "not_adopted",
+     "needs_test": false,
+     "decided_by": "项目负责人",
+     "decided_at": "2026-12-25",
+     "note": "以直播的说法为准，阻挡按直线距离判定；本条「按曼哈顿距离」的推断不采用，只保留备查。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：阻挡距离按直线算，以直播为准。本条是群聊里由现象作的推断。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -70783,6 +70815,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:51:38-0:51:48 旁白按稿「我们会使用代码中的…进行稀有度的划分」；主播 0:55:40、0:56:10 只是追问定义、回看这句，没有另下结论。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -70812,6 +70855,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:52:36 旁白逐类介绍 R 级自然物时说「后续叠个50~100都不是问题」，主播未接话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -70845,6 +70899,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:52:56 旁白介绍 SR 级自然物的连贯稿子，主播未接话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -70874,6 +70939,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:07 旁白列举 SR 零件时说「冷空气只有事件能够获得 本身能卖16块」。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -70907,6 +70983,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:32 旁白讲掉落机制的连贯稿子，主播未接话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -70936,6 +71023,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:42 旁白讲掉落表，紧接 0:53:53「这个表可能会错判…欢迎在评论区里反馈」，是视频作者口吻。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -70983,6 +71081,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:54:16-0:54:25、0:57:49 都是旁白讲种子零件池和运营思路，「我们二层需要尽快…」为稿子。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71063,6 +71172,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[54:49][55:01] 旁白讲左中右三档；主播在 [50:59] 播放前笼统说过「我知道他这个狭路相逢的是错的」，但没说是哪一条。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71092,6 +71213,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[55:26] 旁白「说狭路不仅不会受强宝藏品影响」；主播随后只问N、R稀有度是怎么定义的；[50:59] 笼统说过狭路相逢有错，未指明哪条。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71133,6 +71266,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[56:43][56:56] 旁白（回放重复）；主播没有就这条表态；[50:59] 笼统说过狭路相逢有错，未指明哪条。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71172,6 +71317,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:22-0:57:38 旁白列举增加格子的方式，重复的半句是视频回放。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71201,6 +71357,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:38 旁白「格子越多 我们能放下的叠层自然物就越多」，主播未接话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71242,6 +71409,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[56:56][57:10] 旁白连贯叙述到「综上所述」，主播没有就这条表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71281,6 +71460,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:22-0:57:38 旁白列举增加格子的方式，重复的半句是视频回放。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71310,6 +71500,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:38 旁白列举中的一项，主播未接话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71351,6 +71552,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:58:01-0:58:13 旁白讲运营时的连贯稿子，主播未接话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71382,6 +71594,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:58:47 旁白「狭路相逢洞分为两种」；主播 0:59:00 只插话问狗子分价，没谈节点数。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71411,6 +71635,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated",
+     "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:59:00 后半「而四节点的狭路洞里会藏着一个应急助力」是旁白接着讲，前面插话与此无关。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71460,6 +71696,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:59:42-1:00:00 旁白补充介绍「迷藏」，重复句是视频回放。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71499,6 +71746,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:00:11-1:00:21 旁白接着讲迷藏标记，主播未接话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71528,6 +71786,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:01:06 旁白讲失与得的交换规则，主播未接话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71569,6 +71838,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:01:06-1:01:21 旁白讲失与得的交换规则，主播未接话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71598,6 +71878,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:28 旁白介绍浪花机制的开头，主播没有单独表态。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71631,6 +71922,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:28 旁白「它有三个机制 一…」，主播没有谈到换层。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71662,6 +71964,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "disputes",
+     "host_note": "主播怀疑 −8 到 +11 这个范围，认为样本太少，说不定还有别的取值（1:10:27–1:11:09）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:42 旁白说每步在减八到加11中随机；主播 1:10:27-1:11:09 怀疑区间端点，认为是样本太少。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71691,6 +72005,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "disputes",
+     "host_note": "主播说跌到零时并不是真的零，实际有负数，只是不显示（1:12:22）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:53 旁白说跌到零后从零开始增加；主播 1:12:22 说显示的零并不是真的零，实际是负数。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71754,6 +72080,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "disputes",
+     "host_note": "主播认为 600 条样本太少，要看原始数据（1:04:43–1:06:25）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:53-1:03:54 旁白报统计结果；主播 1:04:43-1:06:25 质疑 600 条样本太少、尾部数据覆盖不全，要看原始数据。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71899,6 +72237,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。15% 和 1% 只见于旁白 1:11:31、1:11:58（1:13:14 是重播）；主播 1:06:51 只借用均匀分布算均值，没有谈这两个概率。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71928,6 +72277,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:17:59-1:18:11 旁白新一期开头，1:19:39 是重播；主播只评论没人抓这个分队。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -71969,6 +72329,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:18:11、1:19:27、1:20:01 都是旁白及其重播；主播 1:21:52 之后只是拿这些数去算，没有对出率本身表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -71998,6 +72369,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "期望 1.8 个是主播自己列式又算了一遍的（1:22:43）；行动力和藏品的数量只有视频里说。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:20:14 旁白说期望 1.8 个；主播 1:22:43 自己列式算出同样的 1.8（行动力和藏品数只有旁白说）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72078,6 +72461,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "求和的算式是主播自己列的，结果和视频相同（1:22:43）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:20:14 旁白给出期望 1.8 个；1:22:43 的求和算式是主播自己列的，结果一致。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72107,6 +72502,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:23:18 旁白「有没有发现这次的宝箱多了很多 那是因为…」；主播接话只谈数据量。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72227,6 +72633,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "主播自己逐色归纳了雾气颜色（1:30:24–1:30:56）；核心理念的对应只有视频里说。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:29:54-1:31:41 旁白逐个讲雾气颜色和核心理念；主播 1:30:37 把红、蓝、绿的对应编成口诀复述（其余颜色和理念主要是旁白说）。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72256,6 +72674,18 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "主播接着说「四层原来不卖」「好像确实啊」（1:31:52）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:31:52 旁白说固定在 1~3 层出售；主播同一行接「四层原来不卖…好像确实啊」表示同意。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72297,6 +72727,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:32:03-1:32:15 旁白「我们统计了近900次」；主播只说「原来有概率的吗」「学到了」，是第一次听说，不算自己下结论。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72326,6 +72767,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:32:41、1:32:57 旁白讲锁藏品机制；主播 1:32:57 的插话只是回忆两个重复藏品的事。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72367,6 +72819,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:33:08-1:33:18 旁白，后接「好了 这就」的收尾，主播未表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72404,6 +72867,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:05 旁白讲节点点亮机制的提纲，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72445,6 +72919,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:11-1:34:16 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72474,6 +72959,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:16-1:34:22 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72507,6 +73003,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:22 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72538,6 +73045,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:31 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72567,6 +73085,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:35:58 旁白讲地图构造数量，1:36:13 的「只有十种」是回放；主播 1:36:26 问的是显露尽头位置。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72616,6 +73145,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:36:43-1:36:47 旁白，重复处是回放，「评论中我们也放下了一张」为视频作者口吻。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72655,6 +73195,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:36:43-1:36:47 旁白，重复处是回放；主播 1:36:26、1:37:22 只谈位置固定，没谈层数和个数。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72684,6 +73235,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:31 旁白讲固定节点；主播 1:37:22 的插话说的是显露尽头，与本条无关。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72725,6 +73287,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:31-1:37:37 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72764,6 +73337,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:37-1:37:47 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72795,6 +73379,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:51 旁白，后接「那么既然基础的知识说完了」的过渡稿。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72824,6 +73419,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:00 旁白「相信第一个知识大家都知道」，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72865,6 +73471,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:00-1:38:06 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72894,6 +73511,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:06 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -72935,6 +73563,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:12、1:38:55、1:39:15 都是旁白及其回放。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -72972,6 +73611,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:12-1:38:49 都是旁白及其回放，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73021,6 +73671,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:55-1:39:30 都是旁白及其回放，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73058,6 +73719,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[1:39:43][1:39:49] 旁白列出不可进入的节点；主播 [1:40:03]—[1:40:20] 只是照着画面零散念名单，没有自己判断对错。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73100,10 +73772,19 @@
       "role": "corroboration"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "原卡片把「200行动力」当成移动一次的固定消耗，并漏了后半句。BV1PJeF6FETX_p1 1:41:38 全句是玩家一次消耗若干行动力「也对应致命（居民）的一次移动」；同场 1:18:11、1:20:14 的行动力都是个位数，「200」应为误识别（疑为2点），确切数字需听原音，故只写「多点」。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:41:38 旁白「比如流窜居民的移动对应玩家的一次移动」，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73153,6 +73834,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:40:47-1:41:33 旁白及其回放；1:41:03 一句像是在念画面图例，没有另下结论。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73182,6 +73874,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:42:23 旁白「那正是因为有这么一个机制」，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73221,6 +73924,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:44:10-1:44:18 旁白以一层为例讲表格；主播念表时没有提到这一条。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73272,10 +73986,20 @@
       "role": "corroboration"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "主播看着另一张表也说奇境是 5~6 步、5~8 步、3~8 步（1:43:01），没有点明各是第几层。"
+    },
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "原卡片断句错误，写成树洞只在第三层生成。BV1PJeF6FETX_p1 1:44:24–1:44:29 接着说到了四五层这个范围会越来越大，1:43:01 念表也给出「5~6部 5~8部 3~8部」三档，说明四五层也会生成。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:44:24 旁白说树洞在三层距起点 5~6 格；主播 1:42:56-1:43:17 看闲空给的表时先说了奇境（即树洞）是 5~6 步；「只会在三层」只见于旁白字幕。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73309,6 +74033,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:46:15 旁白连贯讲解，主播未表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73338,6 +74073,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:46:20 旁白讲三个例外；主播接话只是抱怨记不住各事件的收益。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73379,6 +74125,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:02-1:48:08 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73408,6 +74165,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:14 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73441,6 +74209,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:20 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73470,6 +74249,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:26 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73503,6 +74293,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:09 旁白报模拟结果，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73532,6 +74333,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:15 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73573,6 +74385,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:27-1:47:33 旁白「我们按照…四种模式进行模拟」，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73610,6 +74433,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:15-1:49:20 旁白作往期对比，主播未就此表态。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73683,6 +74517,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:34-1:50:03、1:51:05 旁白报各项出率；主播 1:50:10 只插话说加工品带来行动自由度。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73714,6 +74559,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:11 旁白报数据，1:51:17 是回放，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73743,6 +74599,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:26 旁白；同一行主播的「真的吗」问的是前面普通作战 30% 的掉率。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73802,10 +74669,19 @@
       "role": "corroboration"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
     "revisions": [
      {
       "date": "2026-12-26",
       "reason": "「三个不同」应为「三个普通」的误识别：BV1PJeF6FETX_p1 1:49:20–1:49:26 整段在讲普通作战掉率只有30%，三次都不掉为0.7³≈34%；0:58:01 又说只有普通作战是概率掉零件，其他都是百分之百。"
+     },
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:26-1:49:34 旁白；同一行主播的「真的吗」问的是前面 30% 的掉率，不是这个 34%。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73839,6 +74715,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:03 旁白连贯讲解，主播随后的插话与此无关。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73868,6 +74755,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:23 旁白连贯讲解，主播未就此表态。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -73909,6 +74807,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:29-1:50:37 旁白，1:50:34 重复的半句是回放或跟读，没有另下结论。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73948,6 +74857,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:37-1:50:45 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -73977,6 +74897,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:49 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -74010,6 +74941,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:49-1:50:54 旁白报数据，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -74039,6 +74981,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:54 旁白报数据，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -74088,6 +75041,17 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:36-1:51:43 旁白连贯讲解，主播未插话。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -74125,6 +75089,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:48 旁白连贯讲解，主播未插话。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -74166,6 +75141,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "agrees",
+     "host_note": "主播概括成第三、四、五层各从四种构造里选两种（1:52:39）；二胡洞、三国洞的区分只有视频里说。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:59、1:53:18 旁白讲各层战斗洞构造；主播 1:52:39 用自己的话概括成每层选其中两种，再按层说带什么加工品（二火、三火之分只有旁白说）。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -74195,6 +75182,17 @@
       "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "路标档案馆",
+     "work": "《路标月报》《万物汇集》",
+     "host_stance": "not_stated"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:54:19 旁白连贯讲解；主播 1:54:25 只说这个没法操作、不管了。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80211,6 +81209,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:26:38 旁白书面定义；主播 0:27:43 只顺口提到 0.1、0.25 这组数，没有单独说干员统一为 0.25。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80258,6 +81268,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "agrees",
+     "host_note": "主播用自己的算法说了同样的判断：距离根号五小于 2.25，所以能相交（0:31:21）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:26:38、0:31:37-0:31:49 旁白讲判定条件；主播 0:31:21 用自己的话说了同样的算法，0:28:07 也说相切算接触。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80287,6 +81309,18 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:28:12-0:28:24 旁白「由于明日方舟中…呈60度夹角」；0:28:24 后半句意思重复，可能是主播复述，但文字上不能确定。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80444,6 +81478,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:40:49 旁白接着 0:40:37「他们便会被雷蛇阻挡」往下讲，同行后半才是主播聊风笛。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80483,6 +81529,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:32:42-0:33:24 旁白「最后补充个很有意思的事情」；中间主播插话是让观众提问，与此无关。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80514,12 +81572,24 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "agrees",
+     "host_note": "主播说阻挡和碰撞箱无关（0:34:19），同场上一分P 也说阻挡半径是 0.7071（P2 0:35:54）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:34:03-0:34:19 旁白说依赖阻挡半径、默认 0.7071；主播 0:34:19 插话复述阻挡和碰撞箱无关（0.7071 只有旁白说）。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02",
-   "text": "涉及对象：角色阻挡判定\n触发条件：默认阻挡半径下，敌人中心点进入以角色中心为圆心、半径0.7071的圆内\n机制：以角色中心点为圆心、半径0.7071的圆内若存在敌人的中心点，则敌人被阻挡。",
+   "text": "涉及对象：角色阻挡判定\n触发条件：默认阻挡半径下，敌人中心点进入以角色中心为圆心、半径0.7071的圆内\n机制：以角色中心点为圆心、半径0.7071的圆内若存在敌人的中心点，则敌人被阻挡。\n取舍：阻挡按直线距离判定，以本条为准；群聊里「按曼哈顿距离」的推断不采用。",
    "metadata": {
     "claim": "以角色中心点为圆心、半径0.7071的圆内若存在敌人的中心点，则敌人被阻挡。",
     "subject": "角色阻挡判定",
@@ -80551,6 +81621,55 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     },
+     {
+      "text": "敌人是一个点 干员是一个圆阻挡",
+      "time": "35:41",
+      "t_start": 2141,
+      "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是一个格子正方形的外切圆",
+      "time": "36:06",
+      "t_start": 2166,
+      "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "实体坐标 之间的距离小于角色阻挡半径时 敌人就可以判定为阻挡",
+      "time": "38:41",
+      "t_start": 2321,
+      "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "agrees",
+     "host_note": "主播在同场上一分P 用自己的话说敌人是一个点、干员是一个圆，0.7071 是格子正方形的外切圆（P2 0:35:41–0:36:06）；在这里只说「中点」这个词不准确，习惯说坐标（0:34:30）。"
+    },
+    "conflict": {
+     "with": [
+      "qq_expansion:w001763:c01"
+     ],
+     "decision": "adopted",
+     "needs_test": false,
+     "decided_by": "项目负责人",
+     "decided_at": "2026-12-25",
+     "note": "阻挡按直线距离判定，以本条为准；群聊里「按曼哈顿距离」的推断不采用。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:34:30、0:40:37 旁白说圆内有敌人「中心」就阻挡；主播 0:34:30 对「中心」这个说法有异议，认为应说坐标，没有否定整条机制。录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：阻挡距离按直线算，以直播为准。同时补上主播自己的话作佐证：0.7071 是格子正方形的外切圆，按坐标之间的距离判断（BV1GVeb6dEVw_p2 0:35:41–0:36:06、0:38:41）。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80582,6 +81701,18 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "agrees",
+     "host_note": "主播解释原因后说「也确实算是优先吧」（0:34:03）。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:33:36 旁白说近战攻击优先于远程；主播 0:33:51 解释原因后，0:34:03 说也确实算是优先。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80652,6 +81783,18 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:42-0:41:52 旁白讲到「好了 本系列视…」收尾，主播只说视频很好。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80755,6 +81898,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:06-0:41:19 旁白「不同于一般干员和召唤物 对于…类单位」，主播未表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80786,6 +81941,18 @@
       "citation_status": "resolved_atom"
      }
     ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:19 旁白连贯讲解，主播未表态。"
+     }
+    ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
    }
   },
@@ -80815,6 +81982,18 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:29 旁白连贯讲解，主播未表态。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -80854,6 +82033,18 @@
       "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "attribution": {
+     "speaker": "老七",
+     "work": "方舟机制系列视频",
+     "host_stance": "not_stated",
+     "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:42-0:41:52 旁白讲到「好了 本系列视…」收尾，主播只说视频很好。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
@@ -96330,7 +97521,7 @@
   },
   {
    "id": "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02",
-   "text": "涉及对象：抬手之后获得的临时攻速加成\n触发条件：临时攻速加成在抬手之后获得\n机制：抬手之后获得的临时攻速加成可以缩短冷却时间，但不能缩短攻击动画。",
+   "text": "涉及对象：抬手之后获得的临时攻速加成\n触发条件：临时攻速加成在抬手之后获得\n机制：抬手之后获得的临时攻速加成可以缩短冷却时间，但不能缩短攻击动画。\n取舍：以本条为准：抬手之后加的攻速会缩短正在走的冷却。这一点还没有实测。",
    "metadata": {
     "claim": "抬手之后获得的临时攻速加成可以缩短冷却时间，但不能缩短攻击动画。",
     "subject": "抬手之后获得的临时攻速加成",
@@ -96354,6 +97545,22 @@
       "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
       "window_id": null,
       "citation_status": "resolved_atom"
+     }
+    ],
+    "conflict": {
+     "with": [
+      "qq_expansion:w001186:c01"
+     ],
+     "decision": "adopted",
+     "needs_test": true,
+     "decided_by": "项目负责人",
+     "decided_at": "2026-12-25",
+     "note": "以本条为准：抬手之后加的攻速会缩短正在走的冷却。这一点还没有实测。"
+    },
+    "revisions": [
+     {
+      "date": "2026-12-26",
+      "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：以直播为准，标为待实测。"
      }
     ],
     "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"

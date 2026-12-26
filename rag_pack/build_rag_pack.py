@@ -8,6 +8,7 @@
   因为缺主语的条目单靠 claim 无法被正确解读。
 - scope 是元数据而非正文: 它只标注适用范围，混进正文会干扰检索。
 - 引文与审核理由不进入检索文本，放在 metadata，供溯源展示而非向量化。
+- 唯一的例外是已经定了取舍的矛盾：两边都保留，只看正文会当成两条都成立，所以把取舍写进正文。
 """
 import hashlib
 import json
@@ -32,6 +33,8 @@ def build_text(entry):
     if condition and condition != "未标注":
         lines.append(f"触发条件：{condition}")
     lines.append(f"机制：{entry['claim'].strip()}")
+    if entry.get("conflict"):
+        lines.append(f"取舍：{entry['conflict']['note']}")
     return "\n".join(lines)
 
 
@@ -99,6 +102,7 @@ def main():
                 ),
                 "source_url": first_source_url(e),
                 "quotes": collect_quotes(e),
+                **{k: e[k] for k in ("attribution", "conflict") if e.get(k)},
                 **({"revisions": [{"date": r["date"], "reason": r["reason"]} for r in e["revisions"]]}
                    if e.get("revisions") else {}),
                 "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。",

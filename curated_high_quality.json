@@ -93,7 +93,9 @@
   "source_layer": "来源层；官方AI字幕 / 云端ASR重转写(无官方字幕分P) / QQ群聊。云端ASR重转写的权威性低于官方字幕轨，引用前见 CURATED_OVERVIEW.md §4",
   "review.status": "证据审核状态；见 review_status_legend",
   "semantic_review": "语义内审：verdict(keep/drop) / support(引文是否支持) / info_value(是否可复用机制) / reason / reviewer_type=agent。该字段只判定 claim 语义，不冒充证据审核。",
-  "revisions": "修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。review 与 evidence_review 里的理由写于修订之前，说法不同时以这里为准"
+  "revisions": "修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。review 与 evidence_review 里的理由写于修订之前，说法不同时以这里为准",
+  "attribution": "只在说话人不是主播时出现：引文是主播在直播里播放的别人视频的旁白。speaker/work 为视频作者和名称；host_stance 为主播在同场的态度，not_stated=没有表态、agrees=说了同样的意思、disputes=有不同看法，细节在 host_note",
+  "conflict": "与 with 里的卡片说法矛盾，已由项目负责人定了取舍，两边都保留。decision 为 adopted=采用、not_adopted=不采用；needs_test=true 表示还要在游戏里实测"
  },
  "qq_expansion_manifest_b3": {
   "source": "kb_trial/curation/qq_expansion/approved_manifest_b3.json",
@@ -1988,6 +1990,116 @@
    "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01"
   ],
   "note": "全库通读时发现与自己出处不符的卡片：漏了前提、写反了方向、张冠李戴，或把字幕误识别当成机制。只依据录播逐字稿和库内已有引文改正，原有引文不动；起草和复核由不同的代理完成，复核方看不到起草理由。未核听原片，未做游戏内实测。"
+ },
+ "revision_manifest_20261226_video_attribution_and_conflicts": {
+  "source": "kb_trial/curation/revisions/20261226_video_attribution_and_conflicts.json",
+  "revised": 103,
+  "entry_ids": [
+   "qq_expansion:w001186:c01",
+   "qq_expansion:w001763:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_008:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_010:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_010:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_011:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c04",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_014:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_016:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_017:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_017:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_018:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_018:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_019:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_019:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_020:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_020:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_021:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_021:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_022:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_024:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_026:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_027:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_030:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_031:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_031:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_032:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_032:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c04",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c05",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_036:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_036:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_037:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_037:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_038:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_038:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c04",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_040:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_041:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_041:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_042:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_043:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_043:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_044:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_044:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c04",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_048:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_048:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c04",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c01",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c02",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c03",
+   "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_052:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c02",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_150:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c02",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_154:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_158:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c01",
+   "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c02",
+   "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02"
+  ],
+  "note": "注明 100 张卡片的引文出自主播播放的别人视频，并给两处已经定了取舍的矛盾加说明。说话人由两个互相看不到结果的代理分别判断，判断不同的按「只有视频里说」处理。卡片的结论、主语、条件和引文都不变。"
  },
  "entries": [
   {
@@ -122419,7 +122531,40 @@
     "issues": [],
     "reason": "三条引文完整支撑：冷却获得时才处理间隔攻速、已有冷却不随攻速变化，为经典攻速结算规则",
     "reviewer_type": "agent (external adversarial pass, qq_semantic_review)"
-   }
+   },
+   "conflict": {
+    "with": [
+     "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02"
+    ],
+    "decision": "not_adopted",
+    "needs_test": true,
+    "decided_by": "项目负责人",
+    "decided_at": "2026-12-25",
+    "note": "以直播的说法为准：抬手之后加的攻速会缩短正在走的冷却；本条「已有的冷却不会变短」的说法不采用，只保留备查。这一点还没有实测。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "conflict",
+       "from": null,
+       "to": {
+        "with": [
+         "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_570:c02"
+        ],
+        "decision": "not_adopted",
+        "needs_test": true,
+        "decided_by": "项目负责人",
+        "decided_at": "2026-12-25",
+        "note": "以直播的说法为准：抬手之后加的攻速会缩短正在走的冷却；本条「已有的冷却不会变短」的说法不采用，只保留备查。这一点还没有实测。"
+       }
+      }
+     ],
+     "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：以直播为准，标为待实测。"
+    }
+   ]
   },
   {
    "id": "qq_expansion:w001190:c01",
@@ -136268,7 +136413,40 @@
     ],
     "reason": "核心现象（0.8的圆挡不到四角）与曼哈顿距离推断有引文支撑，但窗内系专家由现象反推而非读码定论，且 get_canUseAbility 对应关系在窗内仅被提问未获解答，claim 写成了确定的实现结论。",
     "reviewer_type": "agent (external adversarial pass, qq_semantic_review)"
-   }
+   },
+   "conflict": {
+    "with": [
+     "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02"
+    ],
+    "decision": "not_adopted",
+    "needs_test": false,
+    "decided_by": "项目负责人",
+    "decided_at": "2026-12-25",
+    "note": "以直播的说法为准，阻挡按直线距离判定；本条「按曼哈顿距离」的推断不采用，只保留备查。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "conflict",
+       "from": null,
+       "to": {
+        "with": [
+         "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02"
+        ],
+        "decision": "not_adopted",
+        "needs_test": false,
+        "decided_by": "项目负责人",
+        "decided_at": "2026-12-25",
+        "note": "以直播的说法为准，阻挡按直线距离判定；本条「按曼哈顿距离」的推断不采用，只保留备查。"
+       }
+      }
+     ],
+     "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：阻挡距离按直线算，以直播为准。本条是群聊里由现象作的推断。"
+    }
+   ]
   },
   {
    "id": "qq_expansion:w001816:c01",
@@ -156434,7 +156612,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_008.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:51:38-0:51:48 旁白按稿「我们会使用代码中的…进行稀有度的划分」；主播 0:55:40、0:56:10 只是追问定义、回看这句，没有另下结论。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c01",
@@ -156503,7 +156704,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_009.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:52:36 旁白逐类介绍 R 级自然物时说「后续叠个50~100都不是问题」，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c02",
@@ -156572,7 +156796,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_009.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:52:56 旁白介绍 SR 级自然物的连贯稿子，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_009:c03",
@@ -156641,7 +156888,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_009.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:07 旁白列举 SR 零件时说「冷空气只有事件能够获得 本身能卖16块」。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_010:c01",
@@ -156710,7 +156980,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_010.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:32 旁白讲掉落机制的连贯稿子，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_010:c02",
@@ -156779,7 +157072,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_010.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:53:42 旁白讲掉落表，紧接 0:53:53「这个表可能会错判…欢迎在评论区里反馈」，是视频作者口吻。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_011:c01",
@@ -156864,7 +157180,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_011.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:54:16-0:54:25、0:57:49 都是旁白讲种子零件池和运营思路，「我们二层需要尽快…」为稿子。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c01",
@@ -157018,7 +157357,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_012.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[54:49][55:01] 旁白讲左中右三档；主播在 [50:59] 播放前笼统说过「我知道他这个狭路相逢的是错的」，但没说是哪一条。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c03",
@@ -157087,7 +157451,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_012.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[55:26] 旁白「说狭路不仅不会受强宝藏品影响」；主播随后只问N、R稀有度是怎么定义的；[50:59] 笼统说过狭路相逢有错，未指明哪条。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_012:c04",
@@ -157164,7 +157553,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_012.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[56:43][56:56] 旁白（回放重复）；主播没有就这条表态；[50:59] 笼统说过狭路相逢有错，未指明哪条。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
@@ -157241,7 +157655,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_013.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:22-0:57:38 旁白列举增加格子的方式，重复的半句是视频回放。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c02",
@@ -157310,7 +157747,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_013.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:38 旁白「格子越多 我们能放下的叠层自然物就越多」，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_014:c01",
@@ -157387,7 +157847,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_014.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[56:56][57:10] 旁白连贯叙述到「综上所述」，主播没有就这条表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c01",
@@ -157464,7 +157949,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_015.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:22-0:57:38 旁白列举增加格子的方式，重复的半句是视频回放。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c02",
@@ -157533,7 +158041,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_015.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:57:38 旁白列举中的一项，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_016:c01",
@@ -157610,7 +158141,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_016.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:58:01-0:58:13 旁白讲运营时的连贯稿子，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_017:c01",
@@ -157679,7 +158233,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_017.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:58:47 旁白「狭路相逢洞分为两种」；主播 0:59:00 只插话问狗子分价，没谈节点数。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_017:c02",
@@ -157748,7 +158327,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_017.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated",
+    "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated",
+        "host_note": "主播边看边说这期视频讲的狭路相逢有错，没有指明是哪一条（0:50:59）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:59:00 后半「而四节点的狭路洞里会藏着一个应急助力」是旁白接着讲，前面插话与此无关。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_018:c01",
@@ -157833,7 +158437,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_018.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。0:59:42-1:00:00 旁白补充介绍「迷藏」，重复句是视频回放。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_018:c02",
@@ -157910,7 +158537,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_018.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:00:11-1:00:21 旁白接着讲迷藏标记，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_019:c01",
@@ -157979,7 +158629,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_019.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:01:06 旁白讲失与得的交换规则，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_019:c02",
@@ -158056,7 +158729,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_019.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:01:06-1:01:21 旁白讲失与得的交换规则，主播未接话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_020:c01",
@@ -158125,7 +158821,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_020.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:28 旁白介绍浪花机制的开头，主播没有单独表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_020:c02",
@@ -158194,7 +158913,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_020.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:28 旁白「它有三个机制 一…」，主播没有谈到换层。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_021:c01",
@@ -158263,7 +159005,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_021.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "disputes",
+    "host_note": "主播怀疑 −8 到 +11 这个范围，认为样本太少，说不定还有别的取值（1:10:27–1:11:09）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "disputes",
+        "host_note": "主播怀疑 −8 到 +11 这个范围，认为样本太少，说不定还有别的取值（1:10:27–1:11:09）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:42 旁白说每步在减八到加11中随机；主播 1:10:27-1:11:09 怀疑区间端点，认为是样本太少。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_021:c02",
@@ -158332,7 +159099,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_021.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "disputes",
+    "host_note": "主播说跌到零时并不是真的零，实际有负数，只是不显示（1:12:22）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "disputes",
+        "host_note": "主播说跌到零时并不是真的零，实际有负数，只是不显示（1:12:22）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:53 旁白说跌到零后从零开始增加；主播 1:12:22 说显示的零并不是真的零，实际是负数。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_022:c01",
@@ -158433,7 +159225,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_022.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "disputes",
+    "host_note": "主播认为 600 条样本太少，要看原始数据（1:04:43–1:06:25）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "disputes",
+        "host_note": "主播认为 600 条样本太少，要看原始数据（1:04:43–1:06:25）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:02:53-1:03:54 旁白报统计结果；主播 1:04:43-1:06:25 质疑 600 条样本太少、尾部数据覆盖不全，要看原始数据。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_023:c01",
@@ -158701,7 +159518,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_024.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。15% 和 1% 只见于旁白 1:11:31、1:11:58（1:13:14 是重播）；主播 1:06:51 只借用均匀分布算均值，没有谈这两个概率。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c01",
@@ -158770,7 +159610,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_025.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:17:59-1:18:11 旁白新一期开头，1:19:39 是重播；主播只评论没人抓这个分队。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c02",
@@ -158847,7 +159710,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_025.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:18:11、1:19:27、1:20:01 都是旁白及其重播；主播 1:21:52 之后只是拿这些数去算，没有对出率本身表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_025:c03",
@@ -158916,7 +159802,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_025.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "期望 1.8 个是主播自己列式又算了一遍的（1:22:43）；行动力和藏品的数量只有视频里说。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "期望 1.8 个是主播自己列式又算了一遍的（1:22:43）；行动力和藏品的数量只有视频里说。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:20:14 旁白说期望 1.8 个；主播 1:22:43 自己列式算出同样的 1.8（行动力和藏品数只有旁白说）。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_026:c01",
@@ -159070,7 +159981,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_026.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "求和的算式是主播自己列的，结果和视频相同（1:22:43）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "求和的算式是主播自己列的，结果和视频相同（1:22:43）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:20:14 旁白给出期望 1.8 个；1:22:43 的求和算式是主播自己列的，结果一致。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_027:c01",
@@ -159139,7 +160075,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_027.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:23:18 旁白「有没有发现这次的宝箱多了很多 那是因为…」；主播接话只谈数据量。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_029:c01",
@@ -159333,7 +160292,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_030.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "主播自己逐色归纳了雾气颜色（1:30:24–1:30:56）；核心理念的对应只有视频里说。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "主播自己逐色归纳了雾气颜色（1:30:24–1:30:56）；核心理念的对应只有视频里说。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:29:54-1:31:41 旁白逐个讲雾气颜色和核心理念；主播 1:30:37 把红、蓝、绿的对应编成口诀复述（其余颜色和理念主要是旁白说）。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_031:c01",
@@ -159402,7 +160386,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_031.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "主播接着说「四层原来不卖」「好像确实啊」（1:31:52）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "主播接着说「四层原来不卖」「好像确实啊」（1:31:52）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:31:52 旁白说固定在 1~3 层出售；主播同一行接「四层原来不卖…好像确实啊」表示同意。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_031:c02",
@@ -159479,7 +160488,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_031.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:32:03-1:32:15 旁白「我们统计了近900次」；主播只说「原来有概率的吗」「学到了」，是第一次听说，不算自己下结论。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_032:c01",
@@ -159548,7 +160580,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_032.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:32:41、1:32:57 旁白讲锁藏品机制；主播 1:32:57 的插话只是回忆两个重复藏品的事。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_032:c02",
@@ -159625,7 +160680,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_032.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:33:08-1:33:18 旁白，后接「好了 这就」的收尾，主播未表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c01",
@@ -159702,7 +160780,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_033.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:05 旁白讲节点点亮机制的提纲，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c02",
@@ -159779,7 +160880,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_033.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:11-1:34:16 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c03",
@@ -159848,7 +160972,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_033.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:16-1:34:22 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c04",
@@ -159917,7 +161064,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_033.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:22 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_033:c05",
@@ -159986,7 +161156,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_033.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:34:31 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c01",
@@ -160055,7 +161248,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_034.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:35:58 旁白讲地图构造数量，1:36:13 的「只有十种」是回放；主播 1:36:26 问的是显露尽头位置。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
@@ -160140,7 +161356,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_034.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:36:43-1:36:47 旁白，重复处是回放，「评论中我们也放下了一张」为视频作者口吻。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
@@ -160217,7 +161456,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_035.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:36:43-1:36:47 旁白，重复处是回放；主播 1:36:26、1:37:22 只谈位置固定，没谈层数和个数。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_036:c01",
@@ -160286,7 +161548,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_036.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:31 旁白讲固定节点；主播 1:37:22 的插话说的是显露尽头，与本条无关。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_036:c02",
@@ -160363,7 +161648,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_036.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:31-1:37:37 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_037:c01",
@@ -160440,7 +161748,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_037.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:37-1:37:47 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_037:c02",
@@ -160509,7 +161840,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_037.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:37:51 旁白，后接「那么既然基础的知识说完了」的过渡稿。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_038:c01",
@@ -160578,7 +161932,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_038.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:00 旁白「相信第一个知识大家都知道」，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_038:c02",
@@ -160655,7 +162032,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_038.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:00-1:38:06 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c01",
@@ -160724,7 +162124,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_039.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:06 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c02",
@@ -160801,7 +162224,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_039.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:12、1:38:55、1:39:15 都是旁白及其回放。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c03",
@@ -160878,7 +162324,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_039.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:12-1:38:49 都是旁白及其回放，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_039:c04",
@@ -160963,7 +162432,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_039.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:38:55-1:39:30 都是旁白及其回放，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_040:c01",
@@ -161040,7 +162532,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_040.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。[1:39:43][1:39:49] 旁白列出不可进入的节点；主播 [1:40:03]—[1:40:20] 只是照着画面零散念名单，没有自己判断对错。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_041:c01",
@@ -161131,6 +162646,11 @@
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
    },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
    "revisions": [
     {
      "batch": "20261226_transcript_mismatch",
@@ -161148,6 +162668,22 @@
       }
      ],
      "reason": "原卡片把「200行动力」当成移动一次的固定消耗，并漏了后半句。BV1PJeF6FETX_p1 1:41:38 全句是玩家一次消耗若干行动力「也对应致命（居民）的一次移动」；同场 1:18:11、1:20:14 的行动力都是个位数，「200」应为误识别（疑为2点），确切数字需听原音，故只写「多点」。"
+    },
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:41:38 旁白「比如流窜居民的移动对应玩家的一次移动」，主播未插话。"
     }
    ]
   },
@@ -161234,7 +162770,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_041.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:40:47-1:41:33 旁白及其回放；1:41:03 一句像是在念画面图例，没有另下结论。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_042:c01",
@@ -161303,7 +162862,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_042.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:42:23 旁白「那正是因为有这么一个机制」，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_043:c01",
@@ -161380,7 +162962,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_043.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:44:10-1:44:18 旁白以一层为例讲表格；主播念表时没有提到这一条。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_043:c02",
@@ -161492,6 +163097,12 @@
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
    },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "主播看着另一张表也说奇境是 5~6 步、5~8 步、3~8 步（1:43:01），没有点明各是第几层。"
+   },
    "revisions": [
     {
      "batch": "20261226_transcript_mismatch",
@@ -161509,6 +163120,23 @@
       }
      ],
      "reason": "原卡片断句错误，写成树洞只在第三层生成。BV1PJeF6FETX_p1 1:44:24–1:44:29 接着说到了四五层这个范围会越来越大，1:43:01 念表也给出「5~6部 5~8部 3~8部」三档，说明四五层也会生成。"
+    },
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "主播看着另一张表也说奇境是 5~6 步、5~8 步、3~8 步（1:43:01），没有点明各是第几层。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:44:24 旁白说树洞在三层距起点 5~6 格；主播 1:42:56-1:43:17 看闲空给的表时先说了奇境（即树洞）是 5~6 步；「只会在三层」只见于旁白字幕。"
     }
    ]
   },
@@ -161579,7 +163207,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_044.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:46:15 旁白连贯讲解，主播未表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_044:c02",
@@ -161648,7 +163299,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_044.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:46:20 旁白讲三个例外；主播接话只是抱怨记不住各事件的收益。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c01",
@@ -161725,7 +163399,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_045.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:02-1:48:08 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c02",
@@ -161794,7 +163491,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_045.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:14 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c03",
@@ -161863,7 +163583,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_045.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:20 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_045:c04",
@@ -161932,7 +163675,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_045.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:48:26 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c01",
@@ -162001,7 +163767,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_046.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:09 旁白报模拟结果，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c02",
@@ -162070,7 +163859,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_046.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:15 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_046:c03",
@@ -162147,7 +163959,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_046.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:47:27-1:47:33 旁白「我们按照…四种模式进行模拟」，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c01",
@@ -162224,7 +164059,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_047.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:15-1:49:20 旁白作往期对比，主播未就此表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c02",
@@ -162333,7 +164191,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_047.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:34-1:50:03、1:51:05 旁白报各项出率；主播 1:50:10 只插话说加工品带来行动自由度。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_047:c03",
@@ -162402,7 +164283,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_047.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:11 旁白报数据，1:51:17 是回放，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_048:c01",
@@ -162471,7 +164375,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_048.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:26 旁白；同一行主播的「真的吗」问的是前面普通作战 30% 的掉率。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_048:c02",
@@ -162591,6 +164518,11 @@
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
    },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
    "revisions": [
     {
      "batch": "20261226_transcript_mismatch",
@@ -162613,6 +164545,22 @@
       }
      ],
      "reason": "「三个不同」应为「三个普通」的误识别：BV1PJeF6FETX_p1 1:49:20–1:49:26 整段在讲普通作战掉率只有30%，三次都不掉为0.7³≈34%；0:58:01 又说只有普通作战是概率掉零件，其他都是百分之百。"
+    },
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:49:26-1:49:34 旁白；同一行主播的「真的吗」问的是前面 30% 的掉率，不是这个 34%。"
     }
    ]
   },
@@ -162683,7 +164631,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_049.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:03 旁白连贯讲解，主播随后的插话与此无关。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c02",
@@ -162752,7 +164723,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_049.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:23 旁白连贯讲解，主播未就此表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c03",
@@ -162829,7 +164823,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_049.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:29-1:50:37 旁白，1:50:34 重复的半句是回放或跟读，没有另下结论。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_049:c04",
@@ -162906,7 +164923,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_049.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:37-1:50:45 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c01",
@@ -162975,7 +165015,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_050.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:49 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c02",
@@ -163044,7 +165107,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_050.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:49-1:50:54 旁白报数据，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_050:c03",
@@ -163113,7 +165199,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_050.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:50:54 旁白报数据，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c01",
@@ -163198,7 +165307,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_051.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:36-1:51:43 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c02",
@@ -163275,7 +165407,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_051.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:48 旁白连贯讲解，主播未插话。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_051:c03",
@@ -163352,7 +165507,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_051.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "agrees",
+    "host_note": "主播概括成第三、四、五层各从四种构造里选两种（1:52:39）；二胡洞、三国洞的区分只有视频里说。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "agrees",
+        "host_note": "主播概括成第三、四、五层各从四种构造里选两种（1:52:39）；二胡洞、三国洞的区分只有视频里说。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:51:59、1:53:18 旁白讲各层战斗洞构造；主播 1:52:39 用自己的话概括成每层选其中两种，再按层说带什么加工品（二火、三火之分只有旁白说）。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_052:c01",
@@ -163421,7 +165601,30 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_052.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "路标档案馆",
+    "work": "《路标月报》《万物汇集》",
+    "host_stance": "not_stated"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "路标档案馆",
+        "work": "《路标月报》《万物汇集》",
+        "host_stance": "not_stated"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1PJeF6FETX_p1），不是主播本人的话。1:54:19 旁白连贯讲解；主播 1:54:25 只说这个没法操作、不管了。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_053:c01",
@@ -175217,7 +177420,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_149.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:26:38 旁白书面定义；主播 0:27:43 只顺口提到 0.1、0.25 这组数，没有单独说干员统一为 0.25。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c02",
@@ -175302,7 +177530,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_149.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "agrees",
+    "host_note": "主播用自己的算法说了同样的判断：距离根号五小于 2.25，所以能相交（0:31:21）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "agrees",
+        "host_note": "主播用自己的算法说了同样的判断：距离根号五小于 2.25，所以能相交（0:31:21）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:26:38、0:31:37-0:31:49 旁白讲判定条件；主播 0:31:21 用自己的话说了同样的算法，0:28:07 也说相切算接触。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_150:c01",
@@ -175371,7 +177624,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_150.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:28:12-0:28:24 旁白「由于明日方舟中…呈60度夹角」；0:28:24 后半句意思重复，可能是主播复述，但文字上不能确定。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01",
@@ -175716,7 +177994,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_153.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:40:49 旁白接着 0:40:37「他们便会被雷蛇阻挡」往下讲，同行后半才是主播聊风笛。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_154:c01",
@@ -175793,7 +178096,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_154.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:32:42-0:33:24 旁白「最后补充个很有意思的事情」；中间主播插话是让观众提问，与此无关。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c01",
@@ -175862,7 +178190,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_155.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "agrees",
+    "host_note": "主播说阻挡和碰撞箱无关（0:34:19），同场上一分P 也说阻挡半径是 0.7071（P2 0:35:54）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "agrees",
+        "host_note": "主播说阻挡和碰撞箱无关（0:34:19），同场上一分P 也说阻挡半径是 0.7071（P2 0:35:54）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:34:03-0:34:19 旁白说依赖阻挡半径、默认 0.7071；主播 0:34:19 插话复述阻挡和碰撞箱无关（0.7071 只有旁白说）。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02",
@@ -175906,10 +178259,74 @@
       }
      ],
      "_upstream_quote": "也就是说以角色终点为圆 心半径为0.7071 如果这个圆内存在着敌人的终点"
+    },
+    {
+     "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02#revision:20261226_video_attribution_and_conflicts:1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "bvid_stem": "BV1GVeb6dEVw_p2_42032367721",
+     "recorded_at": "2026-09-19",
+     "quotes": [
+      {
+       "text": "敌人是一个点 干员是一个圆阻挡",
+       "t_start": 2141,
+       "t_end": null,
+       "t_start_upstream": 2141,
+       "t_start_line": 2141,
+       "t_line_label": "35:41"
+      }
+     ]
+    },
+    {
+     "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02#revision:20261226_video_attribution_and_conflicts:2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "bvid_stem": "BV1GVeb6dEVw_p2_42032367721",
+     "recorded_at": "2026-09-19",
+     "quotes": [
+      {
+       "text": "也就是一个格子正方形的外切圆",
+       "t_start": 2166,
+       "t_end": null,
+       "t_start_upstream": 2166,
+       "t_start_line": 2166,
+       "t_line_label": "36:06"
+      }
+     ]
+    },
+    {
+     "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_155:c02#revision:20261226_video_attribution_and_conflicts:3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "bvid_stem": "BV1GVeb6dEVw_p2_42032367721",
+     "recorded_at": "2026-09-19",
+     "quotes": [
+      {
+       "text": "实体坐标 之间的距离小于角色阻挡半径时 敌人就可以判定为阻挡",
+       "t_start": 2321,
+       "t_end": null,
+       "t_start_upstream": 2321,
+       "t_start_line": 2321,
+       "t_line_label": "38:41"
+      }
+     ]
     }
    ],
    "source_files": [
-    "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt"
+    "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+    "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt"
    ],
    "origin": {
     "batch": "vod_b2",
@@ -175939,7 +178356,59 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_155.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "agrees",
+    "host_note": "主播在同场上一分P 用自己的话说敌人是一个点、干员是一个圆，0.7071 是格子正方形的外切圆（P2 0:35:41–0:36:06）；在这里只说「中点」这个词不准确，习惯说坐标（0:34:30）。"
+   },
+   "conflict": {
+    "with": [
+     "qq_expansion:w001763:c01"
+    ],
+    "decision": "adopted",
+    "needs_test": false,
+    "decided_by": "项目负责人",
+    "decided_at": "2026-12-25",
+    "note": "阻挡按直线距离判定，以本条为准；群聊里「按曼哈顿距离」的推断不采用。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "agrees",
+        "host_note": "主播在同场上一分P 用自己的话说敌人是一个点、干员是一个圆，0.7071 是格子正方形的外切圆（P2 0:35:41–0:36:06）；在这里只说「中点」这个词不准确，习惯说坐标（0:34:30）。"
+       }
+      },
+      {
+       "field": "conflict",
+       "from": null,
+       "to": {
+        "with": [
+         "qq_expansion:w001763:c01"
+        ],
+        "decision": "adopted",
+        "needs_test": false,
+        "decided_by": "项目负责人",
+        "decided_at": "2026-12-25",
+        "note": "阻挡按直线距离判定，以本条为准；群聊里「按曼哈顿距离」的推断不采用。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:34:30、0:40:37 旁白说圆内有敌人「中心」就阻挡；主播 0:34:30 对「中心」这个说法有异议，认为应说坐标，没有否定整条机制。录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：阻挡距离按直线算，以直播为准。同时补上主播自己的话作佐证：0.7071 是格子正方形的外切圆，按坐标之间的距离判断（BV1GVeb6dEVw_p2 0:35:41–0:36:06、0:38:41）。",
+     "source_files_added": [
+      "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt"
+     ]
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c01",
@@ -176008,7 +178477,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_156.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "agrees",
+    "host_note": "主播解释原因后说「也确实算是优先吧」（0:34:03）。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "agrees",
+        "host_note": "主播解释原因后说「也确实算是优先吧」（0:34:03）。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:33:36 旁白说近战攻击优先于远程；主播 0:33:51 解释原因后，0:34:03 说也确实算是优先。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c02",
@@ -176154,7 +178648,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_156.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:42-0:41:52 旁白讲到「好了 本系列视…」收尾，主播只说视频很好。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_157:c02",
@@ -176369,7 +178888,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_158.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:06-0:41:19 旁白「不同于一般干员和召唤物 对于…类单位」，主播未表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01",
@@ -176438,7 +178982,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_159.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:19 旁白连贯讲解，主播未表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c01",
@@ -176507,7 +179076,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_160.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:29 旁白连贯讲解，主播未表态。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c02",
@@ -176584,7 +179178,32 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_160.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-speed"
-   }
+   },
+   "attribution": {
+    "speaker": "老七",
+    "work": "方舟机制系列视频",
+    "host_stance": "not_stated",
+    "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "attribution",
+       "from": null,
+       "to": {
+        "speaker": "老七",
+        "work": "方舟机制系列视频",
+        "host_stance": "not_stated",
+        "host_note": "主播说老七的研究是很关键的基础，但这些老视频也不完全正确，要辩证地看（0:24:21–0:24:34）；没有就这一条表态。"
+       }
+      }
+     ],
+     "reason": "引文出自主播播放的视频（BV1GVeb6dEVw_p3），不是主播本人的话。0:41:42-0:41:52 旁白讲到「好了 本系列视…」收尾，主播只说视频很好。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_161:c01",
@@ -207586,7 +210205,40 @@
     "source_path": "kb_trial/curation/vod_expansion/workorders_vod_b2/vod_wo_vod_b2_570.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_vod_b2.json",
     "reviewer_model": "lingr-free"
-   }
+   },
+   "conflict": {
+    "with": [
+     "qq_expansion:w001186:c01"
+    ],
+    "decision": "adopted",
+    "needs_test": true,
+    "decided_by": "项目负责人",
+    "decided_at": "2026-12-25",
+    "note": "以本条为准：抬手之后加的攻速会缩短正在走的冷却。这一点还没有实测。"
+   },
+   "revisions": [
+    {
+     "batch": "20261226_video_attribution_and_conflicts",
+     "date": "2026-12-26",
+     "changes": [
+      {
+       "field": "conflict",
+       "from": null,
+       "to": {
+        "with": [
+         "qq_expansion:w001186:c01"
+        ],
+        "decision": "adopted",
+        "needs_test": true,
+        "decided_by": "项目负责人",
+        "decided_at": "2026-12-25",
+        "note": "以本条为准：抬手之后加的攻速会缩短正在走的冷却。这一点还没有实测。"
+       }
+      }
+     ],
+     "reason": "录播和群聊说法矛盾，项目负责人 2026-12-25 定了取舍：以直播为准，标为待实测。"
+    }
+   ]
   },
   {
    "id": "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_571:c01",
