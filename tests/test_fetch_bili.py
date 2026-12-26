@@ -73,6 +73,16 @@ class LoginTest(RepoCase):
                 self.assertEqual(self.fetch('subtitles', '--new'), 1)
                 self.assertEqual(self.inventory(), [])
 
+    def test_subtitle_file_without_body_is_not_recorded_as_no_subtitle(self):
+        """有字幕条目，但下载到的内容里没有正文列表：是坏数据，不是没有字幕。"""
+        for doc in ({}, {'code': -1}, {'body': None}):
+            with self.subTest(doc=doc):
+                self.repo([A], [])
+                self.bili.subs, self.bili.rules = {11: '有字幕'}, []
+                self.bili.rule(f'{SUBTITLE}11', doc)
+                self.assertEqual(self.fetch('subtitles', '--new'), 1)
+                self.assertEqual((self.inventory(), self.sub_files()), ([], []))
+
     def test_sessdata_never_printed_or_written(self):
         self.bili.subs = {11: '有字幕'}
         with mock.patch.dict(os.environ, BILI_SESSDATA='sessdata-for-test'):
