@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_013",
+  "stem": "BV1qReG6XE6W_p1_41897493495",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "7c11b95c881579f0736c3e21fe1eb24df52b7d3b3afb3e336a29446cde53c730",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人的物理碰撞箱和墙体不需要重叠，两者相隔0.01格之内都算碰撞。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_061:c01（物理碰撞箱距离小于0.01即判定碰撞）、qq_expansion:w001466:c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "敌人的物理碰撞箱进到墙体里时会因相互排斥被推挤开，只推挤到和墙体相距0.005的位置；和墙体的距离大于0.005又在0.01之内时，算碰撞但不发生阻挡位移，敌人不会被推离墙体。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_062:c01（0.005到0.01之间只拦停、不外挤）、062:c02（弹出到相距0.005）、qq_expansion:w001466:c01。01:55:35 的「0.105」是口误或听写错，后文多次说0.005，与库内一致。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

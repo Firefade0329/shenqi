@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_003",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "1eca8a6098b2372f352724720f2894e9ba2680851a8cf1e68e8f37fb27b5b573",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "攻击冷却结束不会重置索敌冷却：攻击冷却没结束时索敌一直无法进行，而索敌冷却在开始攻击后过三帧就转好，所以攻击冷却结束时索敌冷却基本上已经结束了。",
+      "verdict": "reject",
+      "reason": "重复：fc1:索敌-23-1#r4（三帧索敌冷却先归零，攻击冷却归零那一帧才抬手）、qq_expansion:w000458:c01（攻击冷却没转好不能索敌）、qq_expansion:w001342:c01（索敌触发后索敌冷却才重置为3）。合起来就是候选的全部内容。05:55 的「攻击冷却结束 重置索敌冷却」是复述提问，不是改口。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_002",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "0e925a82b7d5e70e9503f3672469fb27bd683d872c09f471f4f21a46a46673d2",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "哨兵之前出现的索敌异常，是上一套技能的索敌冷却延续到了下一套技能，这种情况不是很容易触发。",
+      "verdict": "reject",
+      "reason": "重复：fc1:索敌-23-3#r5、#r7 已写明第二套技能会继承上一套技能的索敌冷却、开技能时延后索敌。候选只多了「哨兵碰到过、不容易触发」的回顾，没有触发条件。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

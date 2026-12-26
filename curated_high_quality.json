@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2911,
+ "entry_count": 2915,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2911,
+  "released": 2915,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1523,
+  "vod_expansion_reverified": 1527,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -923,6 +923,7 @@
    "20261226_gapfill04": 7,
    "20261226_gapfill05": 19,
    "20261226_gapfill06": 11,
+   "20261226_gapfill07": 4,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1684,6 +1685,19 @@
    "vod_expansion:20261226_gapfill06:BV1kRbQ6tEG9_p2_40971603028:vod_wo_20261226_gapfill06_024:c01"
   ],
   "note": "录播轨增量扩展批次 20261226_gapfill06 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_gapfill07": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill07.json",
+  "manifest_status": "approved",
+  "appended": 4,
+  "entry_ids": [
+   "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01",
+   "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01",
+   "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01",
+   "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_gapfill07 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -229428,6 +229442,719 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill06/vod_wo_20261226_gapfill06_024.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill06.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01",
+   "claim": "战车的攻击前摇不稳定，会在一至两帧之间波动。",
+   "subject": "战车的攻击前摇",
+   "condition": "攻击动画压缩到下限时",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-02",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p3_35992830013",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "战车的动画 它的前摇还是著名的不稳定的那种 一至两帧波动",
+       "t_start": 608,
+       "t_end": 619,
+       "t_start_upstream": 608,
+       "t_start_line": 608,
+       "t_line_label": "10:08"
+      }
+     ],
+     "_upstream_quote": "战车的动画 它的前摇还是著名的不稳定的那种 一至两帧波动"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "对战车有下限 战车的下限是什么",
+       "t_start": 10450,
+       "t_end": 10458,
+       "t_start_upstream": 10450,
+       "t_start_line": 10450,
+       "t_line_label": "02:54:10"
+      }
+     ],
+     "_upstream_quote": "对战车有下限 战车的下限是什么"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "战车是前摇一至两帧 它有前摇波动的严重影响",
+       "t_start": 10458,
+       "t_end": 10479,
+       "t_start_upstream": 10458,
+       "t_start_line": 10458,
+       "t_line_label": "02:54:18"
+      }
+     ],
+     "_upstream_quote": "战车是前摇一至两帧 它有前摇波动的严重影响"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1dVcbzFEdd_p3_35992830013:vod_wo_20261226_gapfill07_007:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "战车前摇是一至两帧 连击间隔保底 一帧后摇保底 一帧加起来是3~4帧",
+       "t_start": 10479,
+       "t_end": 10492,
+       "t_start_upstream": 10479,
+       "t_start_line": 10479,
+       "t_line_label": "02:54:39"
+      }
+     ],
+     "_upstream_quote": "战车前摇是一至两帧 连击间隔保底 一帧后摇保底 一帧加起来是3~4帧"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1dVcbzFEdd_p3_35992830013.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill07",
+    "stem": "BV1dVcbzFEdd_p3_35992830013",
+    "workorder_id": "vod_wo_20261226_gapfill07_007",
+    "trial_doc_id": "vod_wo_20261226_gapfill07_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill07.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "原话直接给出波动范围。本场前后都在讲动画压到最低还剩几帧（09:42 能天使「动画压到最低的时候 前摇还有两帧」），「压缩到下限」这个条件由 BV14VZCB1EJR P1 02:54 的同一说法补足，那里说的是「前摇一至两帧」，所以把候选含糊的「一至两帧的波动」写成在一至两帧之间波动。库内 qq_expansion:w000600:c02 只写了3帧动画的前摇播放值为1~2帧，没有指明战车，也没有说这是不稳定的波动；qq_expansion:w000118:c01 只是通则。 提交前自查：更正限制。 交审前依据检查：「动画压缩到下限时」本场引文没有说，只来自另一场录播的「战车有下限」，不能进结论，只留在条件里。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。 审核退回：补上主播紧接着说的合计。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "原话直接给出波动范围。本场前后都在讲动画压到最低还剩几帧（09:42 能天使「动画压到最低的时候 前摇还有两帧」），「压缩到下限」这个条件由 BV14VZCB1EJR P1 02:54 的同一说法补足，那里说的是「前摇一至两帧」，所以把候选含糊的「一至两帧的波动」写成在一至两帧之间波动。库内 qq_expansion:w000600:c02 只写了3帧动画的前摇播放值为1~2帧，没有指明战车，也没有说这是不稳定的波动；qq_expansion:w000118:c01 只是通则。 提交前自查：更正限制。 交审前依据检查：「动画压缩到下限时」本场引文没有说，只来自另一场录播的「战车有下限」，不能进结论，只留在条件里。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。 审核退回：补上主播紧接着说的合计。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill07：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill07/vod_wo_20261226_gapfill07_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill07.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01",
+   "claim": "计算断攻击之后的索敌帧时，动画和冷却匹配的干员按「索敌帧的三帧余数加一」计算，例如原来是3N+2，断开后变成3N+3；动画和冷却不匹配的干员（例如攻击间隔1.6秒但实际为49帧的干员）始终按冷却计算。",
+   "subject": "干员断攻击之后的索敌帧",
+   "condition": "干员攻击一段时间后，范围内没有目标而断开攻击；「加一」针对连续攻击时索敌帧三帧余数不变的情况，即攻击间隔帧数是3的倍数，例子是攻击间隔48帧、动画也播放48帧",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "如果你换了1.6攻击间隔 但是他攻击间隔是49帧的干员的时候 那你就要换另一套规则了",
+       "t_start": 2214,
+       "t_end": 2236,
+       "t_start_upstream": 2214,
+       "t_start_line": 2214,
+       "t_line_label": "36:54"
+      },
+      {
+       "text": "动画和冷却匹配的干员 要按照断攻击之后索敌帧加以计算",
+       "t_start": 2236,
+       "t_end": 2248,
+       "t_start_upstream": 2236,
+       "t_start_line": 2236,
+       "t_line_label": "37:16"
+      },
+      {
+       "text": "动画和冷却不匹配的干员始终按照冷却计算嗯 简记的话就这两句 动画和冷却匹配 按照断攻击后索敌帧加一计算 动画和冷却不匹配",
+       "t_start": 2248,
+       "t_end": 2266,
+       "t_start_upstream": 2248,
+       "t_start_line": 2248,
+       "t_line_label": "37:28"
+      },
+      {
+       "text": "按照索敌帧按照冷却值计算",
+       "t_start": 2266,
+       "t_end": 2272,
+       "t_start_upstream": 2266,
+       "t_start_line": 2266,
+       "t_line_label": "37:46"
+      },
+      {
+       "text": "因又因为他攻击间隔是48帧 所以这里他索敌帧的三帧余数一直不会变 一开始是3N加二 始终就是3N加二",
+       "t_start": 2177,
+       "t_end": 2187,
+       "t_start_upstream": 2177,
+       "t_start_line": 2177,
+       "t_line_label": "36:17"
+      },
+      {
+       "text": "再 然后的话切到冷却制索敌就会变成四帧 所以就要加一",
+       "t_start": 2187,
+       "t_end": 2200,
+       "t_start_upstream": 2187,
+       "t_start_line": 2187,
+       "t_line_label": "36:27"
+      },
+      {
+       "text": "所以的话就会变成3N加三这样一个逻辑",
+       "t_start": 2200,
+       "t_end": 2214,
+       "t_start_upstream": 2200,
+       "t_start_line": 2200,
+       "t_line_label": "36:40"
+      }
+     ],
+     "_upstream_quote": "如果你换了1.6攻击间隔 但是他攻击间隔是49帧的干员的时候 那你就要换另一套规则了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后的话在他的攻击间隔是48帧",
+       "t_start": 2143,
+       "t_end": 2157,
+       "t_start_upstream": 2143,
+       "t_start_line": 2143,
+       "t_line_label": "35:43"
+      }
+     ],
+     "_upstream_quote": "然后的话在他的攻击间隔是48帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "会播放48帧的动画",
+       "t_start": 2157,
+       "t_end": 2164,
+       "t_start_upstream": 2157,
+       "t_start_line": 2157,
+       "t_line_label": "35:57"
+      }
+     ],
+     "_upstream_quote": "会播放48帧的动画"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_017:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "但是一旦断了的话 一旦范围内没有人了 动画结束时的那一次索敌 然后发现没有人",
+       "t_start": 2187,
+       "t_end": 2200,
+       "t_start_upstream": 2187,
+       "t_start_line": 2187,
+       "t_line_label": "36:27"
+      }
+     ],
+     "_upstream_quote": "但是一旦断了的话 一旦范围内没有人了 动画结束时的那一次索敌 然后发现没有人"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill07",
+    "stem": "BV1qReG6XE6W_p3_41897689954",
+    "workorder_id": "vod_wo_20261226_gapfill07_017",
+    "trial_doc_id": "vod_wo_20261226_gapfill07_017",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill07.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播的总结句，匹配和不匹配两种情况都说全。库内 vod_wo_20261225_backlog01_008:c01 只写了波卜一名干员在48帧间隔下余数加一，没有推广，也没有「不匹配按冷却算」这一半；qq_expansion:w000483:c01（20帧动画、30帧冷却时索敌帧为0、31、34、37）与不匹配的一半相符。「加以计算」是「加一计算」的听写错，下一句说的就是加一。 提交前自查：「按索敌帧加一计算」没说加在哪里，会读成索敌推迟一帧或间隔多一帧。原文[36:17]–[36:40]说的是三帧余数：断开前一直是3N+2，断开后「切到冷却制索敌就会变成四帧 所以就要加一」，变成3N+3。验算：48是3的倍数，余数不变；4帧比3帧多1，余数加一，相符。 交审前依据检查：例子「原来是3N+2，断开后变成3N+3」只在佐证里，出自本卡 STEM，加进引文；范围写 universal，而「加一」只就间隔为3的倍数（48帧）讲过，把这个前提移进条件。 审核退回：「间隔不是3的倍数时怎么加，主播没有说」不对，8月1日的录播讲过通用算法，补上。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播的总结句，匹配和不匹配两种情况都说全。库内 vod_wo_20261225_backlog01_008:c01 只写了波卜一名干员在48帧间隔下余数加一，没有推广，也没有「不匹配按冷却算」这一半；qq_expansion:w000483:c01（20帧动画、30帧冷却时索敌帧为0、31、34、37）与不匹配的一半相符。「加以计算」是「加一计算」的听写错，下一句说的就是加一。 提交前自查：「按索敌帧加一计算」没说加在哪里，会读成索敌推迟一帧或间隔多一帧。原文[36:17]–[36:40]说的是三帧余数：断开前一直是3N+2，断开后「切到冷却制索敌就会变成四帧 所以就要加一」，变成3N+3。验算：48是3的倍数，余数不变；4帧比3帧多1，余数加一，相符。 交审前依据检查：例子「原来是3N+2，断开后变成3N+3」只在佐证里，出自本卡 STEM，加进引文；范围写 universal，而「加一」只就间隔为3的倍数（48帧）讲过，把这个前提移进条件。 审核退回：「间隔不是3的倍数时怎么加，主播没有说」不对，8月1日的录播讲过通用算法，补上。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill07：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill07/vod_wo_20261226_gapfill07_017.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill07.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01",
+   "claim": "结城理二技能没有攻击动画但有前摇保底，攻击间隔为48帧时，第一次出伤到第二次出伤隔49帧，第二次到第三次出伤隔48帧；多出的一帧来自第一次和第二次攻击的前摇不同。",
+   "subject": "结城理二技能的出伤间隔",
+   "condition": "攻击间隔为48帧，二技能期间连续攻击",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "那然后123证明这是27帧 然后他虽然是48帧间隔 因为第一A和第2A的前摇不同 所以下一的话是要在49帧之后",
+       "t_start": 6692,
+       "t_end": 6703,
+       "t_start_upstream": 6692,
+       "t_start_line": 6692,
+       "t_line_label": "01:51:32"
+      },
+      {
+       "text": "冒号帧出下一次伤 那再然后再加48的话 又是那个16+18是四帧",
+       "t_start": 6712,
+       "t_end": 6726,
+       "t_start_upstream": 6712,
+       "t_start_line": 6712,
+       "t_line_label": "01:51:52"
+      },
+      {
+       "text": "下一帧除上 那他是就是这样有前摇的无动画机制",
+       "t_start": 6726,
+       "t_end": 6742,
+       "t_start_upstream": 6726,
+       "t_start_line": 6726,
+       "t_line_label": "01:52:06"
+      },
+      {
+       "text": "结城理结城理二技能也是无动画",
+       "t_start": 5478,
+       "t_end": 5532,
+       "t_start_upstream": 5478,
+       "t_start_line": 5478,
+       "t_line_label": "01:31:18"
+      },
+      {
+       "text": "这是一个没有攻击动画的技能 但是的话他是有前摇保底的",
+       "t_start": 5580,
+       "t_end": 5590,
+       "t_start_upstream": 5580,
+       "t_start_line": 5580,
+       "t_line_label": "01:33:00"
+      }
+     ],
+     "_upstream_quote": "那然后123证明这是27帧 然后他虽然是48帧间隔 因为第一A和第2A的前摇不同 所以下一的话是要在49帧之后"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们再看一下那个他的二技能",
+       "t_start": 6617,
+       "t_end": 6631,
+       "t_start_upstream": 6617,
+       "t_start_line": 6617,
+       "t_line_label": "01:50:17"
+      }
+     ],
+     "_upstream_quote": "我们再看一下那个他的二技能"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "因为冷却制和动画质切换的问题 导致是多一帧间隔 实际上是前摇的改变",
+       "t_start": 6604,
+       "t_end": 6617,
+       "t_start_upstream": 6604,
+       "t_start_line": 6604,
+       "t_line_label": "01:50:04"
+      }
+     ],
+     "_upstream_quote": "因为冷却制和动画质切换的问题 导致是多一帧间隔 实际上是前摇的改变"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_018:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这是结城理的二技能的表现",
+       "t_start": 161,
+       "t_end": 169,
+       "t_start_upstream": 161,
+       "t_start_line": 161,
+       "t_line_label": "02:41"
+      }
+     ],
+     "_upstream_quote": "这是结城理的二技能的表现"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+    "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill07",
+    "stem": "BV1qReG6XE6W_p3_41897689954",
+    "workorder_id": "vod_wo_20261226_gapfill07_018",
+    "trial_doc_id": "vod_wo_20261226_gapfill07_018",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill07.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "逐帧实测，数字自洽：27帧加49帧落在16帧（冒号帧），再加48帧落在4帧。「他的二技能」指结城理，由 P3 01:31 和 P4 02:41 确认。库内 vod_wo_vod_b2_557:c01 说的是酒神，结城理没有这一条；vod_wo_20261225_backlog01_012:c01 只有24帧理论间隔时的结果。 交审前依据检查：「没有攻击动画但有前摇保底」只有佐证支撑，引文只说「有前摇的无动画机制」。原话出自本卡 STEM，加进引文。 漏段第二批退回后自查：引语改成字幕原句并写时间。 审核退回：补「口误」的依据：同一分P里主播自己讲过第一次是冷却制、第二次是动画制。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "逐帧实测，数字自洽：27帧加49帧落在16帧（冒号帧），再加48帧落在4帧。「他的二技能」指结城理，由 P3 01:31 和 P4 02:41 确认。库内 vod_wo_vod_b2_557:c01 说的是酒神，结城理没有这一条；vod_wo_20261225_backlog01_012:c01 只有24帧理论间隔时的结果。 交审前依据检查：「没有攻击动画但有前摇保底」只有佐证支撑，引文只说「有前摇的无动画机制」。原话出自本卡 STEM，加进引文。 漏段第二批退回后自查：引语改成字幕原句并写时间。 审核退回：补「口误」的依据：同一分P里主播自己讲过第一次是冷却制、第二次是动画制。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill07：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill07/vod_wo_20261226_gapfill07_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill07.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01",
+   "claim": "结城理二技能在动画制抬手时前摇为25帧；理论攻击间隔小于25帧时，会以整个理论攻击间隔为前摇，再加一帧保底后摇，所以实际攻击间隔比理论值多一帧。",
+   "subject": "结城理二技能的前摇与攻击间隔",
+   "condition": "靠加攻速等手段把理论攻击间隔压到25帧以下",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-09",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "他的前摇是在动画制下是25帧 这意味着什么呢",
+       "t_start": 6726,
+       "t_end": 6742,
+       "t_start_upstream": 6726,
+       "t_start_line": 6726,
+       "t_line_label": "01:52:06"
+      },
+      {
+       "text": "如果攻击间隔小于25帧的话 他就不会再因为前后保底而服从于攻击间隔了 它会以整个攻击间隔为前摇 然后再加上一帧保底后摇",
+       "t_start": 6742,
+       "t_end": 6754,
+       "t_start_upstream": 6742,
+       "t_start_line": 6742,
+       "t_line_label": "01:52:22"
+      },
+      {
+       "text": "他如果攻击间隔小于25帧 他就没有办法走前摇保底",
+       "t_start": 6754,
+       "t_end": 6765,
+       "t_start_upstream": 6754,
+       "t_start_line": 6754,
+       "t_line_label": "01:52:34"
+      },
+      {
+       "text": "再绕后走一帧后摇 从而导致他攻击间隔多一帧",
+       "t_start": 6765,
+       "t_end": 6777,
+       "t_start_upstream": 6765,
+       "t_start_line": 6765,
+       "t_line_label": "01:52:45"
+      }
+     ],
+     "_upstream_quote": "他的前摇是在动画制下是25帧 这意味着什么呢"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们再看一下那个他的二技能",
+       "t_start": 6617,
+       "t_end": 6631,
+       "t_start_upstream": 6617,
+       "t_start_line": 6617,
+       "t_line_label": "01:50:17"
+      }
+     ],
+     "_upstream_quote": "我们再看一下那个他的二技能"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "因为他前摇保底是25",
+       "t_start": 6981,
+       "t_end": 7009,
+       "t_start_upstream": 6981,
+       "t_start_line": 6981,
+       "t_line_label": "01:56:21"
+      }
+     ],
+     "_upstream_quote": "因为他前摇保底是25"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这就证明他现在是一个25帧的 攻击间隔的状态 这是因为以整个攻击间隔为前摇 加一帧保底后摇",
+       "t_start": 148,
+       "t_end": 161,
+       "t_start_upstream": 148,
+       "t_start_line": 148,
+       "t_line_label": "02:28"
+      }
+     ],
+     "_upstream_quote": "这就证明他现在是一个25帧的 攻击间隔的状态 这是因为以整个攻击间隔为前摇 加一帧保底后摇"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt",
+     "bvid_stem": "BV1qReG6XE6W_p4_41898018468",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这是结城理的二技能的表现",
+       "t_start": 161,
+       "t_end": 169,
+       "t_start_upstream": 161,
+       "t_start_line": 161,
+       "t_line_label": "02:41"
+      }
+     ],
+     "_upstream_quote": "这是结城理的二技能的表现"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "25.5",
+       "t_start": 6777,
+       "t_end": 6783,
+       "t_start_upstream": 6777,
+       "t_start_line": 6777,
+       "t_line_label": "01:52:57"
+      }
+     ],
+     "_upstream_quote": "25.5"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill07:BV1qReG6XE6W_p3_41897689954:vod_wo_20261226_gapfill07_019:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "bvid_stem": "BV1qReG6XE6W_p3_41897689954",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们需要89的攻速",
+       "t_start": 6783,
+       "t_end": 6796,
+       "t_start_upstream": 6783,
+       "t_start_line": 6783,
+       "t_line_label": "01:53:03"
+      }
+     ],
+     "_upstream_quote": "我们需要89的攻速"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+    "transcripts_txt/BV1qReG6XE6W_p4_41898018468.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill07",
+    "stem": "BV1qReG6XE6W_p3_41897689954",
+    "workorder_id": "vod_wo_20261226_gapfill07_019",
+    "trial_doc_id": "vod_wo_20261226_gapfill07_019",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill07.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "推导在本窗口，实测在 P3 01:56 之后和 P4 开头：理论间隔24帧（48÷1.97）时测得25帧，与推导一致。库内 vod_wo_20261225_backlog01_012:c01 只有24帧变25帧这一个结果，本条补上25帧前摇、适用门槛和原因；qq_expansion:w000030:c01 是未指明干员的通则，vod_wo_20261225_backlog01_014:c01 说的是暮落。 提交前自查：24帧的例子相符：48÷1.97＝24.37，理论24帧，P4实测出伤在19、14、9、4、29、24帧，每次都隔25帧。但限制「理论间隔恰好为25帧时是否多一帧，主播没有说」不完整：[1:52:57]他估门槛时用的是48÷25.5，得出要89攻速，而48÷1.89＝25.4，按四舍五入是25帧，也就是说他估算时把25帧也算在内，和口述的「小于25帧」差一档。 跨录播核对：库内 vod_wo_20261225_backlog01_012:c01「理论攻击间隔24帧时实测25帧」就是本卡的实测例子，限制没写关系。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "推导在本窗口，实测在 P3 01:56 之后和 P4 开头：理论间隔24帧（48÷1.97）时测得25帧，与推导一致。库内 vod_wo_20261225_backlog01_012:c01 只有24帧变25帧这一个结果，本条补上25帧前摇、适用门槛和原因；qq_expansion:w000030:c01 是未指明干员的通则，vod_wo_20261225_backlog01_014:c01 说的是暮落。 提交前自查：24帧的例子相符：48÷1.97＝24.37，理论24帧，P4实测出伤在19、14、9、4、29、24帧，每次都隔25帧。但限制「理论间隔恰好为25帧时是否多一帧，主播没有说」不完整：[1:52:57]他估门槛时用的是48÷25.5，得出要89攻速，而48÷1.89＝25.4，按四舍五入是25帧，也就是说他估算时把25帧也算在内，和口述的「小于25帧」差一档。 跨录播核对：库内 vod_wo_20261225_backlog01_012:c01「理论攻击间隔24帧时实测25帧」就是本卡的实测例子，限制没写关系。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill07：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill07/vod_wo_20261226_gapfill07_019.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill07.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

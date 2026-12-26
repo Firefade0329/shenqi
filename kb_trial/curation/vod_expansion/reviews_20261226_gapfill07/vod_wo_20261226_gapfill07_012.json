@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_012",
+  "stem": "BV1qReG6XE6W_p1_41897493495",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "48b161173ced3cd23325cf3024de126d1d83b4e0e4d278246f34911c0dc95e3c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "按移动距离结算的dot，用到的移动距离是五帧更新一次，所以无论两帧检测还是三帧检测，每次检测到的都是五帧更新的距离，不会是四帧或六帧的距离。",
+      "verdict": "reject",
+      "reason": "重复：fc1:伤害结算-16-15#r2，引用的是同一句，主体已确认是夜魔二技能。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "按移动距离结算的dot实测触发间隔在六帧和四帧之间交替，但每次伤害都是60，不会随间隔变成48和72。",
+      "verdict": "reject",
+      "reason": "重复：fc1:伤害结算-16-15#r1（夜魔二技能的伤害间隔在4到6帧之间跳，对应的仍是五帧的位移）。多出来的只有当场那个敌人每次60点的读数，离开该敌人的移速无法复用。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

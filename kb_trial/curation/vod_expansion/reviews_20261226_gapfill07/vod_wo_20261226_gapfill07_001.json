@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_001",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "1b549e6c319dc433bc020626d9c2ac20e2d6d6d88a822c386b8b21973b054ae9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "干员开技能之后能马上抬手，意味着开技能之后马上就是索敌帧。",
+      "verdict": "reject",
+      "reason": "重复：索敌帧与抬手严格绑定（fc1:索敌-20-14#r0）、索敌成功则开始抬手（fc1:帧时序与计时器-30-3#r3）。「能马上抬手就说明马上是索敌帧」只是这两条的直接推论，没有新的数值或例外。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "杰哥的索敌帧在开技能之后固定时间出现。",
+      "verdict": "reject",
+      "reason": "只说「固定时间」，没有给出是第几帧，无法复用；「杰哥」是听写的外号，2026年2月这一场里没有能确认是哪位干员的线索。索敌帧随开技能帧而定这一层，已有 vod_wo_trial_e2e1_007:c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

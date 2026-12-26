@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_009",
+  "stem": "BV1dVcbzFEdd_p3_35992830013",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "16f745d0e540a049b5aa90d1612d0ba1b96f268d930cd08c4e73598c159b4f2a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "酒神开技能后第一次命中到第二次命中比48帧的间隔多一帧：第7帧第一次命中，第二次不在7+48对应的第25帧，而在第26帧命中；之后每次稳定隔48帧。主播说第一A和第二A的前摇不一样，实测了好多遍都这样。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_557:c01 已写明酒神索敌2帧后第一次前摇5帧、第二次前摇6帧，其引文同样有第7帧命中、下一次在49帧之后。本场实测的第7帧、费用条26帧处（即第56帧）与之完全一致，没有新结论。主播在 BV1qReG6XE6W P3 01:47–01:50 又测了一遍，结果相同。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

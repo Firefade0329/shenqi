@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_011",
+  "stem": "BV1qReG6XE6W_p1_41897493495",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "c24c870c1b2748894e2a0d37e959ee0880c75e84c23639cae4f31e2be11bb740",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "逻各斯传送之后，效果仍可以在范围外生效，因为在碰撞箱里面发生传送时没有去更新目标列表。",
+      "verdict": "pending",
+      "reason": "原文只有「逻各斯在传送落后 还是可以于场外生效的」和「在碰撞箱里面发生传送 没有去更新那个列表」两句。缺：被传送的是敌人还是逻各斯本人；在范围外继续生效的是逻各斯的哪个天赋或技能；「列表」指什么。话题来自弹幕或专栏标题「光环于范围外生效」，当场没有演示。相近条目 qq_expansion:w001821:c02（单位闪现出光环、离开事件被吞，光环效果会永续），两者是否同一回事也要确认。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

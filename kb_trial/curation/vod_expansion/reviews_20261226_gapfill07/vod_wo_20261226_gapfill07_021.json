@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_021",
+  "stem": "BV1xRho6DEAQ_p2_42226486217",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "8fcf61355f76ad20b1b351a8f53b91715125f08bc7643430142ba37ca0eccbe8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "隐藏路线的怪被标识为hidden group，可以通过这个key值批量、统一地控制出和不出，界园的大角就是用这种方式控制的。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b2_375:c01，同一段、同一结论。只多出界园「大角」这个例子，而「大脚/大角」是听写，具体指哪个敌人不能确认。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "带hidden group的隐藏路线怪被设为不出时，可以当它真的不存在。",
+      "verdict": "reject",
+      "reason": "重复：vod_wo_vod_b1_035:c01（被隐藏而不出现的敌人不占用出怪排程，等同于没写进出怪数据）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_gapfill07_022",
+  "stem": "BV1xRho6DEAQ_p2_42226486217",
+  "batch": "20261226_gapfill07",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T03:19:40Z",
+  "source_sha256": "9954c997740b77037eb674f9c9dd9fcfd65ca1b64e14eba30ff539d1757a9376",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "碎角出了之后，不只是让比碎角晚出的怪多一帧，也会影响比碎角早出生的怪在哪一帧出生。",
+      "verdict": "reject",
+      "reason": "原话是预告第二天内容的设问，没有给出结论。内容已有 vod_wo_vod_b2_161:c01（多出一只碎角时，不只后面的怪顺延，理论同帧出生的怪也会乱序）和 vod_wo_vod_b1_029:c01（有碎角时出生帧为0、2、4）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
