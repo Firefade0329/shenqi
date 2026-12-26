@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2787,
+ "count": 2792,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -93337,6 +93337,363 @@
       "time": "01:21:38",
       "t_start": 4898,
       "transcript_file": "transcripts_txt/BV1VBiNBbEsA_p1_35087188854.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_016:c01",
+   "text": "涉及对象：敌人的寻路\n触发条件：正常情况下；只说寻路，不包括和寻路独立的传送一类效果；专门强行写入了重量条件的效果除外\n机制：正常情况下，敌人的寻路不受重量影响；如果某个改写寻路的效果会受重量影响，只能是另外把重量条件强行写了进去。",
+   "metadata": {
+    "claim": "正常情况下，敌人的寻路不受重量影响；如果某个改写寻路的效果会受重量影响，只能是另外把重量条件强行写了进去。",
+    "subject": "敌人的寻路",
+    "condition": "正常情况下；只说寻路，不包括和寻路独立的传送一类效果；专门强行写入了重量条件的效果除外",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-07-25",
+    "source_url": "https://www.bilibili.com/video/BV1LU3u6DExt?p=1&t=1642",
+    "quotes": [
+     {
+      "text": "但是正常来讲 寻路不可能受重量影响 如果他受重量影响的话 只能是就是抢血进去的这种",
+      "time": "27:22",
+      "t_start": 1642,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不单纯是一个改写寻路目标的一个东西 它更像是一个和寻路独立的类似于传送的东西 所以才有一个速度指数 这个传送带有传送的速度",
+      "time": "01:11:20",
+      "t_start": 4280,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_017:c01",
+   "text": "涉及对象：被诱导的敌人\n触发条件：障碍物在诱导开始之后才放下；诱导开始之前就有的障碍物，被诱导的敌人仍会避开\n机制：诱导过程中不会更新寻路地图：诱导开始之后才放下的障碍物，被诱导的敌人不会理会，不会因为多了这个障碍物而绕路。",
+   "metadata": {
+    "claim": "诱导过程中不会更新寻路地图：诱导开始之后才放下的障碍物，被诱导的敌人不会理会，不会因为多了这个障碍物而绕路。",
+    "subject": "被诱导的敌人",
+    "condition": "障碍物在诱导开始之后才放下；诱导开始之前就有的障碍物，被诱导的敌人仍会避开",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-07-25",
+    "source_url": "https://www.bilibili.com/video/BV1LU3u6DExt?p=1&t=1981",
+    "quotes": [
+     {
+      "text": "但是如果是你是诱导的话 那他这个在诱导过程中是不会更新地图的",
+      "time": "33:01",
+      "t_start": 1981,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "也就是在先诱导之后 你再放一个障碍物 他不会管这个障碍物 他不会因为多了一个障碍物绕着走",
+      "time": "33:14",
+      "t_start": 1994,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "如果诱导的话 也得就是避开这个障碍物的",
+      "time": "55:14",
+      "t_start": 3314,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "诱导的时候已经确定寻路地图了",
+      "time": "55:36",
+      "t_start": 3336,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "以此为基础生成的寻路地图 那么后续不会再更新",
+      "time": "55:46",
+      "t_start": 3346,
+      "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_022:c02",
+   "text": "涉及对象：被诱导的敌人\n触发条件：敌人在诱导期间抬手攻击干员\n机制：用诱导控制敌人时，敌人如果要抬手攻击干员，仍然会停下来攻击，不会被强制继续往诱导的目标点走。",
+   "metadata": {
+    "claim": "用诱导控制敌人时，敌人如果要抬手攻击干员，仍然会停下来攻击，不会被强制继续往诱导的目标点走。",
+    "subject": "被诱导的敌人",
+    "condition": "敌人在诱导期间抬手攻击干员",
+    "category": "寻路",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-07-25",
+    "source_url": "https://www.bilibili.com/video/BV1LU3u6DExt?p=1&t=4366",
+    "quotes": [
+     {
+      "text": "你用诱导去控制一个怪的话 这个怪也不会 就是如果他要抬起抬手A你干员的话 他还是会停下来对吧 他不会说强制的",
+      "time": "01:12:46",
+      "t_start": 4366,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "必须要在不需要往你那个诱导的目标点上 那边去走",
+      "time": "01:12:59",
+      "t_start": 4379,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "抬手期间不会寻路的",
+      "time": "01:12:33",
+      "t_start": 4353,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01",
+   "text": "涉及对象：我方干员造成的侵蚀损伤的爆发效果\n触发条件：敌人的侵蚀损伤爆发时；8秒是没有被珊比缩短时的时长\n机制：我方干员造成的侵蚀损伤爆发时，敌人立刻减少120点防御力（直接加算）；这次爆发持续8秒。",
+   "metadata": {
+    "claim": "我方干员造成的侵蚀损伤爆发时，敌人立刻减少120点防御力（直接加算）；这次爆发持续8秒。",
+    "subject": "我方干员造成的侵蚀损伤的爆发效果",
+    "condition": "敌人的侵蚀损伤爆发时；8秒是没有被珊比缩短时的时长",
+    "category": "状态效果",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-07-25",
+    "source_url": "https://www.bilibili.com/video/BV1LU3u6DExt?p=1&t=5411",
+    "quotes": [
+     {
+      "text": "嗯干员的侵蚀",
+      "time": "01:30:11",
+      "t_start": 5411,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "8S持续立刻减少120点防御力 直接加算5000点 无来源元素普通伤害",
+      "time": "01:30:22",
+      "t_start": 5422,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "侵蚀损伤什么效果我也忘了呀 但是以前是有干员 有的查一下元素就行了",
+      "time": "01:29:53",
+      "t_start": 5393,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后这个侵蚀损伤会持续八秒钟",
+      "time": "01:55:53",
+      "t_start": 6953,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "爆条8-3.6",
+      "time": "17:56",
+      "t_start": 1076,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个的话要加800-120",
+      "time": "01:17:29",
+      "t_start": 4649,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "侵蚀是先造成伤害再减防",
+      "time": "28:19",
+      "t_start": 1699,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "侵蚀的这个六星珊比他是大幅的缩减",
+      "time": "28:56",
+      "t_start": 1736,
+      "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p3_42227206884.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "暴条持续的",
+      "time": "29:09",
+      "t_start": 1749,
+      "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p3_42227206884.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_027:c01",
+   "text": "涉及对象：珊比二技能的强力胶\n触发条件：敌人处于强力胶范围内\n机制：珊比二技能的强力胶每0.7秒（21帧）对敌人造成一次伤害，每次伤害附带0.5秒的停顿。",
+   "metadata": {
+    "claim": "珊比二技能的强力胶每0.7秒（21帧）对敌人造成一次伤害，每次伤害附带0.5秒的停顿。",
+    "subject": "珊比二技能的强力胶",
+    "condition": "敌人处于强力胶范围内",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-07-25",
+    "source_url": "https://www.bilibili.com/video/BV1LU3u6DExt?p=1&t=6111",
+    "quotes": [
+     {
+      "text": "每0.7秒21帧进行一点时间的停顿",
+      "time": "01:41:51",
+      "t_start": 6111,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯他这个是每0.71次伤害 每次造成0.5S的停顿",
+      "time": "01:46:17",
+      "t_start": 6377,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "每0.7秒一次 造成0.5S的停顿",
+      "time": "01:46:31",
+      "t_start": 6391,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "可以充分发挥珊比二技能",
+      "time": "59:55",
+      "t_start": 3595,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "开启技能后 强力胶被挤成了一条直线 其中的敌人将会受到持续的物理",
+      "time": "01:00:12",
+      "t_start": 3612,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "对敌人造成物理伤害和停顿效果 当然啦强力胶的物理伤害",
+      "time": "01:37:05",
+      "t_start": 5825,
+      "transcript_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他是0.7秒可以哎 但是珊比二持续又很短",
+      "time": "13:17",
+      "t_start": 797,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个21帧有16帧处于停顿",
+      "time": "38:10",
+      "t_start": 2290,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "16帧停顿就是停顿比理论多一帧",
+      "time": "45:31",
+      "t_start": 2731,
+      "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_035",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "e5ef9e396fd217f2c4b14daf8bda4ed52f2399bd322f2f4fac74b668f1a1df7a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "鹰角真想让某个不可部署地块部署东西的时候，不会管不可部署的条件；例子有酒神的牢笼，以及部署在不可部署的forbidden地块上的排风口吹风机。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001834:c01 已有关卡装置开局就摆在不可部署的 forbidden 地块上；酒神牢笼按坐标生成、不看部署位的例子见 qq_expansion:w001022:c01。其余是对鹰角做法的评论。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

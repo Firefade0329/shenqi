@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_011",
+  "stem": "BV1UnNSzSEvF_p3_30628513718",
+  "batch": "20261226_backlog15",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:53:07Z",
+  "source_sha256": "35ef5d9fe48215531fc33bc19fc13e7dc85db38f0b0a03bdad103264b8ae131f",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "城墙算局内加成",
+      "verdict": "pending",
+      "reason": "说得肯定，「某件藏品算局内还是局外」也有复用价值，库内没有这一条。但是：一、说话人分不清；二、「城墙」应是藏品「城墙之子」（05:04 有「城墙之子加子弹」），可同一行开头的「沉香之子加药香加美院加新王」像是又把它数在局外那组里，前后对不上；三、没有说是生命还是别的属性，也没有说局内加成多少。缺：听音确认 49:09 这一行的断句，并实测或查城墙之子的加成属于局内还是局外。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "这一把算出来是165%的局外（2.65）加上50%的局内",
+      "verdict": "reject",
+      "reason": "对一局比赛的加成估算，不收。165% 是哪几件藏品合计、50% 是谁的、是哪项属性都没说清；其中「城墙算局内」由本单 c01 处理。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

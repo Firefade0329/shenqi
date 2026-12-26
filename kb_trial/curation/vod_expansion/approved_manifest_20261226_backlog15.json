@@ -1,0 +1,309 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261226_backlog15",
+  "status": "approved",
+  "entry_count": 5,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261226_backlog15/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261226_backlog15/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261226_backlog15.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261226_backlog15_016",
+      "batch": "20261226_backlog15",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "local_id": "c01",
+      "claim": "正常情况下，敌人的寻路不受重量影响；如果某个改写寻路的效果会受重量影响，只能是另外把重量条件强行写了进去。",
+      "subject": "敌人的寻路",
+      "condition": "正常情况下；只说寻路，不包括和寻路独立的传送一类效果；专门强行写入了重量条件的效果除外",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-07-25",
+      "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "evidence": [
+        {
+          "text": "但是正常来讲 寻路不可能受重量影响 如果他受重量影响的话 只能是就是抢血进去的这种",
+          "t_start": 1642,
+          "t_end": 1653
+        }
+      ],
+      "evidence_sha256": "39b32474ae535e59eaadfa8c3a0367b19ea06e25d3c688de8e675696711d848b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "27:22 主播听完官方介绍后插话：官方说便携传送带受重量影响，但寻路正常不可能受重量影响，要受影响只能是「抢血进去」。「抢血」按读音和上下文是「强写」的听写错字。原候选漏掉了这个例外，已补进命题和条件。库内没有同一结论。 提交前自查：后半句的主语写大了。「一个效果如果受重量影响，只能是另外把重量条件强行写了进去」会被读成所有效果，而推动、传送这类效果本来就有重量限制（同场节目介绍珊比三技能：「低于一定重量的未被阻挡的敌人」才会被传送带传送）。原话[27:22]「寻路不可能受重量影响 如果他受重量影响的话 只能是就是抢血进去的这种」，说的是寻路；「他」应是指节目刚介绍过的珊比三技能传送带，主播[25:34]猜它是设置临时路径点、改寻路的效果；后来[1:11:20]又改说它「不单纯是一个改写寻路目标的一个东西」，更像传送。 交审前依据检查：引文截掉了「但是正常来讲」，结论和条件里的「正常情况下」没有依据；条件里的「推拉」在引文和佐证里都看不到。 提交前自查：限制里「凭……说的」没有原话依据，改成只写没有当场实测。",
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "不单纯是一个改写寻路目标的一个东西 它更像是一个和寻路独立的类似于传送的东西 所以才有一个速度指数 这个传送带有传送的速度",
+          "t_start": 4280,
+          "t_end": 4296
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog15_017",
+      "batch": "20261226_backlog15",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "local_id": "c01",
+      "claim": "诱导过程中不会更新寻路地图：诱导开始之后才放下的障碍物，被诱导的敌人不会理会，不会因为多了这个障碍物而绕路。",
+      "subject": "被诱导的敌人",
+      "condition": "障碍物在诱导开始之后才放下；诱导开始之前就有的障碍物，被诱导的敌人仍会避开",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-07-25",
+      "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "evidence": [
+        {
+          "text": "但是如果是你是诱导的话 那他这个在诱导过程中是不会更新地图的",
+          "t_start": 1981,
+          "t_end": 1994
+        },
+        {
+          "text": "也就是在先诱导之后 你再放一个障碍物 他不会管这个障碍物 他不会因为多了一个障碍物绕着走",
+          "t_start": 1994,
+          "t_end": 2004
+        }
+      ],
+      "evidence_sha256": "7c2372fb5401c0debed7762e857858631873f13f0e2b5ef7646d78a9e3b5739f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接陈述，前后语境是官方节目间隙的机制讲解，不是旁白。2026-07-12 录播 BV1g3NC6pEFt_p1 55:14–55:46 用实战例子讲过同一规则，并说明诱导那一帧之前已有的障碍物仍要避开，据此补了条件。qq_expansion:w001718:c01（隔箱放猫后撤箱，敌人仍会绕路）是同一原理的反方向，本条的「后放障碍物」情形库里没有。",
+      "corroboration": [
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "source_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+          "recorded_at": "2026-07-13",
+          "text": "如果诱导的话 也得就是避开这个障碍物的",
+          "t_start": 3314,
+          "t_end": 3326
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "source_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+          "recorded_at": "2026-07-13",
+          "text": "诱导的时候已经确定寻路地图了",
+          "t_start": 3336,
+          "t_end": 3346
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "source_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+          "recorded_at": "2026-07-13",
+          "text": "以此为基础生成的寻路地图 那么后续不会再更新",
+          "t_start": 3346,
+          "t_end": 3358
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog15_022",
+      "batch": "20261226_backlog15",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "local_id": "c02",
+      "claim": "用诱导控制敌人时，敌人如果要抬手攻击干员，仍然会停下来攻击，不会被强制继续往诱导的目标点走。",
+      "subject": "被诱导的敌人",
+      "condition": "敌人在诱导期间抬手攻击干员",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-07-25",
+      "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "evidence": [
+        {
+          "text": "你用诱导去控制一个怪的话 这个怪也不会 就是如果他要抬起抬手A你干员的话 他还是会停下来对吧 他不会说强制的",
+          "t_start": 4366,
+          "t_end": 4379
+        },
+        {
+          "text": "必须要在不需要往你那个诱导的目标点上 那边去走",
+          "t_start": 4379,
+          "t_end": 4393
+        }
+      ],
+      "evidence_sha256": "eee3a4abb417f2269f00fbabecf2abef97f8818b3c04dd524830e3a6ca5e9480",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接陈述，并以「抬手期间不会寻路」作依据。库内 vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_110:c01 只讲了技能状态下不寻路、诱导拉不动；qq_expansion:w001356:c03 只讲抬手时不在寻路状态，都没有讲诱导期间抬手攻击会怎样。 交审前依据检查：结论前半句「用诱导控制敌人时」不在引文里，原话就在同一行开头，应延长引文。",
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "抬手期间不会寻路的",
+          "t_start": 4353,
+          "t_end": 4360
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog15_025",
+      "batch": "20261226_backlog15",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "local_id": "c01",
+      "claim": "我方干员造成的侵蚀损伤爆发时，敌人立刻减少120点防御力（直接加算）；这次爆发持续8秒。",
+      "subject": "我方干员造成的侵蚀损伤的爆发效果",
+      "condition": "敌人的侵蚀损伤爆发时；8秒是没有被珊比缩短时的时长",
+      "scope": "universal",
+      "category": "状态效果",
+      "recorded_at": "2026-07-25",
+      "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "evidence": [
+        {
+          "text": "嗯干员的侵蚀",
+          "t_start": 5411,
+          "t_end": 5422
+        },
+        {
+          "text": "8S持续立刻减少120点防御力 直接加算5000点 无来源元素普通伤害",
+          "t_start": 5422,
+          "t_end": 5442
+        }
+      ],
+      "evidence_sha256": "e3f159f2c2fd6d1480b9dee25c9df72cc67fafe446f94d916151a78436cacb9a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场查资料读出的机制数值，不是官方节目旁白。8秒这一项，2026年10月录播里主播实测计时和估算爆条冷却时用的也是8秒。库内只有敌方侵蚀损伤（河谷祭祈）的数值和减防与伤害的先后，没有我方侵蚀爆发的数值。 提交前自查：「侵蚀损伤爆发持续8秒：敌人立刻减少120点防御力……」用冒号连起来，会读成减防只有8秒。原文[90:22]是「8S持续立刻减少120点防御力 直接加算5000点 无来源元素普通伤害」，「8S持续」和「立刻减少」之间没有断句，定不了减防是8秒后恢复还是一直保留。别场能核实的只有三点：爆条时长8秒（BV1BCpw6cENH_p1 [1:55:53]、p4 [17:56]）；800防的敌人爆条后按「800-120」算（BV1BCpw6cENH_p1 [1:17:29]）；减防在当次伤害之后生效（同场[28:19]）。没有一处讲到8秒后防御是否恢复。另外漏了例外：珊比会缩短爆条时间，8秒是没有被缩短时的数。 第六批退回后按同一标准自查：条件里的出处说明移到限制。 第十批退回后自查：「5000点无来源的元素伤害」是照念资料，主播没有实测，也没有在别处用过，移出结论；120点减防和8秒主播在别的录播里计算时用过，保留。 第十四批退回后自查：引了主播的「8-3.6」，补上主播接着算出并更正的结果。",
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "侵蚀损伤什么效果我也忘了呀 但是以前是有干员 有的查一下元素就行了",
+          "t_start": 5393,
+          "t_end": 5406
+        },
+        {
+          "stem": "BV1BCpw6cENH_p1_42510257112",
+          "source_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+          "recorded_at": "2026-10-06",
+          "text": "然后这个侵蚀损伤会持续八秒钟",
+          "t_start": 6953,
+          "t_end": 6964
+        },
+        {
+          "stem": "BV1BCpw6cENH_p4_42517005027",
+          "source_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+          "recorded_at": "2026-10-06",
+          "text": "爆条8-3.6",
+          "t_start": 1076,
+          "t_end": 1087
+        },
+        {
+          "stem": "BV1BCpw6cENH_p1_42510257112",
+          "source_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+          "recorded_at": "2026-10-06",
+          "text": "这个的话要加800-120",
+          "t_start": 4649,
+          "t_end": 4661
+        },
+        {
+          "stem": "BV1BCpw6cENH_p1_42510257112",
+          "source_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+          "recorded_at": "2026-10-06",
+          "text": "侵蚀是先造成伤害再减防",
+          "t_start": 1699,
+          "t_end": 1711
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p3_42227206884",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p3_42227206884.txt",
+          "recorded_at": "2026-09-26",
+          "text": "侵蚀的这个六星珊比他是大幅的缩减",
+          "t_start": 1736,
+          "t_end": 1749
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p3_42227206884",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p3_42227206884.txt",
+          "recorded_at": "2026-09-26",
+          "text": "暴条持续的",
+          "t_start": 1749,
+          "t_end": 1761
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261226_backlog15_027",
+      "batch": "20261226_backlog15",
+      "stem": "BV1LU3u6DExt_p1_40291598797",
+      "local_id": "c01",
+      "claim": "珊比二技能的强力胶每0.7秒（21帧）对敌人造成一次伤害，每次伤害附带0.5秒的停顿。",
+      "subject": "珊比二技能的强力胶",
+      "condition": "敌人处于强力胶范围内",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-07-25",
+      "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+      "evidence": [
+        {
+          "text": "每0.7秒21帧进行一点时间的停顿",
+          "t_start": 6111,
+          "t_end": 6118
+        },
+        {
+          "text": "嗯他这个是每0.71次伤害 每次造成0.5S的停顿",
+          "t_start": 6377,
+          "t_end": 6391
+        },
+        {
+          "text": "每0.7秒一次 造成0.5S的停顿",
+          "t_start": 6391,
+          "t_end": 6403
+        }
+      ],
+      "evidence_sha256": "d07ed9148961be6179d4b94e8f70f918ed4b124098229dee9a483d0d1e04c3b6",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看录屏，先数出六次伤害走一格、4.2秒一格，得0.7秒一次，再试算停顿时长，得0.5秒与录屏速度相符，最后陈述结论。「每0.71次伤害」是「每0.7秒一次伤害」的听写错字，下一句重复了正确说法。上线后的录播 BV1BCpw6cENH_p4 13:17 仍按0.7秒算珊比二技能；2026-08-16 录播 BV1kRbQ6tEG9_p2 38:10–39:04 讲覆盖率时用的也是0.7秒、0.5秒停顿、21帧，但没有点名珊比，只作旁证。合并了024、026的中间结果。 交审前依据检查：「强力胶」在 prts_entities.json 里查不到，限制没有注明来源。 最后一轮检查：数值是上线前按录屏测算。上线后 BV1kRbQ6tEG9_p2（2026-08-16）[38:10]、[39:04] 按同样的0.7秒、0.5秒计算，并在 [45:31] 说停顿实测是16帧、比理论多一帧；那几句没有点名珊比。与本条不冲突，但会影响实际覆盖率，限制里没有。 提交前自查：条件里的出处说明移到限制。 第九批退回后自查：补各技能等级是否相同。 第十四批退回后自查：16帧是由塑心0.2秒停顿的实测推出来的，补上怎么得来。",
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "可以充分发挥珊比二技能",
+          "t_start": 3595,
+          "t_end": 3612
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "开启技能后 强力胶被挤成了一条直线 其中的敌人将会受到持续的物理",
+          "t_start": 3612,
+          "t_end": 3627
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "对敌人造成物理伤害和停顿效果 当然啦强力胶的物理伤害",
+          "t_start": 5825,
+          "t_end": 5844
+        },
+        {
+          "stem": "BV1BCpw6cENH_p4_42517005027",
+          "source_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+          "recorded_at": "2026-10-06",
+          "text": "他是0.7秒可以哎 但是珊比二持续又很短",
+          "t_start": 797,
+          "t_end": 808
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "这个21帧有16帧处于停顿",
+          "t_start": 2290,
+          "t_end": 2300
+        },
+        {
+          "stem": "BV1kRbQ6tEG9_p2_40971603028",
+          "source_file": "transcripts_txt/BV1kRbQ6tEG9_p2_40971603028.txt",
+          "recorded_at": "2026-08-16",
+          "text": "16帧停顿就是停顿比理论多一帧",
+          "t_start": 2731,
+          "t_end": 2744
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-26"
+}

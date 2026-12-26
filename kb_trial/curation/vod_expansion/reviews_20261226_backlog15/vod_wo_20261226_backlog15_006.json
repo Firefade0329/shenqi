@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_006",
+  "stem": "BV1UnNSzSEvF_p2_30628448907",
+  "batch": "20261226_backlog15",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:53:07Z",
+  "source_sha256": "c82e339f0e679602fc779641127e508774f5c9ffb35e0d4457546e17aacfec16",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "本局小鬼还没杀，选手面前的自然紧急节点不能刷，刷掉就没结局了。",
+      "verdict": "reject",
+      "reason": "闸门4：对一局路线的临时判断。先说「好像可以刷」，又说「不能刷…没结局了」，紧接着「不对不对」，1:51:56 又说「刷成普通」，没有定论。小鬼和结局的关系、是哪个结局都没说；字幕不分说话人，分不出是不是主播说的。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

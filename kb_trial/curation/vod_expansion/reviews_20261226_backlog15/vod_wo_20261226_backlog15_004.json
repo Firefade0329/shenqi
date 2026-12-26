@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_004",
+  "stem": "BV1UnNSzSEvF_p2_30628448907",
+  "batch": "20261226_backlog15",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:53:07Z",
+  "source_sha256": "78feb1e4b1fa6709dcf15559951ade0fea7bcd55668bc25e38ada028d25287ce",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "本局的船没加滚动时算出来是24万血，加上滚动后是31万血。",
+      "verdict": "reject",
+      "reason": "对一局比赛里船的血量估算，不收。滚动层数和算式都没说清，后面 1:33:08 起又说「这个船对吗 不对呀」「这计算器怎么回事」，说话人自己也不认这个数。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "解说用计算器估算本局总伤时把狙击神速也算了进去，认为不该算；在发现之前算出的罗总伤是73万。",
+      "verdict": "reject",
+      "reason": "讲计算器怎么勾选、一局的总伤估算，不收。73万是漏算和多算修正之前的数，没有修正后的结果，也没有说狙击神速为什么不该算进去。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

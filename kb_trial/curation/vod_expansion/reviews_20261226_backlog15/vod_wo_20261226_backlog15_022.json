@@ -1,0 +1,55 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_022",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "6c55430df9f2c52a4d31c9f36af850ffbe0f92e73f4ead56390d5264053e77df",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "用诱导控制敌人时，敌人如果要抬手攻击干员，仍然会停下来攻击，不会被强制继续往诱导的目标点走。",
+      "subject": "被诱导的敌人",
+      "condition": "敌人在诱导期间抬手攻击干员",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "你用诱导去控制一个怪的话 这个怪也不会 就是如果他要抬起抬手A你干员的话 他还是会停下来对吧 他不会说强制的",
+          "t_start": 4366,
+          "t_end": 4379
+        },
+        {
+          "text": "必须要在不需要往你那个诱导的目标点上 那边去走",
+          "t_start": 4379,
+          "t_end": 4393
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "text": "抬手期间不会寻路的",
+          "t_start": 4353,
+          "t_end": 4360
+        }
+      ],
+      "reason": "主播直接陈述，并以「抬手期间不会寻路」作依据。库内 vod_expansion:20261226_backlog07:BV1rchxziEgz_p3_31429953938:vod_wo_20261226_backlog07_110:c01 只讲了技能状态下不寻路、诱导拉不动；qq_expansion:w001356:c03 只讲抬手时不在寻路状态，都没有讲诱导期间抬手攻击会怎样。 交审前依据检查：结论前半句「用诱导控制敌人时」不在引文里，原话就在同一行开头，应延长引文。",
+      "limitations": [
+        "主播口头讲解，没有当场实测。",
+        "字幕第二句「必须要在不需要往……」语序混乱，按前一句「不会说强制的」理解。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "怪抬手期间不会寻路。",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w001356:c03（抬手时不移动是因为不在寻路状态）、qq_expansion:w001358:c02（抬手不属于寻路状态）。"
+    }
+  ],
+  "review_note": "保留 1 条，排除 1 条；已看引文前后语境并查重。"
+}

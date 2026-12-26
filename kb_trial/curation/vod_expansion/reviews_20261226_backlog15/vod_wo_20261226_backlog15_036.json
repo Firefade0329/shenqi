@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_036",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "c5d659ffde558febc650598e028f4d9f44ad88f2ac4071a2bc15d552064878fb",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "本源铁卫可以部署在坑上。",
+      "verdict": "reject",
+      "reason": "官方旁白：这句是主播回放珊比介绍时片中的话（23:45 首播的同一段是「珊比是重装中的本源 铁卫……」），不是主播的结论；残句的主语是珊比还是整个本源铁卫分支也看不出来。"
+    }
+  ],
+  "review_note": "保留 0 条，排除 1 条；已看引文前后语境并查重。"
+}

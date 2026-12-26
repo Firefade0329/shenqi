@@ -1,0 +1,72 @@
+{
+  "workorder_id": "vod_wo_20261226_backlog15_017",
+  "batch": "20261226_backlog15",
+  "stem": "BV1LU3u6DExt_p1_40291598797",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-26T02:54:43Z",
+  "source_sha256": "55bab10aa943c961c004998ca1eebcff519792803f32c55fbe06eb6656a6685a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "诱导过程中不会更新寻路地图：诱导开始之后才放下的障碍物，被诱导的敌人不会理会，不会因为多了这个障碍物而绕路。",
+      "subject": "被诱导的敌人",
+      "condition": "障碍物在诱导开始之后才放下；诱导开始之前就有的障碍物，被诱导的敌人仍会避开",
+      "scope": "universal",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "但是如果是你是诱导的话 那他这个在诱导过程中是不会更新地图的",
+          "t_start": 1981,
+          "t_end": 1994
+        },
+        {
+          "text": "也就是在先诱导之后 你再放一个障碍物 他不会管这个障碍物 他不会因为多了一个障碍物绕着走",
+          "t_start": 1994,
+          "t_end": 2004
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "如果诱导的话 也得就是避开这个障碍物的",
+          "t_start": 3314,
+          "t_end": 3326
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "诱导的时候已经确定寻路地图了",
+          "t_start": 3336,
+          "t_end": 3346
+        },
+        {
+          "stem": "BV1g3NC6pEFt_p1_39902972402",
+          "text": "以此为基础生成的寻路地图 那么后续不会再更新",
+          "t_start": 3346,
+          "t_end": 3358
+        }
+      ],
+      "reason": "主播直接陈述，前后语境是官方节目间隙的机制讲解，不是旁白。2026-07-12 录播 BV1g3NC6pEFt_p1 55:14–55:46 用实战例子讲过同一规则，并说明诱导那一帧之前已有的障碍物仍要避开，据此补了条件。qq_expansion:w001718:c01（隔箱放猫后撤箱，敌人仍会绕路）是同一原理的反方向，本条的「后放障碍物」情形库里没有。",
+      "limitations": [
+        "主播在这里是口头讲解，没有当场实测。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "诱导可以不计算障碍物的权重。",
+      "verdict": "reject",
+      "reason": "主播回应「诱导不是要计算障碍物的权重吗」时说「可以不计算啊」，紧接着解释的是诱导过程中不更新地图，即017:c01。单独写成「诱导不计算障碍物权重」是错的：BV1g3NC6pEFt_p1 55:14–55:26 说诱导也得避开已有的障碍物；库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_080:c01、同前缀的 vod_wo_vod_b1_096:c01 也说诱导的可达判定要算寻路距离。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "正常来讲，地图更新之后，先放一个障碍物会让怪绕过障碍物。",
+      "verdict": "reject",
+      "reason": "重复：fc1:寻路-24-12#r1（障碍物等效很长的距离，所以会绕开）和 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c02 已有障碍物让敌人绕路的结论；这里只是拿来和诱导对照。"
+    }
+  ],
+  "review_note": "保留 1 条，排除 2 条；已看引文前后语境并查重。"
+}
