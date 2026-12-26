@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_032",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "347b68df3c4bf354af4086ead8443d9ab8c46999326e472f74c62f3e321b4d64",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "拉狗狼头五帧出现，加上1.3秒的39帧，正好在44帧结束直线段，1.3秒的计时没有问题。",
+   "verdict": "reject",
+   "reason": "「1.3秒的计时没有问题」已并入 037 号 c01；5+39=44 里的帧号没有说明从哪一刻起算（同 023 号 c01），不单独收。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播认为拉狗狼头数据里「每秒加1.9速」的参数肯定有问题。",
+   "verdict": "reject",
+   "reason": "只由距离合不上反推参数有问题，03:56:29 又说「加速度确实是1.9 但是加速度确实不是1.9」，错在哪里没有查明，没有结论。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

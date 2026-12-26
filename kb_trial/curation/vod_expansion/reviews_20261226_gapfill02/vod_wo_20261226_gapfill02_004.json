@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_004",
+ "batch": "20261226_gapfill02",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:05Z",
+ "source_sha256": "9e0041cd57aa906b09bb885396df5b07e7bd136170cf9a696b24d71c3939a33c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "陷阱师的二级拉力按14帧和15帧分别计算，数值差7%；一次位移约0.03，多拉十几次看敌人在第几帧切格子，就能验证二级拉力作用的是14帧还是15帧。",
+   "verdict": "reject",
+   "reason": "连麦时口头设想的验证办法，当时没有做。真正做完的验证在工单 008（六次拉不过来，证明少一帧），结论由那一条收录；「差7%」只是14帧与15帧的比值，没有独立信息。"
+  }
+ ],
+ "review_note": "reject 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

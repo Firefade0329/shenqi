@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_023",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "e517daf45b609aef703ce8314f470c8a3573a6661c11f109ff3743a86c418c5e",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "拉狗狼头是五帧出现，四帧时弹道还没有出生，先前说的四帧出生不对。",
+   "verdict": "pending",
+   "reason": "逐帧看画面，五帧时已有弹道、四帧时没有，有实测。但全程没有说「五帧」从哪一刻起算（开技能、部署还是别的），引文里也看不到是哪个技能，单独收录会被误用。缺：第0帧的定义和对应的技能，需看画面或请主播确认。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "拉狗狼头在44帧第一次拐弯，直线行动的帧数是39或38，取决于五帧出现那一帧有没有移动，主播不能确定。",
+   "verdict": "reject",
+   "reason": "主播不知道出现那一帧有没有移动，38 和 39 没有定下来；44 帧的起点也没有交代。到下播都没有结论。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "拉狗狼头直线飞行1.3秒没有问题，也不是出生点的问题，但是位移量不对。",
+   "verdict": "reject",
+   "reason": "与 037 号 c01 重复（飞满1.3秒，但距离不够），已并入 037 号 c01。其中「不是出生点的问题」后来又动摇：03:27:50 说不排除起点偏移，不能单独收。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 2 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

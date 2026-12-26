@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 2830,
+ "entry_count": 2847,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -889,7 +889,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 2830,
+  "released": 2847,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -900,7 +900,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1442,
+  "vod_expansion_reverified": 1459,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 36,
@@ -918,6 +918,7 @@
    "20261226_backlog14": 14,
    "20261226_backlog15": 5,
    "20261226_gapfill01": 38,
+   "20261226_gapfill02": 17,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1553,6 +1554,32 @@
    "vod_expansion:20261226_gapfill01:BV1g3NC6pEFt_p1_39902972402:vod_wo_20261226_gapfill01_065:c02"
   ],
   "note": "录播轨增量扩展批次 20261226_gapfill01 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261226_gapfill02": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+  "manifest_status": "approved",
+  "appended": 17,
+  "entry_ids": [
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02",
+   "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261226_gapfill02 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -212396,6 +212423,3453 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill01/vod_wo_20261226_gapfill01_065.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill01.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01",
+   "claim": "拉力在这一帧的大小乘以一帧的时间（1/30秒），就是这一帧给敌人增加的速度。",
+   "subject": "拉力每帧提供的速度",
+   "condition": "敌人处于失衡、受拉力作用时；拉力的大小指按拉力公式算出的数值，不是力度等级；这一步不含每帧另外扣掉的摩擦力",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "一力度乘一帧的时间是他提供的速度 速度乘一帧的时间是他提供的位移",
+       "t_start": 1642,
+       "t_end": 1657,
+       "t_start_upstream": 1642,
+       "t_start_line": 1642,
+       "t_line_label": "27:22"
+      }
+     ],
+     "_upstream_quote": "一力度乘一帧的时间是他提供的速度 速度乘一帧的时间是他提供的位移"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "这个概念在拉力上的话 它是力乘以一帧的时间 产生这一帧的加速 这一帧的速度变化量",
+       "t_start": 3007,
+       "t_end": 3018,
+       "t_start_upstream": 3007,
+       "t_start_line": 3007,
+       "t_line_label": "50:07"
+      }
+     ],
+     "_upstream_quote": "这个概念在拉力上的话 它是力乘以一帧的时间 产生这一帧的加速 这一帧的速度变化量"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "拉力是初始是19.8",
+       "t_start": 1338,
+       "t_end": 1349,
+       "t_start_upstream": 1338,
+       "t_start_line": 1338,
+       "t_line_label": "22:18"
+      }
+     ],
+     "_upstream_quote": "拉力是初始是19.8"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "拉的话 它会随着位移衰减力度的",
+       "t_start": 1780,
+       "t_end": 1791,
+       "t_start_upstream": 1780,
+       "t_start_line": 1780,
+       "t_line_label": "29:40"
+      }
+     ],
+     "_upstream_quote": "拉的话 它会随着位移衰减力度的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_001:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "因为你是先算摩擦力的",
+       "t_start": 1073,
+       "t_end": 1085,
+       "t_start_upstream": 1073,
+       "t_start_line": 1073,
+       "t_line_label": "17:53"
+      }
+     ],
+     "_upstream_quote": "因为你是先算摩擦力的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_001",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播纠正连麦者的算表时给出的换算，2026-09-12 的录播里主播独自又讲了一遍同样的规则，能确认是主播的结论。候选后半句「速度乘一帧时间等于位移」与 fc1:位移-7-4#r2、qq_expansion:w001468:c02 重复，已去掉，只留「力度乘一帧时间等于速度变化量」。 提交前自查：「10力度」会被读成力度等级（有效力量等级）。原话里这个数是拉力公式算出来的大小，[22:18]说「拉力是初始是19.8」，[29:40]说「拉的话 它会随着位移衰减力度的」，不是等级，也不是固定值。 交审前依据检查：「大小为10、一帧增加0.333」只在佐证里，佐证同属本场，改放引文；「按拉力公式算出，不是力度等级」是解释口径，移到条件。 第十四批退回后自查：「大小为10、一帧增加0.333」后面几句说法不一（一秒0.333、一帧0.0333），是多人边算边说，例子移出结论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播纠正连麦者的算表时给出的换算，2026-09-12 的录播里主播独自又讲了一遍同样的规则，能确认是主播的结论。候选后半句「速度乘一帧时间等于位移」与 fc1:位移-7-4#r2、qq_expansion:w001468:c02 重复，已去掉，只留「力度乘一帧时间等于速度变化量」。 提交前自查：「10力度」会被读成力度等级（有效力量等级）。原话里这个数是拉力公式算出来的大小，[22:18]说「拉力是初始是19.8」，[29:40]说「拉的话 它会随着位移衰减力度的」，不是等级，也不是固定值。 交审前依据检查：「大小为10、一帧增加0.333」只在佐证里，佐证同属本场，改放引文；「按拉力公式算出，不是力度等级」是解释口径，移到条件。 第十四批退回后自查：「大小为10、一帧增加0.333」后面几句说法不一（一秒0.333、一帧0.0333），是多人边算边说，例子移出结论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03",
+   "claim": "琳琅诗怀雅三技能的推力，每枚弹道提供的速度是固定的，总共提供的速度只看命中的弹道数量，和命中先后无关，也不像拉力那样随位移衰减。",
+   "subject": "琳琅诗怀雅三技能的推力",
+   "condition": "多枚弹道先后命中同一敌人时；只算推力提供的速度，不含摩擦力的扣减",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "就它提供的速度变化量会变少 但是施怀雅不会",
+       "t_start": 1804,
+       "t_end": 1813,
+       "t_start_upstream": 1804,
+       "t_start_line": 1804,
+       "t_line_label": "30:04"
+      },
+      {
+       "text": "施怀雅假设说他一枚弹道是提供一的速度 十枚弹道提供十 无论命中先后 他都是提供十的速度对吧",
+       "t_start": 1813,
+       "t_end": 1831,
+       "t_start_upstream": 1813,
+       "t_start_line": 1813,
+       "t_line_label": "30:13"
+      },
+      {
+       "text": "拉的话 它会随着位移衰减力度的 推又不呃施怀雅又不会",
+       "t_start": 1780,
+       "t_end": 1791,
+       "t_start_upstream": 1780,
+       "t_start_line": 1780,
+       "t_line_label": "29:40"
+      }
+     ],
+     "_upstream_quote": "就它提供的速度变化量会变少 但是施怀雅不会"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+     "bvid_stem": "BV1yaFXz3EYN_p1_35969370675",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "如果你说定位上就比较像推拉的话 那我觉得就是施怀雅三了",
+       "t_start": 13721,
+       "t_end": 13732,
+       "t_start_upstream": 13721,
+       "t_start_line": 13721,
+       "t_line_label": "03:48:41"
+      }
+     ],
+     "_upstream_quote": "如果你说定位上就比较像推拉的话 那我觉得就是施怀雅三了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_002:c03#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt",
+     "bvid_stem": "BV1hL8SznEag_p1_31409504545",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "特种我靠琳琅施怀雅行",
+       "t_start": 3642,
+       "t_end": 3649,
+       "t_start_upstream": 3642,
+       "t_start_line": 3642,
+       "t_line_label": "01:00:42"
+      }
+     ],
+     "_upstream_quote": "特种我靠琳琅施怀雅行"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1yaFXz3EYN_p1_35969370675.txt",
+    "transcripts_txt/BV1hL8SznEag_p1_31409504545.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_002",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_002",
+    "trial_rule_idx": "c03",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "前后是主播在对比拉力和诗怀雅的推力，讲解一方是主播，对方只应「哦对」。「一」「十」是举例的假设值，没有写进命题。「施怀雅」是「诗怀雅」的听写错字；带推力的是琳琅诗怀雅三技能，用另两场录播佐证。 交审前依据检查：「不像拉力那样随位移衰减」的原话只在佐证里，且同一行后面正好说到诗怀雅；补进引文并向后延长。 跨录播核对：「只看命中的弹道数量」会被读成等于发射的弹道数。库内 qq_expansion:w000563:c02 实测9枚弹道打出10次命中，因为第一枚碰撞后没有消耗、又命中一次；该按命中次数算。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "前后是主播在对比拉力和诗怀雅的推力，讲解一方是主播，对方只应「哦对」。「一」「十」是举例的假设值，没有写进命题。「施怀雅」是「诗怀雅」的听写错字；带推力的是琳琅诗怀雅三技能，用另两场录播佐证。 交审前依据检查：「不像拉力那样随位移衰减」的原话只在佐证里，且同一行后面正好说到诗怀雅；补进引文并向后延长。 跨录播核对：「只看命中的弹道数量」会被读成等于发射的弹道数。库内 qq_expansion:w000563:c02 实测9枚弹道打出10次命中，因为第一枚碰撞后没有消耗、又命中一次；该按命中次数算。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01",
+   "claim": "有效力量等级为负二时，推一次的位移是：有弹道的推0.11825格，无弹道的推0.08492格。",
+   "subject": "有效力量等级负二的推力",
+   "condition": "有效力量等级（力度减重量）为负二，单独推一次",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "你这个位移算的多少 我也是有弹道是0.11825 无弹道是0.08492 没啥问题",
+       "t_start": 1719,
+       "t_end": 1736,
+       "t_start_upstream": 1719,
+       "t_start_line": 1719,
+       "t_line_label": "28:39"
+      },
+      {
+       "text": "这个是二力度的推 这哦对二力度的推",
+       "t_start": 1701,
+       "t_end": 1719,
+       "t_start_upstream": 1701,
+       "t_start_line": 1701,
+       "t_line_label": "28:21"
+      }
+     ],
+     "_upstream_quote": "你这个位移算的多少 我也是有弹道是0.11825 无弹道是0.08492 没啥问题"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "V1是有弹道和无弹道两种",
+       "t_start": 1701,
+       "t_end": 1719,
+       "t_start_upstream": 1701,
+       "t_start_line": 1701,
+       "t_line_label": "28:21"
+      }
+     ],
+     "_upstream_quote": "V1是有弹道和无弹道两种"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+       "t_start": 4610,
+       "t_end": 4623,
+       "t_start_upstream": 4610,
+       "t_start_line": 4610,
+       "t_line_label": "01:16:50"
+      }
+     ],
+     "_upstream_quote": "我们可以得到这个力度减重量 得到这个有效力量等级"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+       "t_start": 2847,
+       "t_end": 2865,
+       "t_start_upstream": 2847,
+       "t_start_line": 2847,
+       "t_line_label": "47:27"
+      }
+     ],
+     "_upstream_quote": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后的话一级的推力是0.4403",
+       "t_start": 506,
+       "t_end": 520,
+       "t_start_upstream": 506,
+       "t_start_line": 506,
+       "t_line_label": "08:26"
+      }
+     ],
+     "_upstream_quote": "然后的话一级的推力是0.4403"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "因为如果把拉的有效力度等级换成二",
+       "t_start": 531,
+       "t_end": 543,
+       "t_start_upstream": 531,
+       "t_start_line": 531,
+       "t_line_label": "08:51"
+      }
+     ],
+     "_upstream_quote": "因为如果把拉的有效力度等级换成二"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt",
+     "bvid_stem": "BV1aTeV6yENP_p4_41898281814",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "而推可以位移0.11825",
+       "t_start": 543,
+       "t_end": 563,
+       "t_start_upstream": 543,
+       "t_start_line": 543,
+       "t_line_label": "09:03"
+      }
+     ],
+     "_upstream_quote": "而推可以位移0.11825"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_003:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们用温蒂一次只能推0.11825格",
+       "t_start": 2434,
+       "t_end": 2464,
+       "t_start_upstream": 2434,
+       "t_start_line": 2434,
+       "t_line_label": "40:34"
+      }
+     ],
+     "_upstream_quote": "我们用温蒂一次只能推0.11825格"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+    "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+    "transcripts_txt/BV1aTeV6yENP_p4_41898281814.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_003",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_003",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "两边的计算表对上，主播说「没啥问题」；0.11825 主播后来在两场录播里又独自说过。用初速度1、每帧摩擦0.1635、低于0.1归零验算：有弹道3.5475/30=0.11825，无弹道少第一帧、2.5475/30=0.08492，两个数都对得上。字幕的「二力度」漏了「负」：主播说一级的推是0.4403，比0.11825大得多，所以这里只能是负二；同一主播在 BV1aTeV6yENP_p3 说的是「一负二」。 交审前依据检查：引文只有两个数字，没有「推」「位移」；同场原文有，延长引文并补一条。 漏段第一批退回后自查：「不适用于撞墙、被阻挡」写明依据，没有出处的改成主播没有说明。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "两边的计算表对上，主播说「没啥问题」；0.11825 主播后来在两场录播里又独自说过。用初速度1、每帧摩擦0.1635、低于0.1归零验算：有弹道3.5475/30=0.11825，无弹道少第一帧、2.5475/30=0.08492，两个数都对得上。字幕的「二力度」漏了「负」：主播说一级的推是0.4403，比0.11825大得多，所以这里只能是负二；同一主播在 BV1aTeV6yENP_p3 说的是「一负二」。 交审前依据检查：引文只有两个数字，没有「推」「位移」；同场原文有，延长引文并补一条。 漏段第一批退回后自查：「不适用于撞墙、被阻挡」写明依据，没有出处的改成主播没有说明。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_003.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01",
+   "claim": "有效力量等级为负二的拉力，每一帧约造成2/900格的位移；不计衰减时，14帧约0.031格（28/900），15帧约0.033格（30/900）。",
+   "subject": "有效力量等级负二的拉力",
+   "condition": "有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间；弹道结束时敌人剩余的速度不足以继续失衡；粗算，没有计入拉力随位移的衰减",
+   "scope": "universal",
+   "category": "位移",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "拉力一帧可以造成二比九败的位移对吧",
+       "t_start": 2037,
+       "t_end": 2045,
+       "t_start_upstream": 2037,
+       "t_start_line": 2037,
+       "t_line_label": "33:57"
+      },
+      {
+       "text": "30比900是这个数 然后28比900是这个数",
+       "t_start": 2098,
+       "t_end": 2107,
+       "t_start_upstream": 2098,
+       "t_start_line": 2098,
+       "t_line_label": "34:58"
+      },
+      {
+       "text": "严格来说的话 实际上是动14帧",
+       "t_start": 223,
+       "t_end": 237,
+       "t_start_upstream": 223,
+       "t_start_line": 223,
+       "t_line_label": "03:43"
+      },
+      {
+       "text": "如果一次拉力是持续14帧的话 它是六次拉不过来的 如果一次拉力持续呃15帧的话 六次就可以拉过来",
+       "t_start": 4209,
+       "t_end": 4233,
+       "t_start_upstream": 4209,
+       "t_start_line": 4209,
+       "t_line_label": "01:10:09"
+      },
+      {
+       "text": "六次拉不过来 所以他是少一帧的",
+       "t_start": 4261,
+       "t_end": 4266,
+       "t_start_upstream": 4261,
+       "t_start_line": 4261,
+       "t_line_label": "01:11:01"
+      }
+     ],
+     "_upstream_quote": "拉力一帧可以造成二比九败的位移对吧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "二比900本身就是53帧",
+       "t_start": 3707,
+       "t_end": 3716,
+       "t_start_upstream": 3707,
+       "t_start_line": 3707,
+       "t_line_label": "01:01:47"
+      }
+     ],
+     "_upstream_quote": "二比900本身就是53帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "是因为它的拉力在衰减",
+       "t_start": 3735,
+       "t_end": 3753,
+       "t_start_upstream": 3735,
+       "t_start_line": 3735,
+       "t_line_label": "01:02:15"
+      }
+     ],
+     "_upstream_quote": "是因为它的拉力在衰减"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "它移动毕竟只有0.03格 想要严格去分析 它到底是0.03还是0.033",
+       "t_start": 3994,
+       "t_end": 4042,
+       "t_start_upstream": 3994,
+       "t_start_line": 3994,
+       "t_line_label": "01:06:34"
+      }
+     ],
+     "_upstream_quote": "它移动毕竟只有0.03格 想要严格去分析 它到底是0.03还是0.033"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "因为二级的力度 他提供的这个拉力是二二",
+       "t_start": 2598,
+       "t_end": 2613,
+       "t_start_upstream": 2598,
+       "t_start_line": 2598,
+       "t_line_label": "43:18"
+      }
+     ],
+     "_upstream_quote": "因为二级的力度 他提供的这个拉力是二二"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+       "t_start": 4610,
+       "t_end": 4623,
+       "t_start_upstream": 4610,
+       "t_start_line": 4610,
+       "t_line_label": "01:16:50"
+      }
+     ],
+     "_upstream_quote": "我们可以得到这个力度减重量 得到这个有效力量等级"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+       "t_start": 2847,
+       "t_end": 2865,
+       "t_start_upstream": 2847,
+       "t_start_line": 2847,
+       "t_line_label": "47:27"
+      }
+     ],
+     "_upstream_quote": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "然后用那个二级的拉力多拉几次 然后就可以去验证了",
+       "t_start": 1894,
+       "t_end": 1909,
+       "t_start_upstream": 1894,
+       "t_start_line": 1894,
+       "t_line_label": "31:34"
+      }
+     ],
+     "_upstream_quote": "然后用那个二级的拉力多拉几次 然后就可以去验证了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次",
+       "t_start": 2865,
+       "t_end": 2879,
+       "t_start_upstream": 2865,
+       "t_start_line": 2865,
+       "t_line_label": "47:45"
+      }
+     ],
+     "_upstream_quote": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "除非那个弹道结束的时候 速度还十分充足",
+       "t_start": 2847,
+       "t_end": 2865,
+       "t_start_upstream": 2847,
+       "t_start_line": 2847,
+       "t_line_label": "47:27"
+      }
+     ],
+     "_upstream_quote": "除非那个弹道结束的时候 速度还十分充足"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "否则最大持持续时间改为0.5秒",
+       "t_start": 3764,
+       "t_end": 3780,
+       "t_start_upstream": 3764,
+       "t_start_line": 3764,
+       "t_line_label": "01:02:44"
+      }
+     ],
+     "_upstream_quote": "否则最大持持续时间改为0.5秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration11",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "是我那篇文章就是水月定时拉",
+       "t_start": 4130,
+       "t_end": 4150,
+       "t_start_upstream": 4130,
+       "t_start_line": 4130,
+       "t_line_label": "01:08:50"
+      }
+     ],
+     "_upstream_quote": "是我那篇文章就是水月定时拉"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration12",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "定时拉属于不做持续时间判断的机制",
+       "t_start": 4150,
+       "t_end": 4157,
+       "t_start_upstream": 4150,
+       "t_start_line": 4150,
+       "t_line_label": "01:09:10"
+      }
+     ],
+     "_upstream_quote": "定时拉属于不做持续时间判断的机制"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_005:c01#corroboration13",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度",
+       "t_start": 4194,
+       "t_end": 4206,
+       "t_start_upstream": 4194,
+       "t_start_line": 4194,
+       "t_line_label": "01:09:54"
+      }
+     ],
+     "_upstream_quote": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_005",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_005",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「二比九败」是「二比九百」的听写错字，连麦者下线后主播在 01:01:47 独自说「二比900」。与规则吻合：力2、一帧提供2/30的速度，再乘1/30秒得2/900格；这个速度小于每帧摩擦0.1635，下一帧先归零再重新施力，所以每帧位移不累积。候选里「0.5格相当于225帧」只是除法，没有保留。 提交前自查：14帧和15帧两个数并列，没有说实际该用哪个。主播拿这两个数去实测，[01:11:01]的结论是「他是少一帧的」（同批008/c01）；BV1aTeV6yENP_p3 [47:45]也说定义为14帧而不是15帧。数值复算无误：2/30÷30=2/900，14帧0.0311，15帧0.0333。「负二」成立：这里每帧2/900对应拉力大小为2，同场[31:34]、[31:49]主播说的就是「二级」。 交审前依据检查：「实际移动的是14帧」引文里没有；同场[223秒]主播直接说「实际上是动14帧」。14帧/15帧与28/900、30/900的对应也补引文。「少一帧」有前提（弹道结束时速度不充足），本卡条件漏写，与008/c01不一致。 最后一轮检查：结论末句「实际移动的是14帧」就是同批 008/c01 的整条结论，去掉这半句，在限制里指过去。其余数字复算无误：2/900×14＝0.0311，×15＝0.0333。 跨录播核对：14帧、15帧的数会被套到所有拉人技能上；库内 qq_expansion:w000618:c02 说水月第13帧就强停位移，不属于常规拉力。 第九批退回后自查：「不适用于水月」原来只在限制里，写进条件；主播举的例子不只水月，改成「定时拉」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「二比九败」是「二比九百」的听写错字，连麦者下线后主播在 01:01:47 独自说「二比900」。与规则吻合：力2、一帧提供2/30的速度，再乘1/30秒得2/900格；这个速度小于每帧摩擦0.1635，下一帧先归零再重新施力，所以每帧位移不累积。候选里「0.5格相当于225帧」只是除法，没有保留。 提交前自查：14帧和15帧两个数并列，没有说实际该用哪个。主播拿这两个数去实测，[01:11:01]的结论是「他是少一帧的」（同批008/c01）；BV1aTeV6yENP_p3 [47:45]也说定义为14帧而不是15帧。数值复算无误：2/30÷30=2/900，14帧0.0311，15帧0.0333。「负二」成立：这里每帧2/900对应拉力大小为2，同场[31:34]、[31:49]主播说的就是「二级」。 交审前依据检查：「实际移动的是14帧」引文里没有；同场[223秒]主播直接说「实际上是动14帧」。14帧/15帧与28/900、30/900的对应也补引文。「少一帧」有前提（弹道结束时速度不充足），本卡条件漏写，与008/c01不一致。 最后一轮检查：结论末句「实际移动的是14帧」就是同批 008/c01 的整条结论，去掉这半句，在限制里指过去。其余数字复算无误：2/900×14＝0.0311，×15＝0.0333。 跨录播核对：14帧、15帧的数会被套到所有拉人技能上；库内 qq_expansion:w000618:c02 说水月第13帧就强停位移，不属于常规拉力。 第九批退回后自查：「不适用于水月」原来只在限制里，写进条件；主播举的例子不只水月，改成「定时拉」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_005.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01",
+   "claim": "有效力量等级为负二的拉力，拉力弹道有15帧，但最后一帧弹道直接结束，敌人实际只移动14帧，比15帧少一帧。",
+   "subject": "有效力量等级负二的拉力",
+   "condition": "有效力量等级（力度减重量）为负二的常规拉力，不是定时拉（例如水月带模组时的拉力）；拉满持续时间（这一档最多0.5秒）；弹道结束时敌人剩余的速度不足以继续失衡",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "如果一次拉力是持续14帧的话 它是六次拉不过来的 如果一次拉力持续呃15帧的话 六次就可以拉过来",
+       "t_start": 4209,
+       "t_end": 4233,
+       "t_start_upstream": 4209,
+       "t_start_line": 4209,
+       "t_line_label": "01:10:09"
+      },
+      {
+       "text": "你看他仍然没有拉过来 这就证明他其实是少一阵的",
+       "t_start": 4250,
+       "t_end": 4261,
+       "t_start_upstream": 4250,
+       "t_start_line": 4250,
+       "t_line_label": "01:10:50"
+      },
+      {
+       "text": "六次拉不过来 所以他是少一帧的",
+       "t_start": 4261,
+       "t_end": 4266,
+       "t_start_upstream": 4261,
+       "t_start_line": 4261,
+       "t_line_label": "01:11:01"
+      },
+      {
+       "text": "严格来说的话 实际上是动14帧",
+       "t_start": 223,
+       "t_end": 237,
+       "t_start_upstream": 223,
+       "t_start_line": 223,
+       "t_line_label": "03:43"
+      },
+      {
+       "text": "这是因为最后一帧实际上拉力是有15帧 但是最后一帧直接结束套索弹道",
+       "t_start": 237,
+       "t_end": 249,
+       "t_start_upstream": 237,
+       "t_start_line": 237,
+       "t_line_label": "03:57"
+      }
+     ],
+     "_upstream_quote": "如果一次拉力是持续14帧的话 它是六次拉不过来的 如果一次拉力持续呃15帧的话 六次就可以拉过来"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "超过这个格子0.195",
+       "t_start": 4179,
+       "t_end": 4201,
+       "t_start_upstream": 4179,
+       "t_start_line": 4179,
+       "t_line_label": "01:09:39"
+      }
+     ],
+     "_upstream_quote": "超过这个格子0.195"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "否则最大持持续时间改为0.5秒",
+       "t_start": 3764,
+       "t_end": 3780,
+       "t_start_upstream": 3764,
+       "t_start_line": 3764,
+       "t_line_label": "01:02:44"
+      }
+     ],
+     "_upstream_quote": "否则最大持持续时间改为0.5秒"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "bvid_stem": "BV1qReG6XE6W_p1_41897493495",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "我们可以得到这个力度减重量 得到这个有效力量等级",
+       "t_start": 4610,
+       "t_end": 4623,
+       "t_start_upstream": 4610,
+       "t_start_line": 4610,
+       "t_line_label": "01:16:50"
+      }
+     ],
+     "_upstream_quote": "我们可以得到这个力度减重量 得到这个有效力量等级"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算",
+       "t_start": 2847,
+       "t_end": 2865,
+       "t_start_upstream": 2847,
+       "t_start_line": 2847,
+       "t_line_label": "47:27"
+      }
+     ],
+     "_upstream_quote": "计算二吉利或者是计算一负二 吉利或者一级利的时候 往往按照持续时间少一帧计算"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "除非那个弹道结束的时候 速度还十分充足",
+       "t_start": 2847,
+       "t_end": 2865,
+       "t_start_upstream": 2847,
+       "t_start_line": 2847,
+       "t_line_label": "47:27"
+      }
+     ],
+     "_upstream_quote": "除非那个弹道结束的时候 速度还十分充足"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次",
+       "t_start": 2865,
+       "t_end": 2879,
+       "t_start_upstream": 2865,
+       "t_start_line": 2865,
+       "t_line_label": "47:45"
+      }
+     ],
+     "_upstream_quote": "比如说二激励失衡时间 我们一般定义为14帧 而不是15帧 会位移14帧次"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "就是二级会不会出现这个情况 二级它不是14帧和15帧",
+       "t_start": 1909,
+       "t_end": 1923,
+       "t_start_upstream": 1909,
+       "t_start_line": 1909,
+       "t_line_label": "31:49"
+      }
+     ],
+     "_upstream_quote": "就是二级会不会出现这个情况 二级它不是14帧和15帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "然后如果按照14帧次算的话 是要比这个小的 实际上位移只有0.03格左右 没有这个没有这个0.032",
+       "t_start": 2907,
+       "t_end": 2922,
+       "t_start_upstream": 2907,
+       "t_start_line": 2907,
+       "t_line_label": "48:27"
+      }
+     ],
+     "_upstream_quote": "然后如果按照14帧次算的话 是要比这个小的 实际上位移只有0.03格左右 没有这个没有这个0.032"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "是我那篇文章就是水月定时拉",
+       "t_start": 4130,
+       "t_end": 4150,
+       "t_start_upstream": 4130,
+       "t_start_line": 4130,
+       "t_line_label": "01:08:50"
+      }
+     ],
+     "_upstream_quote": "是我那篇文章就是水月定时拉"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "定时拉属于不做持续时间判断的机制",
+       "t_start": 4150,
+       "t_end": 4157,
+       "t_start_upstream": 4150,
+       "t_start_line": 4150,
+       "t_line_label": "01:09:10"
+      }
+     ],
+     "_upstream_quote": "定时拉属于不做持续时间判断的机制"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_008:c01#corroboration11",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "bvid_stem": "BV1aTeV6yENP_p3_41898217443",
+     "recorded_at": "2026-09-15",
+     "quotes": [
+      {
+       "text": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度",
+       "t_start": 4194,
+       "t_end": 4206,
+       "t_start_upstream": 4194,
+       "t_start_line": 4194,
+       "t_line_label": "01:09:54"
+      }
+     ],
+     "_upstream_quote": "位移13帧次或者位移28帧次定时拉 有一个更加特殊的一点 就是它的弹道结束的时候会强制清空速度"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+    "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_008",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_008",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播把敌人推到超出格子边界约0.195格处，连拉六次仍没拉回来。按每帧2/900格算，六次14帧共0.187格，不够；六次15帧共0.2格，够；数值能分辨两种情况。2026-09 的录播给出同样结论和例外（弹道结束时速度仍充足就不少这一帧）。库内没有这一条。 提交前自查：结论与原话一致。但「六次拉不过来」这个实测的余量很小，限制里没有写：判断用的是不计衰减的0.0333格/次，六次0.2格，刚好超过所需的0.195格；主播在 BV1aTeV6yENP_p3 [48:27] 说按15帧计入衰减的数是0.032，六次只有0.192格，同样拉不过来。所以14帧主要靠主播对结算过程的说明支撑，不能说是被这一次实测单独证明的。另外同场[31:49]主播说的就是「二级」，可补作等级的依据。 交审前依据检查：「弹道最多持续0.5秒（15帧）」只在佐证里，其中0.5秒来自另一场录播；15帧和「最后一帧直接结束弹道」本场有原话，补进引文，0.5秒移到条件。 跨录播核对：「实际只移动14帧」会被套到所有拉人技能上；库内 qq_expansion:w000618:c02 说水月第13帧就强停位移，不属于常规拉力。 第九批退回后自查：「不适用于水月」原来只在限制里，写进条件；主播举的例子不只水月，改成「定时拉」。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播把敌人推到超出格子边界约0.195格处，连拉六次仍没拉回来。按每帧2/900格算，六次14帧共0.187格，不够；六次15帧共0.2格，够；数值能分辨两种情况。2026-09 的录播给出同样结论和例外（弹道结束时速度仍充足就不少这一帧）。库内没有这一条。 提交前自查：结论与原话一致。但「六次拉不过来」这个实测的余量很小，限制里没有写：判断用的是不计衰减的0.0333格/次，六次0.2格，刚好超过所需的0.195格；主播在 BV1aTeV6yENP_p3 [48:27] 说按15帧计入衰减的数是0.032，六次只有0.192格，同样拉不过来。所以14帧主要靠主播对结算过程的说明支撑，不能说是被这一次实测单独证明的。另外同场[31:49]主播说的就是「二级」，可补作等级的依据。 交审前依据检查：「弹道最多持续0.5秒（15帧）」只在佐证里，其中0.5秒来自另一场录播；15帧和「最后一帧直接结束弹道」本场有原话，补进引文，0.5秒移到条件。 跨录播核对：「实际只移动14帧」会被套到所有拉人技能上；库内 qq_expansion:w000618:c02 说水月第13帧就强停位移，不属于常规拉力。 第九批退回后自查：「不适用于水月」原来只在限制里，写进条件；主播举的例子不只水月，改成「定时拉」。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01",
+   "claim": "直指敌人的普通弹道（如安洁莉娜的弹道）从弹道发射点出来后，每一帧都沿直线飞向锁定的敌人当前所在的位置。",
+   "subject": "直指敌人的普通弹道",
+   "condition": "不含会弧线转弯的弹道和抛物线弹道",
+   "scope": "universal",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这个弹道发射点出的弹道 每帧都会直线前往自己锁定的敌人",
+       "t_start": 4465,
+       "t_end": 4485,
+       "t_start_upstream": 4465,
+       "t_start_line": 4465,
+       "t_line_label": "01:14:25"
+      },
+      {
+       "text": "它每帧都是直接直线的连线指向敌人的",
+       "t_start": 4733,
+       "t_end": 4747,
+       "t_start_upstream": 4733,
+       "t_start_line": 4733,
+       "t_line_label": "01:18:53"
+      }
+     ],
+     "_upstream_quote": "这个弹道发射点出的弹道 每帧都会直线前往自己锁定的敌人"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯我们只讲最简单最普通这一种啊",
+       "t_start": 4435,
+       "t_end": 4465,
+       "t_start_upstream": 4435,
+       "t_start_line": 4435,
+       "t_line_label": "01:13:55"
+      }
+     ],
+     "_upstream_quote": "嗯我们只讲最简单最普通这一种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+     "bvid_stem": "BV1tp8Sz1ELy_p1_31409438863",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+       "t_start": 2245,
+       "t_end": 2263,
+       "t_start_upstream": 2245,
+       "t_start_line": 2245,
+       "t_line_label": "37:25"
+      }
+     ],
+     "_upstream_quote": "杰哥三是单纯的打攻击 停顿失重啊 减减重力"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+       "t_start": 10032,
+       "t_end": 10039,
+       "t_start_upstream": 10032,
+       "t_start_line": 10032,
+       "t_line_label": "02:47:12"
+      }
+     ],
+     "_upstream_quote": "我刚才说的就是安洁莉娜蓝毒这种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "他的弹道有三维坐标 敌人也有三维坐标 直着飞过去",
+       "t_start": 10039,
+       "t_end": 10051,
+       "t_start_upstream": 10039,
+       "t_start_line": 10039,
+       "t_line_label": "02:47:19"
+      }
+     ],
+     "_upstream_quote": "他的弹道有三维坐标 敌人也有三维坐标 直着飞过去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_009",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播对最普通的一类弹道的说明，另一场录播点名安洁莉娜、蓝毒属于这一类。库内 fc1:其他-16-4 只说目标点的偏移，没有说每帧重新指向敌人。 交审前依据检查：引文断在「锁定的敌人」，「当前所在的位置」在下一行；补上「每帧直线连线指向敌人」一句。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播对最普通的一类弹道的说明，另一场录播点名安洁莉娜、蓝毒属于这一类。库内 fc1:其他-16-4 只说目标点的偏移，没有说每帧重新指向敌人。 交审前依据检查：引文断在「锁定的敌人」，「当前所在的位置」在下一行；补上「每帧直线连线指向敌人」一句。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02",
+   "claim": "直指敌人的普通弹道，碰撞半径约0.1格：每帧移动之后，如果敌人的受击点在弹道0.1格以内，就判定命中。",
+   "subject": "直指敌人的普通弹道",
+   "condition": "不含会弧线转弯的弹道和抛物线弹道",
+   "scope": "universal",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "然后它的碰撞半径是0.1",
+       "t_start": 4485,
+       "t_end": 4501,
+       "t_start_upstream": 4485,
+       "t_start_line": 4485,
+       "t_line_label": "01:14:45"
+      },
+      {
+       "text": "就是说如果他每帧移动移动之后 0.1半径之内是有敌人的那个受击点 那么的话他就会判定命中",
+       "t_start": 4501,
+       "t_end": 4514,
+       "t_start_upstream": 4501,
+       "t_start_line": 4501,
+       "t_line_label": "01:15:01"
+      }
+     ],
+     "_upstream_quote": "然后它的碰撞半径是0.1"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯我们只讲最简单最普通这一种啊",
+       "t_start": 4435,
+       "t_end": 4465,
+       "t_start_upstream": 4435,
+       "t_start_line": 4435,
+       "t_line_label": "01:13:55"
+      }
+     ],
+     "_upstream_quote": "嗯我们只讲最简单最普通这一种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "判定是离多近的话会直接命中 大概是0.1格",
+       "t_start": 9920,
+       "t_end": 9937,
+       "t_start_upstream": 9920,
+       "t_start_line": 9920,
+       "t_line_label": "02:45:20"
+      }
+     ],
+     "_upstream_quote": "判定是离多近的话会直接命中 大概是0.1格"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_009:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "杰哥这里有一个0.1 而且是三维空间中的0.1",
+       "t_start": 6029,
+       "t_end": 6037,
+       "t_start_upstream": 6029,
+       "t_start_line": 6029,
+       "t_line_label": "01:40:29"
+      }
+     ],
+     "_upstream_quote": "杰哥这里有一个0.1 而且是三维空间中的0.1"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_009",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_009",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "0.1格的数值两场录播一致。候选还写了半径是三维的：本场说实测是三维，但2026-06-06 的录播里主播改说二维还是三维「没太搞清楚」，所以命题里去掉了。 交审前检查：「后一场」指代不清，写明日期和录播。 跨录播核对：旧限制引的是 01:40:37「这种弹道实测是三维空间中的」，指代不明；前一句 01:40:29 直接点名「杰哥这里有一个0.1 而且是三维空间中的0.1」，更清楚。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "0.1格的数值两场录播一致。候选还写了半径是三维的：本场说实测是三维，但2026-06-06 的录播里主播改说二维还是三维「没太搞清楚」，所以命题里去掉了。 交审前检查：「后一场」指代不清，写明日期和录播。 跨录播核对：旧限制引的是 01:40:37「这种弹道实测是三维空间中的」，指代不明；前一句 01:40:29 直接点名「杰哥这里有一个0.1 而且是三维空间中的0.1」，更清楚。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01",
+   "claim": "直指敌人的普通弹道什么时候命中，除了干员站不站在高台上，还受干员动画骨架的高度和敌人是否浮空影响。",
+   "subject": "直指敌人的普通弹道的命中判定",
+   "condition": "不含会弧线转弯的弹道和抛物线弹道",
+   "scope": "universal",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "然后的话这个就受到干员的 这个动画的骨架高度 包括他站不站在高台上 然后以及敌人的位置 比如说他是否浮空 各种东西影响",
+       "t_start": 4514,
+       "t_end": 4529,
+       "t_start_upstream": 4514,
+       "t_start_line": 4514,
+       "t_line_label": "01:15:14"
+      }
+     ],
+     "_upstream_quote": "然后的话这个就受到干员的 这个动画的骨架高度 包括他站不站在高台上 然后以及敌人的位置 比如说他是否浮空 各种东西影响"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯我们只讲最简单最普通这一种啊",
+       "t_start": 4435,
+       "t_end": 4465,
+       "t_start_upstream": 4435,
+       "t_start_line": 4435,
+       "t_line_label": "01:13:55"
+      }
+     ],
+     "_upstream_quote": "嗯我们只讲最简单最普通这一种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+       "t_start": 10175,
+       "t_end": 10189,
+       "t_start_upstream": 10175,
+       "t_start_line": 10175,
+       "t_line_label": "02:49:35"
+      }
+     ],
+     "_upstream_quote": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_010",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_010",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "紧接碰撞半径的说明，「这个」指上一句的命中判定。高台的影响库内已有（vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_029:c01），这里新增的是动画骨架高度和敌人是否浮空。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "紧接碰撞半径的说明，「这个」指上一句的命中判定。高台的影响库内已有（vod_expansion:20261225_backlog02:BV1VBiNBbEsA_p1_35087188854:vod_wo_20261225_backlog02_029:c01），这里新增的是动画骨架高度和敌人是否浮空。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_010.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03",
+   "claim": "实测得到的干员弹道偏移只对测试时用的那个皮肤有效，换了皮肤就不能沿用。",
+   "subject": "干员的弹道偏移",
+   "condition": "用实测偏移计算弹道命中帧数时",
+   "scope": "universal",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "对换皮肤就不行了 测的一个数据只对一个皮肤有效",
+       "t_start": 4660,
+       "t_end": 4677,
+       "t_start_upstream": 4660,
+       "t_start_line": 4660,
+       "t_line_label": "01:17:40"
+      }
+     ],
+     "_upstream_quote": "对换皮肤就不行了 测的一个数据只对一个皮肤有效"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "然后的话这个就受到干员的 这个动画的骨架高度",
+       "t_start": 4514,
+       "t_end": 4529,
+       "t_start_upstream": 4514,
+       "t_start_line": 4514,
+       "t_line_label": "01:15:14"
+      }
+     ],
+     "_upstream_quote": "然后的话这个就受到干员的 这个动画的骨架高度"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+       "t_start": 10175,
+       "t_end": 10189,
+       "t_start_upstream": 10175,
+       "t_start_line": 10175,
+       "t_line_label": "02:49:35"
+      }
+     ],
+     "_upstream_quote": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "总之我们先以这个数据看一下啊",
+       "t_start": 4690,
+       "t_end": 4697,
+       "t_start_upstream": 4690,
+       "t_start_line": 4690,
+       "t_line_label": "01:18:10"
+      }
+     ],
+     "_upstream_quote": "总之我们先以这个数据看一下啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_010:c03#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "杰哥的偏移是0.738",
+       "t_start": 4775,
+       "t_end": 4783,
+       "t_start_upstream": 4775,
+       "t_start_line": 4775,
+       "t_line_label": "01:19:35"
+      }
+     ],
+     "_upstream_quote": "杰哥的偏移是0.738"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_010",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_010",
+    "trial_rule_idx": "c03",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "语气确定，也和弹道发射点受动画影响的说法一致。候选里「对不同的怪、不同地图是否一样」主播说没测过，放进 limitations。 交审前依据检查：条件「用实测偏移计算命中帧数」在现有引文、佐证里看不到，补佐证；「干员的弹道偏移」只测过一名干员，限制补明。 最后一轮检查：限制写「主播只实测过一名干员的弹道偏移」，只在本场成立。BV1uLE86JEi1_p1（2026-06-06）02:49:07 说「对于指定两个干员 我倒是确实做过一次」偏移量测试；02:49:35 又说「我不是说梓兰这种 说的是…杰哥那种…他是受动画影响的」，把梓兰这类排除在受动画影响之外，而本卡范围是 universal。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "语气确定，也和弹道发射点受动画影响的说法一致。候选里「对不同的怪、不同地图是否一样」主播说没测过，放进 limitations。 交审前依据检查：条件「用实测偏移计算命中帧数」在现有引文、佐证里看不到，补佐证；「干员的弹道偏移」只测过一名干员，限制补明。 最后一轮检查：限制写「主播只实测过一名干员的弹道偏移」，只在本场成立。BV1uLE86JEi1_p1（2026-06-06）02:49:07 说「对于指定两个干员 我倒是确实做过一次」偏移量测试；02:49:35 又说「我不是说梓兰这种 说的是…杰哥那种…他是受动画影响的」，把梓兰这类排除在受动画影响之外，而本卡范围是 universal。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_010.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01",
+   "claim": "直指敌人的普通弹道，只要敌人跑得不比弹道快，就不可能打不中。",
+   "subject": "直指敌人的普通弹道",
+   "condition": "弹道每帧沿直线指向敌人；不含会弧线转弯的弹道和抛物线弹道",
+   "scope": "universal",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "只要跑的不比他快 这个就不可能命中不了啊",
+       "t_start": 4717,
+       "t_end": 4733,
+       "t_start_upstream": 4717,
+       "t_start_line": 4717,
+       "t_line_label": "01:18:37"
+      },
+      {
+       "text": "它每帧都是直接直线的连线指向敌人的",
+       "t_start": 4733,
+       "t_end": 4747,
+       "t_start_upstream": 4733,
+       "t_start_line": 4733,
+       "t_line_label": "01:18:53"
+      }
+     ],
+     "_upstream_quote": "只要跑的不比他快 这个就不可能命中不了啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯我们只讲最简单最普通这一种啊",
+       "t_start": 4435,
+       "t_end": 4465,
+       "t_start_upstream": 4435,
+       "t_start_line": 4435,
+       "t_line_label": "01:13:55"
+      }
+     ],
+     "_upstream_quote": "嗯我们只讲最简单最普通这一种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_011:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "怎么保证子弹追踪命中",
+       "t_start": 4697,
+       "t_end": 4701,
+       "t_start_upstream": 4697,
+       "t_start_line": 4697,
+       "t_line_label": "01:18:17"
+      }
+     ],
+     "_upstream_quote": "怎么保证子弹追踪命中"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_011",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_011",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "回答「怎么保证子弹追踪命中」，结论和理由都在原话里。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "回答「怎么保证子弹追踪命中」，结论和理由都在原话里。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_011.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01",
+   "claim": "直指敌人的普通弹道从发射到命中需要的帧数＝（弹道发射点到敌人受击点的直线距离－0.1）÷（弹道速度÷30），结果向上取整；弹道出生那一帧算第0帧。",
+   "subject": "直指敌人的普通弹道的命中帧数",
+   "condition": "敌人坐标按固定值代入（敌人位置不变）；不含会弧线转弯的弹道和抛物线弹道；发射点坐标要计入弹道偏移",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "我们要算的是模长",
+       "t_start": 4808,
+       "t_end": 4818,
+       "t_start_upstream": 4808,
+       "t_start_line": 4808,
+       "t_line_label": "01:20:08"
+      },
+      {
+       "text": "减0.1",
+       "t_start": 4822,
+       "t_end": 4831,
+       "t_start_upstream": 4822,
+       "t_start_line": 4822,
+       "t_line_label": "01:20:22"
+      },
+      {
+       "text": "再除以弹道移速比三时",
+       "t_start": 4831,
+       "t_end": 4837,
+       "t_start_upstream": 4831,
+       "t_start_line": 4831,
+       "t_line_label": "01:20:31"
+      },
+      {
+       "text": "这就是命中需要的帧要向上取整",
+       "t_start": 4837,
+       "t_end": 4846,
+       "t_start_upstream": 4837,
+       "t_start_line": 4837,
+       "t_line_label": "01:20:37"
+      },
+      {
+       "text": "这个弹道发射点出的弹道 每帧都会直线前往自己锁定的敌人",
+       "t_start": 4465,
+       "t_end": 4485,
+       "t_start_upstream": 4465,
+       "t_start_line": 4465,
+       "t_line_label": "01:14:25"
+      },
+      {
+       "text": "0.1半径之内是有敌人的那个受击点 那么的话他就会判定命中",
+       "t_start": 4501,
+       "t_end": 4514,
+       "t_start_upstream": 4501,
+       "t_start_line": 4501,
+       "t_line_label": "01:15:01"
+      },
+      {
+       "text": "第零帧的话 弹道出生是没有这个弹道线条的 这已经是一帧了",
+       "t_start": 4940,
+       "t_end": 4954,
+       "t_start_upstream": 4940,
+       "t_start_line": 4940,
+       "t_line_label": "01:22:20"
+      }
+     ],
+     "_upstream_quote": "我们要算的是模长"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯我们只讲最简单最普通这一种啊",
+       "t_start": 4435,
+       "t_end": 4465,
+       "t_start_upstream": 4435,
+       "t_start_line": 4435,
+       "t_line_label": "01:13:55"
+      }
+     ],
+     "_upstream_quote": "嗯我们只讲最简单最普通这一种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "他一帧可以移动八比30",
+       "t_start": 4712,
+       "t_end": 4717,
+       "t_start_upstream": 4712,
+       "t_start_line": 4712,
+       "t_line_label": "01:18:32"
+      }
+     ],
+     "_upstream_quote": "他一帧可以移动八比30"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "杰哥的偏移是0.738",
+       "t_start": 4775,
+       "t_end": 4783,
+       "t_start_upstream": 4775,
+       "t_start_line": 4775,
+       "t_line_label": "01:19:35"
+      }
+     ],
+     "_upstream_quote": "杰哥的偏移是0.738"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "杰哥弹道不是八 速度是十",
+       "t_start": 4966,
+       "t_end": 4997,
+       "t_start_upstream": 4966,
+       "t_start_line": 4966,
+       "t_line_label": "01:22:46"
+      }
+     ],
+     "_upstream_quote": "杰哥弹道不是八 速度是十"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "所以是七帧",
+       "t_start": 5078,
+       "t_end": 5089,
+       "t_start_upstream": 5078,
+       "t_start_line": 5078,
+       "t_line_label": "01:24:38"
+      }
+     ],
+     "_upstream_quote": "所以是七帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这个敌人的话 他是300",
+       "t_start": 4799,
+       "t_end": 4808,
+       "t_start_upstream": 4799,
+       "t_start_line": 4799,
+       "t_line_label": "01:19:59"
+      }
+     ],
+     "_upstream_quote": "这个敌人的话 他是300"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_012:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "首先我可以确定不是零 但是不同敌人是不是有不同 我不知道 XY方向上确实没有偏移",
+       "t_start": 10100,
+       "t_end": 10126,
+       "t_start_upstream": 10100,
+       "t_start_line": 10100,
+       "t_line_label": "02:48:20"
+      }
+     ],
+     "_upstream_quote": "首先我可以确定不是零 但是不同敌人是不是有不同 我不知道 XY方向上确实没有偏移"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_012",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "「比三时」是「比三十」的听写错字，01:18:32 说「一帧可以移动八比30」。主播先用速度八算出九帧，实测是七帧，随后更正速度是十；用偏移 0.738、0.273、0.356，敌人三格，速度十重算得6.62，取整7帧，与实测一致，公式成立。「九帧」是用错速度的结果，没有写入。 交审前依据检查：「弹道发射点」「受击点」「出生那一帧算第0帧」引文里没有，本场都有原话；条件「敌人站着不动」看不到原话，按实际算法改写并补佐证。 跨录播核对：公式要用敌人受击点的三维坐标，但没提高度该怎么代。库内 fc1:其他-16-4#r0/#r1（BV1uLE86JEi1_p1 02:48:20）说目标点横纵向没有偏移、高度偏移不是零，且不同敌人是否一样主播不知道。换一种敌人直接套用可能算错。 第十批退回后自查：限制里的话补出处，没有出处的改成没有说明。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "「比三时」是「比三十」的听写错字，01:18:32 说「一帧可以移动八比30」。主播先用速度八算出九帧，实测是七帧，随后更正速度是十；用偏移 0.738、0.273、0.356，敌人三格，速度十重算得6.62，取整7帧，与实测一致，公式成立。「九帧」是用错速度的结果，没有写入。 交审前依据检查：「弹道发射点」「受击点」「出生那一帧算第0帧」引文里没有，本场都有原话；条件「敌人站着不动」看不到原话，按实际算法改写并补佐证。 跨录播核对：公式要用敌人受击点的三维坐标，但没提高度该怎么代。库内 fc1:其他-16-4#r0/#r1（BV1uLE86JEi1_p1 02:48:20）说目标点横纵向没有偏移、高度偏移不是零，且不同敌人是否一样主播不知道。换一种敌人直接套用可能算错。 第十批退回后自查：限制里的话补出处，没有出处的改成没有说明。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01",
+   "claim": "安洁莉娜的弹道速度是10格/秒，即每帧移动10/30格。",
+   "subject": "安洁莉娜的弹道",
+   "condition": "开启技能后的弹道",
+   "scope": "entity_mechanism",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "杰哥弹道不是八是十 抱歉 杰哥弹道不是八 速度是十",
+       "t_start": 4966,
+       "t_end": 4997,
+       "t_start_upstream": 4966,
+       "t_start_line": 4966,
+       "t_line_label": "01:22:46"
+      }
+     ],
+     "_upstream_quote": "杰哥弹道不是八是十 抱歉 杰哥弹道不是八 速度是十"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "他一帧可以移动八比30",
+       "t_start": 4712,
+       "t_end": 4717,
+       "t_start_upstream": 4712,
+       "t_start_line": 4712,
+       "t_line_label": "01:18:32"
+      }
+     ],
+     "_upstream_quote": "他一帧可以移动八比30"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "所以是七帧",
+       "t_start": 5078,
+       "t_end": 5089,
+       "t_start_upstream": 5078,
+       "t_start_line": 5078,
+       "t_line_label": "01:24:38"
+      }
+     ],
+     "_upstream_quote": "所以是七帧"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+     "bvid_stem": "BV1tp8Sz1ELy_p1_31409438863",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+       "t_start": 2245,
+       "t_end": 2263,
+       "t_start_upstream": 2245,
+       "t_start_line": 2245,
+       "t_line_label": "37:25"
+      }
+     ],
+     "_upstream_quote": "杰哥三是单纯的打攻击 停顿失重啊 减减重力"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+       "t_start": 10032,
+       "t_end": 10039,
+       "t_start_upstream": 10032,
+       "t_start_line": 10032,
+       "t_line_label": "02:47:12"
+      }
+     ],
+     "_upstream_quote": "我刚才说的就是安洁莉娜蓝毒这种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+       "t_start": 10175,
+       "t_end": 10189,
+       "t_start_upstream": 10175,
+       "t_start_line": 10175,
+       "t_line_label": "02:49:35"
+      }
+     ],
+     "_upstream_quote": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_013:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "嗯像这样 他开启技能之后的话 给注意这里这里是弹道发射点",
+       "t_start": 4465,
+       "t_end": 4485,
+       "t_start_upstream": 4465,
+       "t_start_line": 4465,
+       "t_line_label": "01:14:25"
+      }
+     ],
+     "_upstream_quote": "嗯像这样 他开启技能之后的话 给注意这里这里是弹道发射点"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_013",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_013",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当场更正，以更正后的十为准。用速度十按公式算得7帧，与逐帧数出的七帧一致；用速度八会算成9帧。 提交前自查：条件「全域通用」比原话大。主播演示的是[01:14:25]「他开启技能之后」的弹道，只说「杰哥弹道不是八 速度是十」，没有说各技能、平时攻击都一样。 交审前依据检查：「每帧移动10/30格」是换算，引文里没有，限制也没写明。 最后一轮检查：条件「主播本场演示的是开启技能后的弹道」是出处说明，改成适用范围。依据 01:14:25「他开启技能之后的话…这里是弹道发射点」。10/30 复算无误，7 帧实测（01:24:38）与速度 10 相符。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当场更正，以更正后的十为准。用速度十按公式算得7帧，与逐帧数出的七帧一致；用速度八会算成9帧。 提交前自查：条件「全域通用」比原话大。主播演示的是[01:14:25]「他开启技能之后」的弹道，只说「杰哥弹道不是八 速度是十」，没有说各技能、平时攻击都一样。 交审前依据检查：「每帧移动10/30格」是换算，引文里没有，限制也没写明。 最后一轮检查：条件「主播本场演示的是开启技能后的弹道」是出处说明，改成适用范围。依据 01:14:25「他开启技能之后的话…这里是弹道发射点」。10/30 复算无误，7 帧实测（01:24:38）与速度 10 相符。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_013.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01",
+   "claim": "安洁莉娜的弹道起点会波动，不是固定值；敌人站在命中帧数的临界位置时，同样的站位有时七帧命中，有时八帧命中。",
+   "subject": "安洁莉娜的弹道起点",
+   "condition": "敌人站在七帧与八帧命中的临界位置",
+   "scope": "entity_mechanism",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "弹道的起点其实也并不是绝对准的 他也是会有波动的 所以的话如果是太精的要求的话 这个临界值就会发现有些不太准",
+       "t_start": 5676,
+       "t_end": 5709,
+       "t_start_upstream": 5676,
+       "t_start_line": 5676,
+       "t_line_label": "01:34:36"
+      },
+      {
+       "text": "这下是斜线过来的 斜线过来的 证明是七帧",
+       "t_start": 5721,
+       "t_end": 5733,
+       "t_start_upstream": 5721,
+       "t_start_line": 5721,
+       "t_line_label": "01:35:21"
+      },
+      {
+       "text": "喏这一下就没有斜线了 这下证明是八帧",
+       "t_start": 5733,
+       "t_end": 5741,
+       "t_start_upstream": 5733,
+       "t_start_line": 5733,
+       "t_line_label": "01:35:33"
+      },
+      {
+       "text": "这证明它的弹道起点 其实是一个很是一个在波动的量",
+       "t_start": 5744,
+       "t_end": 5756,
+       "t_start_upstream": 5744,
+       "t_start_line": 5744,
+       "t_line_label": "01:35:44"
+      }
+     ],
+     "_upstream_quote": "弹道的起点其实也并不是绝对准的 他也是会有波动的 所以的话如果是太精的要求的话 这个临界值就会发现有些不太准"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+     "bvid_stem": "BV1tp8Sz1ELy_p1_31409438863",
+     "recorded_at": "2025-08-01",
+     "quotes": [
+      {
+       "text": "杰哥三是单纯的打攻击 停顿失重啊 减减重力",
+       "t_start": 2245,
+       "t_end": 2263,
+       "t_start_upstream": 2245,
+       "t_start_line": 2245,
+       "t_line_label": "37:25"
+      }
+     ],
+     "_upstream_quote": "杰哥三是单纯的打攻击 停顿失重啊 减减重力"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我刚才说的就是安洁莉娜蓝毒这种啊",
+       "t_start": 10032,
+       "t_end": 10039,
+       "t_start_upstream": 10032,
+       "t_start_line": 10032,
+       "t_line_label": "02:47:12"
+      }
+     ],
+     "_upstream_quote": "我刚才说的就是安洁莉娜蓝毒这种啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+       "t_start": 10175,
+       "t_end": 10189,
+       "t_start_upstream": 10175,
+       "t_start_line": 10175,
+       "t_line_label": "02:49:35"
+      }
+     ],
+     "_upstream_quote": "我不是说梓兰这种说的是那种谁杰哥那种 杰哥那种 他的弹道发射点并不是一个稳定的东西 他是受动画影响的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "然后的话它在一个小范围内有概率浮动 我那个测试测到一个特别极限的临界值的时候 他就开始出现概率了 有些时候七帧打到",
+       "t_start": 10189,
+       "t_end": 10202,
+       "t_start_upstream": 10189,
+       "t_start_line": 10189,
+       "t_line_label": "02:49:49"
+      }
+     ],
+     "_upstream_quote": "然后的话它在一个小范围内有概率浮动 我那个测试测到一个特别极限的临界值的时候 他就开始出现概率了 有些时候七帧打到"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "有些时候非成八帧打到",
+       "t_start": 10202,
+       "t_end": 10216,
+       "t_start_upstream": 10202,
+       "t_start_line": 10202,
+       "t_line_label": "02:50:02"
+      }
+     ],
+     "_upstream_quote": "有些时候非成八帧打到"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1tp8Sz1ELy_p1_31409438863.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_016",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_016",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当场反复打出七帧和八帧两种结果；2026-06-06 的录播又复述了同一次测试，并说原因是发射点受动画影响。 交审前依据检查：「小范围内」只见于另一场录播，本场只说「会有波动」；从结论删去。「临界值不太准」就在引文同一行，向后延长。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当场反复打出七帧和八帧两种结果；2026-06-06 的录播又复述了同一次测试，并说原因是发射点受动画影响。 交审前依据检查：「小范围内」只见于另一场录播，本场只说「会有波动」；从结论删去。「临界值不太准」就在引文同一行，向后延长。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_016.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02",
+   "claim": "计算弹道命中帧数时，结果离整数很近就不能太相信：算出7.1可以信，算出7.01左右时，七帧命中和八帧命中都有可能。",
+   "subject": "弹道命中帧数的计算结果",
+   "condition": "弹道起点会随动画波动的干员；计算值接近整数时",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "所以的话如果是计算中太过接近整真的临界值 那么我们就不能太相信这个",
+       "t_start": 5756,
+       "t_end": 5770,
+       "t_start_upstream": 5756,
+       "t_start_line": 5756,
+       "t_line_label": "01:35:56"
+      },
+      {
+       "text": "假设说我算出来这个结果等于7.1 那很准的 但是如果他等于7.01亿 那就要考虑一下了",
+       "t_start": 5772,
+       "t_end": 5796,
+       "t_start_upstream": 5772,
+       "t_start_line": 5772,
+       "t_line_label": "01:36:12"
+      },
+      {
+       "text": "在这种情况下的话 我就没有办法太严格的确定他到底是七帧打到 还是八帧打到 因为从概率上来讲都是有可能的",
+       "t_start": 5796,
+       "t_end": 5818,
+       "t_start_upstream": 5796,
+       "t_start_line": 5796,
+       "t_line_label": "01:36:36"
+      }
+     ],
+     "_upstream_quote": "所以的话如果是计算中太过接近整真的临界值 那么我们就不能太相信这个"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这证明它的弹道起点 其实是一个很是一个在波动的量",
+       "t_start": 5744,
+       "t_end": 5756,
+       "t_start_upstream": 5744,
+       "t_start_line": 5744,
+       "t_line_label": "01:35:44"
+      }
+     ],
+     "_upstream_quote": "这证明它的弹道起点 其实是一个很是一个在波动的量"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_016:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt",
+     "bvid_stem": "BV1uLE86JEi1_p1_38942018351",
+     "recorded_at": "2026-06-08",
+     "quotes": [
+      {
+       "text": "他的弹道发射点并不是一个稳定的东西 他是受动画影响的",
+       "t_start": 10175,
+       "t_end": 10189,
+       "t_start_upstream": 10175,
+       "t_start_line": 10175,
+       "t_line_label": "02:49:35"
+      }
+     ],
+     "_upstream_quote": "他的弹道发射点并不是一个稳定的东西 他是受动画影响的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV1uLE86JEi1_p1_38942018351.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_016",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_016",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "由实测的起点波动得出的使用原则。「整真」是「整帧」、「7.01亿」是「7.01」的听写错误，前面刚用7.1作对比。 交审前依据检查：条件写「随动画波动」，现有佐证只说「在波动」，没有动画；补佐证。 最后一轮检查：限制「只实测过一名干员」只在本场成立：BV1uLE86JEi1_p1 02:49:07 说给两名干员做过偏移量测试。与 010/c03 一起改，免得两卡说法不一。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "由实测的起点波动得出的使用原则。「整真」是「整帧」、「7.01亿」是「7.01」的听写错误，前面刚用7.1作对比。 交审前依据检查：条件写「随动画波动」，现有佐证只说「在波动」，没有动画；补佐证。 最后一轮检查：限制「只实测过一名干员」只在本场成立：BV1uLE86JEi1_p1 02:49:07 说给两名干员做过偏移量测试。与 010/c03 一起改，免得两卡说法不一。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_016.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01",
+   "claim": "荒芜拉普兰德的狼头会弧线转弯，它飞到目标的判定（PRTS写作「移动至目标所在位置」）有一个半径，不要求严格对准敌人。",
+   "subject": "荒芜拉普兰德的狼头",
+   "condition": "狼头转向飞往锁定的目标时",
+   "scope": "entity_mechanism",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这里移动至目标所在位置 什么叫移动至目标所在位置",
+       "t_start": 5970,
+       "t_end": 5980,
+       "t_start_upstream": 5970,
+       "t_start_line": 5970,
+       "t_line_label": "01:39:30"
+      },
+      {
+       "text": "是的 它是有一个半径的",
+       "t_start": 6015,
+       "t_end": 6023,
+       "t_start_upstream": 6015,
+       "t_start_line": 6015,
+       "t_line_label": "01:40:15"
+      },
+      {
+       "text": "狼头会弧线转弯的那种",
+       "t_start": 4868,
+       "t_end": 4881,
+       "t_start_upstream": 4868,
+       "t_start_line": 4868,
+       "t_line_label": "01:21:08"
+      },
+      {
+       "text": "不太可能严格的严格的转到敌人的所在方向上",
+       "t_start": 5992,
+       "t_end": 6015,
+       "t_start_upstream": 5992,
+       "t_start_line": 5992,
+       "t_line_label": "01:39:52"
+      },
+      {
+       "text": "就像我们刚才说杰哥那个情况一样",
+       "t_start": 6023,
+       "t_end": 6029,
+       "t_start_upstream": 6023,
+       "t_start_line": 6023,
+       "t_line_label": "01:40:23"
+      }
+     ],
+     "_upstream_quote": "这里移动至目标所在位置 什么叫移动至目标所在位置"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "我们看一下PIDS拉狗",
+       "t_start": 5906,
+       "t_end": 5923,
+       "t_start_upstream": 5906,
+       "t_start_line": 5906,
+       "t_line_label": "01:38:26"
+      }
+     ],
+     "_upstream_quote": "我们看一下PIDS拉狗"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "荒芜拉普兰德",
+       "t_start": 6719,
+       "t_end": 6724,
+       "t_start_upstream": 6719,
+       "t_start_line": 6719,
+       "t_line_label": "01:51:59"
+      }
+     ],
+     "_upstream_quote": "荒芜拉普兰德"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "按PRTS描述写代码 模拟代码时会遇到绕圈不命中的情况",
+       "t_start": 5889,
+       "t_end": 5906,
+       "t_start_upstream": 5889,
+       "t_start_line": 5889,
+       "t_line_label": "01:38:09"
+      }
+     ],
+     "_upstream_quote": "按PRTS描述写代码 模拟代码时会遇到绕圈不命中的情况"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这个转向的机制是基本上等同于他 不太可能严格的严格的转到敌人的所在方向上",
+       "t_start": 5992,
+       "t_end": 6015,
+       "t_start_upstream": 5992,
+       "t_start_line": 5992,
+       "t_line_label": "01:39:52"
+      }
+     ],
+     "_upstream_quote": "这个转向的机制是基本上等同于他 不太可能严格的严格的转到敌人的所在方向上"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "我们也必须考虑这个就是半径到底是三维中的 还是二维中的 都可能理解吧",
+       "t_start": 6037,
+       "t_end": 6057,
+       "t_start_upstream": 6037,
+       "t_start_line": 6037,
+       "t_line_label": "01:40:37"
+      }
+     ],
+     "_upstream_quote": "我们也必须考虑这个就是半径到底是三维中的 还是二维中的 都可能理解吧"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_018",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_018",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播解释为什么照字面写模拟会绕圈不命中，「有一个半径」说得确定，并拿前面0.1格命中半径作类比。「拉狗」指荒芜拉普兰德，后文 01:51:59 念出全名；「PIDS」是「PRTS」的听写错误。「不太可能严格转到敌人方向」是推测语气，没有写入命题。 提交前自查：依据够单独成卡：主播针对观众「按PRTS描述写代码会绕圈不命中」的提问，解释PRTS「移动至目标所在位置」，连说两遍「它是有一个半径的」，并给了理由。卡片少引了提问和理由，补上。 交审前依据检查：「会弧线转弯」「不需要精确到达」只在佐证里；同场原话补进引文。 最后一轮检查：限制说半径是三维还是二维「没有确定」，但主播紧接着在 01:40:37 说「只是这种弹道实测是三维空间中的」，同批 009/c02 也引了这句。「这种弹道」指杰哥那种还是狼头没有说清，限制要把这句写出来。 跨录播核对：没写是哪个技能的狼头。「移动至目标所在位置」只出现在 PRTS 三技能「终幕·浩劫」的流程备注里，一、二技能没有这段流程。旧限制说「这种弹道」指代不清，前一句 01:40:29 已点名说杰哥的0.1是三维的，狼头是二维还是三维仍没有定论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播解释为什么照字面写模拟会绕圈不命中，「有一个半径」说得确定，并拿前面0.1格命中半径作类比。「拉狗」指荒芜拉普兰德，后文 01:51:59 念出全名；「PIDS」是「PRTS」的听写错误。「不太可能严格转到敌人方向」是推测语气，没有写入命题。 提交前自查：依据够单独成卡：主播针对观众「按PRTS描述写代码会绕圈不命中」的提问，解释PRTS「移动至目标所在位置」，连说两遍「它是有一个半径的」，并给了理由。卡片少引了提问和理由，补上。 交审前依据检查：「会弧线转弯」「不需要精确到达」只在佐证里；同场原话补进引文。 最后一轮检查：限制说半径是三维还是二维「没有确定」，但主播紧接着在 01:40:37 说「只是这种弹道实测是三维空间中的」，同批 009/c02 也引了这句。「这种弹道」指杰哥那种还是狼头没有说清，限制要把这句写出来。 跨录播核对：没写是哪个技能的狼头。「移动至目标所在位置」只出现在 PRTS 三技能「终幕·浩劫」的流程备注里，一、二技能没有这段流程。旧限制说「这种弹道」指代不清，前一句 01:40:29 已点名说杰哥的0.1是三维的，狼头是二维还是三维仍没有定论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02",
+   "claim": "交通亭爆炸的范围按二维平面上的半径判定，不是三维半径。",
+   "subject": "交通亭爆炸的范围",
+   "condition": "交通亭爆炸时",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "你像交通亭爆炸那种 就是二维的",
+       "t_start": 6057,
+       "t_end": 6087,
+       "t_start_upstream": 6057,
+       "t_start_line": 6057,
+       "t_line_label": "01:40:57"
+      },
+      {
+       "text": "我们也必须考虑这个就是半径到底是三维中的 还是二维中的",
+       "t_start": 6037,
+       "t_end": 6057,
+       "t_start_upstream": 6037,
+       "t_start_line": 6037,
+       "t_line_label": "01:40:37"
+      }
+     ],
+     "_upstream_quote": "你像交通亭爆炸那种 就是二维的"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "炸死炸不死的临界值 然后找三个点 三点画圆 就找到了交通亭的爆炸源",
+       "t_start": 9441,
+       "t_end": 9453,
+       "t_start_upstream": 9441,
+       "t_start_line": 9441,
+       "t_line_label": "02:37:21"
+      }
+     ],
+     "_upstream_quote": "炸死炸不死的临界值 然后找三个点 三点画圆 就找到了交通亭的爆炸源"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "然后的话交通亭的爆炸偏移是右偏0.53呢 所以他离M3超过1.5了",
+       "t_start": 5831,
+       "t_end": 5840,
+       "t_start_upstream": 5831,
+       "t_start_line": 5831,
+       "t_line_label": "01:37:11"
+      }
+     ],
+     "_upstream_quote": "然后的话交通亭的爆炸偏移是右偏0.53呢 所以他离M3超过1.5了"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_018:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "bvid_stem": "BV14VZCB1EJR_p1_36119907781",
+     "recorded_at": "2026-02-17",
+     "quotes": [
+      {
+       "text": "他的爆炸范围是1.5",
+       "t_start": 1515,
+       "t_end": 1539,
+       "t_start_upstream": 1515,
+       "t_start_line": 1515,
+       "t_line_label": "25:15"
+      }
+     ],
+     "_upstream_quote": "他的爆炸范围是1.5"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+    "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_018",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_018",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "候选原文把两件事合在一起，这里只保留交通亭的部分。爆炸中心的偏移库内已有（vod_wo_20261226_backlog11_039:c01），二维这一点是新的。前半「弹道0.1格半径是三维的」不收：主播在2026-06-06 的录播里改说没搞清楚，已写进工单 009 c02 的 limitations。 提交前自查：只有一句，但指名了交通亭、说得肯定（「就是二维的」），前文正在对比三维和二维；主播在 BV14VZCB1EJR_p1 [02:37:13] 说过自己用三点画圆测过这个爆炸范围。可以留，但要写明没说二维这一点是怎么测的，并补上同一主播的测量说法。 交审前依据检查：引文没有「半径」和与三维的对比，补本场上一行；原话只说「爆炸」，「自爆」改回「爆炸」；PRTS名单里没有单独的「交通亭」，限制补明。 跨录播核对：限制写「爆炸半径多大，本场没有说」，但 BV14VZCB1EJR_p1 00:25:15 直接说了「他的爆炸范围是1.5」；「圆心有偏移」库内已有具体数值，应带上条目 id。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "候选原文把两件事合在一起，这里只保留交通亭的部分。爆炸中心的偏移库内已有（vod_wo_20261226_backlog11_039:c01），二维这一点是新的。前半「弹道0.1格半径是三维的」不收：主播在2026-06-06 的录播里改说没搞清楚，已写进工单 009 c02 的 limitations。 提交前自查：只有一句，但指名了交通亭、说得肯定（「就是二维的」），前文正在对比三维和二维；主播在 BV14VZCB1EJR_p1 [02:37:13] 说过自己用三点画圆测过这个爆炸范围。可以留，但要写明没说二维这一点是怎么测的，并补上同一主播的测量说法。 交审前依据检查：引文没有「半径」和与三维的对比，补本场上一行；原话只说「爆炸」，「自爆」改回「爆炸」；PRTS名单里没有单独的「交通亭」，限制补明。 跨录播核对：限制写「爆炸半径多大，本场没有说」，但 BV14VZCB1EJR_p1 00:25:15 直接说了「他的爆炸范围是1.5」；「圆心有偏移」库内已有具体数值，应带上条目 id。 提交前自查：限制里的内部文件名改成读者能看懂的说法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01",
+   "claim": "荒芜拉普兰德的狼头散开时确实飞满了1.3秒，但飞不到离自身中心1.65格的位置；按PRTS写的初速度0.1、加速度1.9、最大速度2推算出的1.65格，与实测不符，实际飞得更近。",
+   "subject": "荒芜拉普兰德的狼头",
+   "condition": "狼头开技能后散开、尚未转向目标的阶段",
+   "scope": "entity_mechanism",
+   "category": "弹道",
+   "recorded_ym": "2025-12",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "狼头的飞行数据不对呀 狼头飞的太慢了 狼头明明真的飞了1.3秒 但是却飞不到1.65格",
+       "t_start": 15143,
+       "t_end": 15158,
+       "t_start_upstream": 15143,
+       "t_start_line": 15143,
+       "t_line_label": "04:12:23"
+      },
+      {
+       "text": "花费1.3S 散开至离自身中心1.65的位置 他根本就没有飞到1.65的位置",
+       "t_start": 15158,
+       "t_end": 15188,
+       "t_start_upstream": 15158,
+       "t_start_line": 15158,
+       "t_line_label": "04:12:38"
+      },
+      {
+       "text": "初速度0.1 加速度1.9 最大速度二 他是1.05 距离对吧一秒 但是如果是1.3秒内的话 就应该再加0.6",
+       "t_start": 7483,
+       "t_end": 7502,
+       "t_start_upstream": 7483,
+       "t_start_line": 7483,
+       "t_line_label": "02:04:43"
+      },
+      {
+       "text": "等于1.65对吧",
+       "t_start": 7502,
+       "t_end": 7507,
+       "t_start_upstream": 7502,
+       "t_start_line": 7502,
+       "t_line_label": "02:05:02"
+      },
+      {
+       "text": "我才确定他肯定是距离变少了的啊",
+       "t_start": 13452,
+       "t_end": 13468,
+       "t_start_upstream": 13452,
+       "t_start_line": 13452,
+       "t_line_label": "03:44:12"
+      }
+     ],
+     "_upstream_quote": "狼头的飞行数据不对呀 狼头飞的太慢了 狼头明明真的飞了1.3秒 但是却飞不到1.65格"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "荒芜拉普兰德",
+       "t_start": 6719,
+       "t_end": 6724,
+       "t_start_upstream": 6719,
+       "t_start_line": 6719,
+       "t_line_label": "01:51:59"
+      }
+     ],
+     "_upstream_quote": "荒芜拉普兰德"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "开启技能补充浮游单元的1.3S内",
+       "t_start": 7438,
+       "t_end": 7453,
+       "t_start_upstream": 7438,
+       "t_start_line": 7438,
+       "t_line_label": "02:03:58"
+      }
+     ],
+     "_upstream_quote": "开启技能补充浮游单元的1.3S内"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "但是如果是1.65的话 就意味着它向上的话 距离会超过1.5格 应该锁更远的这个 而不是更近的这个",
+       "t_start": 7507,
+       "t_end": 7539,
+       "t_start_upstream": 7507,
+       "t_start_line": 7507,
+       "t_line_label": "02:05:07"
+      }
+     ],
+     "_upstream_quote": "但是如果是1.65的话 就意味着它向上的话 距离会超过1.5格 应该锁更远的这个 而不是更近的这个"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "如果如果PRTS那个写的没错的话",
+       "t_start": 7721,
+       "t_end": 7735,
+       "t_start_upstream": 7721,
+       "t_start_line": 7721,
+       "t_line_label": "02:08:41"
+      }
+     ],
+     "_upstream_quote": "如果如果PRTS那个写的没错的话"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "但是他始终只锁更进这个",
+       "t_start": 7785,
+       "t_end": 7807,
+       "t_start_upstream": 7785,
+       "t_start_line": 7785,
+       "t_line_label": "02:09:45"
+      }
+     ],
+     "_upstream_quote": "但是他始终只锁更进这个"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "他必须索敌之后才能决定自己要拐弯",
+       "t_start": 11158,
+       "t_end": 11170,
+       "t_start_upstream": 11158,
+       "t_start_line": 11158,
+       "t_line_label": "03:05:58"
+      }
+     ],
+     "_upstream_quote": "他必须索敌之后才能决定自己要拐弯"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "5+1.3 5+39 44 符合逻辑 1.3秒的时候他结束 这没有问题",
+       "t_start": 13114,
+       "t_end": 13127,
+       "t_start_upstream": 13114,
+       "t_start_line": 13114,
+       "t_line_label": "03:38:34"
+      }
+     ],
+     "_upstream_quote": "5+1.3 5+39 44 符合逻辑 1.3秒的时候他结束 这没有问题"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration8",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "这要是因为四项都换了方向发现不对劲 我才确定他肯定是距离变少了的啊",
+       "t_start": 13452,
+       "t_end": 13468,
+       "t_start_upstream": 13452,
+       "t_start_line": 13452,
+       "t_line_label": "03:44:12"
+      }
+     ],
+     "_upstream_quote": "这要是因为四项都换了方向发现不对劲 我才确定他肯定是距离变少了的啊"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration9",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "所以我这个精度应该是可以到三位小数点的 1.4518到1.4529之间哦",
+       "t_start": 14234,
+       "t_end": 14259,
+       "t_start_upstream": 14234,
+       "t_start_line": 14234,
+       "t_line_label": "03:57:14"
+      }
+     ],
+     "_upstream_quote": "所以我这个精度应该是可以到三位小数点的 1.4518到1.4529之间哦"
+    },
+    {
+     "id": "vod_expansion:20261226_gapfill02:BV1gsmYBwEyZ_p1_34727594644:vod_wo_20261226_gapfill02_037:c01#corroboration10",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt",
+     "bvid_stem": "BV1gsmYBwEyZ_p1_34727594644",
+     "recorded_at": "2025-12-14",
+     "quotes": [
+      {
+       "text": "没解呀",
+       "t_start": 14688,
+       "t_end": 14690,
+       "t_start_upstream": 14688,
+       "t_start_line": 14688,
+       "t_line_label": "04:04:48"
+      }
+     ],
+     "_upstream_quote": "没解呀"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1gsmYBwEyZ_p1_34727594644.txt"
+   ],
+   "origin": {
+    "batch": "20261226_gapfill02",
+    "stem": "BV1gsmYBwEyZ_p1_34727594644",
+    "workorder_id": "vod_wo_20261226_gapfill02_037",
+    "trial_doc_id": "vod_wo_20261226_gapfill02_037",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261226_gapfill02.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播换图、换四个朝向反复实测，逐帧核对时间，并排除了只是敌人坐标偏移的解释，到 04:12 仍肯定地说「根本就没有飞到1.65的位置」。没有查明的是原因和正确的参数，不影响「到不了1.65格」这一点。库内没有荒芜拉普兰德狼头的条目，backlog12 至 15 的回执里也没有。022 号 c01、023 号 c03、033 号 c01 的同一结论并入本条。「拉狗」是荒芜拉普兰德的俗称，「所更进」是「锁更近」、「四项」是「四向」的听写错字。 提交前自查：结论没有把没查明的原因写成结论，可以留。只是「实际飞得更近」没有给出主播反推出的数值，他后来算到约1.45格。 交审前依据检查：初速度、加速度、最大速度、1.65的推算和「实际飞得更近」都只在佐证里；同场原话补进引文。 最后一轮检查：条件里「从锁定的是更近还是更远的敌人判断飞行距离……四个朝向都测过」是测试方法，不是适用条件，移到限制，和原有的「由狼头锁定哪个敌人反推」合成一条。1.05＋0.6＝1.65 复算无误。 跨录播核对：只写「开技能后散开」，没写是哪个技能；1.3秒、初速度0.1、加速度1.9、最大速度2 这组数只在 PRTS 三技能「终幕·浩劫」的备注里。 漏段第一批退回后自查：反推出的飞行距离在同批 035/c01 待定，限制不能写成定论。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播换图、换四个朝向反复实测，逐帧核对时间，并排除了只是敌人坐标偏移的解释，到 04:12 仍肯定地说「根本就没有飞到1.65的位置」。没有查明的是原因和正确的参数，不影响「到不了1.65格」这一点。库内没有荒芜拉普兰德狼头的条目，backlog12 至 15 的回执里也没有。022 号 c01、023 号 c03、033 号 c01 的同一结论并入本条。「拉狗」是荒芜拉普兰德的俗称，「所更进」是「锁更近」、「四项」是「四向」的听写错字。 提交前自查：结论没有把没查明的原因写成结论，可以留。只是「实际飞得更近」没有给出主播反推出的数值，他后来算到约1.45格。 交审前依据检查：初速度、加速度、最大速度、1.65的推算和「实际飞得更近」都只在佐证里；同场原话补进引文。 最后一轮检查：条件里「从锁定的是更近还是更远的敌人判断飞行距离……四个朝向都测过」是测试方法，不是适用条件，移到限制，和原有的「由狼头锁定哪个敌人反推」合成一条。1.05＋0.6＝1.65 复算无误。 跨录播核对：只写「开技能后散开」，没写是哪个技能；1.3秒、初速度0.1、加速度1.9、最大速度2 这组数只在 PRTS 三技能「终幕·浩劫」的备注里。 漏段第一批退回后自查：反推出的飞行距离在同批 035/c01 待定，限制不能写成定论。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261226_gapfill02：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261226_gapfill02/vod_wo_20261226_gapfill02_037.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261226_gapfill02.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

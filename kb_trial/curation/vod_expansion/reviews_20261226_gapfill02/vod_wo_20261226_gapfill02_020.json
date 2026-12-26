@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_020",
+ "batch": "20261226_gapfill02",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:05Z",
+ "source_sha256": "c98105f224cc59817fc5df1002536657d645e2fa17a69af3892e1d536a449d9a",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "按PRTS描述的初速度0.1、加速度1.9、最大速度2.0计算，拉狗狼头第一秒平均速度1.05，走1.05格，之后0.3秒按最大速度再走0.6格，总共应走1.65格。",
+   "verdict": "reject",
+   "reason": "照PRTS描述推算，不是实测；同场后文实测推翻了1.65格（04:12:23「狼头明明真的飞了1.3秒 但是却飞不到1.65格」），以后面的结论为准，由后面的工单处理。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "实测拉狗狼头锁的不是按1.65格计算应该更接近的那个目标，而是另一个；拉狗朝上放时也反过来出现同样的结果。",
+   "verdict": "reject",
+   "reason": "主播当时说「这个我也不知道为什么」，只是一次站位的现象；同场 01:59 以后重新测过，后面的工单有更完整的结果（始终锁更近的目标、直线距离反推值），这里不重复收。"
+  }
+ ],
+ "review_note": "reject 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_021",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "77441a085bd806ecaba7eddfd9edbfc0107375b26ee2dee1287909a11fea8c6c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "拉狗朝右放时，横向的狼头锁的也是左边那个目标；是狼头飞的距离不够还是坐标不对，主播当时没有结论。",
+   "verdict": "reject",
+   "reason": "只在一张图上看到横向也锁左边的目标，主播当场问是距离不够还是坐标不对，没有结论。同类现象后来换图、换四个朝向重测，结论收在 037 号 c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

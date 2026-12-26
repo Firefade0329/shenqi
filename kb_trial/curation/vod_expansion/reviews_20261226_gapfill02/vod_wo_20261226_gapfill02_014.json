@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_014",
+ "batch": "20261226_gapfill02",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:21:05Z",
+ "source_sha256": "687a649a1556d9f5f738741a52d91edc5b2c21d40d99c16c1bf1e541ac37b303",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "按偏移和速度计算，敌人离杰哥3.13时处于杰哥弹道命中帧数（七帧变八帧）的临界值，也就是把原来三格位置的敌人右移0.13格。",
+   "verdict": "reject",
+   "reason": "只对一次站位有用的临界值，而且依赖没有收录的弹道偏移和皮肤；可复用的部分（命中帧数公式、临界值不可靠）由工单 012、016 收录。"
+  }
+ ],
+ "review_note": "reject 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

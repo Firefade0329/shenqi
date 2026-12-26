@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261226_gapfill02_025",
+ "stem": "BV1gsmYBwEyZ_p1_34727594644",
+ "batch": "20261226_gapfill02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-26T03:18:03Z",
+ "source_sha256": "d4cf2841710a2523865d243248888cd1c8a011e62dd903a427a1f83d8fa2c50c",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "露托不是向自己的中心拉人，而是向自身身前0.5格的位置拉。",
+   "verdict": "reject",
+   "reason": "库内已有通则 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c02「拉力的弹道出发点位于施力干员身前0.5格处」，条件为 universal，露托已包含在内。本句先说「应该是……我记着」，凭印象，没有实测，没有新增数值。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
