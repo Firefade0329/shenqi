@@ -1,6 +1,6 @@
 {
   "date": "2026-10-17",
-  "note": "subtitles 两次运行写入临时目录（--out <external>）验证后，按 cid/bvid/page/条数校验原样复制进仓库，未重复请求 B 站（当时 IP 被 412 限流）。",
+  "note": "subtitles 两次运行写入临时目录（--out <external>）验证后，按 cid/bvid/page/条数校验原样复制进仓库，未重复请求 B 站（当时 IP 被 412 限流）。 2026-12-27 起，本记录里又有 3 个字幕文件遮掉了读弹幕、谢礼物时念出的观众昵称（逐字换成 ＊），这些文件与本记录里的 sha256 不再一致；条数、时间和字数不变。",
   "runs": [
     {
       "tool": "pipeline/fetch_bili.py",
