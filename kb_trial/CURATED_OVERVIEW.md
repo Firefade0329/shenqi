@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->e930057ae8caed26117dea2f13d9710e22c27c300e22b89702fafce4dbe2d058<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->037aefb5e2b0b41689deaac3d8b7756e0e996e5d2dda849abe3e059c365ead26<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -94,18 +94,18 @@
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
 | `review.status` | agent_verified 2908、user_verified 16 |
 | `evidence_review.status` | supported 2884、inherited_verified 40 |
-| `scope` | universal 1302、entity_mechanism 897、general_mechanism 589、instance 135、未标注 1 |
+| `scope` | universal 1292、entity_mechanism 900、general_mechanism 597、instance 134、未标注 1 |
 | 类别 `category` | 436 种（其中 258 种仅 1 条）；前 10：寻路 405、帧时序 377、索敌 304、位移 290、伤害结算 256、状态效果 158、技能特例 87、帧时序与计时器 77、干员机制 40、拆包数据 30 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 378 |
+| 修订过的条目（`revisions`） | 400 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
 | 矛盾已定取舍的条目（`conflict`） | 19 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 215、确认无字幕 29 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 215 / 215 / 215 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `e930057ae8caed26117dea2f13d9710e22c27c300e22b89702fafce4dbe2d058` |
-| 同上（CRLF 工作区口径） | `83935e31e5ec6609abbba1072cfeecb75a3a807f083fbd9622f53d2e14057843` |
+| `curated_high_quality.json` sha256（LF） | `037aefb5e2b0b41689deaac3d8b7756e0e996e5d2dda849abe3e059c365ead26` |
+| 同上（CRLF 工作区口径） | `cd6eecc10016ac4a97d65bb762b28a3b6fe905daf92632455b23dbb91a4fef7e` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
