@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_034",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "3b0cf2a4c68280970efa474c202433d6269542c845440d1bcf63f9c17f5db51f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "可露希尔攻速合计加58时，15÷1.58约为9.49，攻击间隔取成9帧。",
+      "verdict": "reject",
+      "reason": "验算无误，但只是通用的按帧四舍五入规则的一次套用，库里已有 qq_expansion:w000484:c01（攻击冷却按帧四舍五入取整）和 qq_expansion:w000677:c02。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

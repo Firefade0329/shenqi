@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_038",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p5_43081206551",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "a339ff367e4b211a3dd399f52bdaaba5da2c4536970fb660b3e8ca89458f2e6c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪在帧号8开技能时，最早在帧号11出伤，出伤落在帧号11到12。",
+      "verdict": "pending",
+      "reason": "开技能的帧没有定下来：主播先说「八帧开的技能」，又说手动和自动逻辑不同的话「也有可能是七帧开」，所以才得出11到12帧两个可能。缺准确的开技能帧、开的是哪个技能、当时的攻速。同场 P5 20:04 上号测到「三帧开技能 七帧第一次出伤」（隔4帧），和这里的7→11、8→12 相符，但要看画面确认后才能写成「开技能后第4帧出伤」。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

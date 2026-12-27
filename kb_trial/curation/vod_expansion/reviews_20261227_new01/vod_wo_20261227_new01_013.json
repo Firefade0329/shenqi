@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_013",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "e47287801a090184ebea88d61a412a508a5dab77e83a73987391d2741c58d1a5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和一技能的触发型效果触发时，对发动攻击的敌人造成的眩晕至少两秒",
+      "verdict": "reject",
+      "reason": "上线前按演示视频只能看出「至少晕两秒」，上线后的一技能说明为眩晕3秒（PRTS 页面，2026-11-01 上线的实装数据）。准确数值已有，这个下限没有保留价值。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

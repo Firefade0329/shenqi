@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_031",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "8998f75298847d4d8d998b1994155f040a3b956c547561f5cdf7390bbfa49612",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪打死一个目标后，另外两个会重新索敌，之后出伤稳定错开两帧。",
+      "verdict": "pending",
+      "reason": "缺关键信息：「另外两个」是另外两个浮游单元还是另外两个敌人，字幕里没有；「稳定错开了两帧」和前面的「打死一个之后」隔了将近两分钟，中间主播说「哎呀不对 我撤了」重新来过，不能确定说的是同一次测试，也不清楚是谁和谁错开两帧。要看画面才能定。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

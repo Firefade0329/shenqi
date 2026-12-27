@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_043",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p5_43081206551",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "984a9de9d56b5e6fdf50ed89da26446337b420e4ab5a02939a032bd31236c47c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "冻河二技能的攻速加成认为是50。",
+      "verdict": "reject",
+      "reason": "与上线后一致，已由技能说明给出（PRTS 页面专精三攻击速度+50）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "用攻击间隔反推冻河二技能攻速时，澄闪和可露希尔都会算得偏高。",
+      "verdict": "reject",
+      "reason": "只解释这一次反推为什么偏高，数值已由上线后的技能说明给出。其中澄闪的取整方式由 042/c01 保留；可露希尔间隔短、误差大的部分见 029/c01 的理由。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

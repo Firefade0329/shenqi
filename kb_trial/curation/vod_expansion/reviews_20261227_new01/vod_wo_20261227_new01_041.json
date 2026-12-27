@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_041",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p5_43081206551",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "3c79f8e3452378cac437c0741e9029b225b55c784afed5d9b0afa87653914f56",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "冻河二技能的攻速加成不是60：若加60，澄闪39÷1.68，攻击间隔会是23帧，与演示视频的24帧不符。",
+      "verdict": "reject",
+      "reason": "排除法的中间步骤，验算无误（39÷1.68≈23.2）；冻河二技能+50 已由上线后的技能说明给出。推算里用到的向下取整由 042/c01 保留。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

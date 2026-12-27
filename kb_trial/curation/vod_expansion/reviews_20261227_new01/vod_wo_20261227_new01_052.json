@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_052",
+  "stem": "BV1UExu6GE6i_p1_43104601696",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "37ae02b6c4958c1989c070fcaed89454582e63096f91132de07c4440de2aa6a9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "与同批 053 的 c02 是同一段话、同一结论，并入那条；进入时间不同而出伤时间相同，以及「塑心制」的原话都已收进那条的引文。"
+    },
+    {
+      "local_id": "c02",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "只是主播撤回前一个判断的过程，结论「进入时不一定立刻受伤」已写进同批 053 的 c02，改口的原话放在那条的佐证里。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

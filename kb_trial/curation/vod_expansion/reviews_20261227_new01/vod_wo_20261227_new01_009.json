@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_009",
+  "stem": "BV1cZno6pEQ2_p3_43079043024",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "3b0d7a61ecfc995f9fb6e20ebacdf79adb2323e3f1a0d85bc11ef2958a8ac453",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "由演示中的损伤条反推，塔露拉三技能的总倍率约为六倍",
+      "verdict": "reject",
+      "reason": "上线前按演示视频估出约六倍，与上线后一致（攻击力+140%乘以倍率250%等于6.0倍，PRTS 页面），已由上线后的技能说明给出，推算过程里没有别的机制信息。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_001",
+  "stem": "BV1cZno6pEQ2_p1_43077665203",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "e8138e881e124495cbdb46830ed119d74a49a5cd1724c1a7942ed89d8e272458",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和技能描述中的触发型效果，指仅在满足特定条件时触发的一次性增益或减益效果",
+      "verdict": "reject",
+      "reason": "原文是照着技能说明整理时念出的一句术语释义（「仅在满足特定条件时触发一次性增益减一效果」），只是名词解释，没有说明怎么实现、什么时候结算，不构成可复用的机制结论。库内 vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_044:c02 已说明「触发型效果」是文案术语，各个效果实现方式不同。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

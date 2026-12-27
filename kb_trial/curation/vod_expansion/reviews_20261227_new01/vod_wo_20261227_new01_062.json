@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_062",
+  "stem": "BV1gCsQ6wErS_p1_43133960970",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "52636305a7922ee9e093e33eeea947d24a9d86a080f535c348e1f67e65cf5913",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。攻击力倍率在攻击力属性结算完之后再相乘，不算攻击力加成，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_314:c02、vod_wo_vod_b2_315:c01。主播当场没记起所说的藏品是攻击力倍率还是伤害倍率，没有给出属于这一类的具体藏品，没有新信息。"
+    },
+    {
+      "local_id": "c02",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。伤害类加成在结算时相乘，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_281:c02、vod_wo_vod_b2_333:c01。"
+    },
+    {
+      "local_id": "c03",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "没说是哪些藏品、怎么叠加，只让观众去看一篇专栏，无法复用；库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c02、vod_wo_vod_b2_281:c02 已写明同类藏品先把数值加起来、再作为一个Buff相乘。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_024",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "b6d3b321dfd7972c9ce4566cc5db84eca85a3ae52e677fd280287c7806a7ea85",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "冻河三技能的触发型效果转移给技力比例更高的干员，持有者每秒回复一点技力。",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：PRTS 页面写明「转移给冻河攻击范围内技力比例最高的另一名干员；冻河技能期间拥有该效果的干员每秒获得1点技力」。原话是整理技能描述，没有说明文字以外的机制，还漏了「冻河技能期间」这个条件。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "冻河开技能也会重置三技能的触发型效果。",
+      "verdict": "reject",
+      "reason": "原话「礼动和开技能也会重置」听写残缺，重置的是衰减还是别的，主播没有说。上线后的技能说明已写明开技能时「立刻对范围内另一名干员施加触发型效果（已存在时改为将其触发）」，没有剩下新的信息。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "主播笔记里三技能加攻145%是照抄别人的数值打底。",
+      "verdict": "reject",
+      "reason": "只说明笔记里一个数的来历，不是机制。145% 也和上线后不同：PRTS 页面专精三是+120%。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

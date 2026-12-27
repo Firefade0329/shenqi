@@ -1,0 +1,22 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_035",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "9a14dc7a63aadde358c549b679d0a5c09b003638eabef749bd31874fb7d807b4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪攻击时每次出伤之间的帧数间隔是固定的。",
+      "verdict": "reject",
+      "reason": "和同批 037/c01 重复：那一条已写明没有自爆时出伤间隔固定，并多说了自爆之后延一帧。依据并入那一条。",
+      "duplicate_of": "vod_expansion:20261227_new01:BV1cZno6pEQ2_p5_43081206551:vod_wo_20261227_new01_037:c01"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

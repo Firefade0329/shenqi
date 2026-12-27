@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_056",
+  "stem": "BV1UExu6GE6i_p2_43106829180",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "27db40ef7745188aab077b194159b06ef9dfd102686bdaf2fd2e2dad098c0419",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。弹道生成时记录来源当时的攻击力，库内已有 fc1:伤害结算-2-0#r0（缓存值是出膛那一刻带Buff的攻击力）、vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_347:c03（发射时记录来源、攻击力等）和 vod_wo_vod_b2_347:c02。另外候选写成有弹道的攻击都这样算，容易误解：vod_wo_vod_b2_351:c01、vod_wo_vod_b2_356:c02 说明命中时默认用来源的实时攻击力，缓存只在来源死亡或专门设定时才用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,108 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_009",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p3_43079043024",
+  "bvid": "BV1cZno6pEQ2",
+  "recorded_at": "2026-10-26",
+  "parent_idx": 5,
+  "parent_topic": "塔露拉三技能总倍率约为六倍",
+  "chapter": {
+    "title": "用损伤条未满反推塔露拉三技能的倍率",
+    "kind": "lecture",
+    "start": 1142,
+    "end": 1767
+  },
+  "window": {
+    "start": 1652,
+    "end": 1797
+  },
+  "source_file": "transcripts_txt/BV1cZno6pEQ2_p3_43079043024.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1cZno6pEQ2_p3_43079043024:p5:a0:6df373e3",
+      "proposition": "由演示中的损伤条反推，塔露拉三技能的总倍率约为六倍",
+      "claim_type": "derivation",
+      "category": "伤害结算",
+      "conditions": [
+        "依据前瞻演示视频",
+        "主播说「差不多六倍 我认为是一定的」，攻击力加成与倍率各占多少没有确定"
+      ],
+      "applies_to": "塔露拉三技能",
+      "parameters": [
+        {
+          "name": "总倍率",
+          "value_raw": "六",
+          "value_norm": "6",
+          "unit": "无",
+          "source_span": "六倍是差不多六倍 我认为是一定的"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1759,
+          "end": 1767,
+          "quote": "六倍是差不多六倍 我认为是一定的"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 1663,
+      "time": "27:43",
+      "text": "总之3.8我觉得不太行 不太像"
+    },
+    {
+      "t": 1670,
+      "time": "27:50",
+      "text": "攻击力加63.8"
+    },
+    {
+      "t": 1682,
+      "time": "28:02",
+      "text": "因为这里如果你在调的话对吧 就直接只能是这个样子 直接只能直接调这么多"
+    },
+    {
+      "t": 1693,
+      "time": "28:13",
+      "text": "嗯这样调可不可能出问题"
+    },
+    {
+      "t": 1704,
+      "time": "28:24",
+      "text": "我想一下啊"
+    },
+    {
+      "t": 1713,
+      "time": "28:33",
+      "text": "他和他的占比是一比一的"
+    },
+    {
+      "t": 1735,
+      "time": "28:55",
+      "text": "如果是珊比二的话"
+    },
+    {
+      "t": 1759,
+      "time": "29:19",
+      "text": "六倍是差不多六倍 我认为是一定的"
+    },
+    {
+      "t": 1767,
+      "time": "29:27",
+      "text": "庇护看不出来 庇护真看不出来 庇护的话就是唯一能看的地方 就是这里"
+    },
+    {
+      "t": 1779,
+      "time": "29:39",
+      "text": "就这里"
+    },
+    {
+      "t": 1787,
+      "time": "29:47",
+      "text": "生存和输"
+    }
+  ],
+  "source_sha256": "3b0d7a61ecfc995f9fb6e20ebacdf79adb2323e3f1a0d85bc11ef2958a8ac453"
+}

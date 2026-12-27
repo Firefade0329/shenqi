@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_061",
+  "stem": "BV1gCsQ6wErS_p1_43133960970",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "05a96c85f8d0f9acde73f3f65aa3c40f4196e7b6d17291ca625dd5358bc1bafe",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。集成战略里具有局内改变能力的效果一定不属于局外，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_290:c01、vod_wo_vod_b2_291:c01，本条只是换成「有局内条件」的说法。"
+    },
+    {
+      "local_id": "c02",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。大部分藏品与科技树同在局外区间，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_300:c01、vod_wo_vod_b2_297:c01；没有局内变化也不一定是局外，例外如悲伤的红，见 vod_wo_vod_b2_291:c02、vod_wo_vod_b2_292:c01。主播也说具体要逐个列表，自己没有这种表。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
