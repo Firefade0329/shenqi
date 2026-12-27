@@ -3,7 +3,7 @@
 - **所属章节**: 八人湖光复盘：永控断档、牢笼偏移与惊蛰站立时间差
 - **窗口时间**: 01:09:56 ~ 01:20:56
 - **源文件**: `transcripts_txt/BV1FLvSBFEeQ_p1_35120024376.txt`
-- **source_sha256**: `5d5078e99a867042bea63fec054e99fc05bf53e97c1efa08e78eda7ffa691126`
+- **source_sha256**: `02a6fd07ba34f18cdbb12e40af965ba4403feb165adb55642f5987e627d727de`
 
 ## 候选命题列表
 ### 候选 [c01] (observation / 伤害结算)
@@ -14,7 +14,7 @@
 
 ## 逐字稿上下文片段
 ```text
-[01:10:06] 却不知道为什么要坚持残酷的现实 在积水 内心坚强的城池 擦干眼泪 对着吉林走 虽然日子一笑了之 石之剑是鸭哥
+[01:10:06] 却不知道为什么要坚持残酷的现实 在积水 内心坚强的城池 擦干眼泪 对着吉林走 虽然日子一笑了之 ＊＊＊是鸭哥
 [01:10:26] 然后是这个巴人胡果
 [01:10:42] Feel on my feet raid anymore more I'm ready I'll run
 [01:10:47] My chain into the flames Watch me f alone in litional
