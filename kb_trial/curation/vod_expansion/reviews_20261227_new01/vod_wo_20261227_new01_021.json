@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_021",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "785298417b4feda26ee7295fa7e4f23ee17c25853719268eb65188c8d58eec55",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和三技能同时攻击四名敌人",
+      "verdict": "reject",
+      "reason": "三技能攻击4个敌人已由上线后的技能说明给出（PRTS 页面，2026-11-01 上线的实装数据），主播只是在画面里数出四个目标，没有别的机制信息。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

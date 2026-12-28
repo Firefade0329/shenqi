@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_033",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "b95299145bb6a4c80e3c46c46333462bdeff46347080978ce9d6d426224b5f8c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "冻河二技能的单独演示视频中，受加速的领主干员攻击间隔是26帧。",
+      "verdict": "reject",
+      "reason": "单次演示视频的读数，没有点名是哪个干员；只用来支持二技能加50攻速（39÷1.5＝26），而+50 已由上线后的技能说明给出。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_057",
+  "stem": "BV1UExu6GE6i_p2_43106829180",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "57667e86102ecb4059863a5f43aeac4e7801569271e703618c93e26842dbc6bd",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：二技能第二次及以后使用时攻速加30（PRTS 页面）。推算用到的前摇波动，库内已有条目；「不按向上取整」这个前提另见本单 c02。"
+    },
+    {
+      "local_id": "c02",
+      "topic": null,
+      "verdict": "pending",
+      "reason": "原话只有「前摇有明显的缩短 那么也就是不是向上取整逻辑」，没说是哪个量不向上取整，也没说为什么前摇缩短就能这样推。库内有 qq_expansion:w001685:c01、qq_expansion:w000677:c03（动画短于冷却时向上取整再加一帧），主播可能是说国度二技能不走那一支，但原文没有讲明，不能替主播补上。缺：主播对这个推理的完整说明，以及实装后国度二技能第二次开启时的攻击间隔和前摇帧数。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

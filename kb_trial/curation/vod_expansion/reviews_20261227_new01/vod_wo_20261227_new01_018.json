@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_018",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "cf619eba37167dafff047fbcbe960205e7b69ac55377f107e991904b008543c1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "由演示视频中真言的伤害反推，动和三技能的触发型效果使持有者攻击力加120%",
+      "verdict": "reject",
+      "reason": "攻击力+120%已由上线后的三技能说明给出（专精三，PRTS 页面），反推过程里没有别的机制信息。攻击力加成怎么衰减由同批 vod_wo_20261227_new01_023:c01 单独承接。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

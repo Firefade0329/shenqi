@@ -1,0 +1,33 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_027",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "29d149356c2d16c372b3f9aee4071853f0f8c7396a717ec827022d2db3071c12",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪初始造成攻击力20%的伤害，每次攻击同一目标时倍率增加15%。",
+      "verdict": "reject",
+      "reason": "主播是在照念资料来核对演示视频的伤害，不是实测，也没有由此得出新的机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "澄闪使用X模组时初始倍率为35%，每次攻击同一目标增加15%。",
+      "verdict": "reject",
+      "reason": "照念资料。X模组把单元初始伤害提高到35%，模组说明里直接写着（PRTS 页面「“辛劳之翼”」），没有新的机制信息。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "澄闪使用Y模组时，最高造成攻击力120%的伤害。",
+      "verdict": "reject",
+      "reason": "照念模组说明（PRTS 页面「梦想终将实现」写明最高造成干员120%攻击力的伤害），没有新的机制信息。"
+    }
+  ],
+  "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_026",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "de4dac06b3709280308806182105800665c68cb2e888acfcdf893c5a2b728f27",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "演示视频中受冻河二技能加速后，可露希尔的攻击间隔从15帧变成9帧，澄闪从39帧变成24帧。",
+      "verdict": "reject",
+      "reason": "只是演示视频的读数，用来反推二技能加多少攻速，而加50攻速已由上线后的技能说明给出。其中有复用价值的部分（澄闪为什么是24帧而不是25帧）由 040/c01、042/c01 保留。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "由可露希尔的9帧反推，冻河二技能的攻速加成在50到68之间。",
+      "verdict": "reject",
+      "reason": "中间推算：验算无误（15÷1.58≈9.49，15÷1.76≈8.52，减潜能的8后是50到68），但结论只是一个范围，准确值+50 已由上线后的技能说明给出。按帧数反推攻速要留半帧误差的做法，库里已有 vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_424:c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

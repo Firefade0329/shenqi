@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_008",
+  "stem": "BV1cZno6pEQ2_p3_43079043024",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "87db25d73c8c985bba840715ff095d8da326e15c7d07695b5c81409edd6b3a92",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "从损伤条反推塔露拉三技能时，倍率单独看有多种可能，但攻击力与倍率的乘积不太可能变",
+      "verdict": "reject",
+      "reason": "闸门4：主播说「不太可能变」，讲的是自己反推演示视频时哪些量能调、哪些不能调，是推算过程的说明，不是游戏机制。实际数值已由上线后的技能说明给出（攻击力+140%、倍率250%，PRTS 页面）。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

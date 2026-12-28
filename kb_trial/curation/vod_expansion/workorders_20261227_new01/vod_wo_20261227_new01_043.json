@@ -1,0 +1,100 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_043",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p5_43081206551",
+  "bvid": "BV1cZno6pEQ2",
+  "recorded_at": "2026-10-26",
+  "parent_idx": 6,
+  "parent_topic": "动和二技能攻速加成为50",
+  "chapter": {
+    "title": "收尾结论：动和二技能的攻速加成认为是50",
+    "kind": "lecture",
+    "start": 1427,
+    "end": 1494
+  },
+  "window": {
+    "start": 1397,
+    "end": 1524
+  },
+  "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1cZno6pEQ2_p5_43081206551:p6:a0:33f9a4dd",
+      "proposition": "动和二技能的攻速加成认为是50",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [
+        "依据前瞻演示视频中澄闪、银灰、可露希尔三个干员的攻击间隔交叉验证",
+        "取代主播同场先前判断的60"
+      ],
+      "applies_to": "动和二技能",
+      "parameters": [
+        {
+          "name": "二技能攻速加成",
+          "value_raw": "50",
+          "value_norm": "50",
+          "unit": "无",
+          "source_span": "现在攻速的话认为就是加50了"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1435,
+          "end": 1439,
+          "quote": "现在攻速的话认为就是加50了"
+        },
+        {
+          "start": 1455,
+          "end": 1494,
+          "quote": "三个干员交叉验证的话 认为50就是最合理的 雪狼算的对"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1cZno6pEQ2_p5_43081206551:p6:a1:52df800d",
+      "proposition": "用攻击间隔反推动和二技能攻速时，澄闪会算得偏高，因为澄闪的攻击间隔不按通常方式计算；可露希尔会算得偏高，因为精度太低、可行范围太大",
+      "claim_type": "conclusion",
+      "category": "技能特例",
+      "conditions": [],
+      "applies_to": "动和二技能",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 1439,
+          "end": 1455,
+          "quote": "成闪那里会算的高一点 是因为成闪自己攻击间隔不对 可露希尔会算的高一点 是因为可露希尔那个他本身就精度太糙了 范围太大了"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 1427,
+      "time": "23:47",
+      "text": "已经干完了 再用橙闪啊 银灰啊 他们的攻击间隔去算那个小皇帝的攻速"
+    },
+    {
+      "t": 1435,
+      "time": "23:55",
+      "text": "现在攻速的话认为就是加50了"
+    },
+    {
+      "t": 1439,
+      "time": "23:59",
+      "text": "成闪那里会算的高一点 是因为成闪自己攻击间隔不对 可露希尔会算的高一点 是因为可露希尔那个他本身就精度太糙了 范围太大了"
+    },
+    {
+      "t": 1455,
+      "time": "24:15",
+      "text": "三个干员交叉验证的话 认为50就是最合理的 雪狼算的对"
+    },
+    {
+      "t": 1494,
+      "time": "24:54",
+      "text": "行了下了"
+    }
+  ],
+  "source_sha256": "984a9de9d56b5e6fdf50ed89da26446337b420e4ab5a02939a032bd31236c47c"
+}

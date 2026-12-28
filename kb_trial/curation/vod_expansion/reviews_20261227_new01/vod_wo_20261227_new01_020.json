@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_020",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "b5003e47b25f0a014ba9d0d1f91b633b8a47c2767b841209d4e73eb5d2288757",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "用演示视频中真言和酒神两名干员的伤害分别反推，动和三技能触发后的攻击力都是2.2倍（加120%）",
+      "verdict": "reject",
+      "reason": "与同批 vod_wo_20261227_new01_018:c01 是同一个结论，且攻击力+120%已由上线后的三技能说明给出（专精三，PRTS 页面）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "演示视频中打出3819伤害的另一名干员对不上2.2倍攻击力，原因是其技能倍率不是原先假设的两倍",
+      "verdict": "reject",
+      "reason": "原文没有点名干员，也没有给出实际倍率，只排除了「两倍」这个假设。冻河三技能的倍率为220%，已由上线后的技能说明给出（专精三，PRTS 页面）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

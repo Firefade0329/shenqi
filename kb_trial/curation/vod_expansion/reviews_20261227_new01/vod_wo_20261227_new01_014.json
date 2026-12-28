@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_014",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "020e96bb8c3f74caa6603e62aedebc9a723580bf4b2373292d0bba2833397fd9",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "眩晕在出伤的同一帧直接附加",
+      "verdict": "pending",
+      "reason": "缺两样：一是眩晕的来源（主播上号测试时没有说用哪名干员的哪个技能），不能写成所有眩晕的通则；二是「出生」是「出伤」的听写错字还是本字，同一分P 26:24 就有「弹道的出生」这种用法，两种读法结论不同。需要听音频、看画面确认后再定。库内 qq_expansion:w001644:c01 只讲眩晕与敌方结算的同帧先后，不重复也不矛盾。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "一次约三秒的眩晕，眩晕图标可见91帧",
+      "verdict": "pending",
+      "reason": "缺眩晕的来源和标称时长：「三秒」是候选按主播的读秒推定的，原话没有说这个眩晕标称几秒。主播中途改口说「好像是90帧」，再看后回到91帧。也没有说91帧是图标的可见帧数还是控制时长，库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c01 说红的眩晕实际控制比标称多两帧，两者口径要先对清。同场三技能的0.5秒眩晕又读成可见15帧，没有多出一帧。需要看画面确认。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

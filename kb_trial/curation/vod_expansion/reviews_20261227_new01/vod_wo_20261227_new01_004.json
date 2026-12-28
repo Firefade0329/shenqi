@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_004",
+  "stem": "BV1cZno6pEQ2_p2_43078451414",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "7f15ecab76e7e74d6f8312e6cc69c389d4fea83267f5c5bd2bd61a5709186569",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和施加二技能效果后，随后的那次攻击是范围攻击（AOE）",
+      "verdict": "reject",
+      "reason": "「施加触发型效果后的下次普通攻击造成范围伤害」已由上线后的第二天赋说明给出（PRTS 页面，2026-11-01 上线的实装数据）。主播只是在演示视频里认出这一次是范围攻击，没有额外的机制信息；原文也没有点名干员。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

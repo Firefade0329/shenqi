@@ -1,0 +1,758 @@
+{
+  "batch": "20261227_new01",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 65,
+  "decisions_count": 86,
+  "keep_count": 12,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261227_new01_001",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p1_43077665203",
+      "verdict": "reject",
+      "reason": "原文是照着技能说明整理时念出的一句术语释义（「仅在满足特定条件时触发一次性增益减一效果」），只是名词解释，没有说明怎么实现、什么时候结算，不构成可复用的机制结论。库内 vod_expansion:20261226_backlog10:BV14b4k6qEXt_p1_41385461141:vod_wo_20261226_backlog10_044:c02 已说明「触发型效果」是文案术语，各个效果实现方式不同。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_002",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p1_43077665203",
+      "verdict": "reject",
+      "reason": "闸门4：写下时还没有量攻击动画，是整理笔记时的预设。同一分P 27:06 量出阻回约2.2秒后，主播说「为什么不应该呀」，27:24 又说「难不成他这个动画的长度不是按攻击间隔算的」，预设与实测不符，原因没有找到，同场和后来的录播都没有再给结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_003",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p1_43077665203",
+      "verdict": "reject",
+      "reason": "冻河二技能专精三消耗5技力，已由上线后的技能说明给出（PRTS 页面，2026-11-01 上线的实装数据），推算过程里没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_003",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p1_43077665203",
+      "verdict": "reject",
+      "reason": "闸门4：只是演示视频里的一次读数（两秒六帧），主播当场说「为什么不应该呀」「怎么会这样呢」，没有找到原因，也没有得出结论；从哪一帧量到哪一帧没有交代，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_004",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p2_43078451414",
+      "verdict": "reject",
+      "reason": "「施加触发型效果后的下次普通攻击造成范围伤害」已由上线后的第二天赋说明给出（PRTS 页面，2026-11-01 上线的实装数据）。主播只是在演示视频里认出这一次是范围攻击，没有额外的机制信息；原文也没有点名干员。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_005",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "keep",
+      "claim": "冻河三技能的触发型效果转移给另一名干员时，不等飞行特效飞到：转移的同时，新持有者的技力就加一。",
+      "subject": "冻河三技能的触发型效果",
+      "condition": "冻河三技能期间，触发型效果从一名干员转移给另一名干员时；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序/技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看演示视频，看到转移那一刻新持有者的技力就加一，当场得出「飞过来的时间并不占时间」。技能说明只写了转移和每秒获得1点技力，没有写特效飞行期间效果算不算生效，这一点是说明之外的机制。「动合」「动和」是冻河的听写错字，「处罚效果」是「触发效果」，「技能比例」是「技力比例」，「一祭礼」是「一技力」，都按 PRTS 页面的技能说明核对。库里和同批都没有相同结论：同批 024:c01 讲的是转移给谁、每秒回多少，不讲转移耗不耗时。13:58 主播先把酒神普攻回的技力误认成效果回的，14:07 自己更正，这里引的是更正之后的判断。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_006",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "reject",
+      "reason": "只有帧号25出现、帧号9消失两个读数，没有说从哪里数起，别人无法复用。主播随后说要「上号看一下」再定；同场 P4 重新读数为帧号16出现、帧号1消失，并以三技能眩晕0.5秒收尾，这一条是没有定论的中间读数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_007",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "reject",
+      "reason": "只是对演示视频里一只敌人的一次性受击记录，用来凑倍率。60和40的减伤是减掉还是保留没有交代，敌人也没有点名，别人无法复用。主播在上线当天（BV1AoxW6kEbn_p2_43236066321 39:03 起）重看这段演示时说「四发火球没有爆条」「这我无法理解的」，计数和解释都没有定论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_007",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "reject",
+      "reason": "上线前按演示视频反推塔露拉三技能倍率，只是用来否定弹幕给的608%。上线后的说明为攻击力+140%、每个簇火250%，合计6.0倍（PRTS 页面，2026-11-01 上线的实装数据），已由技能说明给出，推算过程里没有留下别的机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_008",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "reject",
+      "reason": "闸门4：主播说「不太可能变」，讲的是自己反推演示视频时哪些量能调、哪些不能调，是推算过程的说明，不是游戏机制。实际数值已由上线后的技能说明给出（攻击力+140%、倍率250%，PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_009",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "verdict": "reject",
+      "reason": "上线前按演示视频估出约六倍，与上线后一致（攻击力+140%乘以倍率250%等于6.0倍，PRTS 页面），已由上线后的技能说明给出，推算过程里没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_010",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "上线前口头回答弹幕，没有演示也没有验证。内容只是「造成法术伤害的干员能吃脆弱、法术脆弱、法术增伤」这一通则，不是塔露拉特有的机制。照字面收进来还会漏条件：上线后的说明写明，目标处于灼燃损伤爆发期间时三技能改为造成元素伤害（PRTS 页面），主播这里没有提到。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_011",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "虚弱和每秒法术伤害持续6秒，已由上线后的第二天赋说明给出（无潜能时6秒，潜能5起8秒，PRTS 页面），推算过程里没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_012",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "「触发型效果触发时回复技力并治疗」已由上线后的第一天赋说明给出（PRTS 页面，2026-11-01 上线的实装数据），主播只是在演示视频里对上了这句说明，没有给出帧级的先后关系。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_013",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "上线前按演示视频只能看出「至少晕两秒」，上线后的一技能说明为眩晕3秒（PRTS 页面，2026-11-01 上线的实装数据）。准确数值已有，这个下限没有保留价值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_014",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "pending",
+      "reason": "缺两样：一是眩晕的来源（主播上号测试时没有说用哪名干员的哪个技能），不能写成所有眩晕的通则；二是「出生」是「出伤」的听写错字还是本字，同一分P 26:24 就有「弹道的出生」这种用法，两种读法结论不同。需要听音频、看画面确认后再定。库内 qq_expansion:w001644:c01 只讲眩晕与敌方结算的同帧先后，不重复也不矛盾。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_014",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "pending",
+      "reason": "缺眩晕的来源和标称时长：「三秒」是候选按主播的读秒推定的，原话没有说这个眩晕标称几秒。主播中途改口说「好像是90帧」，再看后回到91帧。也没有说91帧是图标的可见帧数还是控制时长，库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c01 说红的眩晕实际控制比标称多两帧，两者口径要先对清。同场三技能的0.5秒眩晕又读成可见15帧，没有多出一帧。需要看画面确认。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_015",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "keep",
+      "claim": "塔露拉三技能的火球（簇火）能不能碰到敌人，按碰撞判定，不按格子判定。",
+      "subject": "塔露拉三技能的火球（簇火）",
+      "condition": "塔露拉三技能的火球飞行途中碰到敌人时；碰到的那一帧敌人可以被选中",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播回答弹幕时先念出问题里的「是格判」，随后连说两遍「不是格判」和两遍「碰撞判定」，结论明确。原文没有点名干员，同场 P3 和 P4 都在讲塔露拉三技能的火球，上线当天的录播里主播用「火」「火球」称呼同一个东西，并说碰撞半径有0.5，与这里的说法一致，所以主体写成塔露拉三技能。库里 qq_expansion:w000729:c01 说「黑蛇火球没有碰撞体」，讲的是敌人不死的黑蛇的火球能不能被伊内丝打中，不是塔露拉的技能，不矛盾。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_016",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "三技能眩晕0.5秒已由上线后的技能说明给出（PRTS 页面，2026-11-01 上线的实装数据）。15帧是对演示视频的一次读数，主播接着在0.4秒和0.5秒之间犹豫，并猜「如果是因为一些动画暂停之类的机制问题」，没有就图标帧数得出可复用的结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_017",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "三技能攻击速度+80已由上线后的技能说明给出（专精三，PRTS 页面），主播试凑帧数的过程没有得出别的机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_018",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "攻击力+120%已由上线后的三技能说明给出（专精三，PRTS 页面），反推过程里没有别的机制信息。攻击力加成怎么衰减由同批 vod_wo_20261227_new01_023:c01 单独承接。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_019",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "闸门4：主播原话是「可不可以认为」「姑且可以认为一秒钟之内不会衰减」，依据只是反推结果较整。同一分P后面主播重新量过，明确说「每一秒衰减一次 8%」（1:04:04），已有同批 vod_wo_20261227_new01_023:c01 承接，这一条是它的中间推测，重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_020",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "与同批 vod_wo_20261227_new01_018:c01 是同一个结论，且攻击力+120%已由上线后的三技能说明给出（专精三，PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_020",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "原文没有点名干员，也没有给出实际倍率，只排除了「两倍」这个假设。冻河三技能的倍率为220%，已由上线后的技能说明给出（专精三，PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_021",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "三技能攻击4个敌人已由上线后的技能说明给出（PRTS 页面，2026-11-01 上线的实装数据），主播只是在画面里数出四个目标，没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_022",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "只是辨认一段演示视频里银灰和水月的攻击力从哪里来，是一次性的画面解读。能复用的部分（三技能触发型效果让持有者攻击力+120%）已由上线后的技能说明给出（PRTS 页面），衰减方式由同批 vod_wo_20261227_new01_023:c01 承接。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_023",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "keep",
+      "claim": "冻河三技能的触发型效果提供的攻击力加成每一秒衰减一次，每次减少8%。",
+      "subject": "冻河三技能的触发型效果提供的攻击力加成",
+      "condition": "触发时的攻击力加成为120%；效果触发之后、没有被重置时；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先提出「一秒之内不衰减、不是每帧衰减」的设想（40:21–40:34），再用演示视频里触发后不同时刻的伤害反推，57:59 起多次得到每秒掉8%，1:04:04 整理成笔记「每一秒衰减一次 8%」。「动和」是冻河的听写错字。54:47 曾说「每秒钟掉16的攻击力」，后面改为8%，以后面的为准。数值与上线后相符：PRTS 页面写专精三攻击力+120%、在15秒内衰减，120%÷15＝每秒8个百分点。技能说明只写「在15秒内衰减」，没有说按秒一次一次地掉，这一点是新信息。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_024",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：PRTS 页面写明「转移给冻河攻击范围内技力比例最高的另一名干员；冻河技能期间拥有该效果的干员每秒获得1点技力」。原话是整理技能描述，没有说明文字以外的机制，还漏了「冻河技能期间」这个条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_024",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "原话「礼动和开技能也会重置」听写残缺，重置的是衰减还是别的，主播没有说。上线后的技能说明已写明开技能时「立刻对范围内另一名干员施加触发型效果（已存在时改为将其触发）」，没有剩下新的信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_024",
+      "local_id": "c03",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "只说明笔记里一个数的来历，不是机制。145% 也和上线后不同：PRTS 页面专精三是+120%。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_025",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "与上线后一致，已由技能说明给出（PRTS 页面专精三消耗20）。推算只是量技力条长度（20.6 取 20），没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_026",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "只是演示视频的读数，用来反推二技能加多少攻速，而加50攻速已由上线后的技能说明给出。其中有复用价值的部分（澄闪为什么是24帧而不是25帧）由 040/c01、042/c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_026",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "中间推算：验算无误（15÷1.58≈9.49，15÷1.76≈8.52，减潜能的8后是50到68），但结论只是一个范围，准确值+50 已由上线后的技能说明给出。按帧数反推攻速要留半帧误差的做法，库里已有 vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_424:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_027",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "主播是在照念资料来核对演示视频的伤害，不是实测，也没有由此得出新的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_027",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "照念资料。X模组把单元初始伤害提高到35%，模组说明里直接写着（PRTS 页面「“辛劳之翼”」），没有新的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_027",
+      "local_id": "c03",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "照念模组说明（PRTS 页面「梦想终将实现」写明最高造成干员120%攻击力的伤害），没有新的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_028",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "模组和潜能的属性表里直接写着（PRTS 页面：Y模组三级攻速+7，潜能没有攻速），不是机制结论；原话「钱都没有」也听写残缺。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_028",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "验算无误（39÷1.57≈24.84，四舍五入为25），但这是主播后来推翻的算法：同场 P5 13:53、20:15 实测后认为澄闪的攻击间隔向下取整，实际是24帧。结论由 040/c01、042/c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_029",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "与 026/c02 是同一推算。显示值前后各留半帧来反推攻速的做法，库里已有 vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_424:c01；冻河二技能的准确值+50 已由上线后的技能说明给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_030",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "keep",
+      "claim": "澄闪的攻击动画和出伤完全分开，出伤时刻与命中特效没有关系。",
+      "subject": "澄闪的攻击动画、命中特效与出伤",
+      "condition": "澄闪开技能放出浮游单元攻击敌人时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播找到号、单独带澄闪进游戏逐帧看出伤后下的结论，不是看演示视频（1:40:11「得找一下号佬的号了」，1:44:29「纯成闪」）。「成闪」是澄闪的听写错字，「名著」是「命中」。紧接着 45:28 按33帧间隔数出伤：27帧之后是30帧、再之后是3帧，说明主播是看伤害数字、不是看特效来数的。库里没有澄闪或浮游单元出伤的条目；fc1:伤害结算-4-4#r1 讲的是「附加有动画的伤害只是特效」，不是同一件事。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_031",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "pending",
+      "reason": "缺关键信息：「另外两个」是另外两个浮游单元还是另外两个敌人，字幕里没有；「稳定错开了两帧」和前面的「打死一个之后」隔了将近两分钟，中间主播说「哎呀不对 我撤了」重新来过，不能确定说的是同一次测试，也不清楚是谁和谁错开两帧。要看画面才能定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_032",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "主播自己改口：同场 P5 开头（00:03、00:07）重测后说「爆炸之后会延一帧」，以后面的为准，见 037/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_033",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "单次演示视频的读数，没有点名是哪个干员；只用来支持二技能加50攻速（39÷1.5＝26），而+50 已由上线后的技能说明给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_034",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "验算无误，但只是通用的按帧四舍五入规则的一次套用，库里已有 qq_expansion:w000484:c01（攻击冷却按帧四舍五入取整）和 qq_expansion:w000677:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_035",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "和同批 037/c01 重复：那一条已写明没有自爆时出伤间隔固定，并多说了自爆之后延一帧。依据并入那一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_036",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "verdict": "reject",
+      "reason": "10%概率是天赋说明里直接写着的；保底只有一句「成闪的保底机制是这样的」，没有说保底怎么算。三个单元一起爆炸只遇到一次，主播自己也说是运气差，不能当成规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_037",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "keep",
+      "claim": "澄闪的浮游单元自爆之后，出伤会比原来固定的间隔晚一帧。",
+      "subject": "澄闪浮游单元自爆后的出伤时刻",
+      "condition": "澄闪开技能放出浮游单元攻击；没有自爆时出伤间隔固定",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号实测。P4 末尾主播在等浮游单元自爆，最后数到「22 下一次应该是25」，P5 开头接着连说两遍「爆炸之后会延一帧」，即实际出伤比预计的帧晚一帧。这是对 P4 1:48:36「爆炸并不影响出伤的帧数」的改口，以后说的为准（032/c01 已判 reject）。「爆炸」对应天赋说明里的「自爆」。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_038",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "pending",
+      "reason": "开技能的帧没有定下来：主播先说「八帧开的技能」，又说手动和自动逻辑不同的话「也有可能是七帧开」，所以才得出11到12帧两个可能。缺准确的开技能帧、开的是哪个技能、当时的攻速。同场 P5 20:04 上号测到「三帧开技能 七帧第一次出伤」（隔4帧），和这里的7→11、8→12 相符，但要看画面确认后才能写成「开技能后第4帧出伤」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_039",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "pending",
+      "reason": "原话「是出伤同帧会出现这个 浮游单元的位置和更新位置」语序残缺，看不出更新的是单元的位置、特效还是别的；当时在看演示视频还是上号画面也不清楚。又和 030/c01 主播说的「动画和出伤完全分开」不好对上。缺画面。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_040",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "keep",
+      "claim": "澄闪攻速合计加58时，实测攻击间隔是24帧，比按通常算法（攻击间隔除以攻速后四舍五入）得到的25帧少一帧。",
+      "subject": "澄闪的攻击间隔",
+      "condition": "基础攻击间隔39帧，攻速合计加58；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门上号凑出58攻速来验证。验算：39÷1.58≈24.68，四舍五入是25。13:04 起逐次读出伤帧为29、23、17、11，每次少6帧，每秒30帧，即24帧一次，与结论相符。「乘闪」「成闪」是澄闪的听写错字，「取证规则」是「取整规则」。取整的规则见 042/c01，本条是实测数据。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_040",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "reject",
+      "reason": "同批重复：没有说清哪里不同，042/c01 给出了具体规则（向下取整），040/c01 保留了实测数据。「这样的技能」还包括谁，主播没有说。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_041",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "reject",
+      "reason": "排除法的中间步骤，验算无误（39÷1.68≈23.2）；冻河二技能+50 已由上线后的技能说明给出。推算里用到的向下取整由 042/c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_042",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "keep",
+      "claim": "澄闪的攻击间隔按帧向下取整，不按通常的四舍五入：实际间隔是24帧时，按攻速算出来的值在24到25帧之间（含24，不含25）。",
+      "subject": "澄闪的攻击间隔取整方式",
+      "condition": "用基础攻击间隔39帧除以（1＋攻速加成）计算澄闪的攻击间隔时；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号测了攻速加58和加63两档后得出。验算：加58时39÷1.58≈24.68，实测24帧；加63时39÷1.63≈23.93，20:04「七帧第一次出伤」，下一次在第30帧，隔23帧。两档四舍五入分别是25和24，都比实测多一帧，向下取整都对得上。「乘闪」是澄闪的听写错字。演示视频里带攻速+7的澄闪加50后是24帧（39÷1.57≈24.84），上线后二技能专精三确为+50，也相符。库里 qq_expansion:w000484:c01、qq_expansion:w000677:c02 说攻击间隔一般按帧四舍五入，本条是主播明说「计算逻辑不一样」的例外，不算矛盾。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_042",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "keep",
+      "claim": "澄闪的攻击间隔是24帧时，攻速合计加成在57到62之间。",
+      "subject": "澄闪攻击间隔24帧对应的攻速范围",
+      "condition": "基础攻击间隔39帧，攻击间隔向下取整；攻速加成是合计值，包含模组自带的攻速；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "由 042/c01 的取整方式直接算出，主播当场给出上下限。验算：39÷1.62≈24.07，39÷1.63≈23.93，所以上限是62；39÷1.56正好等于25，会取成25帧，所以下限从56改为57（39÷1.57≈24.84）。与实测的加58为24帧相符。原候选里关于冻河给多少攻速的部分已删去，那个数已由上线后的技能说明给出。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_043",
+      "local_id": "c01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "reject",
+      "reason": "与上线后一致，已由技能说明给出（PRTS 页面专精三攻击速度+50）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_043",
+      "local_id": "c02",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "verdict": "reject",
+      "reason": "只解释这一次反推为什么偏高，数值已由上线后的技能说明给出。其中澄闪的取整方式由 042/c01 保留；可露希尔间隔短、误差大的部分见 029/c01 的理由。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_044",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "keep",
+      "claim": "塔露拉二技能触发后叠起来的层数，不再触发时每五秒掉一层，不是到时间一次掉光。",
+      "subject": "塔露拉二技能叠起来的层数",
+      "condition": "叠层之后没有再次触发二技能；上线前按官方演示视频的关卡倒计时测算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐个对演示视频里层数变化的倒计时，先前搞不懂为什么十秒内掉了两层，最后得出每五秒掉一层。三天后（2026-10-30）复述同一结论，并明说不是持续五秒，是衰减一层；上线后的实装测试（2026-11-01 录播）中主播说二技能和之前预测的没有出入。「塔罗拉」是塔露拉的听写错字。技能说明只写之后五秒内生效、可叠加，没写到时间只掉一层，所以这是说明之外的机制。库内没有塔露拉二技能的条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_044",
+      "local_id": "c02",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "keep",
+      "claim": "塔露拉二技能在五秒之内再次触发，会再叠一层，并重新开始计五秒。",
+      "subject": "塔露拉二技能叠起来的层数",
+      "condition": "距上一次触发或上一次掉层不超过五秒，刚好五秒也算；上线前按官方演示视频的关卡倒计时测算，刚好五秒这一点由上线后实测补充",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "和本单 c01 是同一套规则的两面：c01 讲不触发时怎么掉，本条讲掉层计时中途再触发怎么算。2026-10-30 复述时说衰减过程中再开一次技能就会刷新衰减；上线后的实装测试（2026-11-01 录播）中主播说二技能和之前预测的没有出入。库内没有相同条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_045",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "只是对演示视频里一种没有说明的敌人估了每次反击打掉多少血，敌人的血量、法抗和塔露拉的攻击力都没交代，换一个敌人就用不上。属于一次性读数（闸门4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_046",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "一次性读数，而且起点是推定的：主播自己说「虽然不知道时间」。特效十秒消失只是两层、每五秒掉一层的结果，规则已由 044 的 c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_047",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "是强度和手感判断，而且后来改口。上限写成四层，与上线后技能说明的最多五层不符（PRTS 页面）；2026-10-30 录播 01:19:32 重算后认为持续接敌可以在两层和三层之间循环，01:23:26 又说只要到过一次第四层，之后就是四层、三层循环，「想要维持这个高层数并不是很难 假设持续接底」。每五秒掉一层的规则已由 044 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_048",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "pending",
+      "reason": "主播看演示视频时插了一句「这是碰撞箱判定踏入……这不是地块判定」，没有说看的是哪个敌人、差了多少距离，之后的录播也没有用实装版本测过。这一点说明文字里没有，有机制价值。缺：实装后让敌人的碰撞箱先进入、坐标还没进入「国度」所在格时，看是否已经停顿。PRTS 页面备注只写对「国度」上所有没有停步标记的目标施加停顿，检测间隔还标着问号，也没有写按碰撞箱还是按坐标。库内没有直接矛盾的条目；麦哲伦的停顿按坐标属于哪一格判定（vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_009:c01），是另一名干员。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_049",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：一技能停顿时长随等级为3、4、5秒，专精三级5秒（PRTS 页面）。原话只量出「不少于四秒」这个下限，没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_050",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：三技能受击扩散「国度」每0.5秒最多触发1次，即15帧（PRTS 页面）。原话只得出大于九帧的下限，而且没说清两个时刻各对应哪一次受击。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_051",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "只是照技能效果记的笔记，已由上线后的技能说明给出：三技能攻击范围扩大、攻速提升、同时攻击「国度」上的所有敌人（PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_052",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "与同批 053 的 c02 是同一段话、同一结论，并入那条；进入时间不同而出伤时间相同，以及「塑心制」的原话都已收进那条的引文。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_052",
+      "local_id": "c02",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "只是主播撤回前一个判断的过程，结论「进入时不一定立刻受伤」已写进同批 053 的 c02，改口的原话放在那条的佐证里。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_053",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "keep",
+      "claim": "范围持续伤害有一种常见做法：敌人进入范围时，用碰撞箱给它挂上Buff，再由这个Buff按固定间隔造成伤害。这种做法下，多个敌人受伤的时刻不整齐。",
+      "subject": "靠进入范围时挂Buff实现的范围持续伤害",
+      "condition": "敌人进入范围的时间不同；统一索敌、同时结算的范围持续伤害不属于这一种",
+      "scope": "general_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲解索敌的几种类型时的说明，语气确定；「很奇」是「很齐」的听写错字，下一句「而这个的话就属于比较齐的那种类型」可以对照。库内 fc1:状态效果-22-12#r0、B093-halo-needs-collider#r0、qq_expansion:w001717:c01 只说光环用碰撞箱检测并挂Buff，没有说由此造成的持续伤害在多个敌人之间不同步，也没有说可以据此区分实现方式；本条保留这一部分。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_053",
+      "local_id": "c02",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "keep",
+      "claim": "干员国度铺出的「国度」地块，对范围内的敌人是在同一时刻统一索敌并造成每秒伤害的，不是敌人进入时各自挂Buff、各自计时：几个敌人进入的时间不同，受伤的时刻却相同，所以敌人进入国度时不一定立刻受到伤害。",
+      "subject": "干员国度第一天赋「国度」地块的每秒伤害",
+      "condition": "敌人处于「国度」地块内；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播起先（01:20:53）以为挂上时立刻触发一次伤害，两分钟后拉时间表对照几个敌人，当场改口，得出进入时间不同、出伤时间相同。「出生」是「出伤」、「挂倒」是「挂dot」的听写错字，「塑心制」指像塑心那样由干员自己的计时决定时刻（库内 vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_007:c01 说塑心的停顿时点由塑心自己的部署时间决定）。技能说明只写每秒受到伤害，没有说多个敌人是否同步，所以这是说明之外的机制。同批 052 的 c01、c02 并入本条。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_054",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "已由上线后的说明文字给出：移速降低20%来自模组特性，第一天赋降低的是攻速（PRTS 页面）。原话只是主播看错后自己反应过来，没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_055",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "verdict": "reject",
+      "reason": "只针对演示视频里的两个敌人，推断它们是空降到场，换个场合用不上；属于一次性现象（闸门4）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_056",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p2_43106829180",
+      "verdict": "reject",
+      "reason": "重复。弹道生成时记录来源当时的攻击力，库内已有 fc1:伤害结算-2-0#r0（缓存值是出膛那一刻带Buff的攻击力）、vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_347:c03（发射时记录来源、攻击力等）和 vod_wo_vod_b2_347:c02。另外候选写成有弹道的攻击都这样算，容易误解：vod_wo_vod_b2_351:c01、vod_wo_vod_b2_356:c02 说明命中时默认用来源的实时攻击力，缓存只在来源死亡或专门设定时才用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_057",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p2_43106829180",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：二技能第二次及以后使用时攻速加30（PRTS 页面）。推算用到的前摇波动，库内已有条目；「不按向上取整」这个前提另见本单 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_057",
+      "local_id": "c02",
+      "stem": "BV1UExu6GE6i_p2_43106829180",
+      "verdict": "pending",
+      "reason": "原话只有「前摇有明显的缩短 那么也就是不是向上取整逻辑」，没说是哪个量不向上取整，也没说为什么前摇缩短就能这样推。库内有 qq_expansion:w001685:c01、qq_expansion:w000677:c03（动画短于冷却时向上取整再加一帧），主播可能是说国度二技能不走那一支，但原文没有讲明，不能替主播补上。缺：主播对这个推理的完整说明，以及实装后国度二技能第二次开启时的攻击间隔和前摇帧数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_058",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p2_43106829180",
+      "verdict": "reject",
+      "reason": "已由上线后的技能说明给出：三技能同时攻击「国度」上的所有敌人（PRTS 页面）。与同批 051 也重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_059",
+      "local_id": "c01",
+      "stem": "BV1UExu6GE6i_p2_43106829180",
+      "verdict": "reject",
+      "reason": "按血条目测的一次读数，没说是哪种敌人；主播随后说轰炸「可能是一个负倍率」，也没有定论。上线后的技能说明已写明轰炸为攻击力80%的物理伤害（专精三级，PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_060",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。局内加成（包括走局内区间的藏品）在进图取整之后和其他局内加成一起做四则运算，库内已有 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_304:c01、vod_wo_vod_b2_303:c02、vod_wo_vod_b2_296:c01 和 fc1:帧时序与计时器-29-6#r4。原话举例的数字还疑似听写错误。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_060",
+      "local_id": "c02",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。集成战略里局外藏品与科技树在同一乘区加算，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_300:c01、vod_wo_vod_b2_302:c01；进图前先算并取整，见 vod_wo_vod_b2_285:c01、qq_expansion:w001194:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_061",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。集成战略里具有局内改变能力的效果一定不属于局外，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_290:c01、vod_wo_vod_b2_291:c01，本条只是换成「有局内条件」的说法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_061",
+      "local_id": "c02",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。大部分藏品与科技树同在局外区间，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_300:c01、vod_wo_vod_b2_297:c01；没有局内变化也不一定是局外，例外如悲伤的红，见 vod_wo_vod_b2_291:c02、vod_wo_vod_b2_292:c01。主播也说具体要逐个列表，自己没有这种表。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_062",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。攻击力倍率在攻击力属性结算完之后再相乘，不算攻击力加成，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_314:c02、vod_wo_vod_b2_315:c01。主播当场没记起所说的藏品是攻击力倍率还是伤害倍率，没有给出属于这一类的具体藏品，没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_062",
+      "local_id": "c02",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。伤害类加成在结算时相乘，见 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_281:c02、vod_wo_vod_b2_333:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_062",
+      "local_id": "c03",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "没说是哪些藏品、怎么叠加，只让观众去看一篇专栏，无法复用；库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c02、vod_wo_vod_b2_281:c02 已写明同类藏品先把数值加起来、再作为一个Buff相乘。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_063",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "重复。局外、局内是属性结算里的两段（vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_285:c01、vod_wo_vod_b2_304:c01），攻击力倍率在属性结算之后（vod_wo_vod_b2_315:c01），伤害不是属性、没有四则运算（vod_wo_vod_b2_281:c02），合起来就是本条的内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_064",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p1_43133960970",
+      "verdict": "reject",
+      "reason": "拉力随距离变化，库内已有更完整的公式：vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_755:c01（力度等于作用距离与初始距离之比的四次方乘以初始力度）和 fc1:位移-10-2#r9。原话是和小游戏钩爪比较时顺口一提，「随力度衰减」是什么意思没有说明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261227_new01_065",
+      "local_id": "c01",
+      "stem": "BV1gCsQ6wErS_p2_43134355226",
+      "verdict": "reject",
+      "reason": "讲的是设备运算负担，不是游戏内的机制；主播电脑卡顿时顺口一说，没有数据。离散型碰撞性能负担更低的说法库内已有（vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_063:c02）。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_032",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "899abd310eb96d72bc7e223fe8e3a1b6e634017fcbad2f429dc9b82eda3d3e8f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪的爆炸并不影响出伤的帧数。",
+      "verdict": "reject",
+      "reason": "主播自己改口：同场 P5 开头（00:03、00:07）重测后说「爆炸之后会延一帧」，以后面的为准，见 037/c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

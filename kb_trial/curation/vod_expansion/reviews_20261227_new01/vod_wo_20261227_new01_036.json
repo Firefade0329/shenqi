@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_036",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "82d3342083af2f0ca9b6110f8faa4916770aa3b9e8a952a1fad4acd7ac5edc05",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪浮游单元的爆炸概率是10%，久未触发后三个浮游单元一次全部爆炸，主播归因于保底机制。",
+      "verdict": "reject",
+      "reason": "10%概率是天赋说明里直接写着的；保底只有一句「成闪的保底机制是这样的」，没有说保底怎么算。三个单元一起爆炸只遇到一次，主播自己也说是运气差，不能当成规则。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

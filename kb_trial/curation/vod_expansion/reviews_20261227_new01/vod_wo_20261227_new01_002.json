@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_002",
+  "stem": "BV1cZno6pEQ2_p1_43077665203",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "fcf658dc099b3f90105aae519ed9786a54f7a39ac9ee07fb6629d2ce173b7468",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和二技能的阻回值等于攻击动画的长度",
+      "verdict": "reject",
+      "reason": "闸门4：写下时还没有量攻击动画，是整理笔记时的预设。同一分P 27:06 量出阻回约2.2秒后，主播说「为什么不应该呀」，27:24 又说「难不成他这个动画的长度不是按攻击间隔算的」，预设与实测不符，原因没有找到，同场和后来的录播都没有再给结论。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

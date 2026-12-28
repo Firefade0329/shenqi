@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_063",
+  "stem": "BV1gCsQ6wErS_p1_43133960970",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "21d3858c9ea9a6c6818539bfe90b8d8ada3473db4dbf08b4b9e884a5c5a31268",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "重复。局外、局内是属性结算里的两段（vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_285:c01、vod_wo_vod_b2_304:c01），攻击力倍率在属性结算之后（vod_wo_vod_b2_315:c01），伤害不是属性、没有四则运算（vod_wo_vod_b2_281:c02），合起来就是本条的内容。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

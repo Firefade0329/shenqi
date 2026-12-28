@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_054",
+  "stem": "BV1UExu6GE6i_p1_43104601696",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "7af46e175845a80c19c5d7c1a238e2ef47e88e8b90f1b46db5bb0affac0ecac8",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "已由上线后的说明文字给出：移速降低20%来自模组特性，第一天赋降低的是攻速（PRTS 页面）。原话只是主播看错后自己反应过来，没有别的机制信息。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

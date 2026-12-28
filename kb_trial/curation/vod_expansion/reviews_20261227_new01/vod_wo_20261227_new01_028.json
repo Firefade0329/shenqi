@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_028",
+  "batch": "20261227_new01",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:29Z",
+  "source_sha256": "2dd0214bad725533ccdae900473b86edc27394a8a25cae7dd3a913cee1843ec9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "澄闪的模组自带7攻速，潜能没有攻速加成。",
+      "verdict": "reject",
+      "reason": "模组和潜能的属性表里直接写着（PRTS 页面：Y模组三级攻速+7，潜能没有攻速），不是机制结论；原话「钱都没有」也听写残缺。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "按通常算法，澄闪自带7攻速再加50攻速，39÷1.57，攻击间隔应为25帧。",
+      "verdict": "reject",
+      "reason": "验算无误（39÷1.57≈24.84，四舍五入为25），但这是主播后来推翻的算法：同场 P5 13:53、20:15 实测后认为澄闪的攻击间隔向下取整，实际是24帧。结论由 040/c01、042/c01 保留。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

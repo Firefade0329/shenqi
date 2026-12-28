@@ -1,0 +1,941 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261227_new01",
+  "status": "approved",
+  "entry_count": 12,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261227_new01/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261227_new01/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261227_new01.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261227_new01_005",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p3_43079043024",
+      "local_id": "c01",
+      "claim": "冻河三技能的触发型效果转移给另一名干员时，不等飞行特效飞到：转移的同时，新持有者的技力就加一。",
+      "subject": "冻河三技能的触发型效果",
+      "condition": "冻河三技能期间，触发型效果从一名干员转移给另一名干员时；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序/技力",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p3_43079043024.txt",
+      "evidence": [
+        {
+          "text": "这个时间转移这个时间就加一了 证明这个Buff的传递是比较快的 这个中间的弹道演示什么的",
+          "t_start": 871,
+          "t_end": 883
+        },
+        {
+          "text": "这个Buff这个特效这个飞过来的时间并不占时间",
+          "t_start": 883,
+          "t_end": 891
+        }
+      ],
+      "evidence_sha256": "29fce4b5811beac0cc35286084802386a1839762e81e05e5883cf56b304b9248",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看演示视频，看到转移那一刻新持有者的技力就加一，当场得出「飞过来的时间并不占时间」。技能说明只写了转移和每秒获得1点技力，没有写特效飞行期间效果算不算生效，这一点是说明之外的机制。「动合」「动和」是冻河的听写错字，「处罚效果」是「触发效果」，「技能比例」是「技力比例」，「一祭礼」是「一技力」，都按 PRTS 页面的技能说明核对。库里和同批都没有相同结论：同批 024:c01 讲的是转移给谁、每秒回多少，不讲转移耗不耗时。13:58 主播先把酒神普攻回的技力误认成效果回的，14:07 自己更正，这里引的是更正之后的判断。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p3_43079043024",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p3_43079043024.txt",
+          "recorded_at": "2026-10-26",
+          "text": "我们用动合的三技能才能配合酒神和真言 来对付他 三技能会为一名干员施加标记",
+          "t_start": 803,
+          "t_end": 814
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p1_43077665203",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p1_43077665203.txt",
+          "recorded_at": "2026-10-26",
+          "text": "该处罚效果转移给动和攻击范围内 技能比例最高的另一名干员",
+          "t_start": 1067,
+          "t_end": 1112
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p1_43077665203",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p1_43077665203.txt",
+          "recorded_at": "2026-10-26",
+          "text": "技能期间拥有该效果的干员每秒获得一祭礼",
+          "t_start": 1146,
+          "t_end": 1228
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_015",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "local_id": "c01",
+      "claim": "塔露拉三技能的火球（簇火）能不能碰到敌人，按碰撞判定，不按格子判定。",
+      "subject": "塔露拉三技能的火球（簇火）",
+      "condition": "塔露拉三技能的火球飞行途中碰到敌人时；碰到的那一帧敌人可以被选中",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+      "evidence": [
+        {
+          "text": "火雨吃攻速 不考虑其他的火球 是格判 不是格判 不是格判 碰撞判定 碰撞判定",
+          "t_start": 1274,
+          "t_end": 1293
+        }
+      ],
+      "evidence_sha256": "291b55a34ad8e323793e48e39319151fafcf0604550bd43d95e2a99adcc2a2f7",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播回答弹幕时先念出问题里的「是格判」，随后连说两遍「不是格判」和两遍「碰撞判定」，结论明确。原文没有点名干员，同场 P3 和 P4 都在讲塔露拉三技能的火球，上线当天的录播里主播用「火」「火球」称呼同一个东西，并说碰撞半径有0.5，与这里的说法一致，所以主体写成塔露拉三技能。库里 qq_expansion:w000729:c01 说「黑蛇火球没有碰撞体」，讲的是敌人不死的黑蛇的火球能不能被伊内丝打中，不是塔露拉的技能，不矛盾。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "火球动不了多少距离 它的碰撞半径有0.5 算受击 0.61.2格 按理来讲 这么大的范围都可以碰撞",
+          "t_start": 3416,
+          "t_end": 3430
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔露拉火雨不是无来源吗",
+          "t_start": 315,
+          "t_end": 326
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就是无论这个火球是碰撞到它还是碰撞到它 都意味着他有碰撞超过0.5的能力",
+          "t_start": 78,
+          "t_end": 94
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "如果碰撞那一帧不可选中的话 也就挂不上谁",
+          "t_start": 3430,
+          "t_end": 3449
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_023",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "local_id": "c01",
+      "claim": "冻河三技能的触发型效果提供的攻击力加成每一秒衰减一次，每次减少8%。",
+      "subject": "冻河三技能的触发型效果提供的攻击力加成",
+      "condition": "触发时的攻击力加成为120%；效果触发之后、没有被重置时；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+      "evidence": [
+        {
+          "text": "每秒钟掉8% 并且",
+          "t_start": 3630,
+          "t_end": 3642
+        },
+        {
+          "text": "每一秒衰减一次 8%",
+          "t_start": 3844,
+          "t_end": 3857
+        }
+      ],
+      "evidence_sha256": "17c73272268f102bc5a6294e4f016417d3734237d47449293ea9d062102ab31f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先提出「一秒之内不衰减、不是每帧衰减」的设想（40:21–40:34），再用演示视频里触发后不同时刻的伤害反推，57:59 起多次得到每秒掉8%，1:04:04 整理成笔记「每一秒衰减一次 8%」。「动和」是冻河的听写错字。54:47 曾说「每秒钟掉16的攻击力」，后面改为8%，以后面的为准。数值与上线后相符：PRTS 页面写专精三攻击力+120%、在15秒内衰减，120%÷15＝每秒8个百分点。技能说明只写「在15秒内衰减」，没有说按秒一次一次地掉，这一点是新信息。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "在一定时间内衰减",
+          "t_start": 2407,
+          "t_end": 2418
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "既然我能算出来一个很整的数 我姑且可以认为一秒钟之内不会衰减",
+          "t_start": 2434,
+          "t_end": 2454
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "一加成并将并将标记传并传递出去 动和三技能期间啊",
+          "t_start": 2495,
+          "t_end": 2518
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p3_43079043024",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p3_43079043024.txt",
+          "recorded_at": "2026-10-26",
+          "text": "自身和动合会获得 在一定时间内衰减的高额攻击力加成",
+          "t_start": 814,
+          "t_end": 838
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "120的加工",
+          "t_start": 2356,
+          "t_end": 2376
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "现在触发型效果在水月身上",
+          "t_start": 3543,
+          "t_end": 3558
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "礼动和开技能也会重置",
+          "t_start": 3844,
+          "t_end": 3857
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_030",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p4_43080944192",
+      "local_id": "c01",
+      "claim": "澄闪的攻击动画和出伤完全分开，出伤时刻与命中特效没有关系。",
+      "subject": "澄闪的攻击动画、命中特效与出伤",
+      "condition": "澄闪开技能放出浮游单元攻击敌人时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+      "evidence": [
+        {
+          "text": "他这个动画和这个出伤完全分开",
+          "t_start": 6319,
+          "t_end": 6328
+        },
+        {
+          "text": "这个东西并不是以弹道在名著",
+          "t_start": 6348,
+          "t_end": 6353
+        },
+        {
+          "text": "或者说即使是的话 也和这个特效效果没有关系",
+          "t_start": 6353,
+          "t_end": 6376
+        }
+      ],
+      "evidence_sha256": "f75050a01d8f56f26fb5e637d054bfe8c2c4f8240a49c05b4c285ca7aec43797",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播找到号、单独带澄闪进游戏逐帧看出伤后下的结论，不是看演示视频（1:40:11「得找一下号佬的号了」，1:44:29「纯成闪」）。「成闪」是澄闪的听写错字，「名著」是「命中」。紧接着 45:28 按33帧间隔数出伤：27帧之后是30帧、再之后是3帧，说明主播是看伤害数字、不是看特效来数的。库里没有澄闪或浮游单元出伤的条目；fc1:伤害结算-4-4#r1 讲的是「附加有动画的伤害只是特效」，不是同一件事。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "仙人指纯成闪纯猪猪",
+          "t_start": 6269,
+          "t_end": 6308
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "10%的概率一次三个浮游单元",
+          "t_start": 7115,
+          "t_end": 7129
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "三帧开技能 七帧第一次出伤",
+          "t_start": 1204,
+          "t_end": 1208
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_037",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "local_id": "c01",
+      "claim": "澄闪的浮游单元自爆之后，出伤会比原来固定的间隔晚一帧。",
+      "subject": "澄闪浮游单元自爆后的出伤时刻",
+      "condition": "澄闪开技能放出浮游单元攻击；没有自爆时出伤间隔固定",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+      "evidence": [
+        {
+          "text": "哦爆炸之后会延一帧",
+          "t_start": 3,
+          "t_end": 7
+        },
+        {
+          "text": "爆炸之后会延一帧",
+          "t_start": 7,
+          "t_end": 20
+        }
+      ],
+      "evidence_sha256": "12df42d94706ebc2d990c5fa0c22ad2e600d5f262b1e67f63cbfca599c99c76a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号实测。P4 末尾主播在等浮游单元自爆，最后数到「22 下一次应该是25」，P5 开头接着连说两遍「爆炸之后会延一帧」，即实际出伤比预计的帧晚一帧。这是对 P4 1:48:36「爆炸并不影响出伤的帧数」的改口，以后说的为准（032/c01 已判 reject）。「爆炸」对应天赋说明里的「自爆」。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "程闪确定了一个事情 就是他出生的时间帧数",
+          "t_start": 6843,
+          "t_end": 6852
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "是固定的 间隔是固定的",
+          "t_start": 6852,
+          "t_end": 6858
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "保险起见也还是得先再看一下那个澄闪",
+          "t_start": 6833,
+          "t_end": 6843
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "10%的概率一次三个浮游单元",
+          "t_start": 7115,
+          "t_end": 7129
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "22 下一次应该是25",
+          "t_start": 7185,
+          "t_end": 7190
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "三帧开技能 七帧第一次出伤",
+          "t_start": 1204,
+          "t_end": 1208
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_040",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "local_id": "c01",
+      "claim": "澄闪攻速合计加58时，实测攻击间隔是24帧，比按通常算法（攻击间隔除以攻速后四舍五入）得到的25帧少一帧。",
+      "subject": "澄闪的攻击间隔",
+      "condition": "基础攻击间隔39帧，攻速合计加58；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+      "evidence": [
+        {
+          "text": "58的攻速会让成闪拥有24的攻击间隔 所以攻击间隔的计算逻辑 并不能用于乘闪这样的技能",
+          "t_start": 833,
+          "t_end": 847
+        },
+        {
+          "text": "按照理论计算来讲 应该是25",
+          "t_start": 859,
+          "t_end": 863
+        },
+        {
+          "text": "但是从实际表现来讲 成闪就是24",
+          "t_start": 863,
+          "t_end": 870
+        }
+      ],
+      "evidence_sha256": "69ed7ca5358473fc3d3b31015d2a07a5f84cd581e92778056fa4cbeabd457a61",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门上号凑出58攻速来验证。验算：39÷1.58≈24.68，四舍五入是25。13:04 起逐次读出伤帧为29、23、17、11，每次少6帧，每秒30帧，即24帧一次，与结论相符。「乘闪」「成闪」是澄闪的听写错字，「取证规则」是「取整规则」。取整的规则见 042/c01，本条是实测数据。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "那么我现在要验证的是 58攻速 究竟可不可以让他有24帧的攻击间隔",
+          "t_start": 573,
+          "t_end": 588
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "嗯有可能是取证规则不同",
+          "t_start": 588,
+          "t_end": 595
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "刚才是二十九二十三十七",
+          "t_start": 847,
+          "t_end": 855
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "三九比上二十四十一.625 三九比上二十五十一.56 分别是上限62 下限56",
+          "t_start": 1241,
+          "t_end": 1259
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "成闪的攻击间隔 从39帧变成24帧",
+          "t_start": 4280,
+          "t_end": 4297
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "哦爆炸之后会延一帧",
+          "t_start": 3,
+          "t_end": 7
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "另一种结算方法叫动画制 动画制就是我们最常熟悉的说 假设说如果攻击间隔除以攻速",
+          "t_start": 9803,
+          "t_end": 9823
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "然后的话四舍五入为197帧的动画",
+          "t_start": 9823,
+          "t_end": 9843
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_042",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "local_id": "c01",
+      "claim": "澄闪的攻击间隔按帧向下取整，不按通常的四舍五入：实际间隔是24帧时，按攻速算出来的值在24到25帧之间（含24，不含25）。",
+      "subject": "澄闪的攻击间隔取整方式",
+      "condition": "用基础攻击间隔39帧除以（1＋攻速加成）计算澄闪的攻击间隔时；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+      "evidence": [
+        {
+          "text": "30帧除上正位 不可能是63乘闪的攻击间隔 计算逻辑不一样 它向下取整",
+          "t_start": 1215,
+          "t_end": 1228
+        },
+        {
+          "text": "哎向下取整意味着如果他是24的话 那么实际上是在24~25之间",
+          "t_start": 1228,
+          "t_end": 1241
+        },
+        {
+          "text": "三九比上二十四十一.625 三九比上二十五十一.56 分别是上限62 下限56",
+          "t_start": 1241,
+          "t_end": 1259
+        },
+        {
+          "text": "不但是因为取整不行 所以是57",
+          "t_start": 1259,
+          "t_end": 1274
+        }
+      ],
+      "evidence_sha256": "c2983203bdfeca2c73f98bfc3332c9d9aa06ea4b6cedb62b8a3a4582c378a5b3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号测了攻速加58和加63两档后得出。验算：加58时39÷1.58≈24.68，实测24帧；加63时39÷1.63≈23.93，20:04「七帧第一次出伤」，下一次在第30帧，隔23帧。两档四舍五入分别是25和24，都比实测多一帧，向下取整都对得上。「乘闪」是澄闪的听写错字。演示视频里带攻速+7的澄闪加50后是24帧（39÷1.57≈24.84），上线后二技能专精三确为+50，也相符。库里 qq_expansion:w000484:c01、qq_expansion:w000677:c02 说攻击间隔一般按帧四舍五入，本条是主播明说「计算逻辑不一样」的例外，不算矛盾。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "嗯有可能是取证规则不同",
+          "t_start": 588,
+          "t_end": 595
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "58的攻速会让成闪拥有24的攻击间隔 所以攻击间隔的计算逻辑 并不能用于乘闪这样的技能",
+          "t_start": 833,
+          "t_end": 847
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "按照理论计算来讲 应该是25",
+          "t_start": 859,
+          "t_end": 863
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "但是从实际表现来讲 成闪就是24",
+          "t_start": 863,
+          "t_end": 870
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "三帧开技能 七帧第一次出伤",
+          "t_start": 1204,
+          "t_end": 1208
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "哦爆炸之后会延一帧",
+          "t_start": 3,
+          "t_end": 7
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "成闪的攻击间隔 从39帧变成24帧",
+          "t_start": 4280,
+          "t_end": 4297
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "另一种结算方法叫动画制 动画制就是我们最常熟悉的说 假设说如果攻击间隔除以攻速",
+          "t_start": 9803,
+          "t_end": 9823
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "然后的话四舍五入为197帧的动画",
+          "t_start": 9823,
+          "t_end": 9843
+        },
+        {
+          "stem": "BV14VZCB1EJR_p1_36119907781",
+          "source_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+          "recorded_at": "2026-02-17",
+          "text": "冷却逻辑是冷却向上取整再加一 这是两种计算规则",
+          "t_start": 9913,
+          "t_end": 9928
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_042",
+      "batch": "20261227_new01",
+      "stem": "BV1cZno6pEQ2_p5_43081206551",
+      "local_id": "c02",
+      "claim": "澄闪的攻击间隔是24帧时，攻速合计加成在57到62之间。",
+      "subject": "澄闪攻击间隔24帧对应的攻速范围",
+      "condition": "基础攻击间隔39帧，攻击间隔向下取整；攻速加成是合计值，包含模组自带的攻速；没有计入浮游单元自爆造成的延后",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-26",
+      "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+      "evidence": [
+        {
+          "text": "三九比上二十四十一.625 三九比上二十五十一.56 分别是上限62 下限56",
+          "t_start": 1241,
+          "t_end": 1259
+        },
+        {
+          "text": "不但是因为取整不行 所以是57",
+          "t_start": 1259,
+          "t_end": 1274
+        }
+      ],
+      "evidence_sha256": "acc3314fbd12da051aa141556be1fd79803077364ffbb4d862cabce0642e58b2",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "由 042/c01 的取整方式直接算出，主播当场给出上下限。验算：39÷1.62≈24.07，39÷1.63≈23.93，所以上限是62；39÷1.56正好等于25，会取成25帧，所以下限从56改为57（39÷1.57≈24.84）。与实测的加58为24帧相符。原候选里关于冻河给多少攻速的部分已删去，那个数已由上线后的技能说明给出。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "不可能是63乘闪的攻击间隔 计算逻辑不一样 它向下取整",
+          "t_start": 1215,
+          "t_end": 1228
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "哎向下取整意味着如果他是24的话 那么实际上是在24~25之间",
+          "t_start": 1228,
+          "t_end": 1241
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "那减去攻速加七还是加八",
+          "t_start": 1259,
+          "t_end": 1274
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "玩魔除了控七攻速之外 也没有什么东西",
+          "t_start": 6116,
+          "t_end": 6125
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "风扇是七",
+          "t_start": 1274,
+          "t_end": 1293
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p5_43081206551",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p5_43081206551.txt",
+          "recorded_at": "2026-10-26",
+          "text": "哦爆炸之后会延一帧",
+          "t_start": 3,
+          "t_end": 7
+        },
+        {
+          "stem": "BV1cZno6pEQ2_p4_43080944192",
+          "source_file": "transcripts_txt/BV1cZno6pEQ2_p4_43080944192.txt",
+          "recorded_at": "2026-10-26",
+          "text": "成闪的攻击间隔 从39帧变成24帧",
+          "t_start": 4280,
+          "t_end": 4297
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_044",
+      "batch": "20261227_new01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "local_id": "c01",
+      "claim": "塔露拉二技能触发后叠起来的层数，不再触发时每五秒掉一层，不是到时间一次掉光。",
+      "subject": "塔露拉二技能叠起来的层数",
+      "condition": "叠层之后没有再次触发二技能；上线前按官方演示视频的关卡倒计时测算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-27",
+      "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+      "evidence": [
+        {
+          "text": "然后这里的话就开始五秒钟掉一层了 五秒钟掉一层",
+          "t_start": 2172,
+          "t_end": 2187
+        },
+        {
+          "text": "然后20.1的时候掉到一层 20.1的时候掉到一层 15.1 按理会掉到零层 但是的话15.8的时候触发了啊",
+          "t_start": 2198,
+          "t_end": 2210
+        },
+        {
+          "text": "所以就是这样的逻辑了 五秒钟掉一层啊",
+          "t_start": 2210,
+          "t_end": 2228
+        }
+      ],
+      "evidence_sha256": "f4e5a371129c6245183a2a5270c38b6e62ee7795b5834e873529b809f2f1d4a9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐个对演示视频里层数变化的倒计时，先前搞不懂为什么十秒内掉了两层，最后得出每五秒掉一层。三天后（2026-10-30）复述同一结论，并明说不是持续五秒，是衰减一层；上线后的实装测试（2026-11-01 录播）中主播说二技能和之前预测的没有出入。「塔罗拉」是塔露拉的听写错字。技能说明只写之后五秒内生效、可叠加，没写到时间只掉一层，所以这是说明之外的机制。库内没有塔露拉二技能的条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "进行反击伤害 二技能触发",
+          "t_start": 2000,
+          "t_end": 2007
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "塔罗拉的强度如何",
+          "t_start": 4608,
+          "t_end": 4617
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "对是层数衰减 它不是持续五秒 它是衰减一层",
+          "t_start": 4722,
+          "t_end": 4730
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "从开技能之后 数五秒钟衰减一下 再数五秒钟衰减一层 再数五秒钟衰减一层",
+          "t_start": 4730,
+          "t_end": 4750
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_044",
+      "batch": "20261227_new01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "local_id": "c02",
+      "claim": "塔露拉二技能在五秒之内再次触发，会再叠一层，并重新开始计五秒。",
+      "subject": "塔露拉二技能叠起来的层数",
+      "condition": "距上一次触发或上一次掉层不超过五秒，刚好五秒也算；上线前按官方演示视频的关卡倒计时测算，刚好五秒这一点由上线后实测补充",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-27",
+      "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+      "evidence": [
+        {
+          "text": "只要那个在五秒钟之内就是把它叠上去 那么的话他就会重置这个时间",
+          "t_start": 2144,
+          "t_end": 2156
+        },
+        {
+          "text": "他叠到了两层 并且重新刷新了时间",
+          "t_start": 2187,
+          "t_end": 2198
+        },
+        {
+          "text": "触发之后会在10.8掉到一层 但是12.5又触发了 所以加一",
+          "t_start": 2210,
+          "t_end": 2228
+        }
+      ],
+      "evidence_sha256": "9a6821c821d0554d0b8c0029de9e71dbc0944610c9e3dc68aacd45c676b94328",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "和本单 c01 是同一套规则的两面：c01 讲不触发时怎么掉，本条讲掉层计时中途再触发怎么算。2026-10-30 复述时说衰减过程中再开一次技能就会刷新衰减；上线后的实装测试（2026-11-01 录播）中主播说二技能和之前预测的没有出入。库内没有相同条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "进行反击伤害 二技能触发",
+          "t_start": 2000,
+          "t_end": 2007
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "塔罗拉的强度如何",
+          "t_start": 4608,
+          "t_end": 4617
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "如果那个衰减的过程中 突然又开了一下技能对吧 然后的话他就会刷新这个衰减",
+          "t_start": 4750,
+          "t_end": 4762
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        },
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "然后第二刀恰恰好好没有高于这个时间 所以他就叠上去了",
+          "t_start": 2156,
+          "t_end": 2172
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "13帧如果整五秒命中 整五秒间隔命中的话 他是可以叠起来攻 叠起来的",
+          "t_start": 5904,
+          "t_end": 5918
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+          "t_start": 5981,
+          "t_end": 5992
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "导致攻击力不增不减",
+          "t_start": 5992,
+          "t_end": 6002
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_053",
+      "batch": "20261227_new01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "local_id": "c01",
+      "claim": "范围持续伤害有一种常见做法：敌人进入范围时，用碰撞箱给它挂上Buff，再由这个Buff按固定间隔造成伤害。这种做法下，多个敌人受伤的时刻不整齐。",
+      "subject": "靠进入范围时挂Buff实现的范围持续伤害",
+      "condition": "敌人进入范围的时间不同；统一索敌、同时结算的范围持续伤害不属于这一种",
+      "scope": "general_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-10-27",
+      "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+      "evidence": [
+        {
+          "text": "比较经典的就是一种是进范围内 直接用碰撞箱给敌人挂上Buff",
+          "t_start": 5076,
+          "t_end": 5088
+        },
+        {
+          "text": "然后这个Buff挂上之后 会自动一定间隔的去对敌人造成伤害 这种的话他的伤害就不会很奇",
+          "t_start": 5088,
+          "t_end": 5101
+        }
+      ],
+      "evidence_sha256": "25d4efa0bb7d30cd56a957ca7ecc814550ca84e16ac426e8260f5b91f5d52a56",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲解索敌的几种类型时的说明，语气确定；「很奇」是「很齐」的听写错字，下一句「而这个的话就属于比较齐的那种类型」可以对照。库内 fc1:状态效果-22-12#r0、B093-halo-needs-collider#r0、qq_expansion:w001717:c01 只说光环用碰撞箱检测并挂Buff，没有说由此造成的持续伤害在多个敌人之间不同步，也没有说可以据此区分实现方式；本条保留这一部分。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "进范围的时间不同",
+          "t_start": 4992,
+          "t_end": 5008
+        },
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "说明他是同一时间进行的索敌和攻击",
+          "t_start": 5101,
+          "t_end": 5110
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261227_new01_053",
+      "batch": "20261227_new01",
+      "stem": "BV1UExu6GE6i_p1_43104601696",
+      "local_id": "c02",
+      "claim": "干员国度铺出的「国度」地块，对范围内的敌人是在同一时刻统一索敌并造成每秒伤害的，不是敌人进入时各自挂Buff、各自计时：几个敌人进入的时间不同，受伤的时刻却相同，所以敌人进入国度时不一定立刻受到伤害。",
+      "subject": "干员国度第一天赋「国度」地块的每秒伤害",
+      "condition": "敌人处于「国度」地块内；上线前按官方演示视频测算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-27",
+      "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+      "evidence": [
+        {
+          "text": "这个进范围就没有立刻挂倒的时间 进范围的时间不同 但是出生的时间是一样 dot是塑心制",
+          "t_start": 4992,
+          "t_end": 5008
+        },
+        {
+          "text": "而这个的话就属于比较齐的那种类型",
+          "t_start": 5088,
+          "t_end": 5101
+        },
+        {
+          "text": "说明他是同一时间进行的索敌和攻击",
+          "t_start": 5101,
+          "t_end": 5110
+        }
+      ],
+      "evidence_sha256": "5864832a3898b1a2fffab6ad23f58acef1e7d53c5dc0cf620012dd84c17a900e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播起先（01:20:53）以为挂上时立刻触发一次伤害，两分钟后拉时间表对照几个敌人，当场改口，得出进入时间不同、出伤时间相同。「出生」是「出伤」、「挂倒」是「挂dot」的听写错字，「塑心制」指像塑心那样由干员自己的计时决定时刻（库内 vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_007:c01 说塑心的停顿时点由塑心自己的部署时间决定）。技能说明只写每秒受到伤害，没有说多个敌人是否同步，所以这是说明之外的机制。同批 052 的 c01、c02 并入本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "天赋一是范围内减攻速和dot 减攻速和每秒dot",
+          "t_start": 3340,
+          "t_end": 3355
+        },
+        {
+          "stem": "BV1UExu6GE6i_p1_43104601696",
+          "source_file": "transcripts_txt/BV1UExu6GE6i_p1_43104601696.txt",
+          "recorded_at": "2026-10-27",
+          "text": "哎不对 这个就没有立刻挂dot 等一下啊 这个是立刻挂上了dot",
+          "t_start": 4982,
+          "t_end": 4992
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-27"
+}

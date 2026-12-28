@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_048",
+  "stem": "BV1UExu6GE6i_p1_43104601696",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "d22d942847854f6d6c496ff2f00b1be13abf97e8e86727af797845aad5a9f7f8",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "pending",
+      "reason": "主播看演示视频时插了一句「这是碰撞箱判定踏入……这不是地块判定」，没有说看的是哪个敌人、差了多少距离，之后的录播也没有用实装版本测过。这一点说明文字里没有，有机制价值。缺：实装后让敌人的碰撞箱先进入、坐标还没进入「国度」所在格时，看是否已经停顿。PRTS 页面备注只写对「国度」上所有没有停步标记的目标施加停顿，检测间隔还标着问号，也没有写按碰撞箱还是按坐标。库内没有直接矛盾的条目；麦哲伦的停顿按坐标属于哪一格判定（vod_expansion:20261226_backlog03:BV1FLvSBFEeQ_p1_35120024376:vod_wo_20261226_backlog03_009:c01），是另一名干员。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

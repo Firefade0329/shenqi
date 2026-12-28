@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_047",
+  "stem": "BV1UExu6GE6i_p1_43104601696",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:44:15Z",
+  "source_sha256": "49dc787e34a2dc5d6b2f76e449e44091c9712bb56f3bdcba908b669cadc651d6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": null,
+      "verdict": "reject",
+      "reason": "是强度和手感判断，而且后来改口。上限写成四层，与上线后技能说明的最多五层不符（PRTS 页面）；2026-10-30 录播 01:19:32 重算后认为持续接敌可以在两层和三层之间循环，01:23:26 又说只要到过一次第四层，之后就是四层、三层循环，「想要维持这个高层数并不是很难 假设持续接底」。每五秒掉一层的规则已由 044 保留。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

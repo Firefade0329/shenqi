@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_019",
+  "stem": "BV1cZno6pEQ2_p4_43080944192",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "864a8e5a20f01109e97641d381b2e888d2d2bd9b8cb84f4aa56885c773561bcd",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和三技能的攻击力加成触发后一秒之内不衰减，不是每帧线性衰减",
+      "verdict": "reject",
+      "reason": "闸门4：主播原话是「可不可以认为」「姑且可以认为一秒钟之内不会衰减」，依据只是反推结果较整。同一分P后面主播重新量过，明确说「每一秒衰减一次 8%」（1:04:04），已有同批 vod_wo_20261227_new01_023:c01 承接，这一条是它的中间推测，重复。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

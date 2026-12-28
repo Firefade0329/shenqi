@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261227_new01_003",
+  "stem": "BV1cZno6pEQ2_p1_43077665203",
+  "batch": "20261227_new01",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-27T23:42:54Z",
+  "source_sha256": "9b5052f13b3a5a56946677db9d2c55c1b5c9019d18fe5c3b68f1ccfc4e6ddbdf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "动和二技能的技力消耗为5SP",
+      "verdict": "reject",
+      "reason": "冻河二技能专精三消耗5技力，已由上线后的技能说明给出（PRTS 页面，2026-11-01 上线的实装数据），推算过程里没有别的机制信息。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "前瞻演示视频中，动和二技能的阻回量出来约2.2秒（两秒六帧）",
+      "verdict": "reject",
+      "reason": "闸门4：只是演示视频里的一次读数（两秒六帧），主播当场说「为什么不应该呀」「怎么会这样呢」，没有找到原因，也没有得出结论；从哪一帧量到哪一帧没有交代，别人无法复用。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
