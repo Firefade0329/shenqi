@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_014",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "e98bbcfc314818942b085a47e569cd5b1342397bd29a738e23011518e425ca69",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "实测出的攻击停步27帧是计算用的总占据时间，不一定等于攻击动画的准确播放长度，因为中间会有切状态机之类的东西导致帧数增加。",
+      "verdict": "reject",
+      "reason": "与同批 042/c01（停步时长由状态机决定，不完全等于动画长度）是同一条规则，引文已作为佐证并入 042/c01；27帧是总占据时间这一点已写进 013/c01。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

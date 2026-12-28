@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_011",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "7ddab4a66836a5bacf8fc1faafbfe154676c62871e8fafce4b823c66754f55b8",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播读到匪帮射手下一次开技能在30秒7帧，与第一次开技能（原文“PS14帧”，秒数识别不清）间隔28秒23帧。",
+      "verdict": "pending",
+      "reason": "28秒23帧与「第14帧到第7帧」能对上，但主播随后说「是不是算差了」「理论上是零」，下一轮读到第28帧，与理论差2帧，没有解释。缺：每轮技能间隔的稳定值，以及间隔是从挂Buff算还是从索敌算。"
+    }
+  ],
+  "review_note": "无保留；c01 pending"
+}

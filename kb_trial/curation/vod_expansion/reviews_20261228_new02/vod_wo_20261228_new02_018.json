@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_018",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "01c7919e531298318a1904658c147b862a04ac9581622dcb5e9fd2c3963eeae9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "被测匪帮敌人逐轮回技力的帧为：第一轮14帧、第二轮七帧、随后28帧、20~21帧，主播核对后都认为没有问题。",
+      "verdict": "reject",
+      "reason": "一次录像的逐轮读数，起点和每轮之间差多少没有说明，别人没法照着用；能复用的前摇和索敌帧已收在 007、008。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "影子的出生帧应该是五帧，不是主播原先按的零帧；按五帧修正后，被测匪帮敌人再下一轮回技力在12帧也没有问题。",
+      "verdict": "reject",
+      "reason": "更正的是主播自己表格里的出生帧，不是机制结论。"
+    }
+  ],
+  "review_note": "无保留；c01 reject；c02 reject"
+}

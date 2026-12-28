@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_023",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "ca266a9e9630bdb205ecee3cd05d6a8c5a1ed997ab76f3855da17f41c6cb1003",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播推算：匪帮敌人基础法抗有65、过载加30变成95时，过载对小克的输出才是削弱，否则是增益。",
+      "verdict": "reject",
+      "reason": "边算边改口的强度估算，条件（减多少防、哪种输出）都没说清。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

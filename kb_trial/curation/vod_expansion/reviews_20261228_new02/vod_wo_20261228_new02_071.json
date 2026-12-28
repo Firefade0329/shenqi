@@ -1,0 +1,65 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_071",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "fa6b8a6c1c4acf69adbc18550ffd8165de4efab79fd7acaee85504294646cb96",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "辐能源石虫被击杀后，过16帧爆炸。",
+   "subject": "辐能源石虫的死亡爆炸",
+   "condition": "以被击杀那一帧为第0帧，爆炸在第16帧",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "evidence": [
+    {
+     "text": "嗯击杀帧是七帧",
+     "t_start": 1607,
+     "t_end": 1623
+    },
+    {
+     "text": "嗯23帧",
+     "t_start": 1623,
+     "t_end": 1630
+    },
+    {
+     "text": "16帧",
+     "t_start": 1630,
+     "t_end": 1639
+    },
+    {
+     "text": "爆炸",
+     "t_start": 1639,
+     "t_end": 1648
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "自爆虫",
+     "t_start": 1510,
+     "t_end": 1515
+    },
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "从击杀到",
+     "t_start": 1521,
+     "t_end": 1567
+    }
+   ],
+   "reason": "主播说要看自爆虫「从击杀到」爆炸要多久，然后逐帧读出击杀在秒内第7帧、爆炸在第23帧，相差16帧。页面写的是延迟0.5秒，即15帧，实测多1帧，属于说明之外的信息。库内没有这个敌人的条目。",
+   "limitations": [
+    "只读了一次。",
+    "延迟0.5秒是 PRTS 页面写的，不是这一段的原话。",
+    "是普通的辐能源石虫还是辐能源石虫·α，原话没有说明；主播称它「自爆虫」。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

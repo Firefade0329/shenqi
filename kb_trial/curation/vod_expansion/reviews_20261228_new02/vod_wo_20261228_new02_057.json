@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_057",
+ "stem": "BV1mmxc6JE53_p3_43161159644",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "5e7cfd9ca4add8a6a9ba19a99c7a7f3e23e1613dd8adcfbb8b36160800e40114",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "普通的幽灵（敌人）数据为：五能量，十秒内速度120。",
+   "verdict": "reject",
+   "reason": "敌人说明／页面已给出：匪帮窃贼能量上限5、过载10秒内攻击速度+120。「幽灵」是匪帮窃贼的听写错字，能量上限5、过载10秒都和它的页面对得上。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "幽灵（敌人）的能量是最低的，攻速对幽灵没有什么意义。",
+   "verdict": "reject",
+   "reason": "能量上限最低是页面数值的比较；攻速对它没有意义，是因为它不攻击，页面也已写明。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

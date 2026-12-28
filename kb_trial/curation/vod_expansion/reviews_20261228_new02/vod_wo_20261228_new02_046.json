@@ -1,0 +1,22 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_046",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "462e57da89b0e6126aad031b99ace3f225e7a5d888f76ca77984d9bc1ea81024",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "匪帮射手的技能和普攻共用冷却，技能会受普攻冷却影响。",
+      "verdict": "reject",
+      "reason": "和同批 106/c01 是同一件事，那一条还写了近战攻击，也更晚、更明确；这里的引文并入那一条的佐证。",
+      "duplicate_of": "vod_expansion:20261228_new02:BV1zTxi6eETX_p3_43189342092:vod_wo_20261228_new02_106:c01"
+    }
+  ],
+  "review_note": "1 条保留"
+}

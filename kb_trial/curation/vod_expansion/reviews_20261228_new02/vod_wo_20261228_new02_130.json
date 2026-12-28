@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_130",
+ "stem": "BV1zTxi6eETX_p4_43190389426",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "274fcd8141cfb6868b7b691e7dd90b43f4c23e52db38ea55eb9e3e70a1026322",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "不义之财的匪帮射手和匪帮轰击手都是远程敌人，是这批敌人里主要的远程",
+   "verdict": "reject",
+   "reason": "敌人说明／页面已给出：匪帮射手、匪帮轰击者的攻击方式都含远程。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播先问匪帮射手和轰击手的攻击半径是不是都为2.2，查看后更正其中一个是2.6",
+   "verdict": "reject",
+   "reason": "页面已给出：匪帮射手攻击半径2.2，匪帮轰击者2.6。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_116",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "6e2ab67ad15693514f56838f1949a8f05117c6b26d5d31e812e6c883705a0173",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播更正：之前反推塔露拉持续伤害倍率时没有除以敌人法抗，之前得出的倍率是错的",
+   "verdict": "reject",
+   "reason": "只是说自己的估算漏除了法抗，不是游戏机制；上线后倍率已在说明里给出。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

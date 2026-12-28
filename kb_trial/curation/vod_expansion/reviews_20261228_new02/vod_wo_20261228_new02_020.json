@@ -1,0 +1,69 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_020",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "52cde98c6db9fcf18baa039b001144dbbb8ddf02fc318244a5e47582b5c31514",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c02",
+      "claim": "偷取防御力按最终加算扣减目标的防御力。",
+      "subject": "偷取防御力的效果",
+      "condition": "计算被偷取目标的防御力时",
+      "scope": "universal",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "偷取防御是最终加算",
+          "t_start": 5988,
+          "t_end": 6002
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "text": "他在那个就是偷了100攻之后 他基础就100攻 他100攻的话 然后再最终加扣了100",
+          "t_start": 2813,
+          "t_end": 2826
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "text": "直接成要用直接成来看 比如说",
+          "t_start": 6571,
+          "t_end": 6592
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "text": "偷取也可以吧 偷取也可以",
+          "t_start": 6592,
+          "t_end": 6612
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "text": "最终成是局内第四顺位 中间还有一个最终加算",
+          "t_start": 3393,
+          "t_end": 3405
+        }
+      ],
+      "reason": "主播把它和侵蚀损伤的直接加算对着说，语气确定。第二天又提到时，字幕是「有偷取防御直接加算啊 不是最终加算」，照语序应是先说成直接加算、当场改口「啊不是，最终加算」。库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_299:c02 的偷取攻击力也是先乘后减，与此一致；偷取防御库内没有。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "具体是哪些干员的偷取没有逐个核对，主播只提到循岚会偷防御力。",
+        "2026-10-30（BV1zTxi6eETX P1 1:55:07）的字幕是「有偷取防御直接加算啊 不是最终加算」，字面和本条相反；按上下文是口误后自己更正（「啊不，是最终加算」）：同场 1:49:52 他说可以用偷取分辨直接乘和最终乘，这只有偷取按最终加算时才做得到。未核听音频。",
+        "偷取攻击力也是最终加算：2026-09-26（BV1xRho6DEAQ P1 46:53、56:33）主播用伊内丝偷100点攻击力举例，排在直接乘之后、最终乘之前。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "侵蚀损伤的减防御是直接加算。",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01 已有：侵蚀损伤爆发减120防御，直接加算。"
+    }
+  ],
+  "review_note": "1 条保留；c01 reject"
+}

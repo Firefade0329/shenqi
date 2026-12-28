@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_019",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "6b1ba09b11688730cd194295a08c449ffd67ab9a7e3dc1b42a9c6fd4b16a5e8b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "基础80防御的匪帮小兵，20能量时防御翻五倍，过载再最终提升至200%，合计是十倍；主播先前说的15倍（1200防御）是错的。",
+      "verdict": "reject",
+      "reason": "与同批 026/c01 是同一结论（80防御、20能量、过载后800），026 是后面上号测伤害时的说法，更完整；这里的改口（不是15倍，是十倍）已作为佐证并入 026/c01。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

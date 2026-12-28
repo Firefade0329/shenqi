@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_009",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "a22f1a2081cdbb9c6a367a1c2e6adaeeff45b7b998802b0224202574ef3eea8b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "匪帮射手20秒内攻速加120、防御力最终提升至200%、法抗加30，持续时间结束后清空能量，冷却时间28（原文未带单位）。",
+      "verdict": "reject",
+      "reason": "过载的持续时间、攻速、防御、法抗、结束后清空能量，以及技能冷却28秒，PRTS 敌人页面已逐项给出。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

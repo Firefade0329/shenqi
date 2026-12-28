@@ -1,0 +1,78 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_037",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "b07f783bb9d39e00ebbb252c1684a0514269f84757fbe0fee0dc00e3eb0aca1a",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮轰击者被阻挡后做一次近战平A时，第1帧还在移动，之后停下，第63帧仍停着，过了第63帧才重新移动。",
+      "subject": "匪帮轰击者近战平A的停步时间",
+      "condition": "以部署干员为第0帧，第1帧阻挡",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "evidence": [
+        {
+          "text": "零部署一阻挡一还在动 然后一开始转向不动",
+          "t_start": 2381,
+          "t_end": 2388
+        },
+        {
+          "text": "63不动开始转向动",
+          "t_start": 2388,
+          "t_end": 2394
+        },
+        {
+          "text": "一次平A",
+          "t_start": 2394,
+          "t_end": 2402
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "但是他只有200防御",
+          "t_start": 1496,
+          "t_end": 1520
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "这东西0.3的速度",
+          "t_start": 1879,
+          "t_end": 1906
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "零部署63",
+          "t_start": 2281,
+          "t_end": 2319
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "近战前有27",
+          "t_start": 3037,
+          "t_end": 3040
+        }
+      ],
+      "reason": "逐帧实测，前后两次都读到63。段内没有点名：移速0.3对应 PRTS 页面匪帮轰击者的移动速度0.6乘以0.5，防御200、攻击间隔4.5也都是匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "干员什么时候离场、敌人是否过载没有交代。",
+        "匪帮轰击者头目没有单独测。",
+        "第2帧到第63帧停着，共62帧，和主播同段念的「62」对得上；这个对应是审读时的换算。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

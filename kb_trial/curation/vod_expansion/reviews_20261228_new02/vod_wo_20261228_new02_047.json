@@ -1,0 +1,68 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_047",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "d8e66ad2280e0252d425a1cf44990fbdbe4a6a7215dd59fbe4be3e40f29624e0",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮混混的攻击动画长30帧。",
+      "subject": "匪帮混混的攻击动画",
+      "condition": "没有额外攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "30帧",
+          "t_start": 4454,
+          "t_end": 4542
+        },
+        {
+          "text": "30的动画长度",
+          "t_start": 4618,
+          "t_end": 4700
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "小怪没啥特殊的 能量也低 过载也短",
+          "t_start": 4389,
+          "t_end": 4400
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "近战动画",
+          "t_start": 4400,
+          "t_end": 4403
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "text": "混魂动画30帧加120 攻速的话",
+          "t_start": 702,
+          "t_end": 727
+        }
+      ],
+      "reason": "两次念出30帧。段内只说「小怪」「能量也低、过载也短」「近战动画」，按 PRTS 页面只有匪帮混混（能量上限10、过载10秒、近战）符合，匪帮窃贼不攻击；第二天又说「混魂动画30帧」，「混魂」即混混。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "过载加120攻速后动画是否缩短，这里没有给出结果。",
+        "匪帮混混头目没有单独测。",
+        "这是动画长度，不是停在原地的时间，后者主播没有报数；别的敌人停步都比动画多2帧，见同批 042/c01。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "匪帮混混的攻击前摇是12到13帧。",
+      "verdict": "pending",
+      "reason": "两次读数是第14帧和第16帧，换算出的前摇却只差1帧；第16帧那次怎么得出13，主播没有解释，要看画面才能定。"
+    }
+  ],
+  "review_note": "2 条保留"
+}

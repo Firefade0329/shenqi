@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_113",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "efe6496030c2e491029a75b613d44371ad39ddd0942794fa9e7eeb5bf264153b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播逐帧看塔露拉官方演示视频，持续伤害依次在读数18、27、6、15、24处跳伤，其中18和27两次的血条变化看不清",
+   "verdict": "reject",
+   "reason": "上线前对着官方演示视频读帧，没说起点，多次读数看不清，别人无法复用。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

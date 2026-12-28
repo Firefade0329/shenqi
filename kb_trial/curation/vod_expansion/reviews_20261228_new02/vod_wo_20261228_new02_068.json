@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_068",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "beb2ee44e15c9c45a1652db9912a4a18d6447581eb66da26444a3d0032dc7abc",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "测试中阿斯卡伦瞬间开技能，正常情况下是两帧索敌，28帧部署时索敌落在29帧；实测确认为两帧索敌。",
+   "verdict": "reject",
+   "reason": "闸门3：几技能、开技能和部署的先后都没说清；部署后第二帧索敌是通则，不是阿斯卡伦特有的新信息。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

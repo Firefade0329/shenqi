@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_022",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "9e7eaa1eebf6abaf452ea8d5e219f580c87b6c9169f62d867a9a4a7c4186a13f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "基础80防御的匪帮小兵虽然加成后防御很高，但侵蚀损伤爆一次条就会让它跌成零甲。",
+      "verdict": "reject",
+      "reason": "没有上号测，是由库内 vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01（减120，直接加算）和基础防御80直接算出来的，属于强度估算。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "在合约里面，匪帮小兵不一定爆一次侵蚀损伤就变成零甲。",
+      "verdict": "reject",
+      "reason": "「在合约里面就不一定了」没有给出条件和数值，不构成规则。"
+    }
+  ],
+  "review_note": "无保留；c01 reject；c02 reject"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_093",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "225029b30911475dc2ab47aa84b49bfe8a0252c489f3d1df25af5456cf243094",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "锹甲（敌人，原文「桥甲」）本身的防御力为2500。",
+   "verdict": "reject",
+   "reason": "敌人说明／页面已给出：“桥夹”克里夫防御力2500；750 就是减70%后的数。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "锹甲（敌人）2500防御太多，侵蚀损伤对锹甲不是很有意义；如果轮次多，侵蚀损伤还是可以的。",
+   "verdict": "reject",
+   "reason": "强度评价，不是机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

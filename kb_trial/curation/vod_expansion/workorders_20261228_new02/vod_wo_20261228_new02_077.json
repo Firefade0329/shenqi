@@ -1,0 +1,103 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_077",
+  "batch": "20261228_new02",
+  "stem": "BV1zTxi6eETX_p1_43186586537",
+  "bvid": "BV1zTxi6eETX",
+  "recorded_at": "2026-10-30",
+  "parent_idx": 12,
+  "parent_topic": "扶手前摇较稳定的是41帧",
+  "chapter": {
+    "title": "扶手的攻击前摇与抢技力半径",
+    "kind": "lecture",
+    "start": 2858,
+    "end": 3661
+  },
+  "window": {
+    "start": 3368,
+    "end": 3691
+  },
+  "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1zTxi6eETX_p1_43186586537:p12:a0:037f8100",
+      "proposition": "反复实测扶手（敌人）的前摇，出现过40帧和41帧，比较稳定的是41帧。",
+      "claim_type": "observation",
+      "category": "帧时序",
+      "conditions": [
+        "同场较早一次测得42帧，且主播说过「好像不是很稳」",
+        "前摇从动作起点数到判定，具体起点帧原文未说"
+      ],
+      "applies_to": "扶手（敌人）",
+      "parameters": [
+        {
+          "name": "较稳定的前摇",
+          "value_raw": "41",
+          "value_norm": "41",
+          "unit": "帧",
+          "source_span": "比较稳定的是41帧"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3512,
+          "end": 3590,
+          "quote": "40帧 41帧\n比较稳定的是41帧"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3493,
+      "time": "58:13",
+      "text": "还算是比较稳定的"
+    },
+    {
+      "t": 3503,
+      "time": "58:23",
+      "text": "嗯十六十四"
+    },
+    {
+      "t": 3512,
+      "time": "58:32",
+      "text": "40帧 41帧"
+    },
+    {
+      "t": 3515,
+      "time": "58:35",
+      "text": "比较稳定的是41帧"
+    },
+    {
+      "t": 3590,
+      "time": "59:50",
+      "text": "巧射手回家"
+    },
+    {
+      "t": 3596,
+      "time": "59:56",
+      "text": "2.2半径扶手会抢2.2半径 这是5S 这是"
+    },
+    {
+      "t": 3603,
+      "time": "01:00:03",
+      "text": "然后这个汇流都是冷却计时器机制"
+    },
+    {
+      "t": 3617,
+      "time": "01:00:17",
+      "text": "前目前有测度31~34"
+    },
+    {
+      "t": 3661,
+      "time": "01:01:01",
+      "text": "射手红旗手混混自爆虫护杖 扶手"
+    },
+    {
+      "t": 3688,
+      "time": "01:01:28",
+      "text": "桥夹"
+    }
+  ],
+  "source_sha256": "19854c6f383203c8395170cc07ed3d8e79bdf256b9ed5d9db746689dc1e6dd8c"
+}

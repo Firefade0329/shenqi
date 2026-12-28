@@ -1,0 +1,61 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_038",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "ea8614d7c355450a20815d6363d9c29086ed585c1ffbf722d616b9032c1481ae",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮轰击者的近战攻击前摇是27帧。",
+      "subject": "匪帮轰击者的近战攻击前摇",
+      "condition": "以部署干员为第0帧测得",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "27帧前摇",
+          "t_start": 2437,
+          "t_end": 2499
+        },
+        {
+          "text": "近战前有27",
+          "t_start": 3037,
+          "t_end": 3040
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "零部署",
+          "t_start": 2426,
+          "t_end": 2437
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "这东西0.3的速度",
+          "t_start": 1879,
+          "t_end": 1906
+        }
+      ],
+      "reason": "主播实测，测完远程之前又复述「近战前（摇）有27」。敌人的认定同 037/c01：移速0.3、攻击间隔4.5都只对得上匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "从抬手还是从阻挡开始数，主播没有明说。",
+        "有没有一帧的波动、过载时是否变化没有说。",
+        "匪帮轰击者头目没有单独测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

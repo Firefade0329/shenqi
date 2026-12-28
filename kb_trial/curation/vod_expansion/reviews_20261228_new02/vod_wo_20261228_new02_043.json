@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_043",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "5b88a8049cdead83a1ca5f1e6fabb045fe364ca67784d365ff8232366b24a494",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "被测匪帮敌人在不同位置的远程攻击，出弹道的帧各自稳定却彼此不同，读到31~32帧，也读到34帧，原因未明。",
+      "verdict": "pending",
+      "reason": "读数从31、32到34都有，主播中途说自己定错了，又说确实存在，没有说清哪些站位对应哪个数。缺：31到34帧是不是同一口径的前摇波动，以及从索敌还是抬手开始数。"
+    }
+  ],
+  "review_note": "无保留；c01 pending"
+}

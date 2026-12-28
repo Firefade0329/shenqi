@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_095",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "725e8daa9fb44914615449c96a485970a8cf5615fb90409c74b51b47ad341dd6",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "锹甲（敌人，原文「乔加」）的攻击半径为2.2，算上受击（原文「算售机」）后为2.45。",
+   "verdict": "reject",
+   "reason": "与库内重复：vod_wo_vod_b2_149:c02 已写敌人的攻击距离等于攻击半径加0.25；攻击半径2.2页面已给出，2.45 只是相加。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

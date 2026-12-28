@@ -1,0 +1,60 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_055",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "batch": "20261228_new02",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:43:37Z",
+  "source_sha256": "9f336f9285f9b3677758c73138ef99d692e6689af73826c9acfb531f4561914b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫清空废热喷口的技力时，连技力的冷却（回下一点技力的进度）也一起清掉。",
+      "subject": "“桥夹”克里夫清空废热喷口技力的效果",
+      "condition": "“桥夹”克里夫清空废热喷口的技力时",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "evidence": [
+        {
+          "text": "清空SP",
+          "t_start": 6637,
+          "t_end": 6682
+        },
+        {
+          "text": "清空记忆与记忆的冷却",
+          "t_start": 6838,
+          "t_end": 6854
+        },
+        {
+          "text": "对的记忆力和技力的冷却都被清了",
+          "t_start": 6860,
+          "t_end": 6875
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "也是他是个敌方装置",
+          "t_start": 6915,
+          "t_end": 6920
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "乔家克里夫",
+          "t_start": 7012,
+          "t_end": 7056
+        }
+      ],
+      "reason": "主播专门测「清空SP」到底清什么，先说「清空技力与技力的冷却」，看完画面后确认「都被清了」。「记忆」「记忆力」是技力的听写错字，后半句「技力的冷却」写对了。对象同场说是「敌方装置」，紧接着讲的就是“桥夹”克里夫；本活动里清空装置技力的只有他进入第二形态时清空场上所有废热喷口这一条（PRTS 页面）。页面只写清空技力，没有写冷却进度也清。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "原话没有直接说出喷口和“桥夹”克里夫的名字，主体是按 PRTS 页面对上的。",
+        "「技力的冷却」指自然回复下一点技力的进度，取自库内 qq_expansion:w000584:c01 的说法。",
+        "清空发生在“桥夹”克里夫第一形态被击倒、重生结束后，即将进入第二形态时，这是 PRTS 页面写的，不是这一段的原话。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

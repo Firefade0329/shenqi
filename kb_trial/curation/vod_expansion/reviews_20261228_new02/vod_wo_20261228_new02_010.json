@@ -1,0 +1,73 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_010",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "cbc82bd43d2f8678f631cdd8f824ed59b11072c89a90a8e5c0f89755b715b5ed",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "敌人的冷却类技能，一般从技能释放完毕时开始转冷却。",
+      "subject": "敌人的冷却类技能",
+      "condition": "一般情况；释放完毕指技能动画播完，不是前摇结束",
+      "scope": "universal",
+      "category": "冷却",
+      "evidence": [
+        {
+          "text": "一般来讲 冷却类技能从技能释放完毕开始",
+          "t_start": 2751,
+          "t_end": 2759
+        },
+        {
+          "text": "转冷却",
+          "t_start": 2759,
+          "t_end": 2776
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "冷却时间28 间隔",
+          "t_start": 2737,
+          "t_end": 2746
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "text": "敌人有两类技能 一类是冷却类技能 一类是技力类技能",
+          "t_start": 775,
+          "t_end": 789
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "text": "大部分技能你骗一个抬手 他就会打完一整套的 他不会说值一个前摇就结束了",
+          "t_start": 810,
+          "t_end": 825
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "text": "从什么时候开始回SP或者是冷却 都是从动画结束 都是从技能动画结束开始回冷却",
+          "t_start": 825,
+          "t_end": 844
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "text": "动画结束开始转冷却",
+          "t_start": 5007,
+          "t_end": 5024
+        }
+      ],
+      "reason": "主播算匪帮射手的技能周期时给出的通用规则，语气是「一般来讲」，已写进条件。库内只有「放技能要等冷却清零」，没有说冷却从什么时候开始转。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "哪些技能例外没有说。",
+        "「释放完毕」指技能动画播完，不是前摇结束：2026-10-31（BV1FBxC64ER4 P4 13:45）主播说冷却和技力都是从技能动画结束开始回，同日 P2 1:23:27 测“桥夹”克里夫也是「动画结束开始转冷却」。",
+        "技能动画结束和敌人重新开始走不是同一帧，“桥夹”克里夫的技能动画110帧、停在原地112帧（同日 P2 1:20:05、13:28）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

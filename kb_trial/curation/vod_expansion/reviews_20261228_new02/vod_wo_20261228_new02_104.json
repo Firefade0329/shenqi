@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_104",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "6a3947b4e49f62a0be37293ed380d644600d40e230cbdd88520773bf98fb23b0",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "匪帮混混的动画为30帧；主播提到加120攻速的情况，认为计算时需要考虑临时加攻速的问题，没有给出结果",
+   "verdict": "reject",
+   "reason": "一句残缺的念数：没说是哪个动画，也没说加120攻速后怎样，没有结论。+120 攻速是说明里的过载数值。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

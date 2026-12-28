@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_063",
+ "stem": "BV1mmxc6JE53_p3_43161159644",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "825e73cf05125db64dab66a220c91b69d90daa2fb74a5f644d9112ee9fe4e23f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "自爆原石虫（红色原石虫）的死亡爆炸吃不了任何Buff。",
+   "verdict": "reject",
+   "reason": "与库内重复：fc1:伤害结算-1-6#r1（敌人进入死亡状态机时会清掉所有Buff）、fc1:伤害结算-1-6#r2（死亡状态机内加攻减攻都不生效）已有同一条规则，这里只是用在源石虫的死亡爆炸上，而且没说测了哪些Buff。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

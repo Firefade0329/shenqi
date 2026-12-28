@@ -1,0 +1,1676 @@
+{
+  "batch": "20261228_new02",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 140,
+  "decisions_count": 182,
+  "keep_count": 42,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261228_new02_001",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "麒麟R夜刀的三技能看起来会飞出去一个夜刀，飞出去的其实是画成夜刀样子的弹道，夜刀本体还在原来的部署位置。",
+      "subject": "麒麟R夜刀的三技能",
+      "condition": "三技能释放期间",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "语气确定，并在画面上指给弹幕看。原版夜刀没有技能，这里只能是麒麟R夜刀。库内 qq_expansion:w000398:c01 已收三技能弹道的半径、速度和判定，没有说本体留在原处，这里只收这一点。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_001",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "「杰哥」指予愿安洁莉娜（二技能滑翔起飞）。主播说飞出去的形象和普通弹道没有区别、只是画成杰哥的样子；库内 qq_expansion:w001587:c01 说安洁莉娜的飞「不只是弹道动画」，模型绑在弹道上，攻击点、受击点都跟着走。两边在「是不是只是个弹道」上对不上。缺：滑翔期间攻击点、受击点到底跟不跟着弹道，以及两边说的是不是同一个技能。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_002",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "与库内 qq_expansion:w001182:c03（角色类单位没有位移能力，只能再部署）和 qq_expansion:w001543:c01（移动的本质是再部署）结论相同；多出的「中间是演出效果」前后都带「应该」「可能」「大体上来讲」，不单独成卡。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_003",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "只是对弹幕说法当场复看一次的现象，技能是哪一个也没确认，弹幕说的效果名听写不清，没有可复用的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_004",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "予愿安洁莉娜的三技能算再部署，会清掉她身上的Buff。",
+      "subject": "予愿安洁莉娜的三技能",
+      "condition": "予愿安洁莉娜用三技能再部署时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说二技能不该丢效果，再说三技能是再部署、要清Buff，并强调就是再部署、不能说「算作」。「杰哥」是予愿安洁莉娜的昵称：同段说的二技能飞行、三技能换位置，与 PRTS 页面上予愿安洁莉娜的二技能滑翔、三技能移动到目标敌人所在格一致。库内 qq_expansion:w001543:c01 只有通用的「移动的本质是再部署」，没有点名这个技能，也没讲清Buff。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_004",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "「饼干」是哪位干员没有核到官方名（其他录播里也只有昵称），缺主体；「再部署一般清Buff」这一半已写进本单 c01 的语境。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_005",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "装置是废热喷口，PRTS 页面已写明不同关卡里初始技力不同（0、25、50／50），属于页面已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_005",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "废热喷口的初始技力和消耗页面已给出；「初始技力由鹰角设置」不是机制。同段前面又说「技能的触发不是立刻的」，到底第几帧开始喷没有测出结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_006",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "「他」指废热喷口还是敌人没有点明，也没说晚多少帧；同场 34:19 又说进图满技力就在零的时候开始喷，两句对不上。缺主体和实际触发帧。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_007",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "常规敌人的技能，第一次索敌落在出生后初始冷却满整秒再加一帧。实测匪帮射手第5帧出生，技能索敌在第6帧。",
+      "subject": "常规敌人的技能索敌帧",
+      "condition": "技能的初始冷却是整秒，且不超过10秒；帧号是一秒之内的第几帧，从0数起",
+      "scope": "universal",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用眩晕试出来：第5帧晕它仍会抬手，第6帧晕能打断，所以索敌在第6帧，并说这符合常规敌人的规律。2026-08-01 的录播也说过，0帧出生的敌人在10秒转好技能冷却、10秒1帧技能索敌。库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01 讲的是普攻的第一个索敌帧（出生后第2帧），不是技能。「云」是「晕」的误识。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_007",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "并入本单 c02：匪帮射手第5帧出生、第6帧技能索敌就是 c02 规则的实测例子。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_008",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "匪帮射手的技能从索敌到挂上Buff有8到9帧前摇，会波动一帧：第6帧索敌，第14帧挂上Buff，有时晚一帧。",
+      "subject": "匪帮射手的技能前摇",
+      "condition": "第5帧出生；帧号是一秒之内的第几帧，从0数起",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "索敌帧和挂Buff的帧都是逐帧读出来的，6到14正好8帧，晚一帧就是9帧，主播同场后面又说它的前摇带概率、同样操作可能结果不同。库内没有这个敌人的帧数。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_009",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "过载的持续时间、攻速、防御、法抗、结束后清空能量，以及技能冷却28秒，PRTS 敌人页面已逐项给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_010",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "敌人的冷却类技能，一般从技能释放完毕时开始转冷却。",
+      "subject": "敌人的冷却类技能",
+      "condition": "一般情况；释放完毕指技能动画播完，不是前摇结束",
+      "scope": "universal",
+      "category": "冷却",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播算匪帮射手的技能周期时给出的通用规则，语气是「一般来讲」，已写进条件。库内只有「放技能要等冷却清零」，没有说冷却从什么时候开始转。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_011",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "28秒23帧与「第14帧到第7帧」能对上，但主播随后说「是不是算差了」「理论上是零」，下一轮读到第28帧，与理论差2帧，没有解释。缺：每轮技能间隔的稳定值，以及间隔是从挂Buff算还是从索敌算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_012",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "第6帧打断、第8帧重新锁定，这两个数主播重复过，但没有交代用谁晕、晕几秒，第8帧是第几秒也没说；按库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p3_39344999227:vod_wo_20261226_backlog06_118:c02 的口径（晕住后隔几帧才能索敌），第5帧部署、第6帧晕住时应在第9帧才能索敌，差一帧。缺眩晕来源、时长和第8帧所在的秒数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_013",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "匪帮射手一次抬手攻击会让它停止移动27帧。",
+      "subject": "匪帮射手的攻击停步时间",
+      "condition": "匪帮射手抬手攻击一次时",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把27帧说了四次，并说明这是总占据时间，不是动画的准确长度。段内没有点名，移速0.35对应 PRTS 页面移动速度0.7乘以0.5，匪帮小兵里只有匪帮射手（和头目）符合，前后也一直在测匪帮射手。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_014",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "与同批 042/c01（停步时长由状态机决定，不完全等于动画长度）是同一条规则，引文已作为佐证并入 042/c01；27帧是总占据时间这一点已写进 013/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_015",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "敌人攻击时停下、打完再走，库内 fc1:索敌-21-5#r2 和 fc1:帧时序与计时器-12-10#r0、#r1 已有，没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_016",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "pending",
+      "reason": "第5帧出生、第14帧才开始移动，与库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01（出生后第2帧开始移动，即应为第7帧）差7帧，主播自己也问「为什么」「有问题」，没给原因，后面还说「有点奇怪」「不对」。缺：晚动的原因，以及14帧是不是受抬手或出生方式影响。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_017",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "匪帮射手放技能时的5秒自缚，要经过技能前摇才挂上。",
+      "subject": "匪帮射手技能附带的自缚",
+      "condition": "匪帮射手释放技能时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「自负」是「自缚」的误识：PRTS 页面写匪帮射手的技能会获得5秒自缚，10月31日的录播也点名匪帮射手有5秒自缚。页面没有说自缚什么时候挂上，主播实测是经前摇打出来的。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_018",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "一次录像的逐轮读数，起点和每轮之间差多少没有说明，别人没法照着用；能复用的前摇和索敌帧已收在 007、008。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_018",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "更正的是主播自己表格里的出生帧，不是机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_019",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "与同批 026/c01 是同一结论（80防御、20能量、过载后800），026 是后面上号测伤害时的说法，更完整；这里的改口（不是15倍，是十倍）已作为佐证并入 026/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_020",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "偷取防御力按最终加算扣减目标的防御力。",
+      "subject": "偷取防御力的效果",
+      "condition": "计算被偷取目标的防御力时",
+      "scope": "universal",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把它和侵蚀损伤的直接加算对着说，语气确定。第二天又提到时，字幕是「有偷取防御直接加算啊 不是最终加算」，照语序应是先说成直接加算、当场改口「啊不是，最终加算」。库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_299:c02 的偷取攻击力也是先乘后减，与此一致；偷取防御库内没有。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_020",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01 已有：侵蚀损伤爆发减120防御，直接加算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_021",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_304:c01 已有相同的计算顺序。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_021",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_304:c01、vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_289:c01 已写明关卡和合约词条属于局外加成，先于局内直接加算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_022",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "没有上号测，是由库内 vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01（减120，直接加算）和基础防御80直接算出来的，属于强度估算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_022",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "「在合约里面就不一定了」没有给出条件和数值，不构成规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_023",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "边算边改口的强度估算，条件（减多少防、哪种输出）都没说清。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_024",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "念敌人说明，PRTS 页面已给出（对目标及周围8格造成攻击力50%的物理伤害）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_025",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "天赋写着「至少造成攻击力30%的伤害」时，保底伤害只按自己的攻击力数值乘以30%计算，不乘技能倍率。",
+      "subject": "「至少造成攻击力30%的伤害」一类的保底天赋",
+      "condition": "按正常流程算出的伤害低于这个保底值时",
+      "scope": "general_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上号打出158的伤害后得出，并当场更正自己以前的理解。158约等于528乘以30%，528是同一次测试里的攻击力读数，数值对得上。与库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_284:c02（2026-09-26，说是把保底系数0.05换成0.3）不一致：那正是主播这里说的「以前一直以为」，按改口后的说法收。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_025",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "reject",
+      "reason": "并入本单 c01：「不是把0.05改成别的系数」是同一条结论的反面，单独成卡重复。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_026",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "verdict": "keep",
+      "claim": "匪帮射手攒满20点能量时，防御力是基础值的5倍；过载的「防御力最终提升至200%」再乘在这上面，合计10倍，基础80防御会变成800。",
+      "subject": "匪帮射手过载时的防御力",
+      "condition": "能量20点且处于过载；没有其他防御加成或减防",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先误算成15倍，后改为十倍，再上号用伤害核对。「这个怪80甲」对应 PRTS 页面匪帮射手的防御力80。PRTS 页面只写了过载最终提升至200%，能量加防和它怎样相乘是这里的结论。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_027",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "PRTS 页面写明只有「未处于过载状态时」才会定时失去能量，过载期间不掉属于页面已给出；是哪个敌人原文也没有点明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_028",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "讲费用尺工具怎样显示，不收工具用法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_029",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "讲费用尺工具，且库内 vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_764:c01 已有相同结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_030",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "过载加法抗30、攻速120，PRTS 页面已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_031",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "讲费用尺工具，「看不出费用在哪一帧扣掉」库内 vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_764:c01 已有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_032",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "讲计时工具的误差，不收工具用法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_033",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "录屏时可能录不到某一帧：游戏处理了两个逻辑帧，画面只显示一次。录不到的那一帧仍然存在，照常运算、照常生效。",
+      "subject": "逻辑帧与画面显示",
+      "condition": "用录屏或画面逐帧数帧时",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播解释为什么看画面数帧会少一帧，是游戏本身的表现，不是工具用法。库内只有画面帧率不影响逻辑帧（qq_expansion:w000578:c01、w001984:c01），没有说录屏会缺逻辑帧。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_033",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:trial_e2e1:BV1dVcbzFEdd_p2_35992767409:vod_wo_trial_e2e1_001:c01 已有同样的方法（几名干员的再部署倒计时错开一帧，用来逐帧计时）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_034",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "能量上限30、每5秒失去1点、基础防御200都在 PRTS 页面上；1400、2800由同批 026/c01 的规则直接算出，已写进它的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_035",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮轰击者的远程攻击和近战攻击冷却各自独立；被阻挡时不会因此强制抬手。",
+      "subject": "匪帮轰击者的远程攻击与近战攻击",
+      "condition": "在未被阻挡（远程攻击）和被阻挡（近战攻击）之间切换时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上号测试后的确定说法，第二天又说一遍「轰击手是远程近战独立冷却」。「未被阻挡时可远程攻击」页面已写，只放在条件里。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_036",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "测量时的操作建议（移速别选太整的），不是游戏机制，也没有给出误差有多大。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_037",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮轰击者被阻挡后做一次近战平A时，第1帧还在移动，之后停下，第63帧仍停着，过了第63帧才重新移动。",
+      "subject": "匪帮轰击者近战平A的停步时间",
+      "condition": "以部署干员为第0帧，第1帧阻挡",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "逐帧实测，前后两次都读到63。段内没有点名：移速0.3对应 PRTS 页面匪帮轰击者的移动速度0.6乘以0.5，防御200、攻击间隔4.5也都是匪帮轰击者。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_038",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮轰击者的近战攻击前摇是27帧。",
+      "subject": "匪帮轰击者的近战攻击前摇",
+      "condition": "以部署干员为第0帧测得",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测，测完远程之前又复述「近战前（摇）有27」。敌人的认定同 037/c01：移速0.3、攻击间隔4.5都只对得上匪帮轰击者。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_039",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "出生后第2帧索敌，库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01 和 qq_expansion:w000432:c02 已有这条通用规则，这里只是又一个符合的例子。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_040",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "库内 qq_expansion:w000577:c02 已有相同结论（解包得到的动画数值不准，只能实测）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_041",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮轰击者攻速加120时，攻击间隔实测是63帧：4.5秒的基础攻击间隔除以2.2，向上取整后再加1帧。",
+      "subject": "匪帮轰击者过载时的攻击间隔",
+      "condition": "过载期间攻速加120，没有其他攻速加成",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "4.5秒是135帧，除以2.2约61.4帧，向上取整62，再加1正好63，和实测一致。「向上取整再加一」的规则库内 qq_expansion:w000677:c03 已有，这里收的是这个敌人的实测值。4.5秒的攻击间隔对应 PRTS 页面的匪帮轰击者。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_042",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "敌人攻击时停在原地多久由状态机决定，不完全等于攻击动画的长度。",
+      "subject": "敌人攻击时的停步时长",
+      "condition": "敌人抬手攻击、停止移动期间",
+      "scope": "universal",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在匪帮轰击者身上得出，同场测匪帮射手时也说切状态机会让停步比动画多出几帧，测匪帮防御者又读到动画50帧、停步52帧，几处一致。库内只有攻击动画长度的规则，没有停步时长和动画长度的关系。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_043",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "pending",
+      "reason": "读数从31、32到34都有，主播中途说自己定错了，又说确实存在，没有说清哪些站位对应哪个数。缺：31到34帧是不是同一口径的前摇波动，以及从索敌还是抬手开始数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_044",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "与本批 007/c02 重复，匪帮射手第6帧技能索敌已写在那条里。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_045",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "第5帧出生、第7帧索敌，就是库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01（出生后第2帧是第一个索敌帧）的例子；「3N加一」只在第5帧这类出生帧才成立，不是匪帮射手固定的性质。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_045",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "由出生帧和三帧索敌推出来的一次性例子，没说干员在第几帧部署；干员部署后多少帧可被锁定，库内 vod_expansion:20261226_gapfill01:BV1g3NC6pEFt_p1_39902972402:vod_wo_20261226_gapfill01_061:c02 已有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_046",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "和同批 106/c01 是同一件事，那一条还写了近战攻击，也更晚、更明确；这里的引文并入那一条的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_047",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮混混的攻击动画长30帧。",
+      "subject": "匪帮混混的攻击动画",
+      "condition": "没有额外攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两次念出30帧。段内只说「小怪」「能量也低、过载也短」「近战动画」，按 PRTS 页面只有匪帮混混（能量上限10、过载10秒、近战）符合，匪帮窃贼不攻击；第二天又说「混魂动画30帧」，「混魂」即混混。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_047",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "pending",
+      "reason": "两次读数是第14帧和第16帧，换算出的前摇却只差1帧；第16帧那次怎么得出13，主播没有解释，要看画面才能定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_048",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：匪帮防御者每10秒失去1点能量、近战、各项属性，PRTS 页面都直接写着；主播是在念说明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_049",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "匪帮防御者近战攻击一次，会停在原地52帧，攻击前摇24帧。",
+      "subject": "匪帮防御者的近战攻击",
+      "condition": "没有进入过载（攻击速度没有被提高）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播轮到匪帮防御者时报出「50帧动画 52帧罚站和 24前摇」，随后上号复测，从18帧数到后一秒的10帧，说这是52帧（10+60-18=52，对得上）。「罚站」是同场 P1 说过的「一次抬手攻击的动画会让他停止不动」。PRTS 页面没有这组帧数，库内也没有匪帮防御者的条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_050",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "闸门1、4：弹幕说的「流血」是哪个敌人或哪个效果，原文没有点名；主播凭「无来源伤害」反问弹幕怎么判断的，没有上号验证，随后自己说「我不太确定这个事」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_051",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：每2秒夺取自身半径2.2内有能量且未过载的敌人1点能量、免疫能量夺取，是匪帮斧手 PRTS 页面的原文，主播在照着念。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_052",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "敌人走进正在喷的废热喷口的范围时，不会立刻减速：喷口每秒索敌一次，要等下一次索敌喷到它，才挂上减速。",
+      "subject": "废热喷口的减速",
+      "condition": "喷口已经在喷，敌人中途进入范围",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先疑心减速有 bug，换人阻挡、逐下撤退去试，最后说「非常明显」是喷上之后才挂 Buff，索敌只是每秒一次，并用它解释为什么怪在喷口里不会立刻减速。页面只写「每秒造成伤害，额外使敌人减速」，没有写进入范围后要等下一次索敌。库内没有废热喷口的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_053",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "废热喷口喷一次，一直待在范围里的敌人总共获得11点能量，因为开始喷的那一刻就先给1点。",
+      "subject": "废热喷口给敌人的能量",
+      "condition": "敌人从开始喷到喷完一直在范围内，且没有别的能量来源",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说在零的时刻就会瞬间加一点，再数能量条，从「是11点能量吗」到肯定「一个废热喷口有11点能量」。页面写的是10秒内每秒给1点，按字面容易算成10点，实测多出开头那一次。库内没有废热喷口的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_054",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "pending",
+      "reason": "被测的减防御是谁的效果，原文没有点名，只能从前后顺序猜是“桥夹”克里夫命中前减防御；中间念的几个伤害数（1114、1431、1181）也没说各自对应什么。缺：减防御的来源，以及每个读数对应的情况。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_055",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫清空废热喷口的技力时，连技力的冷却（回下一点技力的进度）也一起清掉。",
+      "subject": "“桥夹”克里夫清空废热喷口技力的效果",
+      "condition": "“桥夹”克里夫清空废热喷口的技力时",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测「清空SP」到底清什么，先说「清空技力与技力的冷却」，看完画面后确认「都被清了」。「记忆」「记忆力」是技力的听写错字，后半句「技力的冷却」写对了。对象同场说是「敌方装置」，紧接着讲的就是“桥夹”克里夫；本活动里清空装置技力的只有他进入第二形态时清空场上所有废热喷口这一条（PRTS 页面）。页面只写清空技力，没有写冷却进度也清。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_056",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：废热喷口属于敌方、持有孤立，本来就不能由我方干员充技力；原文也没有点出装置名，结论只有「看来是不行」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_057",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：匪帮窃贼能量上限5、过载10秒内攻击速度+120。「幽灵」是匪帮窃贼的听写错字，能量上限5、过载10秒都和它的页面对得上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_057",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "能量上限最低是页面数值的比较；攻速对它没有意义，是因为它不攻击，页面也已写明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_058",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "闸门4：看敌人说明时顺口带过，没有测试，也没有说清指寻路的哪一部分，不能当成对所有敌人成立的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_059",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：夺取能量的是匪帮斧手，匪帮窃贼没有这个效果；原话是在吐槽名字。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_060",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：爆炸半径1.25、延迟0.5秒、攻击力400%的法术溅射伤害、不可对空、给全场敌人1点能量，都是辐能源石虫页面原文。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_060",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "闸门4：读说明时说可以沉默，同场 [29:20]–[29:38] 又说「不知道沉默能不能」「应该沉默是可以」，之后找干员想试，没有报出结果。整句不确定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_061",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "一次性操作读数：0.2 换算成六帧只对当时那只敌人的移动速度成立，移动速度没有说。0.2 的偏移本身已收进 062/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_062",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "keep",
+      "claim": "辐能源石虫死亡爆炸的中心，不在它自己的坐标上，而是往下偏0.2格。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫死亡后爆炸时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先按「爆炸中心点向下偏移0.2」估算临界位置，再让敌人逐帧多走几帧去试炸得到和炸不到的分界，最后说「0.2是没什么错了」。爆炸半径1.25格是页面写的，偏移页面没有写。库内只有交通亭的爆炸偏移（vod_wo_20261226_backlog11_039:c01），不是同一个敌人。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_063",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "与库内重复：fc1:伤害结算-1-6#r1（敌人进入死亡状态机时会清掉所有Buff）、fc1:伤害结算-1-6#r2（死亡状态机内加攻减攻都不生效）已有同一条规则，这里只是用在源石虫的死亡爆炸上，而且没说测了哪些Buff。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_064",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：护障使2.5半径内实体类型为默认类或装置类的其他敌方单位法术抗性+30，是 PRTS 页面原文，主播在照着念。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_065",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "对未上线合约敌人数值的强度评价，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_065",
+      "local_id": "c02",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "强度比较和预测，主播自己说「还是得看他按什么思路」出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_066",
+      "local_id": "c01",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "verdict": "reject",
+      "reason": "只是读动画数据的总长度；与 076/c01 重复，已写进 077/c01 的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_067",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "只对主播这一套阿斯卡伦配置成立的读数，等级、技能、攻速都没说清，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_068",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "闸门3：几技能、开技能和部署的先后都没说清；部署后第二帧索敌是通则，不是阿斯卡伦特有的新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_069",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "闸门4：「我觉得是修了」是推测；修的是哪个问题、原来的表现是什么，原文没有交代。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_070",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：匪帮斧手每2秒夺取一次能量。计时方式另见 072/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_071",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "辐能源石虫被击杀后，过16帧爆炸。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "以被击杀那一帧为第0帧，爆炸在第16帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说要看自爆虫「从击杀到」爆炸要多久，然后逐帧读出击杀在秒内第7帧、爆炸在第23帧，相差16帧。页面写的是延迟0.5秒，即15帧，实测多1帧，属于说明之外的信息。库内没有这个敌人的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_072",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "匪帮斧手夺取能量的两秒周期走的是冷却计时器，从它出生开始算，每两秒夺取一次。",
+      "subject": "匪帮斧手的能量夺取",
+      "condition": "匪帮斧手没有进入过载",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看到夺取落在12秒3帧，先疑心是出生帧的问题，截图确认斧手在秒内第2帧出生，再得出每两秒更新一次、属于冷却计时器机制，两次重复「冷却计时器机制」。「福寿」「俯首」是斧手的听写错字。页面只写每2秒夺取一次，没有写从何时起算、怎么计时。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_073",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "辐能源石虫在浮空时死亡，死亡爆炸能炸到处于起飞状态的干员。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫正处于浮空状态时死亡",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说大家都讲飞起来之后自爆能炸到起飞的，他上号测了，看到「是能炸到」，并说「确实是这样」；「策略」是「测了」的听写错字。页面写这个爆炸不可对空，浮空时能炸到起飞单位是说明之外的情况。「飞起来」就是后文说的「浮空」。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_074",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "辐能源石虫死亡爆炸的索敌和爆炸在同一帧，不是一被击杀就选定目标。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫死亡后爆炸时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测自爆虫爆炸的索敌帧，先读到爆炸同帧索敌，之后回答弹幕又把结论说了两遍，并明确否定「一击杀就索敌」。页面没有写索敌时刻，库内也没有相同条目。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_075",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "辐能源石虫浮空时死亡，死亡清Buff不会解除它的浮空，因为维持浮空的是浮空控制器。",
+      "subject": "浮空状态下死亡的辐能源石虫",
+      "condition": "辐能源石虫正处于浮空状态时死亡",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先奇怪死亡会清Buff、为什么浮空还在，接着确认死亡时状态不会切回去，并给出原因：让它浮空的是浮空控制器。库内 fc1:伤害结算-1-6#r1 说敌人死亡会清掉所有Buff，本条补的是浮空不随之解除，两条不矛盾。「轻浮攻Buff」是「清浮空Buff」的听写错字。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_076",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "只是读动画数据（总长84帧、第40帧判定），实测值以 077/c01 为准，这两个数写进 077/c01 的佐证和限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_076",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "主播随后说「好像不是很稳」，反复测后改为比较稳定的是41帧，见 077/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_077",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "匪帮斧手的攻击前摇实测是40帧或41帧，比较稳定的是41帧。",
+      "subject": "匪帮斧手的攻击",
+      "condition": "没有进入过载（攻击速度没有被提高）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说要测扶手（斧手）的前摇，反复测了十来分钟，中间出现过42帧并说不太稳，最后归为40帧、41帧，比较稳定的是41帧。页面没有帧数，库内没有匪帮斧手的条目。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_078",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：匪帮斧手夺取自身半径2.2内敌人的能量。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_078",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "闸门1：「汇流」听写不清，不知道指哪种效果；斧手夺取能量走冷却计时器已收在 072/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_079",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：“桥夹”克里夫每次普攻或技能命中前使目标6秒内防御力-150。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_080",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：攻击速度+100、防御力+1000 是“桥夹”克里夫第二形态的加成。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_080",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "攻击间隔可由页面数值直接算出（间隔4秒，第二形态攻击速度+100后为2秒）；50帧只是读动画数据，没说是哪个形态、哪种攻击。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_081",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "并入 083/c01：受伤后下一帧才开技能是那条结算顺序的直接结果，测试原话已作为 083/c01 的佐证。候选把主体写成“桥夹”克里夫有误，靠受击攒技力开技能的是废热喷口。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_082",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "废热喷口开技能后，要到10秒2帧才开始回复技力。",
+      "subject": "废热喷口的技力回复",
+      "condition": "以开技能那一帧为0秒0帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播取一次正好在第0帧开的技能来读，说它在十秒二帧回技力。随后举例说30帧开的话两帧时可以开始回技力，差的也是2帧。前一天的录播里看喷口开局就喷时，同样读出「阻回十秒二帧」，两场一致。候选写成“桥夹”克里夫，但同段说的是「喷空（喷口）」和「技力制单位」，技能时长10秒也和页面上的废热喷口相符。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_083",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "废热喷口在一帧之内，先自己回技力，再检测能不能开技能，最后才加上被干员打到而回复的技力；所以靠干员打满技力时，要到下一帧才开技能。",
+      "subject": "废热喷口的技力结算与开技能",
+      "condition": "技力由受到干员攻击回满",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播换了几种不同的伤害去打，都是受伤后下一帧才开技能，由此总结出这个顺序。「干员加技力」就是干员打中喷口后喷口回复的技力，页面写明废热喷口受到攻击时回复2点技力。候选写成“桥夹”克里夫，但他的技能不靠受击攒技力，同段答弹幕时说的也是「喷空（喷口）」。库内没有这个顺序。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_084",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "废热喷口可以存技力，它自己的技力算法和干员一样。",
+      "subject": "废热喷口的技力",
+      "condition": "只指喷口自己回复、储存技力的方式；白面鸮这类给友方加技力的效果对它无效（敌方装置，持有孤立）",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播答弹幕时连说「可以啊」，理由是它是标准的技力制单位，和干员完全一样，接着举例推算后又说「存技力没有什么问题」。「喷空」是「喷口」的听写错字，不是“桥夹”克里夫喷空。干员存技力的规则库内已有（vod_wo_20261226_backlog14_007:c01），本条新增的是敌方装置废热喷口也适用。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_084",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "pending",
+      "reason": "例子里的帧号听写不清（「22帧shut在29帧充好」「过三诊」），「过三帧」从哪一帧数起、存下的是多少进度都没说，算不出同一个结果。主体也应是废热喷口，不是“桥夹”克里夫。缺：清楚的帧号，或一次实测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_085",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：“桥夹”克里夫受到废热喷口伤害时攻击力-70%、防御力-70%。乘区和叠加另见 090/c01、086/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_086",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫同时被两个废热喷口喷到时，攻击力和防御力的降低不会叠加。",
+      "subject": "废热喷口对“桥夹”克里夫的攻防降低",
+      "condition": "“桥夹”克里夫同时处在两个废热喷口的效果下",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用伤害数值对比被喷一次和被喷两次，算清自己漏乘的系数后得出不叠加，场末总结时又说「不可叠加」。页面只写降低70%、持续1秒，没有写多个喷口怎么算。库内没有相同条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_087",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "pending",
+      "reason": "同一主播前后说法相反。2026-10-30 P1 [01:39:49]「普攻和技能冷却是分离的」；同日 P3 [22:53]「共用冷却技能受普攻冷却影响」；2026-10-31 BV1FBxC64ER4 P2 [12:51]「远程近战共用冷却技能 受普攻影响 消耗普攻冷却」、[01:21:34]「技能受普攻冷却影响消耗普攻冷却」；但同一场 [01:56:36] 又说「桥夹这个普攻和技能冷却是独立的」。缺：“桥夹”克里夫的普攻和技能到底共用还是各算冷却的最终结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_088",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫放技能时，先打出一枪使目标晕眩，这一枪没有伤害，也不减防御；之后连续开枪，每6帧一枪，每枪都使目标防御力减150。",
+      "subject": "“桥夹”克里夫的技能",
+      "condition": "技能打中目标时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看“桥夹”克里夫打黍的过程：晕的那一枪既没伤害也不减防；后面第一枪在秒内第28帧、第二枪在下一秒第4帧，相差6帧，并说每六帧间隔一下。页面只写先晕眩、再连续攻击，没有写晕眩那一下不减防，也没有写间隔。库内没有相同条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_089",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "一次站位下的读数，主播自己说「只是时间恰好比较短」；减防御持续6秒页面已写。每枪都减防御已收进 088/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_090",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫被废热喷口喷到时，攻击力和防御力各减70%；第二形态攻击力加20%。这两项都按直接乘结算。",
+      "subject": "“桥夹”克里夫被废热喷口降低的攻防与第二形态的攻击力加成",
+      "condition": "“桥夹”克里夫受到废热喷口的伤害，或已进入第二形态",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先问这些加成是直接乘还是最终乘，用已知是直接乘的减攻去对照测，得出「直接乘」，场末逐条总结时再说一遍，并补上第二形态的加20%攻击力。「直接成」是「直接乘」的听写错字。百分比页面已写，新增的是乘区。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_090",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "讲的是怎么测，不是机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_090",
+      "local_id": "c03",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "测试过程的读数，1754、1666 各对应什么没说；结论并入 090/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_091",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "keep",
+      "claim": "焰影苇草和慕斯给敌人的减攻击力按直接乘结算，是少数属于直接乘的减攻效果。",
+      "subject": "焰影苇草、慕斯对敌人的减攻击力效果",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接断言两人是「为数不多的」直接乘减攻，并拿它当对照去测“桥夹”克里夫。2026-09-26 讲属性计算时也举过同一个例子，说两人叠起来是典型的直接乘减益，一共减62%。库内 vod_wo_vod_b2_305:c01 说干员的减益绝大部分是最终乘，vod_wo_vod_b2_307:c01、308:c01 只用了「剩38%」的结果，没有点明这两人属于直接乘，本条补的是这个例外。「直接成」「尾草」是「直接乘」「苇草」的听写错字。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_091",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "干员说明里直接写着的效果类型；乘区见 091/c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_092",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "10月30日 P1 1:55:07 的字幕「有偷取防御直接加算啊 不是最终加算」按上下文是口误后自己更正（「啊不，是最终加算」）：同场 1:49:52 说可以用偷取分辨直接乘和最终乘，10月29日又明说「偷取防御是最终加算」。和同批 020/c02 是同一件事，留那一条，读法写在它的限制里；没有核听音频。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_092",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "干员说明里直接写着的效果，没有别的机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_093",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：“桥夹”克里夫防御力2500；750 就是减70%后的数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_093",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "强度评价，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_094",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "第二形态攻击力+20%页面已写；「直接乘」这一点并入 090/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_095",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "verdict": "reject",
+      "reason": "与库内重复：vod_wo_vod_b2_149:c02 已写敌人的攻击距离等于攻击半径加0.25；攻击半径2.2页面已给出，2.45 只是相加。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_096",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：PRTS 页面“桥夹”克里夫第二形态技能「雷霆之手」初始冷却就是15秒，没有别的机制信息。原文也没说是哪个技能、从哪一刻数起。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_097",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "pending",
+      "reason": "有机制价值，但缺关键内容。原文只有几个没有说明的数（1354、1875）和一句「直接加算的防御」，没有点名是第二形态的防御+1000，还是用来测试的偷取防御（同日 P1 1:55:07 说过「有偷取防御直接加算啊 不是最终加算」）。需要看画面确认：测的是哪一项、当时有没有被废热喷口减防、1354 和 1875 各是什么情况下的伤害。防御+1000 这个数值本身 PRTS 页面已有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_098",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "reject",
+      "reason": "技能说明已给出：侵蚀损伤爆发减120点防御（库内 vod_expansion:20261226_backlog15:BV1LU3u6DExt_p1_40291598797:vod_wo_20261226_backlog15_025:c01），珊比的传送带技能在说明里写着爆发时防御额外-30（PRTS 页面），合起来就是150，没有新的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_098",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "reject",
+      "reason": "用2500÷150直接算出来的估算（约17次），不是实测，也没有新的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_099",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "reject",
+      "reason": "照着念技能说明，字幕还残缺。PRTS 页面已给出：先晕眩6秒，再对主目标连续攻击（第一形态3次，第二形态6次）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_100",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：PRTS 页面写明眩晕、沉睡、冻结、浮空抗性为有，技能发动期间免疫失衡。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_100",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "pending",
+      "reason": "「免疫失衡但也可以打断」有机制价值，但原文没说用什么手段打断、打断的是哪个技能的哪一步；19:02「很正常的打断了」也没有主语。库内 vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_731:c02 说过克莱门莎放逐舱能打断技能，是不是同一种手段看不出来。需要看画面确认手段和时点。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_101",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p2_43187110999",
+      "verdict": "pending",
+      "reason": "「办掉」多半是「断掉」的误识（P4 52:15「办掉他后续的所有路径点」同样写法），但用什么断、断在闪现的哪一段，前后都没有交代。需要看 20:18 到 20:36 的画面。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_102",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫的主目标是傀儡师干员时，傀儡师切换形态不会触发克里夫的闪现，因为傀儡师还没有死。",
+      "subject": "“桥夹”克里夫的闪现",
+      "condition": "克里夫在第二阶段；傀儡师干员切换形态但没有离场",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上一分P 17:45 主播一度觉得切形态也会触发闪现，说待会试一下；这里上场测试后改口为不会触发，以测试后的为准。弹幕说维荻会触发，主播又换维荻上场，说也没有问题。「小乔家」即“桥夹”克里夫，「维迪」是维荻，「节省力」「结城理」是结城理，结城理和维荻都是傀儡师（PRTS 页面）。页面写的是主目标以任意形式离场时闪现，没有交代傀儡师切替身算不算离场，本条补的是这一点。本单 c02 的理由并进本条。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_102",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "和本单 c01 是同一件事的理由，已并进 c01。单独看是主播推断，而且「唯一理由是死亡」不完整：PRTS 页面写的是主目标以任意形式离场都会触发。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_103",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "攻速是页面给出的数值，后半句是强度看法（「意义不是很大」），不是机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_104",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "一句残缺的念数：没说是哪个动画，也没说加120攻速后怎样，没有结论。+120 攻速是说明里的过载数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_105",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "对下期合约的设想加概数，没点名敌人，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_106",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "keep",
+      "claim": "匪帮射手的远程攻击、近战攻击和技能三者共用冷却。",
+      "subject": "匪帮射手",
+      "condition": "匪帮射手在远程攻击、近战攻击（被阻挡时）和技能之间切换时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号逐帧数过之后给出的归类，前一天（2026-10-29）测匪帮射手时也说技能受普攻冷却影响，两天说法一致。「在帮射手」是「匪帮射手」的误识。PRTS 页面只有攻击间隔和技能冷却，没写共用。库内没有匪帮射手的条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_106",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "同批重复：vod_wo_20261228_new02_035/c01 已讲匪帮轰击者远程与近战冷却独立，内容更全。这里 22:16「轰击手是远程近战独立冷却」点了名，可以给那一条补主体佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_106",
+      "local_id": "c03",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "「没有这个东西」只说明匪帮斧手不存在这个问题。它本来就只有近战攻击、没有主动技能（PRTS 页面），没有新的信息。「副手」应为斧手。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_107",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "和同批 vod_wo_20261228_new02_046/c01 以及本场 106/c01 是同一件事，候选改写成了所有敌人的通则，比原话大。而且这句紧接在 22:39「乔家」之后，可能说的是“桥夹”克里夫，主播后来对它又改口（2026-10-31 BV1FBxC64ER4 P2 1:56:24 说普攻和技能冷却独立）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_108",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "库内重复：vod_expansion:20261226_backlog11:BV1RopJzsEZn_p1_32365412486:vod_wo_20261226_backlog11_021:c01 已写明部署为第0帧，第1帧判定阻挡，敌人第2帧抬手，条件更全。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_109",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "往届合约打法回顾，关键的词（「断台手势」）认不出来，没有可用的参数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_110",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "往届打法回顾，主播当场改口，「攻速bug」是什么没有讲。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_111",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "主体「指挥官」是什么没有交代，前后又带「吧」，只是等效强度的估算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_112",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "单纯的伤害估算；600%倍率是说明里写着的，和说明数值不同的部分也没有解释。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_113",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线前对着官方演示视频读帧，没说起点，多次读数看不清，别人无法复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_114",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线前按演示视频估算。上线后说明已写明足迹每0.3秒一跳、过载时簇火间隔2秒（PRTS 页面），估算没有保留价值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_115",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线前按演示视频里一个站位说的，只用于反推伤害。上线后说明已写明同波次多个簇火命中时后续伤害降低（PRTS 页面）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_115",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "只解释演示视频反推伤害时的一个系数，是一次性的估算步骤。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_116",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "只是说自己的估算漏除了法抗，不是游戏机制；上线后倍率已在说明里给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_117",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线前按视频画面计数，六下还是七下主播自己没定。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_118",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "灼燃损伤爆发减20法抗是已有的说明数值，40法抗只是演示视频里那一只敌人的情况。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_119",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "按视频血条目测的一次性读数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_120",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "库内重复：vod_expansion:20261227_new01:BV1UExu6GE6i_p1_43104601696:vod_wo_20261227_new01_044:c01（塔露拉二技能的层数每五秒掉一层），这一段已是它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_120",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "库内重复：vod_expansion:20261227_new01:BV1UExu6GE6i_p1_43104601696:vod_wo_20261227_new01_044:c02（再次触发会重新计五秒），这一段已是它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_121",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "由库内 vod_wo_20261227_new01_044:c01、c02 两条规则加技力时间直接推算出来的循环，不单独成卡。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_121",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "只是说原来的估算方法错了但结果差不多，不是新的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_122",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线前看视频判断能存四层；上线后说明写明最多叠加五层（PRTS 页面），已经过时。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_122",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "由已入库的掉层规则推算的例子，按上线前的数值算，「0、3、6秒受击」也是假设。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_123",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "单纯的总伤估算，倍率和时长都是暂定值，上线后说明已有准确数值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_124",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "上线后说明已写明：灼燃损伤爆发后5秒内留下足迹，每处足迹持续3秒（PRTS 页面）；最后一处足迹再留3秒由此直接得出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_125",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "讲记帧工具误差的铺垫。画面帧和逻辑帧是两回事库内已有：qq_expansion:w000578:c01、qq_expansion:w001984:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_125",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "讲别人的识别画面记帧工具怎么折算，属于工具用法。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_125",
+      "local_id": "c03",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "比较两种记帧工具的误差，属于工具评价；旧版费用尺的局限库内已有 vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_762:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_126",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "核对别人工具在演示视频里的读数，属于工具评价。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_126",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "工具评价，不是游戏机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_127",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "和 128/c02 讲的是同一套记帧约定，「空费帧记0就是0到29」已写进那一条；剩下的「方便做加法」是记法的便利，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_128",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "keep",
+      "claim": "用费用条数帧有两种记法，不能混用：空费帧记0，满费帧就是29；空费帧记1，满费帧就是30。空费帧记1时，帧号对应这一费冷却走过的份数，第1帧走了1/30，第2帧走了2/30。",
+      "subject": "费用条的帧号记法",
+      "condition": "一费走30帧（默认回费速度）",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播自己讲两种数帧约定，不是视频旁白（旁白在 1:42:54 到 1:43:11 有零星混入，没有引用）。「31格的时候是二」按前后文断为「30，一格的时候是二」，即满费帧记30时，费用条走出一格那一帧记2，空费帧就是1，和「一费的30帧」对得上。「冷却技术」是「冷却计数」的误识，「空飞帧」是空费帧。库内 qq_expansion:w001125:c01 只说满费帧是第29帧（0到29），qq_expansion:w000598:c01 只说两端对齐到多少冷却，都没有讲两种记法和冷却进度的对应。本单合并了 127/c01、129/c01 的可用部分。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_128",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "库内重复：qq_expansion:w000598:c01 已写明费用条右端对齐0冷却、左端对齐29/30（即0.966）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_129",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "和 128/c02 是同一件事，已并进那一条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_129",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "verdict": "reject",
+      "reason": "评价别人工具的读数标法，属于工具评价。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_130",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "敌人说明／页面已给出：匪帮射手、匪帮轰击者的攻击方式都含远程。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_130",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "页面已给出：匪帮射手攻击半径2.2，匪帮轰击者2.6。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_131",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "念往届合约词条，边翻边改口，次数和触发条件前后不一；词条说明里本来就有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_132",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "对下期合约加防的设想和条数估算，前后数字也对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_133",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "对合约词条设计用意的看法，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_134",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "keep",
+      "claim": "小说卷轴、青铜镜、木制镇纸这类将进酒敌人带有失衡阻尼，被推拉时移动的距离比同重量、没有阻尼的敌人短。",
+      "subject": "小说卷轴、青铜镜、木制镇纸等将进酒敌人",
+      "condition": "被推力或拉力推动时",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先讲来历，又当场上号把重量相同的敌人聚在一起推，带阻尼的两个没有别的推得远。这个效果由山雀发现，主播自己做了验证。游戏内没有说明；PRTS 页面写这几种敌人「具有0.5失衡移动阻尼」，和主播说法一致。库内没有失衡阻尼的条目。「木质镇纸」按 PRTS 页面写作木制镇纸。135/c01 是同一件事的演示，已并进本条的佐证。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_135",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "和 134/c01 是同一件事，这次演示已作为那一条的佐证；单独看没有点名敌人，也没有报距离。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_136",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "keep",
+      "claim": "克莱门莎给敌人回正时，会比停在格子中心多推0.1格，可以把敌人挤进墙；黍的传送只能把敌人送到格子中心，做不到这一点。",
+      "subject": "克莱门莎的回正",
+      "condition": "朝墙的方向推敌人时；要挤得够正，敌人偏离中线太多就进不去",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播对比黍和克莱门莎两种回正。「克莱门沙」是克莱门莎的误识，「送进桥」「送进墙」同一句里前后重复，按「墙」理解。138/c01 说的挤得不够正就进不去，并进条件。敌人进墙后路径点依次直接完成，库内 vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01 已有，不重复写。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_136",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "库内重复：vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_140:c01 已写明黍把敌人传送回标记格的中心。「不能再往墙那边挤」并进本单 c02 作对比。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_136",
+      "local_id": "c03",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "是黍传送回标记格（库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_140:c01）加上敌人已被挤进墙的配合用法；可用的新信息是寻路断绝时仍能传送，见 139/c01，这一句已作它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_137",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "keep",
+      "claim": "用黍的传送给敌人回正，一轮不够，要多做几轮：敌人走偏时速度方向也是偏的，传送回来后还会朝另一侧稍微偏一点，从左偏的变成略微右偏，从右偏的变成略微左偏，每次偏得都比上次小得多。",
+      "subject": "用黍的传送回正的敌人",
+      "condition": "敌人偏离格子中线，速度方向也不正",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原因、过程和结果主播都讲全了，语气确定。库内 qq_expansion:w001064:c02 说进传送门前的速度会保留，和这里传送后速度方向仍不正一致；黍的几条只讲触发时机和落点，没有讲要多做几轮的原因。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_138",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "「挤得不够正就进不去」已并进 136/c02 的条件；其余是打法建议，「一次比一次成功」意思不清。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_139",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "keep",
+      "claim": "敌人处于寻路断绝状态时，黍仍然可以把它传送回标记过的位置。",
+      "subject": "黍的传送",
+      "condition": "敌人已被黍标记，之后被挤到寻路断绝的位置（如墙里）",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说这是当初的一个发现，语气确定。这一段都在讲用黍和克莱门莎把敌人挤进墙，前面点明让黍标记再传送，所以传送按黍的传送理解。库内有黍传送的触发时机和落点，也有寻路断绝的表现，没有两者碰到一起时的结论。136/c03 并进本条佐证。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_140",
+      "local_id": "c01",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "页面已给出：孤星的行星碎屑地位为领袖（PRTS 页面）；精英和领袖的元素条为2000库内已有 qq_expansion:w001702:c01。酒神那半句「对得比较好」意思不清。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261228_new02_140",
+      "local_id": "c02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "verdict": "reject",
+      "reason": "页面已给出：信标是普通敌人，活性源石风暴是精英敌人（PRTS 页面），没有机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

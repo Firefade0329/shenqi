@@ -1,0 +1,133 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_054",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "bvid": "BV1mmxc6JE53",
+  "recorded_at": "2026-10-29",
+  "parent_idx": 29,
+  "parent_topic": "被测的减防御属于直接加算",
+  "chapter": {
+    "title": "减防御的乘区验证",
+    "kind": "lecture",
+    "start": 6421,
+    "end": 6637
+  },
+  "window": {
+    "start": 6391,
+    "end": 6667
+  },
+  "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1mmxc6JE53_p2_43160375191:p29:a0:b2a7bc89",
+      "proposition": "主播在防御力加30%的条件下打伤害核对，确认被测的减防御效果是直接加算。",
+      "claim_type": "observation",
+      "category": "伤害结算",
+      "conditions": [
+        "目标防御力加30%",
+        "减防御的来源原文未点名，测试时提到“祥子”"
+      ],
+      "applies_to": "本次测试的减防御效果（来源未点名）",
+      "parameters": [
+        {
+          "name": "测试用防御加成",
+          "value_raw": "30",
+          "value_norm": "30",
+          "unit": "百分比",
+          "source_span": "防御力加30%"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 6421,
+          "end": 6454,
+          "quote": "减防御 减防御是直接加吗 是不是直接加要用"
+        },
+        {
+          "start": 6604,
+          "end": 6637,
+          "quote": "没啥问题 直接加算的减防御"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 6421,
+      "time": "01:47:01",
+      "text": "减防御"
+    },
+    {
+      "t": 6427,
+      "time": "01:47:07",
+      "text": "减防御是直接加吗"
+    },
+    {
+      "t": 6436,
+      "time": "01:47:16",
+      "text": "是不是直接加要用"
+    },
+    {
+      "t": 6454,
+      "time": "01:47:34",
+      "text": "防御力加30%"
+    },
+    {
+      "t": 6458,
+      "time": "01:47:38",
+      "text": "就这个得了"
+    },
+    {
+      "t": 6500,
+      "time": "01:48:20",
+      "text": "祥子好快的攻速"
+    },
+    {
+      "t": 6515,
+      "time": "01:48:35",
+      "text": "Very very careful"
+    },
+    {
+      "t": 6541,
+      "time": "01:49:01",
+      "text": "1114"
+    },
+    {
+      "t": 6546,
+      "time": "01:49:06",
+      "text": "1431"
+    },
+    {
+      "t": 6560,
+      "time": "01:49:20",
+      "text": "十七二十三十"
+    },
+    {
+      "t": 6581,
+      "time": "01:49:41",
+      "text": "Very very carefully"
+    },
+    {
+      "t": 6587,
+      "time": "01:49:47",
+      "text": "哎1181比九三"
+    },
+    {
+      "t": 6604,
+      "time": "01:50:04",
+      "text": "没啥问题"
+    },
+    {
+      "t": 6608,
+      "time": "01:50:08",
+      "text": "直接加算的减防御"
+    },
+    {
+      "t": 6637,
+      "time": "01:50:37",
+      "text": "清空SP"
+    }
+  ],
+  "source_sha256": "4bc9507f9d79b42654f4ef4cab604603f9a9e627c66dda55bc3b325d887e305c"
+}

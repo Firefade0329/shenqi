@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_031",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "96187fc09a9ddce061d800baa9c5f359e0480980345e61809d2aeb61e281f4fe",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "靠屏幕识别费用条的费用尺，从原理上就无法确定付费发生在哪一帧，因此无法保证付费后的剩余帧数修正准确。",
+      "verdict": "reject",
+      "reason": "讲费用尺工具，「看不出费用在哪一帧扣掉」库内 vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_764:c01 已有。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

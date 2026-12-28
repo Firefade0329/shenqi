@@ -1,0 +1,54 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_137",
+ "stem": "BV1zTxi6eETX_p4_43190389426",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "0ed9d922fa55a89dbf99dd435a63326e63cabb9c1ffaeb2e139eeda335372730",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "用黍的传送给敌人回正，一轮不够，要多做几轮：敌人走偏时速度方向也是偏的，传送回来后还会朝另一侧稍微偏一点，从左偏的变成略微右偏，从右偏的变成略微左偏，每次偏得都比上次小得多。",
+   "subject": "用黍的传送回正的敌人",
+   "condition": "敌人偏离格子中线，速度方向也不正",
+   "scope": "entity_mechanism",
+   "category": "位移",
+   "evidence": [
+    {
+     "text": "为什么要多修 是因为速度方向 因为他在不正的情况下 它的速度方向也不是绝对正的 传送回来之后也仍然不是绝对正的速度方向",
+     "t_start": 3166,
+     "t_end": 3177
+    },
+    {
+     "text": "所以如果他是从左偏的话 那么他右速度就是向右的 传送回来之后就会稍微右偏一点 反过来如果右偏的话 那么它速度就是向左的",
+     "t_start": 3177,
+     "t_end": 3188
+    },
+    {
+     "text": "再传送回来就会左偏一点 但是每次都会比上次小的非常多 次数多一点之后就可以了",
+     "t_start": 3188,
+     "t_end": 3202
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1zTxi6eETX_p4_43190389426",
+     "text": "回正基本上是用黍这么修 而且一轮还不行 得多修几轮哦",
+     "t_start": 3120,
+     "t_end": 3135
+    }
+   ],
+   "reason": "原因、过程和结果主播都讲全了，语气确定。库内 qq_expansion:w001064:c02 说进传送门前的速度会保留，和这里传送后速度方向仍不正一致；黍的几条只讲触发时机和落点，没有讲要多做几轮的原因。",
+   "limitations": [
+    "没有说具体要几轮，也没有给出每次缩小多少。",
+    "主播讲解自己以前的打法，没有当场测。",
+    "只核对了字幕文本，未核听音频、未看画面。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

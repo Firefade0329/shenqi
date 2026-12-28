@@ -1,0 +1,121 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_078",
+  "batch": "20261228_new02",
+  "stem": "BV1zTxi6eETX_p1_43186586537",
+  "bvid": "BV1zTxi6eETX",
+  "recorded_at": "2026-10-30",
+  "parent_idx": 13,
+  "parent_topic": "扶手抢2.2半径，回流为冷却计时器机制",
+  "chapter": {
+    "title": "扶手的攻击前摇与抢技力半径",
+    "kind": "lecture",
+    "start": 2858,
+    "end": 3661
+  },
+  "window": {
+    "start": 3368,
+    "end": 3691
+  },
+  "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1zTxi6eETX_p1_43186586537:p13:a0:ea5bbe2b",
+      "proposition": "扶手（敌人）会抢2.2半径范围内的目标。",
+      "claim_type": "conclusion",
+      "category": "索敌",
+      "conditions": [
+        "半径单位原文未说"
+      ],
+      "applies_to": "扶手（敌人）",
+      "parameters": [
+        {
+          "name": "抢夺半径",
+          "value_raw": "2.2",
+          "value_norm": "2.2",
+          "unit": "无",
+          "source_span": "2.2半径扶手会抢2.2半径 这是5S 这是"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3596,
+          "end": 3603,
+          "quote": "2.2半径扶手会抢2.2半径 这是5S 这是"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1zTxi6eETX_p1_43186586537:p13:a1:51bbaad7",
+      "proposition": "扶手（敌人）相关的「汇流」（原文写法，疑为回流或回能）都是冷却计时器机制。",
+      "claim_type": "conclusion",
+      "category": "索敌",
+      "conditions": [
+        "「汇流」为语音识别原文，具体指哪种效果不清"
+      ],
+      "applies_to": "扶手（敌人）",
+      "parameters": [],
+      "evidence": [
+        {
+          "start": 3603,
+          "end": 3617,
+          "quote": "然后这个汇流都是冷却计时器机制"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3493,
+      "time": "58:13",
+      "text": "还算是比较稳定的"
+    },
+    {
+      "t": 3503,
+      "time": "58:23",
+      "text": "嗯十六十四"
+    },
+    {
+      "t": 3512,
+      "time": "58:32",
+      "text": "40帧 41帧"
+    },
+    {
+      "t": 3515,
+      "time": "58:35",
+      "text": "比较稳定的是41帧"
+    },
+    {
+      "t": 3590,
+      "time": "59:50",
+      "text": "巧射手回家"
+    },
+    {
+      "t": 3596,
+      "time": "59:56",
+      "text": "2.2半径扶手会抢2.2半径 这是5S 这是"
+    },
+    {
+      "t": 3603,
+      "time": "01:00:03",
+      "text": "然后这个汇流都是冷却计时器机制"
+    },
+    {
+      "t": 3617,
+      "time": "01:00:17",
+      "text": "前目前有测度31~34"
+    },
+    {
+      "t": 3661,
+      "time": "01:01:01",
+      "text": "射手红旗手混混自爆虫护杖 扶手"
+    },
+    {
+      "t": 3688,
+      "time": "01:01:28",
+      "text": "桥夹"
+    }
+  ],
+  "source_sha256": "25d968ab78e2a886ed07a42b95f28c79222643ac23eb98d08ef3ab29bc6bba4c"
+}

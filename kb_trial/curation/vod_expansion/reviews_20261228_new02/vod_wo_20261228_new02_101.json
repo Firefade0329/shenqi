@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_101",
+ "stem": "BV1zTxi6eETX_p2_43187110999",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "f18f9c1ae6a48fa91fac7d1cddcebba72c1e9731cc6ab658e1112a389c9a0ae3",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "测试中锹甲（敌人）的闪现可以被「办掉」（原文写法）。",
+   "verdict": "pending",
+   "reason": "「办掉」多半是「断掉」的误识（P4 52:15「办掉他后续的所有路径点」同样写法），但用什么断、断在闪现的哪一段，前后都没有交代。需要看 20:18 到 20:36 的画面。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了字幕文本，未核听音频、未看画面。"
+}

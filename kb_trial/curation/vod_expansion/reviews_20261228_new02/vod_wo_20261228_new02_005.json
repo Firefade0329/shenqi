@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_005",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "5b230ad6f05ba1faee07388a658b847a0ff65aa313be6c808df1b480a06fea8b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "不义之财活动里会喷的装置分两种：初始就可以喷的，和初始不能喷的。",
+      "verdict": "reject",
+      "reason": "装置是废热喷口，PRTS 页面已写明不同关卡里初始技力不同（0、25、50／50），属于页面已给出。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "会喷的装置若进图时技力就是满的，就从零（开局时刻）开始喷；初始技力是否为满由鹰角自己设置。",
+      "verdict": "reject",
+      "reason": "废热喷口的初始技力和消耗页面已给出；「初始技力由鹰角设置」不是机制。同段前面又说「技能的触发不是立刻的」，到底第几帧开始喷没有测出结论。"
+    }
+  ],
+  "review_note": "无保留；c01 reject；c02 reject"
+}

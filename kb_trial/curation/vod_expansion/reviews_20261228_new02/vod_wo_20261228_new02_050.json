@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_050",
+ "stem": "BV1mmxc6JE53_p2_43160375191",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "bf7c1dfa7f8a9c3ee8a56fc8ef899f297ac055f7114de18b2d2d5c46d0ca2e9f",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "弹幕所说的流血伤害是无来源伤害，本来就不应该让目标变红，因此不能靠目标有没有变红判断是否在流血。",
+   "verdict": "reject",
+   "reason": "闸门1、4：弹幕说的「流血」是哪个敌人或哪个效果，原文没有点名；主播凭「无来源伤害」反问弹幕怎么判断的，没有上号验证，随后自己说「我不太确定这个事」。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

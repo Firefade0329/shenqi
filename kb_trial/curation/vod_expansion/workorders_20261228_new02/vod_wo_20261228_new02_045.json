@@ -1,0 +1,174 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_045",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "bvid": "BV1mmxc6JE53",
+  "recorded_at": "2026-10-29",
+  "parent_idx": 19,
+  "parent_topic": "3N加一的索敌帧与新部署干员最早被锁定的时间",
+  "chapter": {
+    "title": "匪帮射手的技能索敌帧与3N加一索敌",
+    "kind": "lecture",
+    "start": 3562,
+    "end": 3940
+  },
+  "window": {
+    "start": 3532,
+    "end": 3970
+  },
+  "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1mmxc6JE53_p2_43160375191:p19:a0:5ee65c62",
+      "proposition": "匪帮射手本来的索敌帧是3N加一，也就是七帧。",
+      "claim_type": "conclusion",
+      "category": "索敌",
+      "conditions": [],
+      "applies_to": "匪帮射手",
+      "parameters": [
+        {
+          "name": "索敌帧规律",
+          "value_raw": "3N加一",
+          "value_norm": null,
+          "unit": "帧",
+          "source_span": "它本来的索敌帧是3N加一 也就是七帧"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3864,
+          "end": 3878,
+          "quote": "它本来的索敌帧是3N加一 也就是七帧"
+        }
+      ]
+    },
+    {
+      "local_id": "c02",
+      "atom_id": "BV1mmxc6JE53_p2_43160375191:p19:a1:8b3f54eb",
+      "proposition": "新部署的干员32帧之后才可以被锁定，匪帮射手又只在3N加一的帧索敌，所以最早到四帧才会索敌到该干员。",
+      "claim_type": "derivation",
+      "category": "索敌",
+      "conditions": [
+        "原文未说明是第几秒的四帧"
+      ],
+      "applies_to": "匪帮射手索敌新部署的干员",
+      "parameters": [
+        {
+          "name": "部署后可被锁定",
+          "value_raw": "32",
+          "value_norm": "32",
+          "unit": "帧",
+          "source_span": "32帧之后可以被锁定"
+        },
+        {
+          "name": "最早索敌帧",
+          "value_raw": "四",
+          "value_norm": "4",
+          "unit": "帧",
+          "source_span": "所以最早的话只能到四帧"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3878,
+          "end": 3899,
+          "quote": "当我在这里放一个干员 32帧之后可以被锁定 但是它是3N加一 它是七帧 所以最早的话只能到四帧"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 3562,
+      "time": "59:22",
+      "text": "这个的前摇我还没有看过"
+    },
+    {
+      "t": 3574,
+      "time": "59:34",
+      "text": "345它是七诊所及"
+    },
+    {
+      "t": 3593,
+      "time": "59:53",
+      "text": "诶"
+    },
+    {
+      "t": 3596,
+      "time": "59:56",
+      "text": "等一下"
+    },
+    {
+      "t": 3600,
+      "time": "01:00:00",
+      "text": "既能占用攻击间隔"
+    },
+    {
+      "t": 3605,
+      "time": "01:00:05",
+      "text": "技能占用工资变高"
+    },
+    {
+      "t": 3609,
+      "time": "01:00:09",
+      "text": "他在"
+    },
+    {
+      "t": 3623,
+      "time": "01:00:23",
+      "text": "他在15"
+    },
+    {
+      "t": 3630,
+      "time": "01:00:30",
+      "text": "在帮射手"
+    },
+    {
+      "t": 3655,
+      "time": "01:00:55",
+      "text": "攻击间隔三"
+    },
+    {
+      "t": 3662,
+      "time": "01:01:02",
+      "text": "十五六帧进行技能索敌"
+    },
+    {
+      "t": 3669,
+      "time": "01:01:09",
+      "text": "123"
+    },
+    {
+      "t": 3791,
+      "time": "01:03:11",
+      "text": "六天进行速度"
+    },
+    {
+      "t": 3844,
+      "time": "01:04:04",
+      "text": "确实是六战机降速度"
+    },
+    {
+      "t": 3864,
+      "time": "01:04:24",
+      "text": "它本来的索敌帧是3N加一 也就是七帧"
+    },
+    {
+      "t": 3878,
+      "time": "01:04:38",
+      "text": "当我在这里放一个干员 32帧之后可以被锁定 但是它是3N加一 它是七帧 所以最早的话只能到四帧 这个时候太熟"
+    },
+    {
+      "t": 3899,
+      "time": "01:04:59",
+      "text": "12345"
+    },
+    {
+      "t": 3940,
+      "time": "01:05:40",
+      "text": "技能和普攻共有区别"
+    }
+  ],
+  "source_sha256": "3c30fbf69ba4b0bd9a0be9a52521017e9f1a8df54560fdd54ad03e695357db18"
+}

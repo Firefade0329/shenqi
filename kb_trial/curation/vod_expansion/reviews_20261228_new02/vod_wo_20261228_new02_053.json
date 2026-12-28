@@ -1,0 +1,55 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_053",
+ "stem": "BV1mmxc6JE53_p2_43160375191",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "c36bf363515f7de10e3321db03d8d975d68d952ef70ccf2cea018a709f6938d9",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "废热喷口喷一次，一直待在范围里的敌人总共获得11点能量，因为开始喷的那一刻就先给1点。",
+   "subject": "废热喷口给敌人的能量",
+   "condition": "敌人从开始喷到喷完一直在范围内，且没有别的能量来源",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "evidence": [
+    {
+     "text": "但是零的时间就会瞬间加一点",
+     "t_start": 5924,
+     "t_end": 5933
+    },
+    {
+     "text": "一个废热喷口有11点能量",
+     "t_start": 6044,
+     "t_end": 6183
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1mmxc6JE53_p2_43160375191",
+     "text": "等一下一次废热喷口是11点能量吗",
+     "t_start": 5954,
+     "t_end": 5966
+    },
+    {
+     "stem": "BV1mmxc6JE53_p2_43160375191",
+     "text": "这本身他的索敌本身只是一次每秒一次的索敌",
+     "t_start": 5801,
+     "t_end": 5884
+    }
+   ],
+   "reason": "主播先说在零的时刻就会瞬间加一点，再数能量条，从「是11点能量吗」到肯定「一个废热喷口有11点能量」。页面写的是10秒内每秒给1点，按字面容易算成10点，实测多出开头那一次。库内没有废热喷口的条目。",
+   "limitations": [
+    "技能持续10秒是 PRTS 页面写的，不是这一段的原话。",
+    "主播是数能量条得出的，他提到能量条太长、不好数。",
+    "敌人中途进入或离开时会少于11点，这是按每秒一次的结算方式推出来的，原话没说。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

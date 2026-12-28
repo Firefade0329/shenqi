@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_061",
+ "stem": "BV1mmxc6JE53_p3_43161159644",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "edd46ee319cb3d79b1d20bacfd1be220af70d4bf4fa1d1a27bf75c194cf3ae91",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "在测红色原石虫爆炸范围时，0.2的偏移意味着被测单位要移动六帧。",
+   "verdict": "reject",
+   "reason": "一次性操作读数：0.2 换算成六帧只对当时那只敌人的移动速度成立，移动速度没有说。0.2 的偏移本身已收进 062/c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
