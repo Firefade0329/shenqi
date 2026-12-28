@@ -102,7 +102,7 @@ def main():
                 ),
                 "source_url": first_source_url(e),
                 "quotes": collect_quotes(e),
-                **{k: e[k] for k in ("attribution", "conflict") if e.get(k)},
+                **{k: e[k] for k in ("attribution", "conflict", "duplicate") if e.get(k)},
                 **({"revisions": [{"date": r["date"], "reason": r["reason"]} for r in e["revisions"]]}
                    if e.get("revisions") else {}),
                 "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。",

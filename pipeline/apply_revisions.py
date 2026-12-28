@@ -17,8 +17,10 @@ append_vod_expansion.py 每次都会从批次清单重新生成 vod_expansion:* 
      "reason": "<依据，写明 BV、分P 和时间>"}]}
 
 规则：
-  - 可以改的字段见 FIELDS。attribution（引文出自别人的视频）和 conflict（矛盾已定取舍）是新加的说明，
-    第一次写时 from 为 null，含义见 LEGENDS；conflict 必须两边的卡片都写，一边 adopted，一边 not_adopted。
+  - 可以改的字段见 FIELDS。attribution（引文出自别人的视频）、conflict（矛盾已定取舍）和 duplicate（说的是同一件事）
+    是新加的说明，第一次写时 from 为 null，含义见 LEGENDS；conflict 必须两边的卡片都写，一边 adopted，一边 not_adopted。
+  - duplicate 标出说同一件事的几张卡片，只作标记，不合并、不删除：{"ids": [全部卡片], "best": "<内容最全的一张>",
+    "relation": "same|contains", "extra": "<这张比 best 多说的内容，没有就不写>"}。每一张都要写，除 extra 外完全相同。
   - 原有引文一个字都不改；需要新依据时用 add_quotes 补成佐证引文（role=corroboration）。
   - 改了文字就不再是用户确认过的内容，所以 user_verified 必须同时改成 agent_verified，不允许反过来。
   - 每次先按条目上的记录还原到修订之前，再从头应用全部清单；还原后的值必须等于清单里的 from，
@@ -43,9 +45,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_FIELDS = ('claim', 'subject', 'condition', 'scope')
-FIELDS = TEXT_FIELDS + ('review.status', 'attribution', 'conflict')
+FIELDS = TEXT_FIELDS + ('review.status', 'attribution', 'conflict', 'duplicate')
 STANCES = {'not_stated': '主播没有就这一条表态', 'agrees': '主播说了同样的意思', 'disputes': '主播有不同看法'}
 DECISIONS = {'adopted': '采用', 'not_adopted': '不采用'}
+RELATIONS = {'same': '内容相同', 'contains': 'best 包含其余各张的内容，个别多出来的写在 extra'}
 MANIFEST_KEY = 'revision_manifest_'
 LEGENDS = {
     'revisions': '修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。'
@@ -54,6 +57,8 @@ LEGENDS = {
                    'host_stance 为主播在同场的态度，not_stated=没有表态、agrees=说了同样的意思、disputes=有不同看法，细节在 host_note',
     'conflict': '与 with 里的卡片说法矛盾，已由项目负责人定了取舍，两边都保留。decision 为 adopted=采用、not_adopted=不采用；'
                 'needs_test=true 表示还要在游戏里实测',
+    'duplicate': '与 ids 里的其他卡片说的是同一件事，都保留，引用时算一条。best 为内容最全的一张；relation 为 same=内容相同、'
+                 'contains=best 包含其余各张；extra 为这张比 best 多说的内容',
 }
 
 
@@ -99,9 +104,9 @@ def set_field(entry, field, value):
 
 
 def check_notes(by_id):
-    """attribution 和 conflict 的内容是否完整、冲突两边是否对得上。"""
+    """attribution、conflict 和 duplicate 的内容是否完整，成对、成组的标记是否对得上。"""
     for eid, e in by_id.items():
-        a, c = e.get('attribution'), e.get('conflict')
+        a, c, d = e.get('attribution'), e.get('conflict'), e.get('duplicate')
         if a and not (a.get('speaker') and a.get('work') and a.get('host_stance') in STANCES
                       and (a['host_stance'] == 'not_stated' or a.get('host_note'))):
             raise RevisionError(f'{eid}: attribution 不完整')
@@ -112,6 +117,16 @@ def check_notes(by_id):
                 back = by_id.get(other, {}).get('conflict') or {}
                 if eid not in back.get('with', []) or {c.get('decision'), back.get('decision')} != set(DECISIONS):
                     raise RevisionError(f'{eid}: 冲突的另一边 {other} 没有对应的标记')
+        if d:
+            ids = d.get('ids') or []
+            if (len(set(ids)) != len(ids) or len(ids) < 2 or eid not in ids or d.get('best') not in ids
+                    or d.get('relation') not in RELATIONS or set(d) - {'ids', 'best', 'relation', 'extra'}
+                    or ('extra' in d and (not d['extra'] or eid == d['best'] or d['relation'] == 'same'))):
+                raise RevisionError(f'{eid}: duplicate 不完整')
+            for other in ids:
+                back = by_id.get(other, {}).get('duplicate') or {}
+                if any(back.get(k) != d[k] for k in ('ids', 'best', 'relation')):
+                    raise RevisionError(f'{eid}: 重复的另一张 {other} 没有对应的标记')
 
 
 def publish_dates():

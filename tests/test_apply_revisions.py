@@ -280,6 +280,37 @@ class ApplyRevisionsTest(unittest.TestCase):
                 self.batch('r1', self.side('a', 'c', 'adopted', without=field), self.side('c', 'a', 'not_adopted'))
                 self.assert_refused('a: conflict 不完整')
 
+    @staticmethod
+    def dup(eid, *ids, **extra):
+        return revision(eid, change('duplicate', None, {'ids': list(ids), 'best': ids[0], 'relation': 'contains', **extra}))
+
+    def test_duplicate_is_marked_on_every_card_without_touching_text(self):
+        self.batch('r1', self.dup('a', 'a', 'b', 'c'), self.dup('b', 'a', 'b', 'c', extra='多一个例子'), self.dup('c', 'a', 'b', 'c'))
+        self.assertEqual(self.run_main(), 0)
+        e = self.entry('b')
+        self.assertEqual((e['duplicate']['best'], e['duplicate']['extra'], e['claim']), ('a', '多一个例子', '乙'))
+        self.assertEqual(e['review']['status'], 'user_verified', '没有改文字，不用降级')
+        first = self.text()
+        self.run_main()
+        self.assertEqual(self.text(), first)
+
+    def test_duplicate_needs_every_member(self):
+        self.batch('r1', self.dup('a', 'a', 'b', 'c'), self.dup('b', 'a', 'b', 'c'))
+        self.assert_refused('重复的另一张 c 没有对应的标记')
+        self.batch('r1', self.dup('a', 'a', 'b'), self.dup('b', 'b', 'a'))
+        self.assert_refused('没有对应的标记')
+        self.batch('r1', self.dup('a', 'a', 'x'))
+        self.assert_refused('重复的另一张 x 没有对应的标记')
+
+    def test_refuses_incomplete_duplicate(self):
+        for name, ids, extra in (('一张', ['a'], {}), ('不含自己', ['b', 'c'], {}), ('重复 id', ['a', 'b', 'b'], {}),
+                                 ('best 不在组里', ['a', 'b'], {'best': 'c'}), ('关系', ['a', 'b'], {'relation': '相似'}),
+                                 ('best 写了 extra', ['a', 'b'], {'extra': '多一句'}), ('多余的键', ['a', 'b'], {'note': '说明'}),
+                                 ('相同却写 extra', ['b', 'a'], {'relation': 'same', 'extra': '多一句'})):
+            with self.subTest(name):
+                self.batch('r1', self.dup('a', *ids, **extra))
+                self.assert_refused('a: duplicate 不完整')
+
     def test_new_fields_are_explained_in_legend(self):
         self.batch('r1', revision('a', change('claim', '甲', '甲1')))
         self.assertEqual(self.run_main(), 0)

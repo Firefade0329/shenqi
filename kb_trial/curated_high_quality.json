@@ -95,7 +95,8 @@
   "semantic_review": "语义内审：verdict(keep/drop) / support(引文是否支持) / info_value(是否可复用机制) / reason / reviewer_type=agent。该字段只判定 claim 语义，不冒充证据审核。",
   "revisions": "修订记录（清单见 kb_trial/curation/revisions/）：批次、日期、每个字段改动前后的全文和原因。review 与 evidence_review 里的理由写于修订之前，说法不同时以这里为准",
   "attribution": "只在说话人不是主播时出现：引文是主播在直播里播放的别人视频的旁白。speaker/work 为视频作者和名称；host_stance 为主播在同场的态度，not_stated=没有表态、agrees=说了同样的意思、disputes=有不同看法，细节在 host_note",
-  "conflict": "与 with 里的卡片说法矛盾，已由项目负责人定了取舍，两边都保留。decision 为 adopted=采用、not_adopted=不采用；needs_test=true 表示还要在游戏里实测"
+  "conflict": "与 with 里的卡片说法矛盾，已由项目负责人定了取舍，两边都保留。decision 为 adopted=采用、not_adopted=不采用；needs_test=true 表示还要在游戏里实测",
+  "duplicate": "与 ids 里的其他卡片说的是同一件事，都保留，引用时算一条。best 为内容最全的一张；relation 为 same=内容相同、contains=best 包含其余各张；extra 为这张比 best 多说的内容"
  },
  "qq_expansion_manifest_b3": {
   "source": "kb_trial/curation/qq_expansion/approved_manifest_b3.json",
