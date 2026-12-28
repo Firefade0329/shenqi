@@ -85,11 +85,15 @@ def render(hit):
             loc = f"{c.get('transcript_file')}@{q.get('t_start')}s" if c.get('transcript_file') else c['id']
             lines.append(f"  {label}: {loc} 「{(q.get('text') or '')[:110]}」")
     lines.append(f"  审核: {hit['review']['reason']}")
-    a, x = hit.get('attribution'), hit.get('conflict')
+    a, x, d = hit.get('attribution'), hit.get('conflict'), hit.get('duplicate')
     if a:
         lines.append(f"  说话人: 不是主播，是主播播放的视频 {a['speaker']}{a['work']}；{STANCES[a['host_stance']]}{'：' + a['host_note'] if a.get('host_note') else ''}")
     if x:
         lines.append(f"  矛盾取舍: {DECISIONS[x['decision']]}，另一边 {'、'.join(x['with'])}；{x['note']}")
+    if d:
+        others = '、'.join(i for i in d['ids'] if i != hit['id'])
+        best = '这张内容最全' if d['best'] == hit['id'] else f"内容最全的是 {d['best']}"
+        lines.append(f"  说同一件事的卡片: {others}；{best}{'；这张另外提到：' + d['extra'] if d.get('extra') else ''}")
     for r in hit.get('revisions') or []:
         lines.append(f"  修订 {r['date']}: {r['reason']}")
     return '\n'.join(lines)
