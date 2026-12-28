@@ -1,0 +1,2863 @@
+{
+ "schema_version": "card-revisions-1.0",
+ "batch": "20261228_vod_batch8_1a",
+ "date": "2026-12-28",
+ "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+ "approved_at": "2026-12-28",
+ "models": {
+  "draft": "claude-opus-5-6",
+  "check": "claude-opus-5-6"
+ },
+ "note": "逐张回看早期旧卡片（vod_b1、vod_b2）的第二份：第 8 批 51 张和第 1 批前 54 张，另加 1 张零散待改的，共看 106 张。只依据录播逐字稿和库内已有引文改正，原有引文不动，需要时补引同场或同一主播的原话；起草和复核由不同的代理完成，复核方看不到起草理由。用到网页资料的地方在原因里注明。未核听原片，未做游戏内实测。",
+ "revisions": [
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "出怪的实际间隔并非固定只比理论间隔多 1 帧；在理论间隔为 5 秒的出怪中，出怪帧 0 秒 2 帧与 5 秒 5 帧之间实际多出 3 帧，另有案例多出 6 帧。",
+     "to": "相邻两只怪的实际出怪间隔，至少比理论间隔多 1 帧。中间夹着路线预演、敌人牌子或兵团转换时，还会再多：一次路线预演多 2 帧，一个牌子多 1 帧，一次兵团转换多 1 帧。例如理论间隔 5 秒的两只怪，实际在 0 秒 2 帧和 5 秒 5 帧出，多了 3 帧，因为中间夹了一次路线预演；另一处从认真的阿咬到第二条浪里玄条，夹了两次路线预演、一个牌子和一次兵团转换，除了每两只怪之间本来的 1 帧，又额外多出 6 帧。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪系统的实际出怪间隔",
+     "to": "相邻两只怪的实际出怪间隔"
+    },
+    {
+     "field": "condition",
+     "from": "理论出怪间隔为 5 秒时（实际出怪帧例为 0 秒 2 帧与 5 秒 5 帧）",
+     "to": "两只怪在同一波次内先后出怪；例子来自涤墨作战"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1144,
+     "text": "出怪的间隔都是理论的间隔加一帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1347,
+     "text": "因为这里多出了两条路线 那么他就多了两帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1437,
+     "text": "认真的阿咬和浪里悬调 然后和到第二条浪里悬调之间 这是额外多了六帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1465,
+     "text": "这俩他们出之前是有两条路线和一个牌子的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "一共是这个占两帧 这个占两帧 这个占一帧加起来是占五帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "从一兵团到二兵团之间还要额外多一帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1495,
+     "text": "所以这里一共多了六帧"
+    }
+   ],
+   "reason": "条件写「理论间隔为 5 秒时」，会让人以为多几帧由 5 秒决定；多出的帧来自中间夹着的路线预演、牌子和兵团转换（19:17-22:27、24:25-24:55）。验算：第一例 1+2=3；第二例 2×2+1+1=6，和 b1_014:c02、b1_017:c01 的数法一致。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_005:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "关卡出怪按串行推进：前一个兵团的全部小队出完后才算该兵团完成，再经过preDelay延迟进入下一个兵团的开始时间；波次之间也是上一个波次出完才出下一个波次。",
+     "to": "同一波次里，前一个兵团的小队全部出完后，再等下一个兵团的 preDelay 延迟，才开始执行下一个兵团；默认不用等前一个兵团的怪死光。波次之间不同：默认要等上一个波次的怪死光，下一个波次才出怪。"
+    },
+    {
+     "field": "condition",
+     "from": "前一个兵团的全部小队出完后；波次间条件为上一个波次出完后",
+     "to": "关卡没有改动卡兵团、卡波次的设置"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3058,
+     "text": "这里的话阻止下一个兵团 默认是不阻止 默认是不阻止 所以才有这个常态的话 上一个兵团出完之后就直接出下一个兵团"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2983,
+     "text": "在没有特殊配置的情况下 这个只要只要这一个波次的怪没有死光 下一个波次的怪就不会出生啊"
+    }
+   ],
+   "reason": "原卡说波次之间出完就接着出，漏了默认要清完怪。14:04 只是先略过“卡的东西”，49:43 和 50:58 才讲清波次默认卡、兵团默认不卡。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_008:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "关卡出怪计时规定的是敌人相对上一波次的出怪时间，例如上一波次之后9秒，而非绝对时间，例如第23秒。",
+     "to": "关卡出怪按间隔推进，不是到了固定时刻就出。例如一个小队从第 5 秒开始、每 9 秒一只、共出 3 只，理论时间是第 5、14、23 秒；第 23 秒那只实际是在第 14 秒那只出来以后，再等 9 秒加 1 帧才出。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡出怪计时规则",
+     "to": "同一兵团内相邻两只怪的出怪计时"
+    },
+    {
+     "field": "condition",
+     "from": "解析关卡出怪波次参数时",
+     "to": "两只怪在同一兵团内，中间没有夹着别的出怪、路线预演或牌子；理论秒数从兵团开始算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 950,
+     "text": "这一个兵团就会安排说五以五为开始 九为间隔 出三个 就是54和23 这样出三个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 994,
+     "text": "所有的这个小队的pd类计时 指的都是从这个兵团开始执行的时候的时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1110,
+     "text": "这个出完之后九秒钟出这个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1123,
+     "text": "所以每两个出怪之间都是他的理论值 理论间隔值加一帧"
+    }
+   ],
+   "reason": "19:04 的“上一波次”是口误，9 秒是第 14 秒那只到第 23 秒那只的间隔（15:50、18:30），不是从上一个波次算起。验算：5+9=14，14+9=23。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_009:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "参数 auto preview root 代表路线的预演。",
+     "to": "关卡出怪配置里的 autoPreviewRoute 参数，控制出怪前要不要放路线预演。"
+    },
+    {
+     "field": "subject",
+     "from": "auto preview root 参数",
+     "to": "autoPreviewRoute（自动路线预演）参数"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "解析关卡文件的出怪配置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1613,
+     "text": "这个设置是决定出不出那个路线演示 就是出怪之前不是会出一堆红的"
+    }
+   ],
+   "reason": "root 是 route 的听写错字，字段名 autoPreviewRoute 来自 PRTS 的关卡 data 页。19:46 说它代表路线的预演，BV1xRho6DEAQ_p2 26:53 说它决定出不出路线演示。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_009:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "参数 auto display enemy info 代表敌人的牌子。",
+     "to": "关卡出怪配置里的 autoDisplayEnemyInfo 参数，控制出怪时要不要弹出敌人的信息牌子。"
+    },
+    {
+     "field": "subject",
+     "from": "auto display enemy info 参数",
+     "to": "autoDisplayEnemyInfo（自动显示敌人信息）参数"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "解析关卡文件的出怪配置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1631,
+     "text": "然后这个是用来控制牌子的"
+    }
+   ],
+   "reason": "“代表敌人的牌子”读不出参数管什么。19:46 说它代表敌人的牌子，BV1xRho6DEAQ_p2 27:11 说它是用来控制牌子的。参数名写法来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_010:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "路线预演由两条独立路线组成，分别安排在出怪前的理论时间 3 秒与 2.7 秒触发。",
+     "to": "一次路线预演由两段拼成，看上去像一条虚线：第一段在敌人理论出怪时间的前 3 秒放出，第二段在前 2.7 秒放出。"
+    },
+    {
+     "field": "subject",
+     "from": "路线预演（auto preview root 控制的路线预演）",
+     "to": "路线预演（autoPreviewRoute 参数控制）"
+    },
+    {
+     "field": "condition",
+     "from": "以某次出怪的理论时间为基准，在该出怪前布置路线预演",
+     "to": "这次出怪配置了路线预演"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "reason": "“两条独立路线”会被读成敌人有两条行进路线；21:47-22:01 说的是两段拼出虚线效果。root 是 route 的听写错字，参数名来自 PRTS。改后和库内 047:c01 内容基本相同。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_010:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "路线预演的两个触发点在出怪轴上分别被记为理论时间 2 与理论时间 2.3 的出怪事件。",
+     "to": "敌人的理论出怪时间是第 5 秒时，它的两段路线预演分别提前 3 秒和 2.7 秒，会当作理论时间第 2 秒和第 2.3 秒的两次出怪，排进出怪时间轴。"
+    },
+    {
+     "field": "subject",
+     "from": "路线预演的两个触发点",
+     "to": "路线预演的两段在出怪时间轴上的位置"
+    },
+    {
+     "field": "condition",
+     "from": "按出怪理论时间轴换算预演提前量；该实例中预演提前量为 3 秒与 2.7 秒",
+     "to": "涤墨作战开局，理论第 5 秒出的敌人配置了路线预演；理论时间从所在兵团开始算"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 994,
+     "text": "所有的这个小队的pd类计时 指的都是从这个兵团开始执行的时候的时间"
+    }
+   ],
+   "reason": "原卡没写敌人理论第 5 秒出（20:50），单看推不出 2 和 2.3。验算：5-3=2，5-2.7=2.3。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_011:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在路线预演拼接配置中，第一条路线预演（对应出怪前 3 秒设置的路线）在最后出生的飞贼出生后 2 秒 1 帧触发。",
+     "to": "涤墨作战开局，前三只飞贼（云中墨贼·蚀）的理论出怪时间都是 0 秒，下一只敌人是第 5 秒，它的第一段路线预演提前 3 秒，排在理论第 2 秒。实际上，这段预演在最后一只飞贼出生后 2 秒 1 帧放出。"
+    },
+    {
+     "field": "subject",
+     "from": "第一条路线预演",
+     "to": "涤墨作战开局的第一段路线预演"
+    },
+    {
+     "field": "condition",
+     "from": "路线预演配置为出怪前 3 秒；场上存在多只飞贼，并以最后出生的那只飞贼的出生时间为计时起点",
+     "to": "涤墨作战的大炎 墨染书阁；从最后一只飞贼的出怪帧算起"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1095,
+     "text": "这里的话前三个定义为零除 这个定义为五出"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1250,
+     "text": "五时间出的这个 阿耀上 然后的话安排了一个路线预演 然后这个路线预演是什么设置呢 是在他出怪前的理论时间的三秒钟"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1268,
+     "text": "这里会安排一个理论时间 二和一个理论时间2.3的一个出怪"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1123,
+     "text": "所以每两个出怪之间都是他的理论值 理论间隔值加一帧"
+    }
+   ],
+   "reason": "原卡没写飞贼排在 0 秒、下一只排在第 5 秒，2 秒 1 帧无从得来（18:15、20:50-21:20）。验算：5-3-0=2 秒，再加 1 帧。敌人名和地图名来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_012:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "出怪计时中，2.7秒加一帧对应第82帧出生。",
+     "to": "从第二段路线预演放出的那一帧算起，对应的敌人要再过 2.7 秒加 1 帧才出生，也就是相隔 82 帧。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪计时中的2.7秒加一帧",
+     "to": "第二段路线预演到敌人出生的间隔"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "第二段路线预演提前 2.7 秒，它和敌人出生之间没有别的出怪或牌子"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1321,
+     "text": "第一个是出怪前的三秒钟 第二个是出怪前的2.7秒钟"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1333,
+     "text": "这样去进行一个预演 然后的话怪又会在这个之后出生的呃"
+    }
+   ],
+   "reason": "原卡没说 82 帧从哪里数起，像是开局第 82 帧。22:01-22:27 说的是从第二段预演到怪出生。验算：2.7×30+1=82。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_012:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当波次存在两条额外路线预演时，出怪帧数会因此比常规多两帧。",
+     "to": "一次路线预演拆成两段，每段占一帧；夹在两只怪之间时，这两只怪的实际间隔会多出两帧。例如涤墨作战里，上一只怪在 0 秒 2 帧，下一只理论上晚 5 秒，本来是 5 秒 3 帧，中间夹了一次预演就变成 5 秒 5 帧。"
+    },
+    {
+     "field": "subject",
+     "from": "存在两条额外路线预演的波次出怪帧数",
+     "to": "路线预演占用的出怪帧"
+    },
+    {
+     "field": "condition",
+     "from": "波次存在两条额外路线预演",
+     "to": "路线预演的两段都排在这两只怪之间，中间没有别的出怪或牌子"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 715,
+     "text": "比如说这里的话零秒二帧和五秒五帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1157,
+     "text": "为什么这里会有一个二和五多出来的 两帧是哪来的 二之后应该是三对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1307,
+     "text": "实际上不是虚线 只是它是两段拼接出来的东西 这个和这个是两条路线预演"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2704,
+     "text": "路线演示发生在什么时间 就会占那个哪两个怪中间的多的时间"
+    }
+   ],
+   "reason": "原卡像是整个波次都多两帧，“两条”也没说清是一次预演的两段。22:27 和 45:04 说多出的两帧只加在预演所在的那个间隔里。验算：2+1+2=5。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_016:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在明日方舟关卡排序中，通常路线牌子会比其对应的敌人更早出生；若敌人先于牌子出生，则属于反常时序。",
+     "to": "敌人的信息牌子一般比对应的敌人早出现，但不是必然：涤墨作战里就有一只怪先出生，下一帧牌子才出现。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡路线牌子与对应敌人的出生排序",
+     "to": "敌人信息牌子和敌人的出现先后"
+    },
+    {
+     "field": "condition",
+     "from": "通常/正常排序情况下",
+     "to": "出怪配置了敌人信息牌子"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1572,
+     "text": "这里这个怪出生了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1582,
+     "text": "下一帧这个牌子出生了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1622,
+     "text": "牌子一般都应该是比它对应的怪早的"
+    }
+   ],
+   "reason": "“路线牌子”把路线预演和敌人牌子混成了一种东西，19:46 说牌子是敌人的牌子。26:12-27:02 有怪先出、牌子晚一帧的实例。主播没说清先出生的那只是不是这块牌子对应的敌人，所以只写「一只怪」。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_021:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在拔山望财波次中，鱼形敌人的出生帧为：首只在第3帧出生，之后每25帧出一只，末只在第103帧出；该末只鱼是该波次鱼序列的最后一个。",
+     "to": "涤墨作战里有一组鱼（浪里玄条），按配置在所在兵团开始后第 3 秒出第一只，之后每 25 秒一只，最后一只在第 103 秒。最后这只鱼也是这个兵团的最后一个出怪，再往后出的拔山属于下一个兵团。"
+    },
+    {
+     "field": "subject",
+     "from": "拔山望财波次中的鱼形敌人出生序列",
+     "to": "涤墨作战里一组鱼（浪里玄条）的配置出怪时间"
+    },
+    {
+     "field": "condition",
+     "from": "在拔山望财波次中",
+     "to": "涤墨作战的大炎 墨染书阁；秒数是配置里的理论时间，从这个兵团开始算，不含一帧一出怪多占的帧"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 994,
+     "text": "所有的这个小队的pd类计时 指的都是从这个兵团开始执行的时候的时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1811,
+     "text": "然后这个鱼到下一个拔山之间是开始跨兵团了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 7805,
+     "text": "所以说出怪里面只出解包 里面只有秒数 没有帧数"
+    }
+   ],
+   "reason": "29:57 的 3、25、103 是配置里的秒数，不是帧：前面 97 对应表里的 197、鱼对应 204，后面接“延三秒”；3+25×4=103，共五只。“拔山望财”不是波次名，是拔山和旺财两种敌人。敌人名和地图名来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_022:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "若某兵团前方没有任何路线演示和牌子预演，则该兵团不会产生由路线演示和牌子预演引入的额外出生延迟。",
+     "to": "前一个兵团的最后一只怪和下一个兵团的第一只怪之间，如果没有路线预演和牌子，除了每两只怪之间本来就多的一帧，只再多出兵团转换的一帧。涤墨作战里最后一只鱼（浪里玄条）和下一个兵团的拔山之间就是这样。"
+    },
+    {
+     "field": "subject",
+     "from": "兵团出生时序",
+     "to": "兵团交界处两只怪的实际间隔"
+    },
+    {
+     "field": "condition",
+     "from": "该兵团前方没有任何路线演示和牌子预演",
+     "to": "两只怪分属前后两个兵团，中间没有路线预演和牌子"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1811,
+     "text": "然后这个鱼到下一个拔山之间是开始跨兵团了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1840,
+     "text": "这一个是比较典型的 可以证明说兵团之间的转换多一帧的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "从一兵团到二兵团之间还要额外多一帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1123,
+     "text": "所以每两个出怪之间都是他的理论值 理论间隔值加一帧"
+    }
+   ],
+   "reason": "原卡是同义反复：没有预演和牌子，就没有它们带来的延迟。30:11-30:40 举这个例子是为了证明兵团转换本身多一帧。敌人名来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌方出怪的宏观顺序表现为“一帧一出怪”，并在此基础上叠加间隔制的计时规则。",
+     "to": "关卡出怪一般有两条规则：一帧只出一只怪；计时记的是和上一只怪隔多久，不是固定在第几秒出。所以相邻两只怪的实际间隔至少是理论间隔加 1 帧，多出来的帧会一路往后累积。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪系统的宏观出怪顺序",
+     "to": "关卡出怪的计时规则"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "同一兵团内按出怪配置先后出的怪；不含召唤出来的单位"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1055,
+     "text": "从本质上来讲是在安排间隔 在安排出怪的间隔"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1069,
+     "text": "而不是在安排出怪的时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1123,
+     "text": "根据一帧一出怪逻辑 所以每两个出怪之间都是他的理论值 理论间隔值加一帧"
+    }
+   ],
+   "reason": "「宏观顺序」「间隔制的计时规则」单独读看不懂，17:35-18:43 解释过：安排的是间隔，不是时刻，所以每两只怪之间都多一帧。「往后累积」是由此推出的。库内 w000317:c01、w001181:c01 记有一帧出多只的情况，所以写「一般」。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_027:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "Mono 用于出怪时间排序的排序算法采用二分法：把待排序的 N 个量分成高的一半和低的一半，再对每一半用同样方法继续分下去并迭代，最终得到顺序符合要求的排序。",
+     "to": "给出怪时间排序用的是 Mono 的快排：把要排的 N 个量分成高的一半和低的一半，每一半再这样分下去，最后按时间排好。但它会交换数值相同的项，所以理论出怪时间相同的怪，先后可能被打乱。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "推算同一兵团内的出怪先后时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2204,
+     "text": "最后就会得到一个就是嗯 顺序符合要求的这样一个排序"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2220,
+     "text": "但是的话因为它会交换同值项 所以它对于同时间的这个处理就会非常的错乱"
+    }
+   ],
+   "reason": "原卡停在「得到顺序符合要求的排序」，漏了主播紧接着说的「但是」：时间相同的怪先后会乱（37:00）。照原卡用会以为同时间的怪按配置先后出。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_027:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "Mono 用于出怪时间排序的快排会交换同值项；因此当多个出怪时间位于同一帧时，这些同帧出怪时间的排序处理会非常错乱。",
+     "to": "Mono 的快排会交换数值相同的项，所以同一兵团里理论出怪时间相同的几只怪，实际谁先谁后可能和配置里的顺序不一样。例如五只理论同时的怪，原本顺序是 0、1、2、3、4，排过一次就成了 4、3、2、1、0，后面还会继续分组再排。"
+    },
+    {
+     "field": "subject",
+     "from": "Mono 用于出怪时间排序的快排",
+     "to": "Mono 快排对理论同时出怪的影响"
+    },
+    {
+     "field": "condition",
+     "from": "当多个出怪时间位于同一帧时",
+     "to": "同一兵团内有多只怪的理论出怪时间相同"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2242,
+     "text": "这个兵团里头只有五个怪 都是同时间的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2277,
+     "text": "三四这是完全没有经过排序的 然后经过一次排序的话 它会分成两边 并且会把同质项交换 它变成了什么呢 它变成了43210"
+    }
+   ],
+   "reason": "原卡写成“位于同一帧”，但实际仍是一帧出一只，相同的只是理论时间；也没说“错乱”指先后顺序变了（37:00-38:39）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_030:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "兵团总数量的变化会改变快排迭代过程中分团的次数，分团次数决定逆序的总次数，逆序总次数决定同一时间点上怪谁先谁后；即使是后面出的怪，也会因总数量的变化而受影响。",
+     "to": "一个兵团里参与排序的出怪总数变了，快排分几次组、逆序几次也可能跟着变，从而改变理论时间相同的几只怪谁先谁后。所以哪怕多出来的是后面才出的怪，前面几只怪的顺序也可能受影响。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪排序中的兵团总数量",
+     "to": "一个兵团里参与排序的出怪总数"
+    },
+    {
+     "field": "condition",
+     "from": "同一时间点存在多个出怪需要确定先后顺序时",
+     "to": "同一兵团内有多只怪的理论出怪时间相同"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2091,
+     "text": "碎角不止影响了他后面的怪是哪帧 是多一帧出生的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2101,
+     "text": "还影响了他前面的怪的顺序也不一定是一样的"
+    }
+   ],
+   "reason": "原卡把方向写反：42:45 说的是后面出的怪会通过总数影响排序，34:51-35:01 岁躯的例子也是影响前面的怪。原话是“可能”，原卡写成了“决定”；“兵团总数量”还容易读成有几个兵团。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_031:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在出怪时间排序中，牌子与路线演示（路线预演）均会被展开为出怪条目，占用出怪时间并占据排序位置，其占用时间与其他出怪条目没有区别。",
+     "to": "排出怪时间时，敌人牌子和路线预演也当作出怪条目，和怪一起排，每个条目占 1 帧。一个牌子是 1 个条目；一次路线预演分成两段，是 2 个条目，共占 2 帧。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪时间排序中的牌子与路线演示（路线预演）条目",
+     "to": "出怪时间排序里的敌人牌子和路线预演"
+    },
+    {
+     "field": "condition",
+     "from": "进行出怪时间排序时",
+     "to": "推算同一兵团内的出怪先后和实际出怪帧时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1307,
+     "text": "只是它是两段拼接出来的东西 这个和这个是两条路线预演"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "一共是这个占两帧 这个占两帧 这个占一帧加起来是占五帧"
+    }
+   ],
+   "reason": "「占用时间没有任何不同」原话说的是牌子（43:18），路线预演是两段、占两帧（21:47、24:39）。照原卡会把一次路线预演算成 1 帧。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_033:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "明日方舟出怪排序总数量计算规则要求：将各出怪项的 count 展开，并把牌子与路线预演按其发生时间展开，再将所有展开后的量统一纳入排序。",
+     "to": "给一个兵团的出怪排先后时，先把每个小队按出怪数量 count 展开成一只一只的怪，再把敌人牌子和路线预演按各自的发生时间展开，然后全部放在一起排序。因合约词条等原因不出的怪不参与。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪排序系统（同时间排序/总数量计算）",
+     "to": "兵团内出怪排序的步骤"
+    },
+    {
+     "field": "condition",
+     "from": "在需要确定同一兵团内出怪、牌子与路线预演的先后顺序时",
+     "to": "推算同一兵团内怪、牌子和路线预演的先后时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2769,
+     "text": "比如说合约肉鸽中的一些就是不出怪对吧 合约可以因为词条 然后把这个怪给让他不出 在这种情况下的话 他也会真正的不占用时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2785,
+     "text": "就和这个JSON里没写这两行是完全一样的"
+    }
+   ],
+   "reason": "步骤对，但“所有”会把被词条隐藏的怪也算进去，46:09-46:25 紧接着说这种怪等于没写。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_034:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "出怪排序的总数量并非固定为 9，而是由所有 count 展开后的条目，再加上牌子、路线演示等按时间对应展开的项共同构成。",
+     "to": "一个兵团里参与出怪排序的总数，等于各小队按出怪数量 count 展开后的怪数之和，再加上敌人牌子数（一个算 1 条）和路线预演的条数（一次预演分两段，算 2 条）。因合约词条等原因不出的怪不算。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪排序的总数量（参与排序的条目总数）",
+     "to": "一个兵团里参与出怪排序的总数"
+    },
+    {
+     "field": "condition",
+     "from": "计算/展开关卡出怪排程序列时",
+     "to": "统计同一兵团内参与排序的条目时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2565,
+     "text": "就是一个兵团的总数量"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2769,
+     "text": "合约可以因为词条 然后把这个怪给让他不出 在这种情况下的话 他也会真正的不占用时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2785,
+     "text": "就和这个JSON里没写这两行是完全一样的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1307,
+     "text": "只是它是两段拼接出来的东西 这个和这个是两条路线预演"
+    }
+   ],
+   "reason": "“并非固定为 9”里的 9 是讲解时画面上的数，单看不知所指；原卡也没写按兵团算、隐藏的怪不算（42:45、45:55-46:25）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_039:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "卡波次参数的默认值为零，界面标注为 don't 卡波次，常态不开启，因此默认状态下波次会被卡住。",
+     "to": "出怪配置里的 dontBlockWave（不卡波次）参数默认是 0，也就是不开启“不卡波次”。所以默认会卡波次：当前波次的怪没死光，下一个波次就不出怪。"
+    },
+    {
+     "field": "subject",
+     "from": "卡波次参数",
+     "to": "dontBlockWave（不卡波次）参数"
+    },
+    {
+     "field": "condition",
+     "from": "默认参数值为 0，界面标注为 don't 卡波次且常态不开启",
+     "to": "dontBlockWave 为默认值 0，关卡没有别的特殊配置"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2983,
+     "text": "在没有特殊配置的情况下 这个只要只要这一个波次的怪没有死光 下一个波次的怪就不会出生啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1646,
+     "text": "don't卡就是不卡的意思 不卡的常态是不开的 常态不开不卡 意思就是常态要卡"
+    }
+   ],
+   "reason": "原卡绕在双重否定里，读不出 0 是关掉哪一项，也没说“卡”是什么意思（49:29-49:43）；所谓“界面标注”其实是关卡文件里的参数名。参数名 dontBlockWave 来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_040:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "兵团波次在结构上是离散的：上一个兵团结束之后，才会执行下一个兵团；而「阻止下一个兵团」参数默认为不阻止，所以在默认常态下，上一个兵团出完就直接出下一个兵团。",
+     "to": "同一波次里，上一个兵团的怪全部出完，才会执行下一个兵团。“阻止下一个兵团”参数（blockFragment）默认不开启，所以不用等上一个兵团的怪死光；但仍要等下一个兵团配置的延迟，兵团转换本身还会多占一帧。"
+    },
+    {
+     "field": "subject",
+     "from": "兵团波次调度系统",
+     "to": "同一波次内兵团之间的衔接"
+    },
+    {
+     "field": "condition",
+     "from": "默认常态下，「阻止下一个兵团」参数为不阻止",
+     "to": "“阻止下一个兵团”参数为默认的不阻止"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 907,
+     "text": "再过五秒钟就是第二个兵团的开始时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "从一兵团到二兵团之间还要额外多一帧"
+    }
+   ],
+   "reason": "“直接出”容易读成没有间隔，而 15:07 有五秒延迟的例子，24:39 说兵团转换多一帧。“兵团波次”也把两层混在一起。参数名 blockFragment 来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_043:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "某个包含四名敌人的随机出怪组，其组内四名敌人的出怪权重分别为 850、105、35、15。",
+     "to": "肉鸽关卡里有一组随机出怪共四个候选，权重分别是 850、105、35、15，合计 1005。候选不一定是敌人：主播在另一场看黑流树海的地图时，同样的四个权重里 850 那项是什么也不出。"
+    },
+    {
+     "field": "subject",
+     "from": "包含四名敌人的随机出怪组",
+     "to": "肉鸽关卡里一组四选一的随机出怪"
+    },
+    {
+     "field": "condition",
+     "from": "该随机出怪组存在于对应关卡出怪数据中",
+     "to": "肉鸽关卡的随机出怪配置"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3110,
+     "text": "权重的话 像肉鸽里面就会有这个概率问题呃 找一下有没有肉鸽图啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3229,
+     "text": "所以加起来的话就是1005"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5142,
+     "text": "这不应该有写权重吗 十五三十五 105 850 意思是1.5% 3.5% 11.5% 然后什么也不出 是百分呃 8%呃 85%"
+    }
+   ],
+   "reason": "53:35 只说四个是一组随机出怪，没说是四名敌人。BV1PJeF6FETX_p1 85:42 看黑流树海宝箱格时同一组权重里 850 是不出。验算：850+105+35+15=1005。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_044:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌人数据中的字段 is harmful and always count as killed 用于控制击杀计数与标记。",
+     "to": "关卡出怪配置里的 isUnharmfulAndAlwaysCountAsKilled 字段和击杀计数有关。主播看到配置里有一只怪不计数，认出是“岁躯”后，说它确实应该“击杀不计数”。"
+    },
+    {
+     "field": "subject",
+     "from": "敌人数据中的字段 is harmful and always count as killed",
+     "to": "出怪配置字段 isUnharmfulAndAlwaysCountAsKilled"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "解析关卡文件的出怪配置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3317,
+     "text": "这个怪指定有点东西 不然为什么 不计数难道是福吗"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3341,
+     "text": "是碎角啊 那没事了 那确实应该击杀不计数"
+    }
+   ],
+   "reason": "55:02 的“方便做标记”说的是前面的 tag，不是这个字段；这个字段主播只说是击杀计数（55:14 听写成“技术”）。字段名来自 PRTS 关卡 data 页，在出怪配置里，不在敌人数据里；听写漏了 Un，意思相反。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_045:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌方单位从出怪点出现后，其帧级行动流程包括索敌、移动、移动至相应位置、抬手攻击等节点；在已知出怪时间的前提下，这些节点各自发生的帧是描述该出怪后行动流程所需的信息。",
+     "to": "知道敌人的出怪帧，就能往后推它的动作帧。以出影子那帧为第 0 帧，敌人第 2 帧开始移动，远程敌人的第一次索敌也在第 2 帧；走到某一格需要移动 100 帧次的话，就在第 101 帧走到。"
+    },
+    {
+     "field": "subject",
+     "from": "出怪后的敌方单位行动流程",
+     "to": "由出怪帧推算敌人的动作帧"
+    },
+    {
+     "field": "condition",
+     "from": "敌方单位从出怪点出现后，且已知出怪时间",
+     "to": "敌人没有出生状态机，影子和黑影分两帧出现，途中没有停留"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3696,
+     "text": "简单来讲就是0120是影子帧 一是黑影帧 二是索敌帧 也是移动帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3683,
+     "text": "如果是一个远程单位 这一帧的话 他就会索敌"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3731,
+     "text": "假设说100帧次吧 那么我就会算他出生的时候是零 然后再加上101是会到这个格子"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3749,
+     "text": "除了极少数有出生状态机的单位啊"
+    }
+   ],
+   "reason": "原卡只列了要知道哪些帧，没有机制内容，还像是说每个敌人都有索敌帧（61:09 说近战没有）。接上 61:36-62:25 的具体帧数。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_046:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "若已知我方攻击流程、敌方攻击流程、费用、攻击间隔与伤害结算规则，就可以计算双方之间的攻防交互。",
+     "to": "按帧推算敌我攻防要先弄清这几样：敌人的出怪时间，以及它在哪一帧索敌、移动、抬手；敌我双方的攻击流程、费用和攻击间隔；伤害怎么结算；同时有多个目标时按仇恨会打谁。"
+    },
+    {
+     "field": "subject",
+     "from": "攻防交互计算",
+     "to": "按帧推算敌我攻防需要的信息"
+    },
+    {
+     "field": "condition",
+     "from": "已知我方攻击流程、敌方攻击流程、费用、攻击间隔与伤害结算规则",
+     "to": "想提前算出一场战斗里敌我谁先打到谁、打多少时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3431,
+     "text": "就是知道出怪时间 知道出怪之后哪一帧索敌 哪一帧移动 哪一帧走到哪里 哪一帧抬手攻击对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3459,
+     "text": "仇恨之间的结算确定了什么时间到哪 同时间有多个DV人会打谁"
+    }
+   ],
+   "reason": "57:11-57:39 是连着讲的一套，原卡只截了中段，漏了出怪移动时间和仇恨，照它算会算不出打谁。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "处于影子帧（出生第0帧）的敌方单位可被索敌。",
+     "to": "敌人在影子帧（只出影子、贴图还没加载的那一帧，记为第 0 帧）就可以被我方索敌。例外是有的敌人出门那一帧就已经带着隐匿，这时索敌不到。"
+    },
+    {
+     "field": "subject",
+     "from": "处于影子帧（出生第0帧）的敌方单位",
+     "to": "影子帧的敌人能否被索敌"
+    },
+    {
+     "field": "condition",
+     "from": "敌方单位出生后的第0帧",
+     "to": "以出影子的那一帧为第 0 帧"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "t": 4573,
+     "text": "反正就是是两种Buff的逻辑 就是出门那一帧有额 出门那一帧直接就是隐匿的和出门这一帧是呃 是可以索敌的地面的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "t": 4140,
+     "text": "那这是影子出来了 这帧是可以诶 这帧不可以做敌吗"
+    }
+   ],
+   "reason": "60:29 说影子帧可以索敌，但 BV1qReG6XE6W_p3 69:00-76:13 实测时遇到出门那一帧就隐匿、索敌不到的敌人，承认有两种情况。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "处于影子帧（出生第0帧）的敌方单位不存在近地悬浮等部分Buff，因此可以用攻击地面的攻击能力打中。",
+     "to": "自带近地悬浮的敌人，在出影子的那一帧还没有挂上近地悬浮，仍算地面单位，所以只能打地面的攻击也能打中它。"
+    },
+    {
+     "field": "subject",
+     "from": "处于影子帧（出生第0帧）的敌方单位",
+     "to": "影子帧时自带近地悬浮的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "敌方单位出生后的第0帧，且其具有近地悬浮等依赖该帧挂载的Buff",
+     "to": "以出影子的那一帧为第 0 帧，只指这一帧；敌人靠近地悬浮离地"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "t": 3930,
+     "text": "这一帧就是地面使近地悬浮Buff 让敌人变成了飞行单位 而这一帧没有Buff 也就意味着他是一个纯粹的地面单位"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p3_41897689954.txt",
+     "t": 4533,
+     "text": "第一帧在地面 然后红索敌成功 然后的话它飞起来 然后给自己挂上近地悬浮"
+    }
+   ],
+   "reason": "原卡条件说第 0 帧“具有”近地悬浮，结论又说没有，前后打架；“等部分 Buff”也推不出能被对地攻击打中，原话只对近地悬浮这么说（60:29-60:46）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_049:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "黑影帧（第1帧）表现为怪物贴图加载出来的一坨黑。",
+     "to": "敌人出生时，出影子的那一帧是第 0 帧，下一帧是黑影帧（第 1 帧）：怪物的贴图刚加载出来，看上去是一坨黑。"
+    },
+    {
+     "field": "subject",
+     "from": "黑影帧（第1帧）",
+     "to": "敌人出生后的黑影帧（第 1 帧）"
+    },
+    {
+     "field": "condition",
+     "from": "敌人处于第1帧时",
+     "to": "影子和黑影分两帧出现的敌人；以出影子的那一帧为第 0 帧"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3629,
+     "text": "这帧是影子帧 贴图没有加载出来 影子出来了"
+    }
+   ],
+   "reason": "原卡没说第 1 帧从哪里数起，单看不知道在讲敌人出生的哪一步（60:29-61:36）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "远程单位在第2帧开始移动，且第2帧是远程单位的第一个索敌帧。",
+     "to": "没有出生状态机的远程敌人，以出影子那帧为第 0 帧，第 1 帧出黑影，第 2 帧开始移动，这一帧也是它的第一个索敌帧。"
+    },
+    {
+     "field": "subject",
+     "from": "远程单位的移动/索敌状态机",
+     "to": "远程敌人出生后的第一次移动和索敌"
+    },
+    {
+     "field": "condition",
+     "from": "按影子帧0、黑影帧1、索敌/移动帧2的帧序计数；单位为远程单位",
+     "to": "远程敌人没有出生状态机，影子和黑影分两帧出现"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3749,
+     "text": "除了极少数有出生状态机的单位啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 2301,
+     "text": "对于没有出生状态机的敌人来讲 少部分还是有的 他的第一个索敌帧会在自己影子出现的两帧以后 黑影出现的一帧以后"
+    }
+   ],
+   "reason": "“远程单位”会把干员也算进来，原话讲的是敌人出怪；也漏了出生状态机的例外（62:29）。涤墨的财鱼没有单独的影子帧（BV1g3NC6pEFt_p1 85:46-86:14），所以条件写了影子和黑影分两帧。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "索敌与移动状态机相绑定，因此远程单位的第一个移动帧就是第一个索敌帧。",
+     "to": "敌人的索敌和移动状态机绑在一起，处于移动状态机时才能索敌，所以远程敌人出场后的第一个移动帧就是它的第一个索敌帧。"
+    },
+    {
+     "field": "subject",
+     "from": "远程单位的索敌与移动状态机",
+     "to": "远程敌人的索敌和移动状态机"
+    },
+    {
+     "field": "condition",
+     "from": "远程单位",
+     "to": "只指敌人；干员是在待机状态机下索敌"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 963,
+     "text": "有敌人在移动状态机下 干员在待机状态机下 也就是敌我的等待攻击的那个状态机是允许索敌的"
+    }
+   ],
+   "reason": "原话在讲敌人出场（57:51、61:09-61:23），“远程单位”会把干员也算进来；BV1jd3m68E6f_p1 16:03 明说干员是在待机状态机下索敌。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_051:c01",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "出生帧记为第0帧，且该敌人无额外出生状态机",
+     "to": "以出影子的那一帧为第 0 帧；敌人没有额外出生状态机；途中没有停驻（有停驻要另加停驻的帧数），也没有停顿、减速等影响移速的效果（要另外折算）"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+     "t": 6957,
+     "text": "这是1333帧 停呃 停驻是61帧 开局不走 是一帧 1395帧 然后他是二帧出生的 最终是1397帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p1_34675165371.txt",
+     "t": 6981,
+     "text": "一次停顿等效让敌人少走7.8帧"
+    }
+   ],
+   "reason": "公式和例子对（61:47-62:11），但漏了途中不停的前提。BV1TomVBBEK1_p1 115:57 的算例把停驻另加：1333+61+1=1395，再加第 2 帧出生等于 1397。停顿不是停住，是把移速降到 0.2 倍，按少走的帧次折算（BV1TomVBBEK1_p1 1:41:12、1:56:21）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_052:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "极少数单位带有出生状态机，表现为在蓝门原地不动一段时间。",
+     "to": "极少数敌人有出生状态机，出场后会先在原地停一段时间不走。例如空降兵落地后不会立刻掉进坑里，就是因为出生状态机还没结束。"
+    },
+    {
+     "field": "subject",
+     "from": "带有出生状态机的单位",
+     "to": "有出生状态机的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "单位具有出生状态机并在蓝门出现时",
+     "to": "敌人出场后，出生状态机还没结束时"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3780,
+     "text": "空降兵之所以落地不可以立马进坑 就是因为初生状态机不会立刻切"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3848,
+     "text": "他们在这里半天不走道 这个也是出生状态极"
+    }
+   ],
+   "reason": "62:29 讲的是敌人从红门出来的阶段，随口说成蓝门；63:00 紧接着举的空降兵就不在蓝门，把蓝门写成条件会让人用错。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_052:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "干员具有出生状态机（落地动画），在落地动画期间不能攻击。",
+     "to": "干员部署后一般有一段出生状态机，也就是落地动画，这段时间不能攻击。有例外：缄默德克萨斯和卡夫卡落地直接放技能，技能动画取代了落地动画；也有很多干员开技能可以打断落地动画。"
+    },
+    {
+     "field": "subject",
+     "from": "干员",
+     "to": "干员的落地动画（出生状态机）"
+    },
+    {
+     "field": "condition",
+     "from": "干员处于落地动画（出生状态机）期间",
+     "to": "干员刚部署，落地动画还没播完，也没有被技能取代或打断"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3762,
+     "text": "但是也有一些例外对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "t": 440,
+     "text": "异德和卡夫卡都没有落地 那他们都有一个特征 他们落地直接技能取代了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "t": 453,
+     "text": "主要是被取代技能 动画取代了落地动画"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1rchxziEgz_p4_31430018160.txt",
+     "t": 553,
+     "text": "很多干员开技能都可以顶落地 这是很正常的"
+    }
+   ],
+   "reason": "62:42 原话紧接着说“但是也有一些例外”，原卡漏了。BV1rchxziEgz_p4 7:20-7:33 和 9:13 讲了两类例外。“异德”是缄默德克萨斯。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_003:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略关卡中，当行动力（火）为4点且地图路径允许连续经过时，玩家可以移动经过4个节点。",
+     "to": "在集成战略「黑流树海」的地图上，主播剩 4 点行动力时，数出一条能连着走过 4 个节点的路线。"
+    },
+    {
+     "field": "subject",
+     "from": "行动力（火）为4点的玩家",
+     "to": "黑流树海里剩 4 点行动力时的走法"
+    },
+    {
+     "field": "condition",
+     "from": "行动力（火）为4点且地图路径允许连续经过4个节点",
+     "to": "集成战略「黑流树海」；剩余 4 点行动力；附近有两个居民据点可走"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 1718,
+     "text": "我行动力不多了 尽快往这边走吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2074,
+     "text": "但是这里有两个居民据点 对我是四火 我可以去四个节点 1234"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 3442,
+     "text": "黑流树海有很多种增加零件容量的方式"
+    }
+   ],
+   "reason": "34:34 是主播当场在一张地图上数路线，原卡写成了集成战略的通则。「火」指行动力（28:38 前后在说行动力不多）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_004:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "希望是用于补充战力的资源。",
+     "to": "集成战略「黑流树海」里，希望用来招募干员、补充战力。主播打算留 3 点希望招机械师，此前希望留得太少，就可能招不出机械师。在 3 点希望和 10 源石锭之间，主播说前期先拿源石锭。"
+    },
+    {
+     "field": "subject",
+     "from": "希望",
+     "to": "希望的用途和取舍"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "集成战略「黑流树海」"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 1514,
+     "text": "希望控制不好"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 1514,
+     "text": "就是我留的太少了是吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 1528,
+     "text": "会导致我出不了机械师"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2037,
+     "text": "希望要留三 希望招机械师"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 3442,
+     "text": "黑流树海有很多种增加零件容量的方式"
+    }
+   ],
+   "reason": "原卡只有「希望补战力」一句，单独看没有内容。补上同场 25:14-25:28、33:57 留希望招机械师的例子，和 35:48 的取舍。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_005:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "重岳携带三技能时不阻挡敌人。",
+     "to": "予愿安洁莉娜带三技能时会起飞，不能靠她站在门口拦敌人：主播这一局带三技能把她放在门口，才想起她不阻挡，说不该站在那里。"
+    },
+    {
+     "field": "subject",
+     "from": "重岳的三技能",
+     "to": "予愿安洁莉娜三技能的站位"
+    },
+    {
+     "field": "condition",
+     "from": "重岳编队携带三技能时",
+     "to": "予愿安洁莉娜开着三技能、处于起飞状态；需要干员在门口挡住地面敌人的关卡"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 854,
+     "text": "因为杰哥有起飞啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2268,
+     "text": "杰哥没带错啊 就是我觉得三技能够用的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2562,
+     "text": "那我不应该站这里"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2652,
+     "text": "带安杰三不能站 门口"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 2673,
+     "text": "安吉三不能站门口"
+    }
+   ],
+   "reason": "主语错：42:31「他是不阻挡的」说的不是重岳，44:12、44:33 主播总结「安洁三不能站门口」，场上也有予愿安洁莉娜的语音。官方名来自 PRTS；PRTS 写她三技能立刻起飞、起飞后阻挡飞行敌人，和原话相符。「起飞后不挡地面敌人、只能挡飞行敌人」是 PRTS 的说明，主播只说「不阻挡」。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_006:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "游戏寻路系统在存在多个可选方向时，方向优先顺序为上、右、下、左。",
+     "to": "敌人寻路是从路径点所在的格子开始，按上、右、下、左的顺序往四周推地块。地块只有可通行和不可通行两种时，几条路一样长，敌人往哪边拐由这个顺序决定；有障碍物或坑时，结果可能不符合这个规律。"
+    },
+    {
+     "field": "subject",
+     "from": "游戏寻路系统",
+     "to": "寻路推地块的顺序"
+    },
+    {
+     "field": "condition",
+     "from": "存在多个可选方向时",
+     "to": "敌人寻路，到同一路径点有几条距离相同的路"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "t": 3295,
+     "text": "SPFA算法从目标地块开始 按照上右下左顺序进行寻路"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1kRbQ6tEG9_p1_40968521557.txt",
+     "t": 3308,
+     "text": "然后扫描周围四个地块依次加进去"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+     "t": 157,
+     "text": "地块的时候只有可通行和不可通行的时候 这个上右下左原则会引向这个同距离往哪边拐"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+     "t": 172,
+     "text": "并且记住在那个有障碍物或者是坑的时候 这个规则可能会产生问题"
+    }
+   ],
+   "reason": "原卡读起来像敌人自己优先往上走。上右下左是从终点往外推地块的顺序，不是敌人选方向的顺序；BV1TomVBBEK1_p1 3:26:01 还说反映到拐角处是反方向的优先级。限定「同距离」和例外见 BV14y8269EbS_p1 2:37-2:52。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_029:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》集成战略/黑流树海的地图配置中，每条地图路线对应唯一一个宝箱格子的出货；调整该路线权重（如15%、30%）即指定该格子按对应概率档位出货，这属于概率分支。",
+     "to": "集成战略「黑流树海」的作战图里，每个可能出宝箱的格子在地图配置里各对应一条路线，每格分别判定，出什么由一组概率分支决定。主播翻看的一张图里，各分支的权重是 15、35、105、850，合计 1005，约合 1.5%、3.5%、10.4%、84.6%，其中 850 那一支是什么都不出。"
+    },
+    {
+     "field": "subject",
+     "from": "地图路线配置与宝箱格子出货判定",
+     "to": "黑流树海作战图里宝箱格子的出货概率"
+    },
+    {
+     "field": "condition",
+     "from": "为地图路线设置出货权重时",
+     "to": "集成战略「黑流树海」；权重取自主播翻看的一张作战图"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 3442,
+     "text": "黑流树海有很多种增加零件容量的方式"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5136,
+     "text": "随便找个地图啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5142,
+     "text": "这不应该有写权重吗 十五三十五 105 850"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5142,
+     "text": "然后什么也不出 是百分呃 8%呃 85%"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5256,
+     "text": "两个格子应该是独立的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5343,
+     "text": "10.45"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5357,
+     "text": "3.48"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1PJeF6FETX_p1_41936683336.txt",
+     "t": 5367,
+     "text": "1.49"
+    }
+   ],
+   "reason": "概率差了十倍：1:25:42 念的是权重 15、35、105、850，1:27:07 的「15%」「30」是口误或听写错；「把它调成这样」是切换着看同一格的不同分支，不是改权重。1:29:03-1:29:27 主播自己重算出 10.45、3.48、1.49，正好对应总和 1005；BV1cmaa6VEPR_p1 53:35-53:49 也念过同一组权重和 1005。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "涤墨中召唤出的鱼不会影响后续的出怪帧。",
+     "to": "危机合约「涤墨作战」里召唤出来的鱼不占用出怪帧，不会让后面的敌人推迟出场。主播说当时专门测过。"
+    },
+    {
+     "field": "subject",
+     "from": "涤墨中召唤出的鱼",
+     "to": "「涤墨作战」里召唤出来的鱼"
+    },
+    {
+     "field": "condition",
+     "from": "涤墨中召唤出鱼时",
+     "to": "危机合约「涤墨作战」；鱼是召唤出来的，不是关卡波次里出的"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+     "t": 3043,
+     "text": "召唤是直接就拉出来一条 他和这个出怪逻辑没有关系"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+     "t": 3090,
+     "text": "这个当时我们也测了一下"
+    }
+   ],
+   "reason": "「涤墨」没说是危机合约「涤墨作战」（全名见 PRTS），「不影响出怪帧」也没解释。依据 50:43-51:30。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_702:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "怪物与干员的创建先后顺序中，只有一帧能实现干员先于敌人创建，其余情况均为干员后于敌人创建。",
+     "to": "从侧面同时挡住两个敌人、再用放逐带人的一个例子里，没有控制部署帧时，出现了带走其中一个、带走另一个、都没带走、都带走四种结果。主播说，除了阻挡三帧判定一次，还要看干员和敌人谁先创建：只有一帧部署能让干员先于敌人创建，其他情况都是干员后创建。"
+    },
+    {
+     "field": "subject",
+     "from": "怪物与干员的创建先后判定",
+     "to": "侧面阻挡两个敌人再放逐时，部署帧与创建先后"
+    },
+    {
+     "field": "condition",
+     "from": "创建先后判定中",
+     "to": "从侧面同时阻挡两个敌人，再用放逐带走敌人；部署帧不固定"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 231,
+     "text": "他那个侧阻挡 然后就是两个怪 然后因为他没空部署帧 推出来四种情况"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 247,
+     "text": "带走A带走B然后呃全都没带走和全都带走 可能呗 正常来讲 三帧阻挡应该只有三种情况"
+    }
+   ],
+   "reason": "3:51-4:22 主播在解释别人画的一张侧阻挡图，「只有一帧」只在这个例子的部署帧里比较，原卡写成了通则。「没空部署帧」按上下文是「没控部署帧」。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_704:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在阻挡偏移的几何计算中，将模长按0.707比例放缩后，斜边距离对应为0.7071格；纵向距离由0.7071格再乘以0.707继续收缩。",
+     "to": "干员同时挡住两个敌人，第二个敌人的预计落点离先挡住的那个不到 0.1 格时，会发生阻挡偏移，偏移后到干员的距离不变。主播按它停在 0.7071 格处、横向偏移 0.2 格来算：斜边约 0.73 格，要缩回 0.7071 格，纵向距离就从 0.7071 格变成 0.7071×0.7071÷0.73≈0.68 格，只往干员方向多进了 0.02～0.03 格。"
+    },
+    {
+     "field": "subject",
+     "from": "阻挡偏移的几何计算中的模长、斜边距离与纵向距离分量",
+     "to": "第二个敌人发生阻挡偏移后往内侧移动的距离"
+    },
+    {
+     "field": "condition",
+     "from": "按0.707比例对模长进行放缩时",
+     "to": "干员同时阻挡两个敌人，第二个的预计落点离第一个不到 0.1 格；第二个敌人停在外阻挡位置，正对干员，离干员 0.7071 格；横向偏移按 0.2 格算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 353,
+     "text": "我挡两个怪 如果偏移了 那我挡第二个怪的偏移量能让他放毒吗"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 563,
+     "text": "这个东西的勾股情况的话 是0.70.2 0.70710.2"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 594,
+     "text": "然后乘以0.707 比上"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 608,
+     "text": "0.73"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 611,
+     "text": "这就是0.02啊 0.027吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 5358,
+     "text": "再然后的话发生一个旋转式偏移 注意要保证模长不变"
+    }
+   ],
+   "reason": "算式漏了「比上 0.73」（9:54-10:08）：直接乘 0.707 会得到 0.5，而主播算出只多进 0.02～0.027 格（10:11）。0.7071 是斜边要缩回的长度，不是缩放比例。验算：斜边 √(0.7071²+0.2²)≈0.735，纵向约 0.68。「不到 0.1 格才偏移」的前提见 b2_085:c01 和 BV1GVeb6dEVw_p2 1:28:21。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_705:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在放逐判定中，若需要敌方单位向阻挡内侧挤入0.02格，则当其移速超过0.6格/秒时，移速条件上保证有解；按30帧/秒计算，这对应每帧位移不低于0.02格。",
+     "to": "要用克莱门莎二技能的放逐舱带走停在外阻挡位置的第二个敌人，它还得再往干员方向走约 0.02 格。按每秒 30 帧算，实际移速超过 0.6 格/秒就能一帧走够。光移速够还不行：主播先试时觉得移速够了，仍没成功，判断应该从侧面阻挡；后来卡阻挡试成了一次。"
+    },
+    {
+     "field": "subject",
+     "from": "放逐判定中受阻挡偏移影响的敌方单位",
+     "to": "放逐外阻挡位置的第二个敌人所需的移速和站位"
+    },
+    {
+     "field": "condition",
+     "from": "需要向阻挡内侧挤入0.02格；移速超过0.6格/秒；按30帧/秒计算",
+     "to": "克莱门莎开二技能；干员同时阻挡两个敌人，第二个停在外阻挡位置，还差约 0.02 格才能被放逐"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 709,
+     "text": "往里0.02那个是需要多少移速 只要能走0.02哦就行"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 909,
+     "text": "我第二个是外读档"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1108,
+     "text": "那好像够啊 他为什么不行啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1118,
+     "text": "咱还是得侧着放"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1181,
+     "text": "应该是要侧阻挡"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1236,
+     "text": "还真可以用这个卡组挡 再打第二个 然后把他推出去"
+    }
+   ],
+   "reason": "原卡只写了移速条件，容易让人以为移速够就能放逐。18:28-20:36 主播移速够了仍失败，判断要侧面阻挡，之后才成功。移速部分和同场 b2_705:c01 重合，这里补上站位和实测。技能序号见 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_707:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当单位每帧位移0.02格时，按每秒30帧的帧率计算，其移速相当于每秒0.6格。",
+     "to": "按每秒 30 帧算，敌人一帧要走够 0.02 格，实际移速得有 0.6 格/秒。移速属性 1.3 的敌人实际每秒走 0.65 格，够用；主播举的例子里，这样的敌人卡好三帧一次的阻挡判定就挤进去了。"
+    },
+    {
+     "field": "subject",
+     "from": "以每帧0.02格位移的单位",
+     "to": "一帧走 0.02 格所需的移速"
+    },
+    {
+     "field": "condition",
+     "from": "帧率为每秒30帧且单位每帧位移0.02格",
+     "to": "按每秒 30 帧算；敌人停在外阻挡位置，还差约 0.02 格才能被放逐"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 709,
+     "text": "往里0.02那个是需要多少移速 只要能走0.02哦就行"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1118,
+     "text": "是1.3移速的怪 0.65 他那里直接卡三帧就进去了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "t": 3404,
+     "text": "敌人如果有一的属性 但是实际跑起来的话是0.5格每秒"
+    }
+   ],
+   "reason": "原卡只是 0.02×30=0.6 的乘法，没有机制内容。接上同场 18:38 的实例和移速属性的换算。验算：1.3×0.5=0.65，0.65÷30≈0.0217 格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_707:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "正常移速为每秒0.3格。",
+     "to": "敌人还要往干员方向走 0.02 格才能被放逐时，按每秒 30 帧算，实际移速 0.6 格/秒的敌人一帧就走够；只有 0.3 格/秒的敌人一帧走 0.01 格，要走两帧。一帧就够的更容易卡成。"
+    },
+    {
+     "field": "subject",
+     "from": "正常移速（常规移速基准）",
+     "to": "往阻挡内侧走 0.02 格所需的帧数"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人停在外阻挡位置，还差 0.02 格才能被放逐；按每秒 30 帧算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 791,
+     "text": "一帧要走0.02 走个两帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 798,
+     "text": "他就能放足了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 811,
+     "text": "相当于一秒走0.6格"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 828,
+     "text": "那你这卡两帧概率又少一点"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 845,
+     "text": "一帧就够的话比较容易一点啊"
+    }
+   ],
+   "reason": "13:31 的 0.3 是算帧数时随口的估计，不是移速基准：BV1qReG6XE6W_p1 56:44 说移速属性 1 对应实际 0.5 格/秒，同场 18:38 也用 1.3 折合 0.65。改为这段真正在算的内容：13:11-14:05 一帧还是两帧能走够 0.02 格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_721:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "重量为1的游击队战士受到温蒂力道3的推力时，失衡速度为5.3。",
+     "to": "重量 1 的游击队战士被温蒂以力度 3 推动时，初始失衡速度是 5.3 格/秒，之后因为摩擦力逐帧下降。"
+    },
+    {
+     "field": "subject",
+     "from": "游击队战士（重量1）",
+     "to": "温蒂推动游击队战士的初始失衡速度"
+    },
+    {
+     "field": "condition",
+     "from": "受到温蒂力道3的推力",
+     "to": "温蒂以力度 3 推动重量 1 的游击队战士"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 3298,
+     "text": "但是摩擦力导致这个失衡速度一直在减少"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 3488,
+     "text": "然后摩擦力一直在生效 速度在降低"
+    }
+   ],
+   "reason": "5.3 是刚推出去时的初速度，原卡没写，会被当成一直不变的速度（54:58、58:08 都说摩擦力让速度一直在降）。能持续多少帧见 b2_721:c02。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_721:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "温蒂推游击队战士产生的5.3失衡速度除以0.1635，对应32帧失衡位。",
+     "to": "重量 1 的游击队战士被温蒂以力度 3 推动时，初始失衡速度是 5.3 格/秒。摩擦力每帧减掉 0.1635 格/秒，5.3÷0.1635≈32.4，主播据此估出失衡位移持续约 32 帧。"
+    },
+    {
+     "field": "subject",
+     "from": "温蒂推游击队战士产生的5.3失衡速度",
+     "to": "温蒂推动游击队战士的失衡帧数"
+    },
+    {
+     "field": "condition",
+     "from": "该5.3失衡速度按0.1635进行换算",
+     "to": "温蒂以力度 3 推动重量 1 的游击队战士；只算这一次推力和摩擦力"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 3427,
+     "text": "游击队战士的重量是一 温蒂的推力是三"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 3488,
+     "text": "然后摩擦力一直在生效 速度在降低"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "t": 4706,
+     "text": "是由摩擦力来的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "t": 4751,
+     "text": "每帧会磨损这么大的速度"
+    }
+   ],
+   "reason": "「32帧失衡位」是半句话，也没说 0.1635 是什么。57:07-58:08 是用摩擦力每帧磨损的速度估算失衡持续多久，0.1635 的来历见 BV1qReG6XE6W_p1 1:18:15-1:19:11。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "单位发生磕墙时，其速度会分解为平行于墙的方向分量与垂直于墙的方向分量。",
+     "to": "失衡中的敌人撞墙时，速度分成垂直于墙和平行于墙两部分：朝墙的垂直部分被清掉，平行部分也会被磨损一些。"
+    },
+    {
+     "field": "subject",
+     "from": "发生磕墙的单位速度",
+     "to": "撞墙时失衡速度的变化"
+    },
+    {
+     "field": "condition",
+     "from": "单位发生磕墙",
+     "to": "敌人处于失衡状态并撞墙"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4348,
+     "text": "平行于墙的方向的速度 也会被垂直于墙的方向的速度以0.4倍磨损"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3126,
+     "text": "消掉所有着往墙这个方向走的速度"
+    }
+   ],
+   "reason": "原卡只说速度会分解，没说分解后各自怎样，会让人以为平行方向不受影响（1:12:28、P2 52:06）。磨损多少见 b2_724:c02。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "发生磕墙时，平行于墙方向的速度分量会被垂直于墙方向的速度分量以0.4倍磨损扣减，结算式可写作 VY = VY - 0.4VS。",
+     "to": "失衡中的敌人斜着撞墙时，把朝墙方向的速度记为 VX、沿墙方向的速度记为 VY，撞墙后沿墙速度变成 VY－0.4×VX。速度方向是远离墙的，就不会被这面墙磨损。"
+    },
+    {
+     "field": "subject",
+     "from": "磕墙时平行于墙方向的速度分量",
+     "to": "撞墙对沿墙方向速度的磨损"
+    },
+    {
+     "field": "condition",
+     "from": "单位发生磕墙且速度被分解为平行于墙与垂直于墙的分量",
+     "to": "敌人处于失衡状态并撞墙"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3164,
+     "text": "只有当这个速度是往墙的方向走的 这个墙对它的脊才会磨掉它的速度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "t": 152,
+     "text": "这个速度被定义为往墙方向的速度 垂直于墙方向的速度 这个速度被定义为平行于墙方向的速度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p2_41897627143.txt",
+     "t": 198,
+     "text": "VY减0.4 V x"
+    }
+   ],
+   "reason": "公式里的 VS 没有解释，应是 VX 的听写错。BV1qReG6XE6W_p2 2:32-3:18 讲清了两个分量；同场 P2 52:44 说明只有朝墙的速度才会触发磨损。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_725:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "杏仁拉取具有向上历史速度的单位时，向杏仁方向的拉力只作用一帧，而该单位向上方向仍保留历史继承速度，因此其纵向速度显著高于横向速度，合成位移方向向上偏而不是朝向杏仁。",
+     "to": "主播用克莱门莎二技能的放逐逐帧传送敌人，同时用杏仁一技能拉它。敌人离杏仁越来越远，拉力越来越大，速度太快撞了墙，朝墙的横向速度被清掉。下一刻朝杏仁方向只有新一帧拉力给的速度，沿墙向上的速度却只磨损了一部分，仍然很大，所以敌人往上偏，不再朝杏仁飞。"
+    },
+    {
+     "field": "subject",
+     "from": "杏仁的拉取机制",
+     "to": "边放逐边用杏仁一技能拉人时，撞墙后的偏移方向"
+    },
+    {
+     "field": "condition",
+     "from": "被拉取单位此前已具备向上的历史速度",
+     "to": "敌人正被克莱门莎二技能的放逐逐帧传送，同时被杏仁一技能拉住并撞墙；撞墙前已有很大的沿墙向上速度；拉力弹道还在"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4218,
+     "text": "杏仁是一技能"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4283,
+     "text": "磕墙 然后他就把速度给清了呀"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4295,
+     "text": "有拉力弹道维持着"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4335,
+     "text": "所以他往上的这个量仍然很高 呃磕墙也可以一定程度上清掉网上的速度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "t": 3185,
+     "text": "即使是拉力那种每帧施力的 我们也应当视为每帧提供一个速度向量"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4182,
+     "text": "命中是这个位置 现在都到这个位置了 这是一个增大的距离"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4471,
+     "text": "对其他的每帧传送后失衡"
+    }
+   ],
+   "reason": "漏了撞墙这个原因（1:11:10-1:12:28）。照原卡读会以为杏仁的拉力本来就只作用一帧，实际拉力每帧都在加，是撞墙把之前攒的横向速度清了。这么高的速度来自放逐把距离越拉越远（1:09:42、1:14:31），单用杏仁一技能不会这样。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_727:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "碰撞判定为离散型碰撞；高速移动的单位卡在两面墙的墙缝中间时，其所有向左的水平速度会被碰撞判定磨掉，并表现为在该墙缝处停住。",
+     "to": "第九章有三种敌人用离散型碰撞检测，只在每帧的落点上检测墙。主播高速拉动其中一种时，它的落点卡在两块墙的接缝里，向左的速度全被墙磨掉，就停在了那里。"
+    },
+    {
+     "field": "subject",
+     "from": "离散型碰撞判定系统（作用于卡入墙缝的高速移动单位）",
+     "to": "第九章离散型碰撞敌人卡墙缝的例子"
+    },
+    {
+     "field": "condition",
+     "from": "高速移动单位卡在两面墙的墙缝中间",
+     "to": "第九章用离散型碰撞检测的敌人；高速失衡、速度朝左，落点在两块墙的接缝里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 4894,
+     "text": "它卡墙角里了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5175,
+     "text": "但是九章这些怪的话 他有个问题 他设置的是离散型 只在落点检测那个碰撞"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5236,
+     "text": "为什么你九章有三种怪设置离散型 一个是这个怪"
+    }
+   ],
+   "reason": "1:21:15 的「这个东西」指画面里那个敌人，不是说所有碰撞都是离散型；1:25:56-1:27:16 说一般敌人是连续型，只有第九章三种敌人是离散型。停住是这一次落点的结果。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "采用连续型物理碰撞检测的敌人在受到位移作用时会被墙体阻挡，停在墙外。",
+     "to": "大多数敌人用连续型碰撞检测，失衡时从墙外撞向墙会停在墙外。第九章有三种敌人用离散型，只在落点上检测，落点在墙里就能进墙。"
+    },
+    {
+     "field": "subject",
+     "from": "采用连续型（continuous）物理碰撞检测的敌人",
+     "to": "连续型和离散型碰撞检测的敌人撞墙时的区别"
+    },
+    {
+     "field": "condition",
+     "from": "受到位移作用且位移路径会经过墙体",
+     "to": "敌人处于失衡状态，失衡开始时在墙外，不在墙缝里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5156,
+     "text": "一般的怪是推不到这里的 一般的怪 由于那个unity的这个物理检测 连续型的物理检测"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5175,
+     "text": "他设置的是离散型 只在落点检测那个碰撞 就导致他如果落点在墙里边的话 是可以进去的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5236,
+     "text": "为什么你九章有三种怪设置离散型"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2135,
+     "text": "所以的话只要在墙外连续型就不可能穿墙 但是如果在墙缝就另当别论"
+    }
+   ],
+   "reason": "原卡没有排除失衡开始时就在墙缝里的情况（P2 32:56、35:35）。顺带写上同一段（1:25:56-1:27:16）拿来对比的离散型，和 b2_749:c01 区分开。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_734:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "无法行动异常效果是后加入的异常效果，而眩晕状态机早已存在。",
+     "to": "眩晕是用一个 Buff 做的：Buff 在身时，敌人会一直被送进眩晕状态机。这个状态机早就有；「无法行动」这种异常效果则是新加的，主播在 2026 年 10 月的直播里说它是这次才有的。"
+    },
+    {
+     "field": "subject",
+     "from": "无法行动异常效果与眩晕状态机",
+     "to": "眩晕的实现方式与「无法行动」异常效果"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人身上有眩晕 Buff 时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 6130,
+     "text": "眩晕Buff的效果就是让敌人一直进入眩晕状态"
+    }
+   ],
+   "reason": "原卡只比较了谁先加入游戏，没有机制内容。接上紧跟着的 1:42:10 眩晕 Buff 怎么起作用；「这次」按直播日期写明时间。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "拉力位移距离的计算基准是拉力弹道的出发点。",
+     "to": "算拉力大小时，初始距离和之后每一帧的距离，都是从敌人的坐标量到拉力弹道的发射点。所以命中时的初始距离很容易小到接近 0。"
+    },
+    {
+     "field": "subject",
+     "from": "拉力位移距离",
+     "to": "拉力计算里的距离"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "拉力技能命中敌人，计算拉力大小时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 6562,
+     "text": "有距离天然小于0.001的吗 其实这很容易啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2267,
+     "text": "初始距离是按照敌人的坐标"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2285,
+     "text": "和这个弹道发射点决定"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2285,
+     "text": "然后的话线距离也是弹道发射点 到敌人的线坐标这样决定的"
+    }
+   ],
+   "reason": "「位移距离」会被读成敌人被拉动的路程。1:47:04-1:49:22 在讨论能不能零距离拉，说的是拉力公式里的距离，BV1aTeV6yENP_p3 37:47-38:05 讲得更完整（「线距离」是「现距离」的听写错）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "拉力的弹道出发点位于施力干员身前0.5格处。",
+     "to": "拉力弹道的发射点一般在干员部署朝向的前方 0.5 格处。缪尔赛思、露托这类自称往自己格子中心拉的干员也是这样；主播说目前只有一个三技能例外（干员名听写不清）。"
+    },
+    {
+     "field": "subject",
+     "from": "拉力弹道出发点",
+     "to": "拉力弹道的发射点"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "干员用拉力技能拉敌人"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2038,
+     "text": "拉力弹道发射点的话 一般来讲是那个干员部署方向 前方0.5格"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2055,
+     "text": "目前来讲除了减三技能之外 没有例外 包括一些自己号称为往那个格子中心拉的干员 比如说缪缪和那个谁来着 缪缪和露托"
+    }
+   ],
+   "reason": "原卡漏了「按部署朝向」和例外（BV1aTeV6yENP_p3 33:58-34:15，37:34 又演示了缪尔赛思朝左、朝右部署时拉向不同的点）。例外是谁听写成「减三技能」，可能是歌蕾蒂娅三技能（昵称「剑鱼」），没有别的原话能确认，没有写名字。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_738:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "单位在地图外会以当前移速走回来。",
+     "to": "用离散型碰撞的敌人失衡时可能越过地图边界飞出去，之后会以当前移速走回地图。"
+    },
+    {
+     "field": "subject",
+     "from": "处于地图外的单位（含因离散型碰撞箱无视地图边界而飞出地图外的单位）",
+     "to": "飞出地图边界的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "单位处于地图外",
+     "to": "敌人因失衡飞出地图边界之后"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1238,
+     "text": "因为在地图外是无条件以当前移速走"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1250,
+     "text": "直接以理论极速往里走"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1505,
+     "text": "等他慢慢往回走 还要走100多个呢"
+    }
+   ],
+   "reason": "16:35-16:45 说的是被拉飞出地图的敌人，原卡写成了所有「单位」。20:38、25:05 又确认了一次。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_739:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "处于地图外（墙外）的怪物不受避障力影响，会无条件以当前移速移动；怪物进入墙体时移动缓慢则是避障力造成的效果。",
+     "to": "敌人飞出地图边界后，往回走时没有避障力，直接按当前移速走。这和敌人陷进地图里的墙不同：在墙里走得很慢，是避障力造成的。"
+    },
+    {
+     "field": "subject",
+     "from": "处于地图外或墙外的怪物",
+     "to": "敌人在地图边界外与在墙里的行走速度"
+    },
+    {
+     "field": "condition",
+     "from": "怪物位于地图外/墙外时；进入墙体时作为对照",
+     "to": "敌人往地图里走时；地图最外圈的墙格仍算地图内，格子以外才算地图外"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5126,
+     "text": "这些被截断的才是真正的地图外 上面这一排是格子 这些都是墙的"
+    }
+   ],
+   "reason": "20:38 的「墙外」指地图边界以外，原卡写成「地图外/墙外」，会让人以为地图内墙边的敌人也没有避障力。P1 1:25:26 说明了外圈墙格不算地图外。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_741:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "杏仁的拉拽力度随最终距离与初始距离之比的四次方放大；当初始距离为0.2格且目标被向外传送使距离增大时，拉力可增大到数百牛（逐字稿以40牛作为示例基准）。",
+     "to": "杏仁的拉力按（当前距离÷初始距离）的四次方乘以初始力度算。主播把初始距离压到 0.2 格，同时用克莱门莎的放逐把敌人不断往外传送，起先估计拉力能到好几百甚至 5000；随后改口说，算拉力用的是传送前的位置，只比 0.2 格远一点，所以拉力始终没到 100。敌人的速度在 30 格/秒左右，仍足够飞出墙去。"
+    },
+    {
+     "field": "subject",
+     "from": "杏仁的拉拽力度",
+     "to": "边传送边拉时杏仁的拉力大小"
+    },
+    {
+     "field": "condition",
+     "from": "目标被杏仁拉拽，并因向外传送使最终距离大于初始距离；示例初始距离为0.2格",
+     "to": "杏仁拉住敌人时初始距离约 0.2 格，拉力弹道还在；同时克莱门莎二技能的放逐在逐帧往外传送这个敌人"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5880,
+     "text": "再用克莱门沙和这个拉力干员 通过那个他往外传送"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1377,
+     "text": "不是传送前对传送前这个点为力度去拉 所以的话他其实始终没有到100"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2738,
+     "text": "距离比初始距离 然后的四次幂乘以初始力度是他的力度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2790,
+     "text": "这个点才是它的判定点 它得比这个0.2没高多少 所以他速度只有30"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1aTeV6yENP_p3_41898217443.txt",
+     "t": 2285,
+     "text": "然后的话线距离也是弹道发射点 到敌人的线坐标这样决定的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1343,
+     "text": "那也就是5000牛的力度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1389,
+     "text": "他能有超过30的速度直接飞出墙去"
+    }
+   ],
+   "reason": "「好几百」「5000」是 21:57、22:23 按传送后的距离估的，22:57 主播改口：拉力按传送前的点算，始终没有到 100；46:30 又说那个点只比 0.2 格远一点。公式里用的是当前距离，不是最终距离。技能序号见 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_745:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在连续型碰撞检测下，单位若要借助墙缝穿墙，必须在进入失衡状态时已经位于墙缝内，并在墙缝内左右来回移动。",
+     "to": "用连续型碰撞检测的敌人想靠墙缝穿墙，必须在进入失衡的那一刻就已经在墙缝里。这时左边的墙把它往右挤、右边的墙把它往左挤，它留在缝里不被弹出，沿着缝方向的速度也不会被磨掉。"
+    },
+    {
+     "field": "subject",
+     "from": "连续型碰撞检测下的单位",
+     "to": "连续型碰撞的敌人借墙缝穿墙"
+    },
+    {
+     "field": "condition",
+     "from": "碰撞检测为连续型；单位进入失衡状态时已经位于墙缝内",
+     "to": "敌人用连续型碰撞检测；墙缝在左右两块墙之间，敌人沿缝上下移动"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1976,
+     "text": "而不是在这么撞过去 因为你从外头往里撞的话 肯定是会触发这个射线检测"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1711,
+     "text": "他因为那个两块墙都只给他提供左右的挤"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1722,
+     "text": "不会它磨损它上下的速度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1739,
+     "text": "他左边的墙让他向右 然后右边的墙让他向左"
+    }
+   ],
+   "reason": "32:56 的「左往右、右往左」是两边的墙往中间挤，不是敌人在缝里来回移动。BV1GVeb6dEVw_p2 28:31-28:59 用同一现象讲得很清楚。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_746:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "双星地图中的传送路径点会使行进至该路径点的怪物发生传送。",
+     "to": "第四章的首领霜星，路线里有传送路径点：她走进传送门后，会从另一处出口出来。"
+    },
+    {
+     "field": "subject",
+     "from": "双星地图的传送路径点",
+     "to": "第四章霜星的路线"
+    },
+    {
+     "field": "condition",
+     "from": "怪物行进至双星地图的传送路径点时",
+     "to": "第四章有首领霜星的关卡；霜星沿自己的路线走到传送门"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1841,
+     "text": "boss应该血会厚一点诶 双星"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1865,
+     "text": "四张的双星是不是有"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2005,
+     "text": "你这个可恶的双星居然把我地板给封了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2299,
+     "text": "不过一会的话他就要传送回去的 毕竟的话他还有传送门"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2311,
+     "text": "快进传送门了 待会要从这里出来"
+    }
+   ],
+   "reason": "「双星」是「霜星」的听写错：30:41 说是首领，33:25 说会封地板，31:23 说是 5 重量，都和 PRTS 的霜星相符。原卡把她当成地图名，还推广到了所有怪物。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_751:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当敌人被拉入相邻墙块之间的缝隙位置后，横向推动该敌人会被卡住；该现象与敌人碰撞箱不对称、下侧边缘特别长有关。",
+     "to": "余把敌人拉过来时，有概率把它放到碰撞箱下缘能碰到两块墙接缝的位置。这时再横着推，敌人会被接缝卡住，看起来莫名其妙。"
+    },
+    {
+     "field": "subject",
+     "from": "位于两个墙缝之间位置并受到横向推动的敌人",
+     "to": "余拉人后横推卡在墙缝的现象"
+    },
+    {
+     "field": "condition",
+     "from": "敌人被拉入两个墙缝之间的缝隙位置，且受到横向推力",
+     "to": "敌人先被余传送到墙边，碰撞箱下缘能碰到相邻两块墙的接缝，之后再被横向推动"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2357,
+     "text": "就会显得莫名其妙"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+     "t": 373,
+     "text": "鱼的传送是传送到四角的四个正方形"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1245,
+     "text": "只要让敌人足够的贴近下策的这个墙体地块"
+    }
+   ],
+   "reason": "「两个墙缝之间的缝隙」读不懂，也没说是谁拉过去的。「鱼鱼」是余，BV1GVeb6dEVw_p3 6:13 说余的传送随机落在四个角，和「有概率」对得上。原因放在 b2_752:c01 讲。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_752:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当敌方单位的碰撞箱存在下侧边缘较长的不对称时，将其横向推动至两个墙块的拼接缝处会被卡住、无法通过。",
+     "to": "敌人贴着下方的墙时，横着推会卡在两块墙的接缝上，有两个原因：敌人的碰撞箱上下不对称，下侧伸得特别长（上侧 0.1 格，下侧 0.3 格）；墙是一格一块分开的，中间有缝。主播认为把相邻的墙连成一整块就能修好。"
+    },
+    {
+     "field": "subject",
+     "from": "敌方单位的碰撞箱",
+     "to": "横推敌人卡在墙缝的原因"
+    },
+    {
+     "field": "condition",
+     "from": "碰撞箱下侧边缘较长且不对称；敌方单位被横向推动至两个墙块拼接缝处",
+     "to": "敌人已经被拉到碰撞箱下缘能碰到墙缝的位置，再被横向推动"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2344,
+     "text": "拉在这种挥一下可以磕到就是两个墙缝的位置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2378,
+     "text": "就是哎把它变成一整块对吧 这个连成这么一整块 别在这个1×1了就行"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2392,
+     "text": "中间多个缝"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1245,
+     "text": "只要让敌人足够的贴近下策的这个墙体地块 然后的话贴着墙走"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 988,
+     "text": "这上下是0.1额 从上到这里是0.1"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1004,
+     "text": "从这里到下是0.3 这是物理碰撞箱的形状"
+    }
+   ],
+   "reason": "原卡说「推到接缝处才卡住」，先后反了：39:04-39:17 是敌人已经在能碰到墙缝的位置，再横推才卡。另补 39:38 说的墙体分块，以及碰撞箱的尺寸（BV1GVeb6dEVw_p2 16:28-16:44）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_753:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当另一单位处于传送期间时，黍不会进行传送。",
+     "to": "敌人正被克莱门莎二技能的放逐持续传送时，黍的传送不会把它传走。主播说这一点实测过。"
+    },
+    {
+     "field": "subject",
+     "from": "黍",
+     "to": "克莱门莎的放逐与黍的传送同时作用"
+    },
+    {
+     "field": "condition",
+     "from": "另一单位处于传送期间",
+     "to": "同一个敌人正处于克莱门莎二技能的放逐传送期间，又受到黍的传送影响"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 1317,
+     "text": "就是传送和其他所有位移类能力的复合效果"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p1_42630319587.txt",
+     "t": 5880,
+     "text": "再用克莱门沙和这个拉力干员 通过那个他往外传送"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2408,
+     "text": "然后的话还要测那个各种传送之间的交互表现"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2475,
+     "text": "他和珊比测不了 它和黍之间 我测过他在传送期间 黍是不会传送的"
+    }
+   ],
+   "reason": "「另一单位」没说是谁。整场都在研究克莱门莎，40:08 说要测她和各种传送的交互，41:15 的「他」就是她的放逐；这是按上下文认的，主播这句没点名。技能序号见 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_757:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在离散型碰撞机制中，单位在某一帧发生碰撞时，该帧的位置保持不变，位移要到下一帧才会出现。",
+     "to": "用离散型碰撞检测的敌人失衡撞墙时，会先到自己这一帧的落点。碰到墙的那一帧还看不出被墙弹开，弹开的位移到下一帧才出现。"
+    },
+    {
+     "field": "subject",
+     "from": "离散型碰撞机制",
+     "to": "离散型碰撞的敌人撞墙后被弹开的时机"
+    },
+    {
+     "field": "condition",
+     "from": "单位在某一帧发生碰撞",
+     "to": "敌人用离散型碰撞检测，失衡中某一帧的落点碰到墙"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3063,
+     "text": "刚碰撞那一帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3076,
+     "text": "你也看不出来他的位移的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3126,
+     "text": "他在墙左侧被这块墙碰到 然后往左弹"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 443,
+     "text": "离散型要先到自己规定的落点 然后的话再因为失衡碰撞箱的相互排斥 弹出"
+    }
+   ],
+   "reason": "原卡没说碰的是墙，也没说「位移」指被墙弹开的位移，单看像是那一帧敌人原地不动。依据 51:03-52:06 和 BV1GVeb6dEVw_p2 7:23。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_761:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在离散碰撞逐帧判定下，敌方单位穿墙时，首次位移量需过半格，之后每次位移量需过一格，才能让每一个途经格子都出去并一直飞出地图。",
+     "to": "用离散型碰撞检测的敌人向右连续穿过几块墙的演示里，第一次位移要超过半格，之后每帧要超过一格。这样每一帧都落在墙格中心的右边，墙只会把它继续往右挤，不会磨掉它的速度，它就能一直飞出去。"
+    },
+    {
+     "field": "subject",
+     "from": "受逐帧离散碰撞判定作用的穿墙敌方单位",
+     "to": "离散型碰撞的敌人连续穿墙所需的位移"
+    },
+    {
+     "field": "condition",
+     "from": "发生穿墙位移，且位移方向每帧持续远离墙体（逐字稿示例中为每帧位于墙右侧）",
+     "to": "敌人用离散型碰撞检测，在失衡中向右连续穿过几块相邻的墙"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3063,
+     "text": "就是他不是在格子中心往左 他是在格子中心往右"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 3164,
+     "text": "所以它不会因为墙体来磨损掉我的速度"
+    }
+   ],
+   "reason": "53:19 的「这里的条件」说的是画面中向右连续穿墙的例子，原卡写成了通则，也没说清半格和一格是为了让落点始终在墙格中心右侧（51:03、52:34-52:44）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_762:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》中，可露希尔更新后，费用尺（费用条）在可露希尔参与合约战斗的条件下会发生异常；该异常的本质原因是减回费图的前几帧无法读取。",
+     "to": "旧版费用尺靠读屏幕上费用条的像素来认帧。可露希尔实装后，在减回费合约里用她，这种费用尺就不准了：减回费时费用条开头几帧本来就分辨不出来，可露希尔扣费、加费时又会带来更多读数问题。"
+    },
+    {
+     "field": "subject",
+     "from": "可露希尔更新后的费用尺/费用条",
+     "to": "可露希尔对费用尺读帧的影响"
+    },
+    {
+     "field": "condition",
+     "from": "可露希尔更新后；可露希尔参与合约战斗时",
+     "to": "用按像素读费用条的旧版费用尺；减回费的合约；场上用到可露希尔的扣费、加费"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV17rp16HECP_p3_42739106781.txt",
+     "t": 88,
+     "text": "然后可露希尔在进行那个减费加费的 这个操作的时候 又会出现很多的上的问题"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+     "t": 917,
+     "text": "像那个老版的费用尺是靠这个像素 是靠这个费用条像素去量的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "t": 1170,
+     "text": "这个东西如果是在减费图的话 是一定会存在这个问题的"
+    }
+   ],
+   "reason": "原卡把费用尺（工具）和费用条混成一个东西，又只写了前半个原因。1:28 后半句说可露希尔减费、加费还会带来别的问题。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_764:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在可露希尔更新后且可露希尔参与合约的条件下，费用尺崩坏的本质原因是减回费图的前几帧无法读取。",
+     "to": "用了可露希尔之后，按费用条像素读帧的旧版费用尺仍能认出费用条现在的位置，但不能再用来算全局时间，因为光看费用条，看不出费用是在哪一帧扣掉的。如果图里只是减回费、没用可露希尔的扣费，开费用尺照样能计时；麻烦的是可露希尔的扣费。"
+    },
+    {
+     "field": "subject",
+     "from": "费用尺（费用条）崩坏",
+     "to": "旧版费用尺在使用可露希尔时的全局计时"
+    },
+    {
+     "field": "condition",
+     "from": "可露希尔更新后且可露希尔参与合约",
+     "to": "用旧版费用尺计时；场上用到可露希尔的扣费"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+     "t": 917,
+     "text": "是靠这个费用条像素去量的 他有绝对的精度 也有全局的准度对吧 但是有了可露希尔之后"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+     "t": 930,
+     "text": "它仍然可以精准识别这个费用条 现在在什么位置 但是的话他的全局计时能力失效"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+     "t": 1233,
+     "text": "它的屏幕识别到底如何确定 我到底是在哪一帧付费的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+     "t": 1239,
+     "text": "这从原理上来讲就是做不到的事情"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1KtHX6nEZS_p1_42574483316.txt",
+     "t": 6468,
+     "text": "额其实减回费好办 减回费开个费用尺就是了 主要是可露希尔啊"
+    }
+   ],
+   "reason": "原卡把减回费前几帧读不了当成唯一原因，和 BV1KtHX6nEZS_p1 1:47:48「减回费好办，主要是可露希尔」不符。BV1mmxc6JE53_p2 15:17-15:30、20:12-20:39 说清了失效的是全局计时，原因是看不出哪一帧付费。改后和 b2_762:c02 分开。"
+  }
+ ]
+}
