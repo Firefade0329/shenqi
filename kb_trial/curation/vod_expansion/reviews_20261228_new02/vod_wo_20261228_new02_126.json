@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_126",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "d46a00118d040ba78ebe872d3cc7bf3afdf43becfaaf24e62e649e7503eecbad",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播对照费用条核对一个识别画面的记帧工具：空费为零时工具显示540，费用条到一时显示542，多出一帧；另一处费用条完全不动，读数却从805走到807",
+   "verdict": "reject",
+   "reason": "核对别人工具在演示视频里的读数，属于工具评价。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播认为该识别画面的记帧工具存在系统性误差，要求高精度时不能用",
+   "verdict": "reject",
+   "reason": "工具评价，不是游戏机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

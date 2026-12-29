@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_111",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "86bc08c8e88a9a96aebd00a4019d61725457eecb213d43485fe227e47be30872",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播更正：指挥官的效果等效为减20法抗；之前算过一版60，后来已修正",
+   "verdict": "reject",
+   "reason": "主体「指挥官」是什么没有交代，前后又带「吧」，只是等效强度的估算。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

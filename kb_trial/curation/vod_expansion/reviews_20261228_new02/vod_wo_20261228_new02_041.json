@@ -1,0 +1,65 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_041",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "13c1a2cd639bd99bae472aee3096f369d0543140536af1109de8e89c6878e011",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮轰击者攻速加120时，攻击间隔实测是63帧：4.5秒的基础攻击间隔除以2.2，向上取整后再加1帧。",
+      "subject": "匪帮轰击者过载时的攻击间隔",
+      "condition": "过载期间攻速加120，没有其他攻速加成",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "还有4.5的攻击间隔2.2变成两秒",
+          "t_start": 2675,
+          "t_end": 2682
+        },
+        {
+          "text": "嗯攻击间隔63帧仍然走向上取整 再加一",
+          "t_start": 2940,
+          "t_end": 2955
+        },
+        {
+          "text": "攻速120",
+          "t_start": 978,
+          "t_end": 1081
+        },
+        {
+          "text": "不对 加攻速了",
+          "t_start": 2668,
+          "t_end": 2672
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "text": "法抗30 攻速120",
+          "t_start": 978,
+          "t_end": 1081
+        }
+      ],
+      "reason": "4.5秒是135帧，除以2.2约61.4帧，向上取整62，再加1正好63，和实测一致。「向上取整再加一」的规则库内 qq_expansion:w000677:c03 已有，这里收的是这个敌人的实测值。4.5秒的攻击间隔对应 PRTS 页面的匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "主播中途先读到过61帧，最后以63帧为准。",
+        "测的是远程还是近战攻击没有明说，前后几句在看弹道，更像远程。",
+        "匪帮轰击者头目没有单独测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

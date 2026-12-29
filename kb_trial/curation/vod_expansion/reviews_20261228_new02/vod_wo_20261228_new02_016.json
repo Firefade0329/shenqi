@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_016",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "e3bc1182a03b1378d766fc0d72d10bf09fb819a163eb4e3c694f6541ab9f697b",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "移速0.35的被测敌人五帧出生，从14帧开始移动；主播核对各段用时后认为没有问题。",
+      "verdict": "pending",
+      "reason": "第5帧出生、第14帧才开始移动，与库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01（出生后第2帧开始移动，即应为第7帧）差7帧，主播自己也问「为什么」「有问题」，没给原因，后面还说「有点奇怪」「不对」。缺：晚动的原因，以及14帧是不是受抬手或出生方式影响。"
+    }
+  ],
+  "review_note": "无保留；c01 pending"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_027",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "9366952635777412cc815bf6ecb85bad3f42bda0b7a462e9a93f94630943f31e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "有20层能量的匪帮敌人在过载期间（原文“爆条期间”）看来不会掉自己的能量，过载期间维持满层。",
+      "verdict": "reject",
+      "reason": "PRTS 页面写明只有「未处于过载状态时」才会定时失去能量，过载期间不掉属于页面已给出；是哪个敌人原文也没有点明。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

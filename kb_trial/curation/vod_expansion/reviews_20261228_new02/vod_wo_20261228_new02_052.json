@@ -1,0 +1,55 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_052",
+ "stem": "BV1mmxc6JE53_p2_43160375191",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "b1ff48e73306f233704af4369a930f84d7abbd1efd3f4853a7d6a98d7caf74b8",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "敌人走进正在喷的废热喷口的范围时，不会立刻减速：喷口每秒索敌一次，要等下一次索敌喷到它，才挂上减速。",
+   "subject": "废热喷口的减速",
+   "condition": "喷口已经在喷，敌人中途进入范围",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "evidence": [
+    {
+     "text": "非常明显 喷上Buff之后 喷上之后才挂Buff 这本身他的索敌本身只是一次每秒一次的索敌",
+     "t_start": 5801,
+     "t_end": 5884
+    },
+    {
+     "text": "所以这就造成了怪在废热喷口里面 不会立刻减速的这个表现",
+     "t_start": 5884,
+     "t_end": 5924
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1mmxc6JE53_p2_43160375191",
+     "text": "这狗不像是dot 它更像是一次固定时间的群体索敌",
+     "t_start": 5619,
+     "t_end": 5645
+    },
+    {
+     "stem": "BV1mmxc6JE53_p2_43160375191",
+     "text": "但是零的时间就会瞬间加一点",
+     "t_start": 5924,
+     "t_end": 5933
+    }
+   ],
+   "reason": "主播先疑心减速有 bug，换人阻挡、逐下撤退去试，最后说「非常明显」是喷上之后才挂 Buff，索敌只是每秒一次，并用它解释为什么怪在喷口里不会立刻减速。页面只写「每秒造成伤害，额外使敌人减速」，没有写进入范围后要等下一次索敌。库内没有废热喷口的条目。",
+   "limitations": [
+    "开始喷的那一刻就会结算一次，那时已经在范围内的敌人会立刻挂上减速，见同批 053/c01。",
+    "减速幅度70%是 PRTS 页面写的，不是这一段的原话。",
+    "主播说它「不像是dot」是指结算方式；PRTS 页面备注把这份伤害归为法术持续伤害，两者说的不是一件事。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

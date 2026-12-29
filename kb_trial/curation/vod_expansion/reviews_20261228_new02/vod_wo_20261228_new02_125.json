@@ -1,0 +1,33 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_125",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "6b521dedb11957bbe6c9a65069cb651b90f85105f823d3fa1be7ef4d659372cc",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "画面帧与游戏逻辑帧并不等价；靠识别画面计帧时若有系统性误差，误差会逐次累积",
+   "verdict": "reject",
+   "reason": "讲记帧工具误差的铺垫。画面帧和逻辑帧是两回事库内已有：qq_expansion:w000578:c01、qq_expansion:w001984:c01。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "识别画面的记帧方法按倍速折算：二倍速下画面过三帧记游戏过六帧，0.2倍速子弹时间下画面过五帧记游戏过一帧",
+   "verdict": "reject",
+   "reason": "讲别人的识别画面记帧工具怎么折算，属于工具用法。"
+  },
+  {
+   "local_id": "c03",
+   "topic": "主播认为费用尺计帧没有误差，而识别画面的记帧工具有误差",
+   "verdict": "reject",
+   "reason": "比较两种记帧工具的误差，属于工具评价；旧版费用尺的局限库内已有 vod_expansion:vod_b2:BV17rp16HECP_p3_42739106781:vod_wo_vod_b2_762:c02。"
+  }
+ ],
+ "review_note": "共 3 条候选：保留 0 条，reject 3 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

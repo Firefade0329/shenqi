@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_015",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "9531c5976c6dfb1b17931e2e77deadfbcba59a5ce0d0417b76bbf1e70093f3d5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "每个敌人都有自己的攻击动画，敌人播放攻击动画时会停下移动，因此抬手平A会影响寻路和敌人在哪一帧处于哪个位置。",
+      "verdict": "reject",
+      "reason": "敌人攻击时停下、打完再走，库内 fc1:索敌-21-5#r2 和 fc1:帧时序与计时器-12-10#r0、#r1 已有，没有新信息。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

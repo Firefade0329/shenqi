@@ -1,0 +1,67 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_062",
+  "stem": "BV1mmxc6JE53_p3_43161159644",
+  "batch": "20261228_new02",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:43:37Z",
+  "source_sha256": "7068b63bb343d48ce003337dc586c89aed9bf660dc32b543b5afb3fec0d97cf7",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "辐能源石虫死亡爆炸的中心，不在它自己的坐标上，而是往下偏0.2格。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫死亡后爆炸时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "evidence": [
+        {
+          "text": "啊0.2是没什么错了",
+          "t_start": 1421,
+          "t_end": 1429
+        },
+        {
+          "text": "自爆虫",
+          "t_start": 1429,
+          "t_end": 1448
+        },
+        {
+          "text": "一般来讲 爆炸中心点向下偏移0.2的话",
+          "t_start": 981,
+          "t_end": 1079
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "text": "爆炸爆炸半径1.25",
+          "t_start": 699,
+          "t_end": 713
+        },
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "text": "就算有偏移量也不会太多 一般来讲 爆炸中心点向下偏移0.2的话",
+          "t_start": 981,
+          "t_end": 1079
+        },
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "text": "自爆原石虫",
+          "t_start": 1347,
+          "t_end": 1378
+        }
+      ],
+      "reason": "主播先按「爆炸中心点向下偏移0.2」估算临界位置，再让敌人逐帧多走几帧去试炸得到和炸不到的分界，最后说「0.2是没什么错了」。爆炸半径1.25格是页面写的，偏移页面没有写。库内只有交通亭的爆炸偏移（vod_wo_20261226_backlog11_039:c01），不是同一个敌人。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "「往下」取自测试前的估算那一句，测完只确认了0.2。",
+        "原话没说单位，按格写，和爆炸半径的单位一致。",
+        "是普通的辐能源石虫还是辐能源石虫·α，原话没有说明；主播称它「自爆原石虫」「自爆虫」。",
+        "左右方向有没有偏移，原话没提。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

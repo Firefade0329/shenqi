@@ -1,0 +1,2550 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261228_new02",
+  "status": "approved",
+  "entry_count": 42,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261228_new02/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261228_new02/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261228_new02.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261228_new02_001",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c02",
+      "claim": "麒麟R夜刀的三技能看起来会飞出去一个夜刀，飞出去的其实是画成夜刀样子的弹道，夜刀本体还在原来的部署位置。",
+      "subject": "麒麟R夜刀的三技能",
+      "condition": "三技能释放期间",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "就像飞出去的夜刀也不是夜刀 他只是一个弹道",
+          "t_start": 1477,
+          "t_end": 1494
+        },
+        {
+          "text": "就像你这个夜刀三技能对吧 他看起来会飞出去一个夜刀 但是这只是一个长得像夜刀的弹道 夜刀还在这里 夜刀就在这里",
+          "t_start": 1494,
+          "t_end": 1511
+        }
+      ],
+      "evidence_sha256": "23c9570690e052502c1dc0fff31fdb66091115c7eaf6b9e870545ad084b2801f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "语气确定，并在画面上指给弹幕看。原版夜刀没有技能，这里只能是麒麟R夜刀。库内 qq_expansion:w000398:c01 已收三技能弹道的半径、速度和判定，没有说本体留在原处，这里只收这一点。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "就这种东西 这个球飞出去的杰哥和飞出去的夜刀 和这个球是没有区别的 只是把这个球画了一个 画了一个杰哥的样子",
+          "t_start": 1520,
+          "t_end": 1549
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_004",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "予愿安洁莉娜的三技能算再部署，会清掉她身上的Buff。",
+      "subject": "予愿安洁莉娜的三技能",
+      "condition": "予愿安洁莉娜用三技能再部署时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "三技能的话是再部署再部署 当时还是要清Buff的",
+          "t_start": 1733,
+          "t_end": 1748
+        },
+        {
+          "text": "就是再部署 再部署就是再部署",
+          "t_start": 1748,
+          "t_end": 1757
+        }
+      ],
+      "evidence_sha256": "fbcc8c7e401a3c9f9934b2a96b6c1add3474a1b74f53c90ec5f92d09fe261c1c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说二技能不该丢效果，再说三技能是再部署、要清Buff，并强调就是再部署、不能说「算作」。「杰哥」是予愿安洁莉娜的昵称：同段说的二技能飞行、三技能换位置，与 PRTS 页面上予愿安洁莉娜的二技能滑翔、三技能移动到目标敌人所在格一致。库内 qq_expansion:w001543:c01 只有通用的「移动的本质是再部署」，没有点名这个技能，也没讲清Buff。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "三技能的话再部署会没",
+          "t_start": 1641,
+          "t_end": 1650
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "那他只要雨愿安吉丽丽娜在场场上所有 都处于起飞状态的干员都能获得攻击力提升 这个技能杨杰额 杰哥的天赋没有沉默",
+          "t_start": 7669,
+          "t_end": 7685
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "这个是和游戏同款的弹道技效果 先发射一个弹道过来",
+          "t_start": 7571,
+          "t_end": 7580
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "source_file": "transcripts_txt/BV1LU3u6DExt_p1_40291598797.txt",
+          "recorded_at": "2026-07-25",
+          "text": "然后再部署与安洁莉娜的攻击范围 还会随着飞行位置而切换",
+          "t_start": 7580,
+          "t_end": 7587
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_007",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c02",
+      "claim": "常规敌人的技能，第一次索敌落在出生后初始冷却满整秒再加一帧。实测匪帮射手第5帧出生，技能索敌在第6帧。",
+      "subject": "常规敌人的技能索敌帧",
+      "condition": "技能的初始冷却是整秒，且不超过10秒；帧号是一秒之内的第几帧，从0数起",
+      "scope": "universal",
+      "category": "索敌",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "五帧出生 索敌帧在六帧 符合常规敌人的整秒加一帧的索敌技能索敌",
+          "t_start": 2365,
+          "t_end": 2378
+        },
+        {
+          "text": "五帧云也抬手了索敌帧在六帧",
+          "t_start": 2327,
+          "t_end": 2336
+        },
+        {
+          "text": "六帧云打断",
+          "t_start": 2266,
+          "t_end": 2286
+        }
+      ],
+      "evidence_sha256": "d2945d009ba1c3a63953119d530cb1eba312cadec17ce74be5c771830845abf5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用眩晕试出来：第5帧晕它仍会抬手，第6帧晕能打断，所以索敌在第6帧，并说这符合常规敌人的规律。2026-08-01 的录播也说过，0帧出生的敌人在10秒转好技能冷却、10秒1帧技能索敌。库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01 讲的是普攻的第一个索敌帧（出生后第2帧），不是技能。「云」是「晕」的误识。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "匪帮射手",
+          "t_start": 1768,
+          "t_end": 1772
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "射手",
+          "t_start": 2478,
+          "t_end": 2562
+        },
+        {
+          "stem": "BV1jd3m68E6f_p1_40508197659",
+          "source_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+          "recorded_at": "2026-08-01",
+          "text": "然后的话是这两个零和三出生的 这两个他们的情况是在十秒钟的时候转好了自己的技能冷却",
+          "t_start": 2316,
+          "t_end": 2332
+        },
+        {
+          "stem": "BV1jd3m68E6f_p1_40508197659",
+          "source_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+          "recorded_at": "2026-08-01",
+          "text": "然后在十秒一帧的时候发动了自己的普攻额 发动了自己的技能的索敌嗯",
+          "t_start": 2332,
+          "t_end": 2347
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "因为这是一种出动15的冷却 他额外加一了吗",
+          "t_start": 4192,
+          "t_end": 4202
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "果然普攻和技能对他来讲 刚开始根本不分离 只有出动小于十的单位 才会因为这个冷却没有",
+          "t_start": 4349,
+          "t_end": 4362
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "一个冷却为十以上的 和一个冷却为十以下的单位的话 应该还会再额外插一帧",
+          "t_start": 4362,
+          "t_end": 4372
+        },
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+          "recorded_at": "2026-10-31",
+          "text": "出生等于十索 敌帧在12",
+          "t_start": 7084,
+          "t_end": 7090
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "只有出动小于十的单位 才会因为这个冷却没有",
+          "t_start": 4349,
+          "t_end": 4362
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_008",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "匪帮射手的技能从索敌到挂上Buff有8到9帧前摇，会波动一帧：第6帧索敌，第14帧挂上Buff，有时晚一帧。",
+      "subject": "匪帮射手的技能前摇",
+      "condition": "第5帧出生；帧号是一秒之内的第几帧，从0数起",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "六帧索敌14帧的上Buff",
+          "t_start": 2378,
+          "t_end": 2387
+        },
+        {
+          "text": "但是像这两个就延迟了一帧 有前摇波动的影响 所以是8~9帧",
+          "t_start": 2415,
+          "t_end": 2473
+        }
+      ],
+      "evidence_sha256": "168487b9316ed8116f8b1ad859f16e14127cf60bbbb4b95d71e351cc2f20b8ae",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "索敌帧和挂Buff的帧都是逐帧读出来的，6到14正好8帧，晚一帧就是9帧，主播同场后面又说它的前摇带概率、同样操作可能结果不同。库内没有这个敌人的帧数。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "匪帮射手",
+          "t_start": 1768,
+          "t_end": 1772
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "射手",
+          "t_start": 2478,
+          "t_end": 2562
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "他的前摇略带概率",
+          "t_start": 5712,
+          "t_end": 5719
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "同帧操作不同结果戏",
+          "t_start": 5733,
+          "t_end": 5817
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_010",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "敌人的冷却类技能，一般从技能释放完毕时开始转冷却。",
+      "subject": "敌人的冷却类技能",
+      "condition": "一般情况；释放完毕指技能动画播完，不是前摇结束",
+      "scope": "universal",
+      "category": "冷却",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "一般来讲 冷却类技能从技能释放完毕开始",
+          "t_start": 2751,
+          "t_end": 2759
+        },
+        {
+          "text": "转冷却",
+          "t_start": 2759,
+          "t_end": 2776
+        }
+      ],
+      "evidence_sha256": "5c79043301c1dc857a3f3580bde8f9d598dd0d3f6b61ace33baca40619b3756f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播算匪帮射手的技能周期时给出的通用规则，语气是「一般来讲」，已写进条件。库内只有「放技能要等冷却清零」，没有说冷却从什么时候开始转。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "冷却时间28 间隔",
+          "t_start": 2737,
+          "t_end": 2746
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+          "recorded_at": "2026-10-31",
+          "text": "敌人有两类技能 一类是冷却类技能 一类是技力类技能",
+          "t_start": 775,
+          "t_end": 789
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+          "recorded_at": "2026-10-31",
+          "text": "大部分技能你骗一个抬手 他就会打完一整套的 他不会说值一个前摇就结束了",
+          "t_start": 810,
+          "t_end": 825
+        },
+        {
+          "stem": "BV1FBxC64ER4_p4_43211820325",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+          "recorded_at": "2026-10-31",
+          "text": "从什么时候开始回SP或者是冷却 都是从动画结束 都是从技能动画结束开始回冷却",
+          "t_start": 825,
+          "t_end": 844
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "动画结束开始转冷却",
+          "t_start": 5007,
+          "t_end": 5024
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_013",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "匪帮射手一次抬手攻击会让它停止移动27帧。",
+      "subject": "匪帮射手的攻击停步时间",
+      "condition": "匪帮射手抬手攻击一次时",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "意思是一次抬手攻击的动画会让他停止不动 27帧",
+          "t_start": 4519,
+          "t_end": 4540
+        },
+        {
+          "text": "只要它的总占据时间是27帧 那么我就不管它中间的细节",
+          "t_start": 4575,
+          "t_end": 4585
+        }
+      ],
+      "evidence_sha256": "ccb004532860dc59de001801ce8860db770f94ec5b41b3b6fa06bad1c33bf68c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把27帧说了四次，并说明这是总占据时间，不是动画的准确长度。段内没有点名，移速0.35对应 PRTS 页面移动速度0.7乘以0.5，匪帮小兵里只有匪帮射手（和头目）符合，前后也一直在测匪帮射手。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "匪帮射手",
+          "t_start": 1768,
+          "t_end": 1772
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "按他的移速0.35",
+          "t_start": 4360,
+          "t_end": 4377
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "移动占据27帧 不是attack攻击 占据27帧动画",
+          "t_start": 4422,
+          "t_end": 4519
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "四秒20帧也就意味着140帧",
+          "t_start": 4755,
+          "t_end": 4767
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这是0.5的 这是1.5的 132-46",
+          "t_start": 4767,
+          "t_end": 4777
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这两个格子之间爬上了54帧",
+          "t_start": 4777,
+          "t_end": 4783
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_017",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "匪帮射手放技能时的5秒自缚，要经过技能前摇才挂上。",
+      "subject": "匪帮射手技能附带的自缚",
+      "condition": "匪帮射手释放技能时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "然后的话会因为五秒的自负",
+          "t_start": 4994,
+          "t_end": 5000
+        },
+        {
+          "text": "自负同样也是通过前摇打出来的",
+          "t_start": 5007,
+          "t_end": 5037
+        }
+      ],
+      "evidence_sha256": "3f69a95b92e72dafa24356bc03b74c423696bb53f060461f5c455f30b726563e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "「自负」是「自缚」的误识：PRTS 页面写匪帮射手的技能会获得5秒自缚，10月31日的录播也点名匪帮射手有5秒自缚。页面没有说自缚什么时候挂上，主播实测是经前摇打出来的。",
+      "corroboration": [
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+          "recorded_at": "2026-10-31",
+          "text": "说起来这次还真的 这次打合约不是这次准备合约 还真的看到了有自负的怪匪帮射手",
+          "t_start": 4632,
+          "t_end": 4654
+        },
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+          "recorded_at": "2026-10-31",
+          "text": "啊是射手五秒自负",
+          "t_start": 4661,
+          "t_end": 4670
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_020",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c02",
+      "claim": "偷取防御力按最终加算扣减目标的防御力。",
+      "subject": "偷取防御力的效果",
+      "condition": "计算被偷取目标的防御力时",
+      "scope": "universal",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "偷取防御是最终加算",
+          "t_start": 5988,
+          "t_end": 6002
+        }
+      ],
+      "evidence_sha256": "7cf6f970a6b9d131086a0979bdb5b794704716168f0838e09750b805c713029f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把它和侵蚀损伤的直接加算对着说，语气确定。第二天又提到时，字幕是「有偷取防御直接加算啊 不是最终加算」，照语序应是先说成直接加算、当场改口「啊不是，最终加算」。库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_299:c02 的偷取攻击力也是先乘后减，与此一致；偷取防御库内没有。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+          "recorded_at": "2026-09-26",
+          "text": "他在那个就是偷了100攻之后 他基础就100攻 他100攻的话 然后再最终加扣了100",
+          "t_start": 2813,
+          "t_end": 2826
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "直接成要用直接成来看 比如说",
+          "t_start": 6571,
+          "t_end": 6592
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "偷取也可以吧 偷取也可以",
+          "t_start": 6592,
+          "t_end": 6612
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+          "recorded_at": "2026-09-26",
+          "text": "最终成是局内第四顺位 中间还有一个最终加算",
+          "t_start": 3393,
+          "t_end": 3405
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_025",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "天赋写着「至少造成攻击力30%的伤害」时，保底伤害只按自己的攻击力数值乘以30%计算，不乘技能倍率。",
+      "subject": "「至少造成攻击力30%的伤害」一类的保底天赋",
+      "condition": "按正常流程算出的伤害低于这个保底值时",
+      "scope": "general_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "咦至少造成攻击力30%的伤害 原来是不算倍率的",
+          "t_start": 6603,
+          "t_end": 6616
+        },
+        {
+          "text": "我以前一直以为把那个物伤保底 0.05改成0.15 原来他是一个单纯按自己攻击力数值的保底吗",
+          "t_start": 6637,
+          "t_end": 6650
+        },
+        {
+          "text": "低于伤害改啊 这种逻辑啊",
+          "t_start": 6650,
+          "t_end": 6660
+        }
+      ],
+      "evidence_sha256": "9fe8fa626a40f31ba39d929719daf13bab0c345a97e7c06d483c72bfedb9a18f",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上号打出158的伤害后得出，并当场更正自己以前的理解。158约等于528乘以30%，528是同一次测试里的攻击力读数，数值对得上。与库内 vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_284:c02（2026-09-26，说是把保底系数0.05换成0.3）不一致：那正是主播这里说的「以前一直以为」，按改口后的说法收。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "158",
+          "t_start": 6596,
+          "t_end": 6603
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "我知道这个528是已经乘过1.4的 1.04的",
+          "t_start": 5578,
+          "t_end": 5611
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "921",
+          "t_start": 6789,
+          "t_end": 6824
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "521",
+          "t_start": 668,
+          "t_end": 700
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "571",
+          "t_start": 5342,
+          "t_end": 5367
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_026",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p1_43157882264",
+      "local_id": "c01",
+      "claim": "匪帮射手攒满20点能量时，防御力是基础值的5倍；过载的「防御力最终提升至200%」再乘在这上面，合计10倍，基础80防御会变成800。",
+      "subject": "匪帮射手过载时的防御力",
+      "condition": "能量20点且处于过载；没有其他防御加成或减防",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+      "evidence": [
+        {
+          "text": "这个怪80甲20能量的话是翻五倍 是400甲",
+          "t_start": 6824,
+          "t_end": 6833
+        },
+        {
+          "text": "如果再翻两倍的话 是800家",
+          "t_start": 6833,
+          "t_end": 6839
+        },
+        {
+          "text": "提升至百两百% 所以不是不是15倍 是是十倍切哎",
+          "t_start": 6324,
+          "t_end": 6338
+        }
+      ],
+      "evidence_sha256": "7bd564a3f8638be18622268ae78bda28f26c2bdd6e5684a3bcbba5d09013311b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先误算成15倍，后改为十倍，再上号用伤害核对。「这个怪80甲」对应 PRTS 页面匪帮射手的防御力80。PRTS 页面只写了过载最终提升至200%，能量加防和它怎样相乘是这里的结论。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "射手",
+          "t_start": 6338,
+          "t_end": 6342
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "而且最终城和直接城的城区都有",
+          "t_start": 5865,
+          "t_end": 5872
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "没有影响暴条期间使功底维持满层 暴跳期间",
+          "t_start": 271,
+          "t_end": 360
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "921",
+          "t_start": 6789,
+          "t_end": 6824
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "521",
+          "t_start": 668,
+          "t_end": 700
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_033",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "录屏时可能录不到某一帧：游戏处理了两个逻辑帧，画面只显示一次。录不到的那一帧仍然存在，照常运算、照常生效。",
+      "subject": "逻辑帧与画面显示",
+      "condition": "用录屏或画面逐帧数帧时",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "他可能会他的逻辑帧不会漏 但是的话他可能处理两个逻辑帧 只体现一个画面",
+          "t_start": 1389,
+          "t_end": 1401
+        },
+        {
+          "text": "所以录屏的时候经常会有那种 就是你有有一帧录不到的时候 它存在 它也有效果 他也有运算 但是录不到 这是很正常的",
+          "t_start": 1401,
+          "t_end": 1414
+        }
+      ],
+      "evidence_sha256": "124c556066766236c83c8d0dc46b917cd7bc7e730f15c05eb29970c1cdc97f90",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播解释为什么看画面数帧会少一帧，是游戏本身的表现，不是工具用法。库内只有画面帧率不影响逻辑帧（qq_expansion:w000578:c01、w001984:c01），没有说录屏会缺逻辑帧。"
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_035",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮轰击者的远程攻击和近战攻击冷却各自独立；被阻挡时不会因此强制抬手。",
+      "subject": "匪帮轰击者的远程攻击与近战攻击",
+      "condition": "在未被阻挡（远程攻击）和被阻挡（近战攻击）之间切换时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "冷却是独立的 但是不会因为阻挡强制抬手",
+          "t_start": 1643,
+          "t_end": 1657
+        },
+        {
+          "text": "远程与近战切换",
+          "t_start": 1600,
+          "t_end": 1635
+        }
+      ],
+      "evidence_sha256": "c80377a51b7c4fbef614217e3a68e1efe5c6c96f41b0df79619237981be7e814",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上号测试后的确定说法，第二天又说一遍「轰击手是远程近战独立冷却」。「未被阻挡时可远程攻击」页面已写，只放在条件里。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "未被阻挡时可进行远程攻击",
+          "t_start": 1526,
+          "t_end": 1600
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "轰击手是远程近战独立冷却",
+          "t_start": 1336,
+          "t_end": 1353
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_037",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮轰击者被阻挡后做一次近战平A时，第1帧还在移动，之后停下，第63帧仍停着，过了第63帧才重新移动。",
+      "subject": "匪帮轰击者近战平A的停步时间",
+      "condition": "以部署干员为第0帧，第1帧阻挡",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "零部署一阻挡一还在动 然后一开始转向不动",
+          "t_start": 2381,
+          "t_end": 2388
+        },
+        {
+          "text": "63不动开始转向动",
+          "t_start": 2388,
+          "t_end": 2394
+        },
+        {
+          "text": "一次平A",
+          "t_start": 2394,
+          "t_end": 2402
+        }
+      ],
+      "evidence_sha256": "2c7ee5cf947744285d2dd5bc3e7550320e278e7df27d98d827b10f99e7b2f7d9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "逐帧实测，前后两次都读到63。段内没有点名：移速0.3对应 PRTS 页面匪帮轰击者的移动速度0.6乘以0.5，防御200、攻击间隔4.5也都是匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "但是他只有200防御",
+          "t_start": 1496,
+          "t_end": 1520
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这东西0.3的速度",
+          "t_start": 1879,
+          "t_end": 1906
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "零部署63",
+          "t_start": 2281,
+          "t_end": 2319
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "近战前有27",
+          "t_start": 3037,
+          "t_end": 3040
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_038",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮轰击者的近战攻击前摇是27帧。",
+      "subject": "匪帮轰击者的近战攻击前摇",
+      "condition": "以部署干员为第0帧测得",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "27帧前摇",
+          "t_start": 2437,
+          "t_end": 2499
+        },
+        {
+          "text": "近战前有27",
+          "t_start": 3037,
+          "t_end": 3040
+        }
+      ],
+      "evidence_sha256": "7ed520a060621e6b1ed4a0362826505921edd7e803b67e3c332db89d50afec4c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播实测，测完远程之前又复述「近战前（摇）有27」。敌人的认定同 037/c01：移速0.3、攻击间隔4.5都只对得上匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "零部署",
+          "t_start": 2426,
+          "t_end": 2437
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这东西0.3的速度",
+          "t_start": 1879,
+          "t_end": 1906
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_041",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮轰击者攻速加120时，攻击间隔实测是63帧：4.5秒的基础攻击间隔除以2.2，向上取整后再加1帧。",
+      "subject": "匪帮轰击者过载时的攻击间隔",
+      "condition": "过载期间攻速加120，没有其他攻速加成",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "还有4.5的攻击间隔2.2变成两秒",
+          "t_start": 2675,
+          "t_end": 2682
+        },
+        {
+          "text": "嗯攻击间隔63帧仍然走向上取整 再加一",
+          "t_start": 2940,
+          "t_end": 2955
+        },
+        {
+          "text": "攻速120",
+          "t_start": 978,
+          "t_end": 1081
+        },
+        {
+          "text": "不对 加攻速了",
+          "t_start": 2668,
+          "t_end": 2672
+        }
+      ],
+      "evidence_sha256": "0314a6fb8acf30e18fd01591941f2b5001fcd0a0a7cfd9486a3f74eeff8b1825",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "4.5秒是135帧，除以2.2约61.4帧，向上取整62，再加1正好63，和实测一致。「向上取整再加一」的规则库内 qq_expansion:w000677:c03 已有，这里收的是这个敌人的实测值。4.5秒的攻击间隔对应 PRTS 页面的匪帮轰击者。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "嗯我想想匪帮轰击者",
+          "t_start": 966,
+          "t_end": 978
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "法抗30 攻速120",
+          "t_start": 978,
+          "t_end": 1081
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_042",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "敌人攻击时停在原地多久由状态机决定，不完全等于攻击动画的长度。",
+      "subject": "敌人攻击时的停步时长",
+      "condition": "敌人抬手攻击、停止移动期间",
+      "scope": "universal",
+      "category": "寻路",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "罚站是由状态机导致的 并不完全是动画长度",
+          "t_start": 2980,
+          "t_end": 3010
+        }
+      ],
+      "evidence_sha256": "0a2ebd5bf21433084593c1277f6d94a8b64c807565becf9869ec7a335a20bba8",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在匪帮轰击者身上得出，同场测匪帮射手时也说切状态机会让停步比动画多出几帧，测匪帮防御者又读到动画50帧、停步52帧，几处一致。库内只有攻击动画长度的规则，没有停步时长和动画长度的关系。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "因为中间会有一些切状态机之类的东西 导致帧增加",
+          "t_start": 4540,
+          "t_end": 4555
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "50帧动画 52帧 罚站和",
+          "t_start": 4902,
+          "t_end": 4908
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "56变52 这不是50吗",
+          "t_start": 26,
+          "t_end": 29
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "多的两只是切状态机",
+          "t_start": 36,
+          "t_end": 46
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "一次普攻罚站52帧 一次技能罚站112帧",
+          "t_start": 808,
+          "t_end": 836
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "也就是动画结束",
+          "t_start": 4805,
+          "t_end": 4862
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_047",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮混混的攻击动画长30帧。",
+      "subject": "匪帮混混的攻击动画",
+      "condition": "没有额外攻速加成时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "30帧",
+          "t_start": 4454,
+          "t_end": 4542
+        },
+        {
+          "text": "30的动画长度",
+          "t_start": 4618,
+          "t_end": 4700
+        }
+      ],
+      "evidence_sha256": "b443727aa9a79d7ce2ae10a0c3207dfb1b3910f01a11e0b7c916625c3f9e463e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两次念出30帧。段内只说「小怪」「能量也低、过载也短」「近战动画」，按 PRTS 页面只有匪帮混混（能量上限10、过载10秒、近战）符合，匪帮窃贼不攻击；第二天又说「混魂动画30帧」，「混魂」即混混。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "小怪没啥特殊的 能量也低 过载也短",
+          "t_start": 4389,
+          "t_end": 4400
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "近战动画",
+          "t_start": 4400,
+          "t_end": 4403
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "混魂动画30帧加120 攻速的话",
+          "t_start": 702,
+          "t_end": 727
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_049",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "匪帮防御者近战攻击一次，会停在原地52帧，攻击前摇24帧。",
+      "subject": "匪帮防御者的近战攻击",
+      "condition": "没有进入过载（攻击速度没有被提高）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "50帧动画 52帧 罚站和",
+          "t_start": 4902,
+          "t_end": 4908
+        },
+        {
+          "text": "24前摇",
+          "t_start": 4908,
+          "t_end": 4961
+        },
+        {
+          "text": "18~10是52帧",
+          "t_start": 5132,
+          "t_end": 5148
+        }
+      ],
+      "evidence_sha256": "bc924d37af65226f2f19aba193751ebdff58d357e2daa255ac8e741d1b05bce9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播轮到匪帮防御者时报出「50帧动画 52帧罚站和 24前摇」，随后上号复测，从18帧数到后一秒的10帧，说这是52帧（10+60-18=52，对得上）。「罚站」是同场 P1 说过的「一次抬手攻击的动画会让他停止不动」。PRTS 页面没有这组帧数，库内也没有匪帮防御者的条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "匪帮防御者",
+          "t_start": 4835,
+          "t_end": 4847
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "近战怪",
+          "t_start": 4869,
+          "t_end": 4878
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "意思是一次抬手攻击的动画会让他停止不动",
+          "t_start": 4519,
+          "t_end": 4540
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "source_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+          "recorded_at": "2026-10-31",
+          "text": "多的两只是切状态机",
+          "t_start": 36,
+          "t_end": 46
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_052",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "敌人走进正在喷的废热喷口的范围时，不会立刻减速：喷口每秒索敌一次，要等下一次索敌喷到它，才挂上减速。",
+      "subject": "废热喷口的减速",
+      "condition": "喷口已经在喷，敌人中途进入范围",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "非常明显 喷上Buff之后 喷上之后才挂Buff 这本身他的索敌本身只是一次每秒一次的索敌",
+          "t_start": 5801,
+          "t_end": 5884
+        },
+        {
+          "text": "所以这就造成了怪在废热喷口里面 不会立刻减速的这个表现",
+          "t_start": 5884,
+          "t_end": 5924
+        }
+      ],
+      "evidence_sha256": "a5d371e668b56cce5097d0a19d779aa5654ff4a8e0dcf02140d0ee961a78ebda",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先疑心减速有 bug，换人阻挡、逐下撤退去试，最后说「非常明显」是喷上之后才挂 Buff，索敌只是每秒一次，并用它解释为什么怪在喷口里不会立刻减速。页面只写「每秒造成伤害，额外使敌人减速」，没有写进入范围后要等下一次索敌。库内没有废热喷口的条目。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这狗不像是dot 它更像是一次固定时间的群体索敌",
+          "t_start": 5619,
+          "t_end": 5645
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "但是零的时间就会瞬间加一点",
+          "t_start": 5924,
+          "t_end": 5933
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_053",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "废热喷口喷一次，一直待在范围里的敌人总共获得11点能量，因为开始喷的那一刻就先给1点。",
+      "subject": "废热喷口给敌人的能量",
+      "condition": "敌人从开始喷到喷完一直在范围内，且没有别的能量来源",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "但是零的时间就会瞬间加一点",
+          "t_start": 5924,
+          "t_end": 5933
+        },
+        {
+          "text": "一个废热喷口有11点能量",
+          "t_start": 6044,
+          "t_end": 6183
+        }
+      ],
+      "evidence_sha256": "5bd8d4854d3923b46fe2b6c1dbd1e973e771a66479ffcf39921e24f692150efc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说在零的时刻就会瞬间加一点，再数能量条，从「是11点能量吗」到肯定「一个废热喷口有11点能量」。页面写的是10秒内每秒给1点，按字面容易算成10点，实测多出开头那一次。库内没有废热喷口的条目。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "等一下一次废热喷口是11点能量吗",
+          "t_start": 5954,
+          "t_end": 5966
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这本身他的索敌本身只是一次每秒一次的索敌",
+          "t_start": 5801,
+          "t_end": 5884
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_055",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p2_43160375191",
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫清空废热喷口的技力时，连技力的冷却（回下一点技力的进度）也一起清掉。",
+      "subject": "“桥夹”克里夫清空废热喷口技力的效果",
+      "condition": "“桥夹”克里夫清空废热喷口的技力时",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+      "evidence": [
+        {
+          "text": "清空SP",
+          "t_start": 6637,
+          "t_end": 6682
+        },
+        {
+          "text": "清空记忆与记忆的冷却",
+          "t_start": 6838,
+          "t_end": 6854
+        },
+        {
+          "text": "对的记忆力和技力的冷却都被清了",
+          "t_start": 6860,
+          "t_end": 6875
+        }
+      ],
+      "evidence_sha256": "b11b0ee13d118d1486f8585811da4d0618204a910e0abeb93b6974f4d6075c0c",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测「清空SP」到底清什么，先说「清空技力与技力的冷却」，看完画面后确认「都被清了」。「记忆」「记忆力」是技力的听写错字，后半句「技力的冷却」写对了。对象同场说是「敌方装置」，紧接着讲的就是“桥夹”克里夫；本活动里清空装置技力的只有他进入第二形态时清空场上所有废热喷口这一条（PRTS 页面）。页面只写清空技力，没有写冷却进度也清。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "也是他是个敌方装置",
+          "t_start": 6915,
+          "t_end": 6920
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "乔家克里夫",
+          "t_start": 7012,
+          "t_end": 7056
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_062",
+      "batch": "20261228_new02",
+      "stem": "BV1mmxc6JE53_p3_43161159644",
+      "local_id": "c01",
+      "claim": "辐能源石虫死亡爆炸的中心，不在它自己的坐标上，而是往下偏0.2格。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫死亡后爆炸时",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-29",
+      "source_file": "transcripts_txt/BV1mmxc6JE53_p3_43161159644.txt",
+      "evidence": [
+        {
+          "text": "啊0.2是没什么错了",
+          "t_start": 1421,
+          "t_end": 1429
+        },
+        {
+          "text": "自爆虫",
+          "t_start": 1429,
+          "t_end": 1448
+        },
+        {
+          "text": "一般来讲 爆炸中心点向下偏移0.2的话",
+          "t_start": 981,
+          "t_end": 1079
+        }
+      ],
+      "evidence_sha256": "de499f2dd68d4e22b16b470b5a218738e911547abdc71a85fea5c0fca5cf95de",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先按「爆炸中心点向下偏移0.2」估算临界位置，再让敌人逐帧多走几帧去试炸得到和炸不到的分界，最后说「0.2是没什么错了」。爆炸半径1.25格是页面写的，偏移页面没有写。库内只有交通亭的爆炸偏移（vod_wo_20261226_backlog11_039:c01），不是同一个敌人。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p3_43161159644.txt",
+          "recorded_at": "2026-10-29",
+          "text": "爆炸爆炸半径1.25",
+          "t_start": 699,
+          "t_end": 713
+        },
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p3_43161159644.txt",
+          "recorded_at": "2026-10-29",
+          "text": "就算有偏移量也不会太多 一般来讲 爆炸中心点向下偏移0.2的话",
+          "t_start": 981,
+          "t_end": 1079
+        },
+        {
+          "stem": "BV1mmxc6JE53_p3_43161159644",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p3_43161159644.txt",
+          "recorded_at": "2026-10-29",
+          "text": "自爆原石虫",
+          "t_start": 1347,
+          "t_end": 1378
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_071",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "辐能源石虫被击杀后，过16帧爆炸。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "以被击杀那一帧为第0帧，爆炸在第16帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "嗯击杀帧是七帧",
+          "t_start": 1607,
+          "t_end": 1623
+        },
+        {
+          "text": "嗯23帧",
+          "t_start": 1623,
+          "t_end": 1630
+        },
+        {
+          "text": "16帧",
+          "t_start": 1630,
+          "t_end": 1639
+        },
+        {
+          "text": "爆炸",
+          "t_start": 1639,
+          "t_end": 1648
+        }
+      ],
+      "evidence_sha256": "d0c608e1d9c4f145b63e34a305c054653991cc9b025d5a4a535e2bb33139c848",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说要看自爆虫「从击杀到」爆炸要多久，然后逐帧读出击杀在秒内第7帧、爆炸在第23帧，相差16帧。页面写的是延迟0.5秒，即15帧，实测多1帧，属于说明之外的信息。库内没有这个敌人的条目。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "自爆虫",
+          "t_start": 1510,
+          "t_end": 1515
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "从击杀到",
+          "t_start": 1521,
+          "t_end": 1567
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_072",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "匪帮斧手夺取能量的两秒周期走的是冷却计时器，从它出生开始算，每两秒夺取一次。",
+      "subject": "匪帮斧手的能量夺取",
+      "condition": "匪帮斧手没有进入过载",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "他是两帧出生的 每两秒更新一次",
+          "t_start": 1754,
+          "t_end": 1762
+        },
+        {
+          "text": "啊冷却计时器机制",
+          "t_start": 1762,
+          "t_end": 1772
+        },
+        {
+          "text": "冷却计时器机制",
+          "t_start": 1909,
+          "t_end": 1931
+        }
+      ],
+      "evidence_sha256": "4158e75fdebf67017c4351fc4f0edd870be8184aabc741e3b7eb6537d57e14ba",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看到夺取落在12秒3帧，先疑心是出生帧的问题，截图确认斧手在秒内第2帧出生，再得出每两秒更新一次、属于冷却计时器机制，两次重复「冷却计时器机制」。「福寿」「俯首」是斧手的听写错字。页面只写每2秒夺取一次，没有写从何时起算、怎么计时。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "每2S夺取一次",
+          "t_start": 1124,
+          "t_end": 1138
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "以及他俯首何时索敌他的同伴",
+          "t_start": 1660,
+          "t_end": 1667
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "匪帮福寿",
+          "t_start": 1772,
+          "t_end": 1906
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_073",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "辐能源石虫在浮空时死亡，死亡爆炸能炸到处于起飞状态的干员。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫正处于浮空状态时死亡",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "是能炸到",
+          "t_start": 2671,
+          "t_end": 2690
+        },
+        {
+          "text": "就是大家都说那个飞起来之后自爆 可以炸到起飞对吧",
+          "t_start": 2728,
+          "t_end": 2735
+        },
+        {
+          "text": "策略也确实是这样",
+          "t_start": 2735,
+          "t_end": 2740
+        }
+      ],
+      "evidence_sha256": "22700cdb8777c42a015e2441a49a2c94970f9751e5396ec7945d21a96d352dad",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说大家都讲飞起来之后自爆能炸到起飞的，他上号测了，看到「是能炸到」，并说「确实是这样」；「策略」是「测了」的听写错字。页面写这个爆炸不可对空，浮空时能炸到起飞单位是说明之外的情况。「飞起来」就是后文说的「浮空」。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "测试一下自爆虫爆炸的索敌震",
+          "t_start": 2176,
+          "t_end": 2254
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "说起来飞起来之后能炸起飞是一个很奇怪的事",
+          "t_start": 2431,
+          "t_end": 2481
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "导致他浮空的是浮空控制器",
+          "t_start": 2844,
+          "t_end": 2858
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_074",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "辐能源石虫死亡爆炸的索敌和爆炸在同一帧，不是一被击杀就选定目标。",
+      "subject": "辐能源石虫的死亡爆炸",
+      "condition": "辐能源石虫死亡后爆炸时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "这里在测的就是这个问题啊 索敌和爆炸是同帧的 索敌是和爆炸是同帧的 他并不是一击杀就索敌",
+          "t_start": 2829,
+          "t_end": 2844
+        }
+      ],
+      "evidence_sha256": "39fb8d6f5d10db568681c09af225b4c5846095091711c9c0c0bfe5b906617ef9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播专门测自爆虫爆炸的索敌帧，先读到爆炸同帧索敌，之后回答弹幕又把结论说了两遍，并明确否定「一击杀就索敌」。页面没有写索敌时刻，库内也没有相同条目。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "测试一下自爆虫爆炸的索敌震",
+          "t_start": 2176,
+          "t_end": 2254
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "爆炸同帧素",
+          "t_start": 2254,
+          "t_end": 2418
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_075",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "辐能源石虫浮空时死亡，死亡清Buff不会解除它的浮空，因为维持浮空的是浮空控制器。",
+      "subject": "浮空状态下死亡的辐能源石虫",
+      "condition": "辐能源石虫正处于浮空状态时死亡",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "死亡清Buff为什么不会清浮空呢",
+          "t_start": 2715,
+          "t_end": 2728
+        },
+        {
+          "text": "清掉了Buff 死亡的时候的状态也不会切回去",
+          "t_start": 2761,
+          "t_end": 2771
+        },
+        {
+          "text": "导致他浮空的是浮空控制器",
+          "t_start": 2844,
+          "t_end": 2858
+        }
+      ],
+      "evidence_sha256": "bb14258da81c7bedbf4efa32659e78dbcd060c944d251cea4e2a54084e55c422",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先奇怪死亡会清Buff、为什么浮空还在，接着确认死亡时状态不会切回去，并给出原因：让它浮空的是浮空控制器。库内 fc1:伤害结算-1-6#r1 说敌人死亡会清掉所有Buff，本条补的是浮空不随之解除，两条不矛盾。「轻浮攻Buff」是「清浮空Buff」的听写错字。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "测试一下自爆虫爆炸的索敌震",
+          "t_start": 2176,
+          "t_end": 2254
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "死亡清Buff不包括轻浮攻Buff",
+          "t_start": 2530,
+          "t_end": 2549
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_077",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "匪帮斧手的攻击前摇实测是40帧或41帧，比较稳定的是41帧。",
+      "subject": "匪帮斧手的攻击",
+      "condition": "没有进入过载（攻击速度没有被提高）",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "40帧 41帧",
+          "t_start": 3512,
+          "t_end": 3515
+        },
+        {
+          "text": "比较稳定的是41帧",
+          "t_start": 3515,
+          "t_end": 3590
+        }
+      ],
+      "evidence_sha256": "411901aa5651ee3cf77141f0fffec427838ec19a144b4e0f6a8182a9fabeee02",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说要测扶手（斧手）的前摇，反复测了十来分钟，中间出现过42帧并说不太稳，最后归为40帧、41帧，比较稳定的是41帧。页面没有帧数，库内没有匪帮斧手的条目。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "然后的话是扶手的前摇",
+          "t_start": 2858,
+          "t_end": 2865
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "八十四帧动画 第40帧判定",
+          "t_start": 2871,
+          "t_end": 2935
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "好像不是很稳啊",
+          "t_start": 3323,
+          "t_end": 3327
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_082",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "废热喷口开技能后，要到10秒2帧才开始回复技力。",
+      "subject": "废热喷口的技力回复",
+      "condition": "以开技能那一帧为0秒0帧",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "这是一个零帧开的技能 他会在十秒二帧的时候",
+          "t_start": 4706,
+          "t_end": 4720
+        },
+        {
+          "text": "他会在二帧的时候回技力",
+          "t_start": 4720,
+          "t_end": 4765
+        },
+        {
+          "text": "十秒二帧回技力",
+          "t_start": 4765,
+          "t_end": 4788
+        },
+        {
+          "text": "正常来讲30开的时候是两帧的时候 可以开始回基地 到下一秒两帧的时候才能加一",
+          "t_start": 4981,
+          "t_end": 4991
+        }
+      ],
+      "evidence_sha256": "cafe056d2c434734679b9bb91b9f94c6b85214f4b4e2cdf9539c6c126aea9d71",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播取一次正好在第0帧开的技能来读，说它在十秒二帧回技力。随后举例说30帧开的话两帧时可以开始回技力，差的也是2帧。前一天的录播里看喷口开局就喷时，同样读出「阻回十秒二帧」，两场一致。候选写成“桥夹”克里夫，但同段说的是「喷空（喷口）」和「技力制单位」，技能时长10秒也和页面上的废热喷口相符。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "喷空可以存技力吗",
+          "t_start": 4919,
+          "t_end": 4925
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "阻回十秒 二诊",
+          "t_start": 2043,
+          "t_end": 2049
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "这里有初始就可以喷的和初始不能喷的",
+          "t_start": 1932,
+          "t_end": 1966
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "他进图技力就是满的 但是技能的触发不是立刻的",
+          "t_start": 1966,
+          "t_end": 1974
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "进图满记利的话就是在零的时候开始喷",
+          "t_start": 2059,
+          "t_end": 2067
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_083",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "废热喷口在一帧之内，先自己回技力，再检测能不能开技能，最后才加上被干员打到而回复的技力；所以靠干员打满技力时，要到下一帧才开技能。",
+      "subject": "废热喷口的技力结算与开技能",
+      "condition": "技力由受到干员攻击回满",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "嗯顺序是自回技力之后开技能检测 开技能检测之后 干员加技力 干员加技力 然后下一帧才是自己开技能",
+          "t_start": 4817,
+          "t_end": 4843
+        }
+      ],
+      "evidence_sha256": "561ac1be6838ffde259ac67733f80e0c045895534f0bba3fa4d0c4b22f4f48bf",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播换了几种不同的伤害去打，都是受伤后下一帧才开技能，由此总结出这个顺序。「干员加技力」就是干员打中喷口后喷口回复的技力，页面写明废热喷口受到攻击时回复2点技力。候选写成“桥夹”克里夫，但他的技能不靠受击攒技力，同段答弹幕时说的也是「喷空（喷口）」。库内没有这个顺序。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "异德出伤后下一帧才开技能",
+          "t_start": 4306,
+          "t_end": 4412
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "也没区别",
+          "t_start": 4616,
+          "t_end": 4626
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "都是下一阵",
+          "t_start": 4626,
+          "t_end": 4636
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "受伤之后是下一帧开技能",
+          "t_start": 4644,
+          "t_end": 4661
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "喷空可以存技力吗",
+          "t_start": 4919,
+          "t_end": 4925
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+          "recorded_at": "2026-10-29",
+          "text": "show机时回复二季礼",
+          "t_start": 1895,
+          "t_end": 1919
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_084",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "废热喷口可以存技力，它自己的技力算法和干员一样。",
+      "subject": "废热喷口的技力",
+      "condition": "只指喷口自己回复、储存技力的方式；白面鸮这类给友方加技力的效果对它无效（敌方装置，持有孤立）",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "喷空可以存技力吗 可以啊 可以啊",
+          "t_start": 4919,
+          "t_end": 4925
+        },
+        {
+          "text": "作为一个标准的技力制单位的话 他和干员是完全一样的",
+          "t_start": 4925,
+          "t_end": 4938
+        }
+      ],
+      "evidence_sha256": "cec5859d72304e8e71d117e96ceacfa09a39ca31895fb51cd3508f47fb72abb4",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播答弹幕时连说「可以啊」，理由是它是标准的技力制单位，和干员完全一样，接着举例推算后又说「存技力没有什么问题」。「喷空」是「喷口」的听写错字，不是“桥夹”克里夫喷空。干员存技力的规则库内已有（vod_wo_20261226_backlog14_007:c01），本条新增的是敌方装置废热喷口也适用。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "存技力没有什么问题",
+          "t_start": 4991,
+          "t_end": 5003
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "一个废热喷口有11点能量",
+          "t_start": 6044,
+          "t_end": 6183
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "说起来这玩意能充电吗",
+          "t_start": 6875,
+          "t_end": 6879
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "白面枭啦",
+          "t_start": 6882,
+          "t_end": 6910
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "嗯看来是不行",
+          "t_start": 6910,
+          "t_end": 6915
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "也是他是个敌方装置",
+          "t_start": 6915,
+          "t_end": 6920
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "银方单位而且持有孤立",
+          "t_start": 6933,
+          "t_end": 6939
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_086",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫同时被两个废热喷口喷到时，攻击力和防御力的降低不会叠加。",
+      "subject": "废热喷口对“桥夹”克里夫的攻防降低",
+      "condition": "“桥夹”克里夫同时处在两个废热喷口的效果下",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "同时受到两层废热喷口的Buff的话 并不会叠加",
+          "t_start": 5611,
+          "t_end": 5628
+        },
+        {
+          "text": "被喷两次的话",
+          "t_start": 5335,
+          "t_end": 5342
+        },
+        {
+          "text": "被喷减70攻防直接成不可叠加",
+          "t_start": 7041,
+          "t_end": 7065
+        }
+      ],
+      "evidence_sha256": "f476c09537b589b76e392c1e5f0c55aff678325c9a94091b1a14272270a6de1e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播用伤害数值对比被喷一次和被喷两次，算清自己漏乘的系数后得出不叠加，场末总结时又说「不可叠加」。页面只写降低70%、持续1秒，没有写多个喷口怎么算。库内没有相同条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "桥夹被喷的时候减70防御70攻击",
+          "t_start": 5035,
+          "t_end": 5132
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "2500防御力的桥夹",
+          "t_start": 5375,
+          "t_end": 5469
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_088",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫放技能时，先打出一枪使目标晕眩，这一枪没有伤害，也不减防御；之后连续开枪，每6帧一枪，每枪都使目标防御力减150。",
+      "subject": "“桥夹”克里夫的技能",
+      "condition": "技能打中目标时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "先来一枪晕 这一枪没有伤害 也不减防御",
+          "t_start": 6026,
+          "t_end": 6045
+        },
+        {
+          "text": "第一枪28帧减150防御",
+          "t_start": 6051,
+          "t_end": 6061
+        },
+        {
+          "text": "第二枪",
+          "t_start": 6061,
+          "t_end": 6064
+        },
+        {
+          "text": "四帧 这是六",
+          "t_start": 6064,
+          "t_end": 6073
+        },
+        {
+          "text": "每六帧间隔一下",
+          "t_start": 6073,
+          "t_end": 6084
+        },
+        {
+          "text": "这四枪都是减防御",
+          "t_start": 6183,
+          "t_end": 6197
+        }
+      ],
+      "evidence_sha256": "90e950e34820f5a79da604bd7f526f47a1e8a4f90e98c8d2502d872a7ee9d900",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧看“桥夹”克里夫打黍的过程：晕的那一枪既没伤害也不减防；后面第一枪在秒内第28帧、第二枪在下一秒第4帧，相差6帧，并说每六帧间隔一下。页面只写先晕眩、再连续攻击，没有写晕眩那一下不减防，也没有写间隔。库内没有相同条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "乔家",
+          "t_start": 5628,
+          "t_end": 5640
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "乔家克里夫",
+          "t_start": 3760,
+          "t_end": 3769
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "普攻技能命中前 在目标6S内防御力减百减150",
+          "t_start": 3769,
+          "t_end": 3841
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "一下先晕",
+          "t_start": 6738,
+          "t_end": 6749
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_090",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫被废热喷口喷到时，攻击力和防御力各减70%；第二形态攻击力加20%。这两项都按直接乘结算。",
+      "subject": "“桥夹”克里夫被废热喷口降低的攻防与第二形态的攻击力加成",
+      "condition": "“桥夹”克里夫受到废热喷口的伤害，或已进入第二形态",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "被喷减70攻防直接成不可叠加",
+          "t_start": 7041,
+          "t_end": 7065
+        },
+        {
+          "text": "而且二阶段的话还有个直接成的加20攻",
+          "t_start": 7084,
+          "t_end": 7099
+        }
+      ],
+      "evidence_sha256": "0df617dba7118572137d74e511ac1649d0ff477a2ce6d2e2b2ab0d14659d6034",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先问这些加成是直接乘还是最终乘，用已知是直接乘的减攻去对照测，得出「直接乘」，场末逐条总结时再说一遍，并补上第二形态的加20%攻击力。「直接成」是「直接乘」的听写错字。百分比页面已写，新增的是乘区。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "桥夹被喷的时候减70防御70攻击",
+          "t_start": 5035,
+          "t_end": 5132
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "这些加成是直接乘还是最终成",
+          "t_start": 6532,
+          "t_end": 6539
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "苇草是直接乘的减攻",
+          "t_start": 6691,
+          "t_end": 6726
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "直接成",
+          "t_start": 6833,
+          "t_end": 6867
+        },
+        {
+          "stem": "BV1zTxi6eETX_p1_43186586537",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+          "recorded_at": "2026-10-30",
+          "text": "乔家六中",
+          "t_start": 7099,
+          "t_end": 7105
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_091",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p1_43186586537",
+      "local_id": "c02",
+      "claim": "焰影苇草和慕斯给敌人的减攻击力按直接乘结算，是少数属于直接乘的减攻效果。",
+      "subject": "焰影苇草、慕斯对敌人的减攻击力效果",
+      "condition": "universal",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+      "evidence": [
+        {
+          "text": "苇草是直接乘的减攻 尾草和慕斯是为数不多的直接成的减攻",
+          "t_start": 6691,
+          "t_end": 6726
+        }
+      ],
+      "evidence_sha256": "a2c4886fbcb47cfffbd60616662c970471de9dc0762dbeb582a0d353c9f0155e",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播直接断言两人是「为数不多的」直接乘减攻，并拿它当对照去测“桥夹”克里夫。2026-09-26 讲属性计算时也举过同一个例子，说两人叠起来是典型的直接乘减益，一共减62%。库内 vod_wo_vod_b2_305:c01 说干员的减益绝大部分是最终乘，vod_wo_vod_b2_307:c01、308:c01 只用了「剩38%」的结果，没有点明这两人属于直接乘，本条补的是这个例外。「直接成」「尾草」是「直接乘」「苇草」的听写错字。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+          "recorded_at": "2026-09-26",
+          "text": "这也是一个典型的直接乘简易 所以尾草和那个就是慕斯叠起来的话 哎等一下啊潜能 所以尾草和慕斯叠起来的话",
+          "t_start": 3361,
+          "t_end": 3375
+        },
+        {
+          "stem": "BV1xRho6DEAQ_p1_42224124252",
+          "source_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+          "recorded_at": "2026-09-26",
+          "text": "可以给敌方造成62%的简易 也就是只剩38%的属性",
+          "t_start": 3375,
+          "t_end": 3393
+        },
+        {
+          "stem": "BV1qArGBPEQ8_p2_35297037660",
+          "source_file": "transcripts_txt/BV1qArGBPEQ8_p2_35297037660.txt",
+          "recorded_at": "2026-01-10",
+          "text": "虽然看起来很像 但是和苇草三不太像 他和尾草的二更像",
+          "t_start": 5917,
+          "t_end": 5930
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_102",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫的主目标是傀儡师干员时，傀儡师切换形态不会触发克里夫的闪现，因为傀儡师还没有死。",
+      "subject": "“桥夹”克里夫的闪现",
+      "condition": "克里夫在第二阶段；傀儡师干员切换形态但没有离场",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+      "evidence": [
+        {
+          "text": "切形态不会触发闪现啊",
+          "t_start": 309,
+          "t_end": 315
+        },
+        {
+          "text": "他会闪现的唯一理由是对方死了 但是对方不死的话 怎么会闪现呢 傀儡师就是还没有死啊",
+          "t_start": 360,
+          "t_end": 374
+        },
+        {
+          "text": "他也没有什么问题啊 我认为是你记差了",
+          "t_start": 517,
+          "t_end": 537
+        }
+      ],
+      "evidence_sha256": "3fdb38cafc0253c0f515e5f32f1a883d2b6980b3c8d432ed53988a011029d4ce",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "上一分P 17:45 主播一度觉得切形态也会触发闪现，说待会试一下；这里上场测试后改口为不会触发，以测试后的为准。弹幕说维荻会触发，主播又换维荻上场，说也没有问题。「小乔家」即“桥夹”克里夫，「维迪」是维荻，「节省力」「结城理」是结城理，结城理和维荻都是傀儡师（PRTS 页面）。页面写的是主目标以任意形式离场时闪现，没有交代傀儡师切替身算不算离场，本条补的是这一点。本单 c02 的理由并进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p2_43187110999",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p2_43187110999.txt",
+          "recorded_at": "2026-10-30",
+          "text": "打二阶段还得肉一点 否则扛不住 唉那还是换那个结城理或者是那什么得了",
+          "t_start": 186,
+          "t_end": 240
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "结城理持续20秒 最多再撑十秒",
+          "t_start": 265,
+          "t_end": 272
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "你印象中维迪会被打进 傀儡会触发闪现",
+          "t_start": 315,
+          "t_end": 322
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "改什么东西能影响小乔家",
+          "t_start": 414,
+          "t_end": 422
+        },
+        {
+          "stem": "BV1zTxi6eETX_p2_43187110999",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p2_43187110999.txt",
+          "recorded_at": "2026-10-30",
+          "text": "切形态也会触发闪现诶 等一下你刚才说的是节省力 你确定吗 不应该是死了吗 待会得试一下",
+          "t_start": 1065,
+          "t_end": 1114
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_106",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "local_id": "c01",
+      "claim": "匪帮射手的远程攻击、近战攻击和技能三者共用冷却。",
+      "subject": "匪帮射手",
+      "condition": "匪帮射手在远程攻击、近战攻击（被阻挡时）和技能之间切换时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+      "evidence": [
+        {
+          "text": "射手是远程近战共用冷却",
+          "t_start": 1324,
+          "t_end": 1329
+        },
+        {
+          "text": "远程近战技能共用冷却",
+          "t_start": 1329,
+          "t_end": 1336
+        }
+      ],
+      "evidence_sha256": "4e87ad8f001ef72c980245a7f1358211fd3f84471eaa38da653121867ca90ef6",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播上号逐帧数过之后给出的归类，前一天（2026-10-29）测匪帮射手时也说技能受普攻冷却影响，两天说法一致。「在帮射手」是「匪帮射手」的误识。PRTS 页面只有攻击间隔和技能冷却，没写共用。库内没有匪帮射手的条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "在帮射手",
+          "t_start": 3630,
+          "t_end": 3655
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "技能受普攻冷却影响",
+          "t_start": 3974,
+          "t_end": 4064
+        },
+        {
+          "stem": "BV1mmxc6JE53_p2_43160375191",
+          "source_file": "transcripts_txt/BV1mmxc6JE53_p2_43160375191.txt",
+          "recorded_at": "2026-10-29",
+          "text": "技能和普攻共有区别",
+          "t_start": 3940,
+          "t_end": 3974
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_128",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p3_43189342092",
+      "local_id": "c02",
+      "claim": "用费用条数帧有两种记法，不能混用：空费帧记0，满费帧就是29；空费帧记1，满费帧就是30。空费帧记1时，帧号对应这一费冷却走过的份数，第1帧走了1/30，第2帧走了2/30。",
+      "subject": "费用条的帧号记法",
+      "condition": "一费走30帧（默认回费速度）",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+      "evidence": [
+        {
+          "text": "第一帧冷却计数就走了1/30 第二帧冷却技术就走了2/30",
+          "t_start": 6217,
+          "t_end": 6232
+        },
+        {
+          "text": "把空费帧定为零或者空飞帧定为一",
+          "t_start": 6145,
+          "t_end": 6164
+        },
+        {
+          "text": "如果你在空费帧选择了零 就必须要接收满费是29",
+          "t_start": 6251,
+          "t_end": 6263
+        },
+        {
+          "text": "你如果接在满费的时候是31格的时候是二 就必须要接受空费 是一不能混用",
+          "t_start": 6263,
+          "t_end": 6280
+        }
+      ],
+      "evidence_sha256": "a5a93d3f6cbb2f75f143d4a1a9534bed80be5107622f737ee0ee960674da2559",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播自己讲两种数帧约定，不是视频旁白（旁白在 1:42:54 到 1:43:11 有零星混入，没有引用）。「31格的时候是二」按前后文断为「30，一格的时候是二」，即满费帧记30时，费用条走出一格那一帧记2，空费帧就是1，和「一费的30帧」对得上。「冷却技术」是「冷却计数」的误识，「空飞帧」是空费帧。库内 qq_expansion:w001125:c01 只说满费帧是第29帧（0到29），qq_expansion:w000598:c01 只说两端对齐到多少冷却，都没有讲两种记法和冷却进度的对应。本单合并了 127/c01、129/c01 的可用部分。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "如此一直到29会认为一费是0~29",
+          "t_start": 6067,
+          "t_end": 6078
+        },
+        {
+          "stem": "BV1zTxi6eETX_p3_43189342092",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p3_43189342092.txt",
+          "recorded_at": "2026-10-30",
+          "text": "它可以严格的对照冷却 比如说你一费的30帧",
+          "t_start": 6205,
+          "t_end": 6217
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_134",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "local_id": "c01",
+      "claim": "小说卷轴、青铜镜、木制镇纸这类将进酒敌人带有失衡阻尼，被推拉时移动的距离比同重量、没有阻尼的敌人短。",
+      "subject": "小说卷轴、青铜镜、木制镇纸等将进酒敌人",
+      "condition": "被推力或拉力推动时",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+      "evidence": [
+        {
+          "text": "这个什么小说卷轴青铜镜 木质镇纸青花瓷瓶",
+          "t_start": 2363,
+          "t_end": 2374
+        },
+        {
+          "text": "这些怪有失衡阻尼的这个东西",
+          "t_start": 2374,
+          "t_end": 2385
+        },
+        {
+          "text": "你这个距离怎么移动的这么短呢",
+          "t_start": 2447,
+          "t_end": 2459
+        },
+        {
+          "text": "他们被推拉的距离会变短呢",
+          "t_start": 2495,
+          "t_end": 2501
+        },
+        {
+          "text": "他俩重量是一样的",
+          "t_start": 2823,
+          "t_end": 2872
+        },
+        {
+          "text": "这两个小子就没有这个推的远",
+          "t_start": 3018,
+          "t_end": 3023
+        },
+        {
+          "text": "这就是这个阻尼机制",
+          "t_start": 3023,
+          "t_end": 3026
+        }
+      ],
+      "evidence_sha256": "c531ca9172f0e4d842a7daf82bd6ed86f1599c408eeca5150dcfe5547dc2df96",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先讲来历，又当场上号把重量相同的敌人聚在一起推，带阻尼的两个没有别的推得远。这个效果由山雀发现，主播自己做了验证。游戏内没有说明；PRTS 页面写这几种敌人「具有0.5失衡移动阻尼」，和主播说法一致。库内没有失衡阻尼的条目。「木质镇纸」按 PRTS 页面写作木制镇纸。135/c01 是同一件事的演示，已并进本条的佐证。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "将进酒系列不就是那个次数吗 次数怪",
+          "t_start": 2309,
+          "t_end": 2317
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_136",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "local_id": "c02",
+      "claim": "克莱门莎给敌人回正时，会比停在格子中心多推0.1格，可以把敌人挤进墙；黍的传送只能把敌人送到格子中心，做不到这一点。",
+      "subject": "克莱门莎的回正",
+      "condition": "朝墙的方向推敌人时；要挤得够正，敌人偏离中线太多就进不去",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+      "evidence": [
+        {
+          "text": "然后他还只能到格子中心 他没有向上挤的这个能力",
+          "t_start": 3120,
+          "t_end": 3135
+        },
+        {
+          "text": "但是克莱门沙的话还会多0.1格 可以让他挤过去 然后在这种位置的话 他就是属于墙里边",
+          "t_start": 3135,
+          "t_end": 3148
+        }
+      ],
+      "evidence_sha256": "1b851f8090936eb7cd60d853ab04eff12573af0cac6bbfb935905a19e990490a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播对比黍和克莱门莎两种回正。「克莱门沙」是克莱门莎的误识，「送进桥」「送进墙」同一句里前后重复，按「墙」理解。138/c01 说的挤得不够正就进不去，并进条件。敌人进墙后路径点依次直接完成，库内 vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_008:c01 已有，不重复写。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "像以前的话 回正基本上是用黍这么修",
+          "t_start": 3120,
+          "t_end": 3135
+        },
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "最有能力的东西是把怪送进墙",
+          "t_start": 3036,
+          "t_end": 3056
+        },
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "推0.1格是离中心很近的",
+          "t_start": 3253,
+          "t_end": 3266
+        },
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "如果你挤的不够正的话 就会进不去",
+          "t_start": 3266,
+          "t_end": 3281
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_137",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "local_id": "c01",
+      "claim": "用黍的传送给敌人回正，一轮不够，要多做几轮：敌人走偏时速度方向也是偏的，传送回来后还会朝另一侧稍微偏一点，从左偏的变成略微右偏，从右偏的变成略微左偏，每次偏得都比上次小得多。",
+      "subject": "用黍的传送回正的敌人",
+      "condition": "敌人偏离格子中线，速度方向也不正",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+      "evidence": [
+        {
+          "text": "为什么要多修 是因为速度方向 因为他在不正的情况下 它的速度方向也不是绝对正的 传送回来之后也仍然不是绝对正的速度方向",
+          "t_start": 3166,
+          "t_end": 3177
+        },
+        {
+          "text": "所以如果他是从左偏的话 那么他右速度就是向右的 传送回来之后就会稍微右偏一点 反过来如果右偏的话 那么它速度就是向左的",
+          "t_start": 3177,
+          "t_end": 3188
+        },
+        {
+          "text": "再传送回来就会左偏一点 但是每次都会比上次小的非常多 次数多一点之后就可以了",
+          "t_start": 3188,
+          "t_end": 3202
+        }
+      ],
+      "evidence_sha256": "e775d9d79f762a1d7c83351730698d02b9cd7ba1654212031285c9a365094ce6",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原因、过程和结果主播都讲全了，语气确定。库内 qq_expansion:w001064:c02 说进传送门前的速度会保留，和这里传送后速度方向仍不正一致；黍的几条只讲触发时机和落点，没有讲要多做几轮的原因。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "回正基本上是用黍这么修 而且一轮还不行 得多修几轮哦",
+          "t_start": 3120,
+          "t_end": 3135
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261228_new02_139",
+      "batch": "20261228_new02",
+      "stem": "BV1zTxi6eETX_p4_43190389426",
+      "local_id": "c01",
+      "claim": "敌人处于寻路断绝状态时，黍仍然可以把它传送回标记过的位置。",
+      "subject": "黍的传送",
+      "condition": "敌人已被黍标记，之后被挤到寻路断绝的位置（如墙里）",
+      "scope": "entity_mechanism",
+      "category": "寻路",
+      "recorded_at": "2026-10-30",
+      "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+      "evidence": [
+        {
+          "text": "原来他即使寻路断绝的时候 也可以传送回来",
+          "t_start": 3291,
+          "t_end": 3311
+        },
+        {
+          "text": "也可以让黍在这个地块里标记他 然后让他在这个位置传送",
+          "t_start": 3148,
+          "t_end": 3166
+        }
+      ],
+      "evidence_sha256": "073ee3dab96b59645871ed340cec6333ab725fdd2a3d8471bdb0419ac9b96f23",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播说这是当初的一个发现，语气确定。这一段都在讲用黍和克莱门莎把敌人挤进墙，前面点明让黍标记再传送，所以传送按黍的传送理解。库内有黍传送的触发时机和落点，也有寻路断绝的表现，没有两者碰到一起时的结论。136/c03 并进本条佐证。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1zTxi6eETX_p4_43190389426",
+          "source_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+          "recorded_at": "2026-10-30",
+          "text": "然后在这种位置的话 他就是属于墙里边",
+          "t_start": 3135,
+          "t_end": 3148
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-28"
+}

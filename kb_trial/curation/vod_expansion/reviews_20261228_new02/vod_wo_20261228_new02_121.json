@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_121",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "154a0d211a898da34a743eac62cf36cbad68bb72dae371c09ba9da3010810cc7",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播所算的叠层技能若以三层接敌为0秒，5秒降到两层，8.2秒技力充满再开技能回到三层，13.2秒再降到两层，层数在两层与三层之间循环",
+   "verdict": "reject",
+   "reason": "由库内 vod_wo_20261227_new01_044:c01、c02 两条规则加技力时间直接推算出来的循环，不单独成卡。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "主播更正：之前把该叠层技能按每层持续18秒估算，衰减机制理解错了，但两种算法得出的平均层数差不多，都是三层两层循环",
+   "verdict": "reject",
+   "reason": "只是说原来的估算方法错了但结果差不多，不是新的机制。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

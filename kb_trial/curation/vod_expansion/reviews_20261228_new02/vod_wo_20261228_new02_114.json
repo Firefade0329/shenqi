@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_114",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "6a68bfc2d7ca33f57afa0c69232c46436b380c2d4aab5f0b1e2dc93033b1647b",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "塔露拉两次火雨间隔两秒，主播用60帧除以9帧估算，期间持续伤害跳6到7次",
+   "verdict": "reject",
+   "reason": "上线前按演示视频估算。上线后说明已写明足迹每0.3秒一跳、过载时簇火间隔2秒（PRTS 页面），估算没有保留价值。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

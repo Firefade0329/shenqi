@@ -1,0 +1,66 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_073",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "be7193e9771c5c98e31a36b5aa13869090d72435ee5b5d8e5100245542a8e79f",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "辐能源石虫在浮空时死亡，死亡爆炸能炸到处于起飞状态的干员。",
+   "subject": "辐能源石虫的死亡爆炸",
+   "condition": "辐能源石虫正处于浮空状态时死亡",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "evidence": [
+    {
+     "text": "是能炸到",
+     "t_start": 2671,
+     "t_end": 2690
+    },
+    {
+     "text": "就是大家都说那个飞起来之后自爆 可以炸到起飞对吧",
+     "t_start": 2728,
+     "t_end": 2735
+    },
+    {
+     "text": "策略也确实是这样",
+     "t_start": 2735,
+     "t_end": 2740
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "测试一下自爆虫爆炸的索敌震",
+     "t_start": 2176,
+     "t_end": 2254
+    },
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "说起来飞起来之后能炸起飞是一个很奇怪的事",
+     "t_start": 2431,
+     "t_end": 2481
+    },
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "导致他浮空的是浮空控制器",
+     "t_start": 2844,
+     "t_end": 2858
+    }
+   ],
+   "reason": "主播说大家都讲飞起来之后自爆能炸到起飞的，他上号测了，看到「是能炸到」，并说「确实是这样」；「策略」是「测了」的听写错字。页面写这个爆炸不可对空，浮空时能炸到起飞单位是说明之外的情况。「飞起来」就是后文说的「浮空」。",
+   "limitations": [
+    "「起飞」按干员的起飞状态理解（库内 qq_expansion:w001480:c01），原话没有说是哪名干员。",
+    "不可对空是 PRTS 页面写的，不是这一段的原话。",
+    "浮空为什么在死亡后还保留，见同批 075/c01。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

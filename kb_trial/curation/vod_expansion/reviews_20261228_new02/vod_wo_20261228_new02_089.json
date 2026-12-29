@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_089",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "f7ff4100214b201dec9c56b7f8a8c2ec9126635a5c384fd74dfbe1d94ae40d4a",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "测试中锹甲（敌人）技能的四枪都落在六秒钟之内，四枪都减防御。",
+   "verdict": "reject",
+   "reason": "一次站位下的读数，主播自己说「只是时间恰好比较短」；减防御持续6秒页面已写。每枪都减防御已收进 088/c01。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

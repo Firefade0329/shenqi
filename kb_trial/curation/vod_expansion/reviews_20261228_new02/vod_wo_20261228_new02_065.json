@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_065",
+ "stem": "BV1mmxc6JE53_p3_43161159644",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "e6c4ca2e221b0e749385acc458aaa9f0d28cf143991fb445210e8857687a70f4",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "本次合约（2026-10-29直播所谈）敌人的基础防御都不高，但叠加防御都很高。",
+   "verdict": "reject",
+   "reason": "对未上线合约敌人数值的强度评价，不是机制。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "敌人基础防御不高而叠加防御很高时，直接加算的减防御性价比会非常好。",
+   "verdict": "reject",
+   "reason": "强度比较和预测，主播自己说「还是得看他按什么思路」出。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

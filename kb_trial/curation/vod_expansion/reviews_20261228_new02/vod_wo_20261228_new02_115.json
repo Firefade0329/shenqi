@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_115",
+ "stem": "BV1zTxi6eETX_p3_43189342092",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:42:04Z",
+ "source_sha256": "1267040704805a22a814524e496d5038b0625a110cabc3c4f2ebf67055bb8d2d",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "塔露拉的火雨中，站在中间位置的敌人还会被上下两个火球波及，一共被三个火球炸到",
+   "verdict": "reject",
+   "reason": "上线前按演示视频里一个站位说的，只用于反推伤害。上线后说明已写明同波次多个簇火命中时后续伤害降低（PRTS 页面）。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "反推塔露拉伤害时乘以2.3，指的是官方演示视频里中间位置的敌人在第一次爆条之前吃到的火球：由两主两辅打出爆条，之后再加的两辅按元素伤害算",
+   "verdict": "reject",
+   "reason": "只解释演示视频反推伤害时的一个系数，是一次性的估算步骤。"
+  }
+ ],
+ "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了字幕文本，未核听音频、未看画面。"
+}

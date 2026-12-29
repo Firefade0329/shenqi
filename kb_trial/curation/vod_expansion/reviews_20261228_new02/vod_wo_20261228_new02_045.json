@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_045",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "3c30fbf69ba4b0bd9a0be9a52521017e9f1a8df54560fdd54ad03e695357db18",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "匪帮射手本来的索敌帧是3N加一，也就是七帧。",
+      "verdict": "reject",
+      "reason": "第5帧出生、第7帧索敌，就是库内 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_050:c01（出生后第2帧是第一个索敌帧）的例子；「3N加一」只在第5帧这类出生帧才成立，不是匪帮射手固定的性质。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "新部署的干员32帧之后才可以被锁定，匪帮射手又只在3N加一的帧索敌，所以最早到四帧才会索敌到该干员。",
+      "verdict": "reject",
+      "reason": "由出生帧和三帧索敌推出来的一次性例子，没说干员在第几帧部署；干员部署后多少帧可被锁定，库内 vod_expansion:20261226_gapfill01:BV1g3NC6pEFt_p1_39902972402:vod_wo_20261226_gapfill01_061:c02 已有。"
+    }
+  ],
+  "review_note": "无保留；c01 reject；c02 reject"
+}

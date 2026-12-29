@@ -1,0 +1,63 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_077",
+ "stem": "BV1zTxi6eETX_p1_43186586537",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "19854c6f383203c8395170cc07ed3d8e79bdf256b9ed5d9db746689dc1e6dd8c",
+ "verdict": "keep",
+ "claims": [
+  {
+   "local_id": "c01",
+   "claim": "匪帮斧手的攻击前摇实测是40帧或41帧，比较稳定的是41帧。",
+   "subject": "匪帮斧手的攻击",
+   "condition": "没有进入过载（攻击速度没有被提高）",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "evidence": [
+    {
+     "text": "40帧 41帧",
+     "t_start": 3512,
+     "t_end": 3515
+    },
+    {
+     "text": "比较稳定的是41帧",
+     "t_start": 3515,
+     "t_end": 3590
+    }
+   ],
+   "corroboration": [
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "然后的话是扶手的前摇",
+     "t_start": 2858,
+     "t_end": 2865
+    },
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "八十四帧动画 第40帧判定",
+     "t_start": 2871,
+     "t_end": 2935
+    },
+    {
+     "stem": "BV1zTxi6eETX_p1_43186586537",
+     "text": "好像不是很稳啊",
+     "t_start": 3323,
+     "t_end": 3327
+    }
+   ],
+   "reason": "主播说要测扶手（斧手）的前摇，反复测了十来分钟，中间出现过42帧并说不太稳，最后归为40帧、41帧，比较稳定的是41帧。页面没有帧数，库内没有匪帮斧手的条目。",
+   "limitations": [
+    "主播读的动画数据是全长84帧、第40帧判定，实测常比它多1帧。",
+    "同场早先有一次测到42帧。",
+    "前摇从哪一帧数起，原话没说。",
+    "没有说明是普通版还是头目版。",
+    "「没有进入过载」是按敌人说明补的前提。"
+   ]
+  }
+ ],
+ "excluded": [],
+ "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,53 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_017",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "12c57bbdf76f25217b4ebe7c622c4877a8082bf546f0cd3a32d328ce6bd11349",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮射手放技能时的5秒自缚，要经过技能前摇才挂上。",
+      "subject": "匪帮射手技能附带的自缚",
+      "condition": "匪帮射手释放技能时",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "然后的话会因为五秒的自负",
+          "t_start": 4994,
+          "t_end": 5000
+        },
+        {
+          "text": "自负同样也是通过前摇打出来的",
+          "t_start": 5007,
+          "t_end": 5037
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "说起来这次还真的 这次打合约不是这次准备合约 还真的看到了有自负的怪匪帮射手",
+          "t_start": 4632,
+          "t_end": 4654
+        },
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "啊是射手五秒自负",
+          "t_start": 4661,
+          "t_end": 4670
+        }
+      ],
+      "reason": "「自负」是「自缚」的误识：PRTS 页面写匪帮射手的技能会获得5秒自缚，10月31日的录播也点名匪帮射手有5秒自缚。页面没有说自缚什么时候挂上，主播实测是经前摇打出来的。",
+      "limitations": [
+        "前摇的帧数见同批 008/c01，这段没有单独量自缚挂上的帧。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

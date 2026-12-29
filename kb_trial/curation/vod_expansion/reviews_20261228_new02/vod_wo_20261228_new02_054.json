@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20261228_new02_054",
+ "stem": "BV1mmxc6JE53_p2_43160375191",
+ "batch": "20261228_new02",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2026-12-28T23:43:37Z",
+ "source_sha256": "4bc9507f9d79b42654f4ef4cab604603f9a9e627c66dda55bc3b325d887e305c",
+ "verdict": "pending",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播在防御力加30%的条件下打伤害核对，确认被测的减防御效果是直接加算。",
+   "verdict": "pending",
+   "reason": "被测的减防御是谁的效果，原文没有点名，只能从前后顺序猜是“桥夹”克里夫命中前减防御；中间念的几个伤害数（1114、1431、1181）也没说各自对应什么。缺：减防御的来源，以及每个读数对应的情况。"
+  }
+ ],
+ "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_034",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p2_43160375191",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "2024f194a8cef2bb662fbe94969a7c5938fe4caef18aad57d84fafaddda8f147",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "匪帮轰击者每五秒失去一点能量，能量为30；基础只有200防御，加成后为1400、2800防御。",
+      "verdict": "reject",
+      "reason": "能量上限30、每5秒失去1点、基础防御200都在 PRTS 页面上；1400、2800由同批 026/c01 的规则直接算出，已写进它的限制。"
+    }
+  ],
+  "review_note": "无保留；c01 reject"
+}

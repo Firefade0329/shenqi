@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_008",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "f9709b8d5a70a036b2f0564cf5591baa210cb8a8fdb7a772347e8a08a8180265",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "匪帮射手的技能从索敌到挂上Buff有8到9帧前摇，会波动一帧：第6帧索敌，第14帧挂上Buff，有时晚一帧。",
+      "subject": "匪帮射手的技能前摇",
+      "condition": "第5帧出生；帧号是一秒之内的第几帧，从0数起",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "六帧索敌14帧的上Buff",
+          "t_start": 2378,
+          "t_end": 2387
+        },
+        {
+          "text": "但是像这两个就延迟了一帧 有前摇波动的影响 所以是8~9帧",
+          "t_start": 2415,
+          "t_end": 2473
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "匪帮射手",
+          "t_start": 1768,
+          "t_end": 1772
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "射手",
+          "t_start": 2478,
+          "t_end": 2562
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "他的前摇略带概率",
+          "t_start": 5712,
+          "t_end": 5719
+        },
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "同帧操作不同结果戏",
+          "t_start": 5733,
+          "t_end": 5817
+        }
+      ],
+      "reason": "索敌帧和挂Buff的帧都是逐帧读出来的，6到14正好8帧，晚一帧就是9帧，主播同场后面又说它的前摇带概率、同样操作可能结果不同。库内没有这个敌人的帧数。",
+      "limitations": [
+        "8帧和9帧各占多少概率没有测。",
+        "匪帮射手头目没有单独测。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留"
+}

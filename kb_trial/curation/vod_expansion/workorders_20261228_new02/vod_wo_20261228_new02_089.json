@@ -1,0 +1,150 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_089",
+  "batch": "20261228_new02",
+  "stem": "BV1zTxi6eETX_p1_43186586537",
+  "bvid": "BV1zTxi6eETX",
+  "recorded_at": "2026-10-30",
+  "parent_idx": 25,
+  "parent_topic": "锹甲六秒内四枪都减防御",
+  "chapter": {
+    "title": "废热喷口对桥夹的减攻减防、是否叠加，桥夹连发减防御",
+    "kind": "lecture",
+    "start": 5035,
+    "end": 6514
+  },
+  "window": {
+    "start": 6085,
+    "end": 6544
+  },
+  "source_file": "transcripts_txt/BV1zTxi6eETX_p1_43186586537.txt",
+  "candidates": [
+    {
+      "local_id": "c01",
+      "atom_id": "BV1zTxi6eETX_p1_43186586537:p25:a0:35676b05",
+      "proposition": "测试中锹甲（敌人）技能的四枪都落在六秒钟之内，四枪都减防御。",
+      "claim_type": "observation",
+      "category": "状态效果",
+      "conditions": [
+        "单次测试；主播前一句说「只是时间恰好比较短」",
+        "六秒对应锹甲减防御的持续时间"
+      ],
+      "applies_to": "锹甲（敌人）的技能",
+      "parameters": [
+        {
+          "name": "时间范围",
+          "value_raw": "六",
+          "value_norm": "6",
+          "unit": "秒",
+          "source_span": "六秒钟之内了 这四枪都是减防御"
+        },
+        {
+          "name": "枪数",
+          "value_raw": "四",
+          "value_norm": "4",
+          "unit": "无",
+          "source_span": "六秒钟之内了 这四枪都是减防御"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 6183,
+          "end": 6197,
+          "quote": "六秒钟之内了 这四枪都是减防御"
+        }
+      ]
+    }
+  ],
+  "transcript_window": [
+    {
+      "t": 6088,
+      "time": "01:41:28",
+      "text": "525"
+    },
+    {
+      "t": 6093,
+      "time": "01:41:33",
+      "text": "Why not"
+    },
+    {
+      "t": 6105,
+      "time": "01:41:45",
+      "text": "你倒是打呀"
+    },
+    {
+      "t": 6108,
+      "time": "01:41:48",
+      "text": "不对 你不打的吗 那怎么推着他 让他打"
+    },
+    {
+      "t": 6149,
+      "time": "01:42:29",
+      "text": "Very very careful"
+    },
+    {
+      "t": 6163,
+      "time": "01:42:43",
+      "text": "402"
+    },
+    {
+      "t": 6178,
+      "time": "01:42:58",
+      "text": "哦只是时间恰好比较短"
+    },
+    {
+      "t": 6183,
+      "time": "01:43:03",
+      "text": "六秒钟之内了 这四枪都是减防御"
+    },
+    {
+      "t": 6197,
+      "time": "01:43:17",
+      "text": "3664"
+    },
+    {
+      "t": 6203,
+      "time": "01:43:23",
+      "text": "3666"
+    },
+    {
+      "t": 6214,
+      "time": "01:43:34",
+      "text": "Very very carefully"
+    },
+    {
+      "t": 6318,
+      "time": "01:45:18",
+      "text": "Very very careful"
+    },
+    {
+      "t": 6384,
+      "time": "01:46:24",
+      "text": "Very very careful"
+    },
+    {
+      "t": 6487,
+      "time": "01:48:07",
+      "text": "Very very carefully"
+    },
+    {
+      "t": 6514,
+      "time": "01:48:34",
+      "text": "直接加直接乘 最终加 最终成"
+    },
+    {
+      "t": 6527,
+      "time": "01:48:47",
+      "text": "说起来这个是什么呢"
+    },
+    {
+      "t": 6532,
+      "time": "01:48:52",
+      "text": "这些加成是直接乘还是最终成"
+    },
+    {
+      "t": 6539,
+      "time": "01:48:59",
+      "text": "如果是直接乘的话 就可以用它来测他"
+    }
+  ],
+  "source_sha256": "f7ff4100214b201dec9c56b7f8a8c2ec9126635a5c384fd74dfbe1d94ae40d4a"
+}

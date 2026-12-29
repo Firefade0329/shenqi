@@ -1,0 +1,75 @@
+{
+  "workorder_id": "vod_wo_20261228_new02_004",
+  "batch": "20261228_new02",
+  "stem": "BV1mmxc6JE53_p1_43157882264",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-28T23:44:22Z",
+  "source_sha256": "06b08ab19215f53716723058d8a912c8065de3b30ff2ff46b7ce77623fc5a37b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "予愿安洁莉娜的三技能算再部署，会清掉她身上的Buff。",
+      "subject": "予愿安洁莉娜的三技能",
+      "condition": "予愿安洁莉娜用三技能再部署时",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "三技能的话是再部署再部署 当时还是要清Buff的",
+          "t_start": 1733,
+          "t_end": 1748
+        },
+        {
+          "text": "就是再部署 再部署就是再部署",
+          "t_start": 1748,
+          "t_end": 1757
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1mmxc6JE53_p1_43157882264",
+          "text": "三技能的话再部署会没",
+          "t_start": 1641,
+          "t_end": 1650
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "text": "那他只要雨愿安吉丽丽娜在场场上所有 都处于起飞状态的干员都能获得攻击力提升 这个技能杨杰额 杰哥的天赋没有沉默",
+          "t_start": 7669,
+          "t_end": 7685
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "text": "这个是和游戏同款的弹道技效果 先发射一个弹道过来",
+          "t_start": 7571,
+          "t_end": 7580
+        },
+        {
+          "stem": "BV1LU3u6DExt_p1_40291598797",
+          "text": "然后再部署与安洁莉娜的攻击范围 还会随着飞行位置而切换",
+          "t_start": 7580,
+          "t_end": 7587
+        }
+      ],
+      "reason": "主播先说二技能不该丢效果，再说三技能是再部署、要清Buff，并强调就是再部署、不能说「算作」。「杰哥」是予愿安洁莉娜的昵称：同段说的二技能飞行、三技能换位置，与 PRTS 页面上予愿安洁莉娜的二技能滑翔、三技能移动到目标敌人所在格一致。库内 qq_expansion:w001543:c01 只有通用的「移动的本质是再部署」，没有点名这个技能，也没讲清Buff。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "主播说有干员再部署时会保留自己的Buff，举例的昵称「饼干」没有核到官方名。",
+        "哪些Buff会被清、换格后能不能重新获得，没有逐个说明。",
+        "三技能会让她换到别的格子，这是 PRTS 页面技能说明的内容，主播原话只说三技能是再部署。",
+        "库内 qq_expansion:w002005:c02 说再部署和清Buff是两个不同的事件，再部署丢的Buff没有结城理切换替身时那么多；那条比较的是两种事件丢Buff的多少，本条只说予愿安洁莉娜三技能换格时按再部署处理、Buff会没，没有说和结城理丢得一样多。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "再部署一般会清除Buff，“饼干”（原文称呼）是例外，会保留自己的Buff。",
+      "verdict": "pending",
+      "reason": "「饼干」是哪位干员没有核到官方名（其他录播里也只有昵称），缺主体；「再部署一般清Buff」这一半已写进本单 c01 的语境。"
+    }
+  ],
+  "review_note": "1 条保留；c02 pending"
+}
