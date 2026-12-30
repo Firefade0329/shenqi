@@ -1,0 +1,5590 @@
+{
+ "schema_version": "card-revisions-1.0",
+ "batch": "20261230_vod_batch1b_2_3a",
+ "date": "2026-12-30",
+ "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+ "approved_at": "2026-12-30",
+ "models": {
+  "draft": "claude-opus-5-6",
+  "check": "claude-opus-5-6"
+ },
+ "note": "逐张回看早期旧卡片（vod_b1、vod_b2）的第三份：第 1 批剩下 17 张、第 2 批 69 张、第 3 批前 43 张，另加 9 张零散待改的。只依据录播逐字稿和库内已有引文改正，原有引文不动，需要时补引同场或同一主播的原话；起草和复核由不同的代理完成，复核方看不到起草理由。同时给说法重复的卡片加上重复标注，只标不删。用到网页资料的地方在原因里注明。未核听原片，未做游戏内实测。",
+ "revisions": [
+  {
+   "id": "B074-imbalance-speed-separate#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "B074-imbalance-speed-separate#r0",
+       "fc1:位移-31-2#r3"
+      ],
+      "best": "B074-imbalance-speed-separate#r0",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第26组）：同一段话的同一流程：失衡时推拉修正失衡速度，退出后清零并恢复寻路计算。第1张还写明两种速度不同、失衡时不算寻路速度。"
+  },
+  {
+   "id": "B093-halo-needs-collider#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001064:c01",
+       "B093-halo-needs-collider#r0"
+      ],
+      "best": "qq_expansion:w001064:c01",
+      "relation": "contains",
+      "extra": "普通光环的流程：碰撞箱检测到范围内有单位后给其上buff；全图光环本身没有碰撞箱"
+     }
+    }
+   ],
+   "reason": "重复标注（第27组）：都在讲普通光环靠碰撞生效、全图光环直接索敌。群聊那张另写明部署时直接创建并挂给全场敌人，更全。"
+  },
+  {
+   "id": "fc1:伤害结算-0-9#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-0-9#r1",
+       "fc1:伤害结算-13-0#r1"
+      ],
+      "best": "fc1:伤害结算-0-9#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第8组）：第1、3张都说伤判是在伤害结算中改写伤害的环节，第1张多了“在抗性结算之后”的顺序。第2张说的是伤判用来算增伤和减伤，是另一个结论。"
+  },
+  {
+   "id": "fc1:伤害结算-12-20#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-12-20#r1",
+       "fc1:伤害结算-12-20#r2",
+       "qq_expansion:w001689:c02"
+      ],
+      "best": "qq_expansion:w001689:c02",
+      "relation": "contains",
+      "extra": "判定单位是同一套攻击能力"
+     }
+    }
+   ],
+   "reason": "重复标注（第9组）：都说一次攻击能力里的多段连击共用一次命中率判定。第3张写明首段判定、后续继承，命中与不命中都能推出。"
+  },
+  {
+   "id": "fc1:伤害结算-12-20#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-12-20#r1",
+       "fc1:伤害结算-12-20#r2",
+       "qq_expansion:w001689:c02"
+      ],
+      "best": "qq_expansion:w001689:c02",
+      "relation": "contains",
+      "extra": "不命中时该攻击能力下的所有伤害都落空，例如四连击四下全不中"
+     }
+    }
+   ],
+   "reason": "重复标注（第9组）：都说一次攻击能力里的多段连击共用一次命中率判定。第3张写明首段判定、后续继承，命中与不命中都能推出。"
+  },
+  {
+   "id": "fc1:伤害结算-12-9#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-12-9#r0",
+       "fc1:伤害结算-12-9#r1"
+      ],
+      "best": "fc1:伤害结算-12-9#r0",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第28组）：同一段话：真无弹道推命中帧无位移，代理与否都一样。第1张条件里已写“有无代理都一样”，完整包含第2张。"
+  },
+  {
+   "id": "fc1:伤害结算-12-9#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-12-9#r0",
+       "fc1:伤害结算-12-9#r1"
+      ],
+      "best": "fc1:伤害结算-12-9#r0",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第28组）：同一段话：真无弹道推命中帧无位移，代理与否都一样。第1张条件里已写“有无代理都一样”，完整包含第2张。"
+  },
+  {
+   "id": "fc1:伤害结算-13-0#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-0-9#r1",
+       "fc1:伤害结算-13-0#r1"
+      ],
+      "best": "fc1:伤害结算-0-9#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第8组）：第1、3张都说伤判是在伤害结算中改写伤害的环节，第1张多了“在抗性结算之后”的顺序。第2张说的是伤判用来算增伤和减伤，是另一个结论。"
+  },
+  {
+   "id": "fc1:伤害结算-16-15#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-16-15#r0",
+       "fc1:伤害结算-16-15#r1",
+       "fc1:伤害结算-16-15#r2"
+      ],
+      "best": "fc1:伤害结算-16-15#r1",
+      "relation": "contains",
+      "extra": "读取的是敌人身上记录自身坐标的参数；PRTS写的每两帧判断一次没有错"
+     }
+    }
+   ],
+   "reason": "重复标注（第10组）：三张都是夜魔二技能的同一条机制：移动距离每五帧才更新，所以检测再频繁，每次伤害对应的都是五帧的位移。第2张同时写了两帧检测、五帧更新和4~6帧的实际间隔。"
+  },
+  {
+   "id": "fc1:伤害结算-16-15#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-16-15#r0",
+       "fc1:伤害结算-16-15#r1",
+       "fc1:伤害结算-16-15#r2"
+      ],
+      "best": "fc1:伤害结算-16-15#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第10组）：三张都是夜魔二技能的同一条机制：移动距离每五帧才更新，所以检测再频繁，每次伤害对应的都是五帧的位移。第2张同时写了两帧检测、五帧更新和4~6帧的实际间隔。"
+  },
+  {
+   "id": "fc1:伤害结算-16-15#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-16-15#r0",
+       "fc1:伤害结算-16-15#r1",
+       "fc1:伤害结算-16-15#r2"
+      ],
+      "best": "fc1:伤害结算-16-15#r1",
+      "relation": "contains",
+      "extra": "换成三帧检测，读到的也仍是五帧更新的距离"
+     }
+    }
+   ],
+   "reason": "重复标注（第10组）：三张都是夜魔二技能的同一条机制：移动距离每五帧才更新，所以检测再频繁，每次伤害对应的都是五帧的位移。第2张同时写了两帧检测、五帧更新和4~6帧的实际间隔。"
+  },
+  {
+   "id": "fc1:伤害结算-4-4#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-4-4#r0",
+       "fc1:索敌-16-10#r3"
+      ],
+      "best": "fc1:伤害结算-4-4#r0",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第29组）：都是说出伤时机由动画播到特定事件时的通知决定；第1张把“动画事件→通知逻辑帧→出伤”写全了。"
+  },
+  {
+   "id": "fc1:位移-1-0#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-0#r1",
+       "fc1:位移-1-5#r2"
+      ],
+      "best": "fc1:位移-1-0#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第30组）：同一场里对阻挡偏移的同一描述：按规定落点强制移动。第1张还写出被拉回的表现。"
+  },
+  {
+   "id": "fc1:位移-1-5#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-3#r3",
+       "fc1:位移-1-5#r1"
+      ],
+      "best": "fc1:位移-22-3#r3",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第32组）：都是四种移动里对寻路的定义；第2张多出加速度和逐帧改写坐标，“寻路状态机”与“移动状态机”是同一处的不同叫法。"
+  },
+  {
+   "id": "fc1:位移-1-5#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-0#r1",
+       "fc1:位移-1-5#r2"
+      ],
+      "best": "fc1:位移-1-0#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第30组）：同一场里对阻挡偏移的同一描述：按规定落点强制移动。第1张还写出被拉回的表现。"
+  },
+  {
+   "id": "fc1:位移-1-5#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-3#r4",
+       "fc1:位移-1-5#r3"
+      ],
+      "best": "fc1:位移-22-3#r4",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第33组）：两场对失衡的定义一致：失衡状态机下按物理速度移动。"
+  },
+  {
+   "id": "fc1:位移-1-5#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-5#r4",
+       "fc1:位移-1-5#r5",
+       "fc1:位移-22-3#r2",
+       "fc1:寻路-21-10#r2"
+      ],
+      "best": "fc1:位移-22-3#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第3组）：都是“传送=直接把坐标改写到指定位置”。原文里“瞬移直接改写坐标”紧接在传送之后，是在解释传送，不是另一类移动。"
+  },
+  {
+   "id": "fc1:位移-1-5#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-5#r4",
+       "fc1:位移-1-5#r5",
+       "fc1:位移-22-3#r2",
+       "fc1:寻路-21-10#r2"
+      ],
+      "best": "fc1:位移-22-3#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第3组）：都是“传送=直接把坐标改写到指定位置”。原文里“瞬移直接改写坐标”紧接在传送之后，是在解释传送，不是另一类移动。"
+  },
+  {
+   "id": "fc1:位移-10-1#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r2",
+       "fc1:位移-10-1#r5",
+       "fc1:位移-13-2#r1",
+       "fc1:位移-31-2#r0",
+       "fc1:位移-31-2#r1"
+      ],
+      "best": "fc1:位移-10-1#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第1组）：都在说失衡（推拉）速度与寻路速度是两套独立的速度。第2张写明互不干扰、在对方状态也不运算，其余只是换说法区分。"
+  },
+  {
+   "id": "fc1:位移-10-1#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r3",
+       "fc1:位移-31-2#r2"
+      ],
+      "best": "fc1:位移-10-1#r3",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第11组）：“只运算推拉速度”就等于“不计算寻路速度”。第2张说寻路速度的数值不会被改写（会保留），是另一个结论。"
+  },
+  {
+   "id": "fc1:位移-10-1#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r2",
+       "fc1:位移-10-1#r5",
+       "fc1:位移-13-2#r1",
+       "fc1:位移-31-2#r0",
+       "fc1:位移-31-2#r1"
+      ],
+      "best": "fc1:位移-10-1#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第1组）：都在说失衡（推拉）速度与寻路速度是两套独立的速度。第2张写明互不干扰、在对方状态也不运算，其余只是换说法区分。"
+  },
+  {
+   "id": "fc1:位移-13-2#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r2",
+       "fc1:位移-10-1#r5",
+       "fc1:位移-13-2#r1",
+       "fc1:位移-31-2#r0",
+       "fc1:位移-31-2#r1"
+      ],
+      "best": "fc1:位移-10-1#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第1组）：都在说失衡（推拉）速度与寻路速度是两套独立的速度。第2张写明互不干扰、在对方状态也不运算，其余只是换说法区分。"
+  },
+  {
+   "id": "fc1:位移-2-4#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r2",
+       "fc1:位移-2-4#r1"
+      ],
+      "best": "fc1:位移-2-4#r2",
+      "relation": "contains",
+      "extra": "点明改写的源头不是实际速度，也不是直接改加速度"
+     }
+    }
+   ],
+   "reason": "重复标注（第36组）：紧接着的两句话，同一条因果链。第2张写全了目标速度→加速度→实际速度。"
+  },
+  {
+   "id": "fc1:位移-2-4#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r2",
+       "fc1:位移-2-4#r1"
+      ],
+      "best": "fc1:位移-2-4#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第36组）：紧接着的两句话，同一条因果链。第2张写全了目标速度→加速度→实际速度。"
+  },
+  {
+   "id": "fc1:位移-2-4#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r3",
+       "fc1:位移-2-4#r4",
+       "fc1:位移-29-10#r4",
+       "fc1:寻路-8-5#r4"
+      ],
+      "best": "fc1:位移-29-10#r4",
+      "relation": "contains",
+      "extra": "强调不是“速度为零”的状态"
+     }
+    }
+   ],
+   "reason": "重复标注（第2组）：第1、2、3、5张都是“停驻把目标速度变零、实际速度逐帧刹到零”，第3张两半都写到。第4张还覆盖寻路断绝，对象更宽，单列。"
+  },
+  {
+   "id": "fc1:位移-2-4#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r3",
+       "fc1:位移-2-4#r4",
+       "fc1:位移-29-10#r4",
+       "fc1:寻路-8-5#r4"
+      ],
+      "best": "fc1:位移-29-10#r4",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第2组）：第1、2、3、5张都是“停驻把目标速度变零、实际速度逐帧刹到零”，第3张两半都写到。第4张还覆盖寻路断绝，对象更宽，单列。"
+  },
+  {
+   "id": "fc1:位移-22-3#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-5#r4",
+       "fc1:位移-1-5#r5",
+       "fc1:位移-22-3#r2",
+       "fc1:寻路-21-10#r2"
+      ],
+      "best": "fc1:位移-22-3#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第3组）：都是“传送=直接把坐标改写到指定位置”。原文里“瞬移直接改写坐标”紧接在传送之后，是在解释传送，不是另一类移动。"
+  },
+  {
+   "id": "fc1:位移-22-3#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-3#r3",
+       "fc1:位移-1-5#r1"
+      ],
+      "best": "fc1:位移-22-3#r3",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第32组）：都是四种移动里对寻路的定义；第2张多出加速度和逐帧改写坐标，“寻路状态机”与“移动状态机”是同一处的不同叫法。"
+  },
+  {
+   "id": "fc1:位移-22-3#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-3#r4",
+       "fc1:位移-1-5#r3"
+      ],
+      "best": "fc1:位移-22-3#r4",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第33组）：两场对失衡的定义一致：失衡状态机下按物理速度移动。"
+  },
+  {
+   "id": "fc1:位移-22-4#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-4#r1",
+       "fc1:寻路-8-5#r0"
+      ],
+      "best": "fc1:位移-22-4#r1",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第37组）：两场同一句话，只差“过程中”与“状态下”。"
+  },
+  {
+   "id": "fc1:位移-29-10#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r3",
+       "fc1:位移-2-4#r4",
+       "fc1:位移-29-10#r4",
+       "fc1:寻路-8-5#r4"
+      ],
+      "best": "fc1:位移-29-10#r4",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第2组）：第1、2、3、5张都是“停驻把目标速度变零、实际速度逐帧刹到零”，第3张两半都写到。第4张还覆盖寻路断绝，对象更宽，单列。"
+  },
+  {
+   "id": "fc1:位移-29-10#r6",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-29-10#r6",
+       "qq_expansion:w001102:c03"
+      ],
+      "best": "fc1:位移-29-10#r6",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第38组）：群聊那句是在回答“停顿是不是不需要减速过程”，与第1张“移速变低时立刻降下去、不走逐帧加速度”是同一件事；第1张前提和原因都更清楚。"
+  },
+  {
+   "id": "fc1:位移-30-5#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-30-7#r2",
+       "fc1:位移-30-5#r2"
+      ],
+      "best": "fc1:位移-30-7#r2",
+      "relation": "contains",
+      "extra": "强调方向基准不是地块与怪的连线"
+     }
+    }
+   ],
+   "reason": "重复标注（第40组）：同一段讲解里对同一方向规则的两次说明；第2张写了自身在可通行地块的前提、周围八格和移动结果。"
+  },
+  {
+   "id": "fc1:位移-30-7#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-30-7#r2",
+       "fc1:位移-30-5#r2"
+      ],
+      "best": "fc1:位移-30-7#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第40组）：同一段讲解里对同一方向规则的两次说明；第2张写了自身在可通行地块的前提、周围八格和移动结果。"
+  },
+  {
+   "id": "fc1:位移-31-2#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r2",
+       "fc1:位移-10-1#r5",
+       "fc1:位移-13-2#r1",
+       "fc1:位移-31-2#r0",
+       "fc1:位移-31-2#r1"
+      ],
+      "best": "fc1:位移-10-1#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第1组）：都在说失衡（推拉）速度与寻路速度是两套独立的速度。第2张写明互不干扰、在对方状态也不运算，其余只是换说法区分。"
+  },
+  {
+   "id": "fc1:位移-31-2#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r2",
+       "fc1:位移-10-1#r5",
+       "fc1:位移-13-2#r1",
+       "fc1:位移-31-2#r0",
+       "fc1:位移-31-2#r1"
+      ],
+      "best": "fc1:位移-10-1#r5",
+      "relation": "contains",
+      "extra": "两种速度不会相加"
+     }
+    }
+   ],
+   "reason": "重复标注（第1组）：都在说失衡（推拉）速度与寻路速度是两套独立的速度。第2张写明互不干扰、在对方状态也不运算，其余只是换说法区分。"
+  },
+  {
+   "id": "fc1:位移-31-2#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r3",
+       "fc1:位移-31-2#r2"
+      ],
+      "best": "fc1:位移-10-1#r3",
+      "relation": "contains",
+      "extra": "直接点明寻路速度完全不计算"
+     }
+    }
+   ],
+   "reason": "重复标注（第11组）：“只运算推拉速度”就等于“不计算寻路速度”。第2张说寻路速度的数值不会被改写（会保留），是另一个结论。"
+  },
+  {
+   "id": "fc1:位移-31-2#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "B074-imbalance-speed-separate#r0",
+       "fc1:位移-31-2#r3"
+      ],
+      "best": "B074-imbalance-speed-separate#r0",
+      "relation": "contains",
+      "extra": "切入失衡时调用失衡状态应有的速度"
+     }
+    }
+   ],
+   "reason": "重复标注（第26组）：同一段话的同一流程：失衡时推拉修正失衡速度，退出后清零并恢复寻路计算。第1张还写明两种速度不同、失衡时不算寻路速度。"
+  },
+  {
+   "id": "fc1:其他-9-1#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001018:c01",
+       "fc1:其他-9-1#r5"
+      ],
+      "best": "qq_expansion:w001018:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第43组）：都是格判的定义；群聊那张写明判断的是敌人坐标落在哪个格子。"
+  },
+  {
+   "id": "fc1:寻路-14-16#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-15-4#r3",
+       "fc1:寻路-14-16#r5"
+      ],
+      "best": "fc1:寻路-15-4#r3",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第44组）：同一段讲解：缓慢移动由避障力的加速度驱动。第2张写明了寻路断绝和罚站两种前提。"
+  },
+  {
+   "id": "fc1:寻路-15-4#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-15-4#r3",
+       "fc1:寻路-14-16#r5"
+      ],
+      "best": "fc1:寻路-15-4#r3",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第44组）：同一段讲解：缓慢移动由避障力的加速度驱动。第2张写明了寻路断绝和罚站两种前提。"
+  },
+  {
+   "id": "fc1:寻路-16-2#r7",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-38-1#r2",
+       "fc1:寻路-16-2#r7"
+      ],
+      "best": "fc1:寻路-38-1#r2",
+      "relation": "contains",
+      "extra": "给出通式：两轴重叠深度为X、Y时，两个分量均为(X+Y)/2"
+     }
+    }
+   ],
+   "reason": "重复标注（第46组）：0.1与0.4得0.25就是(X+Y)/2，同一条权重规则；第2张还包含权重取重叠长度的总规则。"
+  },
+  {
+   "id": "fc1:寻路-16-3#r9",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-16-3#r9",
+       "fc1:寻路-38-6#r2"
+      ],
+      "best": "fc1:寻路-16-3#r9",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第47组）：都把避障力定性为横向远离障碍物的力；第1张多了“不是加速或减速”和移动时的前提。"
+  },
+  {
+   "id": "fc1:寻路-2-1#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-2-1#r1",
+       "fc1:寻路-2-1#r0"
+      ],
+      "best": "fc1:寻路-2-1#r1",
+      "relation": "contains",
+      "extra": "把这种偏移统称为出生偏移"
+     }
+    }
+   ],
+   "reason": "重复标注（第48组）：同一句话里的前后两半，说的是同一对偏移量参数；第2张写明影响实体坐标和光标坐标。"
+  },
+  {
+   "id": "fc1:寻路-2-1#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-2-1#r1",
+       "fc1:寻路-2-1#r0"
+      ],
+      "best": "fc1:寻路-2-1#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第48组）：同一句话里的前后两半，说的是同一对偏移量参数；第2张写明影响实体坐标和光标坐标。"
+  },
+  {
+   "id": "fc1:寻路-2-8#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-2-8#r2",
+       "qq_expansion:w000820:c01"
+      ],
+      "best": "fc1:寻路-2-8#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第49组）：都说罚站时目标速度（向量）为零；第1张写明是目标速度、是默认状态。"
+  },
+  {
+   "id": "fc1:寻路-21-1#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-21-1#r0",
+       "fc1:寻路-37-1#r5",
+       "fc1:寻路-37-2#r1"
+      ],
+      "best": "fc1:寻路-37-2#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第12组）：都说中断期间可以从寻路过程里剪掉、前后直接拼接。第3张把眩晕、阻挡、束缚都列全了。"
+  },
+  {
+   "id": "fc1:寻路-21-10#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-1-5#r4",
+       "fc1:位移-1-5#r5",
+       "fc1:位移-22-3#r2",
+       "fc1:寻路-21-10#r2"
+      ],
+      "best": "fc1:位移-22-3#r2",
+      "relation": "contains",
+      "extra": "传送机制没有别的特殊性"
+     }
+    }
+   ],
+   "reason": "重复标注（第3组）：都是“传送=直接把坐标改写到指定位置”。原文里“瞬移直接改写坐标”紧接在传送之后，是在解释传送，不是另一类移动。"
+  },
+  {
+   "id": "fc1:寻路-21-9#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-21-9#r1",
+       "fc1:寻路-21-9#r0"
+      ],
+      "best": "fc1:寻路-21-9#r1",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第51组）：两场原文都在讲：敌人属于哪一格就用哪一格的寻路方向，一切格就换向。“以格为单位”和“遵从格判”是同一条；选写明按格判的那张。"
+  },
+  {
+   "id": "fc1:寻路-21-9#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-21-9#r1",
+       "fc1:寻路-21-9#r0"
+      ],
+      "best": "fc1:寻路-21-9#r1",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第51组）：两场原文都在讲：敌人属于哪一格就用哪一格的寻路方向，一切格就换向。“以格为单位”和“遵从格判”是同一条；选写明按格判的那张。"
+  },
+  {
+   "id": "fc1:寻路-27-4#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-27-4#r2",
+       "fc1:寻路-27-4#r0"
+      ],
+      "best": "fc1:寻路-27-4#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第52组）：同一算法的同一起始步骤：队列初始只有目标地块，也就是从目标地块开始。"
+  },
+  {
+   "id": "fc1:寻路-27-4#r12",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-27-4#r12",
+       "fc1:寻路-6-2#r0",
+       "fc1:寻路-6-2#r1"
+      ],
+      "best": "fc1:寻路-27-4#r12",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第13组）：都是路径点与寻路地图一一对应；第2、3张还出自同一句话。第1张说每个路径点各生成一张，原文也说明那是到达该点的地图。"
+  },
+  {
+   "id": "fc1:寻路-27-4#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-27-4#r2",
+       "fc1:寻路-27-4#r0"
+      ],
+      "best": "fc1:寻路-27-4#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第52组）：同一算法的同一起始步骤：队列初始只有目标地块，也就是从目标地块开始。"
+  },
+  {
+   "id": "fc1:寻路-37-1#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-37-1#r2",
+       "fc1:寻路-8-5#r2",
+       "qq_expansion:w001730:c02"
+      ],
+      "best": "qq_expansion:w001730:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第14组）：都说寻路速度只在寻路状态下更新。第3张同时写出“加速只在寻路中存在”和“只有寻路状态改写寻路速度”，边界最清楚。"
+  },
+  {
+   "id": "fc1:寻路-37-1#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-21-1#r0",
+       "fc1:寻路-37-1#r5",
+       "fc1:寻路-37-2#r1"
+      ],
+      "best": "fc1:寻路-37-2#r1",
+      "relation": "contains",
+      "extra": "效果与没有眩晕、没有束缚完全相同"
+     }
+    }
+   ],
+   "reason": "重复标注（第12组）：都说中断期间可以从寻路过程里剪掉、前后直接拼接。第3张把眩晕、阻挡、束缚都列全了。"
+  },
+  {
+   "id": "fc1:寻路-37-2#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-21-1#r0",
+       "fc1:寻路-37-1#r5",
+       "fc1:寻路-37-2#r1"
+      ],
+      "best": "fc1:寻路-37-2#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第12组）：都说中断期间可以从寻路过程里剪掉、前后直接拼接。第3张把眩晕、阻挡、束缚都列全了。"
+  },
+  {
+   "id": "fc1:寻路-38-1#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-38-1#r2",
+       "fc1:寻路-16-2#r7"
+      ],
+      "best": "fc1:寻路-38-1#r2",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第46组）：0.1与0.4得0.25就是(X+Y)/2，同一条权重规则；第2张还包含权重取重叠长度的总规则。"
+  },
+  {
+   "id": "fc1:寻路-38-6#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-16-3#r9",
+       "fc1:寻路-38-6#r2"
+      ],
+      "best": "fc1:寻路-16-3#r9",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第47组）：都把避障力定性为横向远离障碍物的力；第1张多了“不是加速或减速”和移动时的前提。"
+  },
+  {
+   "id": "fc1:寻路-6-2#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-27-4#r12",
+       "fc1:寻路-6-2#r0",
+       "fc1:寻路-6-2#r1"
+      ],
+      "best": "fc1:寻路-27-4#r12",
+      "relation": "contains",
+      "extra": "针对当前指定的路径点生成"
+     }
+    }
+   ],
+   "reason": "重复标注（第13组）：都是路径点与寻路地图一一对应；第2、3张还出自同一句话。第1张说每个路径点各生成一张，原文也说明那是到达该点的地图。"
+  },
+  {
+   "id": "fc1:寻路-6-2#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-27-4#r12",
+       "fc1:寻路-6-2#r0",
+       "fc1:寻路-6-2#r1"
+      ],
+      "best": "fc1:寻路-27-4#r12",
+      "relation": "contains",
+      "extra": "一张图只负责一个格子的路径点"
+     }
+    }
+   ],
+   "reason": "重复标注（第13组）：都是路径点与寻路地图一一对应；第2、3张还出自同一句话。第1张说每个路径点各生成一张，原文也说明那是到达该点的地图。"
+  },
+  {
+   "id": "fc1:寻路-8-5#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-4#r1",
+       "fc1:寻路-8-5#r0"
+      ],
+      "best": "fc1:位移-22-4#r1",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第37组）：两场同一句话，只差“过程中”与“状态下”。"
+  },
+  {
+   "id": "fc1:寻路-8-5#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-37-1#r2",
+       "fc1:寻路-8-5#r2",
+       "qq_expansion:w001730:c02"
+      ],
+      "best": "qq_expansion:w001730:c02",
+      "relation": "contains",
+      "extra": "减速和改变方向也在寻路环节处理"
+     }
+    }
+   ],
+   "reason": "重复标注（第14组）：都说寻路速度只在寻路状态下更新。第3张同时写出“加速只在寻路中存在”和“只有寻路状态改写寻路速度”，边界最清楚。"
+  },
+  {
+   "id": "fc1:寻路-8-5#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-2-4#r3",
+       "fc1:位移-2-4#r4",
+       "fc1:位移-29-10#r4",
+       "fc1:寻路-8-5#r4"
+      ],
+      "best": "fc1:位移-29-10#r4",
+      "relation": "contains",
+      "extra": "强调不是“速度为零”的状态"
+     }
+    }
+   ],
+   "reason": "重复标注（第2组）：第1、2、3、5张都是“停驻把目标速度变零、实际速度逐帧刹到零”，第3张两半都写到。第4张还覆盖寻路断绝，对象更宽，单列。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-13-9#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-13-9#r3",
+       "fc1:帧时序与计时器-13-9#r4",
+       "fc1:帧时序与计时器-13-9#r5"
+      ],
+      "best": "fc1:帧时序与计时器-13-9#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第15组）：三张出自同一段话，第3张已写全：攻击间隔和逻辑动画总长度稳定，只有出伤时间点会波动。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-13-9#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-13-9#r3",
+       "fc1:帧时序与计时器-13-9#r4",
+       "fc1:帧时序与计时器-13-9#r5"
+      ],
+      "best": "fc1:帧时序与计时器-13-9#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第15组）：三张出自同一段话，第3张已写全：攻击间隔和逻辑动画总长度稳定，只有出伤时间点会波动。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-13-9#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-13-9#r3",
+       "fc1:帧时序与计时器-13-9#r4",
+       "fc1:帧时序与计时器-13-9#r5"
+      ],
+      "best": "fc1:帧时序与计时器-13-9#r5",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第15组）：三张出自同一段话，第3张已写全：攻击间隔和逻辑动画总长度稳定，只有出伤时间点会波动。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-47-7#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-47-7#r0",
+       "fc1:帧时序与计时器-47-7#r1",
+       "qq_expansion:w000600:c01"
+      ],
+      "best": "fc1:帧时序与计时器-47-7#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第17组）：都说动画长度在抬手时定下，之后改攻速不影响这一次。第2张同时写了确定时点和加、减攻速两种情况。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-47-7#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-47-7#r0",
+       "fc1:帧时序与计时器-47-7#r1",
+       "qq_expansion:w000600:c01"
+      ],
+      "best": "fc1:帧时序与计时器-47-7#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第17组）：都说动画长度在抬手时定下，之后改攻速不影响这一次。第2张同时写了确定时点和加、减攻速两种情况。"
+  },
+  {
+   "id": "fc1:索敌-16-10#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-16-10#r0",
+       "qq_expansion:w000270:c03"
+      ],
+      "best": "qq_expansion:w000270:c03",
+      "relation": "contains",
+      "extra": "出弹道的时机同样叫事件帧"
+     }
+    }
+   ],
+   "reason": "重复标注（第19组）：第1、3张都在定义事件帧：前摇结束、出伤的那一帧。第3张还写了动画触发和前后摇的分界。第2张说的是事件之间的关系，单列。"
+  },
+  {
+   "id": "fc1:索敌-16-10#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-16-10#r1",
+       "fc1:索敌-26-2#r5",
+       "fc1:索敌-26-2#r6"
+      ],
+      "best": "fc1:索敌-16-10#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第20组）：都说前摇结束、将要出伤时检查目标是否死亡。第1张还包括目标丢失。"
+  },
+  {
+   "id": "fc1:索敌-16-10#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-4-4#r0",
+       "fc1:索敌-16-10#r3"
+      ],
+      "best": "fc1:伤害结算-4-4#r0",
+      "relation": "contains",
+      "extra": "把这一时机称作“事件帧”"
+     }
+    }
+   ],
+   "reason": "重复标注（第29组）：都是说出伤时机由动画播到特定事件时的通知决定；第1张把“动画事件→通知逻辑帧→出伤”写全了。"
+  },
+  {
+   "id": "fc1:索敌-20-14#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-20-14#r1",
+       "fc1:索敌-20-14#r3"
+      ],
+      "best": "fc1:索敌-20-14#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第6组）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "fc1:索敌-20-14#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-20-14#r1",
+       "fc1:索敌-20-14#r3"
+      ],
+      "best": "fc1:索敌-20-14#r1",
+      "relation": "contains",
+      "extra": "换成“近战攻击”来说"
+     }
+    }
+   ],
+   "reason": "重复标注（第6组）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "fc1:索敌-20-14#r6",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-20-14#r6",
+       "qq_expansion:w000433:c02"
+      ],
+      "best": "fc1:索敌-20-14#r6",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第6组）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "fc1:索敌-21-5#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-21-5#r4",
+       "fc1:索敌-21-5#r5",
+       "fc1:索敌-21-5#r8"
+      ],
+      "best": "fc1:索敌-21-5#r8",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第22组）：都说攻击冷却没转好就不索敌。第3张还写了目的：保证冷却一转好就立刻索敌抬手。"
+  },
+  {
+   "id": "fc1:索敌-21-5#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-21-5#r4",
+       "fc1:索敌-21-5#r5",
+       "fc1:索敌-21-5#r8"
+      ],
+      "best": "fc1:索敌-21-5#r8",
+      "relation": "contains",
+      "extra": "列为索敌的第二个条件"
+     }
+    }
+   ],
+   "reason": "重复标注（第22组）：都说攻击冷却没转好就不索敌。第3张还写了目的：保证冷却一转好就立刻索敌抬手。"
+  },
+  {
+   "id": "fc1:索敌-21-5#r8",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-21-5#r4",
+       "fc1:索敌-21-5#r5",
+       "fc1:索敌-21-5#r8"
+      ],
+      "best": "fc1:索敌-21-5#r8",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第22组）：都说攻击冷却没转好就不索敌。第3张还写了目的：保证冷却一转好就立刻索敌抬手。"
+  },
+  {
+   "id": "fc1:索敌-26-2#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-26-2#r1",
+       "fc1:索敌-26-2#r2"
+      ],
+      "best": "fc1:索敌-26-2#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第21组）：第2、3张都说没有锁定目标就无法抬手。第1张专讲索敌帧那一帧失败的结果，不限于干员，单列。"
+  },
+  {
+   "id": "fc1:索敌-26-2#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-26-2#r1",
+       "fc1:索敌-26-2#r2"
+      ],
+      "best": "fc1:索敌-26-2#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第21组）：第2、3张都说没有锁定目标就无法抬手。第1张专讲索敌帧那一帧失败的结果，不限于干员，单列。"
+  },
+  {
+   "id": "fc1:索敌-26-2#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-16-10#r1",
+       "fc1:索敌-26-2#r5",
+       "fc1:索敌-26-2#r6"
+      ],
+      "best": "fc1:索敌-16-10#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第20组）：都说前摇结束、将要出伤时检查目标是否死亡。第1张还包括目标丢失。"
+  },
+  {
+   "id": "fc1:索敌-26-2#r6",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-16-10#r1",
+       "fc1:索敌-26-2#r5",
+       "fc1:索敌-26-2#r6"
+      ],
+      "best": "fc1:索敌-16-10#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第20组）：都说前摇结束、将要出伤时检查目标是否死亡。第1张还包括目标丢失。"
+  },
+  {
+   "id": "qq_expansion:w000433:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-20-14#r6",
+       "qq_expansion:w000433:c02"
+      ],
+      "best": "fc1:索敌-20-14#r6",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第6组）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "qq_expansion:w000270:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-16-10#r0",
+       "qq_expansion:w000270:c03"
+      ],
+      "best": "qq_expansion:w000270:c03",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第19组）：第1、3张都在定义事件帧：前摇结束、出伤的那一帧。第3张还写了动画触发和前后摇的分界。第2张说的是事件之间的关系，单列。"
+  },
+  {
+   "id": "qq_expansion:w000247:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000247:c01",
+       "qq_expansion:w000274:c03"
+      ],
+      "best": "qq_expansion:w000247:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第5组）：第2、3张都说只有失衡状态机才启用物理刚体和物理速度。第1张的结论是寻路时可自由穿墙，第4张带有足球常态启用刚体的例外，与第2张的“只有”不完全相容，均单列。"
+  },
+  {
+   "id": "qq_expansion:w001064:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001064:c01",
+       "B093-halo-needs-collider#r0"
+      ],
+      "best": "qq_expansion:w001064:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第27组）：都在讲普通光环靠碰撞生效、全图光环直接索敌。群聊那张另写明部署时直接创建并挂给全场敌人，更全。"
+  },
+  {
+   "id": "qq_expansion:w001730:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-37-1#r2",
+       "fc1:寻路-8-5#r2",
+       "qq_expansion:w001730:c02"
+      ],
+      "best": "qq_expansion:w001730:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第14组）：都说寻路速度只在寻路状态下更新。第3张同时写出“加速只在寻路中存在”和“只有寻路状态改写寻路速度”，边界最清楚。"
+  },
+  {
+   "id": "qq_expansion:w000274:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000247:c01",
+       "qq_expansion:w000274:c03"
+      ],
+      "best": "qq_expansion:w000247:c01",
+      "relation": "contains",
+      "extra": "被推拉的位移属于失衡，与寻路不是一回事；物理速度也只在失衡时更新"
+     }
+    }
+   ],
+   "reason": "重复标注（第5组）：第2、3张都说只有失衡状态机才启用物理刚体和物理速度。第1张的结论是寻路时可自由穿墙，第4张带有足球常态启用刚体的例外，与第2张的“只有”不完全相容，均单列。"
+  },
+  {
+   "id": "qq_expansion:w000820:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-2-8#r2",
+       "qq_expansion:w000820:c01"
+      ],
+      "best": "fc1:寻路-2-8#r2",
+      "relation": "contains",
+      "extra": "用向量表述：目标向量为0向量"
+     }
+    }
+   ],
+   "reason": "重复标注（第49组）：都说罚站时目标速度（向量）为零；第1张写明是目标速度、是默认状态。"
+  },
+  {
+   "id": "qq_expansion:w000600:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:帧时序与计时器-47-7#r0",
+       "fc1:帧时序与计时器-47-7#r1",
+       "qq_expansion:w000600:c01"
+      ],
+      "best": "fc1:帧时序与计时器-47-7#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第17组）：都说动画长度在抬手时定下，之后改攻速不影响这一次。第2张同时写了确定时点和加、减攻速两种情况。"
+  },
+  {
+   "id": "qq_expansion:w001018:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001018:c01",
+       "fc1:其他-9-1#r5"
+      ],
+      "best": "qq_expansion:w001018:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第43组）：都是格判的定义；群聊那张写明判断的是敌人坐标落在哪个格子。"
+  },
+  {
+   "id": "qq_expansion:w001102:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-29-10#r6",
+       "qq_expansion:w001102:c03"
+      ],
+      "best": "fc1:位移-29-10#r6",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第38组）：群聊那句是在回答“停顿是不是不需要减速过程”，与第1张“移速变低时立刻降下去、不走逐帧加速度”是同一件事；第1张前提和原因都更清楚。"
+  },
+  {
+   "id": "qq_expansion:w000258:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000258:c03",
+       "qq_expansion:w000259:c01",
+       "qq_expansion:w000259:c02"
+      ],
+      "best": "qq_expansion:w000259:c02",
+      "relation": "contains",
+      "extra": "举例：判定为100%后吸血仍是100%，判定为116%后被反伤仍是116%"
+     }
+    }
+   ],
+   "reason": "重复标注（第23组）：都说主伤害的倍率先判定好，中间插入的附属事件改变生命比例也不会让它重算。第3张前提、原因和例子最全。"
+  },
+  {
+   "id": "qq_expansion:w000259:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000258:c03",
+       "qq_expansion:w000259:c01",
+       "qq_expansion:w000259:c02"
+      ],
+      "best": "qq_expansion:w000259:c02",
+      "relation": "contains",
+      "extra": "顺序是主伤害计算→附属事件→主伤害生效"
+     }
+    }
+   ],
+   "reason": "重复标注（第23组）：都说主伤害的倍率先判定好，中间插入的附属事件改变生命比例也不会让它重算。第3张前提、原因和例子最全。"
+  },
+  {
+   "id": "qq_expansion:w000259:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000258:c03",
+       "qq_expansion:w000259:c01",
+       "qq_expansion:w000259:c02"
+      ],
+      "best": "qq_expansion:w000259:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第23组）：都说主伤害的倍率先判定好，中间插入的附属事件改变生命比例也不会让它重算。第3张前提、原因和例子最全。"
+  },
+  {
+   "id": "qq_expansion:w001689:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-12-20#r1",
+       "fc1:伤害结算-12-20#r2",
+       "qq_expansion:w001689:c02"
+      ],
+      "best": "qq_expansion:w001689:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第9组）：都说一次攻击能力里的多段连击共用一次命中率判定。第3张写明首段判定、后续继承，命中与不命中都能推出。"
+  },
+  {
+   "id": "vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_025:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_284:c02",
+       "vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_025:c01"
+      ],
+      "best": "vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_025:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：改正后两张说的是同一条保底规则。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "底层出怪逻辑采用间隔制：规定上一波执行完到下一波出怪之间的间隔时间，而不是规定出怪所处的绝对时间点。",
+     "to": "关卡出怪安排的是间隔，不是固定的时间点。例如配置的是上一个兵团的怪全部出完后，再隔 5 秒开始下一个兵团，而不是规定它在第 105 秒开始。"
+    },
+    {
+     "field": "subject",
+     "from": "波次出怪调度",
+     "to": "关卡出怪的计时方式"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "同一波次内的兵团之间，关卡没有改动默认设置；波次之间默认还要等上一波次的怪死光"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 895,
+     "text": "这11个小队全出完了之后 是第一个兵团的完成时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 907,
+     "text": "再过五秒钟就是第二个兵团的开始时间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1069,
+     "text": "而是不是规定了这一波就应该在一个时间 比如说105秒出"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3058,
+     "text": "上一个兵团出完之后就直接出下一个兵团"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2983,
+     "text": "只要这一个波次的怪没有死光 下一个波次的怪就不会出生啊"
+    }
+   ],
+   "reason": "17:49 口头说「上一波」，但看的是兵团：14:55-15:07 说第一个兵团出完后再过五秒是第二个兵团。波次之间默认要等怪死光（49:43），兵团之间出完就接着出（50:58），原卡没分清。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_010:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_010:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_047:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_047:c01",
+      "relation": "contains",
+      "extra": "点明控制参数是 autoPreviewRoute"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都在说路线预演由前3秒、前2.7秒两段拼成，第2张多写了用途。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "同一兵团内按出怪配置先后出的怪；不含召唤出来的单位",
+     "to": "同一兵团内按出怪配置先后出的怪；召唤出来的单位不走出怪逻辑，不算在内"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+     "t": 3043,
+     "text": "召唤是直接就拉出来一条 他和这个出怪逻辑没有关系"
+    }
+   ],
+   "reason": "条件里排除召唤单位的说法原来没有引文，补上主播在 BV1GVeb6dEVw P3 50:43 的原话。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_036:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_036:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_037:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_036:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都在说兵团最后一个小队因合约 tag 没点全而被隐藏时，下一个兵团会提前出。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_037:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_036:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_037:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_036:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都在说兵团最后一个小队因合约 tag 没点全而被隐藏时，下一个兵团会提前出。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_047:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_010:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_047:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_047:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都在说路线预演由前3秒、前2.7秒两段拼成，第2张多写了用途。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_054:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "涤墨拥有出生状态机，其在出生/登场后会在原地停留一段时间而不移动。",
+     "to": "危机合约涤墨作战里，有些被印出来的敌人出场后会先在原地停一段时间再走，因为它们有出生状态机。"
+    },
+    {
+     "field": "subject",
+     "from": "涤墨",
+     "to": "涤墨作战中被印出来的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "涤墨进入出生状态机期间（出生/登场后）",
+     "to": "涤墨作战；敌人刚被印出来，出生状态机还没结束"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV14y8269EbS_p1_41164079923.txt",
+     "t": 1405,
+     "text": "这是危机合约涤墨作战的图"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3933,
+     "text": "那他这个也是印出来之后有一段时间没有走"
+    }
+   ],
+   "reason": "涤墨是危机合约的地图名，不是单位；62:29 起是在找哪些敌人有出生状态机，64:08「他们在这里半天不走道」说的是图里的敌人，65:33 又说「印出来之后有一段时间没有走」。主播没说是哪几种敌人。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_056:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "处于出生状态机期间的敌方单位没有干员落地时那样的落地隐身与部署保护，因此可在出生状态机期间被索敌能力锁定。",
+     "to": "敌人在出生状态机期间，没有干员落地时那样的部署保护（俗称落地隐），可以被一些索敌能力锁定。主播实测没见过例外，但不确定不同敌人会不会有差别。"
+    },
+    {
+     "field": "subject",
+     "from": "处于出生状态机期间的敌方单位",
+     "to": "处于出生状态机期间的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "敌方单位处于出生状态机期间",
+     "to": "敌人的出生状态机还没结束时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4189,
+     "text": "我不太确定是部分敌人的不同还是什么 反正从实测来讲 我没有见过有出生状态机的敌人 会有不可选中"
+    }
+   ],
+   "reason": "64:51 说的是没有部署保护、能被「一些」索敌能力锁到；69:49 主播承认不确定不同敌人有没有差别，只说实测没见过例外，原卡写成了通则，「落地隐身」也不是主播的叫法。PRTS「状态机」页写的是出生期间被大部分能力视为不可选中，主播看过后仍坚持实测结果。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_057:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌方单位在出生状态机期间尚未完成出生且没有部署保护，因此可被部分索敌能力锁定；若不能索敌，则龙门外环飞行兵无法在坠落前被浮空救下。",
+     "to": "敌人在出生状态机期间没有部署保护，我方可以锁定它。例如落到坑上的空降兵，出生状态机一结束就会坠落；能抢在坠落前把它浮空救下来，就是因为出生状态机期间锁得到它。这是主播实测的结论，没见过例外。"
+    },
+    {
+     "field": "subject",
+     "from": "敌方单位",
+     "to": "处于出生状态机期间的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "处于出生状态机期间，尚未完成出生且无部署保护",
+     "to": "敌人的出生状态机还没结束时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 3780,
+     "text": "空降兵之所以落地不可以立马进坑 就是因为初生状态机不会立刻切"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4189,
+     "text": "反正从实测来讲 我没有见过有出生状态机的敌人 会有不可选中"
+    }
+   ],
+   "reason": "66:10 的「飞行兵」就是 63:00 说的空降兵；「若不能索敌」没说清是谁索敌谁，66:23 说的是我方要锁得到它才能浮空救下。主播说是龙门外环，但 PRTS 的敌人表里龙门外环没有空降兵、龙门市区才有，应是口误，新结论不写图名。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_058:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "影子出现时即已进入可索敌状态，可以被锁定为攻击目标并被击杀。",
+     "to": "有出生状态机的敌人，从影子出现时起就能被我方锁定，必须锁定目标才能开的技能这时已经能开；敌人还在出生状态机里时，也可以被打死。这是主播实测的结论，没见过例外。"
+    },
+    {
+     "field": "subject",
+     "from": "影子",
+     "to": "有出生状态机的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "影子出现时",
+     "to": "敌人的影子已经出现，出生状态机还没结束"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 686,
+     "text": "这种必须锁定目标才能开的技能 就已经可以开了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4201,
+     "text": "他们真的能被打"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4189,
+     "text": "反正从实测来讲 我没有见过有出生状态机的敌人 会有不可选中"
+    }
+   ],
+   "reason": "67:13-67:32 看的是有出生状态机的敌人，能锁、能杀的是敌人，影子只是出场时间的标志；11:26 也说出影子那一帧，必须锁定目标才能开的技能就能开了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_059:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌人出生状态机结束后不会进入 default 状态，正常情况下会立刻切入 move 状态。",
+     "to": "敌人的出生状态机结束后会先进入 default 状态，正常情况下会立刻切入 move（移动）状态。"
+    },
+    {
+     "field": "subject",
+     "from": "敌人出生状态机",
+     "to": "敌人出生状态机结束后的状态切换"
+    },
+    {
+     "field": "condition",
+     "from": "敌人出生状态机结束后，且处于正常流程中",
+     "to": "敌人的出生状态机结束时，没有别的情况打断"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "reason": "69:24 是主播边读 PRTS 边质疑，69:33 读到「正常情况下会立刻切入move」就说「那没事了」，等于收回质疑；原卡把收回的话写成了「不会进入 default」。PRTS「状态机」页：出生结束后自动进入 DEFAULT，正常情况下立刻切入 MOVE。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "干员召唤物重构体没有 start 动画；其部署后出现两帧不可选中，原因是路标形态与通常形态之间的实体类型切换，而非 start 动画。因此重构体是 start 动画规则的特例。",
+     "to": "Mon3tr 的重构体是召唤物里的特例：主播认为它应该没有 start（出生）动画，也没有落地过程；部署后有两帧不可选中，是因为实体类型在切换，要从路标形态切到通常形态。"
+    },
+    {
+     "field": "subject",
+     "from": "干员召唤物重构体（路标形态/通常形态）",
+     "to": "Mon3tr 的重构体"
+    },
+    {
+     "field": "condition",
+     "from": "部署后开始阶段（start/落地阶段）",
+     "to": "手动部署重构体后的头两帧"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 3105,
+     "text": "部署后的两帧 即使是你自己的手操都点不到这个重构体"
+    }
+   ],
+   "reason": "72:27 主播说的是「应该是没有start动画」，原卡写成了定论；也没写明是 Mon3tr 的重构体（干员名据 BV14VZCB1EJR_p1 51:32 和 PRTS）。两帧不可选中的原因在 72:46 说得明确。「路标形态」用 PRTS 的写法。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "重构体存在“路标状态”与“通常形态”；实际上路标形态才是通常形态，而名为“通常形态”的形态是需要被切换过来的形态。",
+     "to": "Mon3tr 的重构体有两种形态：路标形态是它默认的形态；名叫「通常形态」的那种，反而要在手动部署两帧后才切换出来。"
+    },
+    {
+     "field": "subject",
+     "from": "重构体",
+     "to": "Mon3tr 的重构体的两种形态"
+    },
+    {
+     "field": "condition",
+     "from": "重构体存在时",
+     "to": "手动部署重构体时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4514,
+     "text": "所以这个路标形态才是它那个最正常的形态"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 3092,
+     "text": "M3跳下去之后留在高台上 这个就是道标形态"
+    }
+   ],
+   "reason": "「路标形态才是通常形态」把两个意思的「通常」混在一起，单独读不懂；73:03-75:14 的意思是路标形态是默认形态，叫「通常形态」的那个要切换才有。干员名据 BV14VZCB1EJR_p1 51:32 和 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "单位刚部署时无法被选中，部署后经过两帧才可以被选中。",
+     "to": "Mon3tr 的重构体刚部署的头两帧不可选中，连玩家自己都点不到它；过了两帧才可以选中。"
+    },
+    {
+     "field": "subject",
+     "from": "刚部署的单位",
+     "to": "Mon3tr 的重构体"
+    },
+    {
+     "field": "condition",
+     "from": "部署后的前两帧期间；两帧之后",
+     "to": "手动部署重构体后"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 3105,
+     "text": "部署后的两帧 即使是你自己的手操都点不到这个重构体"
+    }
+   ],
+   "reason": "72:09-74:45 演示的一直是 Mon3tr 的重构体，还说它是特例，原卡写成了所有刚部署的单位。BV14VZCB1EJR_p1 51:45 说这两帧连玩家自己都点不到。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "单位在部署后的前两帧处于路标形态，两帧之后切换成手动部署的通常形态。",
+     "to": "Mon3tr 的重构体手动部署后，头两帧处于路标形态，和 Mon3tr 跳下去后留在高台上的那个一样；两帧后切换成通常形态。"
+    },
+    {
+     "field": "subject",
+     "from": "刚部署的单位",
+     "to": "Mon3tr 的重构体"
+    },
+    {
+     "field": "condition",
+     "from": "部署后的前两帧期间；两帧之后",
+     "to": "手动部署重构体后"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4501,
+     "text": "他在前两帧的状态和这玩意是一样的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 3092,
+     "text": "M3跳下去之后留在高台上 这个就是道标形态"
+    }
+   ],
+   "reason": "73:17-75:14 说的是 Mon3tr 的重构体，原卡写成了所有刚部署的单位。75:01「和这玩意是一样的」指 Mon3tr 跳下去后留在高台上的路标（BV14VZCB1EJR_p1 51:32）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_063:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "传送带可以拉动处于隐匿状态的单位，即隐匿状态不会阻止传送带对该单位产生位移。",
+     "to": "珊比三技能的传送带能拉动隐匿的敌人，但传送带的伤害对隐匿的敌人不生效。"
+    },
+    {
+     "field": "subject",
+     "from": "传送带（地块位移机制）",
+     "to": "珊比三技能的传送带"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人处于隐匿状态，踩在传送带上"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4532,
+     "text": "但是那个伤害什么的都不生效"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 8040,
+     "text": "直接让你珊比可以拉到身上了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 8533,
+     "text": "对于隐匿的怪 他还打不了伤害"
+    }
+   ],
+   "reason": "75:27 是回答珊比传送带的问题，不是地图里的传送带地块；同场 75:32 和 BV1jd3m68E6f_p1 2:19:35-2:22:13 的实测都说能拉隐匿、但没有伤害。「三技能」据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_063:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "传送带不能无视『不可选中』判定本身，其能够穿透的不可选中类型仅为隐匿一种。",
+     "to": "珊比三技能的传送带拉敌人时，各种不可选中状态里只能无视隐匿；无敌的敌人就拉不动。"
+    },
+    {
+     "field": "subject",
+     "from": "传送带（地块判定机制）",
+     "to": "珊比三技能的传送带"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人处于不可选中状态，踩在传送带上"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 8369,
+     "text": "他不能选中无敌"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+     "t": 8375,
+     "text": "那就是单纯可以无视隐匿"
+    }
+   ],
+   "reason": "说的是珊比三技能的传送带，不是地块；BV1jd3m68E6f_p1 2:15:11 先猜能无视无敌，2:19:29 实测拉不了无敌的敌人，改口为只能无视隐匿。「三技能」据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_064:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地图周围一圈黑色高台属于高台地块，与图内 forbidden 地块一样不可通行，不能把这一圈黑色高台当作地图边界。",
+     "to": "地图外围常见的一圈黑色高台仍是图内的地块，不是地图边界；真正的边界在有格子和没有格子的地方之间。这圈黑色高台和图内的 forbidden 地块一样，不能部署，地面敌人不能通行，但飞行单位能进。"
+    },
+    {
+     "field": "subject",
+     "from": "地图周围一圈黑色高台（黑高台地块）",
+     "to": "地图外围的一圈黑色高台"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "日常图；外围那圈是黑色高台地块"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4608,
+     "text": "就是真正的地图边界是非格子"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4777,
+     "text": "日常图所说的不可通行都是fly only"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4788,
+     "text": "飞机能飞进去"
+    }
+   ],
+   "reason": "76:48-77:34 原意无误，但「不可通行」没说清：79:37-79:48 说日常图的不可通行都是 fly only，飞行单位能进。补上真正的边界在哪。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_065:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "forbidden 地块不可通行、不可部署，并且属于高地。",
+     "to": "forbidden 地块最典型的配置是：属于高地，不可部署，地面敌人不可通行，但飞行单位能进。地块的属性可以逐格改写，所以这只是常见情况。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "日常图；地块按常见写法配置"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4777,
+     "text": "日常图所说的不可通行都是fly only"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4788,
+     "text": "飞机能飞进去"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5439,
+     "text": "所有的属性都可以单独的独特的进行改写"
+    }
+   ],
+   "reason": "79:12 说的是「最典型」的配置；79:37-79:48 说日常图的不可通行只拦地面敌人，90:39 又说所有属性都能逐格改写，不能当成必然。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_070:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "「低地」「近战地块」「地面」「近战位」是同一地块属性的四种不同文案叫法，与「高台」「高地」合计两种分类交出六个名字，属于非术语化命名。",
+     "to": "干员技能文案里，同样是判断地块的高低地，就有六种叫法：「高台」「高地」都指高地；「低地」「近战地块」「地面」，还有帕拉斯三技能的「近战位」，都指低地。别的干员写「近战位」不一定是这个意思，例如迷迭香的要按部署位理解，光看文案分不出来。"
+    },
+    {
+     "field": "subject",
+     "from": "《明日方舟》地块属性的文案命名",
+     "to": "干员技能文案对高低地的叫法"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "技能判断的是地块的高低地时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5591,
+     "text": "帕拉斯和迷迭香都使用了近战位"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5621,
+     "text": "也只能从迷迭香和温迪S魔都 与部署紧密相关来思考"
+    }
+   ],
+   "reason": "81:36-82:54 的六个名字数得对，但原卡会让人以为「近战位」总是指低地；93:11-93:41 说帕拉斯和迷迭香都写「近战位」，光看文案分不出，迷迭香的要从部署去理解。「三技能」据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_071:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在未许之地中，低地在视觉上比高地高两个头，也就是视觉上较矮的地块是高地、较高的地块是低地。",
+     "to": "未许之地里，有的低地看起来比高地还高两个头。看着比较低的就是低地，这个经验在未许之地不太成立，不能凭外观高矮判断高低地。"
+    },
+    {
+     "field": "condition",
+     "from": "在未许之地地图中",
+     "to": "在未许之地地图中，凭外观判断高低地时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4991,
+     "text": "但是从未许之地的时候就不太成立了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 68,
+     "text": "未许之地可以比地面低两个头的高台"
+    }
+   ],
+   "reason": "85:39-85:49 比的是画面里几组地块，不是整张图；「矮的是高地、高的是低地」不能拿来反推，P2 1:08 也只说「可以」低两个头。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_073:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "部署在娜斯提高台上的干员无法阻挡到任何单位；即使阻挡半径理论上相同，无论是否卡三帧阻挡，都不会改变这一结果。",
+     "to": "站在娜斯提三技能高台装置上的干员，不可能比高台装置更早阻挡到敌人；就算两者的阻挡半径理论上相同，去卡三帧阻挡也没用。因为装置把所在格改写成了高地，站在高地上的单位正常会失去阻挡能力。"
+    },
+    {
+     "field": "subject",
+     "from": "部署在娜斯提高台上的干员",
+     "to": "娜斯提三技能的高台装置和台上干员的阻挡先后"
+    },
+    {
+     "field": "condition",
+     "from": "干员放置在娜斯提高台上；无论是否尝试卡三帧阻挡且阻挡半径理论上相同",
+     "to": "台上的干员没有起飞"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5219,
+     "text": "现在的话又有那个起飞 起飞的话 他即使在高地上也不管那个破事"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5235,
+     "text": "在高地上的单位是会失去阻挡能力的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5314,
+     "text": "能够将这块属性改写为高地 娜斯提高台和这种假高台都是一样的"
+    }
+   ],
+   "reason": "87:44 主播说到一半改口：从「不可能去阻挡到」改成「不可能比高台更早阻挡到一个单位」，比的是干员和高台装置谁先挡住；86:59 还说起飞的干员例外。「三技能」据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_075:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "电流在高台上会反弹。",
+     "to": "司霆惊蛰三技能的电流碰到高地会反弹。看的是地块的高地属性，所以把地块改写成高地的娜斯提三技能高台装置、生息演算和生路的假高台，也会让电流反弹。"
+    },
+    {
+     "field": "subject",
+     "from": "电流",
+     "to": "司霆惊蛰三技能的电流"
+    },
+    {
+     "field": "condition",
+     "from": "电流作用于高台地块时",
+     "to": "电流碰到属于高地的地块时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4921,
+     "text": "三技能不过就是高地罢了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5278,
+     "text": "为什么惊蛰三技能的电流不能反弹 高地则是包含普通高台"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5285,
+     "text": "需要注意的是生息演算和生路的假高台"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5314,
+     "text": "能够将这块属性改写为高地 娜斯提高台和这种假高台都是一样的"
+    }
+   ],
+   "reason": "87:58-88:34 说的是（司霆）惊蛰三技能的电流，原卡只写「电流」；82:01 说三技能判定的是高地。全名据 PRTS（反弹的电流是司霆惊蛰三技能）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_076:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "电流在反弹判定中，除会在高台反弹外，也会在地图边缘反弹。",
+     "to": "司霆惊蛰三技能的电流除了碰到高地会反弹，碰到地图边缘也会反弹。"
+    },
+    {
+     "field": "subject",
+     "from": "电流（具有反弹判定的电流效果）",
+     "to": "司霆惊蛰三技能的电流"
+    },
+    {
+     "field": "condition",
+     "from": "电流路径触及高台或地图边缘并进行反弹判定时",
+     "to": "电流碰到高地，或碰到真正的地图边缘（有格子和没有格子的地方之间）时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5278,
+     "text": "为什么惊蛰三技能的电流不能反弹 高地则是包含普通高台"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4608,
+     "text": "就是真正的地图边界是非格子"
+    }
+   ],
+   "reason": "87:58-88:45 说的是（司霆）惊蛰三技能的电流，原卡写成所有「具有反弹判定的电流」。地图边缘按同场 76:48 的说法指格子和非格子之间。全名据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地块通行设置分为可通行与不可通行两类，可通行地块不会触发地面敌人「慢慢走」的表现。",
+     "to": "日常图的地块分可通行和不可通行两类。地面敌人走进不可通行地块会卡墙，迈着小步慢慢往外挪；走在可通行地块上不会这样。"
+    },
+    {
+     "field": "subject",
+     "from": "可通行地块",
+     "to": "地块的通行设置与卡墙"
+    },
+    {
+     "field": "condition",
+     "from": "地块通行设置标记为可通行时",
+     "to": "日常图；地面敌人没有在停驻"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5359,
+     "text": "当地面敌人进入后 会迈开小短腿 扑腾扑腾的往外挪动 俗称卡墙"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4777,
+     "text": "日常图所说的不可通行都是fly only"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "t": 2757,
+     "text": "这是在不可通行地块或者是在罚站时 拥有这种缓慢移动能力的本质"
+    }
+   ],
+   "reason": "89:02 的「慢慢走」指 89:19 的卡墙，单看读不懂；两分法只对日常图成立（79:37）。另外 BV1CZ8t6wEyr_p1 45:57 说停驻时也会被避障力缓慢推动，所以要排除停驻。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地面敌人进入不可通行地块后会迈小步向外挪动，俗称卡墙；卡墙是敌人「群众标」丢失后受避障力持续移动造成的现象。",
+     "to": "地面敌人进入不可通行地块后，会迈着小步慢慢往外挪，俗称卡墙。这时寻路断了，敌人的目标速度是零，是避障力在推着它，朝周围八格里最近的可通行地块挪。"
+    },
+    {
+     "field": "subject",
+     "from": "地面敌人",
+     "to": "进入不可通行地块的地面敌人"
+    },
+    {
+     "field": "condition",
+     "from": "地面敌人进入不可通行地块后",
+     "to": "地面敌人在不可通行地块里，寻路断绝时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "t": 2731,
+     "text": "缓慢移动的本质是因为避障力提供的加速度 让他拥有了速度 但是在寻路断绝的情况下 他的目标速度是零"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "t": 2801,
+     "text": "避障力在不可通行地块时 是指向离自己周围八格最近的可通行地块的"
+    }
+   ],
+   "reason": "「群众标」是听写错字，读不懂；同一主播在 BV1CZ8t6wEyr_p1 45:31-46:41 讲清了成因：寻路断绝时目标速度为零，避障力推着它缓慢移动。原字听写不清，新文字不写它。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "围墙、围栏和高台均属不可通行地块。",
+     "to": "围墙、围栏和高台一般都是不可通行地块，地面敌人过不去。但地块属性可以违反惯例，例如主线第四章（如 4-5）有可通行的围栏。"
+    },
+    {
+     "field": "subject",
+     "from": "围墙、围栏和高台",
+     "to": "围墙、围栏和高台的通行设置"
+    },
+    {
+     "field": "condition",
+     "from": "按通用地块配置习惯",
+     "to": "日常图；地块按常见写法配置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4777,
+     "text": "日常图所说的不可通行都是fly only"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5869,
+     "text": "对地块黍性的设置其实也可以违反惯例"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5876,
+     "text": "再比如主线四杠五这里的围栏 这些是一些经典反例"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5890,
+     "text": "四张的话有一些可通行的围栏"
+    }
+   ],
+   "reason": "89:25 说的是通常情况；97:49–98:10 同场举了主线 4-5 可通行围栏的反例，79:37 说日常图的不可通行只拦地面敌人。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_078:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "坑地块通常需设置为可通行，被阻挡/被拦住的穿刺手才能自行往坑里走；若坑被设为不可通行地块，穿刺手只能待在原地不动。",
+     "to": "坑一般设为可通行地块，这样地面敌人才能自己走进去。例如生于黑夜里会自己进坑的萨卡兹穿刺手，要是坑不可通行，它们就只能停在原地。主线 3-3 的坑是例外，不可通行。"
+    },
+    {
+     "field": "subject",
+     "from": "坑地块的可通行属性",
+     "to": "坑地块的通行设置"
+    },
+    {
+     "field": "condition",
+     "from": "穿刺手被阻挡/被拦住并试图自行进入坑时",
+     "to": "地面敌人只能往坑里走时，例如去蓝门的路被拦住"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5375,
+     "text": "比如说那个生于黑夜呃 那个那个图有三个穿刺手对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5390,
+     "text": "有三个进坑的穿刺手"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5420,
+     "text": "这里的话必须要走坑"
+    }
+   ],
+   "reason": "89:35 说的是蓝门红门被拦住时敌人强行往坑里走，不是穿刺手被阻挡；例子是生于黑夜里自己进坑的穿刺手。90:20 还说 3-3 的坑是例外。「萨卡兹穿刺手」全名据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "坑在一般规则下属于可通行地块；敌人寻路采用最短路径，而通过坑的寻路距离相当于100万格，因此敌人会绕开坑。",
+     "to": "坑一般是可通行地块。敌人寻路走最短的路，而穿过坑相当于走 100 万格，所以有别的路时会绕开坑；没有别的路时仍会走坑。"
+    },
+    {
+     "field": "subject",
+     "from": "坑地块与敌人寻路系统",
+     "to": "坑地块与敌人寻路"
+    },
+    {
+     "field": "condition",
+     "from": "敌人按最短路径寻路；坑被设为可通行但通过坑的寻路代价约为100万格",
+     "to": "坑是可通行地块；少数坑不可通行，例如主线 3-3 的坑"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5420,
+     "text": "这里的话必须要走坑"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5420,
+     "text": "虽然三杠三的坑是不可通行的"
+    }
+   ],
+   "reason": "90:04 的内容对，但漏了前提：有别的路才会绕开；90:20 紧接着就说有的地方「必须要走坑」。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_079:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "可通行但寻路距离被设为高值的地块称为高距离地块，属于特殊的可通行地块。",
+     "to": "坑和能让敌人绕路的障碍物叫高距离地块：它们可以通行，但寻路时坑算 100 万格，障碍物算 1000 格，所以敌人有更近的路就会绕开它们。"
+    },
+    {
+     "field": "subject",
+     "from": "高距离地块",
+     "to": "高距离地块（坑和障碍物）"
+    },
+    {
+     "field": "condition",
+     "from": "地块可通行且寻路距离被设为高值",
+     "to": "坑和障碍物按常见写法设为可通行时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5404,
+     "text": "这是因为敌人寻路走最短 而通过坑相当于走100万格的距离"
+    }
+   ],
+   "reason": "原卡只是给「高距离」换个叫法，没说包括什么、有什么用；90:04-90:09 说得很具体：坑 100 万格、障碍物 1000 格。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_080:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "酒神的诱导（于二）的可达判定与民夫的恐惧都包含「寻路距离不能太大」的判定；因此酒神的诱导（于二）与民夫的恐惧不能穿过障碍物和坑。",
+     "to": "酒神的诱导、余二技能的可达判定、妮芙二技能的恐惧，都要求寻路距离不能太大，所以都不能穿过障碍物和坑。"
+    },
+    {
+     "field": "subject",
+     "from": "酒神的诱导（于二）与民夫的恐惧的可达判定",
+     "to": "酒神的诱导、余二技能的可达判定、妮芙二技能的恐惧"
+    },
+    {
+     "field": "condition",
+     "from": "目标路径需要穿过障碍物或坑（高距离地块）时",
+     "to": "障碍物或坑挡在路中间时；诱导不算敌人自己所在的那一格，恐惧可以把障碍物格选作目标格"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5782,
+     "text": "这个实际上是可以作为中点进去的 可以作为恐惧路径点进去的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5916,
+     "text": "诱导能拉出来 也是因为他把本格的路径给排除了"
+    }
+   ],
+   "reason": "90:14「酒神的诱导于二的可达判定 民夫的恐惧」是三样并列：酒神的诱导、余二技能的可达判定、妮芙的恐惧（PRTS：余二技能传送「地面可达目标」，妮芙二技能带恐惧），原卡把余二并进了酒神。96:22 和 100:04 说明目标格、敌人所在格另算，写进条件。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_082:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "从地图文件中可以看到地块名，但地块名与地块属性之间没有本质关联。",
+     "to": "地图文件里能看到每个地块的地块名，但它和高低地、通行、部署这几项设置没有本质关联：这些设置可以逐格单独改写，常见的搭配只是习惯写法。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "看地图文件判断地块的高低地、通行、部署设置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4887,
+     "text": "行高低地设置 通行设置 部署设置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5439,
+     "text": "所有的属性都可以单独的独特的进行改写 就是一个块改一个样是没有任何压力的 但是的话仍然会有一些比较通用的习惯的写法"
+    }
+   ],
+   "reason": "「后头这些东西」指高低地、通行、部署这几项设置（78:18-81:27），原卡笼统写成「地块属性」；94:46 又说地块类型主要决定功能，所以不能说名字和地块的一切都无关。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_084:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "帕拉斯技能文案中的「近战位」判定的是身前一格地块是否为dd（高低地）且该格是否有我方干员部署，而不是判定干员本身是否为近战干员，也不是判定该地块能否部署高台干员或干员能否部署在高台上。",
+     "to": "帕拉斯三技能文案里的「近战位」指低地：看的是身前一格是不是低地、上面有没有我方干员。跟那名干员是不是近战干员、能不能放上高台无关，也跟那一格能不能部署高台干员无关。"
+    },
+    {
+     "field": "subject",
+     "from": "帕拉斯技能文案中的「近战位」判定",
+     "to": "帕拉斯三技能文案中的「近战位」"
+    },
+    {
+     "field": "condition",
+     "from": "帕拉斯技能生效且对其身前一格进行判定时",
+     "to": "帕拉斯三技能判定身前一格时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4709,
+     "text": "Low land dd"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5498,
+     "text": "注意这里说的并不是这个干员 是否是一个近战干员"
+    }
+   ],
+   "reason": "「dd（高低地）」是听写错字，78:29 有「Low land dd」，dd 就是低地，原卡没说清要求的是低地。技能序号据 PRTS（帕拉斯三技能）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_086:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "一个属性是否算作“部署属性”，取决于该属性本身是否属于部署类，而与干员条件描述中是否出现“部署”字样无关。",
+     "to": "技能条件里写了「部署」，不代表它看的是地块的部署属性。例如帕拉斯三技能要求身前一格部署了我方干员，但它判定的是那一格的高低地；迷迭香的「近战位」才和部署有关。"
+    },
+    {
+     "field": "subject",
+     "from": "部署属性的分类判定",
+     "to": "技能判定的是部署属性还是高低地"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "看技能文案判断它看地块的哪项属性时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5484,
+     "text": "并部署我方干员时 使其获得以下增益"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5607,
+     "text": "帕拉斯是在判定这个地块是否是高低地"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5621,
+     "text": "也只能从迷迭香和温迪S魔都 与部署紧密相关来思考"
+    }
+   ],
+   "reason": "原卡说的是「是不是部署属性取决于是不是部署类」，等于没说。93:27-94:05 是拿帕拉斯举例：条件里有「部署我方干员」，判定的却是高低地。技能序号据 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_087:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地块类型是地块的一项属性，用于描述该地块是否为红门、蓝门或围墙等具体地块类型。",
+     "to": "地块类型是地块的一项属性，也就是地图数据里的 tile key，写明这一格是红门、蓝门还是围墙等。它用来识别地块，也主要决定地块的功能。"
+    },
+    {
+     "field": "subject",
+     "from": "地块类型（地块属性）",
+     "to": "地块类型（tile key）"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "查看或配置地图数据里的地块时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5661,
+     "text": "地块类型就是这个tile key Tail key 一般用于一些针对于地块的识别"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5686,
+     "text": "主要决定地块的功能"
+    }
+   ],
+   "reason": "原卡只说「地块类型描述它是什么类型」，单独读没有内容；94:21–94:46 接着讲了它就是 tile key、用来识别地块、主要决定功能。和 088:c01 相近。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_088:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地块类型（tile key）用于识别地块，并主要决定地块的功能；当地块类型为地火时，才能输入伤害时间间隔、触发概率这类数值。",
+     "to": "地块类型（tile key）用来识别地块，也主要决定地块的功能。例如只有类型是地火的地块，才能填地火的伤害、时间间隔、触发概率这些数值。"
+    },
+    {
+     "field": "subject",
+     "from": "地块类型（tile key）/ 地火地块",
+     "to": "地块类型（tile key）"
+    },
+    {
+     "field": "condition",
+     "from": "识别地块与决定地块功能为全域通用；输入伤害时间间隔、触发概率这类数值时要求地块类型为地火",
+     "to": "查看或配置地图文件里的地块时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4806,
+     "text": "比如说地火这种地块会在black board里头写"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4818,
+     "text": "就是呃多少秒一次火火的伤害是多少 这种东西的控制"
+    }
+   ],
+   "reason": "94:46 的「伤害时间间隔 触发概率」应断成伤害、时间间隔、触发概率三项；80:06-80:18 说的是在地火的 blackboard 里填地火的伤害和间隔，原卡会让人以为别的地块都不能填这类数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_089:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "恐惧移动在选取目标格时按地块类型识别候选地块，而非按路径识别；坑与蓝门类型的地块不会被选为恐惧移动的终点。",
+     "to": "恐惧选移动的终点格时，会排除类型为坑或蓝门的地块。这项排除只看终点格，不看途中经过哪些格子，所以敌人仍可能在去别的格子的路上路过蓝门而进门。"
+    },
+    {
+     "field": "subject",
+     "from": "恐惧状态下的移动目标选取机制（终点格判定）",
+     "to": "恐惧选终点格时的排除规则"
+    },
+    {
+     "field": "condition",
+     "from": "单位处于恐惧状态并选取移动目标格时",
+     "to": "敌人处于恐惧状态，正在选移动的终点格时；终点格另外还必须在五格寻路距离以内"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5723,
+     "text": "如果蓝门对面是有有可以被标记的格子的话 那么他就可以去往那个格子走 从而路过蓝门"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5820,
+     "text": "恐惧只能选择五格以内的去走"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5807,
+     "text": "从这里走到这里需要走1001格"
+    }
+   ],
+   "reason": "「按地块类型识别而非按路径识别」会让人以为寻路距离不影响选格；95:00–95:23 的意思是坑和蓝门只在终点格上排除，途中可以路过；96:47–97:00 还说只能选五格以内，用的是寻路距离。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_092:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "处于恐惧状态的单位在移动选点时，只能选择距离五格以内的地块作为移动目标。",
+     "to": "恐惧每次选移动目标格时，只能选寻路距离在五格以内的格子，不是看直线远近。例如敌人站在障碍物格里时，走到外面的目标格要算 1001 格，超过五格，选不了，所以进去了就走不出来。"
+    },
+    {
+     "field": "subject",
+     "from": "受恐惧效果影响的单位",
+     "to": "恐惧的目标格选择"
+    },
+    {
+     "field": "condition",
+     "from": "单位处于恐惧状态并进入移动选点流程时",
+     "to": "敌人处于恐惧状态，正在选移动目标格时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5807,
+     "text": "从这里走到这里需要走1001格"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5782,
+     "text": "因此会有这种恐惧后钻进去 但是进去之后出不来了"
+    }
+   ],
+   "reason": "「距离五格以内」没说是哪种距离，容易当成直线半径；96:36-96:47 用的是寻路距离，从障碍物格走出去要 1001 格，所以选不了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_093:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在空想花庭中，地块名为 TALLI 的地块不被恐惧机制识别为坑，因此受恐惧影响的敌人可以进入该地块并掉入其中。",
+     "to": "空想花庭的临时步道处于坑形态时，敌人能掉进去，但它的地块类型不是坑。恐惧选目标格时只排除类型为坑的格子，不会排除它，所以恐惧可以让敌人走进去掉下去。"
+    },
+    {
+     "field": "subject",
+     "from": "空想花庭中地块名为 TALLI 的地块",
+     "to": "空想花庭的临时步道"
+    },
+    {
+     "field": "condition",
+     "from": "该地块 tile key 为 TALLI，且未被恐惧目标格筛选识别为坑",
+     "to": "临时步道处于坑形态；敌人受到恐惧"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5837,
+     "text": "是因为单独按照take排除了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p1_42591784930.txt",
+     "t": 530,
+     "text": "空想花庭那个临时步道的坑形态不行"
+    }
+   ],
+   "reason": "97:40「临时布道」是临时步道（PRTS 有地形「临时步道」），TALLI 是听写不清的地块名，不写进结论；BV1gpp46QEwe_p1 8:50 主播明说它有坑形态，掉落只在坑形态时才有（PRTS 同）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_093:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "恐惧机制在选择目标格时会排除类型为坑的地块，以避免恐惧将单位带入坑。",
+     "to": "为了避免恐惧把敌人带进坑，恐惧选目标格时会排除类型为坑的地块。它只认地块类型：空想花庭的临时步道能让敌人掉下去，但类型不是坑，所以不会被排除。"
+    },
+    {
+     "field": "subject",
+     "from": "恐惧机制的目标格选择",
+     "to": "恐惧选目标格时对坑的排除"
+    },
+    {
+     "field": "condition",
+     "from": "候选目标地块类型为坑",
+     "to": "敌人处于恐惧状态，正在选移动目标格时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5837,
+     "text": "是因为单独按照take排除了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5851,
+     "text": "它不被识别为后 所以就可以进去"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5860,
+     "text": "地块它不叫坑 它叫临时布道 恐惧不会开除的 所以恐惧是可以让敌人掉进去的"
+    }
+   ],
+   "reason": "97:17–97:40 主播紧接着给了例外：排除是按地块类型来的，空想花庭的临时步道不叫坑，恐惧能让敌人掉进去，原卡漏了。「临时布道」是临时步道（PRTS 有这个地形）。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_094:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "地块属性的设置可以违反惯例。",
+     "to": "地块属性不一定按惯例设置，要看具体关卡。例如围栏一般不可通行，但主线第四章（如 4-5）有可通行的围栏。"
+    },
+    {
+     "field": "subject",
+     "from": "地块属性的设置",
+     "to": "地块属性的惯例和反例"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "按常见写法推断某个地块的属性时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5365,
+     "text": "围墙围栏以及高台都是不可通行地块"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5876,
+     "text": "再比如主线四杠五这里的围栏 这些是一些经典反例"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5890,
+     "text": "四张的话有一些可通行的围栏"
+    }
+   ],
+   "reason": "只说「可以违反惯例」，单独读没有内容；97:56-98:10 接着就举了主线 4-5 可通行围栏的反例，89:25 说围栏通常不可通行。PRTS 也有 4-5「失效的围栏」。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_096:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在诱导寻路判定中，对某一格计算寻路距离 L 减去本格权重 W，若结果大于等于 1000，则判定该格不可通行。",
+     "to": "诱导判断敌人能不能去诱导点时，用敌人到诱导点的寻路距离 L，减去敌人所在格的权重 W：结果大于等于 1000 就不行，小于 1000 就通过。例如 L 是 1001：敌人站在权重 1 的普通格，减完是 1000，不行；站在权重 1000 的障碍物格，减完是 1，可以。"
+    },
+    {
+     "field": "subject",
+     "from": "诱导寻路判定",
+     "to": "诱导的寻路距离判定"
+    },
+    {
+     "field": "condition",
+     "from": "对某一格进行诱导选路/通行判定时",
+     "to": "判断敌人能不能被诱导到诱导点时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5951,
+     "text": "这里是诱导路径点 这是敌人的位置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5964,
+     "text": "然后减去本格的权重 这是本格减去一距离是1000"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5990,
+     "text": "然后本格的那个权重是1000"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5409,
+     "text": "但是障碍物的距离只有1000"
+    }
+   ],
+   "reason": "98:55-100:04：算的是敌人到诱导点能不能通过，不是「某格不可通行」；减掉的是敌人自己所在格的权重。验算：1001−1=1000 不通过，1001−1000=1 通过。障碍物权重 1000 见 90:09。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_097:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "第七章存在外观为道路、实际路径属性为围栏的地块。",
+     "to": "主线第七章有看起来是道路、实际是围栏的地块，也有看起来是围栏、实际是墙的地块，不能只凭外观判断地块。"
+    },
+    {
+     "field": "subject",
+     "from": "第七章地图中的地块",
+     "to": "主线第七章里外观和实际不一致的地块"
+    },
+    {
+     "field": "condition",
+     "from": "在第七章",
+     "to": "看主线第七章地图时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 447,
+     "text": "反正就是在地块判定上这种东西吧 视觉是极度不可靠的"
+    }
+   ],
+   "reason": "98:24 说的是看起来是道路、实际上是围栏，指地块本身，不是「路径属性」；同一句还举了看起来是围栏、实际是墙的例子。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_097:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "诱导的寻路计算会排除敌人当前所在格的路径，因此位于第七章外观为道路、实际为围栏地块上的敌人可被诱导拉出。",
+     "to": "诱导算寻路距离时，不算敌人自己所在那一格的权重。所以敌人站在障碍物格里，也能被诱导拉出来。"
+    },
+    {
+     "field": "condition",
+     "from": "敌人位于第七章「看起来是道路、实际是围栏」的地块上",
+     "to": "敌人站在障碍物格里，到诱导点的路上没有别的障碍物或坑"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1g3NC6pEFt_p1_39902972402.txt",
+     "t": 4150,
+     "text": "是障碍物本格是可以诱导出去的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5414,
+     "text": "因此他们不能穿过障碍物和坑"
+    }
+   ],
+   "reason": "98:36 只说诱导把本格排除了，没说是第七章那种地块上的敌人；98:55-100:04 的推演和 BV1g3NC6pEFt_p1 69:10 讲的都是站在障碍物格里的敌人，减掉的是本格权重。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_098:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "PRTS map 关卡页的 JSON 文件中记录了大量关卡数据，查看该文件可据此判断大部分图内设置。",
+     "to": "关卡的 JSON 文件里写着图内的大部分设置。例如 map data 里的 tiles，记着每个地块的地块名、高低地、部署类型和可通行设置。用 PRTS map 的关卡页就能看到，不用自己解包。"
+    },
+    {
+     "field": "subject",
+     "from": "PRTS map 关卡页的 JSON 文件",
+     "to": "关卡 JSON 文件里的图内设置"
+    },
+    {
+     "field": "condition",
+     "from": "查看 PRTS map 关卡页的 JSON 文件时",
+     "to": "想查一张图的实际设置时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4684,
+     "text": "Map data map data里头会有那个tales"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4698,
+     "text": "每个地块会有TKEY 就是地块名hit tap就是高低地"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4709,
+     "text": "近战部署 远程部署"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4729,
+     "text": "是那个可通行设置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6038,
+     "text": "在PTS点map的关卡页 按F我不会解包 用那个map直接去扒文件的话"
+    }
+   ],
+   "reason": "「数据很多、能知道大部分设置」太空；同场 78:04-78:49 逐项讲了 map data 里每个地块写着什么，接上就具体了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_099:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在 PRTS map 的 JSON 文件中，以 RELIL 开头的记录包含地块的属性设置。",
+     "to": "想查一张图里地块的真实属性，可以在浏览器里打开 PRTS map 的关卡页，打开开发者工具（检查）里的「网络」一栏，刷新页面，再点开文件名以 level 开头的 JSON 文件，里面就有地块的属性设置。"
+    },
+    {
+     "field": "subject",
+     "from": "PRTS map 的 JSON 文件中以 RELIL 开头的记录",
+     "to": "在 PRTS map 上查地块属性"
+    },
+    {
+     "field": "condition",
+     "from": "在 PRTS map 的 JSON 文件中查看关卡数据时",
+     "to": "想确认地块的真实属性，又不会解包时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6026,
+     "text": "那如何判断一个地块的真实数呢"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6070,
+     "text": "刷新页面 反正在这些那个JSON文件里头记录的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "t": 6059,
+     "text": "这个是开发者模式 然后的话点这个网络在刷新 刷新后 这个东西这个开头v level的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p2_31532647134.txt",
+     "t": 6075,
+     "text": "就是地图文件 地图文件里记载着所有的那个就是地块路线"
+    }
+   ],
+   "reason": "「以 RELIL 开头的记录」是听写错，照着搜不到。主播在 BV1CQtPz3Efy P2 1:40:47–1:41:15 讲过同一操作：打开检查里的「网络」再刷新，点 level 开头的地图文件；本场 100:38 的「按F」后面听写不全，应该就是打开开发者工具。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_100:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在关卡 JSON 中，只有属于出生控制、并且能参与兵团内部排序的内容，才会影响出怪帧。",
+     "to": "同一兵团里，只有写在关卡 JSON 的出生控制里、参与兵团内部排序的东西，才会影响出怪帧，例如敌人信息牌子和路线预演。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡 JSON 中属于出生控制且能参与兵团内部排序的内容",
+     "to": "影响出怪帧的东西"
+    },
+    {
+     "field": "condition",
+     "from": "内容属于出生控制且能参与兵团内部排序",
+     "to": "判断同一兵团内有哪些东西会占用出怪帧时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6114,
+     "text": "我们说牌子影响出怪那些东西是因为"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2579,
+     "text": "在这个过程中 牌子和路线也是在这里边占用时间和顺序的"
+    }
+   ],
+   "reason": "101:54-102:17 是在解释为什么牌子会影响出怪帧，说的是同一兵团内排队占帧；原卡没有例子，也容易被读成兵团延迟、卡波次这些都不影响出怪时间。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_100:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "关卡 JSON 中的牌子会影响出怪帧，原因是牌子属于出生控制、能参与兵团内部排序的那类内容。",
+     "to": "关卡里弹出的敌人信息牌子会影响出怪帧：它在关卡 JSON 里属于出生控制，和怪一起参与兵团内部的排序，一个牌子占一帧。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡 JSON 中的牌子",
+     "to": "关卡里的敌人信息牌子"
+    },
+    {
+     "field": "condition",
+     "from": "牌子属于出生控制且能参与兵团内部排序",
+     "to": "出怪配置了敌人信息牌子时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1186,
+     "text": "这个代表的是牌子 敌人的牌子"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 1479,
+     "text": "这个占一帧加起来是占五帧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 2598,
+     "text": "你可以理解为牌子也是一个出怪路线 也是一个出怪"
+    }
+   ],
+   "reason": "「牌子」没说是什么；19:46 说明是敌人的牌子（enemy info），24:39 说占一帧，43:18 说它和出怪占用时间没有不同。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_102:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "凛冬二技能无法对真正的地图边缘（地图外无地块碰撞箱的区域）产生判定或反应。",
+     "to": "怒潮凛冬二技能对真正的地图边缘没有反应：它要和地块的碰撞箱碰撞，才能识别到格子；地图外面什么也没有，碰不到，也就识别不到。"
+    },
+    {
+     "field": "subject",
+     "from": "凛冬二技能",
+     "to": "怒潮凛冬二技能"
+    },
+    {
+     "field": "condition",
+     "from": "技能释放位置处于真正的地图边缘，即地图外无地块碰撞箱的区域；贴图边缘不属于该条件",
+     "to": "二技能的判定够到最外圈地块以外、没有地块的区域时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6237,
+     "text": "他这个是要和地块碰撞箱进行碰撞的"
+    }
+   ],
+   "reason": "「凛冬」应是怒潮凛冬：PRTS 上凛冬二技能「乌萨斯战吼」和地块无关，怒潮凛冬二技能靠高台触发天赋来回技力。原卡条件写成「技能释放位置在地图边缘」也不对，103:57-105:28 说的是够到地图外、没有地块的区域。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》中，画面中看到的贴图边缘不是真正的地图边缘；真正的地图边缘外侧没有任何内容，地块边缘才是真正的地图边缘。",
+     "to": "真正的地图边缘，是最外圈地块和外面没有地块的区域之间的交界。画面上看到的贴图边缘不等于地图边缘，不能拿它来判断。"
+    },
+    {
+     "field": "subject",
+     "from": "地图边缘、贴图边缘与地块边缘的区分",
+     "to": "真正的地图边缘"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "判断地图边缘在哪里时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 7144,
+     "text": "也只能定义为无地块的地方"
+    }
+   ],
+   "reason": "「地块边缘才是地图边缘」会被读成任意地块的边；105:13-105:28 和 119:04 的意思是有地块和没有地块的地方之间才是边界，贴图边缘不能当准。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_107:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "火神的龙无法飞出地图外。",
+     "to": "赤刃明霄陈三技能的剑气（主播叫「火陈的龙」）飞不出地图：主播逐帧看过一次，它在第 19 帧撞到地图边界，第 20 帧转头。"
+    },
+    {
+     "field": "subject",
+     "from": "火神的龙",
+     "to": "赤刃明霄陈三技能的剑气"
+    },
+    {
+     "field": "condition",
+     "from": "火神的龙尝试飞出地图外时",
+     "to": "剑气飞到真正的地图边缘时；帧号从开技能那一帧数起，开技能为第0帧"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 407,
+     "text": "嗯他在19帧撞墙 20帧转头说明他正确的判断地图边界了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 376,
+     "text": "火陈的龙是在13帧出生的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+     "t": 5047,
+     "text": "这一帧是开技能 也就是技能开始之后的14帧 14帧的动画前摇 这个榔头已经开始移动了"
+    }
+   ],
+   "reason": "「火神」是「火陈」的听写错字（110:46 同一问题写作火陈），即赤刃明霄陈，「龙」是三技能的剑气（PRTS）。110:37 只是回忆，111:34 测过才说不行；P2 6:47 逐帧看到它撞边界后转头。帧号起点主播没明说，按 BV1yaFXz3EYN P3 84:07「技能开始之后的14帧」弹道已在移动推断。原引文 110:37 是实测前凭记忆说的，实测后的结论在 111:34 和 P2 6:47。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_108:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "火陈不能飞出地图外；其实测中弹道尝试越过地图边界时不会成功飞离地图。",
+     "to": "赤刃明霄陈三技能的剑气碰到地图边缘会转向，不会飞到地图外。它对地图边缘的判定和对真高台的判定没有区别。"
+    },
+    {
+     "field": "subject",
+     "from": "火陈（其弹道/龙）",
+     "to": "赤刃明霄陈三技能的剑气"
+    },
+    {
+     "field": "condition",
+     "from": "火陈的弹道/龙尝试飞出地图边界时",
+     "to": "剑气碰到真正的地图边缘时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 407,
+     "text": "20帧转头说明他正确的判断地图边界了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 424,
+     "text": "对于地图边缘的判定 和对征高台的判定是没有区别的"
+    }
+   ],
+   "reason": "主语写成了「火陈不能飞出」，像是干员自己飞；说的是赤刃明霄陈三技能的剑气（PRTS）。111:34 测过不行，P2 6:47-7:04 说明它是在边缘转头，判定和真高台一样。原引文 110:37 是实测前凭记忆说的，实测后的结论在 111:34。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_109:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "红门右侧这一串地块没有碰撞箱。",
+     "to": "界园二结局的一张地图里，红门右边那一列看着像在地图外，其实是地图内的正式地块，属于低地，而且这一列没有碰撞箱。"
+    },
+    {
+     "field": "subject",
+     "from": "红门右侧一列/一串地块",
+     "to": "界园二结局一张地图里红门右边的一列低地"
+    },
+    {
+     "field": "condition",
+     "from": "在讨论的特定关卡地图中，该串地块位于红门右侧",
+     "to": "只指这张图里红门右边的那一列地块"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6716,
+     "text": "你是不是搞错那个就是那个二结局了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 6770,
+     "text": "右边这一列是正经的地块啊 红门右边这一列 这不是废除地图 它是正经的地块 而且是dd"
+    }
+   ],
+   "reason": "原卡没说是哪张图，单独读不懂。112:50–113:03 主播说红门右边这一列不是地图外，是正经地块，而且是低地（听写「dd」）、没有碰撞箱。主播自己只说「二结局」（111:56），界园来自当时播放的视频旁白（112:27「界源」），关卡名没报。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_111:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》中判断地图边界时，可以打开地图预览（map），查看地图上所有带立体表现的地块；这些带立体表现的地块才是真正的格子。",
+     "to": "想判断地图边界，可以在 PRTS 的 map 工具里看这张图：图上有立体表现的格子都是真正的格子，都在地图内。"
+    },
+    {
+     "field": "subject",
+     "from": "地图预览（map）中带立体表现的地块",
+     "to": "PRTS 的 map 工具里有立体表现的格子"
+    },
+    {
+     "field": "condition",
+     "from": "在判断地图边界、查看地图预览时",
+     "to": "用 PRTS 的 map 工具查看关卡、判断地图边界时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4608,
+     "text": "打开PSS点map 图中每一个风格都是一个"
+    }
+   ],
+   "reason": "原话只说 map 上有立体表现的都是真格子（116:32），没说「只有」这些才是；「map」是 PRTS 的 map 工具（76:48，听写成「PSS」），不是游戏内的地图预览。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_113:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "空想花庭中所有可部署格子与真正的地图外之间都仍隔着一圈。",
+     "to": "空想花庭有一张图，所有能部署的格子和真正的地图外之间都还隔着一圈地块。这个间隔不固定，也有隔两圈的图。"
+    },
+    {
+     "field": "subject",
+     "from": "空想花庭地图中的可部署格子",
+     "to": "可部署格子和地图边界之间的间隔"
+    },
+    {
+     "field": "condition",
+     "from": "当关卡为空想花庭时",
+     "to": "想从可部署的格子推断地图边界在哪里时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 7113,
+     "text": "但是的话也有像你那个你刚才发的这个图一样 你能部署的格子里外圈还有两圈"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 7125,
+     "text": "这个东西都是鹰角 高兴就可以了"
+    }
+   ],
+   "reason": "118:20 主播说的是「空想花庭这个图」，举的是一张图，没报关卡号，原卡写成整个活动都这样；118:33–118:45 接着说别的图可能隔两圈，隔几圈看鹰角怎么做。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_114:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在火蓝之心地图中，干员可以部署在地图边界格上。",
+     "to": "火蓝之心的地图里有可以部署干员的边界格子，能部署的区域可以一直到地图边界。"
+    },
+    {
+     "field": "subject",
+     "from": "干员部署判定",
+     "to": "火蓝之心地图里的边界格子"
+    },
+    {
+     "field": "condition",
+     "from": "在火蓝之心地图中，目标地块为地图边界格",
+     "to": "想从可部署的格子推断地图边界在哪里时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 7068,
+     "text": "你直觉的认为就是蓝门 这一圈就应该是最外圈对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 7082,
+     "text": "但是实际上这是不一定的呀"
+    }
+   ],
+   "reason": "118:02 主播举火蓝之心是为了说明最外圈不一定不能部署，没有说火蓝之心每张图、每个边界格都能部署。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_116:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "「地图边缘视为高台」不是机制：被误认为地图边缘的位置本身就是真高台，并非地图边缘。",
+     "to": "「地图边缘视为高台」不是机制。常被当成地图边缘的那圈黑色地块，本身就是地图内真正的高台，不是地图边缘；真正的地图边缘外面可以什么都没有。"
+    },
+    {
+     "field": "subject",
+     "from": "被误认为地图边缘的位置 / 地图边缘地块类型判定",
+     "to": "地图外围的黑色高台和真正的地图边缘"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "把地图外围的黑色高台误认成地图边缘时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4641,
+     "text": "而这种墙体实际上是一些高台 一些黑高台"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4654,
+     "text": "就是这一圈不能把这一圈当成地图边界"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 19,
+     "text": "地图边缘可以是真的空 什么也没有"
+    }
+   ],
+   "reason": "原卡把「认错的位置就是真高台」写成一律如此；主播说的是地图外围那圈黑色高台（77:14–77:34），P2 0:19 又说真正的边缘外可以什么都没有。个别技能会单独判边界（88:45 电流在地图边缘也反弹），所以限定为「误认」的情形。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_117:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "明日方舟的地块只有地面和高台两种类型。",
+     "to": "按高低地属性分，地块只有地面（低地）和高台（高地）两种。红门、蓝门、围墙这些是另一项属性「地块类型」，不是第三种高低地。"
+    },
+    {
+     "field": "subject",
+     "from": "明日方舟的地块类型系统",
+     "to": "地块的高低地属性"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "按高低地属性给地块分类时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4698,
+     "text": "就是高低地 这里会有两种 一个是高地 一个是dd"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5653,
+     "text": "最后一个属性 地块类型 地块类型指的是某地块是红蓝门围墙"
+    }
+   ],
+   "reason": "P2 0:19 说的「两种」是在讲高低地；P1 78:18、94:13 同一场已把地块类型（tile key）另列为一项属性，有红门、蓝门、围墙等，原卡写成「地块类型只有两种」会和它打架。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_118:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "坑不是独立于地面与高台之外的一种地块类型，坑地块也按地面地块处理。",
+     "to": "按高低地属性分，坑算地面（低地），不是地面和高台之外的第三种。但在「地块类型」这项属性里坑是单独的一类，恐惧选目标格时就会排除坑。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "区分坑的高低地属性和地块类型时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 5700,
+     "text": "终点空格会排除类型为坑与蓝门的地块"
+    }
+   ],
+   "reason": "P2 0:37、0:55 说坑也算地面，讲的是高低地；P1 94:31、95:00 又说恐惧会按地块类型把坑单独识别出来，所以不能说坑不是一种地块类型。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "火陈的龙在13帧出生。",
+     "to": "赤刃明霄陈三技能的剑气，在开技能后第13帧出生。"
+    },
+    {
+     "field": "subject",
+     "from": "火陈的龙",
+     "to": "赤刃明霄陈三技能的剑气"
+    },
+    {
+     "field": "condition",
+     "from": "在火陈的龙生成流程的帧计数中",
+     "to": "从开技能那一帧数起，开技能为第0帧"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 380,
+     "text": "然后的话在14帧第一次移动"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+     "t": 5047,
+     "text": "这一帧是开技能 也就是技能开始之后的14帧 14帧的动画前摇 这个榔头已经开始移动了"
+    }
+   ],
+   "reason": "6:16 主播没说13帧从哪里数起。另一场（BV1yaFXz3EYN P3 84:07）测到技能开始后14帧弹道已经在移动，和6:20「14帧第一次移动」对得上，所以起点是开技能。「火陈的龙」按官方说法写成赤刃明霄陈三技能的剑气；三技能来自 PRTS。重复标注（本批新找到）：同一次逐帧演示里剑气的出生、移动、撞墙帧号，第3张写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "火陈的龙在14帧第一次移动。",
+     "to": "赤刃明霄陈三技能的剑气，在开技能后第14帧第一次移动，也就是出生后的下一帧。"
+    },
+    {
+     "field": "subject",
+     "from": "火陈的龙",
+     "to": "赤刃明霄陈三技能的剑气"
+    },
+    {
+     "field": "condition",
+     "from": "在火陈的龙于13帧出生后的同一帧计数中",
+     "to": "从开技能那一帧数起，开技能为第0帧"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 376,
+     "text": "火陈的龙是在13帧出生的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+     "t": 5047,
+     "text": "这一帧是开技能 也就是技能开始之后的14帧 14帧的动画前摇 这个榔头已经开始移动了"
+    }
+   ],
+   "reason": "原卡只说和出生「同一帧计数」，没说从哪里数起。另一场（BV1yaFXz3EYN P3 84:07）测到技能开始后14帧已经在移动，起点是开技能。「火陈的龙」按官方说法写成赤刃明霄陈三技能的剑气；三技能来自 PRTS。重复标注（本批新找到）：同一次逐帧演示里剑气的出生、移动、撞墙帧号，第3张写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "火陈的龙在13帧出生、14帧首次移动，且起点接近零位置时，于19帧撞墙、20帧转头，能正确判断地图边界，没有异常。",
+     "to": "一次逐帧演示里，赤刃明霄陈三技能的剑气第13帧出生，第14帧第一次移动，第19帧（出生后6帧）撞墙，第20帧转头，说明它能正确判断地图边界。"
+    },
+    {
+     "field": "subject",
+     "from": "火陈的龙",
+     "to": "赤刃明霄陈三技能的剑气的首次撞墙和转头"
+    },
+    {
+     "field": "condition",
+     "from": "火陈的龙出生于13帧、14帧首次移动，且起点接近零位置",
+     "to": "从开技能那一帧数起，开技能为第0帧；剑气出生后很快就碰到地图边界"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "instance"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_127:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_128:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1yaFXz3EYN_p3_35969827661.txt",
+     "t": 5047,
+     "text": "这一帧是开技能 也就是技能开始之后的14帧 14帧的动画前摇 这个榔头已经开始移动了"
+    }
+   ],
+   "reason": "6:16–6:47 是一次逐帧演示，原卡写成通则，也没说起点。「接近零」没说是哪个坐标，不写进条件。13＋6＝19，验算无误；起点由 BV1yaFXz3EYN P3 84:07 对出。「火陈的龙」按官方说法写成赤刃明霄陈三技能的剑气；三技能来自 PRTS。重复标注（本批新找到）：同一次逐帧演示里剑气的出生、移动、撞墙帧号，第3张写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_129:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "墙体判定与真高台判定没有区别。",
+     "to": "赤刃明霄陈三技能的剑气，对地图边缘的判定和对真高台的判定没有区别，碰到地图边缘也会转头。"
+    },
+    {
+     "field": "subject",
+     "from": "墙体判定与真高台判定",
+     "to": "赤刃明霄陈三技能的剑气对地图边缘和高台的判定"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "剑气碰到地图边缘或高台时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 407,
+     "text": "嗯他在19帧撞墙 20帧转头说明他正确的判断地图边界了"
+    }
+   ],
+   "reason": "7:04 主播先说「墙体」，马上改口成「地图边缘」，比的是地图边缘和真高台；说的是6:16起演示的赤刃明霄陈的龙，不是所有判定。三技能来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_130:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在地块判定中，视觉表现是极度不可靠的判断依据，但实际游玩时又常常依赖视觉来判断地块。",
+     "to": "地块是高地还是低地，由鹰角给它填的高低地属性决定，只看外观很不可靠。不过填属性时多少会参照美术效果，例如演示图里的海面就都填成了低地。"
+    },
+    {
+     "field": "subject",
+     "from": "地块判定中的视觉表现",
+     "to": "地块外观和高低地属性"
+    },
+    {
+     "field": "condition",
+     "from": "在需要判断地块属性（如高地/低地、可部署性）时",
+     "to": "从外观判断地块是高地还是低地时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 461,
+     "text": "虽然说视觉不怎么可靠 但是鹰角在实现一些东西的时候 还是会多少参照一下这个美术效果"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 474,
+     "text": "然后去把它填写对应的属性"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 474,
+     "text": "所以这些海都是滴滴"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p1_42251649424.txt",
+     "t": 4698,
+     "text": "就是高低地 这里会有两种 一个是高地 一个是dd"
+    }
+   ],
+   "reason": "原卡只说视觉不可靠，没说该看什么，「可部署性」也是原话没有的。7:27–7:54 举了海面的例子，并说鹰角填高低地属性时会参照美术效果，据此写具体。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_133:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在鸭速公路关卡中，放置1个箱子与放置2个箱子会使敌人路线完全不同。",
+     "to": "鸭速公路里有一个箱子和有两个箱子完全不一样：一个箱子只能堵一处；如果有两个箱子，就能同时堵住两处，把下面全堵上，让敌人改往上走。"
+    },
+    {
+     "field": "subject",
+     "from": "鸭速公路关卡中放置箱子的数量",
+     "to": "鸭速公路里箱子的数量和敌人路线"
+    },
+    {
+     "field": "condition",
+     "from": "在鸭速公路中对比放置1个箱子与放置2个箱子",
+     "to": "设想干员能额外提供一个箱子，让鸭速公路有两个箱子可用"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 654,
+     "text": "他可能就会出一些干员可以提供的箱子"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1cmaa6VEPR_p2_42252239801.txt",
+     "t": 704,
+     "text": "有一个箱子我堵这儿 有俩箱子 我干嘛不堵 这俩位置 直接堵这俩位置 四个全都下面堵住了 然后往上走"
+    }
+   ],
+   "reason": "10:54–11:44 是设想：如果干员能额外提供箱子，鸭速公路就能同时堵两处。原卡没写这个前提，也没说怎么不一样。鸭速公路属萨卡兹的无终奇语、场上障碍物可部署数为1（PRTS）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_054:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "推拉位移中，单位移动的两帧之间虽然存在线性的计算磕墙，但没有中间落点，单位是从一个点位瞬移到另一个点位。",
+     "to": "推拉时，单位在相邻两帧之间没有中间落点，是从一个点位直接跳到下一个点位，所以进坑、进门只看落点。撞墙不同：一般的敌人（连续型碰撞）会检测两帧之间的路径，少数离散型敌人撞墙也只看落点。"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 393,
+     "text": "我们说它只在落点检测那个判定进坑啊 进门什么的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 169,
+     "text": "也就是没有这种射线检测流程"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 194,
+     "text": "然后方舟的失衡 一般来讲的话是那个连续性 也就是有这个射线检测 但是的话也不是没有离散性"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 402,
+     "text": "目前只有少数几种怪是这种模式"
+    }
+   ],
+   "reason": "3:23 只说「线性的计算磕墙」；P2 2:23–3:14 补充，连续型才有帧间的射线检测，离散型撞墙也只看落点，原卡没有区分。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_056:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_056:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_058:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_058:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都在说推拉经过蓝门时按每帧落点是否在0.05半径内判定，第2张多写了和进坑的区别。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_058:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "推拉位移的落点判定以路径终点周围0.05半径作为坐标匹配范围，用于判断落点是否落在某个坐标点范围内。",
+     "to": "推拉时判断有没有进蓝门，看每一帧的落点是否在蓝门路径终点的0.05半径之内；没有一帧落在里面，敌人就会直接飞过蓝门。进坑是按格子判定的，和这个不同。"
+    },
+    {
+     "field": "subject",
+     "from": "推拉位移的落点判定",
+     "to": "推拉位移中的进蓝门判定"
+    },
+    {
+     "field": "condition",
+     "from": "需要判断落点是否落在某个坐标点范围内时",
+     "to": "敌人被推拉，经过蓝门时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_056:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_058:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_058:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 247,
+     "text": "他们没有一帧在蓝门的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 217,
+     "text": "所以像这种格判的入坑判定"
+    }
+   ],
+   "reason": "3:54–4:22 的0.05半径说的是蓝门的路径终点，原卡推广成任意坐标。4:22「飞过这个坑」是口误，坑在3:37已说明是格判。和库内 056:c01 几乎一样。重复标注（本批新找到）：都在说推拉经过蓝门时按每帧落点是否在0.05半径内判定，第2张多写了和进坑的区别。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：同一条射线检测的触发条件，第1张还写了之后怎么处理、哪些敌人没有这一步。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "物理碰撞箱的形状是胶囊型。",
+     "to": "敌人的物理碰撞箱是胶囊形，失衡时用它来判断有没有撞到墙。"
+    },
+    {
+     "field": "subject",
+     "from": "物理碰撞箱",
+     "to": "敌人的物理碰撞箱"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人处于失衡状态、判断是否撞墙时；没有失衡时不做这个判定"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 979,
+     "text": "是因为在那个非失衡状态下 根本不去判定物理碰撞箱之间的判定"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+     "t": 2256,
+     "text": "作为受击碰撞箱 敌人是0.1大小的圆 这是敌人的坐标 实体坐标 而物理碰撞箱是一个胶囊型的碰撞箱"
+    }
+   ],
+   "reason": "5:32–5:50 画的是撞墙的敌人，不是所有物理碰撞箱；P2 16:58–17:09 说墙的碰撞箱是另一种形状。P2 16:19 说非失衡时不判定物理碰撞箱，据此补条件。和库内「fc1:位移-26-15#r2」几乎一样。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "两个胶囊碰撞箱之间的距离定义为 L，L 用于判断两个碰撞箱是否发生碰撞。",
+     "to": "把敌人的物理碰撞箱和墙之间的距离记为L。L小于0.01就算碰撞，不用等两者重叠：L在0.005到0.01之间，敌人只是不能再往前走；L小于0.005，敌人会被往外挤到相距0.005的位置。"
+    },
+    {
+     "field": "subject",
+     "from": "两个胶囊碰撞箱之间的距离 L",
+     "to": "失衡敌人和墙的碰撞距离L"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人失衡撞墙，看落点处的距离时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 332,
+     "text": "就是如果有这么一块墙 然后的话物理碰撞箱是是一个这样的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 358,
+     "text": "L如果L如果小于0.01 0.01就已经是碰撞了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 372,
+     "text": "0.005就会被推挤到0.005边界"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 75,
+     "text": "然后的话如果在0.01到0.005之间 只会发生几"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 87,
+     "text": "只会发生碰撞 让他不能再往前迈一步 但是的话是不会发生 就是向外挤的现象"
+    }
+   ],
+   "reason": "5:32 画的是一块墙和一个敌人的胶囊形碰撞箱，不是两个胶囊；只给距离起名没有用，补上5:58–6:12和P2 1:15–1:27的分档。0.01这一档和库内 061:c01 重合。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "两个物理碰撞箱之间的距离 L 小于 0.01 时，系统已经判定为碰撞。",
+     "to": "敌人失衡撞墙时，物理碰撞箱和墙之间的距离 L 小于 0.01 就已经算碰撞，不用等两者重叠。"
+    },
+    {
+     "field": "subject",
+     "from": "物理碰撞箱之间的距离 L",
+     "to": "失衡敌人和墙的碰撞距离 L"
+    },
+    {
+     "field": "condition",
+     "from": "两个物理碰撞箱之间的距离 L 小于 0.01",
+     "to": "敌人处于失衡状态；没有失衡时不判定物理碰撞箱"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 317,
+     "text": "我们还是讲一遍推拉失衡 斜磕墙这个问题"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 332,
+     "text": "就是如果有这么一块墙"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 979,
+     "text": "是因为在那个非失衡状态下 根本不去判定物理碰撞箱之间的判定"
+    }
+   ],
+   "reason": "5:17–5:58 讲的是推拉失衡时敌人的碰撞箱撞墙，原卡写成任意两个碰撞箱；P2 16:19 说没有失衡时根本不判定物理碰撞箱。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "两个物理碰撞箱之间的距离 L 小于 -0.005 时，碰撞检测会进入射线检测的范围。",
+     "to": "敌人失衡撞墙时，如果这一帧的落点会让碰撞箱陷进墙里超过0.005（距离L小于-0.005），就会进入射线检测：先在途中稍微陷进墙里的位置判定一次碰撞。"
+    },
+    {
+     "field": "subject",
+     "from": "碰撞检测系统",
+     "to": "失衡撞墙时的射线检测"
+    },
+    {
+     "field": "condition",
+     "from": "两个物理碰撞箱之间的距离 L 小于 -0.005",
+     "to": "敌人的碰撞检测是连续型；离散型敌人没有射线检测"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 406,
+     "text": "它会在那个两个碰撞箱重叠 深入这样的距离的时候 然后的话判定啊我在这个地方做一个碰撞"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 61,
+     "text": "如果落点在-0.005以下的话 就会触发这个就是呃这个预计算 也就是射线检测"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 169,
+     "text": "也就是没有这种射线检测流程"
+    }
+   ],
+   "reason": "6:12–6:46 讲的是失衡撞墙的预处理；P2 2:23–3:14 说明离散型没有射线检测，原卡没写这个前提。负数表示已经陷进墙里（6:46「重叠」）。和库内 059:c02、同批 062:c03 几乎一样。重复标注（本批新找到）：同一条射线检测的触发条件，第1张还写了之后怎么处理、哪些敌人没有这一步。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "推拉失衡位移的落点与墙体的距离小于-0.005时，会触发预计算的射线检测处理。",
+     "to": "连续型碰撞的敌人失衡撞墙时，如果落点和墙的距离小于-0.005（陷进墙里超过0.005），就会触发预计算，也就是射线检测。离散型碰撞没有这一步。"
+    },
+    {
+     "field": "condition",
+     "from": "推拉失衡位移撞墙且落点距离小于-0.005",
+     "to": "敌人失衡撞墙，落点陷进墙里超过0.005"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_061:c03",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_062:c03"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_059:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 169,
+     "text": "也就是没有这种射线检测流程"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 194,
+     "text": "然后方舟的失衡 一般来讲的话是那个连续性 也就是有这个射线检测"
+    }
+   ],
+   "reason": "1:01 这一档说的是有射线检测的连续型；2:23–2:49 说离散型只看落点、没有这一步，原卡没写。和同批 061:c03 几乎一样。重复标注（本批新找到）：同一条射线检测的触发条件，第1张还写了之后怎么处理、哪些敌人没有这一步。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_063:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "连续型碰撞采用射线检测（预计算）模式：当两个碰撞箱相互运动、碰撞箱深入中间位置时，会直接预处理其计算过程与动量，随后进行转折并沿箱体表面滑移过去。",
+     "to": "连续型碰撞带射线检测。敌人斜着撞墙时，会在途中稍微陷进墙里的位置先算好这次碰撞：往墙里的速度归零，再用这一帧剩下的时间沿着墙滑过去。"
+    },
+    {
+     "field": "subject",
+     "from": "连续型碰撞（带射线检测的碰撞模式）",
+     "to": "连续型碰撞的射线检测"
+    },
+    {
+     "field": "condition",
+     "from": "两个碰撞箱相互运动并发生穿透时",
+     "to": "连续型碰撞的敌人失衡，斜着撞墙，这一帧的落点会陷进墙里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p1_42029417572.txt",
+     "t": 427,
+     "text": "如果是斜磕墙的话 就是这边是速度分解 这是VY 这是VX 它会VX归零"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 17,
+     "text": "然后计算剩下的帧时间和这个剩余的滑动速度 然后的话往前滑"
+    }
+   ],
+   "reason": "2:00–2:23 的「划过去」接的是斜着撞墙的例子（P1 7:07、P2 0:17），正着撞不能推出会滑；原卡的「碰撞箱深入中间位置」「箱体表面」也读不懂。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_064:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "离散型失衡敌人被失衡命中后，先移动到自身规定的落点，之后才会因失衡碰撞箱的相互排斥而向外弹出。",
+     "to": "离散型碰撞的敌人失衡撞墙时，会先移动到这一帧的落点，再因为碰撞箱相互排斥往外弹出。"
+    },
+    {
+     "field": "condition",
+     "from": "离散型失衡敌人被失衡命中时",
+     "to": "离散型碰撞的敌人失衡，某一帧的落点碰到墙；落点在两块墙的接缝里时可能弹不出来"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 169,
+     "text": "只在落点判定是否进墙 是否有碰撞箱 是否应该排斥这些东西的计算"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 755,
+     "text": "然后的话导致他无法向外弹出墙"
+    }
+   ],
+   "reason": "4:33、7:23 的先后顺序没错，但要落点碰到墙才会往外弹；12:35 又说落点在两块墙的接缝里时弹不出来，原卡写成被失衡命中就会弹出。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_065:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "离散型失衡的落点若正好位于两块墙的中间，左侧墙判定其应向右挤、右侧墙判定其应向左挤；两侧判定会在两墙权重平衡处相互冲突，使位移无法向外弹出。",
+     "to": "离散型碰撞的敌人失衡时，某一帧的落点如果在两块墙的接缝里，左边的墙要把它往右挤，右边的墙要把它往左挤，结果它没法往墙外弹出。"
+    },
+    {
+     "field": "subject",
+     "from": "离散型失衡的落点",
+     "to": "离散型敌人失衡落在墙缝里"
+    },
+    {
+     "field": "condition",
+     "from": "落点正好位于两块墙的中间/墙缝处",
+     "to": "落点在左右两块独立墙的接缝里，而且往两边挤出去的距离比往墙外弹出更短"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 731,
+     "text": "需要更远的距离 往上需要这么长距离 往右只需要这么长距离 然后的话所以当然是往右更少 但是很不很不巧 左右墙也是这么想的"
+    }
+   ],
+   "reason": "11:57–12:23 的前提是横着挤出去比往墙外弹更近，原卡没写。「权重平衡处」主播说不清楚怎么算，31:30–32:00 又看到右墙胜过左墙、没停在中间，说结论要改，所以去掉。和同批 066:c01、067:c02 相近。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当碰撞箱在某一帧直接移动进两块独立墙之间的缝隙时，左墙的碰撞判定会要求碰撞箱向右位移（例如向右 0.1），右墙也会作出同类的位移判定；两墙的位移解算权重平衡后，引擎会把该单位判定在两块墙的中间位置，导致其无法向外弹出墙缝。",
+     "to": "敌人的碰撞箱某一帧直接移进两块独立墙的接缝时，每块墙各自选距离最短的方向往外挤：左墙要它往右，右墙要它往左，比往墙外弹更近，所以它弹不出墙缝。它不一定停在正中间，主播见过右墙胜过左墙、停偏的情况。"
+    },
+    {
+     "field": "subject",
+     "from": "离散型碰撞检测下的落点碰撞箱与两块独立墙之间的墙缝判定",
+     "to": "两块独立墙的接缝里各自的弹出方向"
+    },
+    {
+     "field": "condition",
+     "from": "碰撞箱在某一帧直接移动进两块独立墙之间的缝隙",
+     "to": "碰撞箱已在两块独立墙的接缝里，往两边挤出去的距离比往墙外弹出更短"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 520,
+     "text": "然后对于另一块墙来讲 他应该往左挤"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 755,
+     "text": "然后的话导致他无法向外弹出墙"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1890,
+     "text": "哦他好像不是停在中间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1900,
+     "text": "他这个位置是右墙 派出了右强 胜过了左墙"
+    }
+   ],
+   "reason": "原卡写右墙「作出同类的位移判定」，像是两边都往右挤，其实右墙要往左挤（8:40）；又写一定停在中间，31:30–32:00 主播在另一次演示（连续型敌人）里看到停偏了，说结论要改。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_067:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "《明日方舟》的墙由多块独立碰撞体拼接，墙与墙之间存在墙缝；当敌人失衡的最终位移落点位于两块墙之间时，左右墙会给出相反方向的挤推并判定在权重平衡处，导致敌人无法向外弹出，这是卡墙问题的另一成因，并与 Unity 离散型落点问题叠加。",
+     "to": "敌人卡在墙里弹不出来，是两个问题叠在一起：一是离散型碰撞只看落点，某一帧可能直接落进墙缝；二是墙是一块一块的，没有做成一整块，接缝两边的墙会把敌人往相反方向挤。连续型敌人如果先走到墙缝处再失衡，也会这样。"
+    },
+    {
+     "field": "subject",
+     "from": "墙体碰撞体布局与失衡落点判定",
+     "to": "卡墙的两个成因"
+    },
+    {
+     "field": "condition",
+     "from": "敌人失衡最终位移落点位于两块独立墙体的墙缝/中间时",
+     "to": "敌人失衡时，碰撞箱在两块独立墙的接缝里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 717,
+     "text": "但是呢当它如果某一帧直接移动到这里"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1220,
+     "text": "如果让敌人在寻路状态下 非失衡状态下走到这个位置 然后这个位置再让敌人进入失衡也会"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1645,
+     "text": "即使他是连续性 他按理来讲不能靠速度过高进墙 但是的话他也可以靠像这样在靠位置进墙"
+    }
+   ],
+   "reason": "原卡把前提写成「最终位移落点」，其实是某一帧的落点（11:57）；「判定在权重平衡处」被31:30–32:00的观察推翻；还漏了连续型敌人在墙缝里才失衡也会卡（13:03、20:20）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_070:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌人处于非失衡寻路状态时走到两块墙体交界缝隙处，再进入失衡，弹出时左右墙体碰撞排斥会将该敌人保持在墙缝中，产生无法正常弹出的异常表现。",
+     "to": "敌人没有失衡时先走到两块墙的接缝处，再在那里进入失衡，左墙会把它往右挤，右墙会把它往左挤，它就留在墙缝里，不能正常往外弹出。连续型碰撞的敌人也会这样。"
+    },
+    {
+     "field": "subject",
+     "from": "敌人（及其失衡碰撞箱）",
+     "to": "先走到墙缝处再失衡的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "敌人先在非失衡寻路状态走到两块墙体交界缝隙处，再进入失衡",
+     "to": "进入失衡的那一刻，敌人的碰撞箱已经在两块独立墙的接缝里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1976,
+     "text": "必须得直接在失衡的时候 就在墙缝里面 让他左往右 右往左 而不是在这么撞过去"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1645,
+     "text": "即使他是连续性 他按理来讲不能靠速度过高进墙 但是的话他也可以靠像这样在靠位置进墙"
+    }
+   ],
+   "reason": "20:20–20:33 说的是失衡那一刻人已在墙缝处，原卡「交界缝隙处」前提不够清楚；另一场（BV18BpG6LEtq P2 32:56）明说必须在失衡时就在墙缝里。停的位置不保证在正中（31:30）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_070:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在寻常关卡中，让敌人足够贴近下侧墙体地块并贴墙行走，再使敌人进入失衡，可以复现墙缝排斥异常。",
+     "to": "普通关卡里也能让敌人卡进墙缝：让敌人紧贴着下侧的墙走，走到两块墙的接缝处时让它进入失衡，左墙往右挤、右墙往左挤，它就留在墙缝里弹不出来。"
+    },
+    {
+     "field": "subject",
+     "from": "敌人",
+     "to": "在普通关卡里让敌人卡进墙缝的办法"
+    },
+    {
+     "field": "condition",
+     "from": "寻常关卡中，敌人先贴近下侧墙体地块并贴墙行走，再进入失衡",
+     "to": "敌人足够贴近下侧的墙；失衡的那一刻碰撞箱已经在两块墙的接缝里"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1233,
+     "text": "就会因为弹出的时候 因为左墙右挤 右强左挤 从而保持在这个墙缝里面"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1976,
+     "text": "必须得直接在失衡的时候 就在墙缝里面 让他左往右 右往左"
+    }
+   ],
+   "reason": "「墙缝排斥异常」单独读不懂，也漏了要在两块墙的接缝处失衡；20:45「同样的事情」接的是20:20–20:33的墙缝例子。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_071:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "连续型敌人失衡后，如果其激活碰撞箱处于贴墙位置，就可以依靠位置判定进入墙体（穿墙），而不依赖速度过高撞入。",
+     "to": "连续型碰撞的敌人不能靠速度快撞进墙里，但如果进入失衡、激活碰撞箱的那一刻已经在两块墙的接缝里，就能靠位置进墙、穿墙。"
+    },
+    {
+     "field": "subject",
+     "from": "连续型敌人的失衡碰撞箱/连续型敌人",
+     "to": "连续型敌人靠墙缝穿墙"
+    },
+    {
+     "field": "condition",
+     "from": "连续型敌人处于失衡状态，且激活碰撞箱位于贴墙位置",
+     "to": "连续型碰撞的敌人；进入失衡时碰撞箱已经在两块墙的接缝里，不是从墙外撞进去"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1739,
+     "text": "就是他在中两两个墙中间的时候 他左边的墙让他向右 然后右边的墙让他向左"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 1976,
+     "text": "因为你从外头往里撞的话 肯定是会触发这个射线检测"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV18BpG6LEtq_p2_42631758665.txt",
+     "t": 2135,
+     "text": "所以的话只要在墙外连续型就不可能穿墙 但是如果在墙缝就另当别论"
+    }
+   ],
+   "reason": "原卡写「贴墙位置」就能穿墙，不对：27:25–28:46 的例子是失衡时已在两块墙之间；另一场（BV18BpG6LEtq P2 32:46–35:35）明说要在墙缝里，从墙外撞会被射线检测挡住。和库内 745:c01、745:c02 相近。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_072:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "未合并的独立墙体会各自按距离最近的弹出方向进行挤压弹出判定；当两块独立墙体分别位于单位左右两侧时，它们只向单位提供左右方向的挤压，不会削减或阻挡单位在上下方向的速度。",
+     "to": "墙没有合并成一整块时，每块墙各自把敌人往最近的方向挤。敌人在左右两块墙的接缝里时，两块墙都只给横向的挤，不会磨掉它上下方向的速度。"
+    },
+    {
+     "field": "subject",
+     "from": "未合并的独立墙体（左右两侧各一块）",
+     "to": "两块独立墙对接缝里敌人的挤压方向"
+    },
+    {
+     "field": "condition",
+     "from": "墙体未合并为一块，且两块独立墙体分别位于单位左右两侧",
+     "to": "失衡敌人的碰撞箱在左右两块独立墙的接缝里，对每块墙来说最近的弹出方向都是横向"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1726,
+     "text": "只有鹰角把这个两块墙去呃 那个融成一块 他才会说我这一整块墙 判断最近的弹出方向是向上"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1739,
+     "text": "他左边的墙让他向右 然后右边的墙让他向左"
+    }
+   ],
+   "reason": "28:16–28:46 是每块墙各挑最近的弹出方向，只有两块墙都选横向时才不磨上下速度；原卡只写墙在左右两侧，前提不够。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_072:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "卡在两块独立墙体之间的单位若未进入失衡状态会持续卡在墙间而不会向下移动；一旦受到任意来源的失衡状态，在失衡持续时间内单位会向下移动并穿墙，该效果与施加位移的力度大小无关。",
+     "to": "敌人在两块墙的接缝里时，只要让它进入失衡就行，和力度大小没有关系：两块墙只往左右挤，不磨掉它上下方向的速度，演示里敌人就这样往下走，穿进墙里。"
+    },
+    {
+     "field": "subject",
+     "from": "卡在两块独立墙体之间的单位",
+     "to": "在两块墙接缝里进入失衡的敌人"
+    },
+    {
+     "field": "condition",
+     "from": "单位卡在未合并的两块独立墙体之间；失衡分支要求单位处于失衡状态持续时间内",
+     "to": "敌人的碰撞箱在左右两块独立墙的接缝里，受到失衡，正处于失衡时间内"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1696,
+     "text": "那就是他跟他那个受多大利益是没关系的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1711,
+     "text": "对温蒂的目标只是让他失衡 失衡的话 他因为那个两块墙都只给他提供左右的挤"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1722,
+     "text": "不会它磨损它上下的速度"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1726,
+     "text": "所以的话他就很自然的向下"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1674,
+     "text": "这个就是穿墙"
+    }
+   ],
+   "reason": "29:09–29:16 夹着别人复述和确认的话，「不失衡就一直卡着」当时敌人还在晕眩（32:11），不当通则写。主播自己28:16–28:46说的是：和力度没关系，只要失衡，两块墙只横着挤，它就自然往下走。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_074:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "避障力属于寻路力体系。",
+     "to": "避障力属于敌人寻路移动这一套，不属于推拉失衡。它只在敌人处于移动状态机时结算，敌人罚站时也会受它推动；敌人被晕住时不会触发避障力。"
+    },
+    {
+     "field": "subject",
+     "from": "避障力",
+     "to": "避障力的触发条件"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "判断敌人会不会受避障力影响时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 1931,
+     "text": "他在晕着 怎么触发避障力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1JotVzfEko_p2_31488150995.txt",
+     "t": 2569,
+     "text": "避障力是一个只在移动状态下进行结算的东西"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CZ8t6wEyr_p1_41192326752.txt",
+     "t": 2757,
+     "text": "这是在不可通行地块或者是在罚站时 拥有这种缓慢移动能力的本质"
+    }
+   ],
+   "reason": "「属于寻路力体系」单独读不知道有什么用；32:11 是用它说明晕着的敌人不触发避障力，BV1JotVzfEko P2 42:49 也说避障力只在移动状态下结算。主播说「避障力是寻路力」是相对失衡说的，库内别处把寻路力和避障力当成并列的两种力，所以写成「属于寻路移动这一套」；罚站的敌人也会被避障力推动（BV1CZ8t6wEyr P1 45:31–45:57），所以「移动状态」指状态机，不是正在走动。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_076:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "所有干员的基础阻挡半径均为0.7071；敌人自身没有阻挡半径，阻挡判定只发生在角色类单位对敌人类单位的一侧。",
+     "to": "干员的基础阻挡半径默认都是 0.7071 格，起飞的干员是 0.8944 格。敌人没有阻挡半径，阻挡时按一个点算，只有干员这类角色单位阻挡敌人。"
+    },
+    {
+     "field": "subject",
+     "from": "干员（角色类单位）的基础阻挡半径；敌人类单位的阻挡判定",
+     "to": "干员的阻挡半径"
+    },
+    {
+     "field": "condition",
+     "from": "基础状态，未受技能或装置阻挡半径修正",
+     "to": "0.7071 适用于没有起飞的干员；装置的阻挡半径另算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2273,
+     "text": "干员目前来讲也有不同的阻挡半径 比如说起飞的阻挡半径是0.8944"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2306,
+     "text": "然后装置不同也是有写的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p3_42033611369.txt",
+     "t": 2059,
+     "text": "默认为0.7071"
+    }
+   ],
+   "reason": "35:54 说「所有的干员」，但 37:53–38:26 接着就说干员也有不同的阻挡半径，起飞是 0.8944，装置也不同；0.7071 是默认值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_081:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "夜刀解除不可阻挡状态不等于立即开始阻挡：阻挡判定只发生在阻挡扫描帧（3A+1帧），因此夜刀在2秒20帧解除不可阻挡后，必须等到2秒22帧才会判定阻挡。",
+     "to": "麒麟R夜刀三技能的不可阻挡结束，不等于马上开始阻挡。阻挡判定固定在部署后的第3N+1帧，所以2秒20帧（第80帧）解除不可阻挡后，要到2秒22帧（第82帧）才会判定阻挡。"
+    },
+    {
+     "field": "subject",
+     "from": "夜刀解除不可阻挡后的阻挡判定",
+     "to": "麒麟R夜刀三技能解除不可阻挡后的阻挡判定"
+    },
+    {
+     "field": "condition",
+     "from": "夜刀在2秒20帧解除不可阻挡后",
+     "to": "从部署那一帧数起，部署为第0帧；不可阻挡按持续2秒20帧算"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2450,
+     "text": "阻挡帧在无论在什么情况下都死板的既定的 按照部署的3N加一帧部署 下一帧是第一次"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2471,
+     "text": "此后每三帧一次 也就是部署之后的3N加一帧"
+    }
+   ],
+   "reason": "原卡没说2秒20帧从哪里数起；40:50–41:11 说阻挡帧按部署后的3N＋1帧算。2秒20帧＝第80帧，2秒22帧＝第82帧＝3×27＋1，验算无误。部署时同时有无敌和不可阻挡的是麒麟R夜刀三技能，普通夜刀没有技能（PRTS）；主播只说「夜刀」，时长是凭记忆报的（先说22帧再改20帧）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_081:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "夜刀在2秒21帧（解除不可阻挡后、阻挡判定前）处于可被索敌但尚未阻挡敌人的状态，会被远程敌人抬手攻击。",
+     "to": "麒麟R夜刀三技能的无敌和不可阻挡在2秒20帧结束，下一次阻挡判定在2秒22帧。中间的2秒21帧，麒麟R夜刀能被索敌但还没阻挡敌人，远程敌人如果正好在这一帧索敌，就会抬手攻击。"
+    },
+    {
+     "field": "subject",
+     "from": "夜刀",
+     "to": "麒麟R夜刀三技能结束后、阻挡判定前的空档"
+    },
+    {
+     "field": "condition",
+     "from": "夜刀在2秒21帧（解除不可阻挡后、阻挡判定前）",
+     "to": "从部署那一帧数起，部署为第0帧；无敌和不可阻挡按持续2秒20帧算"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2638,
+     "text": "它持续两秒20帧的无敌"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2450,
+     "text": "阻挡帧在无论在什么情况下都死板的既定的 按照部署的3N加一帧部署 下一帧是第一次"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2585,
+     "text": "如果部署下一帧是索敌帧的话"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2599,
+     "text": "双王就会直接抬手"
+    }
+   ],
+   "reason": "原卡没说从哪里数起，也写成一定会被打；43:05–43:19 说远程敌人要正好赶上索敌帧才会抬手。2秒21帧＝第81帧，不是3N＋1帧，验算无误。麒麟R夜刀三技能来自 PRTS（无敌和不可阻挡同时持有），主播只说「夜刀」。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_284:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "具有「至少造成30%攻击力伤害」保底天赋的干员，其机制底层实现逻辑是在抗性结算环节中将默认的 0.05（5%）保底伤害乘数直接替换为 0.3（30%）。",
+     "to": "「至少造成攻击力30%的伤害」这类天赋，保底是单独按自己的攻击力数值算的，不乘技能倍率，不是把物理伤害保底的0.05改成0.3。主播早先讲课时以为是改0.05，后来实测才改口。"
+    },
+    {
+     "field": "subject",
+     "from": "保底伤害天赋（如至少造成30%攻击力伤害）",
+     "to": "「至少造成攻击力30%的伤害」一类的保底天赋"
+    },
+    {
+     "field": "condition",
+     "from": "干员拥有攻击保底乘数修改类天赋",
+     "to": "正常算出的伤害低于这个保底值时"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "general_mechanism"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_284:c02",
+       "vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_025:c01"
+      ],
+      "best": "vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_025:c01",
+      "relation": "contains",
+      "extra": "点明不是把物理伤害保底的0.05改成0.3，并记下主播早先的说法后来改口"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+     "t": 6603,
+     "text": "咦至少造成攻击力30%的伤害 原来是不算倍率的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1mmxc6JE53_p1_43157882264.txt",
+     "t": 6637,
+     "text": "我以前一直以为把那个物伤保底 0.05改成0.15 原来他是一个单纯按自己攻击力数值的保底吗"
+    }
+   ],
+   "reason": "原引文 21:01–21:17 是主播早先的说法，已被本人推翻：BV1mmxc6JE53 P1 110:03、110:37 实测后说不是改0.05那个系数，是单独按自己攻击力数值保底、不算倍率。原引文按规则保留，只作早先说法的记录。库内 20261228_new02_025:c01 是同一结论。重复标注（本批新找到）：改正后两张说的是同一条保底规则。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_311:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在属性计算框架中，萨卡兹肉鸽旧版「血肉畸变」的乘算效果位于局外藏品乘算结算之后、进图取整之前，以独立乘区形式进行×0.5结算。",
+     "to": "水月与深蓝之树的排异反应「血肉畸变」，最开始是局外的一个单独乘区：在藏品乘算之后、进图取整之前，再额外乘0.5。DLC 更新后，为了让它能传染，它改成了局内的最终乘算，不再按这个位置算。"
+    },
+    {
+     "field": "subject",
+     "from": "血肉畸变（旧版）",
+     "to": "水月与深蓝之树的排异反应「血肉畸变」（旧版）"
+    },
+    {
+     "field": "condition",
+     "from": "包含血肉畸变等结算效果的局外属性计算时",
+     "to": "局外单独乘区的算法指 DLC 更新前的旧版；改成局内最终乘算指更新后排异反应可以传染时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2145,
+     "text": "水月DLC更新之后 就是呃 血肉畸变变成了一个可以被那个传染的东西"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2161,
+     "text": "为了让它能传染 它不再可以是一个局外的加成 从而被改成了局内的最终成"
+    }
+   ],
+   "reason": "血肉畸变是水月与深蓝之树的排异反应（PRTS），不是萨卡兹肉鸽；64:44 只说「最开始」，35:45–36:01 说水月 DLC 更新后为了能传染改成了局内最终乘。和库内 293:c02 部分重合。「可以传染时才改成局内」据 PRTS 和库内 293:c02。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_387:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_387:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_498:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第24组）：三张是同一句天赋描述：造成物理伤害时有一定概率提升攻击力。第2张点明是第一天赋、提升的是自身。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_400:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "克莱门莎二技能的单次攻击伤害为2.5倍攻击力倍率",
+     "to": "克莱门莎二技能「风暴潮」专精三时，每次普攻造成攻击力2.5倍的伤害；第一天赋触发时，再另外乘1.35倍（没有潜能加成时的数值）。"
+    },
+    {
+     "field": "subject",
+     "from": "克莱门莎二技能的单次攻击伤害",
+     "to": "克莱门莎二技能期间的普攻伤害倍率"
+    },
+    {
+     "field": "condition",
+     "from": "克莱门莎开启二技能后，单次攻击命中并结算伤害时",
+     "to": "二技能专精三，第一天赋没有潜能加成；指克莱门莎自己的普攻，不是漩涡的伤害"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+     "t": 3579,
+     "text": "诶不对 我是不是写反了普攻2.5倍的"
+    }
+   ],
+   "reason": "倍率没写专精等级。250%是二技能专精三的数值，七级是230%（PRTS），主播没报专精等级。56:25 那一下还另乘了第一天赋的1.35；59:39 主播确认2.5倍是普攻的，不是漩涡的。第一天赋精英二是135%，高潜能时更高（PRTS），1.35对应没有潜能加成。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "克莱门莎（与海为敌）三技能消耗弹药触发轰炸时，每次轰炸造成的物理伤害倍率为300%（3倍）。",
+     "to": "克莱门莎三技能「与海为敌」专精三时，每次轰炸造成攻击力300%（3倍）的物理伤害。"
+    },
+    {
+     "field": "subject",
+     "from": "克莱门莎三技能（与海为敌）轰炸",
+     "to": "克莱门莎三技能「与海为敌」的轰炸"
+    },
+    {
+     "field": "condition",
+     "from": "全场敌人侵蚀损伤爆发消耗弹药触发轰炸时",
+     "to": "三技能专精三；有敌人侵蚀损伤爆发、消耗弹药触发轰炸时"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+     "t": 278,
+     "text": "轰炸是三倍物理伤害2.5倍元素"
+    }
+   ],
+   "reason": "倍率没写专精等级。300%是三技能专精三的数值，七级是270%（PRTS）；主播77:53实测为三倍，没报专精等级。P4 4:38 也说轰炸三倍物理。和库内 512:c01 重合。重复标注（本批新找到）：都是克莱门莎三技能专精三的轰炸倍率，第3张把物理3倍和元素2.5倍写在一起。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "克莱门莎（与海为敌）三技能消耗弹药触发轰炸时，造成的元素伤害倍率为250%（2.5倍）。",
+     "to": "克莱门莎三技能「与海为敌」专精三时，每次轰炸造成攻击力250%（2.5倍）的元素伤害。"
+    },
+    {
+     "field": "subject",
+     "from": "克莱门莎三技能（与海为敌）轰炸",
+     "to": "克莱门莎三技能「与海为敌」的轰炸"
+    },
+    {
+     "field": "condition",
+     "from": "全场敌人侵蚀损伤爆发消耗弹药触发轰炸时",
+     "to": "三技能专精三；有敌人侵蚀损伤爆发、消耗弹药触发轰炸时"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1BCpw6cENH_p4_42517005027.txt",
+     "t": 278,
+     "text": "轰炸是三倍物理伤害2.5倍元素"
+    }
+   ],
+   "reason": "倍率没写专精等级。250%是三技能专精三的数值，七级是200%（PRTS）；主播78:40实测为2.5倍，没报专精等级。P4 4:38 也说2.5倍元素。和库内 512:c01 重合。重复标注（本批新找到）：都是克莱门莎三技能专精三的轰炸倍率，第3张把物理3倍和元素2.5倍写在一起。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_476:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_476:c02",
+      "relation": "contains",
+      "extra": "点明是三技能的轰炸"
+     }
+    }
+   ],
+   "reason": "重复标注（第25组）：第1、3张都是三技能的弹药轰炸受第一天赋影响，第3张多写了由侵蚀损伤爆发触发。第2张是二技能漩涡的物理伤害，对象不同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_442:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_442:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_497:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_547:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第7组）：四张是同一条减伤天赋：按部署朝向，身前敌人（含被阻挡的）造成的物理和法术伤害降低。第2张已含全部定性内容，并多出30%/50%的数值，其余三张没有与之冲突的数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_476:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_476:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_476:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第25组）：第1、3张都是三技能的弹药轰炸受第一天赋影响，第3张多写了由侵蚀损伤爆发触发。第2张是二技能漩涡的物理伤害，对象不同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_387:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_498:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第24组）：三张是同一句天赋描述：造成物理伤害时有一定概率提升攻击力。第2张点明是第一天赋、提升的是自身。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_442:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_497:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_547:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第7组）：四张是同一条减伤天赋：按部署朝向，身前敌人（含被阻挡的）造成的物理和法术伤害降低。第2张已含全部定性内容，并多出30%/50%的数值，其余三张没有与之冲突的数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_497:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_442:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_497:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_547:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+      "relation": "contains",
+      "extra": "点明这是第二天赋"
+     }
+    }
+   ],
+   "reason": "重复标注（第7组）：四张是同一条减伤天赋：按部署朝向，身前敌人（含被阻挡的）造成的物理和法术伤害降低。第2张已含全部定性内容，并多出30%/50%的数值，其余三张没有与之冲突的数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_498:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_387:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_498:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_490:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第24组）：三张是同一句天赋描述：造成物理伤害时有一定概率提升攻击力。第2张点明是第一天赋、提升的是自身。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_410:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_512:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：都是克莱门莎三技能专精三的轰炸倍率，第3张把物理3倍和元素2.5倍写在一起。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_547:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_442:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_497:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_547:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_491:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第7组）：四张是同一条减伤天赋：按部署朝向，身前敌人（含被阻挡的）造成的物理和法术伤害降低。第2张已含全部定性内容，并多出30%/50%的数值，其余三张没有与之冲突的数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_551:c02",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "敌人带盾，且破盾时会重置攻击动作（主播只拿一关里的一个敌人举例）",
+     "to": "敌人带盾，且破盾时会重置攻击动作"
+    }
+   ],
+   "reason": "结论和30:11原话一致。条件里「主播只拿一关里的一个敌人举例」是出处说明，移到这里：29:40–30:24 只讲了一关里的一个敌人，敌人名和关卡名都没报。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_693:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "克莱门莎二技能的漩涡对敌人造成过一次伤害后，敌人再进入隐匿也会继续受到漩涡的伤害。",
+     "to": "克莱门莎二技能漩涡的持续伤害是一个 Buff，只要已经挂到敌人身上，敌人之后恢复隐匿也会继续受到伤害。第一次伤害在恢复隐匿之后才打出来也可以。"
+    },
+    {
+     "field": "subject",
+     "from": "克莱门莎二技能的漩涡",
+     "to": "克莱门莎二技能漩涡的持续伤害"
+    },
+    {
+     "field": "condition",
+     "from": "漩涡已经对该敌人造成过至少一次伤害；敌人之后才进入隐匿",
+     "to": "漩涡的持续伤害已经挂到敌人身上，敌人之后才恢复隐匿"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p1_42591784930.txt",
+     "t": 2607,
+     "text": "Buff挂上就是挂上了隐匿回复 为什么会把Buff撤掉呢 这个旋涡也是个dot 也是个Buff 一样的一样的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+     "t": 651,
+     "text": "注意这里已经恢复隐匿了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+     "t": 657,
+     "text": "然后出的dot"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1gpp46QEwe_p2_42593356669.txt",
+     "t": 660,
+     "text": "只要确保挂上了 恢复隐匿就是无所谓的事"
+    }
+   ],
+   "reason": "原引文 P2 48:04–49:44 可能夹着别人视频里的话。主播自己的话（P1 43:27、P2 10:51–11:18）说关键是 Buff 挂上，恢复隐匿后才出伤也行，所以「已经造成过一次伤害」这个条件太严。和库内 623:c02 几乎一样。这几条原引文按规则保留；主播不同意视频里「要先造成一次伤害」的说法，以 P2 10:51–11:18 的话为准。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_723:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_723:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_723:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：同一段话：撞墙时朝墙的速度清掉、平行的速度磨损一部分；第1张多写了0.4倍。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_723:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_723:c01",
+      "relation": "contains",
+      "extra": "不限高速，失衡中撞墙都适用"
+     }
+    }
+   ],
+   "reason": "重复标注（本批新找到）：同一段话：撞墙时朝墙的速度清掉、平行的速度磨损一部分；第1张多写了0.4倍。"
+  }
+ ]
+}
