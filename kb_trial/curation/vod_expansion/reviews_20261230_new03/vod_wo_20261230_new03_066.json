@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_066",
+  "stem": "BV1FBxC64ER4_p5_43214964930",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "8f051d7f8c594ddfd9ec2ed8fb872d9d721d47d55a7c8312ec90f3bd244c6108",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播推算阿消推赤金的站位：阿消的「建设半径」是一，而距离是 1.414，半径偏小，所以得让阿消向下阻挡。",
+      "verdict": "reject",
+      "reason": "同批重复：和 069/c01 是同一件事，这里还在边算边试，1.414 从哪到哪没有说清。阿消溅射半径1，PRTS 页面（网页资料）已给出。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

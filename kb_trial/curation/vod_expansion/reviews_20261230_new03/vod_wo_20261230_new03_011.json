@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_011",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "dbb584fcdf5f99a4e793817ae01bf986945fdebdbca3b0acdc3b9fbb02a74727",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "温蒂在弹道飞行中撤退时，自己的弹道会在撤退前直接命中，温蒂的小水泡也一样。",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:20261226_gapfill01:BV1g3NC6pEFt_p1_39902972402:vod_wo_20261226_gapfill01_038:c01（撤退温蒂时水炮立即命中）。命中在撤退之前结算、推力因此有效这一点已并入 010/c01。「小水泡也是一样的」紧跟在阿消的演示后面，看不出是说和温蒂一样还是和阿消一样，没有采用。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

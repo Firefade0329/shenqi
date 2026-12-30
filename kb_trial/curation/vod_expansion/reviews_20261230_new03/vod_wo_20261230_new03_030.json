@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_030",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "9e8f5c3139983c6f96e1ae551e0a66598666f5b3691c063c28f37e1254e11dfa",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "起飞并没有让单位变成飞行单位，不能根据能否打到起飞的单位来判断是否对空；能打起飞的单位可能打不到真正飞行的炎佑。",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_002:c01（起飞后仍是地面单位，和「不会攻击飞行单位」无关）。能打起飞不等于能对空这层意思写进了 032/c01 的限制。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

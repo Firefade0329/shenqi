@@ -1,0 +1,37 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_002",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "1e9a81e3fe308373578a91d94234098ec20a3ccd1dc49661bfd86a631b348785",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "推击手的推人技能（例如温蒂、阿消、食铁兽的）索敌时不锁阻挡：不会因为自己正阻挡着某个敌人，就固定去锁这个敌人。",
+      "subject": "推击手的推人技能（温蒂、阿消、食铁兽等）",
+      "condition": "推击手释放推人技能、选取目标时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "就是说推击手的这些技能 包括那个温蒂阿消食铁兽 他们的索敌都是不锁阻挡的",
+          "t_start": 1078,
+          "t_end": 1095
+        }
+      ],
+      "reason": "主播当作「一个小机制」明确讲出，语气确定。库内 vod_b2:vod_wo_vod_b2_160:c01 说近战单位优先攻击自己阻挡的敌人，这一条是推击手推人技能的例外，没有重复条目。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "主播只说了「不锁阻挡」四个字，冒号后面是按字面展开；被阻挡的敌人同样在范围内时，会不会仍然被选中，没有讲。",
+        "点名的是温蒂、阿消、食铁兽，没有逐个说是哪几个技能，也没有在这段里单独测试。",
+        "PRTS 页面写阿消二技能向攻击范围内距离最近的一名地面敌人发射，和这条不冲突；主播在同场 P7 10:22 说食铁兽是范围索敌。",
+        "库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c01 写近战单位优先攻击自己阻挡的敌人，讲的是近战单位的一般攻击；本条只讲推击手的推人技能。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留；"
+}

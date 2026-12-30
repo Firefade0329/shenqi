@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_076",
+  "stem": "BV1FBxC64ER4_p7_43218503371",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "3128116497aa8c187d382c71496eae1b9df47f7484c05fc347c4e679ab335c95",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿消推赤金时位置必须是右上，不能是左上，左上会出问题。",
+      "verdict": "reject",
+      "reason": "同批重复：已写进 075/c01 的结论；45度方向的原因 075/c01 的理由里也写了，P1 的 007/c01 讲的是同一件事。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

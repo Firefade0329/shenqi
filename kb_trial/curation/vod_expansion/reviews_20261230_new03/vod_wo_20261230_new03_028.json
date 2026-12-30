@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_028",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "f64d8b8240fc8e48e3fb2c449e7e91413352496f176e286a741203fb5af8dee3",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "从不可通行地块放克莱门莎时，如果离敌人太近，弹道还没出该格子就碰撞判定，敌人会被判为不可跟随而不传送；离敌人远一点，让弹道出了该格子再碰撞就可以。",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一条规则，「离远一点就可以」已并入 022/c01。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

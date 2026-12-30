@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_037",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "236afaf99cdf6930f07e1d83a1487c0b9f99f2d8bbf72f3ac7be00407e8d6f86",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "“桥夹”克里夫的attack动画是50帧，前摇22帧。",
+      "verdict": "pending",
+      "reason": "50帧是动画数据，P2 里换算成罚站52帧后实测过，由 P2 的工单处理。前摇22帧只在这里报过一次，没有进游戏验证。缺：第一形态和第二形态各自从索敌到出伤的实测帧数，以及22帧是哪个形态的。"
+    }
+  ],
+  "review_note": "0 条保留；c01 pending"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_025",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "757b55ac77193ed13196b778dbc748442a5bfa61c82de5c55725044f4e13055d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌人被推进去之后会慢腾腾地跑的地块，就是不可通行地块。",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_607:c01 和 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c01。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

@@ -1,0 +1,54 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_051",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "922df21b64206e6df034dd6ff961762f358803b1adb7c987c44876e856dd6e78",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "“桥夹”克里夫的技能锁定目标时，画面上有明显的特效；打普攻时没有，可以用来分辨这一次索敌的是技能还是普攻。",
+      "subject": "“桥夹”克里夫的技能索敌",
+      "condition": "逐帧看画面、判断这次索敌的是技能还是普攻时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "从现在的表现来看 技能索敌是有明显的特效的 这一点是可信的",
+          "t_start": 5350,
+          "t_end": 5364
+        },
+        {
+          "text": "除黄框才是技能锁定",
+          "t_start": 5364,
+          "t_end": 5413
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "text": "他只打了普攻 证明有问题",
+          "t_start": 5329,
+          "t_end": 5345
+        },
+        {
+          "stem": "BV1FBxC64ER4_p2_43205986835",
+          "text": "就比如说这个桥夹 桥夹这个普攻和技能冷却是独立的这个东西呃",
+          "t_start": 6996,
+          "t_end": 7009
+        }
+      ],
+      "reason": "主播逐帧测“桥夹”时用它判断这一次是技能还是普攻，语气肯定（「这一点是可信的」）。页面没有写锁定时的画面表现。",
+      "limitations": [
+        "「除黄框」疑为「出黄框」，特效大概是一个黄框，没有核听原片、没有看画面，所以没有写进结论。",
+        "“打普攻时没有”由后一句「才是技能锁定」得出。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

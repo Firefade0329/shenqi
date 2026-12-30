@@ -1,0 +1,57 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_036",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "6ea4ab4f29170bd5ceb6cfd5cc187536c68701fd3c02c1e8e7c73b308a6701fe",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "号角带集成战略模组后能攻击隐匿敌人，指的是号角自己可以索敌到隐匿单位，并不反隐：不会让敌人的隐匿失效。",
+      "subject": "号角的集成战略模组（ISW-A）的「可以攻击隐匿敌人」",
+      "condition": "集成战略中，号角装备该模组",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "他这个打隐匿是千怀那种 自己可以索敌隐匿单位 但是不反隐不反隐",
+          "t_start": 5658,
+          "t_end": 5668
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "主要是这个三这个可以攻击隐匿敌人呢 他不只是一个一技能笑话的事",
+          "t_start": 5498,
+          "t_end": 5512
+        },
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "号角加攻有多少数值",
+          "t_start": 2571,
+          "t_end": 2596
+        }
+      ],
+      "reason": "模组说明只写「可以攻击隐匿敌人」，主播补充了它不反隐，说明里没有这一点；语气确定。库内 qq_expansion:w001740:c02 讲的是号角给目标挂反隐，和模组特性不是一回事。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "主播看着模组说明讲的，没有进图测试。",
+        "「千怀那种」指哪个干员没有核准，没有写进结论。",
+        "号角一技能的照明区域本来就能让隐匿失效（PRTS 页面，网页资料），不在这条的范围内；库内 qq_expansion:w001740:c02 说号角能给目标挂反隐，没有说是几技能，也没有提这个模组。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "号角二、三技能本来也不反隐，因此模组的可攻击隐匿敌人对二、三技能是真正的大强化。",
+      "verdict": "reject",
+      "reason": "强度评价；「二三技能本来也不反隐」看技能说明就知道。"
+    }
+  ],
+  "review_note": "1 条保留；c02 reject"
+}

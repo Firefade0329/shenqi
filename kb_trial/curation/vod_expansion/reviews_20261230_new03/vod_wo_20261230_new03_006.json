@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_006",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "c004cf779ee7f555325e326e9e664ddfeb491a82ad0ecf0397a4131d74726131",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿消推赤金的推法：阿消一开始不往左推；先挡怪，用二阻挡的阻挡偏移让怪偏移到右边，再到下面把怪往右挤到墙边，让阿消往下推、溅射赤金，推两格，再重新部署过来继续推。",
+      "verdict": "reject",
+      "reason": "整段对着画面说「这里」「那里」，看不出位置，方向也说了一半又改口（22:43「不对 阿消不能放这里」）。同一套打法在 P7 9:04 到 13:36 实际打成后有完整讲解。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

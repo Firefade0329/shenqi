@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_001",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "32876f9ee6408c7ab9bc1e5280b5cb286a39c315ebb62f2ab23b9b5c9af16d59",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "干员部署一次后再部署费用变成1.5倍，部署两次后变成两倍，两倍就是再部署费用的上限；例如8费干员第一次撤退后变成12费，再部署再撤退后变成16费。",
+      "verdict": "reject",
+      "reason": "讲的是所有人都能查到的基础规则，没有实测或额外机制。PRTS「部署费用」页面已给出：每次退场累积一层，每层加0.5倍，上限两层。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_041",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "9c4a61be01a5deada550ae1b59429aac6003905e3a61dcde992a6b03d9a0a272",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "红旗手的半径是2.6，若乘二则为5.2",
+      "verdict": "reject",
+      "reason": "「红旗手」是「轰击手」的听写错字，指匪帮轰击者；攻击范围半径2.6 PRTS 页面（网页资料）已给出。乘二得5.2是假设，主播自己也说的是「要是」。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

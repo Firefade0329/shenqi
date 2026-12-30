@@ -1,0 +1,36 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_033",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "1b9df92814c4e879ea56fe6d8532b1411e1a13640077b70a0ec81e6a64421a4d",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "元素损伤本身没有「能不能对空」的区分，能不能打到飞行单位，看的是造成损伤的单位能不能对空。",
+      "subject": "元素损伤",
+      "condition": "判断损伤能不能作用于飞行单位时",
+      "scope": "universal",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "不是不能说损伤可以对空 只有这个打损伤的这个人能不能对空 没有这个损伤可不可以对空",
+          "t_start": 5308,
+          "t_end": 5320
+        }
+      ],
+      "reason": "纠正「损伤可以对空」这种说法，结论明确，库内没有同类条目。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "口头说明，没有演示。",
+        "没有讲损伤爆发之后的效果对飞行单位是否有例外。",
+        "同一个单位的不同攻击，能不能对空可以不一样，要看造成损伤的那次攻击，例如赤刃明霄陈三技能的普攻和剑气，见库内 vod_expansion:20261226_backlog05:BV1yaFXz3EYN_p1_35969370675:vod_wo_20261226_backlog05_031:c01、c02。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留；"
+}

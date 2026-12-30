@@ -1,0 +1,941 @@
+{
+  "batch": "20261230_new03",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 79,
+  "decisions_count": 102,
+  "keep_count": 23,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20261230_new03_001",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "讲的是所有人都能查到的基础规则，没有实测或额外机制。PRTS「部署费用」页面已给出：每次退场累积一层，每层加0.5倍，上限两层。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_002",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "推击手的推人技能（例如温蒂、阿消、食铁兽的）索敌时不锁阻挡：不会因为自己正阻挡着某个敌人，就固定去锁这个敌人。",
+      "subject": "推击手的推人技能（温蒂、阿消、食铁兽等）",
+      "condition": "推击手释放推人技能、选取目标时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当作「一个小机制」明确讲出，语气确定。库内 vod_b2:vod_wo_vod_b2_160:c01 说近战单位优先攻击自己阻挡的敌人，这一条是推击手推人技能的例外，没有重复条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_003",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只描述别人一段视频里的一次推法，没有写出地图坐标和站位，别人无法复用；「沿墙推为什么会磕出去」这段没有展开讲。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_004",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「推与拉」页面的表里，受力等级1、有弹道时的位移是2.13705格，主播是在引用这个数。推两次约4.3格只是乘2，他自己接着说磕墙会磨损。同场 P7 19:49 又说了一次同一个数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_004",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只针对一段视频里的一次站位。偏下多少也前后不一：这里按从格子中心算是0.13格，P7 19:56 说0.2到0.3格；完整的理由（蓝门半径0.05）在 P7。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_005",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一条规则，已把0.5格和0.55格写进 022/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_006",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "整段对着画面说「这里」「那里」，看不出位置，方向也说了一半又改口（22:43「不对 阿消不能放这里」）。同一套打法在 P7 9:04 到 13:36 实际打成后有完整讲解。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_007",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "阿消、莱伊朝下推赤金条时，赤金条正好在干员左下45度，方向算「下」，可以直着往下推；正好在干员右下45度，方向算「右」，往下推会触发力度衰减，并且把它往右下推。",
+      "subject": "阿消、莱伊向下推赤金条时的45度方向判定",
+      "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」；干员朝下推，赤金条在正45度的斜角上",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先讲判定，同场 P7 实际打成之后又强调只能右上、不能左上，两处对得上：干员在右上，赤金条就在干员的左下。库内 fc1:其他-9-13#r5、#r6 只对沙地兽说过右下算右、左下算下，而且右下那条标着待实测；这一条是干员自己推，结论同向。PRTS「推与拉」页面只写夹角大于45度才修正，没有写正好45度怎么算。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_007",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "和 007/c01 是同一件事的另一种说法，已作为佐证并入 007/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_008",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "主播一边看说明一边讲，中间夹着「我觉得就应该给怪加攻速」这类看法；同场 1:30:45 又说敌方狂躁还没有实装。不是已经成立的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_009",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是附和一句「自己吃不到 那确实吃不到」，没有说明是哪个干员的哪一项效果、为什么吃不到；「尹一辉」和「减四费」指什么，前后文看不出来。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_010",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "阿消这类有弹道的推人技能，弹道还没命中就撤退干员，弹道会失去来源，命中后推不动敌人；推力往哪边推、力度衰不衰减，都要根据来源来定。温蒂是例外：她撤退时弹道先命中，之后才算撤退，所以推力仍然有效。",
+      "subject": "推力弹道的来源",
+      "condition": "推力有弹道，弹道飞行途中撤退发射它的干员",
+      "scope": "universal",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场用温蒂、阿消等干员演示后讲原因。库内 vod_b2:vod_wo_vod_b2_347:c03 讲弹道在干员撤退后仍保留部分附带效果，没有讲推力；20261226_gapfill01_038:c01 只讲温蒂撤退时水炮立即命中，没有讲这对推力意味着什么。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_011",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:20261226_gapfill01:BV1g3NC6pEFt_p1_39902972402:vod_wo_20261226_gapfill01_038:c01（撤退温蒂时水炮立即命中）。命中在撤退之前结算、推力因此有效这一点已并入 010/c01。「小水泡也是一样的」紧跟在阿消的演示后面，看不出是说和温蒂一样还是和阿消一样，没有采用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_012",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「推与拉」页面把食铁兽的一、二技能列为没有弹道的特效类推动。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_013",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是在解读模组说明里的一句话，自己还说技力「可能没有上限吧」，具体上限是多少也没有。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_014",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "随口一提的数值，没有额外机制，页面可查。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_015",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS 缪尔赛思页面写明复制比例从90%变为100%。主播用词是「应该」，中间还改口过一次。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_016",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "用反问带出来的常识，没有机制内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_017",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是念模组说明，PRTS 页面已给出（12%侵蚀损伤）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_017",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "强度评价，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_018",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只说「很多判定」，没有说是哪些；随后想拿别的干员演示，没有演示成（59:16「他是真判定吗 那就不应该用他举例子」），最后只剩克莱门莎能说明，已收在 022/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_019",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一条规则，已并入，并用这里的原文作佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_020",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "同一次演示的过程描述，结论已收在 020/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_020",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「克莱门莎」二技能备注写明放逐条件、先扣重量、放逐后路径不可达立刻终止，本条可以由它直接推出；累计重量上限8库内 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_639:c01 已有。「不可传送的不占重量」原话说得笼统，和页面对「被传送免疫」的写法对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_021",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS 克莱门莎页面写明被放逐的敌人落后于放逐舱时才会被传送到放逐舱的位置；库内 vod_b2_717:c01 也已收「逐帧传送到放逐弹道的坐标处」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_022",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "克莱门莎站在不可通行地块上放二技能时，带不走紧邻一格的敌人：敌人离地块边缘约0.5格，放逐舱的碰撞半径有0.55格，还没飞出自己那一格就碰到了敌人；碰到的那一刻两者之间寻路不连通，就不放逐，之后也不会再带走它。敌人再远一点，等放逐舱飞出那一格才碰到，就能带走。",
+      "subject": "克莱门莎二技能放逐舱对紧邻敌人的可达判定",
+      "condition": "克莱门莎部署在不可通行地块；敌人在可通行地块",
+      "scope": "entity_mechanism",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在同场多次讲解并当场演示：放在不可通行地块时紧邻的敌人没有放逐标记。005、019、024、028 说的是同一条规则，合并在这里。库内没有这条；vod_b2_699:c01 讲的是自缚单位，原因不同。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_023",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_639:c01（累计重量上限8）；大盾4重量、能推两个只是由它算出来的例子。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_024",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一条规则；「如果半径只有0.3」是假设，不单独收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_025",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_607:c01 和 vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_077:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_026",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "敌人带有缚地状态，不影响克莱门莎二技能的放逐舱把它传送走；缚地和自缚是两种不同的状态。",
+      "subject": "缚地状态与克莱门莎的放逐",
+      "condition": "克莱门莎二技能的放逐舱碰到带缚地状态的敌人",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场反驳「因为缚地所以没被放逐」的解释，语气确定。库内 vod_b2_699:c01 说自缚单位不会被挂上克莱门莎的传送，这一条说明缚地不一样。PRTS 页面列的放逐条件里有自缚，没有缚地，和这条一致。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_027",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_017:c01（匪帮射手技能的5秒自缚）；PRTS 页面也已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_027",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是现场查资料页，没有额外机制，PRTS 页面可查。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_028",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一条规则，「离远一点就可以」已并入 022/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_029",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只说「炮手」，没有说是哪个敌人；主播自己也说 PRTS 查得到。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_030",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:20261226_backlog06:BV1Q1jo6dEG8_p2_39372785252:vod_wo_20261226_backlog06_002:c01（起飞后仍是地面单位，和「不会攻击飞行单位」无关）。能打起飞不等于能对空这层意思写进了 032/c01 的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_031",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "讲的是怎么查证，不是机制；库内 qq_expansion:w000751:c04 已收 PRTS 怎么写对空。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_031",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "说的是资料页面的编写情况，不是机制；主播一分多钟后就查到4-5的远程敌人写了「不会攻击飞行单位」（1:25:00），和这句对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_032",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "我方没有可以部署的飞行单位；我方的飞行单位主要是“炎佑”这样的敌人类单位，活动关卡里的信使安洁莉娜也是飞行单位。敌人能不能对空，只在打这些我方飞行单位时才有区别。",
+      "subject": "我方阵营的飞行单位",
+      "condition": "截至2026年10月31日的版本",
+      "scope": "universal",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "语气确定，并在 PRTS 页面上指给观众看。库内 qq_expansion:w001878:c01 只说炎佑是敌人类的我方单位，backlog06_002:c01 只说起飞的干员仍是地面单位，没有这条归纳。字幕「岩国的区」「炎右」指“炎佑”，PRTS 页面写它的行动方式是飞行、阵营是我方。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_032",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只说有的敌人能打、有的打不了，没有名单也没有判断条件，没有可复用的内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_033",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "元素损伤本身没有「能不能对空」的区分，能不能打到飞行单位，看的是造成损伤的单位能不能对空。",
+      "subject": "元素损伤",
+      "condition": "判断损伤能不能作用于飞行单位时",
+      "scope": "universal",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "纠正「损伤可以对空」这种说法，结论明确，库内没有同类条目。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_034",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "紧接着改成「我记着应该是按照敌人类还是角色类算的」，没有把握。PRTS “炎佑”页面写它即将受到元素损伤前会取消这次损伤，也对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_035",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是当时版本有没有实装的情况，没有机制内容；库内 qq_expansion:w001157:c02 已有「目前没有我方躁狂损伤」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_036",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "keep",
+      "claim": "号角带集成战略模组后能攻击隐匿敌人，指的是号角自己可以索敌到隐匿单位，并不反隐：不会让敌人的隐匿失效。",
+      "subject": "号角的集成战略模组（ISW-A）的「可以攻击隐匿敌人」",
+      "condition": "集成战略中，号角装备该模组",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "模组说明只写「可以攻击隐匿敌人」，主播补充了它不反隐，说明里没有这一点；语气确定。库内 qq_expansion:w001740:c02 讲的是号角给目标挂反隐，和模组特性不是一回事。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_036",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "强度评价；「二三技能本来也不反隐」看技能说明就知道。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_037",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "pending",
+      "reason": "50帧是动画数据，P2 里换算成罚站52帧后实测过，由 P2 的工单处理。前摇22帧只在这里报过一次，没有进游戏验证。缺：第一形态和第二形态各自从索敌到出伤的实测帧数，以及22帧是哪个形态的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_038",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS “桥夹”克里夫页面写移动速度0.45。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_039",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "只是这一局的帧号读数，换一次出生时刻就变；同场 P2 又反复重测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_039",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p1_43202970651",
+      "verdict": "reject",
+      "reason": "由这一局的索敌帧推出来的一次性结果，换了出生帧就不成立。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_040",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "同批重复：普攻停52帧、技能停112帧由 043/c01 保留；普攻动画50帧已写进 043/c01 的佐证和理由。“多出的两帧是切状态机”这层意思，库内 vod_expansion:20261228_new02:BV1mmxc6JE53_p2_43160375191:vod_wo_20261228_new02_042:c01 已经有，它的佐证引文就是本段。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_040",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "只说二阶段的停步时长不一样，数值没说出来就换了话题，命题不完整。这个限制已写进 043/c01 的条件。第二形态攻击速度+100，帧数会变是页面能推出的。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_041",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "「红旗手」是「轰击手」的听写错字，指匪帮轰击者；攻击范围半径2.6 PRTS 页面（网页资料）已给出。乘二得5.2是假设，主播自己也说的是「要是」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_042",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫的远程普攻、近战普攻和技能共用普攻冷却：技能要等普攻冷却转好才能放，放完技能也要重新转一遍普攻冷却。",
+      "subject": "“桥夹”克里夫的普攻和技能",
+      "condition": "技能本身的30秒冷却另外单独计时，两边都转好才放技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播开测前就归成这一类，逐帧测出技能到普攻隔231帧之后又说了一遍「技能受普攻冷却影响消耗普攻冷却」。同场 1:56:36 说「普攻和技能冷却是独立的」，和本条不矛盾：那句说的是技能有自己的冷却计时，所以可以「卡一下普攻」让技能往后延，前提正是技能受普攻冷却影响。库内同样结论只有匪帮射手一条（vod_expansion:20261228_new02:BV1zTxi6eETX_p3_43189342092:vod_wo_20261228_new02_106:c01），对象不同。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_043",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫打一次普攻会停在原地52帧，放一次技能会停在原地112帧。",
+      "subject": "“桥夹”克里夫普攻和技能的停步时长",
+      "condition": "第一形态，攻击速度没有变化；从索敌那一帧开始算",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "两个数是主播看“桥夹”切格子的帧数反推的。验算：技能按110帧算，4+52+110=166，应在秒内第16帧；他记下的读数是18，4+52+112=168，正好是第18帧，所以技能停112帧，比110帧的动画多2帧。普攻动画50帧，停52帧，也是多2帧。后面实测技能后停112帧、走119帧就到下一次普攻索敌，112+119=231，和 049/c02 对得上。页面没有停步帧数；库内 20261228_new02 的 042/c01 只说停步时长由状态机决定，没有“桥夹”的数。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_044",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "库里已有：fc1:索敌-20-3#r1（只有移动状态机下才能远程索敌）和 qq_expansion:w001342:c02（眩晕等状态不能索敌）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_044",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "主播推算异常帧数时的中间一步。“同帧内先索敌后移动”库里已有 qq_expansion:w001586:c01；第12帧是这一局出生在第10帧才有的读数。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_045",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "主播自己接着说「这没有道理」。后面在 1:09:52 到 1:12:29 找到原因：第一次技能索敌比预想晚1帧，不是技能先移动后索敌。由 047/c01 取代。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_046",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "单次实测的分段读数。112帧停步加119帧走路等于231帧，已作为 043/c01、049/c02 的验算依据，不单独成条。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_047",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫出生后，第一次技能索敌和普攻索敌落在同一帧，不会错开。他的技能初始冷却是15秒，第一次技能索敌会额外多等1帧，正好和普攻索敌撞上；技能初始冷却不到10秒的敌人，两者才会错开。",
+      "subject": "“桥夹”克里夫出生后的第一次技能索敌",
+      "condition": "刚出生，还没有打过普攻或放过技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播原以为技能索敌比普攻索敌早1帧（11帧和12帧），实测对不上，追加两局后确认两者在同一帧，并归因到初始冷却15秒额外多1帧。验算：第10帧出生时普攻索敌在第12帧，之后每3帧一次；技能按常规是出生加15秒加1帧，即第11帧，再多1帧就是第12帧，15秒是450帧，能被3整除，所以正好撞在一起。库内 vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_007:c02 只讲初始冷却不超过10秒的敌人（满整秒加1帧），本条是它没有覆盖的那一侧。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_048",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "只有这几局才有的部署帧读数。它要证明的结论由 047/c01 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_049",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫放一次技能后，要到第231帧才会普攻索敌（技能索敌那一帧算第0帧）：技能动画到第110帧播完，120帧的普攻冷却这时才开始转，第230帧归零，再下一帧索敌。",
+      "subject": "“桥夹”克里夫放完技能后的普攻索敌",
+      "condition": "第一形态，攻击速度没有变化（攻击间隔4秒，即120帧）；放完技能后下一次出手是普攻",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "231帧是主播数出来的，其余几步由它反推。验算：110+120=230，下一帧是231；8秒是240帧，少9帧也是231；另一局读到停步112帧、走路119帧，加起来还是231。攻击间隔4秒与 PRTS 页面（网页资料）一致。库内 vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_010:c01 讲的是技能自己的冷却从动画播完开始转，本条是普攻冷却也从技能动画播完开始转，并给出帧数。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_049",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "同批重复：并入本单 c02，231帧就是 c02 的最后一步。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_050",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "一次失败的预测，原因当时没有查明。“只打普攻、没放技能”这个现象已作为 055/c01 的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_051",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫的技能锁定目标时，画面上有明显的特效；打普攻时没有，可以用来分辨这一次索敌的是技能还是普攻。",
+      "subject": "“桥夹”克里夫的技能索敌",
+      "condition": "逐帧看画面、判断这次索敌的是技能还是普攻时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧测“桥夹”时用它判断这一次是技能还是普攻，语气肯定（「这一点是可信的」）。页面没有写锁定时的画面表现。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_052",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "同批重复：并入 049/c02 的最后一步（第230帧归零、第231帧索敌）和 053/c01。通则库里也有 qq_expansion:w000677:c03。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_053",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫打完一次普攻后，如果下一次出手是技能，技能索敌在第121帧（上一次普攻索敌那一帧算第0帧）：120帧的普攻间隔过完，再下一帧才索敌。",
+      "subject": "“桥夹”克里夫打完普攻后的技能索敌",
+      "condition": "第一形态，攻击速度没有变化；这时技能自己的冷却已经转好",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先算出普攻索敌在第21帧、技能索敌在4秒后的第22帧，当局带了琴柳减攻速，作废；下一局重测，数完四秒后先说21、马上改成22。验算：4秒是120帧，从第21帧到4秒后的第22帧正好121帧。它和 049/c02 的231帧差110帧，就是技能动画的长度：普攻从索敌那一帧开始算间隔，技能要等动画播完才开始转普攻冷却。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_053",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "同批重复：和 049/c02 是同一个231帧，已作为它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_054",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p2_43205986835",
+      "verdict": "reject",
+      "reason": "同批重复，而且单写「独立」会和 042/c01 看起来矛盾。它的意思是技能有自己的冷却计时，已写进 042/c01 的条件和 055/c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_055",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "keep",
+      "claim": "“桥夹”克里夫的技能索敌和普攻索敌各走各的索敌帧，不在一起。技能冷却已经转好时，他也可能先打出一发普攻。",
+      "subject": "“桥夹”克里夫的技能索敌帧和普攻索敌帧",
+      "condition": "已经打过普攻或放过技能之后；刚出生的第一次除外，那时两种索敌在同一帧",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播测完之后的归类，拿“桥夹”和技能、普攻共用索敌帧的敌人对比。P2 里他预测放过一次技能后两种索敌仍在同一帧，结果“桥夹”只打了普攻，预测落空，和本条一致。库内 qq_expansion:w000458:c02 只说技能索敌帧和普攻索敌帧「可以分开」，没有点明哪个敌人是这样。和 042/c01 不矛盾：索敌帧分开，但技能仍然要等普攻冷却转好。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_055",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "keep",
+      "claim": "有些敌人的技能索敌和普攻索敌共用同一个索敌帧。这类敌人的技能转好后不会马上放，要等到下一个普攻索敌帧才放；普攻索敌帧固定每3帧一次，从哪一帧开始数由上一次普攻决定。",
+      "subject": "技能和普攻共用索敌帧的敌人",
+      "condition": "敌人的技能索敌帧和普攻索敌帧合一",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播拿它和“桥夹”对比。库内 fc1:索敌-22-12#r0 只在条件里提到净罪的激光头共用索敌帧，没有说技能什么时候放出来，本条补这一点。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_056",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "keep",
+      "claim": "用伊内丝骗敌人索敌时，要比没有落地隐的干员提前一帧部署。她有一帧落地隐，提前一帧就把这一帧用掉，到索敌帧时效果等于没有落地隐的干员。",
+      "subject": "伊内丝的落地隐",
+      "condition": "伊内丝带的是落地隐只有一帧的技能；要让敌人在指定的索敌帧索敌到她",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "同一句里「落地音」「落地隐」都是落地隐的听写。8月22日的课上主播把道理讲全了：伊内丝有一帧落地隐，不提前一帧，敌人索敌时她还不可选中，就会去打别人。库内 qq_expansion:w000446:c03 只说伊内丝三技能有1帧落地隐匿、骗不到索敌，没有说提前一帧部署就能解决。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_056",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "库里已有：fc1:索敌-3-2#r8（索敌帧的概率来源于骗前摇）、fc1:索敌-3-2#r6（同样操作复刻不了，因为前摇带来索敌帧概率）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_057",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "库里已有：fc1:帧时序与计时器-37-5#r5（掉帧指掉动画帧）、vod_expansion:vod_b2:BV1KtHX6nEZS_p1_42574483316:vod_wo_vod_b2_558:c02（设备性能会改变前摇浮动的概率）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_058",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "一费走30帧，库里已有 vod_expansion:20261228_new02:BV1zTxi6eETX_p3_43189342092:vod_wo_20261228_new02_128:c02。前十费的读数到底一不一样，主播说到「前十费是唉 怎么说呢」就停了，第二天的说法见 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_058",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "主播第二天改口：2026-11-01 BV1AoxW6kEbn P1 1:16:01 说「按照0~29定义法 在那个前十费是不存在第29帧的」，满费那一帧藏进了下一费。改口前的不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_059",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "只说不能认为两类都有三帧索敌，没有说哪一类有、哪一类没有，命题不完整。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_059",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「技能」页「敌人的技能与其spdata」一节已写明冷却类和技力类的区别。同一句原话已是库内 vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_010:c01 的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_060",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "keep",
+      "claim": "敌人的大部分技能，被骗出抬手以后也会打完一整套，不会只做完前摇就结束。",
+      "subject": "敌人的技能",
+      "condition": "抬手之后目标撤走（骗抬手）；大部分技能如此，不是全部",
+      "scope": "universal",
+      "category": "帧时序",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "回答提问时强调的规则。库内 20261228_new02 的 010/c01 引过这句作佐证，但结论只写了冷却从什么时候开始转，没有写技能会打完整套。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_060",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "keep",
+      "claim": "敌人的技力类技能，要等技能动画播完才开始回技力；骗出抬手后也不会从前摇结束就开始回。",
+      "subject": "敌人的技力类技能",
+      "condition": "技能被骗出抬手后仍打完一整套（大部分技能如此）",
+      "scope": "universal",
+      "category": "技力",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "原话说回SP和转冷却都从技能动画结束开始。冷却类那一半库里已有 vod_expansion:20261228_new02:BV1mmxc6JE53_p1_43157882264:vod_wo_20261228_new02_010:c01，这里只留技力类那一半。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_061",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "pending",
+      "reason": "只有一句「一倍速和子弹时间 和二倍速子弹时间都是一样的」，前后都是游戏语音，看不出在回答什么、「一样」指流速还是别的；全部逐字稿没有第二处可以印证。缺：看原片确认所指。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_062",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p4_43211820325",
+      "verdict": "reject",
+      "reason": "没有说怎么卡、什么条件下能卡，只是选人时顺口一提。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_063",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "reject",
+      "reason": "主播没有测，也没有点名。这一关的炮台是盐坨子炮，PRTS 页面（网页资料）只写了物理伤害和传送敌人，没有写晕眩，对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_064",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "reject",
+      "reason": "没有说是哪一关、哪个单位的索敌帧，也没有解释0、1、2是什么，别人用不了。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_065",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "pending",
+      "reason": "缺：赤金条吸走的是谁的仇恨（干员打错目标，还是敌人），场上当时有哪些单位。紧接着又说「诶诶啊他有嘲讽」，不清楚指谁。PRTS 页面（网页资料）没有写赤金条的嘲讽等级。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_066",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "reject",
+      "reason": "同批重复：和 069/c01 是同一件事，这里还在边算边试，1.414 从哪到哪没有说清。阿消溅射半径1，PRTS 页面（网页资料）已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_067",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "reject",
+      "reason": "同批重复：往下挤效果不好，由说了原因的 069/c01 保留。「挤两次也会回去」已作为它的佐证。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_068",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "reject",
+      "reason": "同批重复：打法由 P7 打成之后讲的 075/c01 保留。先下「火陈」是这一局手上干员的安排。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_069",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p5_43214964930",
+      "verdict": "keep",
+      "claim": "在「光荣远征」里用阿消推赤金条，把挡住的敌人往下挤是不行的：能挤动的距离太短，阿消的溅射半径只有1格，推敌人时够不到赤金条。",
+      "subject": "用阿消溅射推动赤金条时挤敌人的方向",
+      "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；阿消先推被挡住的敌人，靠溅射带动赤金条",
+      "scope": "instance",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先算出距离1.414格、半径1格不够，想靠往下挤补上；上场试过说效果不好，挤两次敌人也会走回去，最后放弃，改用往右挤（075/c01），并且打成了。溅射半径1格与 PRTS 页面（网页资料）一致，一技能和二技能相同。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_070",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "同批重复：挡一会挡到更近的那个，由说清了原因的 071/c02 保留。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_071",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "单局复盘，原因已并入本单 c02。“优先阻挡离自己最近的敌人”库里已有 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_078:c02。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_071",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "同批重复：并入 075/c01。至少两名挡二干员写进它的条件，挡一会挡住更近的那个写进它的限制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_072",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "多带人就能多挡，属于常识，没有机制信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_073",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "没有说是哪一关、哪个干员，「102加一」的来历也没有解释，别人用不了。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_074",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p6_43218045622",
+      "verdict": "reject",
+      "reason": "同批重复：两名挡二干员由 071/c02 保留，先清左边炮台已写进 075/c01 的条件。选谁输出是阵容建议。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_075",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "keep",
+      "claim": "在「光荣远征」里用阿消推赤金条的打法：先用能挡两个敌人的干员挡住两个敌人，第二个被挡的会因为阻挡偏移转到右边；再部署干员，把它继续往右挤；最后阿消推这个敌人，靠溅射把赤金条推动。阿消要放在赤金条的右上方，不能放在左上方。",
+      "subject": "用阿消推动赤金条",
+      "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；先清掉左边的炮台；至少带两名能挡两个敌人的干员；阿消朝下推，带一技能或二技能都可以",
+      "scope": "instance",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播打成之后对着录像讲的完整步骤，P1 开头先讲过一遍同样的设想。右上还是左上，P1 说明了原因：赤金条在阿消左下45度时算正下方，能直着往下推；在右下45度时算右边，会变成往右下推，力度也会衰减。敌人直着往下走，第一个挡住的不会往左右偏，所以要先靠第二个的阻挡偏移转到右边，再继续往右挤。本单 c02、076/c01、078/c01 和 P5 的 068/c01 并入本条。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_075",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "并入本单 c01。第二个被挡的敌人会偏转，库里已有 vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_094:c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_076",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "同批重复：已写进 075/c01 的结论；45度方向的原因 075/c01 的理由里也写了，P1 的 007/c01 讲的是同一件事。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_077",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "keep",
+      "claim": "「光荣远征」里先用阻挡偏移把敌人转到右边、再推敌人溅射赤金条的打法，不只阿消能用，温蒂和食铁兽也可以。见行者不能这样推，但可以直接部署在赤金条旁边推它。",
+      "subject": "能用溅射办法推赤金条的推击手",
+      "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）",
+      "scope": "instance",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲完打法后逐个回答能不能换人。能不能用，看推的时候能不能带到目标周围的敌人：PRTS 页面（网页资料）写温蒂的溅射半径0.9格，食铁兽对目标周围0.9格内生效，阿消是1格。本单 c02 并入本条。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_077",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "同批重复：已并入本单 c01。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_078",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "同批重复：带一技能也可以，已写进 075/c01 的条件。二技能冷却长，PRTS 页面（网页资料）能看到。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_078",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "顺口一提（「倒也确实可以」），没有说怎么做，也没有演示。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_079",
+      "local_id": "c02",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "keep",
+      "claim": "在「光荣远征」里，先把赤金条往左推，再往下推两次，最后往右推，进不了保护目标。用力度2推，赤金条每次移动2.13格，往下推两次后，上下位置比保护目标的中心低0.2到0.3格；而保护目标的判定半径只有0.05格，再往右推就碰不到它了。",
+      "subject": "先左、再下、后右推赤金条的打法",
+      "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；推力有弹道、力度2，赤金条重量1",
+      "scope": "instance",
+      "category": "位移",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播评别人的一套推法，讲清了为什么换谁来推都不行，不是只针对那一把。验算：PRTS 页面（网页资料）写熄日余径版的赤金条在保护目标上方4格，2.13×2=4.26，正好偏下0.26格，在他说的0.2到0.3之间。0.05格的判定半径与库内 vod_expansion:20261226_backlog06:BV1iFjS65EUs_p12_39345194549:vod_wo_20261226_backlog06_079:c01 一致。同批 004/c02 讲的是同一件事，没有写判定半径，由本条保留。 自查、依据检查、跨录播核对后修改。"
+    },
+    {
+      "workorder": "vod_wo_20261230_new03_079",
+      "local_id": "c01",
+      "stem": "BV1FBxC64ER4_p7_43218503371",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「推与拉」页面（网页资料）的表里，受力等级1、有弹道时一次位移是2.13705格，主播是在引用这个数。已写进本单 c02。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

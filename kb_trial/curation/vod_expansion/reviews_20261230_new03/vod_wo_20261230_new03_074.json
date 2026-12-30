@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_074",
+  "stem": "BV1FBxC64ER4_p6_43218045622",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "f07dd169433d8afb150c82ed19a41297861d3a5e04fe66f6aec1e284fb815ed1",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播说阿消推赤金大概需要的阵容是：阿消、两个挡二的干员，以及开局能尽快杀掉左边炮台的输出；左边清炮台的同时，右边开局就要阻挡。",
+      "verdict": "reject",
+      "reason": "同批重复：两名挡二干员由 071/c02 保留，先清左边炮台已写进 075/c01 的条件。选谁输出是阵容建议。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

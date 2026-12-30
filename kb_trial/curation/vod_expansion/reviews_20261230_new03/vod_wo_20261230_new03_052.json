@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_052",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "7c131b0072a513379c2d0c55fe179d041c40346eab98912cca873d9101b58abb",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "“桥夹”克里夫冷却归零的下一帧是索敌帧",
+      "verdict": "reject",
+      "reason": "同批重复：并入 049/c02 的最后一步（第230帧归零、第231帧索敌）和 053/c01。通则库里也有 qq_expansion:w000677:c03。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

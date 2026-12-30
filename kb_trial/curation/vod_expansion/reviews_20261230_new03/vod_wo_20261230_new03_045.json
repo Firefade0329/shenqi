@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_045",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "eb99b166f60dc27073aa6bac7a25a323789993399874c41538d59d1f00c41f01",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "单次实测中“桥夹”克里夫多走了一帧，表现像是技能索敌在同一帧内排在移动之后",
+      "verdict": "reject",
+      "reason": "主播自己接着说「这没有道理」。后面在 1:09:52 到 1:12:29 找到原因：第一次技能索敌比预想晚1帧，不是技能先移动后索敌。由 047/c01 取代。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

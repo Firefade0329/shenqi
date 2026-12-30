@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_048",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "c996ca5e952b4c466c50882c8afa420d9501149e16227fe6d7c76bcbcbd5dcd6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "实测中，在28帧部署干员时“桥夹”克里夫在29帧还会再动一帧，在29帧部署时“桥夹”克里夫立刻停下",
+      "verdict": "reject",
+      "reason": "只有这几局才有的部署帧读数。它要证明的结论由 047/c01 保留。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

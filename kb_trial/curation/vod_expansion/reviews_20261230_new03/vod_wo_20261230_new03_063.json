@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_063",
+  "stem": "BV1FBxC64ER4_p5_43214964930",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "5f67f68c255f5de9ea5def53ee09b71eca72c68d1b5103e0a0fd1193f7095e80",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播说，场地左边的炮台（原文「左边那个炮」）攻击附带晕眩，所以仍然需要先杀掉。",
+      "verdict": "reject",
+      "reason": "主播没有测，也没有点名。这一关的炮台是盐坨子炮，PRTS 页面（网页资料）只写了物理伤害和传送敌人，没有写晕眩，对不上。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_078",
+  "stem": "BV1FBxC64ER4_p7_43218503371",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "8647d4dfee4baccbfe3e071ac059530fc1b7ceec5d93509765967b79cfc1ae6b",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "阿消推赤金带一技能也行，不一定需要二技能；二技能CD有点长。",
+      "verdict": "reject",
+      "reason": "同批重复：带一技能也可以，已写进 075/c01 的条件。二技能冷却长，PRTS 页面（网页资料）能看到。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "有克莱门莎的话，可以更方便地给阿消提供推赤金的位置。",
+      "verdict": "reject",
+      "reason": "顺口一提（「倒也确实可以」），没有说怎么做，也没有演示。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_029",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "254359f0649dace288d785a55916fb7b727ada6751ab89dc96722e4841bc35f9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "炮手蓄力是自缚。",
+      "verdict": "reject",
+      "reason": "只说「炮手」，没有说是哪个敌人；主播自己也说 PRTS 查得到。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

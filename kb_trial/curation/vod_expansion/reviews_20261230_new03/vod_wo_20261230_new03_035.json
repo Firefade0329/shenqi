@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_035",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "d45cebd5878359aaa03c5fe578db26dd88fc7f21082d50302d1f9af4fa0315f4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "敌方的狂躁没有实装，没实装就是没有效果。",
+      "verdict": "reject",
+      "reason": "只是当时版本有没有实装的情况，没有机制内容；库内 qq_expansion:w001157:c02 已有「目前没有我方躁狂损伤」。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}

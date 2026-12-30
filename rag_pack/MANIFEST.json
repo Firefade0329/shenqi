@@ -1,19 +1,19 @@
 {
  "schema_version": "rag-corpus-1.0",
- "document_count": 2978,
+ "document_count": 3001,
  "source_file": "kb_trial/curated_high_quality.json",
- "source_sha256": "b59bfacb26b0b29f43062fc9032ecfaa4061d7b5da1307bffef6e53aa88c9153",
- "corpus_jsonl_sha256": "6897932a91b4088ea2a8c89a4e8db0b68f8972081367c907756ef2549f3c9555",
+ "source_sha256": "41cd6028fc91f2524fc0fdbf9fb9e095b58024126cd45d5c90100c5e239cb0b1",
+ "corpus_jsonl_sha256": "e9d0b003ef2e00b80599cc3748c6a77625fb2041fbda8b31740d20ac3f5df0b7",
  "by_category": {
   "帧时序与计时器": 77,
   "寻路": 409,
   "技能特例": 89,
-  "位移": 294,
-  "状态效果": 164,
+  "位移": 301,
+  "状态效果": 165,
   "伤害结算": 263,
   "其他": 28,
-  "索敌": 309,
-  "帧时序": 399,
+  "索敌": 316,
+  "帧时序": 406,
   "拆包数据": 30,
   "干员机制": 40,
   "数值与读图": 13,
@@ -72,7 +72,7 @@
   "数值": 3,
   "关卡与出怪": 10,
   "阻挡判定": 5,
-  "技力": 26,
+  "技力": 27,
   "索敌/仇恨": 8,
   "寻路/传送": 1,
   "伤害结算/取整": 1,
@@ -444,13 +444,13 @@
   "费用条计时器": 1
  },
  "by_source_layer": {
-  "官方AI字幕": 2136,
+  "官方AI字幕": 2159,
   "云端ASR重转写(无官方字幕分P)": 28,
   "官方AI字幕+云端ASR重转写": 17,
   "QQ群聊": 797
  },
  "by_review_status": {
-  "agent_verified": 2962,
+  "agent_verified": 2985,
   "user_verified": 16
  },
  "confidence_ceiling": "text-source-supported",
