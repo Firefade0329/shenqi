@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "runs": [
+    {
+      "tool": "pipeline/fetch_bili.py",
+      "command": "list",
+      "started_at": "2026-12-31T03:13:55+00:00",
+      "finished_at": "2026-12-31T03:13:58+00:00",
+      "args": {
+        "out": ".",
+        "dry_run": false,
+        "sleep": 3.0,
+        "cmd": "list",
+        "full": false,
+        "write": true
+      },
+      "logged_in": true,
+      "endpoints": [
+        "https://api.bilibili.com/x/space/wbi/arc/search",
+        "https://api.bilibili.com/x/web-interface/nav"
+      ],
+      "requests": 2,
+      "result": {
+        "source": "arc_search",
+        "covered": 82,
+        "new": [
+          "BV1cjHK6GEE8"
+        ]
+      },
+      "outputs": {
+        "all_search_videos.json": "b0133a8a7a00d5080c368b6c5d0a9d97ad9e59e77f957c625f2bb9d8c41c5a13"
+      }
+    }
+  ]
+}
