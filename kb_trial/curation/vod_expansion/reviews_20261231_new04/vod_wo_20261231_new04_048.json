@@ -1,0 +1,22 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_048",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "1b7e3a9339afa03bbe4643216bb2648348ad63edd8283be778f0283d75c483bc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉三技能的簇火碰撞半径是0.5格，敌人不会从簇火旁边漏过去。",
+      "verdict": "reject",
+      "reason": "页面已给出：碰撞半径 0.5 是 PRTS「塔露拉」三技能备注的数值，主播只是上线前看视频估了一眼。同一段原话已是库内 20261227_new01_015:c01 的依据，「不会漏过去」可以由半径推出。",
+      "duplicate_of": "vod_expansion:20261227_new01:BV1cZno6pEQ2_p4_43080944192:vod_wo_20261227_new01_015:c01"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

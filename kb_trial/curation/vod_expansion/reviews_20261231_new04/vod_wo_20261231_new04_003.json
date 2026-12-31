@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_003",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "3804036e324396f9821d7296046a051cb6103a6f47843186f0f45c33e84dbb6a",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉二技能在22帧受伤触发后，28帧那次受伤仍按90%庇护结算；31帧那次受伤（距触发九帧）反推庇护在81.7%到81.8%之间，已经开始下降",
+      "verdict": "reject",
+      "reason": "单次读数，并进 005/c01 作依据：触发后6帧仍是90%，第9帧为81.7%–81.8%，与 005 的公式相符。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

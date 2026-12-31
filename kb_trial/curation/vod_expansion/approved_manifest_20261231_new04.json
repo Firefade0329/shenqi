@@ -1,0 +1,2117 @@
+{
+  "schema": "vod-expansion-approved-1.0",
+  "batch": "20261231_new04",
+  "status": "approved",
+  "entry_count": 33,
+  "source": {
+    "workorders": "kb_trial/curation/vod_expansion/workorders_20261231_new04/",
+    "reviews": "kb_trial/curation/vod_expansion/reviews_20261231_new04/",
+    "audit_decisions": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json"
+  },
+  "entries": [
+    {
+      "workorder_id": "vod_wo_20261231_new04_001",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "触发塔露拉二技能的那一次伤害，当次就按90%庇护减伤，但吃不到这次触发给的防御力加成：庇护先生效，再结算伤害，防御力在出伤之后才加上。",
+      "subject": "塔露拉二技能",
+      "condition": "只针对触发二技能的那一次伤害；用7-18的爱国者打刚部署的塔露拉实测",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "先生效庇护再生效 伤害再生效 先生加防是在加防是在出生之后结算的 加房是在出伤之后结算的",
+          "t_start": 527,
+          "t_end": 548
+        },
+        {
+          "text": "我在群里说那个庇护吃不到是纯抽象 但是加防吃不到还可以说得过去 他还真吃不到 加防",
+          "t_start": 548,
+          "t_end": 574
+        },
+        {
+          "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护",
+          "t_start": 2275,
+          "t_end": 2293
+        }
+      ],
+      "evidence_sha256": "6a9f9c15554e38a9424d9176f59107c49575c224d8d22e19856f90d4c85ed0d5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测。读数能验算：攻击力1600×1.7＝2720，按加防前的425防御、90%减伤算，扣229.5，对得上2910变2680；紧接着第二次按加防后的625防御算，扣209.5，对得上2680变2471。「出生」是「出伤」的听写错字，「加房」是「加防」。库内没有这个先后顺序。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔罗拉塔罗拉防御太高了",
+          "t_start": 118,
+          "t_end": 125
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "七杠18的爱国者",
+          "t_start": 476,
+          "t_end": 480
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "425防御从425~625",
+          "t_start": 405,
+          "t_end": 416
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "90庇护难道大抵有2300吗",
+          "t_start": 438,
+          "t_end": 452
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "我是刚部署下去",
+          "t_start": 711,
+          "t_end": 732
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_002",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能的回血量，按反击伤害扣掉敌人法抗之后的数值的5%算。",
+      "subject": "塔露拉二技能的回血",
+      "condition": "反击命中一名法抗90的敌人；技能7级（反击倍率2.3倍）；敌人血量够扣",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "这个回血的话是打在一个90法抗的单位上的",
+          "t_start": 650,
+          "t_end": 662
+        },
+        {
+          "text": "2.3倍的法术伤害 再乘以0.1 再乘以0.05",
+          "t_start": 711,
+          "t_end": 732
+        },
+        {
+          "text": "2486这个数值加上22486没有问题",
+          "t_start": 732,
+          "t_end": 740
+        }
+      ],
+      "evidence_sha256": "6765b7f2a846bab4a2e334b04c15f493d68515c921f8c8dccc0473d9a5e8bf6a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测。1299.48×2.3×0.1×0.05≈14.9，血量2471变2486，正好对上。技能说明只写「伤害量5%」，没说是法抗前还是法抗后。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔罗拉塔罗拉防御太高了",
+          "t_start": 118,
+          "t_end": 125
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "1299.48 这是攻击力",
+          "t_start": 693,
+          "t_end": 709
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "27回血了 27帧的时候进行回血 变成2486",
+          "t_start": 636,
+          "t_end": 650
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "2471没有问题",
+          "t_start": 627,
+          "t_end": 631
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "判定的是血量的变化值 判定的是血量的变化值",
+          "t_start": 393,
+          "t_end": 401
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_005",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能的庇护，从触发它的那次命中算第0帧：第0到第6帧保持90%，之后33帧线性衰减，每帧减少90%的1/33（约2.7个百分点），第38帧还剩一点，第39帧归零。",
+      "subject": "塔露拉二技能的庇护",
+      "condition": "敌人命中塔露拉并触发二技能",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护 此后33帧之内 此后33帧之内衰减到零 每一帧衰减9/33",
+          "t_start": 2275,
+          "t_end": 2293
+        },
+        {
+          "text": "一直到这个时候变成零 第39帧的时候变成零",
+          "t_start": 2324,
+          "t_end": 2335
+        },
+        {
+          "text": "这一帧是24 也就是38帧",
+          "t_start": 1925,
+          "t_end": 1939
+        },
+        {
+          "text": "还有一点庇护 还有一点庇护",
+          "t_start": 1965,
+          "t_end": 1974
+        }
+      ],
+      "evidence_sha256": "abaff95c931c9938663b7be7952d6d9327e3f05fd6bff947bc8a67d49cd6a853",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "由几组逐帧读数拟合，当天 P2 又完整复述一遍，说「已经研究出来了」。验算：第6帧90%；第9帧90%−3×2.73%≈81.8%，实测81.7%–81.8%；第38帧约2.7%，实测405的法术伤害扣394，正好相符。同批 003、004、038 的读数和复述都并到这里。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔罗拉塔罗拉防御太高了",
+          "t_start": 118,
+          "t_end": 125
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "零帧到六帧 命中那一帧到六帧 然后这些是这些帧数是保持0.9 后面的话每过一帧衰减1/33 到第39帧归零",
+          "t_start": 1855,
+          "t_end": 1874
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就是说从0.2秒开始的话 咳就是持续33帧的线性衰减",
+          "t_start": 1882,
+          "t_end": 1894
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "第一次这个时间还能维持着90的庇护",
+          "t_start": 776,
+          "t_end": 783
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这个时候的庇护 在81.7到81.8之间只过了三诊 是从受伤开始到现在的受伤开始到现在的九帧",
+          "t_start": 863,
+          "t_end": 926
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "公式应该是没有问题的",
+          "t_start": 2265,
+          "t_end": 2275
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_006",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能触发后持续1.3秒，这段时间不回技力，实测技力回复推迟40帧；算技能周期时要把这段时间加进去，主播算出一个周期约8.3秒。",
+      "subject": "塔露拉二技能",
+      "condition": "专精三，消耗7技力，每秒自然回复1点技力；消耗更多的等级，周期相应更长",
+      "scope": "entity_mechanism",
+      "category": "技力",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "本来应该在15帧回机里 现在在25帧回击里 意味着他的祖回是30呃 阻回是40 祖回是40 所以技能持续1.3秒没有问题",
+          "t_start": 2386,
+          "t_end": 2402
+        },
+        {
+          "text": "所以他是8.3秒的 可以说是周期一吧",
+          "t_start": 2402,
+          "t_end": 2413
+        }
+      ],
+      "evidence_sha256": "af7b5cfdaac7517764bfb6bdfb5a575c68f19d399176e8890a2bf4ed9ce892e0",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测。第15帧部署，原本每秒第15帧回技力，触发后变成第25帧，差一秒又10帧，即40帧。「回机里」「回击里」是「回技力」，「祖回」是「阻回」。技能说明没写持续时间。原候选 c02（周期8.3秒）是同一句话的推论，合进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "我这次塔罗拉部署是在",
+          "t_start": 2351,
+          "t_end": 2356
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "15帧部署",
+          "t_start": 2356,
+          "t_end": 2381
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "所以说的话你看黄条黄条没了 就是他庇护没了这样的一种表现",
+          "t_start": 1953,
+          "t_end": 1964
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_007",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能从被命中触发到自身回血，隔5帧：第22帧被命中，第27帧回血。",
+      "subject": "塔露拉二技能的回血",
+      "condition": "帧号读自费用条；反击打的是爱国者",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "在27的时候进行了一次回血 意味着他的回血只需要五帧 出伤回血只需要五帧",
+          "t_start": 2430,
+          "t_end": 2459
+        },
+        {
+          "text": "22帧 2680 22帧 2680",
+          "t_start": 392,
+          "t_end": 401
+        },
+        {
+          "text": "第一次是22 第二次是24",
+          "t_start": 582,
+          "t_end": 590
+        },
+        {
+          "text": "27回血了 27帧的时候进行回血 变成2486",
+          "t_start": 636,
+          "t_end": 650
+        }
+      ],
+      "evidence_sha256": "dbd117b3a4719a30ef3128f726ed75a480b33f9128b2f5598f8de7073123fd50",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测。同场 9:42、10:36 的读数一致：第22帧第一次受伤，第27帧回血。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔罗拉塔罗拉防御太高了",
+          "t_start": 118,
+          "t_end": 125
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "七杠18的爱国者",
+          "t_start": 476,
+          "t_end": 480
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_008",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能可以反击源石祭坛。",
+      "subject": "塔露拉二技能",
+      "condition": "塔露拉被源石祭坛的伤害打到并触发二技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "反击原石祭坛 源氏祭坛虽然确实有来源 但是这也可以的吗",
+          "t_start": 2564,
+          "t_end": 2572
+        },
+        {
+          "text": "早说可以反击原石祭坛的话",
+          "t_start": 2588,
+          "t_end": 2596
+        }
+      ],
+      "evidence_sha256": "edc7e12a04870cade93370ae43d322b03ca7a9058953b787a7d70198918b0104",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播看到后确认可以，并说早知道就用它来做测试。「原石祭坛」「源氏祭坛」「原始积谈」都是「源石祭坛」（prts_entities.json）。库内没有。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那我刚才就可以直接用原始积谈做了",
+          "t_start": 2596,
+          "t_end": 2612
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_008",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c02",
+      "claim": "塔露拉二技能的反击可以打到隐匿的敌人。",
+      "subject": "塔露拉二技能的反击",
+      "condition": "隐匿的敌人打到塔露拉并触发二技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "说起来打隐匿这个东西要看一下",
+          "t_start": 2572,
+          "t_end": 2584
+        },
+        {
+          "text": "他都可以打印滴",
+          "t_start": 2612,
+          "t_end": 2618
+        },
+        {
+          "text": "真的可以打赢你",
+          "t_start": 2618,
+          "t_end": 2643
+        }
+      ],
+      "evidence_sha256": "ecbeadcd6f6a434e565167e7029f7b840711f4f502eee7454e4e2e8645eb6239",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测。「打印滴」「打赢你」是「打隐匿」的听写错字：前面 42:52 刚说要看打隐匿，P2 53:35 也把同一个词写成「打不赢」。库内没有。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+          "t_start": 1932,
+          "t_end": 1943
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_009",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "冻河二技能选人不看嘲讽。",
+      "subject": "冻河二技能的选人",
+      "condition": "场上有几名可选的干员，嘲讽不同",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "不看嘲讽",
+          "t_start": 3017,
+          "t_end": 3048
+        },
+        {
+          "text": "他很明显不看嘲讽 但是",
+          "t_start": 3085,
+          "t_end": 3091
+        }
+      ],
+      "evidence_sha256": "5f8321827e1e8e2248f857f5d5d8885b3abadcdc708e45ce4c31e1b5fbfcfe3a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测：同帧部署和分开部署都看过，嘲讽不影响选谁。「共和」是「冻河」的听写错字。选人的其余规则（排除已持有的、部署时间最大、同帧选先部署）在 033/c01。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+          "t_start": 2658,
+          "t_end": 2672
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "先从简单的来吧 第一个问题看不看嘲讽",
+          "t_start": 2735,
+          "t_end": 2745
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "看下嘲讽",
+          "t_start": 2966,
+          "t_end": 2983
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "不再看同帧 看下分开",
+          "t_start": 3048,
+          "t_end": 3071
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_010",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉被弩炮台打到时，二技能会触发，但打不到弩炮台，没有反击伤害。",
+      "subject": "塔露拉二技能",
+      "condition": "伤害来自弩炮台",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "是不是这种他触发了 但是没有任何反应",
+          "t_start": 3864,
+          "t_end": 3875
+        },
+        {
+          "text": "就是这种就是这种 他触发了 但是没有任何反应",
+          "t_start": 3875,
+          "t_end": 3885
+        },
+        {
+          "text": "充能用了 但是没有回血和伤害",
+          "t_start": 3671,
+          "t_end": 3693
+        },
+        {
+          "text": "但是索敌不到那个它的来源对吧",
+          "t_start": 3635,
+          "t_end": 3654
+        }
+      ],
+      "evidence_sha256": "0ecc5170ce2f6763ba621b9f900650f613c3b89a629e40033b0817124ce47593",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测：专门找来弩炮台，演示了弹幕说的「触发没有效果」。这里的「没有效果」指没有回血和反击伤害。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "弩炮台看下这种",
+          "t_start": 3733,
+          "t_end": 3769
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "弩炮台在哪",
+          "t_start": 3808,
+          "t_end": 3825
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔二触发没有效果 是因为无来源伤害吧",
+          "t_start": 3448,
+          "t_end": 3459
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那应该就是这种一个有来源 但是来源不可选中的伤害",
+          "t_start": 4006,
+          "t_end": 4023
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他只是没去没去炸人",
+          "t_start": 3094,
+          "t_end": 3099
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他们虽然是有来源的 但是是不可选中的",
+          "t_start": 3054,
+          "t_end": 3078
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_012",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "部署费用自然回复时，剩余冷却走到判定线以下就回1费，并在剩余冷却上加1，不是把它重置为1。",
+      "subject": "部署费用的自然回复",
+      "condition": "费用未满；默认回费速度，一费对应1冷却",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "就会兑换一费用 并且把剩余的冷却加一 把剩余的冷却加一 继续转 是加一 不是更新为一 是加一 不是更新为一",
+          "t_start": 4518,
+          "t_end": 4538
+        },
+        {
+          "text": "他判定剩余冷却小于十的五次方则加一 然后并且回一费",
+          "t_start": 4538,
+          "t_end": 4561
+        }
+      ],
+      "evidence_sha256": "30f4ca19a9e364d9dbd60b443656f750990953aa07b19519e35548320dc89065",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播总结费用机制时连说两遍「是加一 不是更新为一」。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 已有判定线，qq_expansion:w000598:c01 已有冷却制，都没说回费后是加1，所以只保留这一点。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "总结来讲就是费用条有一的冷却 每帧衰减这个数值",
+          "t_start": 4510,
+          "t_end": 4518
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "比如说费用满了 费用满了之后",
+          "t_start": 4791,
+          "t_end": 4803
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "你重新下去干员 他就会重新开始跑冷却",
+          "t_start": 4803,
+          "t_end": 4816
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_014",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "费用冷却从头开始连续回费时，前十费的费用条看不到满费帧（第29帧）：到这一帧剩余冷却已低于判定线，当帧就回费，费用条显示成几乎全空；十费之后，这一帧的剩余冷却略高于判定线，不能回费，才看得到几乎全满的费用条。",
+      "subject": "费用条的满费帧",
+      "condition": "默认回费速度，一费的30帧按第0到第29帧编号；中途没有回满；「前十费」数的是冷却开始计时后回出来的费，不是面板上的费用数；费用回满后重新回费的前十秒也一样",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "所以我们按照0~29定义法 在那个前十费是不存在第29帧的",
+          "t_start": 4561,
+          "t_end": 4581
+        },
+        {
+          "text": "下一帧应该是一个很满很满的费用条 但是的话如果是在前十费的话 这里就会提前过费",
+          "t_start": 4597,
+          "t_end": 4611
+        },
+        {
+          "text": "然后导致这一帧看不见 这一帧被显示为一个极空的帧",
+          "t_start": 4611,
+          "t_end": 4628
+        },
+        {
+          "text": "在十费过后的话 这一帧的冷却是一个1×10的五次方 略大于这个数值 无限接近于零的数值 但是在十费之前的话 他会判定说",
+          "t_start": 4632,
+          "t_end": 4642
+        },
+        {
+          "text": "在这里的话他才判定为不允许过阵",
+          "t_start": 4457,
+          "t_end": 4472
+        },
+        {
+          "text": "这里是一个小于十的五次方的数值 然后的话应该过费",
+          "t_start": 4642,
+          "t_end": 4656
+        }
+      ],
+      "evidence_sha256": "10038140664286d605da2b6561aad1e4d75035e6df4cb6190e3fb215a59d3f5d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播逐帧演示并解释原因。库内 qq_expansion:w000559:c01 是群友经验，只说前十费的29帧和30帧揉在一起、不适合测帧，没有主播确认，也没讲原因和十费之后的情况；本条补上这些。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "前十费或者是满费之后的十秒 他的费用条是嗯 他的费用条显示是不全的",
+          "t_start": 4111,
+          "t_end": 4128
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他的剩余冷却就会高于十的五",
+          "t_start": 4447,
+          "t_end": 4457
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这里是300帧对吧 300帧累加到多少",
+          "t_start": 4700,
+          "t_end": 4725
+        },
+        {
+          "stem": "BV1dVcbzFEdd_p1_35992570681",
+          "source_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+          "recorded_at": "2026-02-11",
+          "text": "我们称为28帧 但是实际上下一帧是不存在的 下一帧会直接过废 那会直接过费 这是前十费的数据精度问题",
+          "t_start": 10613,
+          "t_end": 10626
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_015",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c02",
+      "claim": "费用回满后再部署干员，费用冷却会从头开始跑，“第10费到第11费之间多等一帧、共31帧”的现象会再出现一次，费数从重新开始回费时数起。",
+      "subject": "部署费用的自然回复",
+      "condition": "默认回费速度，一费30帧；费用曾经回满，部署干员后重新开始回费，并连续回满十费以上",
+      "scope": "universal",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "所以的话当这个冷却真正开始清零的时候 就会重新触发这个现象 比如说费用满了 费用满了之后",
+          "t_start": 4791,
+          "t_end": 4803
+        },
+        {
+          "text": "你重新下去干员 他就会重新开始跑冷却",
+          "t_start": 4803,
+          "t_end": 4816
+        },
+        {
+          "text": "导致10~11S之间会那个额外多一帧",
+          "t_start": 4685,
+          "t_end": 4700
+        },
+        {
+          "text": "这两肺之间的间隔就是31帧 10~11S之间间隔是31帧",
+          "t_start": 4775,
+          "t_end": 4784
+        },
+        {
+          "text": "前十费或者是满费之后的十秒",
+          "t_start": 4111,
+          "t_end": 4128
+        }
+      ],
+      "evidence_sha256": "c052aa0bb4eb29e5b985c4f30617c44c0aa10c34cde73b2513a54a3fc1bddadf",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "库内 vod_wo_vod_b2_147:c01 只讲从计时开始连续累计的那一次，没说回满后会重来。「前十费或者是满费之后的十秒」说明是从重新回费时数起。「两肺」是「两费」。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "前十费或者是满费之后的十秒 他的费用条是嗯",
+          "t_start": 4111,
+          "t_end": 4128
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这是0~29帧 一共30帧",
+          "t_start": 4352,
+          "t_end": 4363
+        },
+        {
+          "stem": "BV1TomVBBEK1_p2_34675362379",
+          "source_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+          "recorded_at": "2025-12-12",
+          "text": "会再来一遍 因为满费之后冷却清空了",
+          "t_start": 1009,
+          "t_end": 1029
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_016",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉一技能选目标和伤害范围都按格子判定：只看敌人属于哪一格，不看碰撞箱，被阻挡但不属于那一格的敌人打不到。",
+      "subject": "塔露拉一技能「照霎白夜」",
+      "condition": "一技能的说明是对目标所在地块上的地面敌人造成伤害",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "特效在这个他确实是看所属格",
+          "t_start": 5014,
+          "t_end": 5019
+        },
+        {
+          "text": "这个的话没有打 这个也不打阻挡 说明确实是对地块生效 而且的话这个距离的话已经可以推碰撞箱了",
+          "t_start": 5269,
+          "t_end": 5282
+        },
+        {
+          "text": "说明他确实是地块效果 一个攻索敌和攻击范围都是",
+          "t_start": 5282,
+          "t_end": 5292
+        },
+        {
+          "text": "都是走地块的",
+          "t_start": 5292,
+          "t_end": 5298
+        }
+      ],
+      "evidence_sha256": "f92119ef288bc9e8d2b27b9f040199c4584de920ca459ddd0dc809dea114ac02",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "进游戏看实机得出。技能说明只写「对目标所在地块上的所有地面敌人」，没说归属怎么算，也没说被阻挡的敌人算不算。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔罗拉能活到这时候吗",
+          "t_start": 5253,
+          "t_end": 5269
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "打所属于某一格的单位 会不会建设到会不会 打到别的单",
+          "t_start": 5043,
+          "t_end": 5071
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_018",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c02",
+      "claim": "攻击间隔五秒的敌人，实际每五秒零一帧才命中一次，塔露拉二技能会先掉一层、马上又叠回一层，攻击力不增不减，所以层数叠不上去。",
+      "subject": "塔露拉二技能的攻防加成层数",
+      "condition": "塔露拉前后两次被命中正好隔五秒零一帧（从命中算到命中）；间隔短于五秒零一帧时能叠上去，正好五秒也能叠，前摇波动会造成这种情况",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+          "t_start": 5981,
+          "t_end": 5992
+        },
+        {
+          "text": "导致攻击力不增不减",
+          "t_start": 5992,
+          "t_end": 6002
+        },
+        {
+          "text": "所以说他打不了常规的五攻击间隔的怪 因为五攻击间的格格的怪都是五秒零一帧",
+          "t_start": 6002,
+          "t_end": 6023
+        }
+      ],
+      "evidence_sha256": "315d4fdb2df832f1672212cd64e29a9fcf65f40fb773efe0b08f174e9059f2fc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "用浮士德逐帧看攻击力得出，主播又核对了一遍「对的这15秒又一帧」。「五秒用一帧」是「五秒零一帧」。库内 vod_wo_20261227_new01_044:c02 只讲五秒之内（含正好五秒）能叠，没讲多一帧时的表现和五秒间隔的敌人。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "浮士德不是攻击间隔五吗",
+          "t_start": 5829,
+          "t_end": 5834
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "整五秒间隔命中的话 他是可以叠起来攻 叠起来的",
+          "t_start": 5904,
+          "t_end": 5918
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在",
+          "t_start": 6120,
+          "t_end": 6134
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+          "t_start": 6151,
+          "t_end": 6176
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+          "t_start": 6120,
+          "t_end": 6134
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_019",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉二技能的攻击力加成，在敌人命中扣血、触发技能的同一帧就加上。",
+      "subject": "塔露拉二技能的攻击力加成",
+      "condition": "敌人命中塔露拉并触发二技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "命中帧就应该加攻",
+          "t_start": 5863,
+          "t_end": 5866
+        },
+        {
+          "text": "命中扣血帧就应该加攻",
+          "t_start": 5866,
+          "t_end": 5878
+        },
+        {
+          "text": "意味着他在同帧的时候迅速的升了一层 并且降了一层 这才是没有变化的理由",
+          "t_start": 5781,
+          "t_end": 5792
+        }
+      ],
+      "evidence_sha256": "9b2e9bcabbb0982aef977e3a95b332c08ce0cb8f69aa52c47c2717fcd98f6dc5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "更正：主播1:35:40先说命中同帧不加攻防，1:36:21发现攻击力没变是因为同一帧里升一层又降一层，改口为命中扣血帧就加攻。用浮士德逐帧看攻击力得出。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "哦命中童帧是不加攻防",
+          "t_start": 5740,
+          "t_end": 5747
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+          "t_start": 6151,
+          "t_end": 6176
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_020",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "攻击间隔五秒的敌人，如果前摇波动让某次实际命中间隔短于五秒零一帧，也能让塔露拉二技能多叠一层；叠上去之后不会轻易掉下来，直到技力用完。",
+      "subject": "塔露拉二技能的攻防加成层数",
+      "condition": "敌人攻击间隔为五秒；间隔从命中算到命中；间隔为五秒零一帧时只掉一层再叠回一层，层数不变",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在 只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+          "t_start": 6120,
+          "t_end": 6134
+        },
+        {
+          "text": "一旦叠上去的话 他也不会轻易降下来",
+          "t_start": 6134,
+          "t_end": 6140
+        },
+        {
+          "text": "嗯直到自己技力消耗完",
+          "t_start": 6140,
+          "t_end": 6151
+        }
+      ],
+      "evidence_sha256": "67b13653a8a03c519620f25329dfd6e4060bc4911a311151acb548f561a8fdf7",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "是 018/c02 的例外，两条互相写明。主播用刚才的实测作例子：面对攻击间隔五秒的敌人叠到了大概三四层。原候选 c02 是这次观察，并入作佐证。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪 还是叠到了大概三四层的样子",
+          "t_start": 6151,
+          "t_end": 6176
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+          "t_start": 5981,
+          "t_end": 5992
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_022",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉处于晕眩时，二技能不会触发，和普通技能一样。",
+      "subject": "塔露拉二技能",
+      "condition": "塔露拉已经被晕眩，晕眩期间又被打到",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+          "t_start": 6210,
+          "t_end": 6225
+        }
+      ],
+      "evidence_sha256": "11af20a741496cc0a6512cf827d5d3f5f8e933550939d0eca161a1046f56cf3a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲“桥夹”克里夫克制塔露拉时明说；当天 P2 35:49–36:14 又在实测中确认了晕眩时触发不了。技能说明没有写。 改限制的写法。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+          "t_start": 6151,
+          "t_end": 6176
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "因为眩晕状态机不能开技能规则就是这样的",
+          "t_start": 2156,
+          "t_end": 2174
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_023",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉三技能的簇火从塔露拉身后出现：身后到地图边缘不超过11格时从地图边缘出，超过11格时从身后第11格出；往前最远飞到地图边缘外五格。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "身后指部署朝向的反方向；离地图边缘正好11格时两种算法位置相同",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "上限是地图边缘 再往外走五格 下限的话是地图边缘或者是塔罗拉身后11格",
+          "t_start": 6317,
+          "t_end": 6329
+        },
+        {
+          "text": "按哪个近算哪个 比如说如果塔露拉身后就是地图边缘的话 那就直接从地图边缘出",
+          "t_start": 6329,
+          "t_end": 6341
+        },
+        {
+          "text": "那就火就从塔罗拉身后11格出 所以的话他不是保证坐标零出",
+          "t_start": 6341,
+          "t_end": 6357
+        }
+      ],
+      "evidence_sha256": "af0c9473b790979ef80ecf1a14db85543e969f4ec898109e6836e264aac5bc67",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播讲簇火飞行的上下限，P2 1:02:09–1:02:16 又说了一遍，结论一致。「火」「火球」指三技能的簇火。技能说明没有写。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "优先在地图边缘 假设说地图边缘超过了11格的话 那就是自己身后11格进行一个保底",
+          "t_start": 3736,
+          "t_end": 3750
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_023",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c02",
+      "claim": "塔露拉开三技能后，第一波簇火最晚约五秒就会飞到塔露拉所在的位置。",
+      "subject": "塔露拉三技能的第一波簇火",
+      "condition": "最远的情况，即簇火从塔露拉身后第11格出现；离地图边缘更近时更早到",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "最极限的情况下的话 开技能之后五秒钟 这个第一波火球一定会飞到塔罗拉头上的",
+          "t_start": 6357,
+          "t_end": 6378
+        }
+      ],
+      "evidence_sha256": "e90ed29c4325f3412b855eac9c988b46117dbd3a509a2e479eb420bec5c32111",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "由 c01 的11格推出：簇火每秒飞2.3格，11÷2.3≈4.8秒，和「五秒」相符。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "火雨2.3的移速",
+          "t_start": 1115,
+          "t_end": 1139
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_024",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p1_43234361528",
+      "local_id": "c01",
+      "claim": "塔露拉三技能未过载时，每波簇火的间隔固定是80帧，技能说明写的2.67秒只是约数。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "未进入过载",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "evidence": [
+        {
+          "text": "这个帧数之前看过是准确的80帧 但是从到过载那一波是不是60帧就没有看过",
+          "t_start": 6420,
+          "t_end": 6434
+        },
+        {
+          "text": "这个2.67秒真真是文案",
+          "t_start": 6378,
+          "t_end": 6401
+        },
+        {
+          "text": "没有什么问题 这个整间隔",
+          "t_start": 6537,
+          "t_end": 6557
+        }
+      ],
+      "evidence_sha256": "0a77bf9e6e42cd360e21e140cbe9af117c80e752af68a4672d404a83abc75a81",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播之前看过，这次又逐波核对。读到的帧号依次为12、2、22、12，每波间隔2秒20帧，即80帧，对得上。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "两帧的时候火球出生",
+          "t_start": 6462,
+          "t_end": 6477
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "再过一秒两秒 两帧",
+          "t_start": 6492,
+          "t_end": 6505
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_028",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "冻河开三技能时，由冻河自己把触发型效果给出去的那一次，选部署时间最大（最晚部署）的干员，不看嘲讽；同帧部署时选先创建的。",
+      "subject": "冻河三技能开启时的施加",
+      "condition": "只指冻河开技能时的施加，不指效果触发后转给下一名干员；候选干员都在冻河攻击范围内",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "就是伊桑他不看嘲讽 看的就是赋予这个行为",
+          "t_start": 68,
+          "t_end": 79
+        },
+        {
+          "text": "赋予这个行为看的就是仇恨呃 就是时间排序 时间排序 选择时间最大 同时间是同值 相同值项的话 选择先创建的单位",
+          "t_start": 79,
+          "t_end": 94
+        }
+      ],
+      "evidence_sha256": "e7dbd2059c137e6279cd3ef6d9474aa54a934b0535517e9b3fc73181c05d98d3",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测：P1 末尾用陈和谜图互换部署顺序，都给后部署的；P2 开头再测嘲讽，不影响。原话的「赋予」就是开技能时的施加。推翻了主播实测前「应该先部署」的猜想。原候选 c02（同帧选先创建）和 027/c01 合进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "首先这里不是传递 这里是赋予 赋予和传递是两个行为",
+          "t_start": 0,
+          "t_end": 19
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+          "t_start": 6623,
+          "t_end": 6632
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "转移和开技能的赋予未必是同一个逻辑",
+          "t_start": 6933,
+          "t_end": 6940
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这是部署时间最大 34号仇恨过滤器和二技能是一样的",
+          "t_start": 7084,
+          "t_end": 7099
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "优先选择后部署 同帧部署是同时间同时间选择先创建",
+          "t_start": 7109,
+          "t_end": 7129
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这是三技能额范围内另一名干员",
+          "t_start": 1526,
+          "t_end": 1541
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_030",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "冻河三技能的效果触发后转给下一名干员时，如果几名干员技力比例相同，给部署时间最大（最晚部署）的；同帧部署时给先创建的。和仇恨高低无关。",
+      "subject": "冻河三技能触发后的转移",
+      "condition": "候选干员技力比例相同；比例不同时先给比例最高的；候选干员都在冻河攻击范围内",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "他是给部署时间最晚的单位 同帧给的是迷途 同帧是同时间",
+          "t_start": 415,
+          "t_end": 438
+        },
+        {
+          "text": "时间相同的话 按照原始序创建序 创建序的话 同帧更早的那个就是迷途",
+          "t_start": 461,
+          "t_end": 476
+        },
+        {
+          "text": "晚了几帧的话就会改人 说明的话是那个说明就是时间 因为现在同帧的话也是后部署的仇恨更高 所以不可能是仇恨",
+          "t_start": 476,
+          "t_end": 493
+        },
+        {
+          "text": "大概明白这个技能的逻辑了 虽然我不太明白他的仇恨过滤器怎么写的 为什么可以同时用两套排序",
+          "t_start": 1103,
+          "t_end": 1116
+        },
+        {
+          "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+          "t_start": 830,
+          "t_end": 839
+        },
+        {
+          "text": "给杏仁 然后再交换一下同帧的顺序",
+          "t_start": 874,
+          "t_end": 885
+        }
+      ],
+      "evidence_sha256": "35534b5436eff22111b329b434dc7f57420c07f0879096f2902a335318a4054a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测：先放谜图再放陈，隔几帧时给陈，同帧时给谜图。陈的仇恨更高却没给陈，所以不是看仇恨。之后测两名都充满的干员，也是给后部署的（P2 12:41–14:45）。「迷途」是谜图。原候选 c02、c03 是同一组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这边测完了测传递",
+          "t_start": 121,
+          "t_end": 147
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+          "t_start": 6623,
+          "t_end": 6632
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "先部署迷途后部署尘",
+          "t_start": 249,
+          "t_end": 257
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "还需要证明一下记利比例的问题",
+          "t_start": 493,
+          "t_end": 516
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "这是三技能额范围内另一名干员",
+          "t_start": 1526,
+          "t_end": 1541
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_032",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "冻河三技能的效果转移时比较的技力比例，以目标的总技力上限为100%，不按单次技能的消耗算：可充能两次和可充能三次的干员都充满时，比例相同。",
+      "subject": "冻河三技能转移时比较的技力比例",
+      "condition": "效果触发后转给技力比例最高的另一名干员时；目标带可多次充能的技能",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "意味着200%和300%确实是等价的 那也就是说他的技能比例是技能充能的上限 激励比例 而不是和自己一次技能的消耗去做比例",
+          "t_start": 885,
+          "t_end": 931
+        },
+        {
+          "text": "气力比例最高是以总充能 总计力的上限作为百分百 然后这样去算比例",
+          "t_start": 946,
+          "t_end": 981
+        },
+        {
+          "text": "好现在的话他有三倍 他有两倍的",
+          "t_start": 773,
+          "t_end": 786
+        },
+        {
+          "text": "好都充满了",
+          "t_start": 872,
+          "t_end": 874
+        }
+      ],
+      "evidence_sha256": "943195e850618b40bcf97088a168866aa577872cf1d32d7b0518dd6101532556",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "实测：两人都充满时，先给了后部署的两次充能干员；同帧部署并调换先后，都给先部署的，说明两人比例相同。推翻了主播先前「三次应该比两次多」的预期。「激励比例」「气力比例」是「技力比例」。原候选 c02 是这组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+          "t_start": 6623,
+          "t_end": 6632
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "可充能至两次",
+          "t_start": 516,
+          "t_end": 524
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "杏仁就应该有三次",
+          "t_start": 529,
+          "t_end": 543
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+          "t_start": 830,
+          "t_end": 839
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_033",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "冻河二技能选人不看技力：先排除已经持有这个效果而不能选的干员，再选部署时间最大（最晚部署）的；同帧部署时选先部署的。",
+      "subject": "冻河二技能的选人",
+      "condition": "场上有几名可选的干员；冻河自己不会被优先选中；不带技能或带被动技能的干员不在候选里",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "二技能不看祭礼 但是他看的也是部署时间",
+          "t_start": 1126,
+          "t_end": 1142
+        },
+        {
+          "text": "也是部署时间最大",
+          "t_start": 1142,
+          "t_end": 1148
+        },
+        {
+          "text": "然后排除掉那些就是已经有Buff的 他不能选的单位",
+          "t_start": 1148,
+          "t_end": 1157
+        },
+        {
+          "text": "排除掉已经有Buff不能选的单位 然后比的是部署时间最大 同逻辑 同帧选先不 同帧选后",
+          "t_start": 1157,
+          "t_end": 1169
+        },
+        {
+          "text": "因为动核他是索敌部署时间最大的 索敌最后部署最晚部署 只有同帧才会去优先索敌先部署",
+          "t_start": 1611,
+          "t_end": 1634
+        }
+      ],
+      "evidence_sha256": "97b7a755ad169f19d53bd31fd897b909ac925273af2cb72972b2e39523e00d4b",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播汇总两段实测得出；同帧选先部署由 P1 49:16、P2 26:51 印证。「祭礼」是「技力」，「动核」「共和」是冻河。原候选 c02 和 009/c02 合进本条。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "同帧部署优先攻击 先部署",
+          "t_start": 2956,
+          "t_end": 2966
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+          "t_start": 2658,
+          "t_end": 2672
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "选择的是只选择未持有该级",
+          "t_start": 2672,
+          "t_end": 2735
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "不会优先选择自己哦 不会优先选择自己",
+          "t_start": 3823,
+          "t_end": 3837
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_036",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "冻河二技能可以选中冻河自己，给自己加攻速。",
+      "subject": "冻河的二技能",
+      "condition": "二技能自动触发、选到冻河自己时；选人时不会优先选自己",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+          "t_start": 1507,
+          "t_end": 1526
+        },
+        {
+          "text": "虽然他是一个自动触发 但是他也没说这个技能不能对自己生效啊",
+          "t_start": 1544,
+          "t_end": 1555
+        },
+        {
+          "text": "但是他会给自己触发",
+          "t_start": 1684,
+          "t_end": 1687
+        },
+        {
+          "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的",
+          "t_start": 1578,
+          "t_end": 1588
+        }
+      ],
+      "evidence_sha256": "9331aa0de56643e3f7b9cfa00f1e6635da896f181a47402f9c58c823ebcaeb2d",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播当场看到二技能给自己加攻速，并解释了弹幕问的空放。条件里「不会优先选自己」取自同场 1:03:43 主播看到解包说法后的补充。「动和」是冻河的听写。选部署时间最大的规则在同批 009／033，这里只留能选自己这一点。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "等一下我会选择自己 不会优先选择自己哦 不会优先选择自己",
+          "t_start": 3823,
+          "t_end": 3837
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_036",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c02",
+      "claim": "冻河二技能给自己加过攻速之后，15秒的攻速效果还在时不会再选自己；效果消失后，才会再次给自己加。",
+      "subject": "冻河的二技能",
+      "condition": "冻河二技能已经给自己加上攻速；选人时不会优先选自己，再次选到自己时才会再加",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的 等这15秒之内15秒消失了 你看他又给自己加",
+          "t_start": 1578,
+          "t_end": 1588
+        }
+      ],
+      "evidence_sha256": "3a2149d3168a6c11c40630e3fdb7f1b535ef5b77c5558dd86ec7611c858c95d5",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播对着画面讲出的完整过程，不加、消失、再加都看到了。库内没有冻河二技能的条目。和 c01 的分工：c01 说能选自己，本条说什么时候不再选。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+          "t_start": 1507,
+          "t_end": 1526
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "不会优先选择自己哦 不会优先选择自己",
+          "t_start": 3823,
+          "t_end": 3837
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_036",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c03",
+      "claim": "冻河二技能选到冻河自己时，让技能自动开启的那部分没有作用，因为二技能本来就是自动触发；实际只得到15秒的攻速加成，专精三时为+50。",
+      "subject": "冻河的二技能",
+      "condition": "冻河二技能选到冻河自己",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "他的二技能本来就是自动触发",
+          "t_start": 1664,
+          "t_end": 1678
+        },
+        {
+          "text": "然后让自己的技能可以挂机 属于可以挂机这一部分就直接被吃掉了 只有后面的15攻速这个效果 15秒35攻速这个效果啊",
+          "t_start": 1687,
+          "t_end": 1700
+        },
+        {
+          "text": "专三五十攻速这个效果咳",
+          "t_start": 1700,
+          "t_end": 1707
+        }
+      ],
+      "evidence_sha256": "b1eb00b858647359f18afad31a8a186740938232957c2e7a928dba508885b872",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播把二技能的两个效果分开讲，说明给自己时只剩攻速，理由自洽。攻速数值先说15、35，随后改成专三50，以改口后的为准，和 PRTS 页面一致。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+          "t_start": 1507,
+          "t_end": 1526
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_040",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "敌人的攻击自带晕眩、先上晕眩再出伤时，这一下触发不了塔露拉二技能，因为出伤时塔露拉已经被晕住。",
+      "subject": "塔露拉的二技能",
+      "condition": "敌人的攻击自带晕眩，晕眩先于这次伤害结算",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "二技能触发不了 因为先出晕再出伤是啊",
+          "t_start": 2149,
+          "t_end": 2156
+        },
+        {
+          "text": "所有带晕的攻击的话都没有办法 因为眩晕状态机不能开技能规则就是这样的",
+          "t_start": 2156,
+          "t_end": 2174
+        }
+      ],
+      "evidence_sha256": "6d693af330a6fc3bc1ea578129f4c650101041c95e91eee8006c1b934873ee63",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "结论和原因都讲明，并说这是游戏本身的规则。同场 P1 1:43:30 也说眩晕时这个技能和普通技能一样无法触发。库内没有相同条目。同批 022/c01 讲被晕期间不能触发，本条讲带晕的那一下本身也触发不了；022/c02 与本条是同一件事。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+          "t_start": 6210,
+          "t_end": 6225
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "所以对于大部分带眩晕的怪的话 因为同帧的结算顺序张",
+          "t_start": 6225,
+          "t_end": 6247
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_041",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "敌人在出伤之前死亡，这一下攻击就会丢失来源；塔露拉二技能要到出伤那一帧才锁定来源，这时找不到来源，对来源的反击就打不出去。",
+      "subject": "塔露拉的二技能",
+      "condition": "攻击塔露拉的敌人在出伤前已经死亡，伤害仍然打到塔露拉",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "果然作为一个有来源的伤害 如果来源丢失的话 就会出现这种问题",
+          "t_start": 2844,
+          "t_end": 2862
+        },
+        {
+          "text": "在前额 在出伤之前 敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+          "t_start": 3026,
+          "t_end": 3045
+        },
+        {
+          "text": "他终究是需要在出伤那一帧 锁定自己的来源在哪的",
+          "t_start": 3045,
+          "t_end": 3054
+        }
+      ],
+      "evidence_sha256": "f4a132e3a5f7f135cdabe06f7d6334c0deccb730289be13edc8ae60af38258cc",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播在 5-3 专门做了把敌人在出伤前杀掉的测试，看到结果后说出规则，又补了弹道飞行途中杀掉的情况，说「那就是一样的」。「前额」是前摇的听写。c02 是同一条规则的原因，并入本条。库内 fc1:伤害结算-1-6#r0 说死亡状态中的敌人仍可作弹道伤害的来源，讲的是取攻击力，不是能不能被反击选中，不矛盾。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+          "t_start": 2973,
+          "t_end": 2996
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就是一样的 在前欧过程中 敌人死了",
+          "t_start": 3016,
+          "t_end": 3026
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_042",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c01",
+      "claim": "塔露拉二技能因为来源丢失而没有打出反击伤害时，仍算已经释放：照样消耗一次充能的技力，庇护和加攻也照常获得。",
+      "subject": "塔露拉的二技能",
+      "condition": "受伤后二技能已进入持续条（黄条），但攻击来源丢失，反击没有打到人",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "放不出来会掉充能啊 因为他只要走了黄条就已经是放出来了 走了黄条就已经是放庇护 已经庇护了这个加工也加工了对吧 该有的东西都有",
+          "t_start": 3078,
+          "t_end": 3094
+        },
+        {
+          "text": "他只是没去没去炸人",
+          "t_start": 3094,
+          "t_end": 3099
+        },
+        {
+          "text": "所以该花的记力是不会少的",
+          "t_start": 3099,
+          "t_end": 3104
+        }
+      ],
+      "evidence_sha256": "fe4ac52673f6a02244b01c1f6d4ecb79c11cc12a4c24a1a37fb48b29b2f9dbf1",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "紧接来源丢失的实测，主播说明触发和炸人是分开的。「加工」是加攻、「记力」是技力的听写。库内没有相同条目；同批 010/c01 只说被弩炮打到会触发但没反应，本条讲触发后得到和消耗的东西。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+          "t_start": 3026,
+          "t_end": 3045
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+          "t_start": 2973,
+          "t_end": 2996
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_044",
+      "batch": "20261231_new04",
+      "stem": "BV1AoxW6kEbn_p2_43236066321",
+      "local_id": "c02",
+      "claim": "塔露拉三技能的簇火只在碰上敌人的那一刻生效：那一刻敌人处于隐匿或其他不可选中状态，簇火就碰不上它；之后敌人解除隐匿，簇火也不会补上这次碰撞。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "簇火碰上敌人的那一帧，敌人处于隐匿，或因沉睡等不可选中",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "evidence": [
+        {
+          "text": "理所当然的塔罗拉是打不了隐匿的",
+          "t_start": 3144,
+          "t_end": 3153
+        },
+        {
+          "text": "这样反应会不会碰撞",
+          "t_start": 3222,
+          "t_end": 3226
+        },
+        {
+          "text": "不会",
+          "t_start": 3226,
+          "t_end": 3231
+        },
+        {
+          "text": "不会果然还是碰撞时生效的效果 碰撞时生效的效果",
+          "t_start": 3231,
+          "t_end": 3246
+        },
+        {
+          "text": "但是的话如果睡 如果碰撞那一帧不可选中的话 也就挂不上谁",
+          "t_start": 3430,
+          "t_end": 3449
+        }
+      ],
+      "evidence_sha256": "9177b91fea907f50196abe09c777ac1fd4513b689265b224beab275d9c42519a",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先测隐匿：簇火和隐匿敌人重合后再反隐，不会补碰撞；接着用睡眠测不可选中，说碰撞那一帧不可选中就挂不上。「反应」按上下文和读音是「反隐」。044/c01、045/c01 是同一结论，合到这一条。库内 20261227_new01_015:c01 只说按碰撞判定、条件里写碰到时可以被选中，本条补的是选不中的结果和不会补碰撞。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那这个火球这就中间就没差几帧了 火球动不了多少距离 它的碰撞半径有0.5",
+          "t_start": 3416,
+          "t_end": 3430
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+          "recorded_at": "2026-11-01",
+          "text": "AFRICA也可以制造不可选中效果",
+          "t_start": 3277,
+          "t_end": 3317
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_049",
+      "batch": "20261231_new04",
+      "stem": "BV1m4xp6VEnL_p2_43225907623",
+      "local_id": "c01",
+      "claim": "塔露拉三技能的每个簇火，各自在生成那一刻记录塔露拉当时的攻击力，伤害按记录的数值算；簇火飞出去之后攻击力再变，不影响它。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "塔露拉的攻击力在三技能期间发生变化时；上线前依据解包结果的说法",
+      "scope": "entity_mechanism",
+      "category": "伤害结算",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "evidence": [
+        {
+          "text": "火雨强制使用缓存攻击力",
+          "t_start": 351,
+          "t_end": 360
+        },
+        {
+          "text": "该衰减还是会衰减的 缓存攻击力是每次弹道生成时 缓存攻击力是每次弹道生成时缓存",
+          "t_start": 427,
+          "t_end": 445
+        },
+        {
+          "text": "所有火球都是在自己这个弹道生成时吃",
+          "t_start": 445,
+          "t_end": 459
+        },
+        {
+          "text": "这一瞬间的攻击力",
+          "t_start": 459,
+          "t_end": 466
+        },
+        {
+          "text": "不实时检测来源的攻击力 那就是吃不了离线",
+          "t_start": 505,
+          "t_end": 523
+        }
+      ],
+      "evidence_sha256": "5069ce7d4057ca02d0435652ac551316f5cf3c7215a6aedcff129d71a43844ae",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播纠正「全程快照」的误解：不是开技能时记一次，而是每个簇火生成时各记一次，所以会衰减的加攻吃不满，飞行途中再加攻也吃不到（吃不了离弦，「离线」是听写错字）。c02、050/c01、052/c01 是同一条规则的推论或复述，合到这里。库内 vod_b2_351:c01、vod_b2_356:c02 讲缓存攻击力是少数例外，没有点名塔露拉三技能。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "塔有没有快照 可能他现在确定就是快照 塔现在确定就是快照",
+          "t_start": 335,
+          "t_end": 344
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "解包结果认为就是缓冲攻击力",
+          "t_start": 344,
+          "t_end": 351
+        },
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "嗯应该说他和一般技能的区别在于 他打不了离弦",
+          "t_start": 492,
+          "t_end": 505
+        }
+      ]
+    },
+    {
+      "workorder_id": "vod_wo_20261231_new04_063",
+      "batch": "20261231_new04",
+      "stem": "BV1m4xp6VEnL_p2_43225907623",
+      "local_id": "c01",
+      "claim": "塔露拉三技能的簇火可以打到空中单位。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "上线前按官方演示视频，画面里簇火打到了大盘鸡（帝国炮火先兆者）",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "recorded_at": "2026-11-01",
+      "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "evidence": [
+        {
+          "text": "对演示里打到大盘鸡了",
+          "t_start": 1500,
+          "t_end": 1513
+        },
+        {
+          "text": "那就是没问题",
+          "t_start": 1513,
+          "t_end": 1524
+        }
+      ],
+      "evidence_sha256": "00cd4d75d7fa011dd81aadb8c1732f70c87ea677cd3860173d3ebf235469b8c9",
+      "reviewer_model": "claude-opus-5-6",
+      "reason": "主播先说不确定能不能对空，想起官方演示里打到了大盘鸡，随即确认没问题，以改口后的为准。大盘鸡是飞行敌人，正式名取自库内 qq_expansion:w000957:c03。库内没有簇火对空的条目。 自查、依据检查、跨录播核对后修改。",
+      "corroboration": [
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "source_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+          "recorded_at": "2026-11-01",
+          "text": "火球可以打到空中单位 可以建设范围内地面单位吗 我不确定火球可不可以打空中单位",
+          "t_start": 1423,
+          "t_end": 1437
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "source_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+          "recorded_at": "2026-11-01",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        }
+      ]
+    }
+  ],
+  "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+  "approved_at": "2026-12-31"
+}

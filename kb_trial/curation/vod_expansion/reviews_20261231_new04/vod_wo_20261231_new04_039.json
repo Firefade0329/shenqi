@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_039",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "f43933462ecb1c488deab275e3d4eeb6e897279515b9ca9522696a65dfaf2a6d",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "在5-3掐帧测塔露拉二技能的再次触发，主播读出的结果是39帧时无法触发",
+      "verdict": "pending",
+      "reason": "缺：「39帧无法触发」的 39 是距上次触发的间隔，还是倒计时读数。前一句是「二十四十五到二十四三十九」，中途又有失误重来，也没有测出最早第几帧能再触发。技能持续 1.3 秒正好 39 帧，PRTS 页面（网页资料）写不持有技能效果时才能触发，方向一致，但不能替原话定义。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

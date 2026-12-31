@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_038",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "781a5943e8107788018265ec50479ad6e706740f917d051a592b7a420a5e01a6",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉二技能的庇护从命中那一帧（第0帧）到第6帧保持0.9，之后每帧衰减1/33，线性衰减33帧，到第39帧归零",
+      "verdict": "reject",
+      "reason": "与同批 005/c01 重复（第 0 到 6 帧保持 90%、33 帧线性衰减、第 39 帧归零）。30:55、31:22 的复述可以给 005/c01 作佐证。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "塔露拉二技能的持续时间1.3秒就是庇护的存在时间，黄条消失即庇护消失",
+      "verdict": "reject",
+      "reason": "与同批 005/c01 重复：0.2 秒保持加 1.1 秒衰减就是 1.3 秒；1.3 秒持续另见同批 006/c01。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

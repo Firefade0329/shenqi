@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_065",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "175d2cec02df1c8b7513119fea57153847ad098049bb8c3b494a4c0c98d95657",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "魔王兔关卡的坐标零列是第一阶段地图的最左边一列，这些列属于地图的有效范围",
+      "verdict": "reject",
+      "reason": "对着地图画面讲的单关信息，「这一列」离开画面无法复用。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

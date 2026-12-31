@@ -3,7 +3,7 @@
  "name": "神祇读神奇 机制讲堂 甄选高质量规则",
  "status": "draft_curated",
  "release_note": "本地甄选草稿层；不是官方发布，也不宣称绝对无错。是否对外发布由项目负责人决定，本文件不构成发布许可判断。条目来源为录播官方 AI 字幕、缺官方字幕分P的云端 ASR 重转写与 QQ 群聊；各条实际来源见 source_layer 与 citations[].transcript_file，引用前须核该条证据落在哪一层。未混入本次甄选之外的检索层。",
- "entry_count": 3001,
+ "entry_count": 3034,
  "entry_count_before_semantic_review": 606,
  "semantic_review_note": "entries 已应用语义内审：claim 不是可独立用于检索的明确机制的条目已剔除，逐条判定与被剔原因见 kb_trial/curation/semantic_review.json（含被剔条目）。语义内审是 claim 层的单代理判定，不等于证据核听；两者分列于 semantic_review 与 review.status。",
  "semantic_review_counts": {
@@ -890,7 +890,7 @@
    "QQ扩展(阶段三b3批)": 302,
    "QQ扩展(阶段四b4批)": 458
   },
-  "released": 3001,
+  "released": 3034,
   "staging": 6,
   "entries_with_derived_text_repairs": 75,
   "derived_correction_disposition": {
@@ -901,7 +901,7 @@
   "confidence_ceiling": "text-source-supported",
   "review_basis": "agent 依据 packet 内嵌 SOURCE WINDOW 与已解析引文逐条比对；未做人工核听、未回看原片。",
   "note": "本层为逐条读源的文本层证据审核，置信上限是「有文本出处支持该派生表述」，不等于游戏内真值已验证。supported=文本层有出处支持，留在发布集并标记 review.status=agent_verified(scope=text_source_only)；unsupported=源不支持；pending=源无法确定该 claim（例如依赖具体关卡或自建模拟器语境），二者均留在 staging，不静默丢弃。派生文本中经同源上下文自证的 ASR 讹写已订正（见 entries_with_derived_text_repairs），引文一律保持原始逐字文本不变。「all reviewed」不代表「all correct」。",
-  "vod_expansion_reverified": 1613,
+  "vod_expansion_reverified": 1646,
   "vod_expansion_reverified_by_batch": {
    "20261225_backlog01": 12,
    "20261225_backlog02": 37,
@@ -929,6 +929,7 @@
    "20261227_new01": 12,
    "20261228_new02": 42,
    "20261230_new03": 23,
+   "20261231_new04": 33,
    "trial_e2e1": 11,
    "vod_b1": 169,
    "vod_b2": 774
@@ -1825,6 +1826,48 @@
    "vod_expansion:20261230_new03:BV1FBxC64ER4_p7_43218503371:vod_wo_20261230_new03_079:c02"
   ],
   "note": "录播轨增量扩展批次 20261230_new03 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
+  "skipped_reason": null
+ },
+ "vod_expansion_manifest_20261231_new04": {
+  "source": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+  "manifest_status": "approved",
+  "appended": 33,
+  "entry_ids": [
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c02",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c03",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01",
+   "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02",
+   "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01",
+   "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01"
+  ],
+  "note": "录播轨增量扩展批次 20261231_new04 的条目：来源为 VOD 逐字稿/ASR，经代理逐条读源审查通过。只追加不改写既有条目。本块由 pipeline/append_vod_expansion.py 仅追加写入（未跑完整 kb_curation_build.py）。",
   "skipped_reason": null
  },
  "vod_expansion_manifest_trial_e2e1": {
@@ -251565,6 +251608,5397 @@
     "supports": "vod_transcript_verbatim",
     "source_path": "kb_trial/curation/vod_expansion/workorders_20261230_new03/vod_wo_20261230_new03_079.json",
     "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261230_new03.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01",
+   "claim": "触发塔露拉二技能的那一次伤害，当次就按90%庇护减伤，但吃不到这次触发给的防御力加成：庇护先生效，再结算伤害，防御力在出伤之后才加上。",
+   "subject": "塔露拉二技能",
+   "condition": "只针对触发二技能的那一次伤害；用7-18的爱国者打刚部署的塔露拉实测",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "先生效庇护再生效 伤害再生效 先生加防是在加防是在出生之后结算的 加房是在出伤之后结算的",
+       "t_start": 527,
+       "t_end": 548,
+       "t_start_upstream": 527,
+       "t_start_line": 527,
+       "t_line_label": "08:47"
+      },
+      {
+       "text": "我在群里说那个庇护吃不到是纯抽象 但是加防吃不到还可以说得过去 他还真吃不到 加防",
+       "t_start": 548,
+       "t_end": 574,
+       "t_start_upstream": 548,
+       "t_start_line": 548,
+       "t_line_label": "09:08"
+      },
+      {
+       "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护",
+       "t_start": 2275,
+       "t_end": 2293,
+       "t_start_upstream": 2275,
+       "t_start_line": 2275,
+       "t_line_label": "37:55"
+      }
+     ],
+     "_upstream_quote": "先生效庇护再生效 伤害再生效 先生加防是在加防是在出生之后结算的 加房是在出伤之后结算的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔罗拉塔罗拉防御太高了",
+       "t_start": 118,
+       "t_end": 125,
+       "t_start_upstream": 118,
+       "t_start_line": 118,
+       "t_line_label": "01:58"
+      }
+     ],
+     "_upstream_quote": "塔罗拉塔罗拉防御太高了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "七杠18的爱国者",
+       "t_start": 476,
+       "t_end": 480,
+       "t_start_upstream": 476,
+       "t_start_line": 476,
+       "t_line_label": "07:56"
+      }
+     ],
+     "_upstream_quote": "七杠18的爱国者"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "425防御从425~625",
+       "t_start": 405,
+       "t_end": 416,
+       "t_start_upstream": 405,
+       "t_start_line": 405,
+       "t_line_label": "06:45"
+      }
+     ],
+     "_upstream_quote": "425防御从425~625"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "90庇护难道大抵有2300吗",
+       "t_start": 438,
+       "t_end": 452,
+       "t_start_upstream": 438,
+       "t_start_line": 438,
+       "t_line_label": "07:18"
+      }
+     ],
+     "_upstream_quote": "90庇护难道大抵有2300吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "我是刚部署下去",
+       "t_start": 711,
+       "t_end": 732,
+       "t_start_upstream": 711,
+       "t_start_line": 711,
+       "t_line_label": "11:51"
+      }
+     ],
+     "_upstream_quote": "我是刚部署下去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_001",
+    "trial_doc_id": "vod_wo_20261231_new04_001",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测。读数能验算：攻击力1600×1.7＝2720，按加防前的425防御、90%减伤算，扣229.5，对得上2910变2680；紧接着第二次按加防后的625防御算，扣209.5，对得上2680变2471。「出生」是「出伤」的听写错字，「加房」是「加防」。库内没有这个先后顺序。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测。读数能验算：攻击力1600×1.7＝2720，按加防前的425防御、90%减伤算，扣229.5，对得上2910变2680；紧接着第二次按加防后的625防御算，扣209.5，对得上2680变2471。「出生」是「出伤」的听写错字，「加房」是「加防」。库内没有这个先后顺序。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_001.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01",
+   "claim": "塔露拉二技能的回血量，按反击伤害扣掉敌人法抗之后的数值的5%算。",
+   "subject": "塔露拉二技能的回血",
+   "condition": "反击命中一名法抗90的敌人；技能7级（反击倍率2.3倍）；敌人血量够扣",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这个回血的话是打在一个90法抗的单位上的",
+       "t_start": 650,
+       "t_end": 662,
+       "t_start_upstream": 650,
+       "t_start_line": 650,
+       "t_line_label": "10:50"
+      },
+      {
+       "text": "2.3倍的法术伤害 再乘以0.1 再乘以0.05",
+       "t_start": 711,
+       "t_end": 732,
+       "t_start_upstream": 711,
+       "t_start_line": 711,
+       "t_line_label": "11:51"
+      },
+      {
+       "text": "2486这个数值加上22486没有问题",
+       "t_start": 732,
+       "t_end": 740,
+       "t_start_upstream": 732,
+       "t_start_line": 732,
+       "t_line_label": "12:12"
+      }
+     ],
+     "_upstream_quote": "这个回血的话是打在一个90法抗的单位上的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔罗拉塔罗拉防御太高了",
+       "t_start": 118,
+       "t_end": 125,
+       "t_start_upstream": 118,
+       "t_start_line": 118,
+       "t_line_label": "01:58"
+      }
+     ],
+     "_upstream_quote": "塔罗拉塔罗拉防御太高了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "1299.48 这是攻击力",
+       "t_start": 693,
+       "t_end": 709,
+       "t_start_upstream": 693,
+       "t_start_line": 693,
+       "t_line_label": "11:33"
+      }
+     ],
+     "_upstream_quote": "1299.48 这是攻击力"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "27回血了 27帧的时候进行回血 变成2486",
+       "t_start": 636,
+       "t_end": 650,
+       "t_start_upstream": 636,
+       "t_start_line": 636,
+       "t_line_label": "10:36"
+      }
+     ],
+     "_upstream_quote": "27回血了 27帧的时候进行回血 变成2486"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "2471没有问题",
+       "t_start": 627,
+       "t_end": 631,
+       "t_start_upstream": 627,
+       "t_start_line": 627,
+       "t_line_label": "10:27"
+      }
+     ],
+     "_upstream_quote": "2471没有问题"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "判定的是血量的变化值 判定的是血量的变化值",
+       "t_start": 393,
+       "t_end": 401,
+       "t_start_upstream": 393,
+       "t_start_line": 393,
+       "t_line_label": "06:33"
+      }
+     ],
+     "_upstream_quote": "判定的是血量的变化值 判定的是血量的变化值"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_002",
+    "trial_doc_id": "vod_wo_20261231_new04_002",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测。1299.48×2.3×0.1×0.05≈14.9，血量2471变2486，正好对上。技能说明只写「伤害量5%」，没说是法抗前还是法抗后。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测。1299.48×2.3×0.1×0.05≈14.9，血量2471变2486，正好对上。技能说明只写「伤害量5%」，没说是法抗前还是法抗后。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_002.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01",
+   "claim": "塔露拉二技能的庇护，从触发它的那次命中算第0帧：第0到第6帧保持90%，之后33帧线性衰减，每帧减少90%的1/33（约2.7个百分点），第38帧还剩一点，第39帧归零。",
+   "subject": "塔露拉二技能的庇护",
+   "condition": "敌人命中塔露拉并触发二技能",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护 此后33帧之内 此后33帧之内衰减到零 每一帧衰减9/33",
+       "t_start": 2275,
+       "t_end": 2293,
+       "t_start_upstream": 2275,
+       "t_start_line": 2275,
+       "t_line_label": "37:55"
+      },
+      {
+       "text": "一直到这个时候变成零 第39帧的时候变成零",
+       "t_start": 2324,
+       "t_end": 2335,
+       "t_start_upstream": 2324,
+       "t_start_line": 2324,
+       "t_line_label": "38:44"
+      },
+      {
+       "text": "这一帧是24 也就是38帧",
+       "t_start": 1925,
+       "t_end": 1939,
+       "t_start_upstream": 1925,
+       "t_start_line": 1925,
+       "t_line_label": "32:05"
+      },
+      {
+       "text": "还有一点庇护 还有一点庇护",
+       "t_start": 1965,
+       "t_end": 1974,
+       "t_start_upstream": 1965,
+       "t_start_line": 1965,
+       "t_line_label": "32:45"
+      }
+     ],
+     "_upstream_quote": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护 此后33帧之内 此后33帧之内衰减到零 每一帧衰减9/33"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔罗拉塔罗拉防御太高了",
+       "t_start": 118,
+       "t_end": 125,
+       "t_start_upstream": 118,
+       "t_start_line": 118,
+       "t_line_label": "01:58"
+      }
+     ],
+     "_upstream_quote": "塔罗拉塔罗拉防御太高了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "零帧到六帧 命中那一帧到六帧 然后这些是这些帧数是保持0.9 后面的话每过一帧衰减1/33 到第39帧归零",
+       "t_start": 1855,
+       "t_end": 1874,
+       "t_start_upstream": 1855,
+       "t_start_line": 1855,
+       "t_line_label": "30:55"
+      }
+     ],
+     "_upstream_quote": "零帧到六帧 命中那一帧到六帧 然后这些是这些帧数是保持0.9 后面的话每过一帧衰减1/33 到第39帧归零"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就是说从0.2秒开始的话 咳就是持续33帧的线性衰减",
+       "t_start": 1882,
+       "t_end": 1894,
+       "t_start_upstream": 1882,
+       "t_start_line": 1882,
+       "t_line_label": "31:22"
+      }
+     ],
+     "_upstream_quote": "就是说从0.2秒开始的话 咳就是持续33帧的线性衰减"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "第一次这个时间还能维持着90的庇护",
+       "t_start": 776,
+       "t_end": 783,
+       "t_start_upstream": 776,
+       "t_start_line": 776,
+       "t_line_label": "12:56"
+      }
+     ],
+     "_upstream_quote": "第一次这个时间还能维持着90的庇护"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这个时候的庇护 在81.7到81.8之间只过了三诊 是从受伤开始到现在的受伤开始到现在的九帧",
+       "t_start": 863,
+       "t_end": 926,
+       "t_start_upstream": 863,
+       "t_start_line": 863,
+       "t_line_label": "14:23"
+      }
+     ],
+     "_upstream_quote": "这个时候的庇护 在81.7到81.8之间只过了三诊 是从受伤开始到现在的受伤开始到现在的九帧"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01#corroboration7",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "公式应该是没有问题的",
+       "t_start": 2265,
+       "t_end": 2275,
+       "t_start_upstream": 2265,
+       "t_start_line": 2265,
+       "t_line_label": "37:45"
+      }
+     ],
+     "_upstream_quote": "公式应该是没有问题的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_005",
+    "trial_doc_id": "vod_wo_20261231_new04_005",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "由几组逐帧读数拟合，当天 P2 又完整复述一遍，说「已经研究出来了」。验算：第6帧90%；第9帧90%−3×2.73%≈81.8%，实测81.7%–81.8%；第38帧约2.7%，实测405的法术伤害扣394，正好相符。同批 003、004、038 的读数和复述都并到这里。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "由几组逐帧读数拟合，当天 P2 又完整复述一遍，说「已经研究出来了」。验算：第6帧90%；第9帧90%−3×2.73%≈81.8%，实测81.7%–81.8%；第38帧约2.7%，实测405的法术伤害扣394，正好相符。同批 003、004、038 的读数和复述都并到这里。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_005.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01",
+   "claim": "塔露拉二技能触发后持续1.3秒，这段时间不回技力，实测技力回复推迟40帧；算技能周期时要把这段时间加进去，主播算出一个周期约8.3秒。",
+   "subject": "塔露拉二技能",
+   "condition": "专精三，消耗7技力，每秒自然回复1点技力；消耗更多的等级，周期相应更长",
+   "scope": "entity_mechanism",
+   "category": "技力",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "本来应该在15帧回机里 现在在25帧回击里 意味着他的祖回是30呃 阻回是40 祖回是40 所以技能持续1.3秒没有问题",
+       "t_start": 2386,
+       "t_end": 2402,
+       "t_start_upstream": 2386,
+       "t_start_line": 2386,
+       "t_line_label": "39:46"
+      },
+      {
+       "text": "所以他是8.3秒的 可以说是周期一吧",
+       "t_start": 2402,
+       "t_end": 2413,
+       "t_start_upstream": 2402,
+       "t_start_line": 2402,
+       "t_line_label": "40:02"
+      }
+     ],
+     "_upstream_quote": "本来应该在15帧回机里 现在在25帧回击里 意味着他的祖回是30呃 阻回是40 祖回是40 所以技能持续1.3秒没有问题"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "我这次塔罗拉部署是在",
+       "t_start": 2351,
+       "t_end": 2356,
+       "t_start_upstream": 2351,
+       "t_start_line": 2351,
+       "t_line_label": "39:11"
+      }
+     ],
+     "_upstream_quote": "我这次塔罗拉部署是在"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "15帧部署",
+       "t_start": 2356,
+       "t_end": 2381,
+       "t_start_upstream": 2356,
+       "t_start_line": 2356,
+       "t_line_label": "39:16"
+      }
+     ],
+     "_upstream_quote": "15帧部署"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "所以说的话你看黄条黄条没了 就是他庇护没了这样的一种表现",
+       "t_start": 1953,
+       "t_end": 1964,
+       "t_start_upstream": 1953,
+       "t_start_line": 1953,
+       "t_line_label": "32:33"
+      }
+     ],
+     "_upstream_quote": "所以说的话你看黄条黄条没了 就是他庇护没了这样的一种表现"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_006",
+    "trial_doc_id": "vod_wo_20261231_new04_006",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测。第15帧部署，原本每秒第15帧回技力，触发后变成第25帧，差一秒又10帧，即40帧。「回机里」「回击里」是「回技力」，「祖回」是「阻回」。技能说明没写持续时间。原候选 c02（周期8.3秒）是同一句话的推论，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测。第15帧部署，原本每秒第15帧回技力，触发后变成第25帧，差一秒又10帧，即40帧。「回机里」「回击里」是「回技力」，「祖回」是「阻回」。技能说明没写持续时间。原候选 c02（周期8.3秒）是同一句话的推论，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_006.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01",
+   "claim": "塔露拉二技能从被命中触发到自身回血，隔5帧：第22帧被命中，第27帧回血。",
+   "subject": "塔露拉二技能的回血",
+   "condition": "帧号读自费用条；反击打的是爱国者",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "在27的时候进行了一次回血 意味着他的回血只需要五帧 出伤回血只需要五帧",
+       "t_start": 2430,
+       "t_end": 2459,
+       "t_start_upstream": 2430,
+       "t_start_line": 2430,
+       "t_line_label": "40:30"
+      },
+      {
+       "text": "22帧 2680 22帧 2680",
+       "t_start": 392,
+       "t_end": 401,
+       "t_start_upstream": 392,
+       "t_start_line": 392,
+       "t_line_label": "06:32"
+      },
+      {
+       "text": "第一次是22 第二次是24",
+       "t_start": 582,
+       "t_end": 590,
+       "t_start_upstream": 582,
+       "t_start_line": 582,
+       "t_line_label": "09:42"
+      },
+      {
+       "text": "27回血了 27帧的时候进行回血 变成2486",
+       "t_start": 636,
+       "t_end": 650,
+       "t_start_upstream": 636,
+       "t_start_line": 636,
+       "t_line_label": "10:36"
+      }
+     ],
+     "_upstream_quote": "在27的时候进行了一次回血 意味着他的回血只需要五帧 出伤回血只需要五帧"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔罗拉塔罗拉防御太高了",
+       "t_start": 118,
+       "t_end": 125,
+       "t_start_upstream": 118,
+       "t_start_line": 118,
+       "t_line_label": "01:58"
+      }
+     ],
+     "_upstream_quote": "塔罗拉塔罗拉防御太高了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "七杠18的爱国者",
+       "t_start": 476,
+       "t_end": 480,
+       "t_start_upstream": 476,
+       "t_start_line": 476,
+       "t_line_label": "07:56"
+      }
+     ],
+     "_upstream_quote": "七杠18的爱国者"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_007",
+    "trial_doc_id": "vod_wo_20261231_new04_007",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测。同场 9:42、10:36 的读数一致：第22帧第一次受伤，第27帧回血。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测。同场 9:42、10:36 的读数一致：第22帧第一次受伤，第27帧回血。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_007.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01",
+   "claim": "塔露拉二技能可以反击源石祭坛。",
+   "subject": "塔露拉二技能",
+   "condition": "塔露拉被源石祭坛的伤害打到并触发二技能",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "反击原石祭坛 源氏祭坛虽然确实有来源 但是这也可以的吗",
+       "t_start": 2564,
+       "t_end": 2572,
+       "t_start_upstream": 2564,
+       "t_start_line": 2564,
+       "t_line_label": "42:44"
+      },
+      {
+       "text": "早说可以反击原石祭坛的话",
+       "t_start": 2588,
+       "t_end": 2596,
+       "t_start_upstream": 2588,
+       "t_start_line": 2588,
+       "t_line_label": "43:08"
+      }
+     ],
+     "_upstream_quote": "反击原石祭坛 源氏祭坛虽然确实有来源 但是这也可以的吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那我刚才就可以直接用原始积谈做了",
+       "t_start": 2596,
+       "t_end": 2612,
+       "t_start_upstream": 2596,
+       "t_start_line": 2596,
+       "t_line_label": "43:16"
+      }
+     ],
+     "_upstream_quote": "那我刚才就可以直接用原始积谈做了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_008",
+    "trial_doc_id": "vod_wo_20261231_new04_008",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播看到后确认可以，并说早知道就用它来做测试。「原石祭坛」「源氏祭坛」「原始积谈」都是「源石祭坛」（prts_entities.json）。库内没有。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播看到后确认可以，并说早知道就用它来做测试。「原石祭坛」「源氏祭坛」「原始积谈」都是「源石祭坛」（prts_entities.json）。库内没有。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c02",
+   "claim": "塔露拉二技能的反击可以打到隐匿的敌人。",
+   "subject": "塔露拉二技能的反击",
+   "condition": "隐匿的敌人打到塔露拉并触发二技能",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "说起来打隐匿这个东西要看一下",
+       "t_start": 2572,
+       "t_end": 2584,
+       "t_start_upstream": 2572,
+       "t_start_line": 2572,
+       "t_line_label": "42:52"
+      },
+      {
+       "text": "他都可以打印滴",
+       "t_start": 2612,
+       "t_end": 2618,
+       "t_start_upstream": 2612,
+       "t_start_line": 2612,
+       "t_line_label": "43:32"
+      },
+      {
+       "text": "真的可以打赢你",
+       "t_start": 2618,
+       "t_end": 2643,
+       "t_start_upstream": 2618,
+       "t_start_line": 2618,
+       "t_line_label": "43:38"
+      }
+     ],
+     "_upstream_quote": "说起来打隐匿这个东西要看一下"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+       "t_start": 1932,
+       "t_end": 1943,
+       "t_start_upstream": 1932,
+       "t_start_line": 1932,
+       "t_line_label": "32:12"
+      }
+     ],
+     "_upstream_quote": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_008",
+    "trial_doc_id": "vod_wo_20261231_new04_008",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测。「打印滴」「打赢你」是「打隐匿」的听写错字：前面 42:52 刚说要看打隐匿，P2 53:35 也把同一个词写成「打不赢」。库内没有。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测。「打印滴」「打赢你」是「打隐匿」的听写错字：前面 42:52 刚说要看打隐匿，P2 53:35 也把同一个词写成「打不赢」。库内没有。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_008.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01",
+   "claim": "冻河二技能选人不看嘲讽。",
+   "subject": "冻河二技能的选人",
+   "condition": "场上有几名可选的干员，嘲讽不同",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "不看嘲讽",
+       "t_start": 3017,
+       "t_end": 3048,
+       "t_start_upstream": 3017,
+       "t_start_line": 3017,
+       "t_line_label": "50:17"
+      },
+      {
+       "text": "他很明显不看嘲讽 但是",
+       "t_start": 3085,
+       "t_end": 3091,
+       "t_start_upstream": 3085,
+       "t_start_line": 3085,
+       "t_line_label": "51:25"
+      }
+     ],
+     "_upstream_quote": "不看嘲讽"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+       "t_start": 2658,
+       "t_end": 2672,
+       "t_start_upstream": 2658,
+       "t_start_line": 2658,
+       "t_line_label": "44:18"
+      }
+     ],
+     "_upstream_quote": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "先从简单的来吧 第一个问题看不看嘲讽",
+       "t_start": 2735,
+       "t_end": 2745,
+       "t_start_upstream": 2735,
+       "t_start_line": 2735,
+       "t_line_label": "45:35"
+      }
+     ],
+     "_upstream_quote": "先从简单的来吧 第一个问题看不看嘲讽"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "看下嘲讽",
+       "t_start": 2966,
+       "t_end": 2983,
+       "t_start_upstream": 2966,
+       "t_start_line": 2966,
+       "t_line_label": "49:26"
+      }
+     ],
+     "_upstream_quote": "看下嘲讽"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "不再看同帧 看下分开",
+       "t_start": 3048,
+       "t_end": 3071,
+       "t_start_upstream": 3048,
+       "t_start_line": 3048,
+       "t_line_label": "50:48"
+      }
+     ],
+     "_upstream_quote": "不再看同帧 看下分开"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_009",
+    "trial_doc_id": "vod_wo_20261231_new04_009",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测：同帧部署和分开部署都看过，嘲讽不影响选谁。「共和」是「冻河」的听写错字。选人的其余规则（排除已持有的、部署时间最大、同帧选先部署）在 033/c01。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测：同帧部署和分开部署都看过，嘲讽不影响选谁。「共和」是「冻河」的听写错字。选人的其余规则（排除已持有的、部署时间最大、同帧选先部署）在 033/c01。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_009.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01",
+   "claim": "塔露拉被弩炮台打到时，二技能会触发，但打不到弩炮台，没有反击伤害。",
+   "subject": "塔露拉二技能",
+   "condition": "伤害来自弩炮台",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "是不是这种他触发了 但是没有任何反应",
+       "t_start": 3864,
+       "t_end": 3875,
+       "t_start_upstream": 3864,
+       "t_start_line": 3864,
+       "t_line_label": "01:04:24"
+      },
+      {
+       "text": "就是这种就是这种 他触发了 但是没有任何反应",
+       "t_start": 3875,
+       "t_end": 3885,
+       "t_start_upstream": 3875,
+       "t_start_line": 3875,
+       "t_line_label": "01:04:35"
+      },
+      {
+       "text": "充能用了 但是没有回血和伤害",
+       "t_start": 3671,
+       "t_end": 3693,
+       "t_start_upstream": 3671,
+       "t_start_line": 3671,
+       "t_line_label": "01:01:11"
+      },
+      {
+       "text": "但是索敌不到那个它的来源对吧",
+       "t_start": 3635,
+       "t_end": 3654,
+       "t_start_upstream": 3635,
+       "t_start_line": 3635,
+       "t_line_label": "01:00:35"
+      }
+     ],
+     "_upstream_quote": "是不是这种他触发了 但是没有任何反应"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "弩炮台看下这种",
+       "t_start": 3733,
+       "t_end": 3769,
+       "t_start_upstream": 3733,
+       "t_start_line": 3733,
+       "t_line_label": "01:02:13"
+      }
+     ],
+     "_upstream_quote": "弩炮台看下这种"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "弩炮台在哪",
+       "t_start": 3808,
+       "t_end": 3825,
+       "t_start_upstream": 3808,
+       "t_start_line": 3808,
+       "t_line_label": "01:03:28"
+      }
+     ],
+     "_upstream_quote": "弩炮台在哪"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔二触发没有效果 是因为无来源伤害吧",
+       "t_start": 3448,
+       "t_end": 3459,
+       "t_start_upstream": 3448,
+       "t_start_line": 3448,
+       "t_line_label": "57:28"
+      }
+     ],
+     "_upstream_quote": "塔二触发没有效果 是因为无来源伤害吧"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那应该就是这种一个有来源 但是来源不可选中的伤害",
+       "t_start": 4006,
+       "t_end": 4023,
+       "t_start_upstream": 4006,
+       "t_start_line": 4006,
+       "t_line_label": "01:06:46"
+      }
+     ],
+     "_upstream_quote": "那应该就是这种一个有来源 但是来源不可选中的伤害"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他只是没去没去炸人",
+       "t_start": 3094,
+       "t_end": 3099,
+       "t_start_upstream": 3094,
+       "t_start_line": 3094,
+       "t_line_label": "51:34"
+      }
+     ],
+     "_upstream_quote": "他只是没去没去炸人"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他们虽然是有来源的 但是是不可选中的",
+       "t_start": 3054,
+       "t_end": 3078,
+       "t_start_upstream": 3054,
+       "t_start_line": 3054,
+       "t_line_label": "50:54"
+      }
+     ],
+     "_upstream_quote": "他们虽然是有来源的 但是是不可选中的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_010",
+    "trial_doc_id": "vod_wo_20261231_new04_010",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测：专门找来弩炮台，演示了弹幕说的「触发没有效果」。这里的「没有效果」指没有回血和反击伤害。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测：专门找来弩炮台，演示了弹幕说的「触发没有效果」。这里的「没有效果」指没有回血和反击伤害。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_010.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01",
+   "claim": "部署费用自然回复时，剩余冷却走到判定线以下就回1费，并在剩余冷却上加1，不是把它重置为1。",
+   "subject": "部署费用的自然回复",
+   "condition": "费用未满；默认回费速度，一费对应1冷却",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就会兑换一费用 并且把剩余的冷却加一 把剩余的冷却加一 继续转 是加一 不是更新为一 是加一 不是更新为一",
+       "t_start": 4518,
+       "t_end": 4538,
+       "t_start_upstream": 4518,
+       "t_start_line": 4518,
+       "t_line_label": "01:15:18"
+      },
+      {
+       "text": "他判定剩余冷却小于十的五次方则加一 然后并且回一费",
+       "t_start": 4538,
+       "t_end": 4561,
+       "t_start_upstream": 4538,
+       "t_start_line": 4538,
+       "t_line_label": "01:15:38"
+      }
+     ],
+     "_upstream_quote": "就会兑换一费用 并且把剩余的冷却加一 把剩余的冷却加一 继续转 是加一 不是更新为一 是加一 不是更新为一"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "总结来讲就是费用条有一的冷却 每帧衰减这个数值",
+       "t_start": 4510,
+       "t_end": 4518,
+       "t_start_upstream": 4510,
+       "t_start_line": 4510,
+       "t_line_label": "01:15:10"
+      }
+     ],
+     "_upstream_quote": "总结来讲就是费用条有一的冷却 每帧衰减这个数值"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "比如说费用满了 费用满了之后",
+       "t_start": 4791,
+       "t_end": 4803,
+       "t_start_upstream": 4791,
+       "t_start_line": 4791,
+       "t_line_label": "01:19:51"
+      }
+     ],
+     "_upstream_quote": "比如说费用满了 费用满了之后"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "你重新下去干员 他就会重新开始跑冷却",
+       "t_start": 4803,
+       "t_end": 4816,
+       "t_start_upstream": 4803,
+       "t_start_line": 4803,
+       "t_line_label": "01:20:03"
+      }
+     ],
+     "_upstream_quote": "你重新下去干员 他就会重新开始跑冷却"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_012",
+    "trial_doc_id": "vod_wo_20261231_new04_012",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播总结费用机制时连说两遍「是加一 不是更新为一」。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 已有判定线，qq_expansion:w000598:c01 已有冷却制，都没说回费后是加1，所以只保留这一点。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播总结费用机制时连说两遍「是加一 不是更新为一」。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 已有判定线，qq_expansion:w000598:c01 已有冷却制，都没说回费后是加1，所以只保留这一点。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_012.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01",
+   "claim": "费用冷却从头开始连续回费时，前十费的费用条看不到满费帧（第29帧）：到这一帧剩余冷却已低于判定线，当帧就回费，费用条显示成几乎全空；十费之后，这一帧的剩余冷却略高于判定线，不能回费，才看得到几乎全满的费用条。",
+   "subject": "费用条的满费帧",
+   "condition": "默认回费速度，一费的30帧按第0到第29帧编号；中途没有回满；「前十费」数的是冷却开始计时后回出来的费，不是面板上的费用数；费用回满后重新回费的前十秒也一样",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "所以我们按照0~29定义法 在那个前十费是不存在第29帧的",
+       "t_start": 4561,
+       "t_end": 4581,
+       "t_start_upstream": 4561,
+       "t_start_line": 4561,
+       "t_line_label": "01:16:01"
+      },
+      {
+       "text": "下一帧应该是一个很满很满的费用条 但是的话如果是在前十费的话 这里就会提前过费",
+       "t_start": 4597,
+       "t_end": 4611,
+       "t_start_upstream": 4597,
+       "t_start_line": 4597,
+       "t_line_label": "01:16:37"
+      },
+      {
+       "text": "然后导致这一帧看不见 这一帧被显示为一个极空的帧",
+       "t_start": 4611,
+       "t_end": 4628,
+       "t_start_upstream": 4611,
+       "t_start_line": 4611,
+       "t_line_label": "01:16:51"
+      },
+      {
+       "text": "在十费过后的话 这一帧的冷却是一个1×10的五次方 略大于这个数值 无限接近于零的数值 但是在十费之前的话 他会判定说",
+       "t_start": 4632,
+       "t_end": 4642,
+       "t_start_upstream": 4632,
+       "t_start_line": 4632,
+       "t_line_label": "01:17:12"
+      },
+      {
+       "text": "在这里的话他才判定为不允许过阵",
+       "t_start": 4457,
+       "t_end": 4472,
+       "t_start_upstream": 4457,
+       "t_start_line": 4457,
+       "t_line_label": "01:14:17"
+      },
+      {
+       "text": "这里是一个小于十的五次方的数值 然后的话应该过费",
+       "t_start": 4642,
+       "t_end": 4656,
+       "t_start_upstream": 4642,
+       "t_start_line": 4642,
+       "t_line_label": "01:17:22"
+      }
+     ],
+     "_upstream_quote": "所以我们按照0~29定义法 在那个前十费是不存在第29帧的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "前十费或者是满费之后的十秒 他的费用条是嗯 他的费用条显示是不全的",
+       "t_start": 4111,
+       "t_end": 4128,
+       "t_start_upstream": 4111,
+       "t_start_line": 4111,
+       "t_line_label": "01:08:31"
+      }
+     ],
+     "_upstream_quote": "前十费或者是满费之后的十秒 他的费用条是嗯 他的费用条显示是不全的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他的剩余冷却就会高于十的五",
+       "t_start": 4447,
+       "t_end": 4457,
+       "t_start_upstream": 4447,
+       "t_start_line": 4447,
+       "t_line_label": "01:14:07"
+      }
+     ],
+     "_upstream_quote": "他的剩余冷却就会高于十的五"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这里是300帧对吧 300帧累加到多少",
+       "t_start": 4700,
+       "t_end": 4725,
+       "t_start_upstream": 4700,
+       "t_start_line": 4700,
+       "t_line_label": "01:18:20"
+      }
+     ],
+     "_upstream_quote": "这里是300帧对吧 300帧累加到多少"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+     "bvid_stem": "BV1dVcbzFEdd_p1_35992570681",
+     "recorded_at": "2026-02-11",
+     "quotes": [
+      {
+       "text": "我们称为28帧 但是实际上下一帧是不存在的 下一帧会直接过废 那会直接过费 这是前十费的数据精度问题",
+       "t_start": 10613,
+       "t_end": 10626,
+       "t_start_upstream": 10613,
+       "t_start_line": 10613,
+       "t_line_label": "02:56:53"
+      }
+     ],
+     "_upstream_quote": "我们称为28帧 但是实际上下一帧是不存在的 下一帧会直接过废 那会直接过费 这是前十费的数据精度问题"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_014",
+    "trial_doc_id": "vod_wo_20261231_new04_014",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播逐帧演示并解释原因。库内 qq_expansion:w000559:c01 是群友经验，只说前十费的29帧和30帧揉在一起、不适合测帧，没有主播确认，也没讲原因和十费之后的情况；本条补上这些。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播逐帧演示并解释原因。库内 qq_expansion:w000559:c01 是群友经验，只说前十费的29帧和30帧揉在一起、不适合测帧，没有主播确认，也没讲原因和十费之后的情况；本条补上这些。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_014.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02",
+   "claim": "费用回满后再部署干员，费用冷却会从头开始跑，“第10费到第11费之间多等一帧、共31帧”的现象会再出现一次，费数从重新开始回费时数起。",
+   "subject": "部署费用的自然回复",
+   "condition": "默认回费速度，一费30帧；费用曾经回满，部署干员后重新开始回费，并连续回满十费以上",
+   "scope": "universal",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "所以的话当这个冷却真正开始清零的时候 就会重新触发这个现象 比如说费用满了 费用满了之后",
+       "t_start": 4791,
+       "t_end": 4803,
+       "t_start_upstream": 4791,
+       "t_start_line": 4791,
+       "t_line_label": "01:19:51"
+      },
+      {
+       "text": "你重新下去干员 他就会重新开始跑冷却",
+       "t_start": 4803,
+       "t_end": 4816,
+       "t_start_upstream": 4803,
+       "t_start_line": 4803,
+       "t_line_label": "01:20:03"
+      },
+      {
+       "text": "导致10~11S之间会那个额外多一帧",
+       "t_start": 4685,
+       "t_end": 4700,
+       "t_start_upstream": 4685,
+       "t_start_line": 4685,
+       "t_line_label": "01:18:05"
+      },
+      {
+       "text": "这两肺之间的间隔就是31帧 10~11S之间间隔是31帧",
+       "t_start": 4775,
+       "t_end": 4784,
+       "t_start_upstream": 4775,
+       "t_start_line": 4775,
+       "t_line_label": "01:19:35"
+      },
+      {
+       "text": "前十费或者是满费之后的十秒",
+       "t_start": 4111,
+       "t_end": 4128,
+       "t_start_upstream": 4111,
+       "t_start_line": 4111,
+       "t_line_label": "01:08:31"
+      }
+     ],
+     "_upstream_quote": "所以的话当这个冷却真正开始清零的时候 就会重新触发这个现象 比如说费用满了 费用满了之后"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "前十费或者是满费之后的十秒 他的费用条是嗯",
+       "t_start": 4111,
+       "t_end": 4128,
+       "t_start_upstream": 4111,
+       "t_start_line": 4111,
+       "t_line_label": "01:08:31"
+      }
+     ],
+     "_upstream_quote": "前十费或者是满费之后的十秒 他的费用条是嗯"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这是0~29帧 一共30帧",
+       "t_start": 4352,
+       "t_end": 4363,
+       "t_start_upstream": 4352,
+       "t_start_line": 4352,
+       "t_line_label": "01:12:32"
+      }
+     ],
+     "_upstream_quote": "这是0~29帧 一共30帧"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+     "bvid_stem": "BV1TomVBBEK1_p2_34675362379",
+     "recorded_at": "2025-12-12",
+     "quotes": [
+      {
+       "text": "会再来一遍 因为满费之后冷却清空了",
+       "t_start": 1009,
+       "t_end": 1029,
+       "t_start_upstream": 1009,
+       "t_start_line": 1009,
+       "t_line_label": "16:49"
+      }
+     ],
+     "_upstream_quote": "会再来一遍 因为满费之后冷却清空了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_015",
+    "trial_doc_id": "vod_wo_20261231_new04_015",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "库内 vod_wo_vod_b2_147:c01 只讲从计时开始连续累计的那一次，没说回满后会重来。「前十费或者是满费之后的十秒」说明是从重新回费时数起。「两肺」是「两费」。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "库内 vod_wo_vod_b2_147:c01 只讲从计时开始连续累计的那一次，没说回满后会重来。「前十费或者是满费之后的十秒」说明是从重新回费时数起。「两肺」是「两费」。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_015.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01",
+   "claim": "塔露拉一技能选目标和伤害范围都按格子判定：只看敌人属于哪一格，不看碰撞箱，被阻挡但不属于那一格的敌人打不到。",
+   "subject": "塔露拉一技能「照霎白夜」",
+   "condition": "一技能的说明是对目标所在地块上的地面敌人造成伤害",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "特效在这个他确实是看所属格",
+       "t_start": 5014,
+       "t_end": 5019,
+       "t_start_upstream": 5014,
+       "t_start_line": 5014,
+       "t_line_label": "01:23:34"
+      },
+      {
+       "text": "这个的话没有打 这个也不打阻挡 说明确实是对地块生效 而且的话这个距离的话已经可以推碰撞箱了",
+       "t_start": 5269,
+       "t_end": 5282,
+       "t_start_upstream": 5269,
+       "t_start_line": 5269,
+       "t_line_label": "01:27:49"
+      },
+      {
+       "text": "说明他确实是地块效果 一个攻索敌和攻击范围都是",
+       "t_start": 5282,
+       "t_end": 5292,
+       "t_start_upstream": 5282,
+       "t_start_line": 5282,
+       "t_line_label": "01:28:02"
+      },
+      {
+       "text": "都是走地块的",
+       "t_start": 5292,
+       "t_end": 5298,
+       "t_start_upstream": 5292,
+       "t_start_line": 5292,
+       "t_line_label": "01:28:12"
+      }
+     ],
+     "_upstream_quote": "特效在这个他确实是看所属格"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔罗拉能活到这时候吗",
+       "t_start": 5253,
+       "t_end": 5269,
+       "t_start_upstream": 5253,
+       "t_start_line": 5253,
+       "t_line_label": "01:27:33"
+      }
+     ],
+     "_upstream_quote": "塔罗拉能活到这时候吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "打所属于某一格的单位 会不会建设到会不会 打到别的单",
+       "t_start": 5043,
+       "t_end": 5071,
+       "t_start_upstream": 5043,
+       "t_start_line": 5043,
+       "t_line_label": "01:24:03"
+      }
+     ],
+     "_upstream_quote": "打所属于某一格的单位 会不会建设到会不会 打到别的单"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_016",
+    "trial_doc_id": "vod_wo_20261231_new04_016",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "进游戏看实机得出。技能说明只写「对目标所在地块上的所有地面敌人」，没说归属怎么算，也没说被阻挡的敌人算不算。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "进游戏看实机得出。技能说明只写「对目标所在地块上的所有地面敌人」，没说归属怎么算，也没说被阻挡的敌人算不算。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_016.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02",
+   "claim": "攻击间隔五秒的敌人，实际每五秒零一帧才命中一次，塔露拉二技能会先掉一层、马上又叠回一层，攻击力不增不减，所以层数叠不上去。",
+   "subject": "塔露拉二技能的攻防加成层数",
+   "condition": "塔露拉前后两次被命中正好隔五秒零一帧（从命中算到命中）；间隔短于五秒零一帧时能叠上去，正好五秒也能叠，前摇波动会造成这种情况",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+       "t_start": 5981,
+       "t_end": 5992,
+       "t_start_upstream": 5981,
+       "t_start_line": 5981,
+       "t_line_label": "01:39:41"
+      },
+      {
+       "text": "导致攻击力不增不减",
+       "t_start": 5992,
+       "t_end": 6002,
+       "t_start_upstream": 5992,
+       "t_start_line": 5992,
+       "t_line_label": "01:39:52"
+      },
+      {
+       "text": "所以说他打不了常规的五攻击间隔的怪 因为五攻击间的格格的怪都是五秒零一帧",
+       "t_start": 6002,
+       "t_end": 6023,
+       "t_start_upstream": 6002,
+       "t_start_line": 6002,
+       "t_line_label": "01:40:02"
+      }
+     ],
+     "_upstream_quote": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+       "t_start": 5626,
+       "t_end": 5641,
+       "t_start_upstream": 5626,
+       "t_start_line": 5626,
+       "t_line_label": "01:33:46"
+      }
+     ],
+     "_upstream_quote": "二技能是不是预测的那样 是啊没有什么出入啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "浮士德不是攻击间隔五吗",
+       "t_start": 5829,
+       "t_end": 5834,
+       "t_start_upstream": 5829,
+       "t_start_line": 5829,
+       "t_line_label": "01:37:09"
+      }
+     ],
+     "_upstream_quote": "浮士德不是攻击间隔五吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "整五秒间隔命中的话 他是可以叠起来攻 叠起来的",
+       "t_start": 5904,
+       "t_end": 5918,
+       "t_start_upstream": 5904,
+       "t_start_line": 5904,
+       "t_line_label": "01:38:24"
+      }
+     ],
+     "_upstream_quote": "整五秒间隔命中的话 他是可以叠起来攻 叠起来的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在",
+       "t_start": 6120,
+       "t_end": 6134,
+       "t_start_upstream": 6120,
+       "t_start_line": 6120,
+       "t_line_label": "01:42:00"
+      }
+     ],
+     "_upstream_quote": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+       "t_start": 6151,
+       "t_end": 6176,
+       "t_start_upstream": 6151,
+       "t_start_line": 6151,
+       "t_line_label": "01:42:31"
+      }
+     ],
+     "_upstream_quote": "就像刚才塔露拉面对一个五攻击间隔的怪"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+       "t_start": 6120,
+       "t_end": 6134,
+       "t_start_upstream": 6120,
+       "t_start_line": 6120,
+       "t_line_label": "01:42:00"
+      }
+     ],
+     "_upstream_quote": "只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_018",
+    "trial_doc_id": "vod_wo_20261231_new04_018",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "用浮士德逐帧看攻击力得出，主播又核对了一遍「对的这15秒又一帧」。「五秒用一帧」是「五秒零一帧」。库内 vod_wo_20261227_new01_044:c02 只讲五秒之内（含正好五秒）能叠，没讲多一帧时的表现和五秒间隔的敌人。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "用浮士德逐帧看攻击力得出，主播又核对了一遍「对的这15秒又一帧」。「五秒用一帧」是「五秒零一帧」。库内 vod_wo_20261227_new01_044:c02 只讲五秒之内（含正好五秒）能叠，没讲多一帧时的表现和五秒间隔的敌人。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_018.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01",
+   "claim": "塔露拉二技能的攻击力加成，在敌人命中扣血、触发技能的同一帧就加上。",
+   "subject": "塔露拉二技能的攻击力加成",
+   "condition": "敌人命中塔露拉并触发二技能",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "命中帧就应该加攻",
+       "t_start": 5863,
+       "t_end": 5866,
+       "t_start_upstream": 5863,
+       "t_start_line": 5863,
+       "t_line_label": "01:37:43"
+      },
+      {
+       "text": "命中扣血帧就应该加攻",
+       "t_start": 5866,
+       "t_end": 5878,
+       "t_start_upstream": 5866,
+       "t_start_line": 5866,
+       "t_line_label": "01:37:46"
+      },
+      {
+       "text": "意味着他在同帧的时候迅速的升了一层 并且降了一层 这才是没有变化的理由",
+       "t_start": 5781,
+       "t_end": 5792,
+       "t_start_upstream": 5781,
+       "t_start_line": 5781,
+       "t_line_label": "01:36:21"
+      }
+     ],
+     "_upstream_quote": "命中帧就应该加攻"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+       "t_start": 5626,
+       "t_end": 5641,
+       "t_start_upstream": 5626,
+       "t_start_line": 5626,
+       "t_line_label": "01:33:46"
+      }
+     ],
+     "_upstream_quote": "二技能是不是预测的那样 是啊没有什么出入啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "哦命中童帧是不加攻防",
+       "t_start": 5740,
+       "t_end": 5747,
+       "t_start_upstream": 5740,
+       "t_start_line": 5740,
+       "t_line_label": "01:35:40"
+      }
+     ],
+     "_upstream_quote": "哦命中童帧是不加攻防"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+       "t_start": 6151,
+       "t_end": 6176,
+       "t_start_upstream": 6151,
+       "t_start_line": 6151,
+       "t_line_label": "01:42:31"
+      }
+     ],
+     "_upstream_quote": "就像刚才塔露拉面对一个五攻击间隔的怪"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_019",
+    "trial_doc_id": "vod_wo_20261231_new04_019",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "更正：主播1:35:40先说命中同帧不加攻防，1:36:21发现攻击力没变是因为同一帧里升一层又降一层，改口为命中扣血帧就加攻。用浮士德逐帧看攻击力得出。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "更正：主播1:35:40先说命中同帧不加攻防，1:36:21发现攻击力没变是因为同一帧里升一层又降一层，改口为命中扣血帧就加攻。用浮士德逐帧看攻击力得出。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_019.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01",
+   "claim": "攻击间隔五秒的敌人，如果前摇波动让某次实际命中间隔短于五秒零一帧，也能让塔露拉二技能多叠一层；叠上去之后不会轻易掉下来，直到技力用完。",
+   "subject": "塔露拉二技能的攻防加成层数",
+   "condition": "敌人攻击间隔为五秒；间隔从命中算到命中；间隔为五秒零一帧时只掉一层再叠回一层，层数不变",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在 只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+       "t_start": 6120,
+       "t_end": 6134,
+       "t_start_upstream": 6120,
+       "t_start_line": 6120,
+       "t_line_label": "01:42:00"
+      },
+      {
+       "text": "一旦叠上去的话 他也不会轻易降下来",
+       "t_start": 6134,
+       "t_end": 6140,
+       "t_start_upstream": 6134,
+       "t_start_line": 6134,
+       "t_line_label": "01:42:14"
+      },
+      {
+       "text": "嗯直到自己技力消耗完",
+       "t_start": 6140,
+       "t_end": 6151,
+       "t_start_upstream": 6140,
+       "t_start_line": 6140,
+       "t_line_label": "01:42:20"
+      }
+     ],
+     "_upstream_quote": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在 只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就像刚才塔露拉面对一个五攻击间隔的怪 还是叠到了大概三四层的样子",
+       "t_start": 6151,
+       "t_end": 6176,
+       "t_start_upstream": 6151,
+       "t_start_line": 6151,
+       "t_line_label": "01:42:31"
+      }
+     ],
+     "_upstream_quote": "就像刚才塔露拉面对一个五攻击间隔的怪 还是叠到了大概三四层的样子"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+       "t_start": 5626,
+       "t_end": 5641,
+       "t_start_upstream": 5626,
+       "t_start_line": 5626,
+       "t_line_label": "01:33:46"
+      }
+     ],
+     "_upstream_quote": "二技能是不是预测的那样 是啊没有什么出入啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+       "t_start": 5981,
+       "t_end": 5992,
+       "t_start_upstream": 5981,
+       "t_start_line": 5981,
+       "t_line_label": "01:39:41"
+      }
+     ],
+     "_upstream_quote": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_020",
+    "trial_doc_id": "vod_wo_20261231_new04_020",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "是 018/c02 的例外，两条互相写明。主播用刚才的实测作例子：面对攻击间隔五秒的敌人叠到了大概三四层。原候选 c02 是这次观察，并入作佐证。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "是 018/c02 的例外，两条互相写明。主播用刚才的实测作例子：面对攻击间隔五秒的敌人叠到了大概三四层。原候选 c02 是这次观察，并入作佐证。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_020.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01",
+   "claim": "塔露拉处于晕眩时，二技能不会触发，和普通技能一样。",
+   "subject": "塔露拉二技能",
+   "condition": "塔露拉已经被晕眩，晕眩期间又被打到",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+       "t_start": 6210,
+       "t_end": 6225,
+       "t_start_upstream": 6210,
+       "t_start_line": 6210,
+       "t_line_label": "01:43:30"
+      }
+     ],
+     "_upstream_quote": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+       "t_start": 6151,
+       "t_end": 6176,
+       "t_start_upstream": 6151,
+       "t_start_line": 6151,
+       "t_line_label": "01:42:31"
+      }
+     ],
+     "_upstream_quote": "就像刚才塔露拉面对一个五攻击间隔的怪"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "因为眩晕状态机不能开技能规则就是这样的",
+       "t_start": 2156,
+       "t_end": 2174,
+       "t_start_upstream": 2156,
+       "t_start_line": 2156,
+       "t_line_label": "35:56"
+      }
+     ],
+     "_upstream_quote": "因为眩晕状态机不能开技能规则就是这样的"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_022",
+    "trial_doc_id": "vod_wo_20261231_new04_022",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播讲“桥夹”克里夫克制塔露拉时明说；当天 P2 35:49–36:14 又在实测中确认了晕眩时触发不了。技能说明没有写。 改限制的写法。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播讲“桥夹”克里夫克制塔露拉时明说；当天 P2 35:49–36:14 又在实测中确认了晕眩时触发不了。技能说明没有写。 改限制的写法。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_022.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01",
+   "claim": "塔露拉三技能的簇火从塔露拉身后出现：身后到地图边缘不超过11格时从地图边缘出，超过11格时从身后第11格出；往前最远飞到地图边缘外五格。",
+   "subject": "塔露拉三技能的簇火",
+   "condition": "身后指部署朝向的反方向；离地图边缘正好11格时两种算法位置相同",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "上限是地图边缘 再往外走五格 下限的话是地图边缘或者是塔罗拉身后11格",
+       "t_start": 6317,
+       "t_end": 6329,
+       "t_start_upstream": 6317,
+       "t_start_line": 6317,
+       "t_line_label": "01:45:17"
+      },
+      {
+       "text": "按哪个近算哪个 比如说如果塔露拉身后就是地图边缘的话 那就直接从地图边缘出",
+       "t_start": 6329,
+       "t_end": 6341,
+       "t_start_upstream": 6329,
+       "t_start_line": 6329,
+       "t_line_label": "01:45:29"
+      },
+      {
+       "text": "那就火就从塔罗拉身后11格出 所以的话他不是保证坐标零出",
+       "t_start": 6341,
+       "t_end": 6357,
+       "t_start_upstream": 6341,
+       "t_start_line": 6341,
+       "t_line_label": "01:45:41"
+      }
+     ],
+     "_upstream_quote": "上限是地图边缘 再往外走五格 下限的话是地图边缘或者是塔罗拉身后11格"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "优先在地图边缘 假设说地图边缘超过了11格的话 那就是自己身后11格进行一个保底",
+       "t_start": 3736,
+       "t_end": 3750,
+       "t_start_upstream": 3736,
+       "t_start_line": 3736,
+       "t_line_label": "01:02:16"
+      }
+     ],
+     "_upstream_quote": "优先在地图边缘 假设说地图边缘超过了11格的话 那就是自己身后11格进行一个保底"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_023",
+    "trial_doc_id": "vod_wo_20261231_new04_023",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播讲簇火飞行的上下限，P2 1:02:09–1:02:16 又说了一遍，结论一致。「火」「火球」指三技能的簇火。技能说明没有写。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播讲簇火飞行的上下限，P2 1:02:09–1:02:16 又说了一遍，结论一致。「火」「火球」指三技能的簇火。技能说明没有写。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_023.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02",
+   "claim": "塔露拉开三技能后，第一波簇火最晚约五秒就会飞到塔露拉所在的位置。",
+   "subject": "塔露拉三技能的第一波簇火",
+   "condition": "最远的情况，即簇火从塔露拉身后第11格出现；离地图边缘更近时更早到",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "最极限的情况下的话 开技能之后五秒钟 这个第一波火球一定会飞到塔罗拉头上的",
+       "t_start": 6357,
+       "t_end": 6378,
+       "t_start_upstream": 6357,
+       "t_start_line": 6357,
+       "t_line_label": "01:45:57"
+      }
+     ],
+     "_upstream_quote": "最极限的情况下的话 开技能之后五秒钟 这个第一波火球一定会飞到塔罗拉头上的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那就火就从塔罗拉身后11格出",
+       "t_start": 6341,
+       "t_end": 6357,
+       "t_start_upstream": 6341,
+       "t_start_line": 6341,
+       "t_line_label": "01:45:41"
+      }
+     ],
+     "_upstream_quote": "那就火就从塔罗拉身后11格出"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "火雨2.3的移速",
+       "t_start": 1115,
+       "t_end": 1139,
+       "t_start_upstream": 1115,
+       "t_start_line": 1115,
+       "t_line_label": "18:35"
+      }
+     ],
+     "_upstream_quote": "火雨2.3的移速"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+    "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_023",
+    "trial_doc_id": "vod_wo_20261231_new04_023",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "由 c01 的11格推出：簇火每秒飞2.3格，11÷2.3≈4.8秒，和「五秒」相符。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "由 c01 的11格推出：簇火每秒飞2.3格，11÷2.3≈4.8秒，和「五秒」相符。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_023.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01",
+   "claim": "塔露拉三技能未过载时，每波簇火的间隔固定是80帧，技能说明写的2.67秒只是约数。",
+   "subject": "塔露拉三技能的簇火",
+   "condition": "未进入过载",
+   "scope": "entity_mechanism",
+   "category": "帧时序",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这个帧数之前看过是准确的80帧 但是从到过载那一波是不是60帧就没有看过",
+       "t_start": 6420,
+       "t_end": 6434,
+       "t_start_upstream": 6420,
+       "t_start_line": 6420,
+       "t_line_label": "01:47:00"
+      },
+      {
+       "text": "这个2.67秒真真是文案",
+       "t_start": 6378,
+       "t_end": 6401,
+       "t_start_upstream": 6378,
+       "t_start_line": 6378,
+       "t_line_label": "01:46:18"
+      },
+      {
+       "text": "没有什么问题 这个整间隔",
+       "t_start": 6537,
+       "t_end": 6557,
+       "t_start_upstream": 6537,
+       "t_start_line": 6537,
+       "t_line_label": "01:48:57"
+      }
+     ],
+     "_upstream_quote": "这个帧数之前看过是准确的80帧 但是从到过载那一波是不是60帧就没有看过"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "两帧的时候火球出生",
+       "t_start": 6462,
+       "t_end": 6477,
+       "t_start_upstream": 6462,
+       "t_start_line": 6462,
+       "t_line_label": "01:47:42"
+      }
+     ],
+     "_upstream_quote": "两帧的时候火球出生"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "再过一秒两秒 两帧",
+       "t_start": 6492,
+       "t_end": 6505,
+       "t_start_upstream": 6492,
+       "t_start_line": 6492,
+       "t_line_label": "01:48:12"
+      }
+     ],
+     "_upstream_quote": "再过一秒两秒 两帧"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p1_43234361528",
+    "workorder_id": "vod_wo_20261231_new04_024",
+    "trial_doc_id": "vod_wo_20261231_new04_024",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播之前看过，这次又逐波核对。读到的帧号依次为12、2、22、12，每波间隔2秒20帧，即80帧，对得上。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播之前看过，这次又逐波核对。读到的帧号依次为12、2、22、12，每波间隔2秒20帧，即80帧，对得上。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_024.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01",
+   "claim": "冻河开三技能时，由冻河自己把触发型效果给出去的那一次，选部署时间最大（最晚部署）的干员，不看嘲讽；同帧部署时选先创建的。",
+   "subject": "冻河三技能开启时的施加",
+   "condition": "只指冻河开技能时的施加，不指效果触发后转给下一名干员；候选干员都在冻河攻击范围内",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "就是伊桑他不看嘲讽 看的就是赋予这个行为",
+       "t_start": 68,
+       "t_end": 79,
+       "t_start_upstream": 68,
+       "t_start_line": 68,
+       "t_line_label": "01:08"
+      },
+      {
+       "text": "赋予这个行为看的就是仇恨呃 就是时间排序 时间排序 选择时间最大 同时间是同值 相同值项的话 选择先创建的单位",
+       "t_start": 79,
+       "t_end": 94,
+       "t_start_upstream": 79,
+       "t_start_line": 79,
+       "t_line_label": "01:19"
+      }
+     ],
+     "_upstream_quote": "就是伊桑他不看嘲讽 看的就是赋予这个行为"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "首先这里不是传递 这里是赋予 赋予和传递是两个行为",
+       "t_start": 0,
+       "t_end": 19,
+       "t_start_upstream": 0,
+       "t_start_line": 0,
+       "t_line_label": "00:00"
+      }
+     ],
+     "_upstream_quote": "首先这里不是传递 这里是赋予 赋予和传递是两个行为"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+       "t_start": 6623,
+       "t_end": 6632,
+       "t_start_upstream": 6623,
+       "t_start_line": 6623,
+       "t_line_label": "01:50:23"
+      }
+     ],
+     "_upstream_quote": "动和三技能的球按部署顺序传递吗 按激励比例最高啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "转移和开技能的赋予未必是同一个逻辑",
+       "t_start": 6933,
+       "t_end": 6940,
+       "t_start_upstream": 6933,
+       "t_start_line": 6933,
+       "t_line_label": "01:55:33"
+      }
+     ],
+     "_upstream_quote": "转移和开技能的赋予未必是同一个逻辑"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这是部署时间最大 34号仇恨过滤器和二技能是一样的",
+       "t_start": 7084,
+       "t_end": 7099,
+       "t_start_upstream": 7084,
+       "t_start_line": 7084,
+       "t_line_label": "01:58:04"
+      }
+     ],
+     "_upstream_quote": "这是部署时间最大 34号仇恨过滤器和二技能是一样的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "优先选择后部署 同帧部署是同时间同时间选择先创建",
+       "t_start": 7109,
+       "t_end": 7129,
+       "t_start_upstream": 7109,
+       "t_start_line": 7109,
+       "t_line_label": "01:58:29"
+      }
+     ],
+     "_upstream_quote": "优先选择后部署 同帧部署是同时间同时间选择先创建"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01#corroboration6",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这是三技能额范围内另一名干员",
+       "t_start": 1526,
+       "t_end": 1541,
+       "t_start_upstream": 1526,
+       "t_start_line": 1526,
+       "t_line_label": "25:26"
+      }
+     ],
+     "_upstream_quote": "这是三技能额范围内另一名干员"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_028",
+    "trial_doc_id": "vod_wo_20261231_new04_028",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测：P1 末尾用陈和谜图互换部署顺序，都给后部署的；P2 开头再测嘲讽，不影响。原话的「赋予」就是开技能时的施加。推翻了主播实测前「应该先部署」的猜想。原候选 c02（同帧选先创建）和 027/c01 合进本条。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测：P1 末尾用陈和谜图互换部署顺序，都给后部署的；P2 开头再测嘲讽，不影响。原话的「赋予」就是开技能时的施加。推翻了主播实测前「应该先部署」的猜想。原候选 c02（同帧选先创建）和 027/c01 合进本条。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_028.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01",
+   "claim": "冻河三技能的效果触发后转给下一名干员时，如果几名干员技力比例相同，给部署时间最大（最晚部署）的；同帧部署时给先创建的。和仇恨高低无关。",
+   "subject": "冻河三技能触发后的转移",
+   "condition": "候选干员技力比例相同；比例不同时先给比例最高的；候选干员都在冻河攻击范围内",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他是给部署时间最晚的单位 同帧给的是迷途 同帧是同时间",
+       "t_start": 415,
+       "t_end": 438,
+       "t_start_upstream": 415,
+       "t_start_line": 415,
+       "t_line_label": "06:55"
+      },
+      {
+       "text": "时间相同的话 按照原始序创建序 创建序的话 同帧更早的那个就是迷途",
+       "t_start": 461,
+       "t_end": 476,
+       "t_start_upstream": 461,
+       "t_start_line": 461,
+       "t_line_label": "07:41"
+      },
+      {
+       "text": "晚了几帧的话就会改人 说明的话是那个说明就是时间 因为现在同帧的话也是后部署的仇恨更高 所以不可能是仇恨",
+       "t_start": 476,
+       "t_end": 493,
+       "t_start_upstream": 476,
+       "t_start_line": 476,
+       "t_line_label": "07:56"
+      },
+      {
+       "text": "大概明白这个技能的逻辑了 虽然我不太明白他的仇恨过滤器怎么写的 为什么可以同时用两套排序",
+       "t_start": 1103,
+       "t_end": 1116,
+       "t_start_upstream": 1103,
+       "t_start_line": 1103,
+       "t_line_label": "18:23"
+      },
+      {
+       "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+       "t_start": 830,
+       "t_end": 839,
+       "t_start_upstream": 830,
+       "t_start_line": 830,
+       "t_line_label": "13:50"
+      },
+      {
+       "text": "给杏仁 然后再交换一下同帧的顺序",
+       "t_start": 874,
+       "t_end": 885,
+       "t_start_upstream": 874,
+       "t_start_line": 874,
+       "t_line_label": "14:34"
+      }
+     ],
+     "_upstream_quote": "他是给部署时间最晚的单位 同帧给的是迷途 同帧是同时间"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这边测完了测传递",
+       "t_start": 121,
+       "t_end": 147,
+       "t_start_upstream": 121,
+       "t_start_line": 121,
+       "t_line_label": "02:01"
+      }
+     ],
+     "_upstream_quote": "这边测完了测传递"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+       "t_start": 6623,
+       "t_end": 6632,
+       "t_start_upstream": 6623,
+       "t_start_line": 6623,
+       "t_line_label": "01:50:23"
+      }
+     ],
+     "_upstream_quote": "动和三技能的球按部署顺序传递吗 按激励比例最高啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "先部署迷途后部署尘",
+       "t_start": 249,
+       "t_end": 257,
+       "t_start_upstream": 249,
+       "t_start_line": 249,
+       "t_line_label": "04:09"
+      }
+     ],
+     "_upstream_quote": "先部署迷途后部署尘"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "还需要证明一下记利比例的问题",
+       "t_start": 493,
+       "t_end": 516,
+       "t_start_upstream": 493,
+       "t_start_line": 493,
+       "t_line_label": "08:13"
+      }
+     ],
+     "_upstream_quote": "还需要证明一下记利比例的问题"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "这是三技能额范围内另一名干员",
+       "t_start": 1526,
+       "t_end": 1541,
+       "t_start_upstream": 1526,
+       "t_start_line": 1526,
+       "t_line_label": "25:26"
+      }
+     ],
+     "_upstream_quote": "这是三技能额范围内另一名干员"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_030",
+    "trial_doc_id": "vod_wo_20261231_new04_030",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测：先放谜图再放陈，隔几帧时给陈，同帧时给谜图。陈的仇恨更高却没给陈，所以不是看仇恨。之后测两名都充满的干员，也是给后部署的（P2 12:41–14:45）。「迷途」是谜图。原候选 c02、c03 是同一组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测：先放谜图再放陈，隔几帧时给陈，同帧时给谜图。陈的仇恨更高却没给陈，所以不是看仇恨。之后测两名都充满的干员，也是给后部署的（P2 12:41–14:45）。「迷途」是谜图。原候选 c02、c03 是同一组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_030.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01",
+   "claim": "冻河三技能的效果转移时比较的技力比例，以目标的总技力上限为100%，不按单次技能的消耗算：可充能两次和可充能三次的干员都充满时，比例相同。",
+   "subject": "冻河三技能转移时比较的技力比例",
+   "condition": "效果触发后转给技力比例最高的另一名干员时；目标带可多次充能的技能",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "意味着200%和300%确实是等价的 那也就是说他的技能比例是技能充能的上限 激励比例 而不是和自己一次技能的消耗去做比例",
+       "t_start": 885,
+       "t_end": 931,
+       "t_start_upstream": 885,
+       "t_start_line": 885,
+       "t_line_label": "14:45"
+      },
+      {
+       "text": "气力比例最高是以总充能 总计力的上限作为百分百 然后这样去算比例",
+       "t_start": 946,
+       "t_end": 981,
+       "t_start_upstream": 946,
+       "t_start_line": 946,
+       "t_line_label": "15:46"
+      },
+      {
+       "text": "好现在的话他有三倍 他有两倍的",
+       "t_start": 773,
+       "t_end": 786,
+       "t_start_upstream": 773,
+       "t_start_line": 773,
+       "t_line_label": "12:53"
+      },
+      {
+       "text": "好都充满了",
+       "t_start": 872,
+       "t_end": 874,
+       "t_start_upstream": 872,
+       "t_start_line": 872,
+       "t_line_label": "14:32"
+      }
+     ],
+     "_upstream_quote": "意味着200%和300%确实是等价的 那也就是说他的技能比例是技能充能的上限 激励比例 而不是和自己一次技能的消耗去做比例"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+       "t_start": 6623,
+       "t_end": 6632,
+       "t_start_upstream": 6623,
+       "t_start_line": 6623,
+       "t_line_label": "01:50:23"
+      }
+     ],
+     "_upstream_quote": "动和三技能的球按部署顺序传递吗 按激励比例最高啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "可充能至两次",
+       "t_start": 516,
+       "t_end": 524,
+       "t_start_upstream": 516,
+       "t_start_line": 516,
+       "t_line_label": "08:36"
+      }
+     ],
+     "_upstream_quote": "可充能至两次"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "杏仁就应该有三次",
+       "t_start": 529,
+       "t_end": 543,
+       "t_start_upstream": 529,
+       "t_start_line": 529,
+       "t_line_label": "08:49"
+      }
+     ],
+     "_upstream_quote": "杏仁就应该有三次"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+       "t_start": 830,
+       "t_end": 839,
+       "t_start_upstream": 830,
+       "t_start_line": 830,
+       "t_line_label": "13:50"
+      }
+     ],
+     "_upstream_quote": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_032",
+    "trial_doc_id": "vod_wo_20261231_new04_032",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "实测：两人都充满时，先给了后部署的两次充能干员；同帧部署并调换先后，都给先部署的，说明两人比例相同。推翻了主播先前「三次应该比两次多」的预期。「激励比例」「气力比例」是「技力比例」。原候选 c02 是这组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "实测：两人都充满时，先给了后部署的两次充能干员；同帧部署并调换先后，都给先部署的，说明两人比例相同。推翻了主播先前「三次应该比两次多」的预期。「激励比例」「气力比例」是「技力比例」。原候选 c02 是这组实测，合进本条。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_032.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01",
+   "claim": "冻河二技能选人不看技力：先排除已经持有这个效果而不能选的干员，再选部署时间最大（最晚部署）的；同帧部署时选先部署的。",
+   "subject": "冻河二技能的选人",
+   "condition": "场上有几名可选的干员；冻河自己不会被优先选中；不带技能或带被动技能的干员不在候选里",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "二技能不看祭礼 但是他看的也是部署时间",
+       "t_start": 1126,
+       "t_end": 1142,
+       "t_start_upstream": 1126,
+       "t_start_line": 1126,
+       "t_line_label": "18:46"
+      },
+      {
+       "text": "也是部署时间最大",
+       "t_start": 1142,
+       "t_end": 1148,
+       "t_start_upstream": 1142,
+       "t_start_line": 1142,
+       "t_line_label": "19:02"
+      },
+      {
+       "text": "然后排除掉那些就是已经有Buff的 他不能选的单位",
+       "t_start": 1148,
+       "t_end": 1157,
+       "t_start_upstream": 1148,
+       "t_start_line": 1148,
+       "t_line_label": "19:08"
+      },
+      {
+       "text": "排除掉已经有Buff不能选的单位 然后比的是部署时间最大 同逻辑 同帧选先不 同帧选后",
+       "t_start": 1157,
+       "t_end": 1169,
+       "t_start_upstream": 1157,
+       "t_start_line": 1157,
+       "t_line_label": "19:17"
+      },
+      {
+       "text": "因为动核他是索敌部署时间最大的 索敌最后部署最晚部署 只有同帧才会去优先索敌先部署",
+       "t_start": 1611,
+       "t_end": 1634,
+       "t_start_upstream": 1611,
+       "t_start_line": 1611,
+       "t_line_label": "26:51"
+      }
+     ],
+     "_upstream_quote": "二技能不看祭礼 但是他看的也是部署时间"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "同帧部署优先攻击 先部署",
+       "t_start": 2956,
+       "t_end": 2966,
+       "t_start_upstream": 2956,
+       "t_start_line": 2956,
+       "t_line_label": "49:16"
+      }
+     ],
+     "_upstream_quote": "同帧部署优先攻击 先部署"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+       "t_start": 2658,
+       "t_end": 2672,
+       "t_start_upstream": 2658,
+       "t_start_line": 2658,
+       "t_line_label": "44:18"
+      }
+     ],
+     "_upstream_quote": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "选择的是只选择未持有该级",
+       "t_start": 2672,
+       "t_end": 2735,
+       "t_start_upstream": 2672,
+       "t_start_line": 2672,
+       "t_line_label": "44:32"
+      }
+     ],
+     "_upstream_quote": "选择的是只选择未持有该级"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "不会优先选择自己哦 不会优先选择自己",
+       "t_start": 3823,
+       "t_end": 3837,
+       "t_start_upstream": 3823,
+       "t_start_line": 3823,
+       "t_line_label": "01:03:43"
+      }
+     ],
+     "_upstream_quote": "不会优先选择自己哦 不会优先选择自己"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_033",
+    "trial_doc_id": "vod_wo_20261231_new04_033",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播汇总两段实测得出；同帧选先部署由 P1 49:16、P2 26:51 印证。「祭礼」是「技力」，「动核」「共和」是冻河。原候选 c02 和 009/c02 合进本条。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播汇总两段实测得出；同帧选先部署由 P1 49:16、P2 26:51 印证。「祭礼」是「技力」，「动核」「共和」是冻河。原候选 c02 和 009/c02 合进本条。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_033.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c01",
+   "claim": "冻河二技能可以选中冻河自己，给自己加攻速。",
+   "subject": "冻河的二技能",
+   "condition": "二技能自动触发、选到冻河自己时；选人时不会优先选自己",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+       "t_start": 1507,
+       "t_end": 1526,
+       "t_start_upstream": 1507,
+       "t_start_line": 1507,
+       "t_line_label": "25:07"
+      },
+      {
+       "text": "虽然他是一个自动触发 但是他也没说这个技能不能对自己生效啊",
+       "t_start": 1544,
+       "t_end": 1555,
+       "t_start_upstream": 1544,
+       "t_start_line": 1544,
+       "t_line_label": "25:44"
+      },
+      {
+       "text": "但是他会给自己触发",
+       "t_start": 1684,
+       "t_end": 1687,
+       "t_start_upstream": 1684,
+       "t_start_line": 1684,
+       "t_line_label": "28:04"
+      },
+      {
+       "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的",
+       "t_start": 1578,
+       "t_end": 1588,
+       "t_start_upstream": 1578,
+       "t_start_line": 1578,
+       "t_line_label": "26:18"
+      }
+     ],
+     "_upstream_quote": "动和二技能有时候会空放 你确定他不是锁自己了吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "等一下我会选择自己 不会优先选择自己哦 不会优先选择自己",
+       "t_start": 3823,
+       "t_end": 3837,
+       "t_start_upstream": 3823,
+       "t_start_line": 3823,
+       "t_line_label": "01:03:43"
+      }
+     ],
+     "_upstream_quote": "等一下我会选择自己 不会优先选择自己哦 不会优先选择自己"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_036",
+    "trial_doc_id": "vod_wo_20261231_new04_036",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播当场看到二技能给自己加攻速，并解释了弹幕问的空放。条件里「不会优先选自己」取自同场 1:03:43 主播看到解包说法后的补充。「动和」是冻河的听写。选部署时间最大的规则在同批 009／033，这里只留能选自己这一点。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播当场看到二技能给自己加攻速，并解释了弹幕问的空放。条件里「不会优先选自己」取自同场 1:03:43 主播看到解包说法后的补充。「动和」是冻河的听写。选部署时间最大的规则在同批 009／033，这里只留能选自己这一点。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02",
+   "claim": "冻河二技能给自己加过攻速之后，15秒的攻速效果还在时不会再选自己；效果消失后，才会再次给自己加。",
+   "subject": "冻河的二技能",
+   "condition": "冻河二技能已经给自己加上攻速；选人时不会优先选自己，再次选到自己时才会再加",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的 等这15秒之内15秒消失了 你看他又给自己加",
+       "t_start": 1578,
+       "t_end": 1588,
+       "t_start_upstream": 1578,
+       "t_start_line": 1578,
+       "t_line_label": "26:18"
+      }
+     ],
+     "_upstream_quote": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的 等这15秒之内15秒消失了 你看他又给自己加"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+       "t_start": 1507,
+       "t_end": 1526,
+       "t_start_upstream": 1507,
+       "t_start_line": 1507,
+       "t_line_label": "25:07"
+      }
+     ],
+     "_upstream_quote": "动和二技能有时候会空放 你确定他不是锁自己了吗"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "不会优先选择自己哦 不会优先选择自己",
+       "t_start": 3823,
+       "t_end": 3837,
+       "t_start_upstream": 3823,
+       "t_start_line": 3823,
+       "t_line_label": "01:03:43"
+      }
+     ],
+     "_upstream_quote": "不会优先选择自己哦 不会优先选择自己"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_036",
+    "trial_doc_id": "vod_wo_20261231_new04_036",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播对着画面讲出的完整过程，不加、消失、再加都看到了。库内没有冻河二技能的条目。和 c01 的分工：c01 说能选自己，本条说什么时候不再选。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播对着画面讲出的完整过程，不加、消失、再加都看到了。库内没有冻河二技能的条目。和 c01 的分工：c01 说能选自己，本条说什么时候不再选。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c03",
+   "claim": "冻河二技能选到冻河自己时，让技能自动开启的那部分没有作用，因为二技能本来就是自动触发；实际只得到15秒的攻速加成，专精三时为+50。",
+   "subject": "冻河的二技能",
+   "condition": "冻河二技能选到冻河自己",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c03",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他的二技能本来就是自动触发",
+       "t_start": 1664,
+       "t_end": 1678,
+       "t_start_upstream": 1664,
+       "t_start_line": 1664,
+       "t_line_label": "27:44"
+      },
+      {
+       "text": "然后让自己的技能可以挂机 属于可以挂机这一部分就直接被吃掉了 只有后面的15攻速这个效果 15秒35攻速这个效果啊",
+       "t_start": 1687,
+       "t_end": 1700,
+       "t_start_upstream": 1687,
+       "t_start_line": 1687,
+       "t_line_label": "28:07"
+      },
+      {
+       "text": "专三五十攻速这个效果咳",
+       "t_start": 1700,
+       "t_end": 1707,
+       "t_start_upstream": 1700,
+       "t_start_line": 1700,
+       "t_line_label": "28:20"
+      }
+     ],
+     "_upstream_quote": "他的二技能本来就是自动触发"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c03#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+       "t_start": 1507,
+       "t_end": 1526,
+       "t_start_upstream": 1507,
+       "t_start_line": 1507,
+       "t_line_label": "25:07"
+      }
+     ],
+     "_upstream_quote": "动和二技能有时候会空放 你确定他不是锁自己了吗"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_036",
+    "trial_doc_id": "vod_wo_20261231_new04_036",
+    "trial_rule_idx": "c03",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播把二技能的两个效果分开讲，说明给自己时只剩攻速，理由自洽。攻速数值先说15、35，随后改成专三50，以改口后的为准，和 PRTS 页面一致。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播把二技能的两个效果分开讲，说明给自己时只剩攻速，理由自洽。攻速数值先说15、35，随后改成专三50，以改口后的为准，和 PRTS 页面一致。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_036.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01",
+   "claim": "敌人的攻击自带晕眩、先上晕眩再出伤时，这一下触发不了塔露拉二技能，因为出伤时塔露拉已经被晕住。",
+   "subject": "塔露拉的二技能",
+   "condition": "敌人的攻击自带晕眩，晕眩先于这次伤害结算",
+   "scope": "entity_mechanism",
+   "category": "状态效果",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "二技能触发不了 因为先出晕再出伤是啊",
+       "t_start": 2149,
+       "t_end": 2156,
+       "t_start_upstream": 2149,
+       "t_start_line": 2149,
+       "t_line_label": "35:49"
+      },
+      {
+       "text": "所有带晕的攻击的话都没有办法 因为眩晕状态机不能开技能规则就是这样的",
+       "t_start": 2156,
+       "t_end": 2174,
+       "t_start_upstream": 2156,
+       "t_start_line": 2156,
+       "t_line_label": "35:56"
+      }
+     ],
+     "_upstream_quote": "二技能触发不了 因为先出晕再出伤是啊"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+       "t_start": 6210,
+       "t_end": 6225,
+       "t_start_upstream": 6210,
+       "t_start_line": 6210,
+       "t_line_label": "01:43:30"
+      }
+     ],
+     "_upstream_quote": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "所以对于大部分带眩晕的怪的话 因为同帧的结算顺序张",
+       "t_start": 6225,
+       "t_end": 6247,
+       "t_start_upstream": 6225,
+       "t_start_line": 6225,
+       "t_line_label": "01:43:45"
+      }
+     ],
+     "_upstream_quote": "所以对于大部分带眩晕的怪的话 因为同帧的结算顺序张"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_040",
+    "trial_doc_id": "vod_wo_20261231_new04_040",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "结论和原因都讲明，并说这是游戏本身的规则。同场 P1 1:43:30 也说眩晕时这个技能和普通技能一样无法触发。库内没有相同条目。同批 022/c01 讲被晕期间不能触发，本条讲带晕的那一下本身也触发不了；022/c02 与本条是同一件事。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "结论和原因都讲明，并说这是游戏本身的规则。同场 P1 1:43:30 也说眩晕时这个技能和普通技能一样无法触发。库内没有相同条目。同批 022/c01 讲被晕期间不能触发，本条讲带晕的那一下本身也触发不了；022/c02 与本条是同一件事。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_040.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01",
+   "claim": "敌人在出伤之前死亡，这一下攻击就会丢失来源；塔露拉二技能要到出伤那一帧才锁定来源，这时找不到来源，对来源的反击就打不出去。",
+   "subject": "塔露拉的二技能",
+   "condition": "攻击塔露拉的敌人在出伤前已经死亡，伤害仍然打到塔露拉",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "果然作为一个有来源的伤害 如果来源丢失的话 就会出现这种问题",
+       "t_start": 2844,
+       "t_end": 2862,
+       "t_start_upstream": 2844,
+       "t_start_line": 2844,
+       "t_line_label": "47:24"
+      },
+      {
+       "text": "在前额 在出伤之前 敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+       "t_start": 3026,
+       "t_end": 3045,
+       "t_start_upstream": 3026,
+       "t_start_line": 3026,
+       "t_line_label": "50:26"
+      },
+      {
+       "text": "他终究是需要在出伤那一帧 锁定自己的来源在哪的",
+       "t_start": 3045,
+       "t_end": 3054,
+       "t_start_upstream": 3045,
+       "t_start_line": 3045,
+       "t_line_label": "50:45"
+      }
+     ],
+     "_upstream_quote": "果然作为一个有来源的伤害 如果来源丢失的话 就会出现这种问题"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+       "t_start": 2973,
+       "t_end": 2996,
+       "t_start_upstream": 2973,
+       "t_start_line": 2973,
+       "t_line_label": "49:33"
+      }
+     ],
+     "_upstream_quote": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那就是一样的 在前欧过程中 敌人死了",
+       "t_start": 3016,
+       "t_end": 3026,
+       "t_start_upstream": 3016,
+       "t_start_line": 3016,
+       "t_line_label": "50:16"
+      }
+     ],
+     "_upstream_quote": "那就是一样的 在前欧过程中 敌人死了"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_041",
+    "trial_doc_id": "vod_wo_20261231_new04_041",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播在 5-3 专门做了把敌人在出伤前杀掉的测试，看到结果后说出规则，又补了弹道飞行途中杀掉的情况，说「那就是一样的」。「前额」是前摇的听写。c02 是同一条规则的原因，并入本条。库内 fc1:伤害结算-1-6#r0 说死亡状态中的敌人仍可作弹道伤害的来源，讲的是取攻击力，不是能不能被反击选中，不矛盾。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播在 5-3 专门做了把敌人在出伤前杀掉的测试，看到结果后说出规则，又补了弹道飞行途中杀掉的情况，说「那就是一样的」。「前额」是前摇的听写。c02 是同一条规则的原因，并入本条。库内 fc1:伤害结算-1-6#r0 说死亡状态中的敌人仍可作弹道伤害的来源，讲的是取攻击力，不是能不能被反击选中，不矛盾。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_041.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01",
+   "claim": "塔露拉二技能因为来源丢失而没有打出反击伤害时，仍算已经释放：照样消耗一次充能的技力，庇护和加攻也照常获得。",
+   "subject": "塔露拉的二技能",
+   "condition": "受伤后二技能已进入持续条（黄条），但攻击来源丢失，反击没有打到人",
+   "scope": "entity_mechanism",
+   "category": "技能特例",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "放不出来会掉充能啊 因为他只要走了黄条就已经是放出来了 走了黄条就已经是放庇护 已经庇护了这个加工也加工了对吧 该有的东西都有",
+       "t_start": 3078,
+       "t_end": 3094,
+       "t_start_upstream": 3078,
+       "t_start_line": 3078,
+       "t_line_label": "51:18"
+      },
+      {
+       "text": "他只是没去没去炸人",
+       "t_start": 3094,
+       "t_end": 3099,
+       "t_start_upstream": 3094,
+       "t_start_line": 3094,
+       "t_line_label": "51:34"
+      },
+      {
+       "text": "所以该花的记力是不会少的",
+       "t_start": 3099,
+       "t_end": 3104,
+       "t_start_upstream": 3099,
+       "t_start_line": 3099,
+       "t_line_label": "51:39"
+      }
+     ],
+     "_upstream_quote": "放不出来会掉充能啊 因为他只要走了黄条就已经是放出来了 走了黄条就已经是放庇护 已经庇护了这个加工也加工了对吧 该有的东西都有"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+       "t_start": 3026,
+       "t_end": 3045,
+       "t_start_upstream": 3026,
+       "t_start_line": 3026,
+       "t_line_label": "50:26"
+      }
+     ],
+     "_upstream_quote": "敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+       "t_start": 2973,
+       "t_end": 2996,
+       "t_start_upstream": 2973,
+       "t_start_line": 2973,
+       "t_line_label": "49:33"
+      }
+     ],
+     "_upstream_quote": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_042",
+    "trial_doc_id": "vod_wo_20261231_new04_042",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "紧接来源丢失的实测，主播说明触发和炸人是分开的。「加工」是加攻、「记力」是技力的听写。库内没有相同条目；同批 010/c01 只说被弩炮打到会触发但没反应，本条讲触发后得到和消耗的东西。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "紧接来源丢失的实测，主播说明触发和炸人是分开的。「加工」是加攻、「记力」是技力的听写。库内没有相同条目；同批 010/c01 只说被弩炮打到会触发但没反应，本条讲触发后得到和消耗的东西。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_042.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02",
+   "claim": "塔露拉三技能的簇火只在碰上敌人的那一刻生效：那一刻敌人处于隐匿或其他不可选中状态，簇火就碰不上它；之后敌人解除隐匿，簇火也不会补上这次碰撞。",
+   "subject": "塔露拉三技能的簇火",
+   "condition": "簇火碰上敌人的那一帧，敌人处于隐匿，或因沉睡等不可选中",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "理所当然的塔罗拉是打不了隐匿的",
+       "t_start": 3144,
+       "t_end": 3153,
+       "t_start_upstream": 3144,
+       "t_start_line": 3144,
+       "t_line_label": "52:24"
+      },
+      {
+       "text": "这样反应会不会碰撞",
+       "t_start": 3222,
+       "t_end": 3226,
+       "t_start_upstream": 3222,
+       "t_start_line": 3222,
+       "t_line_label": "53:42"
+      },
+      {
+       "text": "不会",
+       "t_start": 3226,
+       "t_end": 3231,
+       "t_start_upstream": 3226,
+       "t_start_line": 3226,
+       "t_line_label": "53:46"
+      },
+      {
+       "text": "不会果然还是碰撞时生效的效果 碰撞时生效的效果",
+       "t_start": 3231,
+       "t_end": 3246,
+       "t_start_upstream": 3231,
+       "t_start_line": 3231,
+       "t_line_label": "53:51"
+      },
+      {
+       "text": "但是的话如果睡 如果碰撞那一帧不可选中的话 也就挂不上谁",
+       "t_start": 3430,
+       "t_end": 3449,
+       "t_start_upstream": 3430,
+       "t_start_line": 3430,
+       "t_line_label": "57:10"
+      }
+     ],
+     "_upstream_quote": "理所当然的塔罗拉是打不了隐匿的"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那就火就从塔罗拉身后11格出",
+       "t_start": 6341,
+       "t_end": 6357,
+       "t_start_upstream": 6341,
+       "t_start_line": 6341,
+       "t_line_label": "01:45:41"
+      }
+     ],
+     "_upstream_quote": "那就火就从塔罗拉身后11格出"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那这个火球这就中间就没差几帧了 火球动不了多少距离 它的碰撞半径有0.5",
+       "t_start": 3416,
+       "t_end": 3430,
+       "t_start_upstream": 3416,
+       "t_start_line": 3416,
+       "t_line_label": "56:56"
+      }
+     ],
+     "_upstream_quote": "那这个火球这就中间就没差几帧了 火球动不了多少距离 它的碰撞半径有0.5"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p2_43236066321",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "AFRICA也可以制造不可选中效果",
+       "t_start": 3277,
+       "t_end": 3317,
+       "t_start_upstream": 3277,
+       "t_start_line": 3277,
+       "t_line_label": "54:37"
+      }
+     ],
+     "_upstream_quote": "AFRICA也可以制造不可选中效果"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1AoxW6kEbn_p2_43236066321",
+    "workorder_id": "vod_wo_20261231_new04_044",
+    "trial_doc_id": "vod_wo_20261231_new04_044",
+    "trial_rule_idx": "c02",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先测隐匿：簇火和隐匿敌人重合后再反隐，不会补碰撞；接着用睡眠测不可选中，说碰撞那一帧不可选中就挂不上。「反应」按上下文和读音是「反隐」。044/c01、045/c01 是同一结论，合到这一条。库内 20261227_new01_015:c01 只说按碰撞判定、条件里写碰到时可以被选中，本条补的是选不中的结果和不会补碰撞。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先测隐匿：簇火和隐匿敌人重合后再反隐，不会补碰撞；接着用睡眠测不可选中，说碰撞那一帧不可选中就挂不上。「反应」按上下文和读音是「反隐」。044/c01、045/c01 是同一结论，合到这一条。库内 20261227_new01_015:c01 只说按碰撞判定、条件里写碰到时可以被选中，本条补的是选不中的结果和不会补碰撞。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_044.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01",
+   "claim": "塔露拉三技能的每个簇火，各自在生成那一刻记录塔露拉当时的攻击力，伤害按记录的数值算；簇火飞出去之后攻击力再变，不影响它。",
+   "subject": "塔露拉三技能的簇火",
+   "condition": "塔露拉的攻击力在三技能期间发生变化时；上线前依据解包结果的说法",
+   "scope": "entity_mechanism",
+   "category": "伤害结算",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "火雨强制使用缓存攻击力",
+       "t_start": 351,
+       "t_end": 360,
+       "t_start_upstream": 351,
+       "t_start_line": 351,
+       "t_line_label": "05:51"
+      },
+      {
+       "text": "该衰减还是会衰减的 缓存攻击力是每次弹道生成时 缓存攻击力是每次弹道生成时缓存",
+       "t_start": 427,
+       "t_end": 445,
+       "t_start_upstream": 427,
+       "t_start_line": 427,
+       "t_line_label": "07:07"
+      },
+      {
+       "text": "所有火球都是在自己这个弹道生成时吃",
+       "t_start": 445,
+       "t_end": 459,
+       "t_start_upstream": 445,
+       "t_start_line": 445,
+       "t_line_label": "07:25"
+      },
+      {
+       "text": "这一瞬间的攻击力",
+       "t_start": 459,
+       "t_end": 466,
+       "t_start_upstream": 459,
+       "t_start_line": 459,
+       "t_line_label": "07:39"
+      },
+      {
+       "text": "不实时检测来源的攻击力 那就是吃不了离线",
+       "t_start": 505,
+       "t_end": 523,
+       "t_start_upstream": 505,
+       "t_start_line": 505,
+       "t_line_label": "08:25"
+      }
+     ],
+     "_upstream_quote": "火雨强制使用缓存攻击力"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那就火就从塔罗拉身后11格出",
+       "t_start": 6341,
+       "t_end": 6357,
+       "t_start_upstream": 6341,
+       "t_start_line": 6341,
+       "t_line_label": "01:45:41"
+      }
+     ],
+     "_upstream_quote": "那就火就从塔罗拉身后11格出"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "塔有没有快照 可能他现在确定就是快照 塔现在确定就是快照",
+       "t_start": 335,
+       "t_end": 344,
+       "t_start_upstream": 335,
+       "t_start_line": 335,
+       "t_line_label": "05:35"
+      }
+     ],
+     "_upstream_quote": "塔有没有快照 可能他现在确定就是快照 塔现在确定就是快照"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01#corroboration4",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "解包结果认为就是缓冲攻击力",
+       "t_start": 344,
+       "t_end": 351,
+       "t_start_upstream": 344,
+       "t_start_line": 344,
+       "t_line_label": "05:44"
+      }
+     ],
+     "_upstream_quote": "解包结果认为就是缓冲攻击力"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01#corroboration5",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "嗯应该说他和一般技能的区别在于 他打不了离弦",
+       "t_start": 492,
+       "t_end": 505,
+       "t_start_upstream": 492,
+       "t_start_line": 492,
+       "t_line_label": "08:12"
+      }
+     ],
+     "_upstream_quote": "嗯应该说他和一般技能的区别在于 他打不了离弦"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1m4xp6VEnL_p2_43225907623",
+    "workorder_id": "vod_wo_20261231_new04_049",
+    "trial_doc_id": "vod_wo_20261231_new04_049",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播纠正「全程快照」的误解：不是开技能时记一次，而是每个簇火生成时各记一次，所以会衰减的加攻吃不满，飞行途中再加攻也吃不到（吃不了离弦，「离线」是听写错字）。c02、050/c01、052/c01 是同一条规则的推论或复述，合到这里。库内 vod_b2_351:c01、vod_b2_356:c02 讲缓存攻击力是少数例外，没有点名塔露拉三技能。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播纠正「全程快照」的误解：不是开技能时记一次，而是每个簇火生成时各记一次，所以会衰减的加攻吃不满，飞行途中再加攻也吃不到（吃不了离弦，「离线」是听写错字）。c02、050/c01、052/c01 是同一条规则的推论或复述，合到这里。库内 vod_b2_351:c01、vod_b2_356:c02 讲缓存攻击力是少数例外，没有点名塔露拉三技能。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_049.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
+    "reviewer_model": "claude-opus-5-6"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01",
+   "claim": "塔露拉三技能的簇火可以打到空中单位。",
+   "subject": "塔露拉三技能的簇火",
+   "condition": "上线前按官方演示视频，画面里簇火打到了大盘鸡（帝国炮火先兆者）",
+   "scope": "entity_mechanism",
+   "category": "索敌",
+   "recorded_ym": "2026-11",
+   "source_layer": "官方AI字幕",
+   "source_layers": [
+    "official"
+   ],
+   "track": "vod_official",
+   "citations": [
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01",
+     "status": "resolved_atom",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "对演示里打到大盘鸡了",
+       "t_start": 1500,
+       "t_end": 1513,
+       "t_start_upstream": 1500,
+       "t_start_line": 1500,
+       "t_line_label": "25:00"
+      },
+      {
+       "text": "那就是没问题",
+       "t_start": 1513,
+       "t_end": 1524,
+       "t_start_upstream": 1513,
+       "t_start_line": 1513,
+       "t_line_label": "25:13"
+      }
+     ],
+     "_upstream_quote": "对演示里打到大盘鸡了"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01#corroboration1",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "bvid_stem": "BV1m4xp6VEnL_p2_43225907623",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "火球可以打到空中单位 可以建设范围内地面单位吗 我不确定火球可不可以打空中单位",
+       "t_start": 1423,
+       "t_end": 1437,
+       "t_start_upstream": 1423,
+       "t_start_line": 1423,
+       "t_line_label": "23:43"
+      }
+     ],
+     "_upstream_quote": "火球可以打到空中单位 可以建设范围内地面单位吗 我不确定火球可不可以打空中单位"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01#corroboration2",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "三技能的话火有一个上下限",
+       "t_start": 6303,
+       "t_end": 6309,
+       "t_start_upstream": 6303,
+       "t_start_line": 6303,
+       "t_line_label": "01:45:03"
+      }
+     ],
+     "_upstream_quote": "三技能的话火有一个上下限"
+    },
+    {
+     "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01#corroboration3",
+     "status": "resolved_atom",
+     "role": "corroboration",
+     "source_layers": [
+      "official"
+     ],
+     "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+     "bvid_stem": "BV1AoxW6kEbn_p1_43234361528",
+     "recorded_at": "2026-11-01",
+     "quotes": [
+      {
+       "text": "那就火就从塔罗拉身后11格出",
+       "t_start": 6341,
+       "t_end": 6357,
+       "t_start_upstream": 6341,
+       "t_start_line": 6341,
+       "t_line_label": "01:45:41"
+      }
+     ],
+     "_upstream_quote": "那就火就从塔罗拉身后11格出"
+    }
+   ],
+   "source_files": [
+    "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+    "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt"
+   ],
+   "origin": {
+    "batch": "20261231_new04",
+    "stem": "BV1m4xp6VEnL_p2_43225907623",
+    "workorder_id": "vod_wo_20261231_new04_063",
+    "trial_doc_id": "vod_wo_20261231_new04_063",
+    "trial_rule_idx": "c01",
+    "manifest": "kb_trial/curation/vod_expansion/approved_manifest_20261231_new04.json",
+    "card_section": "规则"
+   },
+   "review": {
+    "status": "agent_verified",
+    "reviewer_model": "claude-opus-5-6",
+    "reason": "主播先说不确定能不能对空，想起官方演示里打到了大盘鸡，随即确认没问题，以改口后的为准。大盘鸡是飞行敌人，正式名取自库内 qq_expansion:w000957:c03。库内没有簇火对空的条目。 自查、依据检查、跨录播核对后修改。",
+    "not_authoritative": true
+   },
+   "conflict_policy": "no automatic precedence: where sources disagree, all sides must be shown and the disagreement left standing for a human to resolve; nothing is auto-adjudicated by source layer",
+   "disclaimer": "草稿层条目：本层是草稿，不是官方发布；数值与机制结论在用于生产前应回看引文所指时刻的原片。上游授权与公开范围由项目负责人决定。",
+   "evidence_review": {
+    "status": "supported",
+    "reason": "主播先说不确定能不能对空，想起官方演示里打到了大盘鸡，随即确认没问题，以改口后的为准。大盘鸡是飞行敌人，正式名取自库内 qq_expansion:w000957:c03。库内没有簇火对空的条目。 自查、依据检查、跨录播核对后修改。",
+    "reviewer_type": "agent",
+    "confidence": "text-source-supported",
+    "review_basis": "录播扩展 20261231_new04：agent 回读冻结工单内的逐字稿窗口后确认该命题有逐字文本出处；loader 复核回执 source_sha256、audit verdict=keep 与引文在逐字稿中逐字可溯；未做人工核听、未回看原片，也未在游戏内复现。",
+    "limitation": "局限：判定依据是官方 AI 字幕/云端 ASR 文本本身，ASR 讹写与依赖画面的指代无法从文本中完全排除；「all reviewed」不代表「all correct」。",
+    "supports": "vod_transcript_verbatim",
+    "source_path": "kb_trial/curation/vod_expansion/workorders_20261231_new04/vod_wo_20261231_new04_063.json",
+    "audit_decision": "kb_trial/curation/vod_expansion/audit_decisions_20261231_new04.json",
     "reviewer_model": "claude-opus-5-6"
    }
   },

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_067",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "0bf5759794da21d830b2c09bb71a92f1380b09d0863547a2e6bdbe67e4b561af",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉三技能期间停止攻击，所以天赋增伤始终维持在最高档，计算时要乘1.15",
+      "verdict": "reject",
+      "reason": "在核对伤害表时顺口说的，1.15 和 1.18 各对应什么没讲。PRTS 页面已写明三技能停止攻击、第一天赋停止攻击后逐层提升（精英2最高 15%，潜能5为 18%），并且普攻后 3 秒内不叠层，「始终」最高也不严格成立。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

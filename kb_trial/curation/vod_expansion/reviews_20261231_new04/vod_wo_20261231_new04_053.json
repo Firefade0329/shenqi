@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_053",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "2f9c603d9fe1b7c9c985e027f29fe88d89c292fcaca713e0d02c81ff1d1ee36c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "打损伤的干员都按造成伤害的比例爆条，新干员总伤更高，所以更容易爆条",
+      "verdict": "reject",
+      "reason": "前半是损伤按伤害比例累积的常识，后半是新老干员的强度比较，没有参数。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

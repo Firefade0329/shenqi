@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_027",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "073c914b6f3e82b8db7aceb27e58997d3472afb4c26059c15c2bfb008ff89279",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "技力比例相同时，冻河三技能优先选后部署的人（部署时间最大，34号仇恨过滤器，和冻河二技能一样）；同一时间部署的，选先创建的",
+      "verdict": "reject",
+      "reason": "与 028/c01 是同一结论：P2 0:00 说明 P1 末尾测的是「赋予」，不是「传递」。原话已作为佐证并入 028/c01。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

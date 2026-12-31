@@ -1,0 +1,63 @@
+{
+  "batch": "20261231_new04",
+  "recordings": {
+    "BV1AoxW6kEbn": "【神祇读神奇】看一小会塔露拉│20261101直播",
+    "BV1m4xp6VEnL": "【神祇读神奇】看一小会塔露拉去吃饭│20261101直播"
+  },
+  "stems": [
+    "BV1AoxW6kEbn_p1_43234361528",
+    "BV1AoxW6kEbn_p2_43236066321",
+    "BV1m4xp6VEnL_p2_43225907623"
+  ],
+  "purpose": "11、12 月新录播补提炼第四批：塔露拉上线当天逐帧测二技能的庇护、叠层和反击，讲费用条的满费帧，测冻河二、三技能怎么选人，另有三技能簇火的生成、碰撞和攻击力记录",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 68,
+    "candidates": 101,
+    "verdicts": {
+      "keep": 33,
+      "reject": 59,
+      "pending": 9
+    },
+    "converge_errors": 0,
+    "approved_entries": 33,
+    "post_review": "依据检查、跨录播核对和最后一轮：派两个没参与过抽取和审读的 Opus 子代理（高思考强度）各自逐张核对 36 张，剔除 3 张，其余按意见改措辞、补引文"
+  },
+  "counts": {
+    "BV1AoxW6kEbn_p1_43234361528": {
+      "chapters": 10,
+      "claims": 31,
+      "atoms": 45
+    },
+    "BV1AoxW6kEbn_p2_43236066321": {
+      "chapters": 16,
+      "claims": 29,
+      "atoms": 48
+    },
+    "BV1m4xp6VEnL_p2_43225907623": {
+      "chapters": 14,
+      "claims": 28,
+      "atoms": 37
+    }
+  },
+  "notes": [
+    "BV1m4xp6VEnL 的 P1 登录后确认没有官方字幕，没有提炼。它的 P2 在塔露拉上线前开播，多是看视频、看资料的判断；和晚一场实测不同的，以晚一场为准。",
+    "BV1AoxW6kEbn P2 的 3:33–17:46 测冻河三技能的转移，中途换过几次干员，杏仁和温蒂比技力比例那一次的字幕结果和主播预期对不上，没有采用。",
+    "爆条球数表、对单总伤、强度比较是边算边改的口算，条件不全，没有收。"
+  ],
+  "followups": []
+}

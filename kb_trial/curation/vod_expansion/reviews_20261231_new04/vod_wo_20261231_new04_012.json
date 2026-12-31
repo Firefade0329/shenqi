@@ -1,0 +1,61 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_012",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "9ba77a4b97234c7d8eeed48812fa4b629f158e5b5a81295984f546264b63b2ec",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "部署费用自然回复时，剩余冷却走到判定线以下就回1费，并在剩余冷却上加1，不是把它重置为1。",
+      "subject": "部署费用的自然回复",
+      "condition": "费用未满；默认回费速度，一费对应1冷却",
+      "scope": "universal",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "就会兑换一费用 并且把剩余的冷却加一 把剩余的冷却加一 继续转 是加一 不是更新为一 是加一 不是更新为一",
+          "t_start": 4518,
+          "t_end": 4538
+        },
+        {
+          "text": "他判定剩余冷却小于十的五次方则加一 然后并且回一费",
+          "t_start": 4538,
+          "t_end": 4561
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "总结来讲就是费用条有一的冷却 每帧衰减这个数值",
+          "t_start": 4510,
+          "t_end": 4518
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "比如说费用满了 费用满了之后",
+          "t_start": 4791,
+          "t_end": 4803
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "你重新下去干员 他就会重新开始跑冷却",
+          "t_start": 4803,
+          "t_end": 4816
+        }
+      ],
+      "reason": "主播总结费用机制时连说两遍「是加一 不是更新为一」。库内 vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_147:c01 已有判定线，qq_expansion:w000598:c01 已有冷却制，都没说回费后是加1，所以只保留这一点。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "回费速度被改变时换1费需要的冷却不同，见库内 qq_expansion:w000504:c02（回费降低75%时是4冷却）。",
+        "判定线和第10到11秒多一帧见库内 vod_wo_vod_b2_147:c01：主播在 BV1GVeb6dEVw_p3 19:20–20:14 说是先由实战现象反推、再在解包里找到的。「加1、不是重置为1」只在本场讲过，没有说明出处。",
+        "判定线约为10的负五次方；字幕写成「十的五次方」，负号按上下文和库内 vod_wo_vod_b2_147:c01 补，没有核听。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留，0 条排除"
+}

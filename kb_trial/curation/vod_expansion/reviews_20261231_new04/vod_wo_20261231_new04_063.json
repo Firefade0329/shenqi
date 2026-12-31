@@ -1,0 +1,62 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_063",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "154fce986779bda9c9f628316f5cce9064fe9606808b48f99d2c83c57c63a769",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塔露拉三技能的簇火可以打到空中单位。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "上线前按官方演示视频，画面里簇火打到了大盘鸡（帝国炮火先兆者）",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "对演示里打到大盘鸡了",
+          "t_start": 1500,
+          "t_end": 1513
+        },
+        {
+          "text": "那就是没问题",
+          "t_start": 1513,
+          "t_end": 1524
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1m4xp6VEnL_p2_43225907623",
+          "text": "火球可以打到空中单位 可以建设范围内地面单位吗 我不确定火球可不可以打空中单位",
+          "t_start": 1423,
+          "t_end": 1437
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "那就火就从塔罗拉身后11格出",
+          "t_start": 6341,
+          "t_end": 6357
+        }
+      ],
+      "reason": "主播先说不确定能不能对空，想起官方演示里打到了大盘鸡，随即确认没问题，以改口后的为准。大盘鸡是飞行敌人，正式名取自库内 qq_expansion:w000957:c03。库内没有簇火对空的条目。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "依据是官方演示视频，没有上线后实测。",
+        "PRTS 页面（网页资料）写簇火对范围内的所有敌方单位造成伤害，没有单独写对空。",
+        "「大盘鸡」是主播叫法，对应「帝国炮火先兆者」依据库内 qq_expansion:w000957:c03，本场没有说官方名。",
+        "演示里看到的只是打到了大盘鸡；弹幕问的是打到空中单位后能不能溅射到地面单位，主播说可以，但演示里没有看到。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "共 1 条候选：保留 1 条，reject 0 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

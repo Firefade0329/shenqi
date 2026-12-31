@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_037",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "7397fbe3810e7bd0fbcd3df49a04aca2fbe62ac3d81e9dbec74037dd076f593f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "「动和」优先选部署时间最晚的单位，只有同帧部署时才优先选先部署的，所以一般应最早部署「动和」",
+      "verdict": "reject",
+      "reason": "选部署时间最大、同帧选先部署的，与同批 009／033 重复。剩下的「应最早放冻河」是由此推出的部署建议，主播在 1:03:43 看到「不会优先选择自己」后已经补正（PRTS 页面同样写优先选其他干员），这个推论不成立。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

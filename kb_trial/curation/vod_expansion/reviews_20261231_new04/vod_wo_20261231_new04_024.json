@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_024",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "f0c0fb30e86cc11f2e90f82f3a386f114e4cf1c609384cae074f8647923045f9",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塔露拉三技能未过载时，每波簇火的间隔固定是80帧，技能说明写的2.67秒只是约数。",
+      "subject": "塔露拉三技能的簇火",
+      "condition": "未进入过载",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "这个帧数之前看过是准确的80帧 但是从到过载那一波是不是60帧就没有看过",
+          "t_start": 6420,
+          "t_end": 6434
+        },
+        {
+          "text": "这个2.67秒真真是文案",
+          "t_start": 6378,
+          "t_end": 6401
+        },
+        {
+          "text": "没有什么问题 这个整间隔",
+          "t_start": 6537,
+          "t_end": 6557
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "三技能的话火有一个上下限",
+          "t_start": 6303,
+          "t_end": 6309
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "两帧的时候火球出生",
+          "t_start": 6462,
+          "t_end": 6477
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "再过一秒两秒 两帧",
+          "t_start": 6492,
+          "t_end": 6505
+        }
+      ],
+      "reason": "主播之前看过，这次又逐波核对。读到的帧号依次为12、2、22、12，每波间隔2秒20帧，即80帧，对得上。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "后面有一处多一帧、一处少一帧，主播没有解释（1:49:17–1:49:29）。",
+        "过载时是不是60帧，主播说没看过。",
+        "与 PRTS 页面备注一致（固定80帧，过载时60帧）。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留，0 条排除"
+}

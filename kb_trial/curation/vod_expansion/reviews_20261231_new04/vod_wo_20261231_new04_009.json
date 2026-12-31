@@ -1,0 +1,72 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_009",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "f93a42a92a739137de84013d413850598383e7c94e45283fb1dfdddfcecc3c4b",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "冻河二技能选人不看嘲讽。",
+      "subject": "冻河二技能的选人",
+      "condition": "场上有几名可选的干员，嘲讽不同",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "不看嘲讽",
+          "t_start": 3017,
+          "t_end": 3048
+        },
+        {
+          "text": "他很明显不看嘲讽 但是",
+          "t_start": 3085,
+          "t_end": 3091
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+          "t_start": 2658,
+          "t_end": 2672
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "先从简单的来吧 第一个问题看不看嘲讽",
+          "t_start": 2735,
+          "t_end": 2745
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "看下嘲讽",
+          "t_start": 2966,
+          "t_end": 2983
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "不再看同帧 看下分开",
+          "t_start": 3048,
+          "t_end": 3071
+        }
+      ],
+      "reason": "实测：同帧部署和分开部署都看过，嘲讽不影响选谁。「共和」是「冻河」的听写错字。选人的其余规则（排除已持有的、部署时间最大、同帧选先部署）在 033/c01。",
+      "limitations": [
+        "与 PRTS 页面备注不冲突（页面写优先选创建时间最晚的其他我方干员，没提嘲讽）。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "几名干员同帧部署时，冻河二技能优先选其中先部署的",
+      "verdict": "reject",
+      "reason": "与 033/c01 是同一结论，本条的原话已作为佐证并入 033/c01。"
+    }
+  ],
+  "review_note": "1 条保留，1 条排除"
+}
