@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_017",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "2f2ca4cdfc472ddd22b5fc5488f8758cec7160a43d262b2b44eb64ad8bb7a85f",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "缪尔赛思元素特化模组的描述是自身与友军造成伤害时，附带相当于12%的侵蚀损伤。",
+      "verdict": "reject",
+      "reason": "只是念模组说明，PRTS 页面已给出（12%侵蚀损伤）。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "缪尔赛思附带的损伤比例高是因为她本身输出比一般人低，爆条不能指望她自己。",
+      "verdict": "reject",
+      "reason": "强度评价，不是机制。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject、c02 reject"
+}

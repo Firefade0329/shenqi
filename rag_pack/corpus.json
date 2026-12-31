@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 2978,
+ "count": 3001,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -111889,6 +111889,1844 @@
       "time": "52:15",
       "t_start": 3135,
       "transcript_file": "transcripts_txt/BV1zTxi6eETX_p4_43190389426.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_002:c01",
+   "text": "涉及对象：推击手的推人技能（温蒂、阿消、食铁兽等）\n触发条件：推击手释放推人技能、选取目标时\n机制：推击手的推人技能（例如温蒂、阿消、食铁兽的）索敌时不锁阻挡：不会因为自己正阻挡着某个敌人，就固定去锁这个敌人。",
+   "metadata": {
+    "claim": "推击手的推人技能（例如温蒂、阿消、食铁兽的）索敌时不锁阻挡：不会因为自己正阻挡着某个敌人，就固定去锁这个敌人。",
+    "subject": "推击手的推人技能（温蒂、阿消、食铁兽等）",
+    "condition": "推击手释放推人技能、选取目标时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=1078",
+    "quotes": [
+     {
+      "text": "就是说推击手的这些技能 包括那个温蒂阿消食铁兽 他们的索敌都是不锁阻挡的",
+      "time": "17:58",
+      "t_start": 1078,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_007:c01",
+   "text": "涉及对象：阿消、莱伊向下推赤金条时的45度方向判定\n触发条件：集成战略「沉沦者的黑流树海」的关卡「光荣远征」；干员朝下推，赤金条在正45度的斜角上\n机制：阿消、莱伊朝下推赤金条时，赤金条正好在干员左下45度，方向算「下」，可以直着往下推；正好在干员右下45度，方向算「右」，往下推会触发力度衰减，并且把它往右下推。",
+   "metadata": {
+    "claim": "阿消、莱伊朝下推赤金条时，赤金条正好在干员左下45度，方向算「下」，可以直着往下推；正好在干员右下45度，方向算「右」，往下推会触发力度衰减，并且把它往右下推。",
+    "subject": "阿消、莱伊向下推赤金条时的45度方向判定",
+    "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」；干员朝下推，赤金条在正45度的斜角上",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=1436",
+    "quotes": [
+     {
+      "text": "这一点和莱依推那个出版的赤金是一样的 就是正45度的 右下角是算右的",
+      "time": "23:56",
+      "t_start": 1436,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "往下推的话会触发力度衰减 并且往右下推 然后左下45度是算下的 是可以直着往下推的",
+      "time": "24:07",
+      "t_start": 1447,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "直接往下推右边才行 左下角左上角是不可以的",
+      "time": "25:02",
+      "t_start": 1502,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "咳注意只能右上 不能左上 费了这么半天劲 非得要杀这个炮炮台 就是因为不能左上 必须右上",
+      "time": "09:42",
+      "t_start": 582,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "阿修应该一开始就在这个位置不往左推",
+      "time": "22:06",
+      "t_start": 1326,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是莱伊的推噬金的方法吗 直接往下推右边才行 左下角左上角是不可以的",
+      "time": "25:02",
+      "t_start": 1502,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是比如说在你左上45度的怪",
+      "time": "01:11:26",
+      "t_start": 4286,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会力度减二",
+      "time": "01:11:39",
+      "t_start": 4299,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "也就是向右下推是不行的 向左下推是可以的",
+      "time": "01:14:29",
+      "t_start": 4469,
+      "transcript_file": "transcripts_txt/BV1qReG6XE6W_p1_41897493495.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_010:c01",
+   "text": "涉及对象：推力弹道的来源\n触发条件：推力有弹道，弹道飞行途中撤退发射它的干员\n机制：阿消这类有弹道的推人技能，弹道还没命中就撤退干员，弹道会失去来源，命中后推不动敌人；推力往哪边推、力度衰不衰减，都要根据来源来定。温蒂是例外：她撤退时弹道先命中，之后才算撤退，所以推力仍然有效。",
+   "metadata": {
+    "claim": "阿消这类有弹道的推人技能，弹道还没命中就撤退干员，弹道会失去来源，命中后推不动敌人；推力往哪边推、力度衰不衰减，都要根据来源来定。温蒂是例外：她撤退时弹道先命中，之后才算撤退，所以推力仍然有效。",
+    "subject": "推力弹道的来源",
+    "condition": "推力有弹道，弹道飞行途中撤退发射它的干员",
+    "category": "位移",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=1714",
+    "quotes": [
+     {
+      "text": "正常来讲的话 撤弹道是无来源的 弹道是推不了怪的 无来源的弹道是推不了怪的",
+      "time": "28:34",
+      "t_start": 1714,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "推力要五根据自己的来源去决定力度是否衰减 对吧 如果来源消失了的话 他怎么决定自己往什么方向",
+      "time": "30:55",
+      "t_start": 1855,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以温蒂的话设置了一个 就是那个撤退前的话会命中 注意是撤退前啊",
+      "time": "31:26",
+      "t_start": 1886,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不是先进行命中 然后再进行撤退的 而不是先进行撤退 再进名命中",
+      "time": "31:40",
+      "t_start": 1900,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就温蒂撤了 会让自己的弹道直接命中",
+      "time": "29:40",
+      "t_start": 1780,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "温蒂阿消 这是温迪再来一个阿消",
+      "time": "29:06",
+      "t_start": 1746,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "看见没有 正常来讲的话 这都应该是可以推得动的",
+      "time": "30:24",
+      "t_start": 1824,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "弹道推弹道出来撤人推会变距离吗 是温蒂",
+      "time": "28:18",
+      "t_start": 1698,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_022:c01",
+   "text": "涉及对象：克莱门莎二技能放逐舱对紧邻敌人的可达判定\n触发条件：克莱门莎部署在不可通行地块；敌人在可通行地块\n机制：克莱门莎站在不可通行地块上放二技能时，带不走紧邻一格的敌人：敌人离地块边缘约0.5格，放逐舱的碰撞半径有0.55格，还没飞出自己那一格就碰到了敌人；碰到的那一刻两者之间寻路不连通，就不放逐，之后也不会再带走它。敌人再远一点，等放逐舱飞出那一格才碰到，就能带走。",
+   "metadata": {
+    "claim": "克莱门莎站在不可通行地块上放二技能时，带不走紧邻一格的敌人：敌人离地块边缘约0.5格，放逐舱的碰撞半径有0.55格，还没飞出自己那一格就碰到了敌人；碰到的那一刻两者之间寻路不连通，就不放逐，之后也不会再带走它。敌人再远一点，等放逐舱飞出那一格才碰到，就能带走。",
+    "subject": "克莱门莎二技能放逐舱对紧邻敌人的可达判定",
+    "condition": "克莱门莎部署在不可通行地块；敌人在可通行地块",
+    "category": "位移",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=4143",
+    "quotes": [
+     {
+      "text": "因为最开始碰撞的时候 那一次判定已经已经决定 这个怪就不会被吸过去了",
+      "time": "01:09:03",
+      "t_start": 4143,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是它0.55的碰撞半径 决定了它会在不可通行地块去",
+      "time": "01:13:20",
+      "t_start": 4400,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "才来单刀碰撞的时候 必须要这个怪是可以连通的 是可以传送 是是道弹道的坐标是可以寻路连通的",
+      "time": "01:18:32",
+      "t_start": 4712,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但到还没有出去这个格子的时候就挂上传送了 那就不行了 他离远一点就可以",
+      "time": "01:18:46",
+      "t_start": 4726,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个判定一旦不通过的话 后续的放逐就不会生效",
+      "time": "58:02",
+      "t_start": 3482,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "永怪距离这个围墙 这个地块是0.5格 然后弹道的碰撞距离是0.55 这意味着弹道会在围墙里面碰撞到这个那个怪",
+      "time": "21:33",
+      "t_start": 1293,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为他因为干员部署在一个不可通行的地块",
+      "time": "01:10:01",
+      "t_start": 4201,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能二风暴潮开启技能后 克莱门沙会向前释放一艘浮游放逐舱",
+      "time": "03:18",
+      "t_start": 198,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_026:c01",
+   "text": "涉及对象：缚地状态与克莱门莎的放逐\n触发条件：克莱门莎二技能的放逐舱碰到带缚地状态的敌人\n机制：敌人带有缚地状态，不影响克莱门莎二技能的放逐舱把它传送走；缚地和自缚是两种不同的状态。",
+   "metadata": {
+    "claim": "敌人带有缚地状态，不影响克莱门莎二技能的放逐舱把它传送走；缚地和自缚是两种不同的状态。",
+    "subject": "缚地状态与克莱门莎的放逐",
+    "condition": "克莱门莎二技能的放逐舱碰到带缚地状态的敌人",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=4578",
+    "quotes": [
+     {
+      "text": "腹地又不影响传送 自负是自负 束缚是束缚 腹地是腹地",
+      "time": "01:16:18",
+      "t_start": 4578,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "说白了就是克莱门沙这个碰撞判定太大了",
+      "time": "01:13:09",
+      "t_start": 4389,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个怪我记着应该是没有自负的 这个怪有自负吗",
+      "time": "01:15:56",
+      "t_start": 4556,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能二风暴潮开启技能后 克莱门沙会向前释放一艘浮游放逐舱",
+      "time": "03:18",
+      "t_start": 198,
+      "transcript_file": "transcripts_txt/BV1BCpw6cENH_p1_42510257112.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_032:c01",
+   "text": "涉及对象：我方阵营的飞行单位\n触发条件：截至2026年10月31日的版本\n机制：我方没有可以部署的飞行单位；我方的飞行单位主要是“炎佑”这样的敌人类单位，活动关卡里的信使安洁莉娜也是飞行单位。敌人能不能对空，只在打这些我方飞行单位时才有区别。",
+   "metadata": {
+    "claim": "我方没有可以部署的飞行单位；我方的飞行单位主要是“炎佑”这样的敌人类单位，活动关卡里的信使安洁莉娜也是飞行单位。敌人能不能对空，只在打这些我方飞行单位时才有区别。",
+    "subject": "我方阵营的飞行单位",
+    "condition": "截至2026年10月31日的版本",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=5021",
+    "quotes": [
+     {
+      "text": "我方单位没有可部署的飞行单位啊 就是我方的飞行就只有那些敌人类岩国那些区",
+      "time": "01:23:41",
+      "t_start": 5021,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "空的唯一用处就是打区啊 就是打炎右啊",
+      "time": "01:23:50",
+      "t_start": 5030,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "还有那个安洁莉娜活动的安洁莉娜也是啊",
+      "time": "01:26:47",
+      "t_start": 5207,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他是飞行 是我方阵营",
+      "time": "01:24:28",
+      "t_start": 5068,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说起飞为什么不写 改成飞行单位 因为他真的没有变成飞行单位类似的问题",
+      "time": "01:20:33",
+      "t_start": 4833,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "信使安洁丽娜吧",
+      "time": "01:29:55",
+      "t_start": 5395,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_033:c01",
+   "text": "涉及对象：元素损伤\n触发条件：判断损伤能不能作用于飞行单位时\n机制：元素损伤本身没有「能不能对空」的区分，能不能打到飞行单位，看的是造成损伤的单位能不能对空。",
+   "metadata": {
+    "claim": "元素损伤本身没有「能不能对空」的区分，能不能打到飞行单位，看的是造成损伤的单位能不能对空。",
+    "subject": "元素损伤",
+    "condition": "判断损伤能不能作用于飞行单位时",
+    "category": "索敌",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=5308",
+    "quotes": [
+     {
+      "text": "不是不能说损伤可以对空 只有这个打损伤的这个人能不能对空 没有这个损伤可不可以对空",
+      "time": "01:28:28",
+      "t_start": 5308,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p1_43202970651:vod_wo_20261230_new03_036:c01",
+   "text": "涉及对象：号角的集成战略模组（ISW-A）的「可以攻击隐匿敌人」\n触发条件：集成战略中，号角装备该模组\n机制：号角带集成战略模组后能攻击隐匿敌人，指的是号角自己可以索敌到隐匿单位，并不反隐：不会让敌人的隐匿失效。",
+   "metadata": {
+    "claim": "号角带集成战略模组后能攻击隐匿敌人，指的是号角自己可以索敌到隐匿单位，并不反隐：不会让敌人的隐匿失效。",
+    "subject": "号角的集成战略模组（ISW-A）的「可以攻击隐匿敌人」",
+    "condition": "集成战略中，号角装备该模组",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=1&t=5658",
+    "quotes": [
+     {
+      "text": "他这个打隐匿是千怀那种 自己可以索敌隐匿单位 但是不反隐不反隐",
+      "time": "01:34:18",
+      "t_start": 5658,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "主要是这个三这个可以攻击隐匿敌人呢 他不只是一个一技能笑话的事",
+      "time": "01:31:38",
+      "t_start": 5498,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "号角加攻有多少数值",
+      "time": "42:51",
+      "t_start": 2571,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_042:c01",
+   "text": "涉及对象：“桥夹”克里夫的普攻和技能\n触发条件：技能本身的30秒冷却另外单独计时，两边都转好才放技能\n机制：“桥夹”克里夫的远程普攻、近战普攻和技能共用普攻冷却：技能要等普攻冷却转好才能放，放完技能也要重新转一遍普攻冷却。",
+   "metadata": {
+    "claim": "“桥夹”克里夫的远程普攻、近战普攻和技能共用普攻冷却：技能要等普攻冷却转好才能放，放完技能也要重新转一遍普攻冷却。",
+    "subject": "“桥夹”克里夫的普攻和技能",
+    "condition": "技能本身的30秒冷却另外单独计时，两边都转好才放技能",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=771",
+    "quotes": [
+     {
+      "text": "远程近战共用冷却技能 受普攻影响 消耗普攻冷却的这么一个技能",
+      "time": "12:51",
+      "t_start": 771,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "乔家毫无疑问是属于一个",
+      "time": "12:46",
+      "t_start": 766,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "技能受普攻冷却影响消耗普攻冷却",
+      "time": "01:21:34",
+      "t_start": 4894,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就比如说这个桥夹 桥夹这个普攻和技能冷却是独立的这个东西呃",
+      "time": "01:56:36",
+      "t_start": 6996,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我能不能通过卡一下普攻的方式 然后的话让他技能延一下",
+      "time": "01:56:49",
+      "t_start": 7009,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那后面的30到底是30",
+      "time": "01:10:19",
+      "t_start": 4219,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_043:c01",
+   "text": "涉及对象：“桥夹”克里夫普攻和技能的停步时长\n触发条件：第一形态，攻击速度没有变化；从索敌那一帧开始算\n机制：“桥夹”克里夫打一次普攻会停在原地52帧，放一次技能会停在原地112帧。",
+   "metadata": {
+    "claim": "“桥夹”克里夫打一次普攻会停在原地52帧，放一次技能会停在原地112帧。",
+    "subject": "“桥夹”克里夫普攻和技能的停步时长",
+    "condition": "第一形态，攻击速度没有变化；从索敌那一帧开始算",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=808",
+    "quotes": [
+     {
+      "text": "刚才我们已经知道了这两个数据 一次普攻罚站52帧 一次技能罚站112帧",
+      "time": "13:28",
+      "t_start": 808,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "乔家毫无疑问是属于一个",
+      "time": "12:46",
+      "t_start": 766,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "普攻动画50帧罚站",
+      "time": "02:05",
+      "t_start": 125,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "多的两只是切状态机",
+      "time": "00:36",
+      "t_start": 36,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "啊4+52 再加上110",
+      "time": "07:08",
+      "t_start": 428,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "既能占用112帧 没有什么问题",
+      "time": "07:22",
+      "t_start": 442,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "二阶段是不一样的 二阶段罚站是",
+      "time": "07:58",
+      "t_start": 478,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他经过了112帧的罚站 119帧的寻路 12帧的平A",
+      "time": "01:06:00",
+      "t_start": 3960,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_047:c01",
+   "text": "涉及对象：“桥夹”克里夫出生后的第一次技能索敌\n触发条件：刚出生，还没有打过普攻或放过技能\n机制：“桥夹”克里夫出生后，第一次技能索敌和普攻索敌落在同一帧，不会错开。他的技能初始冷却是15秒，第一次技能索敌会额外多等1帧，正好和普攻索敌撞上；技能初始冷却不超过10秒的敌人，两者才会错开。",
+   "metadata": {
+    "claim": "“桥夹”克里夫出生后，第一次技能索敌和普攻索敌落在同一帧，不会错开。他的技能初始冷却是15秒，第一次技能索敌会额外多等1帧，正好和普攻索敌撞上；技能初始冷却不超过10秒的敌人，两者才会错开。",
+    "subject": "“桥夹”克里夫出生后的第一次技能索敌",
+    "condition": "刚出生，还没有打过普攻或放过技能",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=4192",
+    "quotes": [
+     {
+      "text": "因为这是一种出动15的冷却 他额外加一了吗",
+      "time": "01:09:52",
+      "t_start": 4192,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "果然普攻和技能对他来讲 刚开始根本不分离 只有出动小于十的单位 才会因为这个冷却没有",
+      "time": "01:12:29",
+      "t_start": 4349,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这样的话一个冷却为十以上的 和一个冷却为十以下的单位的话 应该还会再额外插一帧",
+      "time": "01:12:42",
+      "t_start": 4362,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这是一个典型时冷却的普攻和技能会错开",
+      "time": "01:10:45",
+      "t_start": 4245,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "而乔家明明会有着技能和普攻错开的表现",
+      "time": "01:10:52",
+      "t_start": 4252,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "普攻和技能从出生开始没有因为某种原因错开 为什么呢",
+      "time": "01:09:14",
+      "t_start": 4154,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "上一把我在29部署立刻就停下了",
+      "time": "01:11:12",
+      "t_start": 4272,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "出生等于十索 敌帧在12",
+      "time": "01:58:04",
+      "t_start": 7084,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他们的情况是在十秒钟的时候转好了自己的技能冷却",
+      "time": "38:36",
+      "t_start": 2316,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "然后在十秒一帧的时候发动了自己的普攻额 发动了自己的技能的索敌嗯",
+      "time": "38:52",
+      "t_start": 2332,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_049:c02",
+   "text": "涉及对象：“桥夹”克里夫放完技能后的普攻索敌\n触发条件：第一形态，攻击速度没有变化（攻击间隔4秒，即120帧）；放完技能后下一次出手是普攻\n机制：“桥夹”克里夫放一次技能后，要到第231帧才会普攻索敌（技能索敌那一帧算第0帧）：技能动画到第110帧播完，120帧的普攻冷却这时才开始转，第230帧归零，再下一帧索敌。",
+   "metadata": {
+    "claim": "“桥夹”克里夫放一次技能后，要到第231帧才会普攻索敌（技能索敌那一帧算第0帧）：技能动画到第110帧播完，120帧的普攻冷却这时才开始转，第230帧归零，再下一帧索敌。",
+    "subject": "“桥夹”克里夫放完技能后的普攻索敌",
+    "condition": "第一形态，攻击速度没有变化（攻击间隔4秒，即120帧）；放完技能后下一次出手是普攻",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=4678",
+    "quotes": [
+     {
+      "text": "应用索敌之后231帧普攻索敌",
+      "time": "01:17:58",
+      "t_start": 4678,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "231帧普攻索敌 就意味着230帧冷却归零",
+      "time": "01:19:42",
+      "t_start": 4782,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "哎意味着110帧开始转110帧 也就是动画结束 零技能索敌一零动画结束",
+      "time": "01:20:05",
+      "t_start": 4805,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "技能受普攻冷却影响消耗普攻冷却",
+      "time": "01:21:34",
+      "t_start": 4894,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动画结束开始转冷却",
+      "time": "01:23:27",
+      "t_start": 5007,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他经过了112帧的罚站 119帧的寻路 12帧的平A",
+      "time": "01:06:00",
+      "t_start": 3960,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "从技能索敌零到普攻",
+      "time": "01:59:39",
+      "t_start": 7179,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "到下一次普攻索敌是231 也就是过八秒少九帧",
+      "time": "01:59:48",
+      "t_start": 7188,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这样的话即使变攻速的话 也可以算",
+      "time": "01:22:31",
+      "t_start": 4951,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "乔家毫无疑问是属于一个",
+      "time": "12:46",
+      "t_start": 766,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_051:c01",
+   "text": "涉及对象：“桥夹”克里夫的技能索敌\n触发条件：逐帧看画面、判断这次索敌的是技能还是普攻时\n机制：“桥夹”克里夫的技能锁定目标时，画面上有明显的特效；打普攻时没有，可以用来分辨这一次索敌的是技能还是普攻。",
+   "metadata": {
+    "claim": "“桥夹”克里夫的技能锁定目标时，画面上有明显的特效；打普攻时没有，可以用来分辨这一次索敌的是技能还是普攻。",
+    "subject": "“桥夹”克里夫的技能索敌",
+    "condition": "逐帧看画面、判断这次索敌的是技能还是普攻时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=5350",
+    "quotes": [
+     {
+      "text": "从现在的表现来看 技能索敌是有明显的特效的 这一点是可信的",
+      "time": "01:29:10",
+      "t_start": 5350,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "除黄框才是技能锁定",
+      "time": "01:29:24",
+      "t_start": 5364,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他只打了普攻 证明有问题",
+      "time": "01:28:49",
+      "t_start": 5329,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就比如说这个桥夹 桥夹这个普攻和技能冷却是独立的这个东西呃",
+      "time": "01:56:36",
+      "t_start": 6996,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p2_43205986835:vod_wo_20261230_new03_053:c01",
+   "text": "涉及对象：“桥夹”克里夫打完普攻后的技能索敌\n触发条件：第一形态，攻击速度没有变化；这时技能自己的冷却已经转好\n机制：“桥夹”克里夫打完一次普攻后，如果下一次出手是技能，技能索敌在第121帧（上一次普攻索敌那一帧算第0帧）：120帧的普攻间隔过完，再下一帧才索敌。",
+   "metadata": {
+    "claim": "“桥夹”克里夫打完一次普攻后，如果下一次出手是技能，技能索敌在第121帧（上一次普攻索敌那一帧算第0帧）：120帧的普攻间隔过完，再下一帧才索敌。",
+    "subject": "“桥夹”克里夫打完普攻后的技能索敌",
+    "condition": "第一形态，攻击速度没有变化；这时技能自己的冷却已经转好",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=2&t=6860",
+    "quotes": [
+     {
+      "text": "再然后下一发就一定是那个技能了 那时间是什么呢 我刚才上一把是21帧进行普攻索敌",
+      "time": "01:54:20",
+      "t_start": 6860,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "再过121帧进行技能索敌 那么下一次的话也就是四秒钟之后的22帧",
+      "time": "01:54:41",
+      "t_start": 6881,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在22帧的时候进行技能速度",
+      "time": "01:58:36",
+      "t_start": 7116,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "啊22帧进行技能速",
+      "time": "01:58:44",
+      "t_start": 7124,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "冷却归零的下一帧是索敌帧",
+      "time": "01:43:00",
+      "t_start": 6180,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "需要再过四秒 由一帧会进行技能索敌",
+      "time": "01:58:23",
+      "t_start": 7103,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就比如说这个桥夹",
+      "time": "01:56:36",
+      "t_start": 6996,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我这个琴流减攻速了",
+      "time": "01:54:57",
+      "t_start": 6897,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p4_43211820325:vod_wo_20261230_new03_055:c01",
+   "text": "涉及对象：“桥夹”克里夫的技能索敌帧和普攻索敌帧\n触发条件：已经打过普攻或放过技能之后；刚出生的第一次除外，那时两种索敌在同一帧\n机制：“桥夹”克里夫的技能索敌和普攻索敌各走各的索敌帧，不在一起。技能冷却已经转好时，他也可能先打出一发普攻。",
+   "metadata": {
+    "claim": "“桥夹”克里夫的技能索敌和普攻索敌各走各的索敌帧，不在一起。技能冷却已经转好时，他也可能先打出一发普攻。",
+    "subject": "“桥夹”克里夫的技能索敌帧和普攻索敌帧",
+    "condition": "已经打过普攻或放过技能之后；刚出生的第一次除外，那时两种索敌在同一帧",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=4",
+    "quotes": [
+     {
+      "text": "这个像我刚才测的桥夹 就属于一种技能 索敌帧和普攻索敌帧分开的一种表现",
+      "time": "00:00",
+      "t_start": 0,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他可能在技能冷却好的时候直接去打普攻",
+      "time": "00:15",
+      "t_start": 15,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他只打了普攻 证明有问题",
+      "time": "01:28:49",
+      "t_start": 5329,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而乔家明明会有着技能和普攻错开的表现",
+      "time": "01:10:52",
+      "t_start": 4252,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就比如说这个桥夹 桥夹这个普攻和技能冷却是独立的这个东西呃",
+      "time": "01:56:36",
+      "t_start": 6996,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "果然普攻和技能对他来讲 刚开始根本不分离",
+      "time": "01:12:29",
+      "t_start": 4349,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p2_43205986835.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p4_43211820325:vod_wo_20261230_new03_055:c02",
+   "text": "涉及对象：技能和普攻共用索敌帧的敌人\n触发条件：敌人的技能索敌帧和普攻索敌帧合一\n机制：有些敌人的技能索敌和普攻索敌共用同一个索敌帧。这类敌人的技能转好后不会马上放，要等到下一个普攻索敌帧才放；普攻索敌帧固定每3帧一次，从哪一帧开始数由上一次普攻决定。",
+   "metadata": {
+    "claim": "有些敌人的技能索敌和普攻索敌共用同一个索敌帧。这类敌人的技能转好后不会马上放，要等到下一个普攻索敌帧才放；普攻索敌帧固定每3帧一次，从哪一帧开始数由上一次普攻决定。",
+    "subject": "技能和普攻共用索敌帧的敌人",
+    "condition": "敌人的技能索敌帧和普攻索敌帧合一",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=4&t=15",
+    "quotes": [
+     {
+      "text": "而这个怪是属于一种技能 索敌帧和普攻索敌帧合一的一种表现",
+      "time": "00:15",
+      "t_start": 15,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他会始终以自己固定的三帧索敌间隔去转 然后的话在技能可以释放的时候 迎来的下一个普攻索敌帧释放技能",
+      "time": "00:24",
+      "t_start": 24,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以他的技能索敌帧也可以说是普攻索敌帧",
+      "time": "00:36",
+      "t_start": 36,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "取决于他之前上一次的普攻这个行为 导致的一个普攻索敌的改变",
+      "time": "00:45",
+      "t_start": 45,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "比如说那个大家都知道的那个净罪的激光头 那个激光头的话",
+      "time": "39:30",
+      "t_start": 2370,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的普攻和技能是共用索敌帧的",
+      "time": "39:43",
+      "t_start": 2383,
+      "transcript_file": "transcripts_txt/BV1jd3m68E6f_p1_40508197659.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p4_43211820325:vod_wo_20261230_new03_056:c02",
+   "text": "涉及对象：伊内丝的落地隐\n触发条件：伊内丝带的是落地隐只有一帧的技能；要让敌人在指定的索敌帧索敌到她\n机制：用伊内丝骗敌人索敌时，要比没有落地隐的干员提前一帧部署。她有一帧落地隐，提前一帧就把这一帧用掉，到索敌帧时效果等于没有落地隐的干员。",
+   "metadata": {
+    "claim": "用伊内丝骗敌人索敌时，要比没有落地隐的干员提前一帧部署。她有一帧落地隐，提前一帧就把这一帧用掉，到索敌帧时效果等于没有落地隐的干员。",
+    "subject": "伊内丝的落地隐",
+    "condition": "伊内丝带的是落地隐只有一帧的技能；要让敌人在指定的索敌帧索敌到她",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=4&t=179",
+    "quotes": [
+     {
+      "text": "那么完美的解法就应该是什么 就应该是那个提前一帧下 然后的话那个让他消耗掉那一帧落地音 等价于一个无落地隐的干员",
+      "time": "02:59",
+      "t_start": 179,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这样就没有问题",
+      "time": "03:12",
+      "t_start": 192,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "比如说这个伊内斯 把这个伊内斯放在这个地方 骗个什么一发平A什么的",
+      "time": "01:01",
+      "t_start": 61,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们根据索敌帧的计算 讲明白了为什么这里伊内斯应该提前一帧 是因为伊内斯有一帧落地",
+      "time": "01:06:32",
+      "t_start": 3992,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不提前一帧的话 就会卡到那个伊内斯的索敌帧 从而直接索敌左边打小克",
+      "time": "01:06:44",
+      "t_start": 4004,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们知道这个伊内斯有一帧落地隐",
+      "time": "01:15:49",
+      "t_start": 4549,
+      "transcript_file": "transcripts_txt/BV14y8269EbS_p2_41167359561.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p4_43211820325:vod_wo_20261230_new03_060:c01",
+   "text": "涉及对象：敌人的技能\n触发条件：抬手之后目标撤走（骗抬手）；大部分技能如此，不是全部\n机制：敌人的大部分技能，被骗出抬手以后也会打完一整套，不会只做完前摇就结束。",
+   "metadata": {
+    "claim": "敌人的大部分技能，被骗出抬手以后也会打完一整套，不会只做完前摇就结束。",
+    "subject": "敌人的技能",
+    "condition": "抬手之后目标撤走（骗抬手）；大部分技能如此，不是全部",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=4&t=810",
+    "quotes": [
+     {
+      "text": "我们强调说大部分技能你骗一个抬手 他就会打完一整套的 他不会说值一个前摇就结束了",
+      "time": "13:30",
+      "t_start": 810,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "骗出技能前摇后 敌人是立马开始回复SP吗",
+      "time": "12:55",
+      "t_start": 775,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p4_43211820325:vod_wo_20261230_new03_060:c02",
+   "text": "涉及对象：敌人的技力类技能\n触发条件：技能被骗出抬手后仍打完一整套（大部分技能如此）\n机制：敌人的技力类技能，要等技能动画播完才开始回技力；骗出抬手后也不会从前摇结束就开始回。",
+   "metadata": {
+    "claim": "敌人的技力类技能，要等技能动画播完才开始回技力；骗出抬手后也不会从前摇结束就开始回。",
+    "subject": "敌人的技力类技能",
+    "condition": "技能被骗出抬手后仍打完一整套（大部分技能如此）",
+    "category": "技力",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=4&t=825",
+    "quotes": [
+     {
+      "text": "从什么时候开始回SP或者是冷却 都是从动画结束 都是从技能动画结束开始回冷却",
+      "time": "13:45",
+      "t_start": 825,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "骗出技能前摇后 敌人是立马开始回复SP吗",
+      "time": "12:55",
+      "t_start": 775,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "一类是冷却类技能 一类是技力类技能",
+      "time": "12:55",
+      "t_start": 775,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们强调说大部分技能你骗一个抬手 他就会打完一整套的",
+      "time": "13:30",
+      "t_start": 810,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p5_43214964930:vod_wo_20261230_new03_069:c01",
+   "text": "涉及对象：用阿消溅射推动赤金条时挤敌人的方向\n触发条件：集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；阿消先推被挡住的敌人，靠溅射带动赤金条\n机制：在「光荣远征」里用阿消推赤金条，把挡住的敌人往下挤是不行的：能挤动的距离太短，阿消的溅射半径只有1格，推敌人时够不到赤金条。",
+   "metadata": {
+    "claim": "在「光荣远征」里用阿消推赤金条，把挡住的敌人往下挤是不行的：能挤动的距离太短，阿消的溅射半径只有1格，推敌人时够不到赤金条。",
+    "subject": "用阿消溅射推动赤金条时挤敌人的方向",
+    "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；阿消先推被挡住的敌人，靠溅射带动赤金条",
+    "category": "位移",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=5&t=5722",
+    "quotes": [
+     {
+      "text": "第二种方法的话 往下挤 能挤的太少了",
+      "time": "01:35:22",
+      "t_start": 5722,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他那1.0的建设半径的话 肯定是不够大的",
+      "time": "01:35:33",
+      "t_start": 5733,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "阿消建设半径一",
+      "time": "01:06:57",
+      "t_start": 4017,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯距离是1.414",
+      "time": "01:07:16",
+      "t_start": 4036,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这样很明显还不够 还得挤的更多",
+      "time": "01:21:20",
+      "t_start": 4880,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而且往下挤的效果也不是很好",
+      "time": "01:27:15",
+      "t_start": 5235,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是两次挤的话也是会回去的",
+      "time": "01:27:45",
+      "t_start": 5265,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "最理想的还是开局 开局这里的话挡二阻挡偏移 顺帧旋转 然后挤一个在右边阿消下面推",
+      "time": "01:28:02",
+      "t_start": 5282,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "赤金不是变远了吗 研究那么远的赤金怎么用 阿消推",
+      "time": "33:34",
+      "t_start": 2014,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "四结局那个赤金不是原两格吗",
+      "time": "15:07",
+      "t_start": 907,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p7_43218503371:vod_wo_20261230_new03_075:c01",
+   "text": "涉及对象：用阿消推动赤金条\n触发条件：集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；先清掉左边的炮台；至少带两名能挡两个敌人的干员；阿消朝下推，带一技能或二技能都可以\n机制：在「光荣远征」里用阿消推赤金条的打法：先用能挡两个敌人的干员挡住两个敌人，第二个被挡的会因为阻挡偏移转到右边；再部署干员，把它继续往右挤；最后阿消推这个敌人，靠溅射把赤金条推动。阿消要放在赤金条的右上方，不能放在左上方。",
+   "metadata": {
+    "claim": "在「光荣远征」里用阿消推赤金条的打法：先用能挡两个敌人的干员挡住两个敌人，第二个被挡的会因为阻挡偏移转到右边；再部署干员，把它继续往右挤；最后阿消推这个敌人，靠溅射把赤金条推动。阿消要放在赤金条的右上方，不能放在左上方。",
+    "subject": "用阿消推动赤金条",
+    "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；先清掉左边的炮台；至少带两名能挡两个敌人的干员；阿消朝下推，带一技能或二技能都可以",
+    "category": "位移",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=7&t=544",
+    "quotes": [
+     {
+      "text": "挡二阻挡偏移 转过去一个 然后的话",
+      "time": "09:04",
+      "t_start": 544,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "用这只狗去建设这个赤金",
+      "time": "09:27",
+      "t_start": 567,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后这个赤金就会被推动了",
+      "time": "09:33",
+      "t_start": 573,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "咳注意只能右上 不能左上",
+      "time": "09:42",
+      "t_start": 582,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "分为两部分 第一段阻挡偏移 旋转向右",
+      "time": "13:07",
+      "t_start": 787,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后的话当右边这个怪血条在这个位置的时候 下干员挤右边去",
+      "time": "13:21",
+      "t_start": 801,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后阿消推一下",
+      "time": "13:36",
+      "t_start": 816,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里这里第二个阻挡顺帧偏移 看见没有血条在右边",
+      "time": "10:53",
+      "t_start": 653,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "非得要杀这个炮炮台 就是因为不能左上 必须右上",
+      "time": "09:42",
+      "t_start": 582,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "它就可以在这里往右挤了",
+      "time": "11:06",
+      "t_start": 666,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "而且其实阿消带一技能也行 不一定需要二技能",
+      "time": "14:31",
+      "t_start": 871,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "推第二下这样一个打法",
+      "time": "18:35",
+      "t_start": 1115,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "挤到这个墙边上 然后的话让阿消往下推 建设这个赤金 然后推两格 再然后再部署过来 再推他",
+      "time": "22:57",
+      "t_start": 1377,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是正45度的 右下角是算右的",
+      "time": "23:56",
+      "t_start": 1436,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "往下推的话会触发力度衰减 并且往右下推 然后左下45度是算下的 是可以直着往下推的",
+      "time": "24:07",
+      "t_start": 1447,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "左上角那个杀了 然后放右上角去",
+      "time": "49:05",
+      "t_start": 2945,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p5_43214964930.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "四结局那个赤金不是原两格吗",
+      "time": "15:07",
+      "t_start": 907,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "汪荣远征",
+      "time": "01:41:52",
+      "t_start": 6112,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p6_43218045622.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是说至少得有两个档 二不能太少",
+      "time": "53:24",
+      "t_start": 3204,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p6_43218045622.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "正中那个离比我那个档离的更近",
+      "time": "52:52",
+      "t_start": 3172,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p6_43218045622.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p7_43218503371:vod_wo_20261230_new03_077:c01",
+   "text": "涉及对象：能用溅射办法推赤金条的推击手\n触发条件：集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）\n机制：「光荣远征」里先用阻挡偏移把敌人转到右边、再推敌人溅射赤金条的打法，不只阿消能用，温蒂和食铁兽也可以。见行者不能这样推，但可以直接部署在赤金条旁边推它。",
+   "metadata": {
+    "claim": "「光荣远征」里先用阻挡偏移把敌人转到右边、再推敌人溅射赤金条的打法，不只阿消能用，温蒂和食铁兽也可以。见行者不能这样推，但可以直接部署在赤金条旁边推它。",
+    "subject": "能用溅射办法推赤金条的推击手",
+    "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）",
+    "category": "位移",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=7&t=617",
+    "quotes": [
+     {
+      "text": "温蒂和阿消都可以是这个腿法嗯",
+      "time": "10:17",
+      "t_start": 617,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "食铁兽行不行 食铁兽也可以 食铁兽是范围索敌",
+      "time": "10:22",
+      "t_start": 622,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "践行者就不行了 不过践行者可以直接放脸上推",
+      "time": "10:30",
+      "t_start": 630,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "挡二阻挡偏移 转过去一个 然后的话",
+      "time": "09:04",
+      "t_start": 544,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "用这只狗去建设这个赤金",
+      "time": "09:27",
+      "t_start": 567,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "四结局那个赤金不是原两格吗",
+      "time": "15:07",
+      "t_start": 907,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261230_new03:BV1FBxC64ER4_p7_43218503371:vod_wo_20261230_new03_079:c02",
+   "text": "涉及对象：先左、再下、后右推赤金条的打法\n触发条件：集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；推力有弹道、力度2，赤金条重量1\n机制：在「光荣远征」里，先把赤金条往左推，再往下推两次，最后往右推，进不了保护目标。用力度2推，赤金条每次移动2.13格，往下推两次后，上下位置比保护目标的中心低0.2到0.3格；而保护目标的判定半径只有0.05格，再往右推就碰不到它了。",
+   "metadata": {
+    "claim": "在「光荣远征」里，先把赤金条往左推，再往下推两次，最后往右推，进不了保护目标。用力度2推，赤金条每次移动2.13格，往下推两次后，上下位置比保护目标的中心低0.2到0.3格；而保护目标的判定半径只有0.05格，再往右推就碰不到它了。",
+    "subject": "先左、再下、后右推赤金条的打法",
+    "condition": "集成战略「沉沦者的黑流树海」的关卡「光荣远征」，四结局路线里赤金条比普通版远两格的那一版（PRTS 页面叫熄日余径版，赤金条在下方保护目标上方4格）；推力有弹道、力度2，赤金条重量1",
+    "category": "位移",
+    "scope": "instance",
+    "scope_zh": "单次实例",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-10-31",
+    "source_url": "https://www.bilibili.com/video/BV1FBxC64ER4?p=7&t=1166",
+    "quotes": [
+     {
+      "text": "实际上的话这第一下往左一推 基本上就代表进不了 进不了这个门了",
+      "time": "19:26",
+      "t_start": 1166,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二力度推一重的话能位移 纵向位移2.13格 他这样竖着推两下的话",
+      "time": "19:49",
+      "t_start": 1189,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他会到这个格子中心偏下 大概0.2到0.3格之间 蓝门半径只有0.05 他即使再推一下 推下来了 再往右推 他也进不去 没戏的",
+      "time": "19:56",
+      "t_start": 1196,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "龙哥那么推是不行的 就是先推左再推下 再推下再推右 那是不行的",
+      "time": "10:03",
+      "t_start": 603,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p7_43218503371.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一个有弹道的推力 二力度推一重是2.13格",
+      "time": "19:58",
+      "t_start": 1198,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他在往右推的话是没戏的",
+      "time": "20:56",
+      "t_start": 1256,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p1_43202970651.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "四结局那个赤金不是原两格吗",
+      "time": "15:07",
+      "t_start": 907,
+      "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

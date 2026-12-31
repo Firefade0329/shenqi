@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_004",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "a20267b4c4c401e197f4573263586cc82f30e0b0e2f118919e17e437c7d96ddf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "有弹道的推力，二力度推一重是2.13格，推两次约4.3格。",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「推与拉」页面的表里，受力等级1、有弹道时的位移是2.13705格，主播是在引用这个数。推两次约4.3格只是乘2，他自己接着说磕墙会磨损。同场 P7 19:49 又说了一次同一个数。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "龙哥视频里先左推、再下推两次、再右推赤金的打法从一开始就不可行：到第二次下推时赤金已在格子中心偏下，即使按从中心算，再下推2.13格也会落在格子中心偏下0.13格，之后往右推进不去。",
+      "verdict": "reject",
+      "reason": "只针对一段视频里的一次站位。偏下多少也前后不一：这里按从格子中心算是0.13格，P7 19:56 说0.2到0.3格；完整的理由（蓝门半径0.05）在 P7。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject、c02 reject"
+}

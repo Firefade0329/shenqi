@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_031",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "f8d490626ca490f80197c08529f856342e39e26815fa35699f11d41169161e66",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "判断敌人能否对空，实验上看它能不能打到真正飞行的单位（如炎佑），资料上看PRTS有没有写；两条都用不上时不作判断。",
+      "verdict": "reject",
+      "reason": "讲的是怎么查证，不是机制；库内 qq_expansion:w000751:c04 已收 PRTS 怎么写对空。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "PRTS只在一些比较新的敌人上注明能否对空，很老的敌人都不写。",
+      "verdict": "reject",
+      "reason": "说的是资料页面的编写情况，不是机制；主播一分多钟后就查到4-5的远程敌人写了「不会攻击飞行单位」（1:25:00），和这句对不上。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject、c02 reject"
+}

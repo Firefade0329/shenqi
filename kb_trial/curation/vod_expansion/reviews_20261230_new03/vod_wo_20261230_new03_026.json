@@ -1,0 +1,58 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_026",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "812fa4d45301530271e24213ca4ea6f492d9797f7172ebaa44bdcf421c787d43",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "敌人带有缚地状态，不影响克莱门莎二技能的放逐舱把它传送走；缚地和自缚是两种不同的状态。",
+      "subject": "缚地状态与克莱门莎的放逐",
+      "condition": "克莱门莎二技能的放逐舱碰到带缚地状态的敌人",
+      "scope": "entity_mechanism",
+      "category": "状态效果",
+      "evidence": [
+        {
+          "text": "腹地又不影响传送 自负是自负 束缚是束缚 腹地是腹地",
+          "t_start": 4578,
+          "t_end": 4592
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "说白了就是克莱门沙这个碰撞判定太大了",
+          "t_start": 4389,
+          "t_end": 4400
+        },
+        {
+          "stem": "BV1FBxC64ER4_p1_43202970651",
+          "text": "这个怪我记着应该是没有自负的 这个怪有自负吗",
+          "t_start": 4556,
+          "t_end": 4572
+        },
+        {
+          "stem": "BV1BCpw6cENH_p1_42510257112",
+          "text": "技能二风暴潮开启技能后 克莱门沙会向前释放一艘浮游放逐舱",
+          "t_start": 198,
+          "t_end": 214
+        }
+      ],
+      "reason": "主播当场反驳「因为缚地所以没被放逐」的解释，语气确定。库内 vod_b2_699:c01 说自缚单位不会被挂上克莱门莎的传送，这一条说明缚地不一样。PRTS 页面列的放逐条件里有自缚，没有缚地，和这条一致。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "口头说明，没有专门拿带缚地的敌人测。",
+        "原话还说束缚也是另一种状态，但没有说束缚影不影响放逐。",
+        "字幕把缚地写成「腹地」，把自缚写成「自负」。",
+        "带自缚的敌人不会被放逐，见库内 vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_699:c01；缚地是另一种状态。那条佐证里的「自缚，缚地都一样」讲的是能不能攻击玩家（qq_expansion:w001315:c02），不是传送。",
+        "PRTS 页面（网页资料）列出的不可放逐条件里有自缚，没有缚地，和本条一致。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留；"
+}

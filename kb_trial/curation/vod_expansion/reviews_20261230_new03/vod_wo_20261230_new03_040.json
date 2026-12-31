@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_040",
+  "stem": "BV1FBxC64ER4_p2_43205986835",
+  "batch": "20261230_new03",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:46:00Z",
+  "source_sha256": "91fb6bf1618c562accc4f84c339828b2b0df00dea8c667a984c53305e9403e64",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "“桥夹”克里夫的普攻动画是50帧，按52帧计算时多出来的两帧是切状态机",
+      "verdict": "reject",
+      "reason": "同批重复：普攻停52帧、技能停112帧由 043/c01 保留；普攻动画50帧已写进 043/c01 的佐证和理由。“多出的两帧是切状态机”这层意思，库内 vod_expansion:20261228_new02:BV1mmxc6JE53_p2_43160375191:vod_wo_20261228_new02_042:c01 已经有，它的佐证引文就是本段。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "“桥夹”克里夫二阶段的罚站时长和一阶段不一样",
+      "verdict": "reject",
+      "reason": "只说二阶段的停步时长不一样，数值没说出来就换了话题，命题不完整。这个限制已写进 043/c01 的条件。第二形态攻击速度+100，帧数会变是页面能推出的。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

@@ -1,0 +1,83 @@
+{
+  "batch": "20261230_new03",
+  "recordings": {
+    "BV1FBxC64ER4": "【神祇读神奇】阿消推赤金│20261031直播"
+  },
+  "stems": [
+    "BV1FBxC64ER4_p1_43202970651",
+    "BV1FBxC64ER4_p2_43205986835",
+    "BV1FBxC64ER4_p4_43211820325",
+    "BV1FBxC64ER4_p5_43214964930",
+    "BV1FBxC64ER4_p6_43218045622",
+    "BV1FBxC64ER4_p7_43218503371"
+  ],
+  "purpose": "11、12 月新录播补提炼第三批：逐帧测“桥夹”克里夫的普攻和技能间隔，答弹幕讲克莱门莎放逐、对空和推力弹道，另有集成战略「光荣远征」用阿消推赤金条的打法",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 79,
+    "candidates": 102,
+    "verdicts": {
+      "reject": 76,
+      "keep": 23,
+      "pending": 3
+    },
+    "converge_errors": 0,
+    "approved_entries": 23,
+    "post_review": "依据检查、跨录播核对和最后一轮：派两个没参与过抽取和审读的 Opus 子代理（高思考强度）各自逐张核对 27 张，剔除 2 张、合并 1 张、转待定 1 张，其余按意见改措辞、补引文"
+  },
+  "counts": {
+    "BV1FBxC64ER4_p1_43202970651": {
+      "chapters": 18,
+      "claims": 46,
+      "atoms": 60
+    },
+    "BV1FBxC64ER4_p2_43205986835": {
+      "chapters": 13,
+      "claims": 15,
+      "atoms": 22
+    },
+    "BV1FBxC64ER4_p4_43211820325": {
+      "chapters": 9,
+      "claims": 8,
+      "atoms": 13
+    },
+    "BV1FBxC64ER4_p5_43214964930": {
+      "chapters": 11,
+      "claims": 10,
+      "atoms": 13
+    },
+    "BV1FBxC64ER4_p6_43218045622": {
+      "chapters": 14,
+      "claims": 6,
+      "atoms": 8
+    },
+    "BV1FBxC64ER4_p7_43218503371": {
+      "chapters": 3,
+      "claims": 5,
+      "atoms": 9
+    }
+  },
+  "notes": [
+    "P3 登录后确认没有官方字幕，没有提炼。",
+    "P1 1:04:42–1:07:56 是主播在念别人写的塔露拉数值推算，不是主播的结论，没有收。P4 至 P7 混有大量干员语音，没有收。",
+    "P2 边测边想，1:41–1:43 的 19、21、22 帧反复改口，1:54:57 那一把因为带了琴柳减攻速作废，只收最后立得住的数。"
+  ],
+  "followups": [
+    "库内 fc1:其他-9-13#r0、#r1、#r2、#r5、#r6 的主语写成沙地兽，原话讲的是正45度方向归属的通则；#r5 标的「两说未定」主播在 BV1qReG6XE6W P1 1:16:23 已实测说清。要另开修订 PR。",
+    "库内 vod_expansion:vod_b2:BV1gpp46QEwe_p2_42593356669:vod_wo_vod_b2_699:c01 的群聊佐证「自缚，缚地都一样」讲的是能不能攻击玩家，不是传送，挂错了。要另开修订 PR。"
+  ]
+}

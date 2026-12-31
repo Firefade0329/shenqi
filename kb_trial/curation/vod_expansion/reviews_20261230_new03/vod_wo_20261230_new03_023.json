@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261230_new03_023",
+  "batch": "20261230_new03",
+  "stem": "BV1FBxC64ER4_p1_43202970651",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-30T23:42:41Z",
+  "source_sha256": "2d9406402490ba0799ded8cf8a11af750d4bc3bbcec87620ed12fe9804fdc875",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "克莱门莎的放逐可以推八重，主播演示中的大盾是四重，因此推两个。",
+      "verdict": "reject",
+      "reason": "重复 vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_639:c01（累计重量上限8）；大盾4重量、能推两个只是由它算出来的例子。"
+    }
+  ],
+  "review_note": "0 条保留；c01 reject"
+}
