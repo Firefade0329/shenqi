@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_003",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "e45757bd84bca3ea0bd9df7c8447db724873bdb12e08d5b35560ce0448bca326",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "墨菲斯的技能说明写的是卡尔顿被击倒，而不是说撤退卡尔顿也可以",
+      "verdict": "reject",
+      "reason": "念官方说明的措辞。16:15 只指出说明写的是「被击倒」，13:52 说的是「撤退应该不算」，带「应该」，没有看到撤退的画面，也没有实测。不构成机制结论。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

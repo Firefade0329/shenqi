@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_035",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p2_44058544626",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "5bfcfc44bf2252a3c51c4028189cfcd5b4d88c3f7ac1892172cfb8f0d181aa1e",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播用技力条长度区分墨菲斯二技能的技力：技力条全长46mm，如果技力是25，已回部分应占2/5，即18左右；占1/3则是16左右",
+   "verdict": "reject",
+   "reason": "闸门4：量技力条像素估技力，候选只列出25和30两种假设下应有的长度，没有结论；主播随后说倾向于30，又说不排除27、「看不清就是看不清」。PRTS页面已给出二技能专三30技力、持续40秒，同场估的45秒持续也与页面不符。"
+  }
+ ],
+ "review_note": "0 条保留，1 条排除"
+}

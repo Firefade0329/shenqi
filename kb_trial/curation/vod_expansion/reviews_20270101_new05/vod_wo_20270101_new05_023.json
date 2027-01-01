@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_023",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "4d2b2823252cee5291ac532e1608958857ff2cf477e76f7df4ed374a106f37e2",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "被打醒的沉睡敌人，从挂上标记到爆炸完的掉血应该包含两部分：流够血才能打醒的伤害，以及打醒之后墨菲斯的AOE再打掉的伤害",
+      "verdict": "reject",
+      "reason": "带「应该」的拆分，用来分析 1750 那个敌人，而 01:56:24、01:56:31 已更正它根本没睡也没醒，分析对象就错了。剩下的「先打醒、再爆炸」只是复述官方说明。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

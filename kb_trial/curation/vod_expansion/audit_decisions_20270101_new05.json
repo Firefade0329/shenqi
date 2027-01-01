@@ -1,0 +1,402 @@
+{
+  "batch": "20270101_new05",
+  "schema": "vod-expansion-audit-1.0",
+  "workorders_total": 43,
+  "decisions_count": 49,
+  "keep_count": 0,
+  "errors": [],
+  "decisions": [
+    {
+      "workorder": "vod_wo_20270101_new05_001",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c01 已写明增伤、减伤原则上没有加算、各自独立相乘，也写明有的效果先在内部把数值加起来再当成一个 Buff 挂上去；同义的还有 vod_b2_281:c02、vod_b2_330:c01。这里带「原则上来讲」，是念到一技能「提升15%」时的泛泛说明，没有新信息，也没有定下莫菲丝这 15% 怎么算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_002",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "念官方说明得出的推论，不是独立结论：三技能说明原文就是「受到物理和法术伤害的90%直接转移」，「真伤不转」只是照字面理解，没有从画面看到，也没有实测。页面已给出同样的范围。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_003",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "念官方说明的措辞。16:15 只指出说明写的是「被击倒」，13:52 说的是「撤退应该不算」，带「应该」，没有看到撤退的画面，也没有实测。不构成机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_004",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "读到「额外堆叠一只」后随口做的类比，没有画面依据，也没有实测。「四爷」是伺夜的别称，原句「四爷的三郎」听写不清，推测指伺夜的狼群，没有核听。堆叠怎么算PRTS页面已经写明（受到致命伤害时取消该次伤害、回满血、变回普通卡尔顿），类比没有多出信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_005",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "与官方说明相反：二天赋说明是撞向「周围的随机敌人」，主播 26:10 自己也念到「附近的随机敌人」。画面里只有一上一下两个目标互传，区分不出「最近」和「随机」，属于误判。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_006",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "只描述演示里一次画面，带「应该」，说不出规律。重生本来就是概率触发，被莫菲丝击倒才必定重生，页面已写明；单次画面不能复用。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_007",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "原话「另一个受伤特效就在低啊」听写残缺，「接上」是补出来的意思；只是对演示画面里敌人一直发红的顺口解释，没有参数，也没有可复用的条件。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_008",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "用血条粗估一次掉血，再倒推网传数据对不对得上：掉血量从 7500、7000 改到 6500，都是假设，也没确定这一下是什么伤害。属于伤害估算和对网传数据，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_009",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "估算不可靠，主播当场说「搞错东西了」。「14」多半是 14% 攻击力：二天赋潜能5是每 0.1 秒 14% 攻击力、持续 0.5 秒，合计正好 70%，不是 14 点伤害、合计 70 点。候选的理解有误，倍率页面已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_010",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "没说是哪个技能，只是看演示时觉得奇怪。12-03 实测场 BV1FmkCzEE1V P4 05:39 实机打出了红字（「哦有红字没有什么问题」），P5 01:39:32 又说打某个目标不出红字是因为「法抗不够高 法穿不够高」。演示里没看到红字不能当成技能的性质。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_011",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "面板数值的直接换算：1.6 秒即 48 帧，除以 1.75 约 27.4，取 27 帧。基础间隔和攻速加成页面都有，攻击冷却按帧取整库内已有通则（qq_expansion:w000484:c01）。没有新机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_011",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "二倍速演示上的画面读数：13.5 帧取 13 还是 14「我不知道」，结论带「好像」；54:28 在同一段还数出过 28。精度不足以确认攻击间隔，只是在核对 c01 的换算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_012",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "沉睡时长这一组（012、014、015、020、026、038）一并在此裁决：全部不收。画面看到约六秒是对的，但本场把它当成沉睡时长、认为「四秒」写错，推论不对：二技能期间沉睡会变成噩梦，六秒是噩梦的时长。12-03 实测场 BV1FmkCzEE1V P5 04:16、04:37 已有实机结果（「这就是六秒钟」「看着就是固定六秒」），证据更直接，留给那一场单独提炼。本条原话还带「或许」。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_013",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "演示里一次画面，主体没说全，为什么马上消失也没有定论（「我怀疑是生成之后秒死」「可能是」）。其中能确定的一点，即因噩梦召唤的卡尔顿可以出现在攻击范围外，PRTS 页面已写明。范围外召唤这一组（013、027、040）在本条不留卡片。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_014",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "建立在「假设二天赋只持续0.5秒」上的排除法，用来反驳「四秒」。实际是沉睡变成了噩梦，前提就不对，见 012/c01 的裁决；12-03 实测场 BV1FmkCzEE1V P5 已实测固定六秒。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_015",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "主播明说「不太理解为什么」，01:28:48 又看到另一个敌人的睡眠条「只有两段」，规律没有闭合。1.5 秒一段只是六秒的四等分，时长见 012/c01。二倍速、画面模糊的逐帧读数不能当成状态条的规则。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_016",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "只说演示里验证不了，没有机制结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_017",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "描述演示里一次挨打的先后，「第三下」只对这个敌人、这次血量成立，别人无法复用。受到一定比例伤害后惊醒、惊醒时爆炸，都是官方说明已有的内容。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_018",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "看血条粗估一次击杀是否合理（「打个半血」「也是正常的」），属于伤害估算；300% 是说明里已有的倍率。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_019",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "说的是这次演示为什么难核对，结论只到「大概应该是对的」。「只剩一丝血条就容易核对」是核对视频数值的做法，不是游戏机制，也没给出可照做的步骤或误差。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_020",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "和 012/c01 是同一件事，在 012 统一裁决。六秒是噩梦的时长，不是说明里的沉睡时长；12-03 实测场 BV1FmkCzEE1V P5 已有实测，留给那一场。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_021",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "原话带「看起来应该是这样」。观察本身没有错，但12-03 实测场 BV1FmkCzEE1V P5 30:44、30:54 已明确下结论「自然醒根本就不炸」，并在 31:12 回头指认官方演示里也是这样，证据更直接，留给那一场，本批不收。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_022",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "数字不可靠：「至少8000、将近9000」是看血条从八成多血到死亡估出来的总掉血，没有把打醒它的那一击和爆炸分开，不能算成爆炸一下的伤害。「对自己也出伤」这一点方向可信，01:56:13 又看到一次，但只凭演示里的血条变化。12-03 实测场 BV1FmkCzEE1V P5 17:52–22:20 测了「17帧打醒18帧出伤」和打醒后再睡能不能躲掉这次伤害，留给那一场核定。惊醒爆炸这一组（021 到 025）本批不留卡片。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_023",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "带「应该」的拆分，用来分析 1750 那个敌人，而 01:56:24、01:56:31 已更正它根本没睡也没醒，分析对象就错了。剩下的「先打醒、再爆炸」只是复述官方说明。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_024",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "重看官方说明后念出的「对其周围」，说明原文已有，不是主播的结论。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_024",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一件事：演示里宿主被打醒后被自己的惊醒爆炸炸死。只有一次画面，没有参数；12-03 实测场 BV1FmkCzEE1V P5 17:52 到 20:43 有实机测试，证据更直接，留给那一场。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_025",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "只更正主播自己在本场对一个敌人的误认，撤回的是本场的质疑，不是流传的错误说法；对象是演示里的某一个敌人，别人无法复用。「炸了6000几」是血条估算。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_026",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "归到012统一决定，这里不单独收。上线前看官方演示视频，自然醒接近六秒的画面观察是对的，但由此说「沉睡四秒确定不对」是推论错：PRTS页面写的是二技能期间沉睡会变成噩梦，噩梦固定6秒，与沉睡持续时间无关，专三沉睡本身仍是4秒。2026-12-03上线后的直播（BV1FmkCzEE1V P4 06:06）原文是「不可以把任何沉睡变成六秒诶」（「不」疑为听写多字），06:55又说这是把沉睡变长的干员，与页面方向一致。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_027",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "闸门4：总结句带「看起来」，是上线前看演示视频的印象，没说召唤的是什么、由哪个机制召唤，少了关键条件。PRTS页面已写明：因敌人进入噩梦而召唤卡尔顿时，可以召唤在攻击范围外。2026-12-03上线后的直播（BV1FmkCzEE1V P5 01:31:37–01:31:53）主播也区分了职业本身原本不能把召唤物生成在格子外、二技能可以，这句笼统的话没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_028",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p1_44057691545",
+      "verdict": "reject",
+      "reason": "闸门4：对说明数值的核对没有结论，只说大体上合得上、差别看不出来，不是机制；倍率、概率、层数页面都有。开头一句里攻速是能肯定还是看不清也有歧义。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_029",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "只解释演示视频里一段回血的来源是地板，没说是什么地板，是一次性画面观察，没有可复用的机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_030",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：说的是从演示视频反推不出攻击力和法穿，是没有得出结果，不是机制结论；攻击力和法穿页面已给出。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_031",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "单段演示画面的过程描述，没有参数和复现条件；「分别发射导弹」「都只剩一条命」含义不清。它只是估三技能溅射半径的依据，半径页面已给出（1.5）。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_032",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS写莫菲丝三技能攻击溅射半径1.5。这里是上线前看演示视频画面估格子，只得到能溅射到1.4的保守下限，和页面不矛盾，但没有页面以外的信息。同场的推导断续、中途多次改口（09:25「我在算什么」），方法也没有讲成可复用的步骤。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_032",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS写莫菲丝三技能攻击溅射半径1.5。主播用1.8减0.25得到上限1.55（听写成「11.55」），10:15 又说大于1.414、「1.4或1.5」，和页面相符；候选写的「小于1.5」比推导结果窄。没有页面以外的信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_033",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "重复：qq_expansion:w000127:c03 已写受击半径0.25、角色类通用；vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_149:c01（干员）和 vod_expansion:20261226_backlog13:BV1CQtPz3Efy_p3_31532650343:vod_wo_20261226_backlog13_053:c01（装置按角色类0.25、普通敌人一般0.1）也已覆盖。这句只是估算时顺口带到，没有新信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_034",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：抱怨演示视频里伤害难数，是看视频的感受，不是机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_035",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：量技力条像素估技力，候选只列出25和30两种假设下应有的长度，没有结论；主播随后说倾向于30，又说不排除27、「看不清就是看不清」。PRTS页面已给出二技能专三30技力、持续40秒，同场估的45秒持续也与页面不符。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_036",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "谈数值设计习惯，不是机制；各干员技力页面都有。「马安娜」没说是哪个技能，干员名也核不准。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_036",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS写塔露拉三技能专三45技力、持续36秒，这里只是查资料时念出来的数。「两秒一下」所以持续36秒合理，是主播对设计的揣测，而且页面写簇火每2.67秒召唤一次，和「两秒一下」对不上。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_037",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：「概率不知道」是没有结论，也没说是哪一项概率。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_037",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "页面已给出：莫菲丝二技能说明写着卡尔顿召唤上限+3（三技能是+2）。主播是拿网传数据对演示视频，没有新信息；「召唤上限加三」和「明摆着的」分在两行，中间夹歌词，两句是否相连也是推测。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_038",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "归到012统一决定，这里不单独收。「四秒是假值」是错误推论：PRTS页面写专三沉睡4秒属实，二技能期间沉睡会变成固定6秒的噩梦，主播看到的六秒是噩梦时长。2026-12-03上线后的直播（BV1FmkCzEE1V P4 03:02、06:06）念文案时是沉睡四秒、技能期间变噩梦，又提到沉睡变成六秒，没有再否定四秒。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_039",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "讲的是能不能从演示视频血条看出转移比例是90%还是别的，结论是分辨不出来，属于画面核对的难处，不是机制。转移90%页面已给出。1/8与1/10相差1/40只是算术，单独成卡没有复用价值。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_040",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "上线前看官方演示视频，只说噩梦机制在攻击和阻挡范围外也可以睡，没说目标是被谁、被什么伤害弄睡的，条件不全。PRTS页面已写明：沉睡变噩梦的机制影响场上所有敌方单位，技能说明又写卡尔顿的伤害也有概率使目标沉睡，卡尔顿在攻击范围外时自然也能让那里的敌人睡着（后半句是按页面推的）。没有页面以外的信息。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_041",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "上线前看官方演示视频，目测一次弹射约两格，没说是谁在弹射、从哪量到哪，是单次画面读数。PRTS页面已给出卡尔顿随机撞击的索敌范围为周围十二格。同场后面（28:16–28:45）又重新估过一次距离。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_042",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：是看演示视频后的反推，不是实测。P1 01:31:36–01:32:19主播先说看起来睡眠就解除阻挡了，又说很有可能不解除、还有可能还在阻挡，P2这里才用反证推到可阻挡。结论和PRTS「异常效果」页面一致：沉睡包含不可阻挡，噩梦只有无法行动，所以页面已给出，没有新信息。另外2026-12-03上线后的直播（BV1FmkCzEE1V P4 04:25）主播说「他其实经常丢阻挡」，主语不清，留给提炼那一场时核对。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_042",
+      "local_id": "c02",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "闸门4：假设鹰角用另一种写法会出什么问题，是反事实推测，不是游戏里的实际机制。",
+      "reviewer_model": "claude-opus-5-6"
+    },
+    {
+      "workorder": "vod_wo_20270101_new05_043",
+      "local_id": "c01",
+      "stem": "BV1FG1RzXEkg_p2_44058544626",
+      "verdict": "reject",
+      "reason": "上线前看官方演示视频，目测一次弹射，没点明是谁弹射，引文夹歌词，只有两个距离读数。主播接着推半径约为2（28:45「我不觉得是2.1距离的……应该是二了」），仍是估算。PRTS页面已给出：随机撞击的索敌范围是周围十二格的格子范围，不是按半径2的圆来写，不能拿这两个读数当通用结论。",
+      "reviewer_model": "claude-opus-5-6"
+    }
+  ]
+}

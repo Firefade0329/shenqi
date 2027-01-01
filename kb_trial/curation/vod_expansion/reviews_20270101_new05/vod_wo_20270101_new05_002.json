@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_002",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "160a2c6b663378688179cc0cb281fad3a7f3bcd52c73ca4473960e5e21e3d347",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "墨菲斯的伤害转移只转移物理和法术伤害，真实伤害不转移",
+      "verdict": "reject",
+      "reason": "念官方说明得出的推论，不是独立结论：三技能说明原文就是「受到物理和法术伤害的90%直接转移」，「真伤不转」只是照字面理解，没有从画面看到，也没有实测。页面已给出同样的范围。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

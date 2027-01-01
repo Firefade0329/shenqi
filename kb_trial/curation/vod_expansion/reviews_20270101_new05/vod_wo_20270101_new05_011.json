@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_011",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "4724ffb42f896cf7534a57845f0728fcc7747cb9e5b1329c86cf014b64821957",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "墨菲斯1.6的攻击间隔在1.75攻速下是27帧",
+      "verdict": "reject",
+      "reason": "面板数值的直接换算：1.6 秒即 48 帧，除以 1.75 约 27.4，取 27 帧。基础间隔和攻速加成页面都有，攻击冷却按帧取整库内已有通则（qq_expansion:w000484:c01）。没有新机制。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "主播在二倍速官方演示里量得墨菲斯攻击间隔0.45，即13.5帧，乘以二后是27帧，攻速好像没问题",
+      "verdict": "reject",
+      "reason": "二倍速演示上的画面读数：13.5 帧取 13 还是 14「我不知道」，结论带「好像」；54:28 在同一段还数出过 28。精度不足以确认攻击间隔，只是在核对 c01 的换算。"
+    }
+  ],
+  "review_note": "0 条保留，2 条排除"
+}

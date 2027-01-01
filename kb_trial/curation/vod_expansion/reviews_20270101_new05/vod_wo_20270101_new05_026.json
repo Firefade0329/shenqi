@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_026",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p1_44057691545",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "29b5ec5bbc65654ab64b6b4939aa25b848b5ab8a571f7e64b6045c698b4741c5",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "墨菲斯施加的沉睡持续四秒的说法确定不对，自然醒也更接近六秒",
+   "verdict": "reject",
+   "reason": "归到012统一决定，这里不单独收。上线前看官方演示视频，自然醒接近六秒的画面观察是对的，但由此说「沉睡四秒确定不对」是推论错：PRTS页面写的是二技能期间沉睡会变成噩梦，噩梦固定6秒，与沉睡持续时间无关，专三沉睡本身仍是4秒。2026-12-03上线后的直播（BV1FmkCzEE1V P4 06:06）原文是「不可以把任何沉睡变成六秒诶」（「不」疑为听写多字），06:55又说这是把沉睡变长的干员，与页面方向一致。"
+  }
+ ],
+ "review_note": "0 条保留，1 条排除"
+}

@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_015",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "b836c15c27694408ceca8920de44e8612b526c4ad36d4dcf8b637099c827d49e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示画面中，墨菲斯施加的沉睡的睡眠条每过1/4突变一次，首次突变约在出现后1.5秒（二倍速画面22帧，折算约45帧），突变之间也有变化但差距很小，主播不理解原因",
+      "verdict": "reject",
+      "reason": "主播明说「不太理解为什么」，01:28:48 又看到另一个敌人的睡眠条「只有两段」，规律没有闭合。1.5 秒一段只是六秒的四等分，时长见 012/c01。二倍速、画面模糊的逐帧读数不能当成状态条的规则。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

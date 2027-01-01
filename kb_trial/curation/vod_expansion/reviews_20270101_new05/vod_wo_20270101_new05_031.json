@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_031",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p2_44058544626",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "ddbee535ddedfbd741819b9bc5c379262a58cfed59a08e4a32d00988126922a9",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "墨菲斯三技能演示里，先命中的一个怪炸到周围四个怪，随后命中第二个怪又对周围造成伤害，只有两次伤害都吃到的三个怪才死去",
+   "verdict": "reject",
+   "reason": "单段演示画面的过程描述，没有参数和复现条件；「分别发射导弹」「都只剩一条命」含义不清。它只是估三技能溅射半径的依据，半径页面已给出（1.5）。"
+  }
+ ],
+ "review_note": "0 条保留，1 条排除"
+}

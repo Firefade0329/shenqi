@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_022",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "b7547169d64e070c0c83338be479bd6601562195063689650c0cbff2415bbfec",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示中，一个1万1000血的宿主流浪者在惊醒爆炸时从80%以上的血量直接死亡，一下至少受到8000、将近9000的伤害，说明惊醒爆炸对被惊醒的敌人自己也出伤",
+      "verdict": "reject",
+      "reason": "数字不可靠：「至少8000、将近9000」是看血条从八成多血到死亡估出来的总掉血，没有把打醒它的那一击和爆炸分开，不能算成爆炸一下的伤害。「对自己也出伤」这一点方向可信，01:56:13 又看到一次，但只凭演示里的血条变化。12-03 实测场 BV1FmkCzEE1V P5 17:52–22:20 测了「17帧打醒18帧出伤」和打醒后再睡能不能躲掉这次伤害，留给那一场核定。惊醒爆炸这一组（021 到 025）本批不留卡片。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

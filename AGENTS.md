@@ -159,8 +159,8 @@ shenqi/
 | 黑话词表 `glossary.json` | 2099 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 215、确认无字幕 29 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 215 / 215 / 215 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `b57af1c9f7ee99027a2258beda51a0eead9c0ce174ecc8819e1e67156c01f870` |
-| 同上（CRLF 工作区口径） | `9207364bc239d8e17ea9ba9119150fc6af066c372f4060c015ce306d07f64e33` |
+| `curated_high_quality.json` sha256（LF） | `bc98a33389727016519079cd72ca9f61fa91d9b6c42d6f17f5b3d28b565d142a` |
+| 同上（CRLF 工作区口径） | `8ef39388ea88dc0a5214e8fb778d2c2a462fcdc8d9d80894fe79a5b2c49ab717` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：

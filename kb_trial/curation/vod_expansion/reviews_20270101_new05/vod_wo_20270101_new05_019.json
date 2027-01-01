@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_019",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "d741cb4ddb798170ef4b2914e5d71a3872b13a692c92fc5a8a4a48e15d2ef80e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "墨菲斯的dot次数、攻击力倍率、每次减多少法抗都是变量，官方演示里没有很干净的数据，只能判断数值大概应该是对的，不能像塔罗拉那样用只剩一丝血条的画面核对出准数",
+      "verdict": "reject",
+      "reason": "说的是这次演示为什么难核对，结论只到「大概应该是对的」。「只剩一丝血条就容易核对」是核对视频数值的做法，不是游戏机制，也没给出可照做的步骤或误差。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}
