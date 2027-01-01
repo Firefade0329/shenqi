@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_007",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "d477f5ba7831cd30fe73d08f1b2788dc57099e4850f3ae0569c95937f78ee7cf",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示中敌人在墨菲斯的Buff持续期间一直变红，是因为一个受伤特效结束之前另一个受伤特效就接上了",
+      "verdict": "reject",
+      "reason": "原话「另一个受伤特效就在低啊」听写残缺，「接上」是补出来的意思；只是对演示画面里敌人一直发红的顺口解释，没有参数，也没有可复用的条件。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

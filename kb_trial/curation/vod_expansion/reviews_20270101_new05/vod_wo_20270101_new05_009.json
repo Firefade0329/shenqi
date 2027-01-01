@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_009",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "04573d65f0aa32825b78691c14ac6e231193bc582a43fb8adbed7052b97402d9",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "主播核对官方演示时估算墨菲斯的dot每0.1秒造成14法术伤害、合计70，不是很多",
+      "verdict": "reject",
+      "reason": "估算不可靠，主播当场说「搞错东西了」。「14」多半是 14% 攻击力：二天赋潜能5是每 0.1 秒 14% 攻击力、持续 0.5 秒，合计正好 70%，不是 14 点伤害、合计 70 点。候选的理解有误，倍率页面已给出。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

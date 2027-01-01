@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_008",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "b33b3aef2f3ccb3e2242dc406af5918c33579170bc580d362cd6b52968b63441",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示中墨菲斯对50法抗、1万5000血敌人造成的一次掉血（打掉一半，主播按约6500算），需要法穿叠到25层才对得上网传数据，但根本没有25法穿",
+      "verdict": "reject",
+      "reason": "用血条粗估一次掉血，再倒推网传数据对不对得上：掉血量从 7500、7000 改到 6500，都是假设，也没确定这一下是什么伤害。属于伤害估算和对网传数据，不是机制。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

@@ -1,0 +1,57 @@
+{
+  "batch": "20270101_new05",
+  "recordings": {
+    "BV1FG1RzXEkg": "【神祇读神奇】看一看墨菲斯│20261130直播"
+  },
+  "stems": [
+    "BV1FG1RzXEkg_p1_44057691545",
+    "BV1FG1RzXEkg_p2_44058544626"
+  ],
+  "purpose": "11、12 月新录播补提炼第五批：莫菲丝上线前两天，看官方演示视频、官方说明和网传数据猜机制",
+  "input": "仓库已归档的官方 AI 字幕逐字稿",
+  "llm": {
+    "base_host": null,
+    "model": "claude-opus-5-6",
+    "note": "pipeline/agent_extract.py，由子代理作答；未调用外部或付费 API"
+  },
+  "prompts": {
+    "chapter_prompt_sha256": "0362183fd7fe",
+    "extract_prompt_sha256": "a3daf05e47cd",
+    "atomize_prompt_sha256": "690aae7c3ff9",
+    "review_prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b"
+  },
+  "review": {
+    "reviewer_model": "claude-opus-5-6",
+    "effort": "high",
+    "independence": "审读由没参与抽取的子代理完成，只给契约、工单和逐字稿；与抽取方是同一模型",
+    "workorders": 43,
+    "candidates": 49,
+    "verdicts": {
+      "reject": 49
+    },
+    "converge_errors": 0,
+    "approved_entries": 0,
+    "post_review": "另派一个没参与抽取和审读的 Opus 子代理（高思考强度）把 49 条全部复核，并通读两份逐字稿查漏：误拒 0 条，漏抽 0 条，5 条拒收理由写错或引用不贴切，已改"
+  },
+  "counts": {
+    "BV1FG1RzXEkg_p1_44057691545": {
+      "chapters": 18,
+      "claims": 35,
+      "atoms": 50
+    },
+    "BV1FG1RzXEkg_p2_44058544626": {
+      "chapters": 10,
+      "claims": 19,
+      "atoms": 31
+    }
+  },
+  "notes": [
+    "49 条候选全部不收，甄选库不变。莫菲丝 2026-12-02 上线，这一场主播手上没有这个干员，没有实机测试；结论多是看画面估算、念官方说明或核对网传数据。",
+    "两条通则（伤害提升按乘算、角色受击碰撞箱0.25）库内已有。",
+    "惊醒爆炸会不会伤到被惊醒的敌人自己、噩梦是否固定六秒、噩梦中能否被阻挡、范围外能否召唤，留给 2026-12-03 实测那一场 BV1FmkCzEE1V。",
+    "背景歌的歌词混进了两个分P的大部分字幕行。"
+  ],
+  "followups": [
+    "提炼 BV1FmkCzEE1V 时核定：惊醒爆炸是否伤到被惊醒的敌人自己；噩梦时长；噩梦中能否被阻挡；范围外召唤。"
+  ]
+}

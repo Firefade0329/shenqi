@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_038",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p2_44058544626",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "c0cb2fb26978f838c4b4b12f9d54cae043720e293012c0fb9361bcab4bb8b028",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "主播认为网传的墨菲斯使目标沉睡四秒是一个假值",
+   "verdict": "reject",
+   "reason": "归到012统一决定，这里不单独收。「四秒是假值」是错误推论：PRTS页面写专三沉睡4秒属实，二技能期间沉睡会变成固定6秒的噩梦，主播看到的六秒是噩梦时长。2026-12-03上线后的直播（BV1FmkCzEE1V P4 03:02、06:06）念文案时是沉睡四秒、技能期间变噩梦，又提到沉睡变成六秒，没有再否定四秒。"
+  }
+ ],
+ "review_note": "0 条保留，1 条排除"
+}

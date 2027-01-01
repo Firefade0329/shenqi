@@ -1,0 +1,21 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_028",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p1_44057691545",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "1edb864d7717c8f09f5b42a720c20559caec28e98e091efa803118d45e6cea47",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "从官方演示看，墨菲斯的概率、dot、法抗和倍率都只能说大体上合得上：600%其实是500%的可能有点扯，但15%其实是10%、10%叠六次之类的差别看不出来",
+   "verdict": "reject",
+   "reason": "闸门4：对说明数值的核对没有结论，只说大体上合得上、差别看不出来，不是机制；倍率、概率、层数页面都有。开头一句里攻速是能肯定还是看不清也有歧义。"
+  }
+ ],
+ "review_note": "0 条保留，1 条排除"
+}

@@ -1,0 +1,27 @@
+{
+ "workorder_id": "vod_wo_20270101_new05_037",
+ "batch": "20270101_new05",
+ "stem": "BV1FG1RzXEkg_p2_44058544626",
+ "reviewer_model": "claude-opus-5-6",
+ "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+ "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+ "reviewed_at": "2027-01-01T23:38:11Z",
+ "source_sha256": "2c031867a06f28fc7548163a62d1da7a31746fe063ccf1ca6342c4774ddcfb66",
+ "verdict": "reject",
+ "claims": [],
+ "excluded": [
+  {
+   "local_id": "c01",
+   "topic": "网传墨菲斯数据里的概率，主播从官方演示视频看不出来是否正确",
+   "verdict": "reject",
+   "reason": "闸门4：「概率不知道」是没有结论，也没说是哪一项概率。"
+  },
+  {
+   "local_id": "c02",
+   "topic": "网传墨菲斯数据里的召唤上限加三，主播认为从官方演示视频看是明摆着的",
+   "verdict": "reject",
+   "reason": "页面已给出：莫菲丝二技能说明写着卡尔顿召唤上限+3（三技能是+2）。主播是拿网传数据对演示视频，没有新信息；「召唤上限加三」和「明摆着的」分在两行，中间夹歌词，两句是否相连也是推测。"
+  }
+ ],
+ "review_note": "0 条保留，2 条排除"
+}

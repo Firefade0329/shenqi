@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_001",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "f1f18724c56cba0d1552227b3722e4ad3f0ecafa01436bbfdae72df896713cfc",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "伤害提升原则上只有乘算，不像属性那样有加算的区间，但作为一个Buff可以在Buff里面自己写数值的算法",
+      "verdict": "reject",
+      "reason": "重复：vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c01 已写明增伤、减伤原则上没有加算、各自独立相乘，也写明有的效果先在内部把数值加起来再当成一个 Buff 挂上去；同义的还有 vod_b2_281:c02、vod_b2_330:c01。这里带「原则上来讲」，是念到一技能「提升15%」时的泛泛说明，没有新信息，也没有定下莫菲丝这 15% 怎么算。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

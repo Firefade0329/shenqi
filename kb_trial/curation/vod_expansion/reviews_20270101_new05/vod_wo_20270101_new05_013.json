@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_013",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "ab44a8e5b40d5494ff37f3a6933c0f5017111a3590646095ca6d0fe50d0d2737",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示中，攻击范围外的敌人睡眠结束后生成了一只召唤物（卡尔顿），只存在一瞬间，并使敌人发生阻挡偏移，随后没有持续下去",
+      "verdict": "reject",
+      "reason": "演示里一次画面，主体没说全，为什么马上消失也没有定论（「我怀疑是生成之后秒死」「可能是」）。其中能确定的一点，即因噩梦召唤的卡尔顿可以出现在攻击范围外，PRTS 页面已写明。范围外召唤这一组（013、027、040）在本条不留卡片。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

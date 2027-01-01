@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_024",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "fe9230cb36aaa7fe11f8d7b89259ed7fe917f4f98591d42f7f188d32b33c9c1e",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "墨菲斯的敌人惊醒时，伤害是对惊醒敌人的周围造成的",
+      "verdict": "reject",
+      "reason": "重看官方说明后念出的「对其周围」，说明原文已有，不是主播的结论。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "官方演示中，宿主被打醒之后直接把自己炸死",
+      "verdict": "reject",
+      "reason": "和 022/c01 是同一件事：演示里宿主被打醒后被自己的惊醒爆炸炸死。只有一次画面，没有参数；12-03 实测场 BV1FmkCzEE1V P5 17:52 到 20:43 有实机测试，证据更直接，留给那一场。"
+    }
+  ],
+  "review_note": "0 条保留，2 条排除"
+}

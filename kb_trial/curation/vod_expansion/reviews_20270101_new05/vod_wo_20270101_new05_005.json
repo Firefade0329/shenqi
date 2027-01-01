@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_005",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "21c759184d22bfcfc6aacb0636eea3e369c0fab6765fdffa65f7ba1bbf008cf4",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示画面中，墨菲斯二天赋是向最近的一个敌人传dot，不是随机一个敌人",
+      "verdict": "reject",
+      "reason": "与官方说明相反：二天赋说明是撞向「周围的随机敌人」，主播 26:10 自己也念到「附近的随机敌人」。画面里只有一上一下两个目标互传，区分不出「最近」和「随机」，属于误判。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

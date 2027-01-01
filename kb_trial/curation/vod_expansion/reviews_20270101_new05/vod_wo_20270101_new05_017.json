@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_017",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "83eebd2b2c94d2df9e3052a15787c50fbe4aa7205392c74512a9facb25124d79",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "官方演示的一段画面中，沉睡的敌人先被召唤物打，再被打一下，第三下打中后惊醒，然后爆炸",
+      "verdict": "reject",
+      "reason": "描述演示里一次挨打的先后，「第三下」只对这个敌人、这次血量成立，别人无法复用。受到一定比例伤害后惊醒、惊醒时爆炸，都是官方说明已有的内容。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

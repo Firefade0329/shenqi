@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_025",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "44053004fbd21ecc0cad61f3f0bb361d1d64911f4ba946831f5e3e9fa0eeba3c",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "更正：官方演示中的1750根本没有睡也没有醒，不存在流40%血惊醒，只是硬被爆炸炸了6000多",
+      "verdict": "reject",
+      "reason": "只更正主播自己在本场对一个敌人的误认，撤回的是本场的质疑，不是流传的错误说法；对象是演示里的某一个敌人，别人无法复用。「炸了6000几」是血条估算。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

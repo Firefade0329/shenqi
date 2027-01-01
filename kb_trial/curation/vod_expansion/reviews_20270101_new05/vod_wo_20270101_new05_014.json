@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20270101_new05_014",
+  "batch": "20270101_new05",
+  "stem": "BV1FG1RzXEkg_p1_44057691545",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2027-01-01T23:38:41Z",
+  "source_sha256": "aaf2ac45ead151ffb28c3fdf055c382356849aaf9b0ea31fefe80844f8f155b7",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "假设官方演示中的dot是墨菲斯二天赋的dot且只持续0.5秒，即使dot每一下都触发睡眠，沉睡时间也不可能由四秒变成六秒；就算沉睡是最后一次受伤才触发的，到解除睡眠也有五秒，不是四秒",
+      "verdict": "reject",
+      "reason": "建立在「假设二天赋只持续0.5秒」上的排除法，用来反驳「四秒」。实际是沉睡变成了噩梦，前提就不对，见 012/c01 的裁决；12-03 实测场 BV1FmkCzEE1V P5 已实测固定六秒。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}
