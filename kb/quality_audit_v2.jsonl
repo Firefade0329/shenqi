@@ -290,7 +290,7 @@
 {"id": "vod_cluster:位移-16-4", "verdict": "demote", "kind": "question", "subject_ok": false, "asr_suspect": [], "reason": "提出可裁决的机制问题，但缺少具体机制主语且尚未闭合，降权保留待补全。"}
 {"id": "vod_cluster:位移-16-5", "verdict": "keep", "kind": "question", "subject_ok": false, "asr_suspect": ["B站力"], "reason": "属于未裁决但可测试的机制取值问题，主语与条件不明确，仍按 question 保留。"}
 {"id": "vod_cluster:位移-16-7", "verdict": "demote", "kind": "opinion", "subject_ok": false, "asr_suspect": [], "reason": "仅是对0.125数值来源与设计意图的未闭合推测，缺少具体干员/敌人/机制主语，不能作为可验证机制事实。"}
-{"id": "vod_cluster:位移-16-9", "verdict": "drop", "kind": "noise", "subject_ok": false, "asr_suspect": [], "reason": "仅为未给出结论的 Winter Sky 推导错误讨论，无明日方舟机制主语或可验证内容。"}
+{"id": "vod_cluster:位移-16-9", "verdict": "drop", "kind": "noise", "subject_ok": false, "asr_suspect": [], "reason": "仅为未给出结论的 ＊＊＊＊＊＊ ＊＊＊ 推导错误讨论，无明日方舟机制主语或可验证内容。"}
 {"id": "vod_cluster:位移-17-0", "verdict": "keep", "kind": "question", "subject_ok": true, "asr_suspect": ["移速→攻速", "实际速度→实际攻速", "跑得更快→打得更快"], "reason": "卡片提出可经测试裁决的攻速/移速曲线机制问题，虽疑似ASR且含待闭合假设，但仍属可保留的机制问题。"}
 {"id": "vod_cluster:位移-17-1", "verdict": "demote", "kind": "question", "subject_ok": false, "asr_suspect": ["严省", "盐省"], "reason": "提问速度与减速需求，但主语疑似ASR且用字不一致，推导与结论未闭合，宜降权保留。"}
 {"id": "vod_cluster:位移-17-2", "verdict": "keep", "kind": "question", "subject_ok": true, "asr_suspect": [], "reason": "明确询问不可通行地块对角逃出速度与计算顺位，属可通过测试裁决的机制问题，虽有未闭合部分但非循环。"}

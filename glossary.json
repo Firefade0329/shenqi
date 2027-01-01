@@ -8,7 +8,7 @@
   "entity_corrector.py CORRECTION_RULES",
   "kb_trial/term_mining/user_entities.jsonl"
  ],
- "entry_count": 2100,
+ "entry_count": 2099,
  "type_counts": {
   "device": 5,
   "enemy": 18,
@@ -18,7 +18,7 @@
   "shenqi_slang": 20,
   "slang": 10,
   "status": 27,
-  "term": 1528
+  "term": 1527
  },
  "usage": "RAG 同义词扩展/消歧清单: term 为官方或社区正词, aliases 为社区黑话与英文别名, asr_variants 为转写讹写(仅本语料有效); 同一 alias 可能命中多个 term, 检索端按并列处理。",
  "entries": [
@@ -17605,19 +17605,6 @@
    "mechanic_def": null,
    "sources": [
     "qq"
-   ]
-  },
-  {
-   "term": "早露兔兔",
-   "type": "term",
-   "asr_variants": [
-    "早罗兔兔",
-    "走路兔兔"
-   ],
-   "short_def": null,
-   "mechanic_def": null,
-   "sources": [
-    "corrector"
    ]
   },
   {
