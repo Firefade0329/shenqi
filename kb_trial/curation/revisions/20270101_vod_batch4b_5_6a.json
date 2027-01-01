@@ -1,0 +1,5345 @@
+{
+ "schema_version": "card-revisions-1.0",
+ "batch": "20270101_vod_batch4b_5_6a",
+ "date": "2027-01-01",
+ "approved_by": "PR 独立审核线程（受仓库所有者 Firefade0329 委托，随 PR 合并生效）",
+ "approved_at": "2027-01-01",
+ "models": {
+  "draft": "claude-opus-5-6",
+  "check": "claude-opus-5-6"
+ },
+ "note": "逐张回看早期旧卡片（vod_b1、vod_b2）的第五份：第 4 批剩下 26 张、第 5 批 81 张、第 6 批前 22 张，另加 1 张零散待改的。只依据录播逐字稿和库内已有引文改正，原有引文不动，需要时补引同场或同一主播的原话；起草和复核由不同的代理完成，复核方看不到起草理由。同时给说法重复的卡片加上重复标注，只标不删。用到网页资料的地方在原因里注明。未核听原片，未做游戏内实测。",
+ "revisions": [
+  {
+   "id": "fc1:伤害结算-13-9#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-13-9#r2",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_152:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N23）：都是攻击范围碰到受击范围就算打到，略微分开也算。第3张含有第2张的0.01格余量和例外，还写清余量只给多边形。"
+  },
+  {
+   "id": "fc1:位移-10-1#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r1",
+       "fc1:帧时序与计时器-63-3#r0"
+      ],
+      "best": "fc1:位移-10-1#r1",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N25）：第1、2张都是说推拉时逐帧用速度和摩擦算位移。第3张讲位移按帧一步一步到位，没提摩擦，结论不同，不并入。"
+  },
+  {
+   "id": "fc1:位移-10-2#r7",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-2#r7",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N67）：都是说当前距离从拉力弹道发射点量到敌人坐标，第2张写明了用途，也包括初始距离。"
+  },
+  {
+   "id": "fc1:位移-22-5#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-5#r0",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_097:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_097:c01",
+      "relation": "contains",
+      "extra": "阻挡偏移有持续时间"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N71）：都是说阻挡偏移没有速度概念，第2张还说明每帧直接算好位移量。"
+  },
+  {
+   "id": "fc1:位移-26-15#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-26-15#r0",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01",
+      "relation": "contains",
+      "extra": "攻击碰撞箱也和物理碰撞箱分开"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N72）：都是说受击碰撞箱和物理碰撞箱是两回事，第2张写了各自的形状和用途。"
+  },
+  {
+   "id": "fc1:位移-26-15#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-26-15#r2",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01",
+      "relation": "contains",
+      "extra": "胶囊形由半圆、长方形、半圆拼成"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N73）：都是说敌人的物理碰撞箱是胶囊形，第2张还写了什么时候用、用来做什么。"
+  },
+  {
+   "id": "fc1:其他-1-17#r2",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:其他-1-17#r2",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_709:c01"
+      ],
+      "best": "fc1:其他-1-17#r2",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N78）：都是把敌人的移动分成寻路、失衡、阻挡偏移、传送四类，第1张说明了分类依据是会影响坐标。"
+  },
+  {
+   "id": "fc1:寻路-0-11#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-0-11#r1",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_099:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_099:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N81）：都是说黍的传送触发了但被阻挡偏移拉回，第2张还写了同帧结算先后。"
+  },
+  {
+   "id": "fc1:帧时序与计时器-63-3#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-1#r1",
+       "fc1:帧时序与计时器-63-3#r0"
+      ],
+      "best": "fc1:位移-10-1#r1",
+      "relation": "contains",
+      "extra": "速度每帧都会磨损一次"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N25）：第1、2张都是说推拉时逐帧用速度和摩擦算位移。第3张讲位移按帧一步一步到位，没提摩擦，结论不同，不并入。"
+  },
+  {
+   "id": "fc1:索敌-12-5#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains",
+      "extra": "明说不分敌我"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "fc1:索敌-14-7#r4",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-14-7#r4",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N116）：都是修正值的投影算法，第2张还写了前进方向的定义、可为负数和同格为零。"
+  },
+  {
+   "id": "fc1:索敌-14-7#r5",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-14-7#r5",
+       "fc1:索敌-14-7#r6",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01",
+      "relation": "contains",
+      "extra": "格内修正值就是投影到这个向量上"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N34）：三张都是说前进方向等于所在格格心指向寻路目标格格心，第3张还说明和实际走的方向可以不同。"
+  },
+  {
+   "id": "fc1:索敌-14-7#r6",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-14-7#r5",
+       "fc1:索敌-14-7#r6",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N34）：三张都是说前进方向等于所在格格心指向寻路目标格格心，第3张还说明和实际走的方向可以不同。"
+  },
+  {
+   "id": "fc1:索敌-31-4#r1",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-31-4#r1",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_203:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N12）：这三张都是同仇恨时打先创建的单位，第3张写清了取整精度和过滤器的前提。第2张另有「仇恨不同时打仇恨更高的」这条独立结论，第3张没有，不并入。"
+  },
+  {
+   "id": "fc1:索敌-31-4#r3",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains",
+      "extra": "单说仇恨以外的排序"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "window:w000037#r0",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001711:c01",
+       "window:w000037#r0"
+      ],
+      "best": "window:w000037#r0",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第113组）：都是说仇恨按0.1精度比较，第2张写了乘10转整数的具体做法，能推出第1张的例子。"
+  },
+  {
+   "id": "qq_expansion:w000937:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000937:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_747:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N42）：都是说离散型碰撞只在每个落点检测，第3张还对照了连续型，并写明哪些敌人用离散型。"
+  },
+  {
+   "id": "qq_expansion:w001135:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001135:c01",
+       "qq_expansion:w001136:c01"
+      ],
+      "best": "qq_expansion:w001136:c01",
+      "relation": "contains",
+      "extra": "转好的名额可以无视再部署直接部署"
+     }
+    }
+   ],
+   "reason": "重复标注（第105组）：两张讲的是同一件事：每撤退一次加一个再部署数，排队依次转好，再返还可部署名额。第2张写清了多堆叠单位的前提和每20秒转一个的例子。"
+  },
+  {
+   "id": "qq_expansion:w001276:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001276:c01",
+       "qq_expansion:w001981:c01"
+      ],
+      "best": "qq_expansion:w001981:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第108组）：三大步骤和顺序相同，第2张还写了每步处理什么。"
+  },
+  {
+   "id": "qq_expansion:w001466:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001466:c01",
+       "qq_expansion:w001466:c03"
+      ],
+      "best": "qq_expansion:w001466:c03",
+      "relation": "contains",
+      "extra": "间距到0.01就可以判定碰撞"
+     }
+    }
+   ],
+   "reason": "重复标注（第112组）：两档间距和数值完全相同，第2张还写了下一帧怎么处理、哪一档才算撞高台。"
+  },
+  {
+   "id": "qq_expansion:w001466:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001466:c01",
+       "qq_expansion:w001466:c03"
+      ],
+      "best": "qq_expansion:w001466:c03",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第112组）：两档间距和数值完全相同，第2张还写了下一帧怎么处理、哪一档才算撞高台。"
+  },
+  {
+   "id": "qq_expansion:w000319:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000319:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c01",
+      "relation": "contains",
+      "extra": "后面的敌人依次顺延"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N136）：都是说宝箱出生要占出怪帧，第2张写明占一帧，并说明打醒后召唤的不占。"
+  },
+  {
+   "id": "qq_expansion:w000555:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000552:c01",
+       "qq_expansion:w000555:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02",
+      "relation": "contains",
+      "extra": "逐帧结算，每帧按这个式子算速度变化"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N41）：都是撞墙时沿墙速度减去0.4倍朝墙速度。第2、3张的 vx、vy 字母正好相反，但各自写明了含义，并不矛盾。第3张方向和前提最清楚。"
+  },
+  {
+   "id": "qq_expansion:w001139:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000375:c01",
+       "qq_expansion:w001139:c01"
+      ],
+      "best": "qq_expansion:w001139:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N4）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "qq_expansion:w000375:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000375:c01",
+       "qq_expansion:w001139:c01"
+      ],
+      "best": "qq_expansion:w001139:c01",
+      "relation": "contains",
+      "extra": "这些占用会让后面的怪累计往后偏移"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N4）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "qq_expansion:w001092:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001092:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+      "relation": "contains",
+      "extra": "例子：配置间隔6秒，实际至少6秒1帧"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N13）：四张都是一帧一出怪，实际间隔至少是理论间隔加1帧。第4张把两条规则、适用范围和累积都写清了。"
+  },
+  {
+   "id": "qq_expansion:w001136:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001135:c01",
+       "qq_expansion:w001136:c01"
+      ],
+      "best": "qq_expansion:w001136:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第105组）：两张讲的是同一件事：每撤退一次加一个再部署数，排队依次转好，再返还可部署名额。第2张写清了多堆叠单位的前提和每20秒转一个的例子。"
+  },
+  {
+   "id": "qq_expansion:w001311:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001311:c01",
+       "qq_expansion:w001969:c01"
+      ],
+      "best": "qq_expansion:w001311:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第109组）：都是说循环用的路径点走完后放回队尾再继续执行，第2张的巡逻就是这种循环寻路。"
+  },
+  {
+   "id": "qq_expansion:w001361:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001361:c01",
+       "qq_expansion:w001758:c01"
+      ],
+      "best": "qq_expansion:w001361:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第110组）：都是说飞行时加免疫失衡、落地后能被推，第1张还解释了为什么不用刚体设置来做。"
+  },
+  {
+   "id": "qq_expansion:w001711:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001711:c01",
+       "window:w000037#r0"
+      ],
+      "best": "window:w000037#r0",
+      "relation": "contains",
+      "extra": "例子：10.01和10.09相同，9.999和10.0001不同"
+     }
+    }
+   ],
+   "reason": "重复标注（第113组）：都是说仇恨按0.1精度比较，第2张写了乘10转整数的具体做法，能推出第1张的例子。"
+  },
+  {
+   "id": "qq_expansion:w001931:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001931:c01",
+       "qq_expansion:w001931:c02"
+      ],
+      "best": "qq_expansion:w001931:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第116组）：第2张的两句（没加攻速时是整帧、动画不够或无动画才多一帧）第1张都有，第1张还否定了平行组会多一帧。"
+  },
+  {
+   "id": "qq_expansion:w001931:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001931:c01",
+       "qq_expansion:w001931:c02"
+      ],
+      "best": "qq_expansion:w001931:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第116组）：第2张的两句（没加攻速时是整帧、动画不够或无动画才多一帧）第1张都有，第1张还否定了平行组会多一帧。"
+  },
+  {
+   "id": "qq_expansion:w000552:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000552:c01",
+       "qq_expansion:w000555:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N41）：都是撞墙时沿墙速度减去0.4倍朝墙速度。第2、3张的 vx、vy 字母正好相反，但各自写明了含义，并不矛盾。第3张方向和前提最清楚。"
+  },
+  {
+   "id": "qq_expansion:w001758:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001361:c01",
+       "qq_expansion:w001758:c01"
+      ],
+      "best": "qq_expansion:w001361:c01",
+      "relation": "contains",
+      "extra": "限定为地空切换类单位，且只是一般做法，有例外"
+     }
+    }
+   ],
+   "reason": "重复标注（第110组）：都是说飞行时加免疫失衡、落地后能被推，第1张还解释了为什么不用刚体设置来做。"
+  },
+  {
+   "id": "qq_expansion:w001969:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001311:c01",
+       "qq_expansion:w001969:c01"
+      ],
+      "best": "qq_expansion:w001311:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第109组）：都是说循环用的路径点走完后放回队尾再继续执行，第2张的巡逻就是这种循环寻路。"
+  },
+  {
+   "id": "qq_expansion:w001981:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001276:c01",
+       "qq_expansion:w001981:c01"
+      ],
+      "best": "qq_expansion:w001981:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第108组）：三大步骤和顺序相同，第2张还写了每步处理什么。"
+  },
+  {
+   "id": "qq_expansion:w000035:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "qq_expansion:w001820:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001820:c01",
+       "qq_expansion:w001921:c01"
+      ],
+      "best": "qq_expansion:w001921:c01",
+      "relation": "contains",
+      "extra": "这类逻辑的数据名是 RangedAttack"
+     }
+    }
+   ],
+   "reason": "重复标注（第114组）：都是用有没有弹道来定义数据上的远程攻击，第2张还对照了近战和出伤时机。"
+  },
+  {
+   "id": "qq_expansion:w001921:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001820:c01",
+       "qq_expansion:w001921:c01"
+      ],
+      "best": "qq_expansion:w001921:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第114组）：都是用有没有弹道来定义数据上的远程攻击，第2张还对照了近战和出伤时机。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_003:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_003:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02",
+      "relation": "contains",
+      "extra": "所以崖心二技能这类必须锁定目标才能开的技能，这一帧也能开"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N43）：第1、2张都是说出影子的那一帧敌人就能被锁定，第2张写了一般规则和例外。第3张限定有出生状态机的敌人，另有出生期间可以被打死的结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001092:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+      "relation": "contains",
+      "extra": "例子：间隔9秒这种较长的间隔也一样，至少9秒1帧"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N13）：四张都是一帧一出怪，实际间隔至少是理论间隔加1帧。第4张把两条规则、适用范围和累积都写清了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001092:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+      "relation": "contains",
+      "extra": "某些情况下多出来的不止一帧"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N13）：四张都是一帧一出怪，实际间隔至少是理论间隔加1帧。第4张把两条规则、适用范围和累积都写清了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w001092:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_004:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_007:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_023:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N13）：四张都是一帧一出怪，实际间隔至少是理论间隔加1帧。第4张把两条规则、适用范围和累积都写清了。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_031:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_031:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_163:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+      "relation": "contains",
+      "extra": "牌子和路线演示都当作出怪条目，和怪一起排先后"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N4）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_003:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_048:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N43）：第1、2张都是说出影子的那一帧敌人就能被锁定，第2张写了一般规则和例外。第3张限定有出生状态机的敌人，另有出生期间可以被打死的结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N7）：五张都是同一件事：重构体部署后头两帧不可选中，因为要从路标形态切到通常形态。第1张现象和原因都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N7）：五张都是同一件事：重构体部署后头两帧不可选中，因为要从路标形态切到通常形态。第1张现象和原因都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N7）：五张都是同一件事：重构体部署后头两帧不可选中，因为要从路标形态切到通常形态。第1张现象和原因都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+      "relation": "contains",
+      "extra": "玩家自己手操也点不到"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N7）：五张都是同一件事：重构体部署后头两帧不可选中，因为要从路标形态切到通常形态。第1张现象和原因都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_061:c02",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_062:c02"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_060:c01",
+      "relation": "contains",
+      "extra": "头两帧的形态和 Mon3tr 跳下去后留在高台上的那个一样"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N7）：五张都是同一件事：重构体部署后头两帧不可选中，因为要从路标形态切到通常形态。第1张现象和原因都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_064:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_064:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_115:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+      "relation": "contains",
+      "extra": "地图四周那圈黑色区域也不是边界"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N44）：都是说地图边界在有地块和没有地块的交界处，第2张说得最直接，还排除了拿贴图边缘来判断。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_064:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_115:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N44）：都是说地图边界在有地块和没有地块的交界处，第2张说得最直接，还排除了拿贴图边缘来判断。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_115:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_064:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_115:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_103:c01",
+      "relation": "contains",
+      "extra": "大地图也一样，有地块的地方就不算地图外"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N44）：都是说地图边界在有地块和没有地块的交界处，第2张说得最直接，还排除了拿贴图边缘来判断。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_121:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_121:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_123:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_123:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第117组）：引文相同，都说擦地看的是地面可通行属性而不是高台或地面，第2张还说明了坑为什么会被擦。"
+  },
+  {
+   "id": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_123:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_121:c01",
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_123:c01"
+      ],
+      "best": "vod_expansion:vod_b1:BV1cmaa6VEPR_p2_42252239801:vod_wo_vod_b1_123:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第117组）：引文相同，都说擦地看的是地面可通行属性而不是高台或地面，第2张还说明了坑为什么会被擦。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第128组）：前四种途径和格数相同，第1张还多了安全屋有概率加1格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_015:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_013:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第128组）：前四种途径和格数相同，第1张还多了安全屋有概率加1格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第129组）：层数和数量完全相同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_034:c02",
+       "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1PJeF6FETX_p1_41936683336:vod_wo_vod_b2_035:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第129组）：层数和数量完全相同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-26-15#r2",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p1_42029417572:vod_wo_vod_b2_060:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N73）：都是说敌人的物理碰撞箱是胶囊形，第2张还写了什么时候用、用来做什么。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_065:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_065:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01",
+      "relation": "contains",
+      "extra": "举的是离散型敌人失衡时落点进墙缝的情形"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N48）：第1、2张都是两块墙各自往反方向挤，所以弹不出墙缝，第2张讲了怎么选方向和停在哪。第3张讲卡墙的两个成因，还包括连续型敌人，结论不同，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_065:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_066:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N48）：第1、2张都是两块墙各自往反方向挤，所以弹不出墙缝，第2张讲了怎么选方向和停在哪。第3张讲卡墙的两个成因，还包括连续型敌人，结论不同，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_097:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-22-5#r0",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_097:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_097:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N71）：都是说阻挡偏移没有速度概念，第2张还说明每帧直接算好位移量。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_099:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:寻路-0-11#r1",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_099:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_099:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N81）：都是说黍的传送触发了但被阻挡偏移拉回，第2张还写了同帧结算先后。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_119:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N49）：三张都是同一套落点算法：加上0.2格修正向量，再缩放回原来到干员的距离。第1张从合成权重写到落点，最全。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_113:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_113:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_122:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01",
+      "relation": "contains",
+      "extra": "总权重向量是所有更早敌人的权重向量之和"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N16）：四张都是总权重向量归一化后乘0.2格这一步，第4张把前后步骤和触发前提都写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_113:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_122:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01",
+      "relation": "contains",
+      "extra": "这样做是因为鹰角希望偏移在0.2格之内，不让敌人一直往外跑"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N16）：四张都是总权重向量归一化后乘0.2格这一步，第4张把前后步骤和触发前提都写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_119:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_119:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+      "relation": "contains",
+      "extra": "只有1号和2号两个敌人时的算法，前提是1号最终落点在2号预计算点0.1格内"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N49）：三张都是同一套落点算法：加上0.2格修正向量，再缩放回原来到干员的距离。第1张从合成权重写到落点，最全。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_122:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_113:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_122:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01",
+      "relation": "contains",
+      "extra": "这个0.2格的向量只是修正量，不是最终位移"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N16）：四张都是总权重向量归一化后乘0.2格这一步，第4张把前后步骤和触发前提都写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_113:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_115:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_122:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N16）：四张都是总权重向量归一化后乘0.2格这一步，第4张把前后步骤和触发前提都写全了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_119:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_124:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_102:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N49）：三张都是同一套落点算法：加上0.2格修正向量，再缩放回原来到干员的距离。第1张从合成权重写到落点，最全。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_125:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_125:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_126:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01",
+      "relation": "contains",
+      "extra": "判断时用当前敌人的预计算点和更早敌人的最终落点"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N50）：三张都是说0.1格内有同一干员已阻挡的敌人才算权重和旋转，没有就不做。第3张还说明偏移本身一定发生，并给了补位的例子。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_126:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_125:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_126:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01",
+      "relation": "contains",
+      "extra": "例子：两个敌人一开始就相距0.15格，第二个原地不动"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N50）：三张都是说0.1格内有同一干员已阻挡的敌人才算权重和旋转，没有就不做。第3张还说明偏移本身一定发生，并给了补位的例子。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_125:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_126:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p2_42032367721:vod_wo_vod_b2_128:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N50）：三张都是说0.1格内有同一干员已阻挡的敌人才算权重和旋转，没有就不做。第3张还说明偏移本身一定发生，并给了补位的例子。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-26-15#r0",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_151:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N72）：都是说受击碰撞箱和物理碰撞箱是两回事，第2张写了各自的形状和用途。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_152:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-13-9#r2",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_152:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01",
+      "relation": "contains",
+      "extra": "干员的格子范围和敌人的受击圆相切或重叠，就能打到"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N23）：都是攻击范围碰到受击范围就算打到，略微分开也算。第3张含有第2张的0.01格余量和例外，还写清余量只给多边形。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:伤害结算-13-9#r2",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_152:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N23）：都是攻击范围碰到受击范围就算打到，略微分开也算。第3张含有第2张的0.01格余量和例外，还写清余量只给多边形。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_257:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_257:c01",
+      "relation": "contains",
+      "extra": "受击范围的形状是圆"
+     }
+    }
+   ],
+   "reason": "重复标注（第124组）：都是说普通小兵的受击半径是0.1格，第2张限定了没有特殊调整的情况。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第125组）：引文是同一段旁白，两个结论都相同，第1张的条件更干净。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_158:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_158:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第126组）：同一句话，两张现在的文字几乎一样，都写了箱子的阻挡半径小；第2张多说明了一句不是固定的，引文也更干净。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_158:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_159:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第126组）：同一句话，两张现在的文字几乎一样，都写了箱子的阻挡半径小；第2张多说明了一句不是固定的，引文也更干净。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_160:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_156:c03",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第125组）：引文是同一段旁白，两个结论都相同，第1张的条件更干净。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_031:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_163:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N4）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_163:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b1:BV1cmaa6VEPR_p1_42251649424:vod_wo_vod_b1_031:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_163:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_162:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N4）：同组几张说的是同一条结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000319:c01",
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_165:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N136）：都是说宝箱出生要占出怪帧，第2张写明占一帧，并说明打醒后召唤的不占。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-12-5#r1",
+       "fc1:索敌-31-4#r3",
+       "qq_expansion:w000035:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c03"
+      ],
+      "best": "qq_expansion:w000035:c01",
+      "relation": "contains",
+      "extra": "过滤器链里的生命值、仇恨值、嘲讽值等规则都分不出时，才按创建序"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N0）：六张都是同一条规则：索敌列表本来就按创建先后排，排序规则分不出时先创建的优先。第3张把初始顺序、任意数值和同值先来先选都说到了。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_174:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在索敌系统中，以仇恨值排序的4号过滤器与76号过滤器存在仇恨过滤器精度，其判定精度为0.1；仇恨值会按0.1向下取整，取整后相同的单位会被视为同仇恨，遵循先创建优先（打先创建）的规则。",
+     "to": "4 号和 76 号仇恨过滤器的精度是 0.1：排序用的数值会按 0.1 向下取整，取整后相同的单位算同仇恨，先打先创建的。"
+    },
+    {
+     "field": "subject",
+     "from": "以仇恨值排序的4号过滤器与76号过滤器",
+     "to": "4 号与 76 号仇恨过滤器"
+    },
+    {
+     "field": "condition",
+     "from": "索敌判定按仇恨值排序，且多个单位的仇恨值按0.1向下取整后相同",
+     "to": "用 4 号或 76 号仇恨过滤器索敌，几个单位的数值按 0.1 取整后相同"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    },
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_174:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_178:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "原卡写这两个过滤器都「以仇恨值排序」。PRTS 上 76 号按寻路距离升序，和同场 175:c01、176:c01（已在 PR 66 改过）保持一致，去掉这半句；精度和取整的说法不变。重复标注（Codex 没判过的候选 N51）：都是说仇恨过滤器按0.1向下取整，取整后相同就打先创建的。第2张还说明了对干员和对敌人的区别。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_174:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_178:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N51）：都是说仇恨过滤器按0.1向下取整，取整后相同就打先创建的。第2张还说明了对干员和对敌人的区别。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_178:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_174:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_178:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_176:c01",
+      "relation": "contains",
+      "extra": "同一个0.1格区间里的位置，到蓝门的仇恨距离都相同"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N51）：都是说仇恨过滤器按0.1向下取整，取整后相同就打先创建的。第2张还说明了对干员和对敌人的区别。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_179:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_179:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_197:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_199:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N17）：四张都是说敌人和寻路目标同格时，仇恨距离只按格心算。第3张写出了结果，还覆盖了蓝门所在格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-31-4#r1",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_203:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N12）：这三张都是同仇恨时打先创建的单位，第3张写清了取整精度和过滤器的前提。第2张另有「仇恨不同时打仇恨更高的」这条独立结论，第3张没有，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_186:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_187:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_189:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N1）：这四张都是说整格部分只数格子、不看实际走多长：同格算0，相邻格算1。第1张是整段距离怎么串起来的定义，第6张专讲传送门入口到出口算0，各有独立结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_186:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_186:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_187:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_189:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N1）：这四张都是说整格部分只数格子、不看实际走多长：同格算0，相邻格算1。第1张是整段距离怎么串起来的定义，第6张专讲传送门入口到出口算0，各有独立结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_187:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_186:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_187:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_189:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+      "relation": "contains",
+      "extra": "路径点在格子里放得多偏都不影响"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N1）：这四张都是说整格部分只数格子、不看实际走多长：同格算0，相邻格算1。第1张是整段距离怎么串起来的定义，第6张专讲传送门入口到出口算0，各有独立结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_189:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_186:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_187:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_189:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_185:c01",
+      "relation": "contains",
+      "extra": "格内位置另有修正值，不在整格部分里算"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N1）：这四张都是说整格部分只数格子、不看实际走多长：同格算0，相邻格算1。第1张是整段距离怎么串起来的定义，第6张专讲传送门入口到出口算0，各有独立结论，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-14-7#r5",
+       "fc1:索敌-14-7#r6",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N34）：三张都是说前进方向等于所在格格心指向寻路目标格格心，第3张还说明和实际走的方向可以不同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-14-7#r4",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_195:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N116）：都是修正值的投影算法，第2张还写了前进方向的定义、可为负数和同格为零。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_197:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_179:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_197:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_199:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+      "relation": "contains",
+      "extra": "原因是格心指向格心为零向量，所以格内修正值为零；敌人仍会继续朝目标走"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N17）：四张都是说敌人和寻路目标同格时，仇恨距离只按格心算。第3张写出了结果，还覆盖了蓝门所在格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_179:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_197:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_199:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N17）：四张都是说敌人和寻路目标同格时，仇恨距离只按格心算。第3张写出了结果，还覆盖了蓝门所在格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_199:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_179:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_197:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_199:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_198:c01",
+      "relation": "contains",
+      "extra": "原因是前进方向为零向量，投影修正值归零"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N17）：四张都是说敌人和寻路目标同格时，仇恨距离只按格心算。第3张写出了结果，还覆盖了蓝门所在格。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_203:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:索敌-31-4#r1",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_203:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_180:c01",
+      "relation": "contains",
+      "extra": "先创建的敌人即使离蓝门更远，也会先被打"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N12）：这三张都是同仇恨时打先创建的单位，第3张写清了取整精度和过滤器的前提。第2张另有「仇恨不同时打仇恨更高的」这条独立结论，第3张没有，不并入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_214:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "索敌底层在仇恨相同时默认以先创建顺序决定目标，但在设计上同时试图按部署时间排序，并希望在同帧部署时表现为优先攻击后创建的单位。",
+     "to": "仇恨相同时，底层会保留创建顺序，先选先创建的。为了让同帧部署时仍然先打后部署的，鹰角给同帧里后部署的单位多加 1 点仇恨，让它们不再算同仇恨。"
+    },
+    {
+     "field": "subject",
+     "from": "索敌系统底层仇恨与时间排序机制",
+     "to": "同帧部署干员的仇恨排序"
+    },
+    {
+     "field": "condition",
+     "from": "通用/单位仇恨相同时及同帧部署判定",
+     "to": "敌人按仇恨值挑选干员时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 956,
+     "text": "在排序规则无法交换同值项的时候 会保留原始序"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 1181,
+     "text": "同帧部署后部署的单位呃 仇恨会加一"
+    }
+   ],
+   "reason": "原卡把「先创建」和「后创建」并列，读起来矛盾，也没写怎么实现。19:41 讲明同帧后部署的仇恨加一，32:43 确认现在同帧不再先锁先部署的；16:07 讲同仇恨保留原始序。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_214:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当底层将一秒时间的仇恨数量级提升（如提至1000）以解决排序错乱时，会超过敌人一级嘲讽的原始数值，迫使底层必须同步提高敌人的嘲讽数值；但在同时提高敌我仇恨数值时，又受制于0.001的仇恨精度限制而引发数据越界风险。",
+     "to": "给同帧部署加仇恨会引出一串问题：原来部署时间差一秒只值 1 点仇恨，同帧部署多加 1 点，这一秒内的先后就会乱。为此要调高每秒对应的仇恨，但这样一秒的仇恨会超过敌人的一级嘲讽，又得跟着调高敌人的嘲讽数值。敌我的仇恨数值都变大后，在 0.001 的仇恨精度下会出现数据越界。"
+    },
+    {
+     "field": "subject",
+     "from": "索敌系统仇恨数量级与嘲讽精度冲突机制",
+     "to": "同帧部署加仇恨引出的数值问题"
+    },
+    {
+     "field": "condition",
+     "from": "底层将一秒仇恨数量级提升且仇恨计算精度为0.001",
+     "to": "常规仇恨值里加入同帧部署的额外仇恨之后"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 3743,
+     "text": "他想要在那个同帧部署加仇恨就会出现一个问题 一帧的仇恨 一秒的仇恨是一 所以的话如果一秒的仇恨太少"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 3754,
+     "text": "他同帧部署多一仇恨就会导致那个就是这一秒的同仇恨乱掉"
+    }
+   ],
+   "reason": "原卡没交代起因是同帧部署加仇恨，「如提至1000」也没有引文。62:23 到 63:19 是一环扣一环的推理，按原话重写。另一场（BV1dVcbzFEdd_p1 191:48）说一秒等于一级嘲讽，和这里的「超过」略有出入，所以不写具体数值。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_215:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在索敌排序处理流程中，系统的过滤处理顺序依次为：仇恨过滤器 → 二次过滤器 → 嘲讽过滤器。",
+     "to": "索敌排序依次经过三步：先是仇恨过滤器，再是二次过滤器，最后是嘲讽过滤器。嘲讽过滤器只有开启时才会执行。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "索敌同时用到二次过滤器和嘲讽过滤器时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4003,
+     "text": "还会再还有一种嘲讽过滤器 如果开启的话"
+    }
+   ],
+   "reason": "顺序没错，但 66:43 说嘲讽过滤器是「如果开启的话」才会再排一次，原卡写成每次索敌都有。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_217:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "索敌判定流程中存在嘲讽过滤器，嘲讽过滤器在二次过滤器筛选完成之后执行。",
+     "to": "二次过滤器筛完之后，如果开启了嘲讽过滤器，会再排一次序，这一次只看嘲讽。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "开启了嘲讽过滤器的索敌"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4003,
+     "text": "还会再还有一种嘲讽过滤器 如果开启的话 他就会无条件地再进行一次排序 这次排序不看其他任何东西 只看嘲讽"
+    }
+   ],
+   "reason": "66:43 紧接着说「如果开启的话」，原卡漏了这个前提，也没写它做什么。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_218:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在索敌底层处理中，仇恨过滤器与嘲讽过滤器采用单调递增/递减的自然排序逻辑，严格将数值高的单位排在高位、数值低的排在低位。",
+     "to": "仇恨过滤器和嘲讽过滤器都是按规则正常排序：该排高的排高，该排低的排低。仇恨过滤器的规则各有不同，有的是优先打生命最低的。二次过滤器不一样，它直接交换两个目标的位置，会让原来低的变高、高的变低。"
+    },
+    {
+     "field": "subject",
+     "from": "仇恨过滤器与嘲讽过滤器",
+     "to": "仇恨过滤器、嘲讽过滤器与二次过滤器的排序方式"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "比较这三种过滤器怎样改变目标的先后时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 3869,
+     "text": "仇恨过滤器是以这些描写的规则做排序"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 2024,
+     "text": "反正就是那个海嗣那个看生命打生命最低的那个人"
+    }
+   ],
+   "reason": "原卡写成「严格把数值高的排在高位」，还加了原话没有的「单调递增/递减」。仇恨过滤器按各自的规则排（17:05、64:29），有的优先打生命最低的（33:44）。原话 67:08 是在和二次过滤器的直接交换作对比。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_219:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在敌方或关卡机制的索敌规则中，「目标嘲讽等级相同时」前置条件对应索敌架构中的嘲讽过滤器层级。",
+     "to": "「目标嘲讽等级相同时，远程攻击优先攻击乌萨斯平民、斗士塔露拉、矿工游击队」这句说明里，「目标嘲讽等级相同时」对应嘲讽过滤器：优先目标先被二次过滤器排到前面，之后还要按嘲讽等级再排一次，嘲讽低的会排到后面。"
+    },
+    {
+     "field": "subject",
+     "from": "索敌系统（嘲讽过滤器）",
+     "to": "优先攻击乌萨斯平民等目标的敌人：嘲讽过滤器这一步"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "敌人的说明写有「目标嘲讽等级相同时，远程攻击优先攻击乌萨斯平民、斗士塔露拉、矿工游击队」时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4791,
+     "text": "嘲讽排序的话 就是要把嘲讽低的放后头去"
+    }
+   ],
+   "reason": "主播拆的是一条具体的敌人说明（70:14），原卡推广到了所有敌方和关卡机制。PRTS：帝国前锋精锐、帝国炮火中枢先兆者等第十六章敌人写有这句；主播没点名是哪个敌人。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_219:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在索敌规则中，针对特定目标类型的优先索敌规则（如「远程攻击优先攻击乌萨斯平民/矿工等」）属于二次过滤器，其效果是将特定目标重排至索敌序列前列。",
+     "to": "「远程攻击优先攻击乌萨斯平民、斗士塔露拉、矿工游击队」这条规则由二次过滤器执行：检查到优先目标，就把它和排在第一位的目标交换，换到前面。矿工游击队有负嘲讽，之后按嘲讽排序时又会被排到后面。"
+    },
+    {
+     "field": "subject",
+     "from": "索敌系统（二次过滤器）",
+     "to": "优先攻击乌萨斯平民等目标的敌人：二次过滤器这一步"
+    },
+    {
+     "field": "condition",
+     "from": "存在针对特定类型单位的优先索敌条件时",
+     "to": "敌人的说明写有「目标嘲讽等级相同时，远程攻击优先攻击乌萨斯平民、斗士塔露拉、矿工游击队」时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4246,
+     "text": "矿工会因为有负嘲讽 然后从而又被排到后面去"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4743,
+     "text": "然后二次过滤器呢会挨个检查谁是不是优先目标 优先的话就和第一个换"
+    }
+   ],
+   "reason": "主播讲的是这一条说明，不是所有按类型优先的规则；仇恨过滤器本身也有「优先飞行」这类（17:55）。做法是和第一位交换（79:03），不是整体重排。敌人名见 PRTS（帝国前锋精锐等）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_220:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "矿工具有-1嘲讽等级（负嘲讽），在仇恨过滤器排序中会因获得负值而降低仇恨优先级排至后方。",
+     "to": "矿工游击队的嘲讽等级是 −1，会在两步里被往后排：仇恨过滤器排序时，它的仇恨带很大的负值，顺位低；后面的嘲讽过滤器把嘲讽低的放后面，又会把它排到后面。"
+    },
+    {
+     "field": "subject",
+     "from": "乌萨斯平民/矿工",
+     "to": "矿工游击队在敌人索敌中的顺位"
+    },
+    {
+     "field": "condition",
+     "from": "敌方索敌进行仇恨过滤器（嘲讽过滤器）排序时",
+     "to": "敌人先按仇恨值排序，之后又用嘲讽过滤器再排一次时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4214,
+     "text": "远程攻击优先攻击乌萨斯平民斗士塔露拉矿工游击队"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4791,
+     "text": "嘲讽排序的话 就是要把嘲讽低的放后头去 而矿工有负嘲讽"
+    }
+   ],
+   "reason": "原卡把仇恨过滤器和嘲讽过滤器当成同一个，还把乌萨斯平民和矿工混为一谈。主播分开讲了两次排序：77:18 仇恨过滤器，79:51 嘲讽过滤器。负嘲讽只说了矿工游击队（PRTS 也是 −1）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_221:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "矿工（乌萨斯平民/矿工等友方单位）由于具有负嘲讽（嘲讽等级-1），在仇恨过滤器中会计算得到极高的负值权重，从而导致其在仇恨排序中的优先级降低。",
+     "to": "矿工游击队的嘲讽等级是 −1，计算仇恨时会带上很大的负值，所以在仇恨过滤器里顺位低。"
+    },
+    {
+     "field": "subject",
+     "from": "矿工单位的仇恨计算",
+     "to": "矿工游击队的仇恨计算"
+    },
+    {
+     "field": "condition",
+     "from": "受到具有仇恨/嘲讽过滤器的敌方远程索敌判定时",
+     "to": "敌人用看仇恨值的仇恨过滤器挑选目标时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 1097,
+     "text": "碰上一些并不看仇恨过额 并不看仇恨的仇恨过滤器"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4214,
+     "text": "远程攻击优先攻击乌萨斯平民斗士塔露拉矿工游击队"
+    }
+   ],
+   "reason": "负嘲讽只说了矿工游击队，原卡写成「乌萨斯平民/矿工等友方单位」。有些仇恨过滤器不看仇恨值（18:17），条件要限定。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_224:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "具有负嘲讽属性的单位（如部分矿工/刁民类友方目标），在索敌的仇恨计算与过滤器阶段会因嘲讽值为负而大幅降低其仇恨优先级排序。",
+     "to": "负嘲讽会让目标的仇恨带上负值，在按仇恨值排序时顺位变低，例如嘲讽等级 −1 的矿工游击队。"
+    },
+    {
+     "field": "subject",
+     "from": "具有负嘲讽属性的单位（如矿工）",
+     "to": "负嘲讽对仇恨排序的影响"
+    },
+    {
+     "field": "condition",
+     "from": "敌方索敌进行仇恨过滤器计算与排序时",
+     "to": "索敌用的仇恨过滤器要看仇恨值时"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 1097,
+     "text": "碰上一些并不看仇恨过额 并不看仇恨的仇恨过滤器"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4246,
+     "text": "嘲讽等级减一 矿工会因为有负嘲讽"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4214,
+     "text": "远程攻击优先攻击乌萨斯平民斗士塔露拉矿工游击队"
+    }
+   ],
+   "reason": "原卡的「刁民类友方目标」范围不清，也没排除不看仇恨值的过滤器（18:17、18:33）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_225:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "索敌系统在进行二次过滤器排序时，会逐个检查候选目标是否为优先目标；若检测到优先目标，则将其与排序第一位的高仇恨目标进行位置互换。",
+     "to": "二次过滤器会挨个检查候选目标是不是优先目标，是的话，就把它和当前排在第一位的目标交换位置。"
+    },
+    {
+     "field": "condition",
+     "from": "索敌排序进行到二次过滤器阶段，且候选列表中存在干员的优先目标",
+     "to": "索敌进行到二次过滤器，候选目标里有索敌者的优先目标"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4756,
+     "text": "然后的话要和自己最高的仇恨呃 要和第一个人换"
+    }
+   ],
+   "reason": "演示里索敌的是敌人，原卡条件却写「干员的优先目标」。79:16 主播把「和最高仇恨换」改口成「和第一个人换」，按改口后的写。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_226:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在敌方索敌流程中，嘲讽过滤器会以嘲讽值作为排序依据重新排序，将嘲讽值较低的单位排在排序结果的更后位置。",
+     "to": "嘲讽过滤器开启时，会按嘲讽再排一次序，嘲讽低的目标排到后面。"
+    },
+    {
+     "field": "condition",
+     "from": "敌方索敌流程执行到嘲讽过滤器阶段时",
+     "to": "索敌开启了嘲讽过滤器时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4003,
+     "text": "还会再还有一种嘲讽过滤器 如果开启的话"
+    }
+   ],
+   "reason": "66:43 说嘲讽过滤器「如果开启的话」才会再排一次，原卡没写这个前提。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_227:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在嘲讽过滤器排序时，矿工因具有负嘲讽而被视为低排序目标，会被依次排到拉狗和猪猪之后。",
+     "to": "敌人范围内有澄闪、「拉狗」（主播对拉普兰德的叫法）和矿工游击队，仇恨从高到低也是这个顺序。二次过滤器先把矿工游击队和第一位的澄闪对调；嘲讽过滤器再把负嘲讽的矿工游击队依次排到「拉狗」和澄闪后面。最后「拉狗」排第一，所以敌人打的是它，不是仇恨最高的澄闪。"
+    },
+    {
+     "field": "subject",
+     "from": "矿工",
+     "to": "矿工游击队在场时，敌人先打仇恨第二高的干员"
+    },
+    {
+     "field": "condition",
+     "from": "嘲讽过滤器排序时，矿工与拉狗、猪猪同场且矿工具有负嘲讽",
+     "to": "敌人优先攻击矿工游击队，攻击范围内只有澄闪、「拉狗」和矿工游击队"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4601,
+     "text": "我们说他的范围内只有刁民和那个拉狗和猪猪"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4627,
+     "text": "他是仇恨最高的 然后的话是拉狗"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4633,
+     "text": "然后的话是刁民啊 矿工"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4756,
+     "text": "然后的话他检查到矿工的时候 发现这是优先目标 然后的话要和自己最高的仇恨呃 要和第一个人换"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4837,
+     "text": "最后嘲讽过滤器排完就是这个样子的 导致拉狗被排到了最前面 仇恨明明比嗯成闪低的这个拉狗"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 4214,
+     "text": "远程攻击优先攻击乌萨斯平民斗士塔露拉矿工游击队"
+    }
+   ],
+   "reason": "原卡没写初始顺序和中间的交换，看不出为什么会先打「拉狗」。完整过程在 76:28 到 80:47。「猪猪」就是澄闪（80:37 主播自己换了叫法）；「拉狗」可能是拉普兰德，也可能是荒芜拉普兰德，主播没说明，所以保留原称呼。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_235:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "特定通过装置召唤/激活敌人的关卡机制中，若障碍物（箱子）导致寻路至蓝门不可达（寻路距离超过限制如1000），装置内的敌人不会被激活或唤醒生成路径。",
+     "to": "「逐影集趣」活动和界园钱箱用的是同一套机制：装置要放出敌人，得先自动找到通往蓝门的路，寻路距离超过 1000 就算不可达。没开的罐子也算装置，所以用箱子把路封死后，这些怪不会生成路径，也就不会醒。"
+    },
+    {
+     "field": "subject",
+     "from": "装置召唤类敌人生成与激活寻路机制",
+     "to": "「逐影集趣」活动中由装置放出的敌人（例如 DS-1）"
+    },
+    {
+     "field": "condition",
+     "from": "障碍物封死路径导致到蓝门的寻路距离超过阈值（如1000）使蓝门不可达",
+     "to": "用箱子封路，使寻路距离超过 1000"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 1757,
+     "text": "有人问DS1为什么会封死下半部分的怪 应该就是这个同机制"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 5740,
+     "text": "然后的话他的判定内容中其中有一项是那个路径距离不能超过1000 太容易 不是呃没开罐子也算是一个装置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 5780,
+     "text": "在这种情况下的话 它是不会醒 不会生成路径的 这次的活动的话使用了同款机制"
+    }
+   ],
+   "reason": "原卡的「特定」没说是哪里。96:20 明说「这次的活动使用了同款机制」，指「逐影集趣」活动（活动名来自 PRTS），和界园钱箱做对比。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_237:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在多利活动（引航者试炼/吹云团游乐场玩法）中，关卡机制单位“烛影先锋”可提前部署并率先攻击场上的云团。",
+     "to": "「逐影集趣」活动的关卡里，当「逐影先锋」的那名干员可以提前部署，率先攻击场上的云团。"
+    },
+    {
+     "field": "subject",
+     "from": "多利活动关卡机制单位「烛影先锋」",
+     "to": "「逐影集趣」活动里当「逐影先锋」的干员"
+    },
+    {
+     "field": "condition",
+     "from": "多利活动吹云团游乐场玩法关卡中",
+     "to": "「逐影集趣」活动的云团关卡开局时"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 5907,
+     "text": "游乐场每一个关卡内藏有云团的干员数及场上初始主影先锋有所不同"
+    }
+   ],
+   "reason": "「烛影先锋」是「逐影先锋」的听写错字，「引航者试炼」原话没有，「关卡机制单位」也不对：PRTS 写明逐影先锋是开局指定的一名干员。活动名「逐影集趣」来自 PRTS。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_237:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在多利活动吹云团关卡中，场上的云团/罐子默认处于不可被选中的状态，需玩家手动点击后才可被我方干员索敌和攻击。",
+     "to": "「逐影集趣」活动里，云团（主播也叫罐子）要先点一下，我方才能攻击；没点时不可选。但主播说的「火飞机」会攻击没点的云团。"
+    },
+    {
+     "field": "subject",
+     "from": "多利活动「云团/罐子」交互机制",
+     "to": "「逐影集趣」活动的云团"
+    },
+    {
+     "field": "condition",
+     "from": "多利活动吹云团关卡中，未手动点击云团/罐子时",
+     "to": "云团还没有被点击时"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 6299,
+     "text": "火飞机会打没点的罐"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p1_42058057471.txt",
+     "t": 6575,
+     "text": "真的是有方诶 他居然会挨打"
+    }
+   ],
+   "reason": "104:24 的话原卡抓得没错，但漏了例外：没点的云团会被「火飞机」打（104:59、109:35）。活动名来自 PRTS。按 PRTS「绒绒云团」的说明，没点亮时只有敌人风情街“飘游客”能攻击它，「火飞机」应该就是它，主播没报全名，所以保留原称呼。主播猜没点的云团算友方，PRTS 写的是敌方，没有写进结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_238:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在多利活动（吹云团小游戏）的关卡简报机制中，『惊喜风暴·即去之源』的效果为：吹出最大风力，敌方/目标单位生命值提升且处于不可阻挡状态。",
+     "to": "敌人「云众演员」如果是被惊喜风暴从集趣之云里吹出来的，最大生命值会提升，并且不可阻挡。"
+    },
+    {
+     "field": "subject",
+     "from": "多利活动关卡机制「惊喜风暴·即去之源」",
+     "to": "「逐影集趣」活动的敌人「云众演员」"
+    },
+    {
+     "field": "condition",
+     "from": "生效于惊喜风暴·即去之源环境/状态下",
+     "to": "被惊喜风暴从集趣之云中吹出时"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "entity_mechanism"
+    }
+   ],
+   "reason": "听写断错了：「即去之源」是「集趣之云」，「吹出最大风命 生命值提升」是「吹出，最大生命值提升」，不是「吹出最大风力」。PRTS 上这是敌人「云众演员」的说明，正好对得上；主播没念出敌人名。PRTS 上由敌人风情街“飘游客”吹出时也一样，主播没念这半句，所以结论只写惊喜风暴。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_250:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌人「热情导游」（举旗羊）会标记自身距离最近的目标点（蓝门），并将场上所有敌人的目的地改为该目标点。",
+     "to": "风情街“热情导游”会标记离自己最近的目标点，把所有敌人的目的地改成这个目标点。"
+    },
+    {
+     "field": "subject",
+     "from": "热情导游",
+     "to": "风情街“热情导游”（主播称「举旗羊」）"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "场上还没有其他“热情导游”做的标记时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 5290,
+     "text": "举旗阳风情街热情导游"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 5981,
+     "text": "是前面的羊不死的话 他就会勾回去"
+    }
+   ],
+   "reason": "87:47 念到「场上已有其他热情导游时」就断了，没念完。PRTS 的完整说明是：场上已有其他「热情导游」标记时，不会进行标记。所以条件看的是有没有标记，这一层来自 PRTS。99:41 实战也看到前一只不死，敌人会被它勾走。「举旗羊」是主播的叫法。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_257:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1GVeb6dEVw_p3_42033611369:vod_wo_vod_b2_153:c02",
+       "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_257:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1L4ez6oEcc_p2_42060876088:vod_wo_vod_b2_257:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第124组）：都是说普通小兵的受击半径是0.1格，第2张限定了没有特殊调整的情况。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p3_42061792207:vod_wo_vod_b2_269:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在发生内阻挡阻挡偏移时，单位的阻挡位置固定为0.5格位置，与单位自身的阻挡半径大小无关。",
+     "to": "敌人在离干员不足 0.5 格的地方被阻挡并发生阻挡偏移时，计算上先把它挤到离干员 0.5 格的边界。这和阻挡半径大小无关，阻挡半径只有 0.1 格也一样。如果这个点 0.1 格内有更早被阻挡的敌人，落点还会再转开；敌人直接走到最后的落点，不会先在 0.5 格处停一下。"
+    },
+    {
+     "field": "subject",
+     "from": "内阻挡阻挡偏移判定",
+     "to": "阻挡偏移里「挤」的落点"
+    },
+    {
+     "field": "condition",
+     "from": "发生内阻挡阻挡偏移",
+     "to": "敌人被阻挡时离干员不足 0.5 格，并且发生了阻挡偏移"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2785,
+     "text": "然后如果你发生阻挡偏移的话 就会把他挤到0.5边界"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 3019,
+     "text": "角色A到敌人B向量长度不足0.5 延长到0.5"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 3066,
+     "text": "注意这里边的判断条件之中 没有阻挡半径和0.5谁大"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2796,
+     "text": "这个预计算的决定的落点 然后的话这个落点的半径0.1之内 如果有更早阻挡的其他敌人"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1GVeb6dEVw_p2_42032367721.txt",
+     "t": 2957,
+     "text": "A虽然在计算上会经过B的步骤 但是A不会往B走一趟 再往C走"
+    }
+   ],
+   "reason": "「0.5格位置」没说从哪里量起。另一场（BV1GVeb6dEVw_p2 46:10 到 51:06）讲清是离干员 0.5 格，而且这只是计算的第一步，0.1 格内有更早被挡的敌人时还要转。和库内 vod_b2_084、087 一致。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p3_42061792207:vod_wo_vod_b2_272:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "多目标攻击在命中主目标后，若打数未满，会以主目标周围特定范围（方形检测区与碰撞箱交互）进行二次索敌以补足目标数。",
+     "to": "暮落开一技能后，打中主目标时，如果还没打满可攻击的数量，会以主目标为中心在一个方形范围里再找目标补足，所以能打到自己攻击范围外的敌人。"
+    },
+    {
+     "field": "subject",
+     "from": "多目标索敌机制",
+     "to": "暮落一技能的补充索敌"
+    },
+    {
+     "field": "condition",
+     "from": "多目标技能/攻击的主目标已被命中且技能剩余打数不足",
+     "to": "暮落开着一技能，打中的敌人数还没满"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 5648,
+     "text": "目录的技能不能太太开幕 落开了之后会打"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 5680,
+     "text": "他也没有攻击范围扩大 为什么会打到他"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 7046,
+     "text": "这个羊不在攻击范围内 但是开技能可以打到他"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p3_42061792207.txt",
+     "t": 1,
+     "text": "所以不是调了受击半径 是目录本身就这样"
+    }
+   ],
+   "reason": "这段从上一分 P 的 94:08 起一直在测暮落，原卡写成所有多目标攻击。一技能是按「没有攻击范围扩大」对照 PRTS 定的：二技能会扩大范围，一技能不会。PRTS 的一技能备注也写了这个现象，疑似 BUG。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1L4ez6oEcc_p3_42061792207:vod_wo_vod_b2_275:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "具有二次索敌补足打数能力的攻击技能，其二次索敌以主目标为中心、按半宽0.6的方形区域搜索第二目标；若第二目标超出该方形区域，则本次攻击只能命中一个目标。",
+     "to": "暮落一技能找第二个目标的范围，是以打中的主目标为中心的 1×1 格正方形，敌人的碰撞箱碰到这个范围就能被打到。受击半径 0.1 格的普通敌人，离主目标横向超过 0.6 格左右就打不到了。"
+    },
+    {
+     "field": "subject",
+     "from": "具有二次索敌补足打数能力的攻击技能",
+     "to": "暮落一技能补充索敌的范围"
+    },
+    {
+     "field": "condition",
+     "from": "第二目标超出以主目标为中心、半宽0.6的方形索敌区域",
+     "to": "暮落开着一技能，打中主目标后还没打满可攻击的数量"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 5648,
+     "text": "目录的技能不能太太开幕 落开了之后会打"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p2_42060876088.txt",
+     "t": 6759,
+     "text": "正常受击半径是0.1啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p3_42061792207.txt",
+     "t": 2076,
+     "text": "去昆图斯那里看一看"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1L4ez6oEcc_p3_42061792207.txt",
+     "t": 2817,
+     "text": "果然是碰撞箱 他打到他了"
+    }
+   ],
+   "reason": "「半宽0.6」是中途的猜测，32:38 和 33:02 改口为 1×1 正方形加碰撞箱，46:57 用昆图斯验证「果然是碰撞箱」。0.6 是 0.5 加普通敌人 0.1 的受击半径，不能套到大体型敌人上。对象是暮落一技能（对照 PRTS，备注也写 1×1 方形、碰撞判定、疑似 BUG）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_279:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "物理伤害的基础抗性结算公式为：最终伤害等于攻击力减去防御力（未考虑保底伤害等扩充流程前）。",
+     "to": "物理伤害在抗性结算这一步，用攻击力减去防御力。得到的是初始伤害，后面还可能被减伤等效果改变。"
+    },
+    {
+     "field": "condition",
+     "from": "基础抗性结算环节",
+     "to": "抗性结算环节，不计 5% 保底时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4753,
+     "text": "注意0.05保底是抗性结算流程的 而不是最终伤害的保底 他得到的这个是初始伤害"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4766,
+     "text": "初始伤害后面还可以再进行削弱 比如说减伤个1%啊"
+    }
+   ],
+   "reason": "攻击减防御得到的是初始伤害，不是最终伤害。79:13 和 79:26 明确分开了两者，后面还有增减伤。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_286:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在属性结算流程中，局外属性计算划分为四个区间：关卡加区间、关卡乘区间、藏品加区间、藏品乘区间；其中前两个合称为关卡符文（Rune），后两个合称为藏品符文。",
+     "to": "局外属性计算一般分四个区间：关卡加、关卡乘、藏品加、藏品乘。前两个叫关卡符文，后两个叫藏品符文，这是为了便于理解起的名字。四个之外也有例外，例如最初的「血肉畸变」是在藏品乘之后、进图取整之前再单独乘 0.5。"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "计算进图前的局外属性时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1514,
+     "text": "但是这只是一种命名啊 这只是一种便于理解的命名方式"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3884,
+     "text": "血肉畸变在最开始的话是一个藏品成 结算完之后的额外乘0.5这样一个区间"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3898,
+     "text": "他在局外藏品城之后 在额在额取进图取整之前 现在我们没有血肉了 但是这种城区还是存在的"
+    }
+   ],
+   "reason": "25:14 说这只是便于理解的命名；64:44 到 64:58 举了四个区间之外的例子，原卡写得像是全部。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_287:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "局外属性结算中，概念上的最终乘在机制底层属于同类叠乘，而直接乘属于同类叠加。",
+     "to": "局内属性计算中，直接乘是同类相加：几个直接乘的百分比先加在一起再乘。最终乘是同类相乘：几个最终乘逐个相乘。"
+    },
+    {
+     "field": "subject",
+     "from": "局外属性结算乘区",
+     "to": "局内属性计算的直接乘与最终乘"
+    },
+    {
+     "field": "condition",
+     "from": "局外数值结算",
+     "to": "同一属性有多个直接乘或多个最终乘加成时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1561,
+     "text": "大家应该知道局内的计算效果 局内的话是直接加直接乘"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2628,
+     "text": "它因为是直接乘 要加算处理"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2642,
+     "text": "再比如说我们说最终成啊 最终成听起来很很好"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2654,
+     "text": "就是全部乘算叠加 越叠越高对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3393,
+     "text": "从直接乘是第二呃 局内第二顺位 最终成是局内第四顺位"
+    }
+   ],
+   "reason": "原卡写成局外，其实是局内。26:01 刚说完局内分直接加、直接乘、最终加、最终乘，26:22 的「局外」是口误或听写错；56:33 也把直接乘、最终乘排在局内第二、第四位。局外对应的是关卡乘和藏品乘。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_288:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》属性结算的局外区间中，关卡乘区间采用同类叠乘机制，即多个关卡乘算修正之间按相互乘算结算。",
+     "to": "局外的关卡乘区间是同类叠乘：几个关卡乘算修正逐个相乘。"
+    },
+    {
+     "field": "condition",
+     "from": "存在多个关卡乘算修正",
+     "to": "几个修正各自进入关卡乘区间，没有先加算合并成一个数"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3846,
+     "text": "比如说这些关卡乘的区间 说是同类叠乘 但是鹰角真给你进行一个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3858,
+     "text": "就是先把几个东西进行加算 合并之后再再统一成一个这个局外的东西 那也没招儿"
+    }
+   ],
+   "reason": "31:05 说的是「在天然的情况下」，64:06 又说鹰角可能先把几项加算合并再放进这个区间，这时就不是逐项相乘。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_289:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "关卡中如「生命值提升至120%」「敌方生命值额外提升至150%」等属性强化描述以及危机合约词条，在数值计算上均属于局外结算流程中的关卡乘区间。",
+     "to": "关卡说明里「生命值提升至120%」「敌方生命值额外提升至150%」这类强化，属于局外的关卡乘区间。危机合约里改属性的词条一般也在局外的关卡区间结算；有的会先加算合并再应用，所以看起来是同类叠加，但仍属于关卡加和关卡乘。也有例外，例如干员落地减攻的词条是局内直接乘。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡强化词条（含危机合约及沙盘等强化词条）",
+     "to": "关卡属性强化与危机合约词条的结算区间"
+    },
+    {
+     "field": "condition",
+     "from": "局外属性结算流程",
+     "to": "计算关卡或危机合约词条带来的局外属性加成时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1793,
+     "text": "但是的话就像肉鸽可以对一些东西 逆些藏品进行统一的数值加算计算处理之后"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1821,
+     "text": "有一些地方出现了同类叠加效果 但是这些同类叠加效果 从规则上仍然属于局外的关卡的加合成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1Q1jo6dEG8_p4_39373309748.txt",
+     "t": 6232,
+     "text": "他那个是局内的直接乘的监工"
+    }
+   ],
+   "reason": "两个生命值例子确实归关卡乘，但说到合约时主播从「关卡乘」改口成「关卡结算区间」（29:53），后面又说有的会先加算合并（30:09、30:21），不能都算关卡乘。落地减攻的例外见另一场（BV1Q1jo6dEG8_p4 103:52）和库内 backlog06_047:c01。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_291:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略（肉鸽）模式中，若某个 Buff/效果具备局内发生改变的能力，则它一定不是局外 Buff；局外 Buff 在局内不会发生改变。",
+     "to": "集成战略里，能在战斗中变化的属性加成，一定不是局外加成；局外加成在战斗中不会改变。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略模式中的 Buff/效果",
+     "to": "集成战略的属性加成：局内与局外的判断"
+    },
+    {
+     "field": "condition",
+     "from": "在集成战略（肉鸽）模式中；该 Buff/效果具有局内改变能力",
+     "to": "判断集成战略里的属性加成是局内还是局外时，不含倍率"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1gCsQ6wErS_p1_43133960970.txt",
+     "t": 3778,
+     "text": "我们强调局内局外是在说属性乘区属性计算 属性计算的话不包含倍率这些东西啊"
+    }
+   ],
+   "reason": "讲的是攻防血这类属性加成。另一场（BV1gCsQ6wErS_p1 62:58）特意说明局内局外只针对属性、不含倍率，原卡写成任意 Buff/效果。和库内 b2_290 两张几乎重复。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_291:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略（肉鸽）模式中，局内不发生改变的 Buff/效果不一定是局外 Buff；即“具备局内改变能力者必不是局外 Buff”的逆命题不成立。",
+     "to": "集成战略里，战斗中不会变化的属性加成，不一定是局外加成。例如「湖中神盾」，战斗中盾破了加成也不会消失，但它是局内加成。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略模式中在局内不发生改变的 Buff/效果（逐字稿举例为神盾）",
+     "to": "集成战略中战斗时不变的属性加成（例如「湖中神盾」）"
+    },
+    {
+     "field": "condition",
+     "from": "在集成战略（肉鸽）模式中；某 Buff/效果在局内不发生变化",
+     "to": "判断集成战略里的属性加成是局内还是局外时，不含倍率"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1954,
+     "text": "神盾在局内是不会因为那个呃盾破了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1970,
+     "text": "局内扣血不会让那个神盾的加成消失 但是神盾是一个局内"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1gCsQ6wErS_p1_43133960970.txt",
+     "t": 3778,
+     "text": "我们强调局内局外是在说属性乘区属性计算 属性计算的话不包含倍率这些东西啊"
+    }
+   ],
+   "reason": "结论对，但对象要限定为属性加成（BV1gCsQ6wErS_p1 62:58），例子「神盾」没写清。全名「湖中神盾」来自 PRTS，主播在另一场（BV1UVeV66E7p_p1 9:11）也说它是局内的。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_292:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略中，部分藏品（如悲伤的红、丝竹客系列）虽然计算区间属于局内加成，但其数值在局内战斗过程中固定不发生变化。",
+     "to": "集成战略里，有些藏品的加成在战斗中不会变化，却是按局内结算的。典型的是沉沦者的黑流树海的「悲伤的红」，岁的界园志异里则有伺烛客系列的藏品。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品结算机制（如悲伤的红、丝竹客系列）",
+     "to": "集成战略藏品「悲伤的红」与伺烛客系列藏品"
+    },
+    {
+     "field": "condition",
+     "from": "局内战斗进行中",
+     "to": "计算这些藏品给的属性加成时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1gCsQ6wErS_p1_43133960970.txt",
+     "t": 3675,
+     "text": "但是部分没有局内条件的 他可能也会设置为局内 比如说那个悲伤的红什么的"
+    }
+   ],
+   "reason": "「丝竹客」是「伺烛客」的听写错字（PRTS）。「这次肉鸽」是沉沦者的黑流树海，「上次肉鸽」是岁的界园志异，按藏品所在主题对照 PRTS 得出。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_292:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略中，基于零件数生效的藏品加成在局内战斗过程中数值恒定，因为掉落的零件箱需在战斗结算出门后开启，关卡战斗期间零件数无法发生改变。",
+     "to": "集成战略藏品「悲伤的红」按零件数给加成，这个加成在战斗中不会变：战斗里打下零件箱，也要出门以后打开才会得到零件。"
+    },
+    {
+     "field": "subject",
+     "from": "基于零件数计算的集成战略藏品",
+     "to": "集成战略藏品「悲伤的红」"
+    },
+    {
+     "field": "condition",
+     "from": "关卡战斗过程中",
+     "to": "一场战斗进行中"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2079,
+     "text": "红在局内不会变的 红是基于那个红 是基于那个什么东西来着 零件数的"
+    }
+   ],
+   "reason": "34:39 讲的是一件藏品「红」，原卡写成一类藏品，没点名。全名「悲伤的红」见同场 34 分前后的原话和 PRTS（沉沦者的黑流树海，按零件箱里的零件数加成）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_294:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "集成战略藏品「疗养卡」的效果虽然文案描述为部署时10秒内提升攻击速度，但在干员重生（复活）后同样会触发并获得该攻速加成效果。",
+     "to": "集成战略藏品「疗养体验卡」的文案写的是部署后 10 秒内攻击速度 +40，实战中干员重生后也能获得这个加成。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品疗养卡",
+     "to": "集成战略藏品「疗养体验卡」"
+    }
+   ],
+   "reason": "「疗养卡」全名是「疗养体验卡」，PRTS 上它的效果正是部署后10秒内攻击速度+40，和 39:20 对得上。另有疗养特供卡、疗养礼品卡，简称会混淆。补上 +40。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_296:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略等玩法中，同乘区的攻击力加成在藏品数量增多时会发生加算稀释；局外攻击加成区间与局内攻击加成区间内部各自均会发生稀释。",
+     "to": "集成战略里，加攻击力的藏品越多，同一区间里的加成越会互相稀释。局外的藏品符文和局内的直接乘都是同区间加算，所以局外、局内都会稀释。"
+    },
+    {
+     "field": "condition",
+     "from": "同一乘区内部多个加成叠加时",
+     "to": "攻击力百分比加成在同一区间内按加算叠加时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2520,
+     "text": "这种攻击就是这种比较普通的通用的 都属于藏润 都属于藏润"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2945,
+     "text": "基本上都是局外的藏品论文 也就是桐城区是加算的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2628,
+     "text": "它因为是直接乘 要加算处理"
+    }
+   ],
+   "reason": "稀释的前提是同区间内加算；局内最终乘是逐个相乘，不会这样稀释（44:14），原卡条件没区分。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_296:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当干员总攻击力百分比加成数值固定时，由于局外加成与局内加成相互之间呈乘算关系，将加成分散至局外与局内两个区间比单一全部分配到某一区间能获得更高的最终乘积（例如加成各分100%可达4倍，而单区间加成200%仅为3倍）。",
+     "to": "攻击力总共加 200% 时，全放局外或全放局内都是 3 倍，局外、局内各放 100% 是 4 倍。但很多干员自带大量局内攻击力加成，这时加局外对更多干员更有用，要把已有的加成算进去再比较。"
+    },
+    {
+     "field": "subject",
+     "from": "干员攻击力区间分配与乘算结算",
+     "to": "攻击力加成在局外与局内的分配"
+    },
+    {
+     "field": "condition",
+     "from": "攻击力加成分属局外乘区与局内乘区",
+     "to": "3 倍和 4 倍按局外、局内原本都没有其他加成计算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2574,
+     "text": "但是呢因为干员又基本上有很多的局内的这个 攻击加成效果"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2586,
+     "text": "在这种情况下的话 局外的加成会对更多的干员有一个比较通用的"
+    }
+   ],
+   "reason": "3 倍和 4 倍是两个区间都没有其他加成时的算术（1+2=3，2×2=4）。42:54 紧接着说很多干员自带大量局内加成，这时不能照搬平分。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_297:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "干员的攻防属性基础变化基本上属于局外藏品/符文区间，按加算结算（逐字稿称该区间为“桐城区”）。",
+     "to": "集成战略里，普通藏品给干员的攻击、防御、生命加成，基本都属于局外的藏品符文，在同一乘区内加算。"
+    },
+    {
+     "field": "subject",
+     "from": "干员的攻防属性基础变化",
+     "to": "集成战略普通藏品给干员的攻防血加成"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "没有什么触发条件的普通藏品"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2048,
+     "text": "所有的攻防鞋属性加成 大部分那种没有什么条件的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2065,
+     "text": "近战加15攻 远程加15攻 狙击加多少攻 术士加多少攻 这种朴素藏品"
+    }
+   ],
+   "reason": "「桐城区」是「同乘区」的听写错字，不是区间名。前后文讲的是集成战略藏品，34:08 说的是「没有什么条件的」普通藏品，原卡写成干员的一切攻防变化。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_297:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "敌人的攻防属性基本上属于局内最终乘Buff结算区间，按乘算结算（逐字稿称该区间为“桐城区”）。",
+     "to": "集成战略里，敌人的攻击、防御、生命强化基本都是局内的最终乘，逐个相乘，例如每过一层的强化。紧急作战的强化不同，用的是局外关卡符文的乘法。"
+    },
+    {
+     "field": "subject",
+     "from": "敌人的攻防属性",
+     "to": "集成战略中敌人的攻防血强化"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "计算集成战略里敌人的攻防血强化时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2682,
+     "text": "他每过一层之后全都是最忠诚的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2832,
+     "text": "但是如果敌方使用一些关卡run的乘法啊 关卡ruin的乘法 那么的话这个数值就不会被削弱 比如说什么 比如说紧急"
+    }
+   ],
+   "reason": "「桐城区」是「同乘区」的听写错字。讲的是集成战略里敌人的攻防血强化，不是敌人的一切属性；47:12 说紧急作战走的是关卡符文的乘法，要另算。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_300:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "集成战略藏品「死仇」（效果为所有友方和敌人攻击力+20%）对友方单位的攻击力加成属于局外藏品/符文（Rune）区间，与科技树及大部分藏品处于同一乘区加算叠加。",
+     "to": "集成战略藏品「死仇时代的恨意」让所有友方和敌人攻击力加 20%。其中友方的 20% 属于局外的藏品符文区间，和科技树、大部分藏品在同一乘区加算。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品「死仇」对友方攻击力加成",
+     "to": "集成战略藏品「死仇时代的恨意」对友方攻击力的加成"
+    },
+    {
+     "field": "condition",
+     "from": "持有藏品「死仇」计算友方攻击力时",
+     "to": "持有这件藏品，计算友方攻击力时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2919,
+     "text": "比如说萨卡兹肉鸽 萨卡兹肉鸽的这个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2932,
+     "text": "死死仇"
+    }
+   ],
+   "reason": "「死仇」是简称，PRTS 全名「死仇时代的恨意」（萨卡兹的无终奇语）。48:39 起讲的就是萨卡兹肉鸽里的这一件。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_300:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "集成战略藏品「死仇」对敌人的20%攻击力加成属于局内最终乘算区间（最终乘），因此会直接乘算放大敌人的实际攻击力。",
+     "to": "集成战略藏品「死仇时代的恨意」给敌人的 20% 攻击力加成是局内最终乘，会直接把敌人的攻击力再乘上去。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品「死仇」对敌方攻击力加成",
+     "to": "集成战略藏品「死仇时代的恨意」对敌人攻击力的加成"
+    },
+    {
+     "field": "condition",
+     "from": "持有藏品「死仇」计算敌方攻击力时",
+     "to": "持有这件藏品，计算敌人攻击力时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2919,
+     "text": "比如说萨卡兹肉鸽 萨卡兹肉鸽的这个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2932,
+     "text": "死死仇"
+    }
+   ],
+   "reason": "同 300:c01，改成 PRTS 全名。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_302:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在肉鸽藏品文案中，即使「所有友方和敌人攻击力加20%」写在同一句话内，两者的结算区间也不同：对友方单位的攻击力加成属于局外藏品/符文与科技树的同乘区加算；对敌人攻击力的加成则属于局内的乘算Buff。",
+     "to": "萨卡兹的无终奇语的藏品「死仇时代的恨意」让所有友方和敌人攻击力加 20%，但两边算法不同：友方的 20% 在局外藏品符文区间，和科技树、大部分藏品加算；敌人的 20% 是局内最终乘。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品「所有友方和敌人攻击力增加」的双向增益结算区间",
+     "to": "集成战略藏品「死仇时代的恨意」"
+    },
+    {
+     "field": "condition",
+     "from": "带有同时作用于友方与敌方攻防属性的藏品",
+     "to": "持有「死仇时代的恨意」时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2919,
+     "text": "比如说萨卡兹肉鸽 萨卡兹肉鸽的这个"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2932,
+     "text": "死死仇"
+    }
+   ],
+   "reason": "主播看的是萨卡兹肉鸽里的一件藏品（48:39 到 49:35），原卡条件扩成所有双向藏品，还多写了防御。全名「死仇时代的恨意」来自 PRTS，其备注也写我方藏品符文乘算、敌方最终乘。和库内 b2_300 两张重复。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_303:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "萨米起「基础效果＋附加小效果」型藏品的基础效果（如同时部署加一、所有防御加6%）是局外效果，进入藏品加算区间叠加。",
+     "to": "从萨米主题开始，有一类藏品在基础效果之外再带一个小加成。以基础效果为所有防御加 6% 的一件为例，这 6% 是局外加成，在藏品符文的同一乘区里叠加。"
+    },
+    {
+     "field": "subject",
+     "from": "萨米起「基础效果＋附加小效果」型藏品的基础效果",
+     "to": "「基础效果加附加小加成」型藏品的基础属性加成"
+    },
+    {
+     "field": "condition",
+     "from": "藏品属于萨米起「基础效果＋附加小效果」结构，且讨论其基础效果部分",
+     "to": "只看藏品的基础属性百分比，不含附加的小加成和同时部署人数"
+    }
+   ],
+   "reason": "51:27 判为局外的只有防御加6%，没说同时部署加一也在这个区间，原卡把两者并在一起。藏品原名主播没念，按效果对应 PRTS 萨米主题的「地形图」极地化版本。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_303:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "萨米起「基础效果＋附加小效果」型藏品的附加小效果（如场上没有一个我方单位额外加0.5%）走局内直接乘算区间，加不进基础效果的局外加算区间；两部分属于不同区间且生效条件不同；同类藏品的附加小效果均按此处理。",
+     "to": "从萨米主题开始，有一类藏品在基础效果之外再带一个小加成，例如所有防御加 6%，场上每有一个我方单位再额外加 0.5%。额外的 0.5% 是局内直接乘，和局外的 6% 不在同一个区间，不能直接加在一起；两部分的生效条件也不同。"
+    },
+    {
+     "field": "subject",
+     "from": "萨米起「基础效果＋附加小效果」型藏品的附加小效果",
+     "to": "「基础效果加附加小加成」型藏品的附加小加成"
+    },
+    {
+     "field": "condition",
+     "from": "藏品属于萨米起「基础效果＋附加小效果」结构，且附加小效果触发时",
+     "to": "藏品的附加小加成按场上我方单位数量计算时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3072,
+     "text": "就是的话就是他有一个基础效果 比如说嗯同时部署加一 然后所有防御加6%"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3087,
+     "text": "这种藏品的设计路径是加6% 是局外的"
+    }
+   ],
+   "reason": "「场上没有一个我方单位」是「场上每有一个我方单位」的听写错字，意思正好反了（PRTS 萨米主题「地形图」极地化：场上每有一个我方单位防御力额外+0.5%）。同时补上加的是防御。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_305:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "干员对敌方属性施加的减益效果，绝大部分属于局内最终乘算区间，即作用于敌方属性的最终乘。",
+     "to": "干员对敌人属性的百分比减益，大部分是局内最终乘。少数是直接乘，同类的百分比会加在一起，例如焰影苇草和慕斯的减攻。偷取固定数值的攻击力则是最终加，不算在内。"
+    },
+    {
+     "field": "subject",
+     "from": "干员对敌方属性的减益效果",
+     "to": "干员对敌人属性的百分比减益"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "干员按百分比降低敌人属性时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2813,
+     "text": "他100攻的话 然后再最终加扣了100"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3256,
+     "text": "如果变成直接乘的话 特别因为其百分比叠加的特性"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3361,
+     "text": "这也是一个典型的直接乘简易 所以尾草和那个就是慕斯叠起来的话"
+    }
+   ],
+   "reason": "54:16 解释时说的是百分比减益，偷取攻击力是最终加（46:53），不在此列。56:01 还举了直接乘的例外。「尾草」按减攻合计 62% 对照 PRTS 是焰影苇草（带潜能 22%，慕斯专精三 40%），不是苇草。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_305:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在干员对敌人移动速度的影响中，W二技能是直接乘算移速减益的唯一特例；除此之外，所有干员对敌人移速的影响均为最终乘算。",
+     "to": "干员对敌人移动速度的影响里，只有望二技能的减速是直接乘，同在直接乘区的效果要先相加再乘；其余干员对敌人移速的影响都是最终乘。"
+    },
+    {
+     "field": "subject",
+     "from": "W二技能及干员对敌移速减益机制",
+     "to": "望二技能的减速；干员对敌人移速的影响"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "只比较干员对敌人移速属性的影响时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2628,
+     "text": "因为是呃直接成叠加 可以把速度减到零 但是反过来的话 它因为是直接乘 要加算处理"
+    }
+   ],
+   "reason": "原卡把望认成了W。54:32 先听写成「W」，随即改成「want的二技能」；43:48 也说「want的二技能」是直接乘叠加。PRTS：望二技能带移速降低且注明直接乘算，W二技能没有减速。「只此一例」是主播录播当时的说法；主播说能把速度减到零，PRTS写移速有下限，所以没写进结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_307:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "当敌方受到的攻击力百分比削弱（直接乘/乘算减益）使其攻击力降至38%，配合固定数值攻击力偷取（如合计偷取324点攻击力）时，根据计算（324÷0.38≈852），最高可将基础攻击力不超过852点的敌人削减至0攻击力，使其无法造成伤害。",
+     "to": "敌人的攻击力先被直接乘的减攻压到38%，再在最终加里被偷取324点时，最高能把852点攻击力偷成0，让它打不出伤害（324÷0.38≈852）。"
+    },
+    {
+     "field": "subject",
+     "from": "敌方攻击力属性计算",
+     "to": "直接乘减攻加偷取攻击力，能清零的攻击力上限"
+    },
+    {
+     "field": "condition",
+     "from": "敌方同时承受乘算减攻击（保留38%）与固定数值偷取/削减攻击力（合计324点）",
+     "to": "减攻属于直接乘；852点指已经算完关卡词条等局外加成之后的攻击力"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3393,
+     "text": "从直接乘是第二呃 局内第二顺位 最终成是局内第四顺位 中间还有一个最终加算"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2813,
+     "text": "他100攻的话 然后再最终加扣了100 然后再经过这个最终乘零 乘多少都是零"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2857,
+     "text": "他的计算顺序是一百一百乘以1.2 然后再减去100"
+    }
+   ],
+   "reason": "原卡漏了顺序前提：减攻必须是直接乘，偷取排在它后面的最终加（56:33、46:53）。关卡词条的加成先算，所以852点不是敌人的基础面板（47:37 伊内斯偷紧急关的例子）。324÷0.38≈852.6，验算无误。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_308:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在集成战略中，按敌方属性约2.5~3倍数值折算，娜仁图亚偷取324点攻击力、慕斯与苇草使敌方攻击力降至38%的减攻组合，最多可将折算后约2000~3000攻击力（基础852攻击力）的敌人攻击力削至0，使其无法造成伤害。",
+     "to": "娜仁图亚偷取324点攻击力，慕斯和焰影苇草的减攻把敌人攻击力减到38%，最高能把852点攻击力的敌人偷成0。集成战略里敌人每层的强化是最终乘，排在偷取之后；按强化2.5到3倍算，约合强化后2130到2556点攻击力。"
+    },
+    {
+     "field": "subject",
+     "from": "娜仁图亚、慕斯与苇草的减攻组合",
+     "to": "娜仁图亚、慕斯与焰影苇草的减攻组合"
+    },
+    {
+     "field": "condition",
+     "from": "集成战略中，敌方属性按约2.5~3倍折算，且娜仁图亚偷取324点攻击力、慕斯与苇草使目标攻击力降至38%",
+     "to": "集成战略；慕斯一技能（专精三，减攻40%）和焰影苇草第一天赋（精英2、含潜能加成，减攻22%）同时生效；娜仁图亚第一天赋偷满324点（精英2、X模组3级、含潜能加成）；敌人的强化倍率随主题和层数变化"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 2682,
+     "text": "就是这个属性叠的高啊 他每过一层之后全都是最忠诚的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3361,
+     "text": "这也是一个典型的直接乘简易 所以尾草和那个就是慕斯叠起来的话"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3393,
+     "text": "从直接乘是第二呃 局内第二顺位 最终成是局内第四顺位 中间还有一个最终加算"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3599,
+     "text": "虽然也看肉鸽的情况 不一定是一个数值"
+    }
+   ],
+   "reason": "「苇草」应为焰影苇草（PRTS：减攻来自焰影苇草第一天赋，苇草是另一名干员）。852×2.5=2130，852×3=2556，主播口头说的「2000以上3000以下」偏宽，照原卡写接近3000也能清零会用错。技能、天赋和养成条件来自PRTS：40%+22%=62%，324点是满层。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_310:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "局内乘区/局外乘区的乘区框架只是大纲；机制推导时不能脱离该框架思考，但同时必须保留鹰角有权改动该框架的可能性。",
+     "to": "局内、局外各乘区的框架只是大纲，推导时不能脱离它，但鹰角有权改。例如局外的关卡乘区按规则是同类叠乘，鹰角也可以先把几个效果加算合并，再当成一个局外乘数用，表现成同类叠加；这时只能按实际做法算。"
+    },
+    {
+     "field": "subject",
+     "from": "明日方舟局内/局外乘区框架的机制推导",
+     "to": "局外关卡乘区的同类叠乘与例外"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "推导局外关卡词条怎么叠加时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1821,
+     "text": "有一些地方出现了同类叠加效果 但是这些同类叠加效果 从规则上仍然属于局外的关卡的加合成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3858,
+     "text": "就是先把几个东西进行加算 合并之后再再统一成一个这个局外的东西 那也没招儿 那也没招 只能按他的来"
+    }
+   ],
+   "reason": "原卡只说框架可能被改，用不上。64:06–64:18 主播紧接着举了关卡乘区的例子，30:21 说过这种合并后的同类叠加仍属于局外关卡区间，补进结论。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_313:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "维云斯第一版简介中计算结果与红字不符的根源是最初将乘数 10.651 误算为 10.65，导致数值偏小，后续结果无法与红字对上。",
+     "to": "算出的伤害对不上红字时，不能给每一步都加向下取整来凑数。有人把乘数10.651算成10.65，少了一点数值，结果对不上红字，就把每一步都向下取整；而法抗计算这类环节本来没有这种取整。"
+    },
+    {
+     "field": "subject",
+     "from": "维云斯第一版简介的伤害数值计算",
+     "to": "伤害验算中的取整"
+    },
+    {
+     "field": "condition",
+     "from": "该简介将原本的乘数 10.651 误写为 10.65 时",
+     "to": "手算伤害和游戏里的红字对不上时"
+    },
+    {
+     "field": "scope",
+     "from": "instance",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 3978,
+     "text": "他在这里就是把每一步的计算数值 都进行一个向下取整"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4010,
+     "text": "然后他每一步都搞向下取整去凑数"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4148,
+     "text": "就是算不对的时候 就开始给自己的什么法抗计算环节啊"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4164,
+     "text": "然后再来一个取整添加 这种根本原本不存在的这种取整机制 这是很不合理的"
+    }
+   ],
+   "reason": "原卡只记了别人一份简介的笔误。主播真正要说的是 66:50、69:08–69:24：不能为了凑红字给每一步加取整。原名像个人称呼且听写不清，已去掉。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_314:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "技能中「攻击造成相当于X%攻击力的伤害/攻击力提升至X%」属于攻击力倍率效果，其在属性结算完成后进行乘法提升；与全域生效的攻击力属性Buff不同，攻击力倍率默认仅对自身绑定的特定攻击行为生效，不自动扩展至其他伤害乘区。",
+     "to": "干员技能、天赋里「造成相当于攻击力X%的伤害」「攻击力提升至X%」这类描述属于攻击力倍率，不是最终乘。倍率在攻击力属性算完之后再乘，默认只对它自己绑定的效果生效；攻击力属性的Buff加上之后，各种效果都能吃到。"
+    },
+    {
+     "field": "subject",
+     "from": "攻击力倍率",
+     "to": "攻击力倍率与攻击力属性Buff的区别"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "只指干员技能、天赋的说明，且没有注明倍率会同时作用于其他效果"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4454,
+     "text": "然后大家有些时候可以看到一些 攻击力提升至多少的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4480,
+     "text": "攻击对造敌人造成185%攻击力 这种描述非常容易被大家理解为攻击力倍呃 不是被非常容易被大家理解为最终成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4534,
+     "text": "这当一个属性Buff加上去之后 你无论干什么 就是都会吃到这个攻击力 都会吃到这个攻击力的加成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4566,
+     "text": "除自己以外的其他内容生效 当然不排除说会有一些可以生效的东西"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4606,
+     "text": "然后的话这个提升同时应用至第一天赋 也会使那个0.5变成0.75 这不是一个自然的情况"
+    }
+   ],
+   "reason": "「不自动扩展至其他伤害乘区」把效果说成了乘区。主播 75:34–76:06 说的是倍率默认不对自己以外的内容生效，并举了麒麟R夜刀二技能的倍率同时作用于第一天赋这个例外（76:33–76:46，技能归属按PRTS），所以不是通则。对象限定为干员的技能、天赋，因为关卡说明里的「提升至X%」是局外的关卡乘（29:32，见 289:c01）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_315:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "属性Buff提供的攻击力加成会直接应用到所有乘区，而攻击力倍率默认仅对自身绑定的主效果生效，在PRTS或技能描述未特殊强调时优先默认不应用到主效果以外的位置。",
+     "to": "攻击力属性的加成，打出的各种效果都能吃到；攻击力倍率只作用于它自己绑定的主效果。PRTS没有说明时，先默认倍率不作用于主效果以外的部分，想确认要自己再查。"
+    },
+    {
+     "field": "condition",
+     "from": "技能或天赋无特殊文本注明扩展生效时",
+     "to": "PRTS没有注明倍率作用于其他效果时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4534,
+     "text": "这当一个属性Buff加上去之后 你无论干什么 就是都会吃到这个攻击力 都会吃到这个攻击力的加成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4665,
+     "text": "就是主效果以外的位置"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4711,
+     "text": "然后导致他没写 那么这种时候自己想要验证就去再查一下"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4721,
+     "text": "但是优先默认是不生效的"
+    }
+   ],
+   "reason": "「应用到所有乘区」读不通，主播 75:34 的意思是无论打出什么效果都能吃到攻击力加成。78:31 还说PRTS没写也可能只是没人查，要自己验证。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_316:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "维什戴尔（EW）三技能描述中的 185% 攻击力倍率仅绑定并作用于周围一圈带眩晕的爆炸伤害，默认不作用于其他伤害分支。",
+     "to": "维什戴尔第一天赋的185%攻击力倍率，只用在残影爆炸对周围一圈敌人造成的、带晕眩的伤害上，默认不作用于其他伤害。"
+    },
+    {
+     "field": "subject",
+     "from": "维什戴尔（EW）三技能的攻击力倍率",
+     "to": "维什戴尔第一天赋的残影爆炸倍率"
+    },
+    {
+     "field": "condition",
+     "from": "技能描述中攻击力倍率明确绑定于特定效果段时",
+     "to": "维什戴尔精英2、X模组3级、含潜能加成，残影爆炸倍率为185%时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4620,
+     "text": "但是攻击力倍率只应用于自己应用的内容 像EW这个样子"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 4632,
+     "text": "那个1.85生效才是一个正常的表现"
+    }
+   ],
+   "reason": "185%不是三技能的倍率。77:45 主播指的是「周围一圈爆炸、带眩晕」的伤害，PRTS对应维什戴尔第一天赋的残影爆炸（精英2、X模组3级、含潜能加成时为185%）；三技能专精三的倍率是220%。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_322:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在明日方舟伤害结算流程中，无敌（免伤）效果会强制将受到的伤害数值直接归零。",
+     "to": "无敌会把经过伤害结算环节的伤害强制归零。生命流失跳过这个环节，所以能让无敌的单位掉血。"
+    },
+    {
+     "field": "subject",
+     "from": "无敌（免伤效果）",
+     "to": "无敌的免伤效果"
+    },
+    {
+     "field": "condition",
+     "from": "伤害结算时处于无敌/免伤状态",
+     "to": "目标处于无敌状态时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5365,
+     "text": "我们大体上来讲 可以分为伤判效果和那个无敌吧 无敌这种免伤效果"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5767,
+     "text": "生命流失 生命流失可以跳过这个环节"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5810,
+     "text": "是因为生命流失可以掉 可以无视掉无敌的这个免伤缓解"
+    }
+   ],
+   "reason": "原卡说处于无敌就归零，漏了生命流失。主播 96:07–97:05 明确说生命流失跳过这个环节，能让无敌的喉舌掉血。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_323:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "伤害计算流程分为三个主要环节：第一环节计算攻击力倍率效果，第二环节结算物理穿透与法术穿透效果，第三环节结算伤害增减效果。",
+     "to": "伤害计算分三步：先算攻击、防御、生命等属性，再按攻防做抗性结算，最后是伤害结算。攻击力倍率在第一步，物理穿透和法术穿透在第二步结算，伤害的增减在第三步。"
+    },
+    {
+     "field": "subject",
+     "from": "伤害计算系统",
+     "to": "伤害计算的三个环节"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1126,
+     "text": "计算工方写数值 然后抗性结算流程"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 1143,
+     "text": "计算伤害 再然后的话是伤害结算流程"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6968,
+     "text": "完整的伤害结算流程就已经讲完了 它分三步属性抗性伤害"
+    }
+   ],
+   "reason": "91:49 是为讲红字从三个环节里各挑一样，原卡写成了三个环节的全部内容。三步的主体按 18:46–19:12 和 116:23 补上。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_324:c02",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "按最原版的红字规则计算时；之后改版过多次"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5478,
+     "text": "嗯红字也改版过很多回啊 但是我还是会说最原版"
+    }
+   ],
+   "reason": "91:18 主播说红字规则改版过很多次，讲的是最原版。原卡没写，会被当成现行规则。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_324:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在常规红字判定中，当实际伤害达到剔除倍率、穿透与伤害增减后的基准伤害的1.5倍及以上时，伤害数字显示为红字；但存在例外情况（如缓存攻击力机制不出红字）。",
+     "to": "按最原版的红字规则，实际伤害达到基准伤害的1.5倍就会出红字。基准伤害是去掉攻击力倍率、穿透和伤害增减之后算出来的伤害。"
+    },
+    {
+     "field": "condition",
+     "from": "常规伤害判定流程（排除强制红字、缓存攻击力等特例）",
+     "to": "最原版的红字规则（之后改版过多次）；缓存攻击力、强制红字等例外不算在内"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5478,
+     "text": "嗯红字也改版过很多回啊 但是我还是会说最原版"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5557,
+     "text": "会把一环节中的这个倍率给去掉 把这个二环节中的这个穿透给去掉 把三环节中的这个伤害增减给去给去掉"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5610,
+     "text": "再然后的话还有一种东西就是叫强制红字"
+    }
+   ],
+   "reason": "91:18 主播说明讲的是最原版规则，原卡没写；「剔除后的基准」也改直白。例外放进条件。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_325:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在红字判定中，缓存攻击力是不出红字的例外；祥子、艾拉这类采用缓存攻击力的干员会符合该例外，艾拉曾因此一度丢失红字。",
+     "to": "用缓存攻击力结算的伤害不容易出红字，丰川祥子和艾拉就是例子。艾拉为了修离弦问题加了缓存攻击力，一度丢了红字；后来修修补补，红字时有时无。"
+    },
+    {
+     "field": "subject",
+     "from": "缓存攻击力",
+     "to": "缓存攻击力对红字的影响"
+    },
+    {
+     "field": "condition",
+     "from": "在红字判定流程中，伤害涉及缓存攻击力时",
+     "to": "伤害按缓存攻击力结算时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1102,
+     "text": "但是缓存还有一个问题 就是不容易出红字 缓存要调红字是很麻烦的事情"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1131,
+     "text": "然后要修的话就加了那个就是缓存攻击力 缓存攻击力就导致没了红字 没了红字的话再修修补补"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1142,
+     "text": "就又一会有一会没的"
+    }
+   ],
+   "reason": "93:19 说「不出红字」，同场后面（第2段 18:22）改说「不容易出红字」，18:51–19:02 又说艾拉修补后红字「一会有一会没」。原卡写成一律不出。丰川祥子是PRTS全名。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_327:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》原版红字判定中，干员与敌人各有一个取值为 0 或 1 的强制红字开关；只有这两个开关同时打开时，才会触发强制红字。",
+     "to": "按最原版的红字规则，干员和敌人身上各有一个取值 0 或 1 的强制红字开关，两个都打开才会强制出红字。"
+    },
+    {
+     "field": "subject",
+     "from": "强制红字判定系统中的干员侧与敌人侧开关",
+     "to": "强制红字的两个开关"
+    },
+    {
+     "field": "condition",
+     "from": "干员和敌人的强制红字开关都打开（均为 1）",
+     "to": "最原版的红字规则（之后改版过多次）"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 5478,
+     "text": "嗯红字也改版过很多回啊 但是我还是会说最原版"
+    }
+   ],
+   "reason": "91:18 主播说明红字改版过很多次，讲的是最原版。原卡只写「原版」，容易被当成现行规则。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_330:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "伤判环节不存在乘区概念；伤判 Buff 不是属性，不参与四则运算，除同名 Buff 互斥情形外，各 Buff 效果相互独立、没有数值叠加一说。",
+     "to": "伤判没有乘区，也没有加算区间。伤判 Buff 不是属性，不做四则运算，各自独立结算，结果表现为逐个相乘，例如多个闪避，是把各自没闪掉的概率相乘。同名的可能只生效一个，有的同类只取最高。"
+    },
+    {
+     "field": "subject",
+     "from": "伤判环节中的 Buff（伤判效果）",
+     "to": "伤判 Buff 的叠加方式"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "同一次伤害上有多个伤判 Buff 时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6150,
+     "text": "但是如果是同名Buff的话 就会有相互之间只生效一个的问题"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6472,
+     "text": "它没有乘区 不存在加算区间 因而表现为独立城 比如闪避 每一个闪避都会是独立的乘算"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6579,
+     "text": "伤害是存在那个同类的取最高的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6517,
+     "text": "然后的话0.8的不被闪的概率"
+    }
+   ],
+   "reason": "「没有数值叠加」单看会以为多个效果不累计。107:52 说明是表现为独立相乘，102:30、109:39 是同名只生效一个、同类取最高的例外。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_330:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "伤判环节更注重 Buff 的叠加规则与优先级计算；Buff 结算同样满足先创建先结算的逻辑。",
+     "to": "伤判没有乘区概念，看的是Buff的叠加规则和优先级。优先级相同的Buff，先创建的先结算。"
+    },
+    {
+     "field": "subject",
+     "from": "伤判环节中的 Buff 结算",
+     "to": "伤判里Buff的结算顺序"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "同一次伤害上有多个伤判Buff时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6234,
+     "text": "但是在伤害环节的话 Buff自己的优先级就比较重要了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6386,
+     "text": "然后的话如果同优先级的话 看早晚创建的早晚"
+    }
+   ],
+   "reason": "先创建先结算只在优先级相同时才用（106:26），原卡漏了这个前提。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_332:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在四二出生自带的不死 Buff 与赫默在战斗中挂上的不死 Buff 优先级相同时，因四二的不死 Buff 创建更早，四二的不死 Buff 排在赫默的不死 Buff 之前。",
+     "to": "史尔特尔的不死是出生自带，淬羽赫默三技能的不死是战斗中才挂上。两者优先级相同时，史尔特尔的创建更早，排在前面。这个先后发生在血量结算环节，不在伤害结算环节。"
+    },
+    {
+     "field": "subject",
+     "from": "四二出生自带的不死 Buff 与赫默战斗中挂上的不死 Buff",
+     "to": "史尔特尔的不死与淬羽赫默三技能的不死"
+    },
+    {
+     "field": "condition",
+     "from": "两者优先级相同；四二的不死为出生自带；赫默的不死为战斗中挂上",
+     "to": "两个不死同时存在，且优先级相同时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7011,
+     "text": "我之前说那个不死的话 赫默没有办法在那个四二之前"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7025,
+     "text": "这句话没错呃 逻辑也是对的 但是问题是他不应该在这个环节讲 因为他不属于这个环节"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7046,
+     "text": "这两个Buff不是在伤害结算流程应用的boss boss是在血量结算环节应用的"
+    }
+   ],
+   "reason": "「四二」是史尔特尔；战斗中给人挂不死的是淬羽赫默三技能（PRTS），赫默是另一名干员。主播 116:51–117:26 补充说顺序没讲错，但这两个不死在血量结算环节生效。同优先级是主播「按理」说的，PRTS写淬羽赫默三技能生效优先级为-1000，可能并不相同。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_333:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "伤害判定环节中的各伤判彼此独立：系统依据同名叠加/不叠加规则、Buff优先级以及创建先后顺序确定判定顺序；伤判不存在预设的加算或乘算区间，其组合在数学上表现为相互独立的乘算结算。",
+     "to": "伤判没有乘区，也没有加算区间。结算顺序由同名是否叠加、优先级和创建先后决定；能同时生效的伤判各自独立，表现为独立相乘，例如多个闪避，是把各自没闪掉的概率相乘。同名不叠加或同类取最高的，只算生效的那一个。"
+    },
+    {
+     "field": "condition",
+     "from": "同一伤害判定流程中存在多个伤判Buff",
+     "to": "同一次伤害上有多个伤判Buff时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6150,
+     "text": "但是如果是同名Buff的话 就会有相互之间只生效一个的问题"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6579,
+     "text": "伤害是存在那个同类的取最高的 比如说萨米肉鸽就有那个减伤的取最高"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6517,
+     "text": "然后的话0.8的不被闪的概率"
+    }
+   ],
+   "reason": "独立相乘只适用于能同时生效的伤判。主播 102:30 说同名Buff可能只生效一个，109:39 说同类伤害效果有取最高的。主播口算五个20%闪避的数值有误（0.8的五次方约0.328），没有写入。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在伤害判定流程中，增伤与减伤效果原则上不存在加算区间，各增减伤效果按独立乘算结算。",
+     "to": "伤判里的增伤和减伤原则上没有加算，各自独立相乘。例外有两种：一是同类取最高，集成战略里有的主题减伤叠乘，有的取最高；二是集成战略有的藏品先在内部把数值加起来，再当成一个 Buff 挂上去，看起来像加算。"
+    },
+    {
+     "field": "subject",
+     "from": "伤害结算系统（增伤与减伤效果）",
+     "to": "增伤与减伤的叠加方式"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "多个增伤或减伤同时存在时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6579,
+     "text": "伤害是存在那个同类的取最高的 比如说萨米肉鸽就有那个减伤的取最高 我记得这每一代肉鸽都不一样"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6591,
+     "text": "有那个减伤叠成的肉鸽 也有减伤取最高的肉鸽 这个都是测出来的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6555,
+     "text": "肉鸽那个加算 只是因为他藏品自己内部处理了一下"
+    }
+   ],
+   "reason": "109:39 主播紧接着说有同类取最高的情况，而且每代集成战略不一样，原卡漏了。主播记得减伤取最高的是探索者的银凇止境，没查到直接佐证，不写进结论。109:15 特意强调的藏品内部加算也补上。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_334:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "集成战略（肉鸽）中出现的增伤/减伤加算，本质是同类藏品在内部数值求和预处理后作为一个统一Buff挂载，伤害结算层面藏品之间不存在加算机制。",
+     "to": "增伤和减伤本身不做加算。集成战略里看到的加算，是藏品先在内部把数值加起来，再当成一个 Buff 挂上去。各主题做法不同：有的减伤叠乘，有的减伤取最高。"
+    },
+    {
+     "field": "subject",
+     "from": "集成战略藏品增减伤结算机制",
+     "to": "集成战略藏品增伤、减伤的叠加方式"
+    },
+    {
+     "field": "condition",
+     "from": "集成战略模式下具有多个同类数值藏品生效时",
+     "to": "集成战略里有多个增伤或减伤藏品时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6579,
+     "text": "伤害是存在那个同类的取最高的 比如说萨米肉鸽就有那个减伤的取最高 我记得这每一代肉鸽都不一样"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6591,
+     "text": "有那个减伤叠成的肉鸽 也有减伤取最高的肉鸽"
+    }
+   ],
+   "reason": "原卡把「先相加再挂一个 Buff」写成集成战略的通则。109:39 紧接着说同类也有取最高、有叠乘的，每代不一样。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_335:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "伤害与减伤都在第三阶段（伤判环节）进行结算，所有减伤效果均属于伤判阶段的处理范畴。",
+     "to": "脆弱、法术脆弱这类增伤和各种减伤，都在第三阶段的伤害结算里处理，都属于伤判。"
+    },
+    {
+     "field": "subject",
+     "from": "伤害结算与减伤机制",
+     "to": "增伤与减伤的结算位置"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "计算脆弱等增伤或减伤时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6608,
+     "text": "我们有一个脆弱 比如说1.5吧 这是一个脆弱"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6624,
+     "text": "然后还有什么法术脆弱一点"
+    }
+   ],
+   "reason": "「伤害都在第三阶段」会和第二步算出初始伤害冲突。110:08–110:57 说的是脆弱、法术脆弱这类增伤和减伤在第三阶段算，改具体。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_336:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "格挡机制可以抵挡真实伤害，包括林雨霞天赋抵挡低于200点伤害的效果也能对真实伤害生效。",
+     "to": "有的格挡能挡真实伤害。林第一天赋的琉璃璧也能挡真实伤害。"
+    },
+    {
+     "field": "subject",
+     "from": "格挡机制（及林雨霞天赋伤害阈值格挡）",
+     "to": "格挡、林的琉璃璧对真实伤害的作用"
+    },
+    {
+     "field": "condition",
+     "from": "受到满足格挡条件的真实伤害时",
+     "to": "受到真实伤害时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "reason": "「抵挡低于200点伤害」是原卡自己加的，112:19 只说「这个200伤害也是可以挡真伤」。PRTS：干员名是林，第一天赋琉璃璧抵挡所有伤害，单次超过200点时破碎，不是低于200才挡。「这个格挡」是指着屏幕上某一个效果说的，不是所有格挡都行，PRTS 上闪击、可颂的格挡就限定了伤害类型，所以写「有的」。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_336:c03",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "真实伤害不跳过伤判流程，干员除仅限物理/法术的庇护类减伤外，若文本未限定伤害类型的全伤害减免效果可对真实伤害生效。",
+     "to": "真实伤害只跳过抗性结算，不跳过伤判，所以能被减伤。庇护只减物理和法术伤害；也有干员的减伤对真实伤害有效，主播用「伤害降低25%」的减伤演示，500点真实伤害没有打满500。"
+    },
+    {
+     "field": "subject",
+     "from": "真实伤害减伤机制",
+     "to": "干员减伤对真实伤害的作用"
+    },
+    {
+     "field": "condition",
+     "from": "减伤效果未限定物理/法术类型时",
+     "to": "减伤的作用范围包含真实伤害时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6746,
+     "text": "那么实际上干员也有针对真伤的减伤 干员不只有物理法术减伤"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6850,
+     "text": "500点真实伤害 那他只有500吗 这很明显是没有500的 这是因为减伤是可以生效的"
+    }
+   ],
+   "reason": "原卡写成文案没限定类型就能减真伤。主播实际是用一个「伤害降低25%」的减伤演示，500点真伤没打满（112:56–114:10）；38:03 也说过文案不可靠。25%减伤是哪名干员，字幕里听不出。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_337:c02",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "存在作用于伤害结算阶段的增伤或减伤效果时",
+     "to": "增伤或减伤对真实伤害有效时；庇护这类只减物理、法术伤害的不算"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6761,
+     "text": "对壁虎干员这里会有庇护 这种物理和法术的减伤"
+    }
+   ],
+   "reason": "条件漏了类型限制：庇护只减物理和法术伤害（112:41），减不了真伤。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_339:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "肉鸽藏品「存续」会使真实伤害获得×2.5的增伤倍率。",
+     "to": "集成战略藏品“文明的存续”让敌方单位受到的真实伤害变为2.5倍。"
+    },
+    {
+     "field": "subject",
+     "from": "肉鸽藏品「存续」",
+     "to": "集成战略藏品“文明的存续”"
+    },
+    {
+     "field": "condition",
+     "from": "持有肉鸽藏品「存续」时，作用于真实伤害",
+     "to": "集成战略中持有“文明的存续”，对敌方单位造成真实伤害时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 6911,
+     "text": "那个boss你本来是真伤 打他多少生命"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1CQtPz3Efy_p1_31532581954.txt",
+     "t": 6072,
+     "text": "哇文明的存续呐"
+    }
+   ],
+   "reason": "藏品全名是“文明的存续”（PRTS；另一场 101:12 也这样叫）。PRTS各主题效果均为所有敌方单位受到的真实伤害+150%，即2.5倍；主播 115:11 举的也是打首领，原卡没写只对敌人生效。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p1_42224124252:vod_wo_vod_b2_341:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "不死类Buff（如赫默、史尔特尔等锁血机制）的应用节点属于血量结算流程，而非伤害结算流程。",
+     "to": "史尔特尔第二天赋和淬羽赫默三技能的不死，都在血量结算环节生效，不在伤害结算环节：受伤后重设血量时，不让血量低于1。"
+    },
+    {
+     "field": "subject",
+     "from": "不死类Buff（锁血机制）",
+     "to": "史尔特尔与淬羽赫默的不死"
+    },
+    {
+     "field": "condition",
+     "from": "受到致死或扣血结算时",
+     "to": "受到伤害、需要重设血量时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "entity_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7011,
+     "text": "我之前说那个不死的话 赫默没有办法在那个四二之前"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7098,
+     "text": "这个就是不死不死的规定 就是在重设血量环节不能低于一"
+    }
+   ],
+   "reason": "主播说的「赫默」是淬羽赫默，不死来自三技能（PRTS），写成赫默会认错干员。史尔特尔的不死是第二天赋（PRTS）。环节归属按 117:26 的更正，原卡没错。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_342:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "持有不死状态时，单位血量可以低于1，前提是进入不死状态前其血量已低于1。",
+     "to": "持有不死时，血量也可能低于1。例如Mon3tr三技能期间靠不死剩1血，返回原位时血量按比例缩小，变成不足1（主播叫「零血」）；这时不死还在，再受到伤害就触发不死，血量变回1。"
+    },
+    {
+     "field": "subject",
+     "from": "持有不死状态的单位",
+     "to": "不死状态下的血量"
+    },
+    {
+     "field": "condition",
+     "from": "进入不死状态前血量已低于1",
+     "to": "血量在受伤重设之前，已经因为按比例换算等原因低于1时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 210,
+     "text": "为什么血量是零 因为在底下的时候不死是一"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 223,
+     "text": "然后按照比例回来的时候 他就因为比例的缩放 然后到零了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 245,
+     "text": "M3因其血量切换 所以会有一个低于一血的零血的时候"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 259,
+     "text": "当他受了一下伤害的时候 然后他就触发了不死 把自己变成一血了"
+    }
+   ],
+   "reason": "原卡把「最开始低于一」理解成获得不死之前。第2段 3:30–4:19 的演示里，不死已经生效、血量是1，回到原位按比例缩放才变成0。三技能是PRTS信息。4:05 说的是「低于一血的零血」，和库内 343:c01 一致，所以写不足1，不写0。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_344:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "不死状态并非全时段维持生命值不低于1，而是在伤害结算流程执行血量重设判定时生效，确保重设后的生命值不低于1。",
+     "to": "不死不是让血量在生效期间一直不低于1，而是在血量结算环节重设血量时，让血量不低于1。"
+    },
+    {
+     "field": "condition",
+     "from": "处于伤害结算流程的重设血量判定环节",
+     "to": "受到伤害、进入血量结算环节重设血量时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7046,
+     "text": "这两个Buff不是在伤害结算流程应用的boss boss是在血量结算环节应用的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p1_42224124252.txt",
+     "t": 7135,
+     "text": "不死不是让自己生效期间内血量最低为一 是在重设血量的时候最低为一"
+    }
+   ],
+   "reason": "「伤害结算流程」在同一场里又专指第三步，主播 117:26 已更正不死在血量结算环节生效，第2段 5:02 也称「血量结算环节」。改掉免得混淆。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_346:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "局内最终乘算属于Buff；死亡事件会清除单位身上的所有局内Buff，因此风滚草吐出弹道后自杀会丢掉全部局内加成。",
+     "to": "风滚草吐出弹道后自杀，死亡会清掉它身上的局内 Buff。弹道在它的死亡动画期间命中时，调用的是它当前的攻击力，只剩局外加成。如果命中时死亡动画已经结束、来源消失，弹道就改用发射时记录的攻击力，带着局内加成。"
+    },
+    {
+     "field": "subject",
+     "from": "风滚草（吐出弹道后自杀的单位）",
+     "to": "风滚草自杀后，弹道用哪个攻击力"
+    },
+    {
+     "field": "condition",
+     "from": "死亡事件触发并进入死亡状态机，弹道命中时调用来源攻击力",
+     "to": "风滚草吐出弹道并自杀，弹道随后才命中"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 621,
+     "text": "弹道在命中的时候会调用来源的攻击力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 651,
+     "text": "但是敌人已经清掉了自己身上的所有Buff 导致他丢掉了所有的局内加成"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 723,
+     "text": "那么弹道发现自己的来源已经没了 那他就会记录自己弹道的攻击力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 2385,
+     "text": "他会等敌人的死亡状态机彻底结束 然后这个弹道才命中 这种情况下的话 弹道就会使用自己记录的缓存的攻击力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV14VZCB1EJR_p1_36119907781.txt",
+     "t": 2399,
+     "text": "它记录的就是出膛那一刻的有Buff的数值"
+    }
+   ],
+   "reason": "原卡写「会丢掉全部局内加成」，漏了例外。11:49 到 12:03 说死亡动画过去、来源没了以后，弹道改用自己记录的攻击力；另一场（BV14VZCB1EJR_p1 39:45）讲清记录的是发射那一刻带 Buff 的数值。「风滚草」是主播的叫法，没查到官方名。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_347:c01",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "弹道命中目标且来源仍可被调用时",
+     "to": "来源还在（死亡动画期间也算），且弹道没有被设成使用缓存攻击力"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 651,
+     "text": "在这个状态期间 实际上敌人还是存在的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 723,
+     "text": "那么弹道发现自己的来源已经没了 那他就会记录自己弹道的攻击力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1016,
+     "text": "攻击力加成会实时调用来源的攻击力 除非已经明令缓存了"
+    }
+   ],
+   "reason": "漏了强制缓存这个例外（第2段 16:56）；来源死亡动画期间仍算在场，消失后才改用弹道记录的攻击力（10:51、12:03）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_348:c01",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "弹道在技能开启前发射且在技能开启后命中",
+     "to": "弹道在开启加攻技能前发射、开启后命中，且按命中时来源的攻击力结算，没有使用缓存攻击力"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1194,
+     "text": "如果他每个伤害都严格的卡死 就是缓存的话"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1208,
+     "text": "那么我们也就没有这个就是黑那种 卡离弦的操作技巧了对吧"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+     "t": 505,
+     "text": "不实时检测来源的攻击力 那就是吃不了离线"
+    }
+   ],
+   "reason": "还要弹道按命中时的攻击力结算。第2段 19:54–20:08 说伤害都卡死用缓存的话，就没有黑那种卡离弦的技巧；另一场 8:25 也说不实时检测就吃不了离弦。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_348:c02",
+   "changes": [
+    {
+     "field": "condition",
+     "from": "弹道在技能持续期间发射且在技能结束后命中",
+     "to": "弹道在加攻技能期间发射、技能结束后命中，且按命中时来源的攻击力结算，没有使用缓存攻击力"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1016,
+     "text": "攻击力加成会实时调用来源的攻击力 除非已经明令缓存了"
+    }
+   ],
+   "reason": "同正离弦：弹道用缓存攻击力时不会丢加成（第2段 16:56）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_349:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "结城理的最后一次治疗具有16帧前摇并会发射弹道，因而可以卡到离弦。",
+     "to": "结城理一技能的最后一下治疗有16帧前摇，之后发射弹道，所以可以卡出离弦。"
+    },
+    {
+     "field": "subject",
+     "from": "结城理的最后一次治疗",
+     "to": "结城理一技能最后一下治疗的离弦"
+    },
+    {
+     "field": "condition",
+     "from": "仅限结城理治疗动作的最后一次治疗；该次弹道存在离弦判定窗口",
+     "to": "结城理一技能在替身状态下把攻击改为治疗，最后一下治疗"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 834,
+     "text": "结城理最后一下奶是离弦吗"
+    }
+   ],
+   "reason": "原卡没写是哪个技能，条件也读不懂。主播没报技能号；PRTS中只有一技能是把普通攻击改为治疗，三技能是每秒治疗，所以按一技能写，属推断。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_350:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "结城理技能期间的离弦实测中，前12次命中每次造成355点伤害，最后一击为离弦弹道仅造成182点伤害，两者相差约1.95倍。",
+     "to": "结城理二技能的一次演示中，前12下每下355点伤害，最后一下离弦只有182点，相差约1.95倍。最后一下吃到了2.2倍的技能倍率，没有吃到1.95倍的攻击力加成。"
+    },
+    {
+     "field": "subject",
+     "from": "结城理技能（离弦机制）的伤害段",
+     "to": "结城理二技能最后一下离弦的伤害"
+    },
+    {
+     "field": "condition",
+     "from": "结城理在技能期间连续命中12次后，第13次由技能结束后仍在飞行的离弦弹道命中",
+     "to": "单次演示：攻击力827，二技能7级（倍率2.2）；第一天赋在替身状态下攻击力+95%（Y模组3级、不含潜能加成）；最后一下在加成消失后命中"
+    },
+    {
+     "field": "scope",
+     "from": "entity_mechanism",
+     "to": "instance"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 878,
+     "text": "技能的第13AH李弦"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 967,
+     "text": "182是什么 827乘以这个2.2"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 988,
+     "text": "他这里的话攻击力是1.95倍 355和182就是1.95倍 注意他是吃到了技能倍率 但是没有吃到这个攻击力加成的"
+    }
+   ],
+   "reason": "单次演示，原卡漏了技能和数值条件。第2段 14:38 说是「二级」「12技能」的第13下，听写不清；2.2倍对应PRTS二技能7级，1.95倍对应第一天赋+95%（Y模组3级、不含潜能加成）。827×2.2再打一折约为182，乘1.95约为355，对得上。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_350:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "结城理的离弦一击在技能结束后命中时，仍然吃到技能倍率，但没有吃到技能期间的1.95倍攻击力加成。",
+     "to": "结城理二技能的最后一下弹道，在替身状态的攻击力加成消失后才命中时，仍吃到技能倍率，但吃不到那份1.95倍的攻击力加成。"
+    },
+    {
+     "field": "subject",
+     "from": "结城理技能结束后的离弦弹道伤害结算",
+     "to": "结城理二技能最后一下离弦的结算"
+    },
+    {
+     "field": "condition",
+     "from": "弹道在技能期间发射、于技能结束（失去技能期攻击力加成）后才命中目标",
+     "to": "结城理二技能，弹道在加成消失前发射、消失后命中；1.95倍对应第一天赋攻击力+95%（Y模组3级、不含潜能加成）"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 878,
+     "text": "技能的第13AH李弦"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 967,
+     "text": "看见了吗 这里有下182的 182是什么 827乘以这个2.2"
+    }
+   ],
+   "reason": "原卡没写哪个技能，容易和前面说的最后一下治疗混淆。第2段 14:38–16:28 演示的是二技能（2.2倍，PRTS二技能7级）；1.95倍来自第一天赋的替身状态加攻（PRTS，Y模组3级、不含潜能加成）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_356:c02",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在常规伤害结算逻辑中，弹道中缓存的攻击力仅在弹道发射来源死亡后作为保底机制调用，或作为针对特定干员机制的专门修正，存活状态下的干员弹道伤害结算默认不调用该攻击力缓存。",
+     "to": "每个弹道都带着缓存的攻击力，只是日常不调用。来源死亡、死亡动画结束并消失后，才自然改用缓存，这是保底；另外，鹰角会给个别干员专门设成用缓存。"
+    },
+    {
+     "field": "condition",
+     "from": "弹道伤害结算时",
+     "to": "弹道命中、结算伤害时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 651,
+     "text": "在这个状态期间 实际上敌人还是存在的"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 709,
+     "text": "但是如果死亡状态机已经过去了超过一秒了"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 723,
+     "text": "那么弹道发现自己的来源已经没了 那他就会记录自己弹道的攻击力"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1151,
+     "text": "但是的话每个有弹道的干员发出去的弹道 都是存在着缓存的 只是日常不调用"
+    }
+   ],
+   "reason": "「来源死亡后」不够准：死亡动画期间来源还在，仍读来源当前攻击力；动画结束、来源消失后才用缓存（第2段 10:51–12:03）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_357:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "「失误机会」不在出怪流程之中，因此不会影响出怪。",
+     "to": "只有编进出怪波次设计里的东西才会影响出怪。没有编进去的装置不占用出怪流程，也不参与一帧一出怪，例如遗物中枢。"
+    },
+    {
+     "field": "subject",
+     "from": "失误机会（弹幕所问机制，逐字稿仅以该名词指称）",
+     "to": "不在出怪流程里的装置（如遗物中枢）"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "装置没有编进关卡的出怪波次设计时"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1811,
+     "text": "总之这些装置能站 真是因为他们一开始就在出怪波次设计里面 如果完全不在出怪波次设计里面 不会出现这种一帧一出怪的现象"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 1824,
+     "text": "也不会占用这种出怪流程"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2051,
+     "text": "所以遗物中枢不占出怪流程"
+    }
+   ],
+   "reason": "「失误机会」听写不清，可能是装置失修舞台雾机，无法确认，不写进结论。改用主播随后查配置得出的例子：遗物中枢不占出怪流程（第2段 32:00–34:11，先说占、后改口）。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_358:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在《明日方舟》的 waves 波次配置中，出怪时间按间隔时间累加定义；同一波次内若怪物数量大于 1，则后续怪物会按设置的间隔时间依次顺延生成。",
+     "to": "关卡波次配置里，出怪时间按间隔累加。同一条出怪动作（action）的数量大于1时，后面的怪按设置的间隔依次往后排，例如第9秒开始、间隔1秒、出8个，就排在第9到第16秒。"
+    },
+    {
+     "field": "subject",
+     "from": "waves 波次配置中的出怪时间",
+     "to": "关卡波次配置中单条出怪动作的时间"
+    },
+    {
+     "field": "condition",
+     "from": "同一波次内怪物数量大于 1 且设置间隔时间",
+     "to": "同一条出怪动作的数量大于1；只算配置里的排期，实际出怪可能被一帧一出怪卡住而推迟"
+    },
+    {
+     "field": "scope",
+     "from": "universal",
+     "to": "general_mechanism"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2343,
+     "text": "假设这一个action有八个怪"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2383,
+     "text": "本来的话他是第九秒出 然后间隔一 然后的话出八个 那么就是九十十一十二十三十四十五十六除"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2454,
+     "text": "是因为上一波怪什么时间出 是不是可以被卡住的 可以被一帧一出怪卡住"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2467,
+     "text": "可以因为各种理由卡住 从而导致整体迁移"
+    }
+   ],
+   "reason": "数量和间隔是同一条出怪动作（action）的参数，原卡写成了整个波次的怪物数量。第2段 39:03–39:43 有完整例子：第9秒开始、间隔1、出8个，排在9到16秒。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1xRho6DEAQ_p2_42226486217:vod_wo_vod_b2_359:c01",
+   "changes": [
+    {
+     "field": "claim",
+     "from": "在关卡 waves（波次）配置中，root index 代表出怪行进路线的编号索引，底层数据遵循从 0 开始计数的索引规则（如 0、1、2…）。",
+     "to": "关卡波次配置里，每条出怪动作（action）用 routeIndex 指定走哪条路线。路线编号从0开始，依次是0、1、2。"
+    },
+    {
+     "field": "subject",
+     "from": "关卡waves波次配置中的root index",
+     "to": "关卡波次配置中的 routeIndex"
+    },
+    {
+     "field": "condition",
+     "from": "universal",
+     "to": "查看关卡波次配置里的出怪路线时"
+    }
+   ],
+   "add_quotes": [
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2061,
+     "text": "对root index是给怪设point 设路线"
+    },
+    {
+     "transcript_file": "transcripts_txt/BV1xRho6DEAQ_p2_42226486217.txt",
+     "t": 2074,
+     "text": "这里的话就很明显 一个action会配置一个root index 然后配置一条root"
+    }
+   ],
+   "reason": "「root index」是 routeIndex 的听写错字（PRTS关卡数据里的字段名就是 routeIndex）。第2段 34:21–34:34 说明它给出怪动作指定路线。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_385:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_385:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_475:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_385:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第118组）：两张引的是主播念的同一句介绍「漩涡造成的物理伤害也会受到第一天赋的影响」，第1张还写了漩涡持续造成两种伤害。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_416:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_416:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第119组）：都是放逐舱带着周围数名地面敌人不断往前传送，第2张写明了是克莱门莎二技能放出的。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_533:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第120组）：轰炸范围、对象和伤害类型相同，第1张还写清了什么时候触发轰炸。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_465:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_465:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第121组）：消失条件相同，第2张写明了是克莱门莎二技能的放逐舱。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_475:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_385:c02",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_475:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_385:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第118组）：两张引的是主播念的同一句介绍「漩涡造成的物理伤害也会受到第一天赋的影响」，第1张还写了漩涡持续造成两种伤害。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_499:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_499:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_502:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_499:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第122组）：引文相同，都是攻击力140、伤害全是法术伤害。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_502:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_499:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_502:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p3_42516023078:vod_wo_vod_b2_499:c01",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（第122组）：引文相同，都是攻击力140、伤害全是法术伤害。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
+       "vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_658:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第123组）：都是说奎隆有传送免疫，靠传送推人的效果推不动，第1张写明了是哪种技能。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_533:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_533:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_436:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第120组）：轰炸范围、对象和伤害类型相同，第1张还写清了什么时候触发轰炸。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p1_42510257112:vod_wo_vod_b2_416:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第119组）：都是放逐舱带着周围数名地面敌人不断往前传送，第2张写明了是克莱门莎二技能放出的。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p2_42513075262:vod_wo_vod_b2_465:c01",
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_548:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（第121组）：消失条件相同，第2张写明了是克莱门莎二技能的放逐舱。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_658:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
+       "vod_expansion:vod_b2:BV1gpp46QEwe_p1_42591784930:vod_wo_vod_b2_658:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV1BCpw6cENH_p4_42517005027:vod_wo_vod_b2_532:c01",
+      "relation": "contains",
+      "extra": "想把奎隆推进坑里也不行"
+     }
+    }
+   ],
+   "reason": "重复标注（第123组）：都是说奎隆有传送免疫，靠传送推人的效果推不动，第1张写明了是哪种技能。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_709:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:其他-1-17#r2",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_709:c01"
+      ],
+      "best": "fc1:其他-1-17#r2",
+      "relation": "same"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N78）：都是把敌人的移动分成寻路、失衡、阻挡偏移、传送四类，第1张说明了分类依据是会影响坐标。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000552:c01",
+       "qq_expansion:w000555:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_724:c02",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N41）：都是撞墙时沿墙速度减去0.4倍朝墙速度。第2、3张的 vx、vy 字母正好相反，但各自写明了含义，并不矛盾。第3张方向和前提最清楚。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_745:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_749:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N45）：都是说连续型敌人从墙外撞墙进不去，前提是不在墙缝里。第1张前提齐全，还对照了离散型。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "fc1:位移-10-2#r7",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_735:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N67）：都是说当前距离从拉力弹道发射点量到敌人坐标，第2张写明了用途，也包括初始距离。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_745:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_745:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_749:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+      "relation": "contains",
+      "extra": "原因是撞过去会触发射线检测，提前停住"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N45）：都是说连续型敌人从墙外撞墙进不去，前提是不在墙缝里。第1张前提齐全，还对照了离散型。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_747:c02",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000937:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_747:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N42）：都是说离散型碰撞只在每个落点检测，第3张还对照了连续型，并写明哪些敌人用离散型。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_749:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_745:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_749:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p1_42630319587:vod_wo_vod_b2_729:c01",
+      "relation": "contains",
+      "extra": "原因是两个落点之间做射线检测"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N45）：都是说连续型敌人从墙外撞墙进不去，前提是不在墙缝里。第1张前提齐全，还对照了离散型。"
+  },
+  {
+   "id": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01",
+   "changes": [
+    {
+     "field": "duplicate",
+     "from": null,
+     "to": {
+      "ids": [
+       "qq_expansion:w000937:c01",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_747:c02",
+       "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01"
+      ],
+      "best": "vod_expansion:vod_b2:BV18BpG6LEtq_p2_42631758665:vod_wo_vod_b2_750:c01",
+      "relation": "contains"
+     }
+    }
+   ],
+   "reason": "重复标注（Codex 没判过的候选 N42）：都是说离散型碰撞只在每个落点检测，第3张还对照了连续型，并写明哪些敌人用离散型。"
+  }
+ ]
+}
