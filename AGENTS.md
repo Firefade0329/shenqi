@@ -156,11 +156,11 @@ shenqi/
 | 矛盾已定取舍的条目（`conflict`） | 19 |
 | 标了重复的条目（`duplicate`） | 201 |
 | 隔离（`curation/curated_staging.json`） | 6 |
-| 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
+| 黑话词表 `glossary.json` | 2099 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 215、确认无字幕 29 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 215 / 215 / 215 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `ba971597663a5275f5afd2e22c4e3576a72bf23fc669406b94d53a55679b72af` |
-| 同上（CRLF 工作区口径） | `2c5dceb8b90a264d5f0b72310b4ae10475b2278538511a257a62e2c9154dc1e7` |
+| `curated_high_quality.json` sha256（LF） | `e74281df04ef47fce866c32de17ec570683ea93980ea25052e819431416a602e` |
+| 同上（CRLF 工作区口径） | `788a593bcbf3c6a061952543b8bdee43c750abf7e4d3a23fb364e43f212a1b1a` |
 <!-- stats:end -->
 
 甄选层是当前可直接接 RAG 的规则层，使用时必须遵守以下口径，**不得复述为权威或已验证**：

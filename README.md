@@ -14,7 +14,7 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | `curated_high_quality.json` | **甄选知识库（<!-- stat:card_count -->3034<!-- /stat --> 条）**，每条含 `claim`/`subject`/`condition`/`category`/引文证据（逐字稿文件 + 秒数 / 已脱敏 QQ 窗口）/审核结论，可直接灌入向量库做 RAG。根目录这份是对外发布副本，规范源（所有构建/检索/校验脚本读写的）是 `kb_trial/curated_high_quality.json`，两者逐字节相同（`tools/validate_release.py` 在 CI 中校验） |
 | `transcripts_txt/` | 带 `[HH:MM:SS]` 时间戳的逐字稿（官方 AI 字幕消歧清洗版） |
 | `cleaned_subtitles/` | 消歧后的结构化字幕 JSON（保留毫秒时间戳） |
-| `glossary.json` | **黑话/实体消歧清单（<!-- stat:glossary_count -->2100<!-- /stat --> 条）**：正词 → 社区别名 + 英文别名 + ASR 讹写变体，<!-- stat:glossary_mechanic_def -->50<!-- /stat --> 条核心机制词带机制定义；由 `build_glossary.py` 从实体索引+词表+消歧规则确定性合成，RAG 同义词扩展直用 |
+| `glossary.json` | **黑话/实体消歧清单（<!-- stat:glossary_count -->2099<!-- /stat --> 条）**：正词 → 社区别名 + 英文别名 + ASR 讹写变体，<!-- stat:glossary_mechanic_def -->50<!-- /stat --> 条核心机制词带机制定义；由 `build_glossary.py` 从实体索引+词表+消歧规则确定性合成，RAG 同义词扩展直用 |
 | `entity_corrector.py` | 方舟机制黑话 × ASR 同音错字消歧规则库（帧/索敌/格判/干员别名…），本项目最稀缺资产 |
 | `qq_cards/` | 群聊提炼的知识卡片（draft 层，冲突以录播为准） |
 | `kb_trial/` | 知识库构建的中间层：甄选清单、审核决策、总览报告 |
@@ -77,11 +77,11 @@ Lapis\_\_\_，UID `592610`）的全部机制讲堂录播做系统归档：抓取
 | 矛盾已定取舍的条目（`conflict`） | 19 |
 | 标了重复的条目（`duplicate`） | 201 |
 | 隔离（`curation/curated_staging.json`） | 6 |
-| 黑话词表 `glossary.json` | 2100 条（`short_def` 76、`mechanic_def` 50） |
+| 黑话词表 `glossary.json` | 2099 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 215、确认无字幕 29 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 215 / 215 / 215 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `ba971597663a5275f5afd2e22c4e3576a72bf23fc669406b94d53a55679b72af` |
-| 同上（CRLF 工作区口径） | `2c5dceb8b90a264d5f0b72310b4ae10475b2278538511a257a62e2c9154dc1e7` |
+| `curated_high_quality.json` sha256（LF） | `e74281df04ef47fce866c32de17ec570683ea93980ea25052e819431416a602e` |
+| 同上（CRLF 工作区口径） | `788a593bcbf3c6a061952543b8bdee43c750abf7e4d3a23fb364e43f212a1b1a` |
 <!-- stats:end -->
 
 ## 许可（双协议）
