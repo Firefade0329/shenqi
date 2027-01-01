@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_013",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "d30df59614d9d2e21c6b01d06f07aefb4ddd4bd29200fb30844e4ec12cc89d50",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "费用条显示的是费用的剩余冷却，剩余0.966对齐为空、剩余0对齐为满，所以剩余冷却在1和0.966之间时都显示为空，过了一帧费用条看起来也可能不动",
+      "verdict": "reject",
+      "reason": "库内 qq_expansion:w000598:c01 已有相同结论：右端对齐0冷却、左端对齐29/30，剩余冷却大于29/30都显示为空费帧。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

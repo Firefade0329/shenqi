@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_034",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "076215aaf07f4437bc5e9448ae56f8e40c59a8a2a8563b89e5442d8bcdd4aa39",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "魔王兔的“攻击最后部署的我方单位”就是34号仇恨过滤器：对部署时间排序，选部署时间最大的单位",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_173:c02 已有相同结论（双王战阿米娅的「最后部署」指部署时间最大，用34号过滤器）；34号过滤器本身见 vod_wo_vod_b2_173:c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "同帧部署干员时，魔王兔（阿米娅）打先部署（先创建）的那个",
+      "verdict": "reject",
+      "reason": "库内 vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_173:c02 已有相同结论（同帧部署时打先部署的）。"
+    }
+  ],
+  "review_note": "0 条保留，2 条排除"
+}

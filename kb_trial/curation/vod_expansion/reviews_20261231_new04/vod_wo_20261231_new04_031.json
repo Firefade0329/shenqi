@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_031",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "42c8d92875ed3b40442e318d0409b4221f22da02b30e0f9202c6b2f23da9d233",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "所有仇恨排序中，数值相同的单位选先创建的，因为排序算法不会交换同值项",
+      "verdict": "reject",
+      "reason": "库内已有相同结论：fc1:索敌-12-5#r0、fc1:索敌-11-8#r1、vod_expansion:vod_b2:BV1L4ez6oEcc_p1_42058057471:vod_wo_vod_b2_169:c02（同值项不交换，保留创建顺序）。"
+    }
+  ],
+  "review_note": "0 条保留，1 条排除"
+}

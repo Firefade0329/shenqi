@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_016",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "418fbc1eca9425d41a18b5ad86c0421139defd7c9b70692cf117b822d7c9efaa",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塔露拉一技能选目标和伤害范围都按格子判定：只看敌人属于哪一格，不看碰撞箱，被阻挡但不属于那一格的敌人打不到。",
+      "subject": "塔露拉一技能「照霎白夜」",
+      "condition": "塔露拉用一技能攻击地面敌人时",
+      "scope": "entity_mechanism",
+      "category": "索敌",
+      "evidence": [
+        {
+          "text": "特效在这个他确实是看所属格",
+          "t_start": 5014,
+          "t_end": 5019
+        },
+        {
+          "text": "这个的话没有打 这个也不打阻挡 说明确实是对地块生效 而且的话这个距离的话已经可以推碰撞箱了",
+          "t_start": 5269,
+          "t_end": 5282
+        },
+        {
+          "text": "说明他确实是地块效果 一个攻索敌和攻击范围都是",
+          "t_start": 5282,
+          "t_end": 5292
+        },
+        {
+          "text": "都是走地块的",
+          "t_start": 5292,
+          "t_end": 5298
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "塔罗拉能活到这时候吗",
+          "t_start": 5253,
+          "t_end": 5269
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "打所属于某一格的单位 会不会建设到会不会 打到别的单",
+          "t_start": 5043,
+          "t_end": 5071
+        }
+      ],
+      "reason": "进游戏看实机得出。技能说明只写「对目标所在地块上的所有地面敌人」，没说归属怎么算，也没说被阻挡的敌人算不算。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "只看了少数几次出手。",
+        "主播没有说是几技能，一技能是推定：PRTS 页面里只有一技能「照霎白夜」写对目标所在地块造成伤害，二技能是范围伤害，三技能的簇火按碰撞判定。",
+        "三技能的簇火按碰撞判定，不按格子，见库内 20261227_new01_015:c01。",
+        "PRTS 页面（网页资料）一技能的说明是「对目标所在地块上的所有地面敌人造成」法术伤害。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留，0 条排除"
+}

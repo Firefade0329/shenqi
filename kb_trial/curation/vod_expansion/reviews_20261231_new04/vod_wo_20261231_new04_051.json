@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_051",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "e514c4d228262a92ca93ac95c28c7b2645d1dea434ba996622236a2ac2a3617c",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉二技能的回血按敌人血量的变化值判定，星熊也是一样",
+      "verdict": "pending",
+      "reason": "缺：上线后的实测。主播说「判定的是血量的变化值」，按后文指敌人实际掉的血（敌人剩余血量不够扣时，回血跟着变少），并说星熊也一样；但同场 25:49 到 26:44 又说可能会修，还听人说「修了」「如果星熊现在已经修了的话」，当时到底是哪种状态没有定。晚场只测了打 90 法抗单位的正常回血，没有测打死敌人的情况；PRTS 页面（网页资料）只写回复伤害量的 5%。库内没有星熊回血的条目。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 0 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

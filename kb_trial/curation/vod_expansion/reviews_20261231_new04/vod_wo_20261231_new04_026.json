@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_026",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "e50958af4779b1708ad889cbb6be03ead5958abdc504690d9a4370127b551652",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "冻河三技能的球优先传给技力比例最高的人",
+      "verdict": "reject",
+      "reason": "页面已给出：技能说明写明转移给「技力比例最高的另一名干员」，这里是口头回答弹幕，没有实测；原话已作为佐证并入 030/c01 和 032/c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "可充能且层数大于一的技能，技力比例可以大于100%",
+      "verdict": "reject",
+      "reason": "主播在 P2 14:45、15:46 实测后推翻：技力比例以总技力上限为100%，不会超过100%，见 032/c01。"
+    }
+  ],
+  "review_note": "0 条保留，2 条排除"
+}

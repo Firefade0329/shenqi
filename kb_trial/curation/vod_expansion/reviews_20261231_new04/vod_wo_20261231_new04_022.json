@@ -1,0 +1,56 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_022",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "9ff9c83b61d159fa9a5f2d8d39802fc0285702f1872983fa1f101299aae4b724",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塔露拉处于晕眩时，二技能不会触发，和普通技能一样。",
+      "subject": "塔露拉二技能",
+      "condition": "塔露拉已经被晕眩，晕眩期间又被打到",
+      "scope": "entity_mechanism",
+      "category": "技能特例",
+      "evidence": [
+        {
+          "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+          "t_start": 6210,
+          "t_end": 6225
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+          "t_start": 6151,
+          "t_end": 6176
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p2_43236066321",
+          "text": "因为眩晕状态机不能开技能规则就是这样的",
+          "t_start": 2156,
+          "t_end": 2174
+        }
+      ],
+      "reason": "主播讲“桥夹”克里夫克制塔露拉时明说；当天 P2 35:49–36:14 又在实测中确认了晕眩时触发不了。技能说明没有写。 改限制的写法。",
+      "limitations": [
+        "P1 这一段是口头说明，没有演示。",
+        "带晕眩的那一次攻击本身能不能触发，见同批 040/c01。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "local_id": "c02",
+      "topic": "由于同帧的结算顺序，大部分攻击带眩晕的敌人都算比较克制塔露拉二技能",
+      "verdict": "reject",
+      "reason": "原话只说「因为同帧的结算顺序」，没讲谁先谁后，机制不完整；P2 35:49 才说清是先出晕再出伤，由同批 040 收。剩下的是克制与否的评价。"
+    }
+  ],
+  "review_note": "1 条保留，1 条排除"
+}

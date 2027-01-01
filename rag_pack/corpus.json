@@ -1,6 +1,6 @@
 {
  "schema_version": "rag-corpus-1.0",
- "count": 3001,
+ "count": 3034,
  "documents": [
   {
    "id": "B010-event-order-exceptions#r0",
@@ -114828,6 +114828,2639 @@
       "time": "15:07",
       "t_start": 907,
       "transcript_file": "transcripts_txt/BV1FBxC64ER4_p4_43211820325.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_001:c01",
+   "text": "涉及对象：塔露拉二技能\n触发条件：只针对触发二技能的那一次伤害；用7-18的爱国者打刚部署的塔露拉实测\n机制：触发塔露拉二技能的那一次伤害，当次就按90%庇护减伤，但吃不到这次触发给的防御力加成：庇护先生效，再结算伤害，防御力在出伤之后才加上。",
+   "metadata": {
+    "claim": "触发塔露拉二技能的那一次伤害，当次就按90%庇护减伤，但吃不到这次触发给的防御力加成：庇护先生效，再结算伤害，防御力在出伤之后才加上。",
+    "subject": "塔露拉二技能",
+    "condition": "只针对触发二技能的那一次伤害；用7-18的爱国者打刚部署的塔露拉实测",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=527",
+    "quotes": [
+     {
+      "text": "先生效庇护再生效 伤害再生效 先生加防是在加防是在出生之后结算的 加房是在出伤之后结算的",
+      "time": "08:47",
+      "t_start": 527,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我在群里说那个庇护吃不到是纯抽象 但是加防吃不到还可以说得过去 他还真吃不到 加防",
+      "time": "09:08",
+      "t_start": 548,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护",
+      "time": "37:55",
+      "t_start": 2275,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "塔罗拉塔罗拉防御太高了",
+      "time": "01:58",
+      "t_start": 118,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "七杠18的爱国者",
+      "time": "07:56",
+      "t_start": 476,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "425防御从425~625",
+      "time": "06:45",
+      "t_start": 405,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "90庇护难道大抵有2300吗",
+      "time": "07:18",
+      "t_start": 438,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我是刚部署下去",
+      "time": "11:51",
+      "t_start": 711,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_002:c01",
+   "text": "涉及对象：塔露拉二技能的回血\n触发条件：反击命中一名法抗90的敌人；技能7级（反击倍率2.3倍）；敌人血量够扣\n机制：塔露拉二技能的回血量，按反击伤害扣掉敌人法抗之后的数值的5%算。",
+   "metadata": {
+    "claim": "塔露拉二技能的回血量，按反击伤害扣掉敌人法抗之后的数值的5%算。",
+    "subject": "塔露拉二技能的回血",
+    "condition": "反击命中一名法抗90的敌人；技能7级（反击倍率2.3倍）；敌人血量够扣",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=650",
+    "quotes": [
+     {
+      "text": "这个回血的话是打在一个90法抗的单位上的",
+      "time": "10:50",
+      "t_start": 650,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "2.3倍的法术伤害 再乘以0.1 再乘以0.05",
+      "time": "11:51",
+      "t_start": 711,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "2486这个数值加上22486没有问题",
+      "time": "12:12",
+      "t_start": 732,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "塔罗拉塔罗拉防御太高了",
+      "time": "01:58",
+      "t_start": 118,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "1299.48 这是攻击力",
+      "time": "11:33",
+      "t_start": 693,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "27回血了 27帧的时候进行回血 变成2486",
+      "time": "10:36",
+      "t_start": 636,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "2471没有问题",
+      "time": "10:27",
+      "t_start": 627,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "判定的是血量的变化值 判定的是血量的变化值",
+      "time": "06:33",
+      "t_start": 393,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_005:c01",
+   "text": "涉及对象：塔露拉二技能的庇护\n触发条件：敌人命中塔露拉并触发二技能\n机制：塔露拉二技能的庇护，从触发它的那次命中算第0帧：第0到第6帧保持90%，之后33帧线性衰减，每帧减少90%的1/33（约2.7个百分点），第38帧还剩一点，第39帧归零。",
+   "metadata": {
+    "claim": "塔露拉二技能的庇护，从触发它的那次命中算第0帧：第0到第6帧保持90%，之后33帧线性衰减，每帧减少90%的1/33（约2.7个百分点），第38帧还剩一点，第39帧归零。",
+    "subject": "塔露拉二技能的庇护",
+    "condition": "敌人命中塔露拉并触发二技能",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=2275",
+    "quotes": [
+     {
+      "text": "假设说是零帧受伤 然后零指到六帧期间都持续着90的庇护 此后33帧之内 此后33帧之内衰减到零 每一帧衰减9/33",
+      "time": "37:55",
+      "t_start": 2275,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一直到这个时候变成零 第39帧的时候变成零",
+      "time": "38:44",
+      "t_start": 2324,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这一帧是24 也就是38帧",
+      "time": "32:05",
+      "t_start": 1925,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "还有一点庇护 还有一点庇护",
+      "time": "32:45",
+      "t_start": 1965,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "塔罗拉塔罗拉防御太高了",
+      "time": "01:58",
+      "t_start": 118,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "零帧到六帧 命中那一帧到六帧 然后这些是这些帧数是保持0.9 后面的话每过一帧衰减1/33 到第39帧归零",
+      "time": "30:55",
+      "t_start": 1855,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就是说从0.2秒开始的话 咳就是持续33帧的线性衰减",
+      "time": "31:22",
+      "t_start": 1882,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "第一次这个时间还能维持着90的庇护",
+      "time": "12:56",
+      "t_start": 776,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这个时候的庇护 在81.7到81.8之间只过了三诊 是从受伤开始到现在的受伤开始到现在的九帧",
+      "time": "14:23",
+      "t_start": 863,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "公式应该是没有问题的",
+      "time": "37:45",
+      "t_start": 2265,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_006:c01",
+   "text": "涉及对象：塔露拉二技能\n触发条件：专精三，消耗7技力，每秒自然回复1点技力；消耗更多的等级，周期相应更长\n机制：塔露拉二技能触发后持续1.3秒，这段时间不回技力，实测技力回复推迟40帧；算技能周期时要把这段时间加进去，主播算出一个周期约8.3秒。",
+   "metadata": {
+    "claim": "塔露拉二技能触发后持续1.3秒，这段时间不回技力，实测技力回复推迟40帧；算技能周期时要把这段时间加进去，主播算出一个周期约8.3秒。",
+    "subject": "塔露拉二技能",
+    "condition": "专精三，消耗7技力，每秒自然回复1点技力；消耗更多的等级，周期相应更长",
+    "category": "技力",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=2386",
+    "quotes": [
+     {
+      "text": "本来应该在15帧回机里 现在在25帧回击里 意味着他的祖回是30呃 阻回是40 祖回是40 所以技能持续1.3秒没有问题",
+      "time": "39:46",
+      "t_start": 2386,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以他是8.3秒的 可以说是周期一吧",
+      "time": "40:02",
+      "t_start": 2402,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我这次塔罗拉部署是在",
+      "time": "39:11",
+      "t_start": 2351,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "15帧部署",
+      "time": "39:16",
+      "t_start": 2356,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以说的话你看黄条黄条没了 就是他庇护没了这样的一种表现",
+      "time": "32:33",
+      "t_start": 1953,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_007:c01",
+   "text": "涉及对象：塔露拉二技能的回血\n触发条件：帧号读自费用条；反击打的是爱国者\n机制：塔露拉二技能从被命中触发到自身回血，隔5帧：第22帧被命中，第27帧回血。",
+   "metadata": {
+    "claim": "塔露拉二技能从被命中触发到自身回血，隔5帧：第22帧被命中，第27帧回血。",
+    "subject": "塔露拉二技能的回血",
+    "condition": "帧号读自费用条；反击打的是爱国者",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=2430",
+    "quotes": [
+     {
+      "text": "在27的时候进行了一次回血 意味着他的回血只需要五帧 出伤回血只需要五帧",
+      "time": "40:30",
+      "t_start": 2430,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "22帧 2680 22帧 2680",
+      "time": "06:32",
+      "t_start": 392,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "第一次是22 第二次是24",
+      "time": "09:42",
+      "t_start": 582,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "27回血了 27帧的时候进行回血 变成2486",
+      "time": "10:36",
+      "t_start": 636,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "塔罗拉塔罗拉防御太高了",
+      "time": "01:58",
+      "t_start": 118,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "七杠18的爱国者",
+      "time": "07:56",
+      "t_start": 476,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c01",
+   "text": "涉及对象：塔露拉二技能\n触发条件：塔露拉被源石祭坛的伤害打到并触发二技能\n机制：塔露拉二技能可以反击源石祭坛。",
+   "metadata": {
+    "claim": "塔露拉二技能可以反击源石祭坛。",
+    "subject": "塔露拉二技能",
+    "condition": "塔露拉被源石祭坛的伤害打到并触发二技能",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=2564",
+    "quotes": [
+     {
+      "text": "反击原石祭坛 源氏祭坛虽然确实有来源 但是这也可以的吗",
+      "time": "42:44",
+      "t_start": 2564,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "早说可以反击原石祭坛的话",
+      "time": "43:08",
+      "t_start": 2588,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那我刚才就可以直接用原始积谈做了",
+      "time": "43:16",
+      "t_start": 2596,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_008:c02",
+   "text": "涉及对象：塔露拉二技能的反击\n触发条件：隐匿的敌人打到塔露拉并触发二技能\n机制：塔露拉二技能的反击可以打到隐匿的敌人。",
+   "metadata": {
+    "claim": "塔露拉二技能的反击可以打到隐匿的敌人。",
+    "subject": "塔露拉二技能的反击",
+    "condition": "隐匿的敌人打到塔露拉并触发二技能",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=2572",
+    "quotes": [
+     {
+      "text": "说起来打隐匿这个东西要看一下",
+      "time": "42:52",
+      "t_start": 2572,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他都可以打印滴",
+      "time": "43:32",
+      "t_start": 2612,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "真的可以打赢你",
+      "time": "43:38",
+      "t_start": 2618,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他这个技能二技能的持续是1.3秒 所以他的意思就是0.2秒的这个庇护持续",
+      "time": "32:12",
+      "t_start": 1932,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_009:c01",
+   "text": "涉及对象：冻河二技能的选人\n触发条件：场上有几名可选的干员，嘲讽不同\n机制：冻河二技能选人不看嘲讽。",
+   "metadata": {
+    "claim": "冻河二技能选人不看嘲讽。",
+    "subject": "冻河二技能的选人",
+    "condition": "场上有几名可选的干员，嘲讽不同",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=3017",
+    "quotes": [
+     {
+      "text": "不看嘲讽",
+      "time": "50:17",
+      "t_start": 3017,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他很明显不看嘲讽 但是",
+      "time": "51:25",
+      "t_start": 3085,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+      "time": "44:18",
+      "t_start": 2658,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "先从简单的来吧 第一个问题看不看嘲讽",
+      "time": "45:35",
+      "t_start": 2735,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "看下嘲讽",
+      "time": "49:26",
+      "t_start": 2966,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不再看同帧 看下分开",
+      "time": "50:48",
+      "t_start": 3048,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_010:c01",
+   "text": "涉及对象：塔露拉二技能\n触发条件：伤害来自弩炮台\n机制：塔露拉被弩炮台打到时，二技能会触发，但打不到弩炮台，没有反击伤害。",
+   "metadata": {
+    "claim": "塔露拉被弩炮台打到时，二技能会触发，但打不到弩炮台，没有反击伤害。",
+    "subject": "塔露拉二技能",
+    "condition": "伤害来自弩炮台",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=3864",
+    "quotes": [
+     {
+      "text": "是不是这种他触发了 但是没有任何反应",
+      "time": "01:04:24",
+      "t_start": 3864,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就是这种就是这种 他触发了 但是没有任何反应",
+      "time": "01:04:35",
+      "t_start": 3875,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "充能用了 但是没有回血和伤害",
+      "time": "01:01:11",
+      "t_start": 3671,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是索敌不到那个它的来源对吧",
+      "time": "01:00:35",
+      "t_start": 3635,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "弩炮台看下这种",
+      "time": "01:02:13",
+      "t_start": 3733,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "弩炮台在哪",
+      "time": "01:03:28",
+      "t_start": 3808,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塔二触发没有效果 是因为无来源伤害吧",
+      "time": "57:28",
+      "t_start": 3448,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那应该就是这种一个有来源 但是来源不可选中的伤害",
+      "time": "01:06:46",
+      "t_start": 4006,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他只是没去没去炸人",
+      "time": "51:34",
+      "t_start": 3094,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他们虽然是有来源的 但是是不可选中的",
+      "time": "50:54",
+      "t_start": 3054,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_012:c01",
+   "text": "涉及对象：部署费用的自然回复\n触发条件：费用未满；默认回费速度，一费对应1冷却\n机制：部署费用自然回复时，剩余冷却走到判定线以下就回1费，并在剩余冷却上加1，不是把它重置为1。",
+   "metadata": {
+    "claim": "部署费用自然回复时，剩余冷却走到判定线以下就回1费，并在剩余冷却上加1，不是把它重置为1。",
+    "subject": "部署费用的自然回复",
+    "condition": "费用未满；默认回费速度，一费对应1冷却",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=4518",
+    "quotes": [
+     {
+      "text": "就会兑换一费用 并且把剩余的冷却加一 把剩余的冷却加一 继续转 是加一 不是更新为一 是加一 不是更新为一",
+      "time": "01:15:18",
+      "t_start": 4518,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他判定剩余冷却小于十的五次方则加一 然后并且回一费",
+      "time": "01:15:38",
+      "t_start": 4538,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "总结来讲就是费用条有一的冷却 每帧衰减这个数值",
+      "time": "01:15:10",
+      "t_start": 4510,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "比如说费用满了 费用满了之后",
+      "time": "01:19:51",
+      "t_start": 4791,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "你重新下去干员 他就会重新开始跑冷却",
+      "time": "01:20:03",
+      "t_start": 4803,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_014:c01",
+   "text": "涉及对象：费用条的满费帧\n触发条件：默认回费速度，一费的30帧按第0到第29帧编号；中途没有回满；「前十费」数的是冷却开始计时后回出来的费，不是面板上的费用数；费用回满后重新回费的前十秒也一样\n机制：费用冷却从头开始连续回费时，前十费的费用条看不到满费帧（第29帧）：到这一帧剩余冷却已低于判定线，当帧就回费，费用条显示成几乎全空；十费之后，这一帧的剩余冷却略高于判定线，不能回费，才看得到几乎全满的费用条。",
+   "metadata": {
+    "claim": "费用冷却从头开始连续回费时，前十费的费用条看不到满费帧（第29帧）：到这一帧剩余冷却已低于判定线，当帧就回费，费用条显示成几乎全空；十费之后，这一帧的剩余冷却略高于判定线，不能回费，才看得到几乎全满的费用条。",
+    "subject": "费用条的满费帧",
+    "condition": "默认回费速度，一费的30帧按第0到第29帧编号；中途没有回满；「前十费」数的是冷却开始计时后回出来的费，不是面板上的费用数；费用回满后重新回费的前十秒也一样",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=4561",
+    "quotes": [
+     {
+      "text": "所以我们按照0~29定义法 在那个前十费是不存在第29帧的",
+      "time": "01:16:01",
+      "t_start": 4561,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "下一帧应该是一个很满很满的费用条 但是的话如果是在前十费的话 这里就会提前过费",
+      "time": "01:16:37",
+      "t_start": 4597,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后导致这一帧看不见 这一帧被显示为一个极空的帧",
+      "time": "01:16:51",
+      "t_start": 4611,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在十费过后的话 这一帧的冷却是一个1×10的五次方 略大于这个数值 无限接近于零的数值 但是在十费之前的话 他会判定说",
+      "time": "01:17:12",
+      "t_start": 4632,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在这里的话他才判定为不允许过阵",
+      "time": "01:14:17",
+      "t_start": 4457,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这里是一个小于十的五次方的数值 然后的话应该过费",
+      "time": "01:17:22",
+      "t_start": 4642,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "前十费或者是满费之后的十秒 他的费用条是嗯 他的费用条显示是不全的",
+      "time": "01:08:31",
+      "t_start": 4111,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "他的剩余冷却就会高于十的五",
+      "time": "01:14:07",
+      "t_start": 4447,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这里是300帧对吧 300帧累加到多少",
+      "time": "01:18:20",
+      "t_start": 4700,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我们称为28帧 但是实际上下一帧是不存在的 下一帧会直接过废 那会直接过费 这是前十费的数据精度问题",
+      "time": "02:56:53",
+      "t_start": 10613,
+      "transcript_file": "transcripts_txt/BV1dVcbzFEdd_p1_35992570681.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_015:c02",
+   "text": "涉及对象：部署费用的自然回复\n触发条件：默认回费速度，一费30帧；费用曾经回满，部署干员后重新开始回费，并连续回满十费以上\n机制：费用回满后再部署干员，费用冷却会从头开始跑，“第10费到第11费之间多等一帧、共31帧”的现象会再出现一次，费数从重新开始回费时数起。",
+   "metadata": {
+    "claim": "费用回满后再部署干员，费用冷却会从头开始跑，“第10费到第11费之间多等一帧、共31帧”的现象会再出现一次，费数从重新开始回费时数起。",
+    "subject": "部署费用的自然回复",
+    "condition": "默认回费速度，一费30帧；费用曾经回满，部署干员后重新开始回费，并连续回满十费以上",
+    "category": "帧时序",
+    "scope": "universal",
+    "scope_zh": "通用",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=4791",
+    "quotes": [
+     {
+      "text": "所以的话当这个冷却真正开始清零的时候 就会重新触发这个现象 比如说费用满了 费用满了之后",
+      "time": "01:19:51",
+      "t_start": 4791,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "你重新下去干员 他就会重新开始跑冷却",
+      "time": "01:20:03",
+      "t_start": 4803,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "导致10~11S之间会那个额外多一帧",
+      "time": "01:18:05",
+      "t_start": 4685,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这两肺之间的间隔就是31帧 10~11S之间间隔是31帧",
+      "time": "01:19:35",
+      "t_start": 4775,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "前十费或者是满费之后的十秒",
+      "time": "01:08:31",
+      "t_start": 4111,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "前十费或者是满费之后的十秒 他的费用条是嗯",
+      "time": "01:08:31",
+      "t_start": 4111,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是0~29帧 一共30帧",
+      "time": "01:12:32",
+      "t_start": 4352,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "会再来一遍 因为满费之后冷却清空了",
+      "time": "16:49",
+      "t_start": 1009,
+      "transcript_file": "transcripts_txt/BV1TomVBBEK1_p2_34675362379.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_016:c01",
+   "text": "涉及对象：塔露拉一技能「照霎白夜」\n触发条件：塔露拉用一技能攻击地面敌人时\n机制：塔露拉一技能选目标和伤害范围都按格子判定：只看敌人属于哪一格，不看碰撞箱，被阻挡但不属于那一格的敌人打不到。",
+   "metadata": {
+    "claim": "塔露拉一技能选目标和伤害范围都按格子判定：只看敌人属于哪一格，不看碰撞箱，被阻挡但不属于那一格的敌人打不到。",
+    "subject": "塔露拉一技能「照霎白夜」",
+    "condition": "塔露拉用一技能攻击地面敌人时",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=5014",
+    "quotes": [
+     {
+      "text": "特效在这个他确实是看所属格",
+      "time": "01:23:34",
+      "t_start": 5014,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个的话没有打 这个也不打阻挡 说明确实是对地块生效 而且的话这个距离的话已经可以推碰撞箱了",
+      "time": "01:27:49",
+      "t_start": 5269,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "说明他确实是地块效果 一个攻索敌和攻击范围都是",
+      "time": "01:28:02",
+      "t_start": 5282,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "都是走地块的",
+      "time": "01:28:12",
+      "t_start": 5292,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "塔罗拉能活到这时候吗",
+      "time": "01:27:33",
+      "t_start": 5253,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "打所属于某一格的单位 会不会建设到会不会 打到别的单",
+      "time": "01:24:03",
+      "t_start": 5043,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_018:c02",
+   "text": "涉及对象：塔露拉二技能的攻防加成层数\n触发条件：塔露拉前后两次被命中正好隔五秒零一帧（从命中算到命中）；间隔短于五秒零一帧时能叠上去，正好五秒也能叠，前摇波动会造成这种情况\n机制：攻击间隔五秒的敌人，实际每五秒零一帧才命中一次，塔露拉二技能会先掉一层、马上又叠回一层，攻击力不增不减，所以层数叠不上去。",
+   "metadata": {
+    "claim": "攻击间隔五秒的敌人，实际每五秒零一帧才命中一次，塔露拉二技能会先掉一层、马上又叠回一层，攻击力不增不减，所以层数叠不上去。",
+    "subject": "塔露拉二技能的攻防加成层数",
+    "condition": "塔露拉前后两次被命中正好隔五秒零一帧（从命中算到命中）；间隔短于五秒零一帧时能叠上去，正好五秒也能叠，前摇波动会造成这种情况",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=5981",
+    "quotes": [
+     {
+      "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+      "time": "01:39:41",
+      "t_start": 5981,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "导致攻击力不增不减",
+      "time": "01:39:52",
+      "t_start": 5992,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以说他打不了常规的五攻击间隔的怪 因为五攻击间的格格的怪都是五秒零一帧",
+      "time": "01:40:02",
+      "t_start": 6002,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+      "time": "01:33:46",
+      "t_start": 5626,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "浮士德不是攻击间隔五吗",
+      "time": "01:37:09",
+      "t_start": 5829,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "整五秒间隔命中的话 他是可以叠起来攻 叠起来的",
+      "time": "01:38:24",
+      "t_start": 5904,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在",
+      "time": "01:42:00",
+      "t_start": 6120,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+      "time": "01:42:31",
+      "t_start": 6151,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+      "time": "01:42:00",
+      "t_start": 6120,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_019:c01",
+   "text": "涉及对象：塔露拉二技能的攻击力加成\n触发条件：敌人命中塔露拉并触发二技能\n机制：塔露拉二技能的攻击力加成，在敌人命中扣血、触发技能的同一帧就加上。",
+   "metadata": {
+    "claim": "塔露拉二技能的攻击力加成，在敌人命中扣血、触发技能的同一帧就加上。",
+    "subject": "塔露拉二技能的攻击力加成",
+    "condition": "敌人命中塔露拉并触发二技能",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=5863",
+    "quotes": [
+     {
+      "text": "命中帧就应该加攻",
+      "time": "01:37:43",
+      "t_start": 5863,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "命中扣血帧就应该加攻",
+      "time": "01:37:46",
+      "t_start": 5866,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "意味着他在同帧的时候迅速的升了一层 并且降了一层 这才是没有变化的理由",
+      "time": "01:36:21",
+      "t_start": 5781,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+      "time": "01:33:46",
+      "t_start": 5626,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "哦命中童帧是不加攻防",
+      "time": "01:35:40",
+      "t_start": 5740,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+      "time": "01:42:31",
+      "t_start": 6151,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_020:c01",
+   "text": "涉及对象：塔露拉二技能的攻防加成层数\n触发条件：敌人攻击间隔为五秒；间隔从命中算到命中；间隔为五秒零一帧时只掉一层再叠回一层，层数不变\n机制：攻击间隔五秒的敌人，如果前摇波动让某次实际命中间隔短于五秒零一帧，也能让塔露拉二技能多叠一层；叠上去之后不会轻易掉下来，直到技力用完。",
+   "metadata": {
+    "claim": "攻击间隔五秒的敌人，如果前摇波动让某次实际命中间隔短于五秒零一帧，也能让塔露拉二技能多叠一层；叠上去之后不会轻易掉下来，直到技力用完。",
+    "subject": "塔露拉二技能的攻防加成层数",
+    "condition": "敌人攻击间隔为五秒；间隔从命中算到命中；间隔为五秒零一帧时只掉一层再叠回一层，层数不变",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=6120",
+    "quotes": [
+     {
+      "text": "五攻击间隔的怪原则上来讲叠不上去 但是因为前摇波动的存在 只要当他打出来 真正的五攻击间隔小于五秒一帧的时候 那也就可以叠上去",
+      "time": "01:42:00",
+      "t_start": 6120,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "一旦叠上去的话 他也不会轻易降下来",
+      "time": "01:42:14",
+      "t_start": 6134,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "嗯直到自己技力消耗完",
+      "time": "01:42:20",
+      "t_start": 6140,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就像刚才塔露拉面对一个五攻击间隔的怪 还是叠到了大概三四层的样子",
+      "time": "01:42:31",
+      "t_start": 6151,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+      "time": "01:33:46",
+      "t_start": 5626,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "果然如果五秒用一帧间隔的话 它就会迅速的掉层 并且再叠层",
+      "time": "01:39:41",
+      "t_start": 5981,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_022:c01",
+   "text": "涉及对象：塔露拉二技能\n触发条件：塔露拉已经被晕眩，晕眩期间又被打到\n机制：塔露拉处于晕眩时，二技能不会触发，和普通技能一样。",
+   "metadata": {
+    "claim": "塔露拉处于晕眩时，二技能不会触发，和普通技能一样。",
+    "subject": "塔露拉二技能",
+    "condition": "塔露拉已经被晕眩，晕眩期间又被打到",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=6210",
+    "quotes": [
+     {
+      "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+      "time": "01:43:30",
+      "t_start": 6210,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+      "time": "01:42:31",
+      "t_start": 6151,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "因为眩晕状态机不能开技能规则就是这样的",
+      "time": "35:56",
+      "t_start": 2156,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c01",
+   "text": "涉及对象：塔露拉三技能的簇火\n触发条件：身后指部署朝向的反方向；离地图边缘正好11格时两种算法位置相同\n机制：塔露拉三技能的簇火从塔露拉身后出现：身后到地图边缘不超过11格时从地图边缘出，超过11格时从身后第11格出；往前最远飞到地图边缘外五格。",
+   "metadata": {
+    "claim": "塔露拉三技能的簇火从塔露拉身后出现：身后到地图边缘不超过11格时从地图边缘出，超过11格时从身后第11格出；往前最远飞到地图边缘外五格。",
+    "subject": "塔露拉三技能的簇火",
+    "condition": "身后指部署朝向的反方向；离地图边缘正好11格时两种算法位置相同",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=6317",
+    "quotes": [
+     {
+      "text": "上限是地图边缘 再往外走五格 下限的话是地图边缘或者是塔罗拉身后11格",
+      "time": "01:45:17",
+      "t_start": 6317,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "按哪个近算哪个 比如说如果塔露拉身后就是地图边缘的话 那就直接从地图边缘出",
+      "time": "01:45:29",
+      "t_start": 6329,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那就火就从塔罗拉身后11格出 所以的话他不是保证坐标零出",
+      "time": "01:45:41",
+      "t_start": 6341,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "优先在地图边缘 假设说地图边缘超过了11格的话 那就是自己身后11格进行一个保底",
+      "time": "01:02:16",
+      "t_start": 3736,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_023:c02",
+   "text": "涉及对象：塔露拉三技能的第一波簇火\n触发条件：最远的情况，即簇火从塔露拉身后第11格出现；离地图边缘更近时更早到\n机制：塔露拉开三技能后，第一波簇火最晚约五秒就会飞到塔露拉所在的位置。",
+   "metadata": {
+    "claim": "塔露拉开三技能后，第一波簇火最晚约五秒就会飞到塔露拉所在的位置。",
+    "subject": "塔露拉三技能的第一波簇火",
+    "condition": "最远的情况，即簇火从塔露拉身后第11格出现；离地图边缘更近时更早到",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=6357",
+    "quotes": [
+     {
+      "text": "最极限的情况下的话 开技能之后五秒钟 这个第一波火球一定会飞到塔罗拉头上的",
+      "time": "01:45:57",
+      "t_start": 6357,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就火就从塔罗拉身后11格出",
+      "time": "01:45:41",
+      "t_start": 6341,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "火雨2.3的移速",
+      "time": "18:35",
+      "t_start": 1115,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p1_43234361528:vod_wo_20261231_new04_024:c01",
+   "text": "涉及对象：塔露拉三技能的簇火\n触发条件：未进入过载\n机制：塔露拉三技能未过载时，每波簇火的间隔固定是80帧，技能说明写的2.67秒只是约数。",
+   "metadata": {
+    "claim": "塔露拉三技能未过载时，每波簇火的间隔固定是80帧，技能说明写的2.67秒只是约数。",
+    "subject": "塔露拉三技能的簇火",
+    "condition": "未进入过载",
+    "category": "帧时序",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=1&t=6420",
+    "quotes": [
+     {
+      "text": "这个帧数之前看过是准确的80帧 但是从到过载那一波是不是60帧就没有看过",
+      "time": "01:47:00",
+      "t_start": 6420,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这个2.67秒真真是文案",
+      "time": "01:46:18",
+      "t_start": 6378,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有什么问题 这个整间隔",
+      "time": "01:48:57",
+      "t_start": 6537,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "两帧的时候火球出生",
+      "time": "01:47:42",
+      "t_start": 6462,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "再过一秒两秒 两帧",
+      "time": "01:48:12",
+      "t_start": 6492,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_028:c01",
+   "text": "涉及对象：冻河三技能开启时的施加\n触发条件：只指冻河开技能时的施加，不指效果触发后转给下一名干员；候选干员都在冻河攻击范围内\n机制：冻河开三技能时，由冻河自己把触发型效果给出去的那一次，选部署时间最大（最晚部署）的干员，不看嘲讽；同帧部署时选先创建的。",
+   "metadata": {
+    "claim": "冻河开三技能时，由冻河自己把触发型效果给出去的那一次，选部署时间最大（最晚部署）的干员，不看嘲讽；同帧部署时选先创建的。",
+    "subject": "冻河三技能开启时的施加",
+    "condition": "只指冻河开技能时的施加，不指效果触发后转给下一名干员；候选干员都在冻河攻击范围内",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=68",
+    "quotes": [
+     {
+      "text": "就是伊桑他不看嘲讽 看的就是赋予这个行为",
+      "time": "01:08",
+      "t_start": 68,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "赋予这个行为看的就是仇恨呃 就是时间排序 时间排序 选择时间最大 同时间是同值 相同值项的话 选择先创建的单位",
+      "time": "01:19",
+      "t_start": 79,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "首先这里不是传递 这里是赋予 赋予和传递是两个行为",
+      "time": "00:00",
+      "t_start": 0,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+      "time": "01:50:23",
+      "t_start": 6623,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "转移和开技能的赋予未必是同一个逻辑",
+      "time": "01:55:33",
+      "t_start": 6933,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是部署时间最大 34号仇恨过滤器和二技能是一样的",
+      "time": "01:58:04",
+      "t_start": 7084,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "优先选择后部署 同帧部署是同时间同时间选择先创建",
+      "time": "01:58:29",
+      "t_start": 7109,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是三技能额范围内另一名干员",
+      "time": "25:26",
+      "t_start": 1526,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_030:c01",
+   "text": "涉及对象：冻河三技能触发后的转移\n触发条件：候选干员技力比例相同；比例不同时先给比例最高的；候选干员都在冻河攻击范围内\n机制：冻河三技能的效果触发后转给下一名干员时，如果几名干员技力比例相同，给部署时间最大（最晚部署）的；同帧部署时给先创建的。和仇恨高低无关。",
+   "metadata": {
+    "claim": "冻河三技能的效果触发后转给下一名干员时，如果几名干员技力比例相同，给部署时间最大（最晚部署）的；同帧部署时给先创建的。和仇恨高低无关。",
+    "subject": "冻河三技能触发后的转移",
+    "condition": "候选干员技力比例相同；比例不同时先给比例最高的；候选干员都在冻河攻击范围内",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=415",
+    "quotes": [
+     {
+      "text": "他是给部署时间最晚的单位 同帧给的是迷途 同帧是同时间",
+      "time": "06:55",
+      "t_start": 415,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "时间相同的话 按照原始序创建序 创建序的话 同帧更早的那个就是迷途",
+      "time": "07:41",
+      "t_start": 461,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "晚了几帧的话就会改人 说明的话是那个说明就是时间 因为现在同帧的话也是后部署的仇恨更高 所以不可能是仇恨",
+      "time": "07:56",
+      "t_start": 476,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "大概明白这个技能的逻辑了 虽然我不太明白他的仇恨过滤器怎么写的 为什么可以同时用两套排序",
+      "time": "18:23",
+      "t_start": 1103,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+      "time": "13:50",
+      "t_start": 830,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "给杏仁 然后再交换一下同帧的顺序",
+      "time": "14:34",
+      "t_start": 874,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这边测完了测传递",
+      "time": "02:01",
+      "t_start": 121,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+      "time": "01:50:23",
+      "t_start": 6623,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "先部署迷途后部署尘",
+      "time": "04:09",
+      "t_start": 249,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "还需要证明一下记利比例的问题",
+      "time": "08:13",
+      "t_start": 493,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "这是三技能额范围内另一名干员",
+      "time": "25:26",
+      "t_start": 1526,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_032:c01",
+   "text": "涉及对象：冻河三技能转移时比较的技力比例\n触发条件：效果触发后转给技力比例最高的另一名干员时；目标带可多次充能的技能\n机制：冻河三技能的效果转移时比较的技力比例，以目标的总技力上限为100%，不按单次技能的消耗算：可充能两次和可充能三次的干员都充满时，比例相同。",
+   "metadata": {
+    "claim": "冻河三技能的效果转移时比较的技力比例，以目标的总技力上限为100%，不按单次技能的消耗算：可充能两次和可充能三次的干员都充满时，比例相同。",
+    "subject": "冻河三技能转移时比较的技力比例",
+    "condition": "效果触发后转给技力比例最高的另一名干员时；目标带可多次充能的技能",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=885",
+    "quotes": [
+     {
+      "text": "意味着200%和300%确实是等价的 那也就是说他的技能比例是技能充能的上限 激励比例 而不是和自己一次技能的消耗去做比例",
+      "time": "14:45",
+      "t_start": 885,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "气力比例最高是以总充能 总计力的上限作为百分百 然后这样去算比例",
+      "time": "15:46",
+      "t_start": 946,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "好现在的话他有三倍 他有两倍的",
+      "time": "12:53",
+      "t_start": 773,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "好都充满了",
+      "time": "14:32",
+      "t_start": 872,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动和三技能的球按部署顺序传递吗 按激励比例最高啊",
+      "time": "01:50:23",
+      "t_start": 6623,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "可充能至两次",
+      "time": "08:36",
+      "t_start": 516,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "杏仁就应该有三次",
+      "time": "08:49",
+      "t_start": 529,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "我需要验证他俩在权重上是等同的 那么同帧是最好的办法",
+      "time": "13:50",
+      "t_start": 830,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_033:c01",
+   "text": "涉及对象：冻河二技能的选人\n触发条件：场上有几名可选的干员；冻河自己不会被优先选中\n机制：冻河二技能选人不看技力：先排除已经持有这个效果而不能选的干员，再选部署时间最大（最晚部署）的；同帧部署时选先部署的。",
+   "metadata": {
+    "claim": "冻河二技能选人不看技力：先排除已经持有这个效果而不能选的干员，再选部署时间最大（最晚部署）的；同帧部署时选先部署的。",
+    "subject": "冻河二技能的选人",
+    "condition": "场上有几名可选的干员；冻河自己不会被优先选中",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=1126",
+    "quotes": [
+     {
+      "text": "二技能不看祭礼 但是他看的也是部署时间",
+      "time": "18:46",
+      "t_start": 1126,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "也是部署时间最大",
+      "time": "19:02",
+      "t_start": 1142,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后排除掉那些就是已经有Buff的 他不能选的单位",
+      "time": "19:08",
+      "t_start": 1148,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "排除掉已经有Buff不能选的单位 然后比的是部署时间最大 同逻辑 同帧选先不 同帧选后",
+      "time": "19:17",
+      "t_start": 1157,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "因为动核他是索敌部署时间最大的 索敌最后部署最晚部署 只有同帧才会去优先索敌先部署",
+      "time": "26:51",
+      "t_start": 1611,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "同帧部署优先攻击 先部署",
+      "time": "49:16",
+      "t_start": 2956,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "共和二技能的索敌的话是15秒内攻速加三速 自动触开启技能",
+      "time": "44:18",
+      "t_start": 2658,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "选择的是只选择未持有该级",
+      "time": "44:32",
+      "t_start": 2672,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不会优先选择自己哦 不会优先选择自己",
+      "time": "01:03:43",
+      "t_start": 3823,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c01",
+   "text": "涉及对象：冻河的二技能\n触发条件：二技能自动触发、选到冻河自己时；选人时不会优先选自己\n机制：冻河二技能可以选中冻河自己，给自己加攻速。",
+   "metadata": {
+    "claim": "冻河二技能可以选中冻河自己，给自己加攻速。",
+    "subject": "冻河的二技能",
+    "condition": "二技能自动触发、选到冻河自己时；选人时不会优先选自己",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=1507",
+    "quotes": [
+     {
+      "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+      "time": "25:07",
+      "t_start": 1507,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "虽然他是一个自动触发 但是他也没说这个技能不能对自己生效啊",
+      "time": "25:44",
+      "t_start": 1544,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是他会给自己触发",
+      "time": "28:04",
+      "t_start": 1684,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的",
+      "time": "26:18",
+      "t_start": 1578,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "等一下我会选择自己 不会优先选择自己哦 不会优先选择自己",
+      "time": "01:03:43",
+      "t_start": 3823,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c02",
+   "text": "涉及对象：冻河的二技能\n触发条件：冻河二技能已经给自己加上攻速；选人时不会优先选自己，再次选到自己时才会再加\n机制：冻河二技能给自己加过攻速之后，15秒的攻速效果还在时不会再选自己；效果消失后，才会再次给自己加。",
+   "metadata": {
+    "claim": "冻河二技能给自己加过攻速之后，15秒的攻速效果还在时不会再选自己；效果消失后，才会再次给自己加。",
+    "subject": "冻河的二技能",
+    "condition": "冻河二技能已经给自己加上攻速；选人时不会优先选自己，再次选到自己时才会再加",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=1578",
+    "quotes": [
+     {
+      "text": "他给自己加一轮之后的话 他就不加了 因为这15秒之内是有攻速的 等这15秒之内15秒消失了 你看他又给自己加",
+      "time": "26:18",
+      "t_start": 1578,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+      "time": "25:07",
+      "t_start": 1507,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "不会优先选择自己哦 不会优先选择自己",
+      "time": "01:03:43",
+      "t_start": 3823,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_036:c03",
+   "text": "涉及对象：冻河的二技能\n触发条件：冻河二技能选到冻河自己\n机制：冻河二技能选到冻河自己时，让技能自动开启的那部分没有作用，因为二技能本来就是自动触发；实际只得到15秒的攻速加成，专精三时为+50。",
+   "metadata": {
+    "claim": "冻河二技能选到冻河自己时，让技能自动开启的那部分没有作用，因为二技能本来就是自动触发；实际只得到15秒的攻速加成，专精三时为+50。",
+    "subject": "冻河的二技能",
+    "condition": "冻河二技能选到冻河自己",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=1664",
+    "quotes": [
+     {
+      "text": "他的二技能本来就是自动触发",
+      "time": "27:44",
+      "t_start": 1664,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "然后让自己的技能可以挂机 属于可以挂机这一部分就直接被吃掉了 只有后面的15攻速这个效果 15秒35攻速这个效果啊",
+      "time": "28:07",
+      "t_start": 1687,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "专三五十攻速这个效果咳",
+      "time": "28:20",
+      "t_start": 1700,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "动和二技能有时候会空放 你确定他不是锁自己了吗",
+      "time": "25:07",
+      "t_start": 1507,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_040:c01",
+   "text": "涉及对象：塔露拉的二技能\n触发条件：敌人的攻击自带晕眩，晕眩先于这次伤害结算\n机制：敌人的攻击自带晕眩、先上晕眩再出伤时，这一下触发不了塔露拉二技能，因为出伤时塔露拉已经被晕住。",
+   "metadata": {
+    "claim": "敌人的攻击自带晕眩、先上晕眩再出伤时，这一下触发不了塔露拉二技能，因为出伤时塔露拉已经被晕住。",
+    "subject": "塔露拉的二技能",
+    "condition": "敌人的攻击自带晕眩，晕眩先于这次伤害结算",
+    "category": "状态效果",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=2149",
+    "quotes": [
+     {
+      "text": "二技能触发不了 因为先出晕再出伤是啊",
+      "time": "35:49",
+      "t_start": 2149,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所有带晕的攻击的话都没有办法 因为眩晕状态机不能开技能规则就是这样的",
+      "time": "35:56",
+      "t_start": 2156,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他这个技能还是还是和普通的技能一样 就是眩晕的时候是无法触发的",
+      "time": "01:43:30",
+      "t_start": 6210,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "所以对于大部分带眩晕的怪的话 因为同帧的结算顺序张",
+      "time": "01:43:45",
+      "t_start": 6225,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_041:c01",
+   "text": "涉及对象：塔露拉的二技能\n触发条件：攻击塔露拉的敌人在出伤前已经死亡，伤害仍然打到塔露拉\n机制：敌人在出伤之前死亡，这一下攻击就会丢失来源；塔露拉二技能要到出伤那一帧才锁定来源，这时找不到来源，对来源的反击就打不出去。",
+   "metadata": {
+    "claim": "敌人在出伤之前死亡，这一下攻击就会丢失来源；塔露拉二技能要到出伤那一帧才锁定来源，这时找不到来源，对来源的反击就打不出去。",
+    "subject": "塔露拉的二技能",
+    "condition": "攻击塔露拉的敌人在出伤前已经死亡，伤害仍然打到塔露拉",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=2844",
+    "quotes": [
+     {
+      "text": "果然作为一个有来源的伤害 如果来源丢失的话 就会出现这种问题",
+      "time": "47:24",
+      "t_start": 2844,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "在前额 在出伤之前 敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+      "time": "50:26",
+      "t_start": 3026,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他终究是需要在出伤那一帧 锁定自己的来源在哪的",
+      "time": "50:45",
+      "t_start": 3045,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+      "time": "49:33",
+      "t_start": 2973,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就是一样的 在前欧过程中 敌人死了",
+      "time": "50:16",
+      "t_start": 3016,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_042:c01",
+   "text": "涉及对象：塔露拉的二技能\n触发条件：受伤后二技能已进入持续条（黄条），但攻击来源丢失，反击没有打到人\n机制：塔露拉二技能因为来源丢失而没有打出反击伤害时，仍算已经释放：照样消耗一次充能的技力，庇护和加攻也照常获得。",
+   "metadata": {
+    "claim": "塔露拉二技能因为来源丢失而没有打出反击伤害时，仍算已经释放：照样消耗一次充能的技力，庇护和加攻也照常获得。",
+    "subject": "塔露拉的二技能",
+    "condition": "受伤后二技能已进入持续条（黄条），但攻击来源丢失，反击没有打到人",
+    "category": "技能特例",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=3078",
+    "quotes": [
+     {
+      "text": "放不出来会掉充能啊 因为他只要走了黄条就已经是放出来了 走了黄条就已经是放庇护 已经庇护了这个加工也加工了对吧 该有的东西都有",
+      "time": "51:18",
+      "t_start": 3078,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "他只是没去没去炸人",
+      "time": "51:34",
+      "t_start": 3094,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所以该花的记力是不会少的",
+      "time": "51:39",
+      "t_start": 3099,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "敌人如果死了 那么这一下攻击的话就会丢失来源 丢失来源的话就放不出来",
+      "time": "50:26",
+      "t_start": 3026,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "没有二技能的机制表现复杂度高 二技能需要研究的东西有点多",
+      "time": "49:33",
+      "t_start": 2973,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1AoxW6kEbn_p2_43236066321:vod_wo_20261231_new04_044:c02",
+   "text": "涉及对象：塔露拉三技能的簇火\n触发条件：簇火碰上敌人的那一帧，敌人处于隐匿，或因沉睡等不可选中\n机制：塔露拉三技能的簇火只在碰上敌人的那一刻生效：那一刻敌人处于隐匿或其他不可选中状态，簇火就碰不上它；之后敌人解除隐匿，簇火也不会补上这次碰撞。",
+   "metadata": {
+    "claim": "塔露拉三技能的簇火只在碰上敌人的那一刻生效：那一刻敌人处于隐匿或其他不可选中状态，簇火就碰不上它；之后敌人解除隐匿，簇火也不会补上这次碰撞。",
+    "subject": "塔露拉三技能的簇火",
+    "condition": "簇火碰上敌人的那一帧，敌人处于隐匿，或因沉睡等不可选中",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1AoxW6kEbn?p=2&t=3144",
+    "quotes": [
+     {
+      "text": "理所当然的塔罗拉是打不了隐匿的",
+      "time": "52:24",
+      "t_start": 3144,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这样反应会不会碰撞",
+      "time": "53:42",
+      "t_start": 3222,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不会",
+      "time": "53:46",
+      "t_start": 3226,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不会果然还是碰撞时生效的效果 碰撞时生效的效果",
+      "time": "53:51",
+      "t_start": 3231,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "但是的话如果睡 如果碰撞那一帧不可选中的话 也就挂不上谁",
+      "time": "57:10",
+      "t_start": 3430,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就火就从塔罗拉身后11格出",
+      "time": "01:45:41",
+      "t_start": 6341,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那这个火球这就中间就没差几帧了 火球动不了多少距离 它的碰撞半径有0.5",
+      "time": "56:56",
+      "t_start": 3416,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "AFRICA也可以制造不可选中效果",
+      "time": "54:37",
+      "t_start": 3277,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p2_43236066321.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_049:c01",
+   "text": "涉及对象：塔露拉三技能的簇火\n触发条件：塔露拉的攻击力在三技能期间发生变化时；上线前依据解包结果的说法\n机制：塔露拉三技能的每个簇火，各自在生成那一刻记录塔露拉当时的攻击力，伤害按记录的数值算；簇火飞出去之后攻击力再变，不影响它。",
+   "metadata": {
+    "claim": "塔露拉三技能的每个簇火，各自在生成那一刻记录塔露拉当时的攻击力，伤害按记录的数值算；簇火飞出去之后攻击力再变，不影响它。",
+    "subject": "塔露拉三技能的簇火",
+    "condition": "塔露拉的攻击力在三技能期间发生变化时；上线前依据解包结果的说法",
+    "category": "伤害结算",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1m4xp6VEnL?p=2&t=351",
+    "quotes": [
+     {
+      "text": "火雨强制使用缓存攻击力",
+      "time": "05:51",
+      "t_start": 351,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "该衰减还是会衰减的 缓存攻击力是每次弹道生成时 缓存攻击力是每次弹道生成时缓存",
+      "time": "07:07",
+      "t_start": 427,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "所有火球都是在自己这个弹道生成时吃",
+      "time": "07:25",
+      "t_start": 445,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "这一瞬间的攻击力",
+      "time": "07:39",
+      "t_start": 459,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "不实时检测来源的攻击力 那就是吃不了离线",
+      "time": "08:25",
+      "t_start": 505,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就火就从塔罗拉身后11格出",
+      "time": "01:45:41",
+      "t_start": 6341,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "塔有没有快照 可能他现在确定就是快照 塔现在确定就是快照",
+      "time": "05:35",
+      "t_start": 335,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "解包结果认为就是缓冲攻击力",
+      "time": "05:44",
+      "t_start": 344,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "嗯应该说他和一般技能的区别在于 他打不了离弦",
+      "time": "08:12",
+      "t_start": 492,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     }
+    ],
+    "caveat": "判定基于转写文本，未核听原片音画、未做游戏内实测；官方字幕本身可能有 ASR 讹写。"
+   }
+  },
+  {
+   "id": "vod_expansion:20261231_new04:BV1m4xp6VEnL_p2_43225907623:vod_wo_20261231_new04_063:c01",
+   "text": "涉及对象：塔露拉三技能的簇火\n触发条件：上线前按官方演示视频，画面里簇火打到了大盘鸡（帝国炮火先兆者）\n机制：塔露拉三技能的簇火可以打到空中单位。",
+   "metadata": {
+    "claim": "塔露拉三技能的簇火可以打到空中单位。",
+    "subject": "塔露拉三技能的簇火",
+    "condition": "上线前按官方演示视频，画面里簇火打到了大盘鸡（帝国炮火先兆者）",
+    "category": "索敌",
+    "scope": "entity_mechanism",
+    "scope_zh": "entity_mechanism",
+    "source_layer": "官方AI字幕",
+    "track": "vod_official",
+    "review_status": "agent_verified",
+    "review_zh": "代理核读",
+    "evidence_status": "supported",
+    "confidence": "text-source-supported",
+    "recorded_at": "2026-11-01",
+    "source_url": "https://www.bilibili.com/video/BV1m4xp6VEnL?p=2&t=1500",
+    "quotes": [
+     {
+      "text": "对演示里打到大盘鸡了",
+      "time": "25:00",
+      "t_start": 1500,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "那就是没问题",
+      "time": "25:13",
+      "t_start": 1513,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom"
+     },
+     {
+      "text": "火球可以打到空中单位 可以建设范围内地面单位吗 我不确定火球可不可以打空中单位",
+      "time": "23:43",
+      "t_start": 1423,
+      "transcript_file": "transcripts_txt/BV1m4xp6VEnL_p2_43225907623.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "三技能的话火有一个上下限",
+      "time": "01:45:03",
+      "t_start": 6303,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
+      "window_id": null,
+      "citation_status": "resolved_atom",
+      "role": "corroboration"
+     },
+     {
+      "text": "那就火就从塔罗拉身后11格出",
+      "time": "01:45:41",
+      "t_start": 6341,
+      "transcript_file": "transcripts_txt/BV1AoxW6kEbn_p1_43234361528.txt",
       "window_id": null,
       "citation_status": "resolved_atom",
       "role": "corroboration"

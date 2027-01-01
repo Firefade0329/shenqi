@@ -1,0 +1,39 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_035",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "d17d5e3b4cdf0c003fa9bcc8ed04d5fe50a96540e3d1dc69cba238d69256d11d",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "不能笼统地说“不会打装置”，只是某些装置被鹰角排除了，哪些被排除仍待研究",
+      "verdict": "reject",
+      "reason": "闸门 1、4：没有说是谁的攻击，「哪些被排除了 还是一个待研究的问题」，没有结论；后一句是对鹰角工作量的感想。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "“桥夹”克里夫的那个装置属于被排除、不会被打的装置",
+      "verdict": "pending",
+      "reason": "缺：是谁的攻击或索敌打不到「桥夹那个」。装置应是废热喷口，和 c04 说「非热喷口 能打」互相冲突。PRTS 页面（网页资料）写塔露拉三技能的簇火选不中废热喷口，但可以溅射到。"
+    },
+    {
+      "local_id": "c04",
+      "topic": "热喷口装置能被打",
+      "verdict": "pending",
+      "reason": "缺：是谁打、打到的是直接选中还是溅射，「非热喷口」是不是废热喷口。前面 23:12、23:33 又说“桥夹”关的装置被排除，前后对不上；PRTS 页面（网页资料）写簇火选不中废热喷口，但可以溅射到。"
+    },
+    {
+      "local_id": "c03",
+      "topic": "结晶（主播叫“结晶地板”）不是装置，是敌人类单位。",
+      "verdict": "reject",
+      "reason": "页面已给出：PRTS「塔露拉」页面已把结晶列为敌方单位，主播只是顺口说了一句，没有实测，也没有另外的机制信息。"
+    }
+  ],
+  "review_note": "共 4 条候选：保留 1 条，reject 1 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

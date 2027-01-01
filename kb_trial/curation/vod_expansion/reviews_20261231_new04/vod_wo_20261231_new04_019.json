@@ -1,0 +1,66 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_019",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p1_43234361528",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:41:44Z",
+  "source_sha256": "ad8a67564c5ef67e9c4b1252d5b1ad60b682bdf60c1985d304c8e6a186cec7fa",
+  "verdict": "keep",
+  "claims": [
+    {
+      "local_id": "c01",
+      "claim": "塔露拉二技能的攻击力加成，在敌人命中扣血、触发技能的同一帧就加上。",
+      "subject": "塔露拉二技能的攻击力加成",
+      "condition": "敌人命中塔露拉并触发二技能",
+      "scope": "entity_mechanism",
+      "category": "帧时序",
+      "evidence": [
+        {
+          "text": "命中帧就应该加攻",
+          "t_start": 5863,
+          "t_end": 5866
+        },
+        {
+          "text": "命中扣血帧就应该加攻",
+          "t_start": 5866,
+          "t_end": 5878
+        },
+        {
+          "text": "意味着他在同帧的时候迅速的升了一层 并且降了一层 这才是没有变化的理由",
+          "t_start": 5781,
+          "t_end": 5792
+        }
+      ],
+      "corroboration": [
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "二技能是不是预测的那样 是啊没有什么出入啊",
+          "t_start": 5626,
+          "t_end": 5641
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "哦命中童帧是不加攻防",
+          "t_start": 5740,
+          "t_end": 5747
+        },
+        {
+          "stem": "BV1AoxW6kEbn_p1_43234361528",
+          "text": "就像刚才塔露拉面对一个五攻击间隔的怪",
+          "t_start": 6151,
+          "t_end": 6176
+        }
+      ],
+      "reason": "更正：主播1:35:40先说命中同帧不加攻防，1:36:21发现攻击力没变是因为同一帧里升一层又降一层，改口为命中扣血帧就加攻。用浮士德逐帧看攻击力得出。 自查、依据检查、跨录播核对后修改。",
+      "limitations": [
+        "防御力加成吃不到触发的那次伤害（001/c01），两条不矛盾：同一帧里先结算伤害，再加攻防。",
+        "与 PRTS 页面备注一致（增益于每次技能触发时获得）。",
+        "主播 1:35:40 先说「命中同帧不加攻防」，1:36:21 发现攻击力没变是同一帧里升一层又降一层，1:37:43 改口说「命中帧就应该加攻」，用的是「应该」；以改口后的为准。"
+      ]
+    }
+  ],
+  "excluded": [],
+  "review_note": "1 条保留，0 条排除"
+}

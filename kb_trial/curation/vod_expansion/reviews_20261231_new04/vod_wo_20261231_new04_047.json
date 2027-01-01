@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_047",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "2cef0b2a7b178e5b2b9c2a3ceb1d185a19bdebc49b8543280d322dfb382eda85",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉三技能的火雨优先在地图边缘生成，若地图边缘距自身超过11格，则在自己身后11格处生成",
+      "verdict": "reject",
+      "reason": "与同批 023/c01 重复；这里是主播在念 PRTS 页面备注，并抱怨备注没说明白。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "火雨各行列生成坐标不一致，是因为地图边缘不齐，例如生息演算的地图可以不是长方形",
+      "verdict": "reject",
+      "reason": "主播解读 PRTS 页面备注，没有实测；页面已写明每行／列独立检查距离，所以坐标可能不一致，没有新增规则。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

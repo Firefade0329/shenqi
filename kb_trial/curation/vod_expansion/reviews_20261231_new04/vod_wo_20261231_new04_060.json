@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_060",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "31ed089a6841da78714d92ad54c8059574a2c72aacbf2616dc4fb4085b7020b5",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "PRTS标注的敌人移速是移速属性值，数值相当于二倍速下的格每秒",
+      "verdict": "reject",
+      "reason": "库内已有：qq_expansion:w000127:c01（属性移速 1 对应每秒 0.5 格）、qq_expansion:w000573:c02。「二倍速」的说法主播自己随后也不认可。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "移速属性与实际速度的换算来自地图文件里写的一个参数，目前没有改过，本质上与倍速无关",
+      "verdict": "reject",
+      "reason": "库内已有：qq_expansion:w000127:c01 写明地图 json 里的移速倍率参数至今都是 0.5。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 2 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

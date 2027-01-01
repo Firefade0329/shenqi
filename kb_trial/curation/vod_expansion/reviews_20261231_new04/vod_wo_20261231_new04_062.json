@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_062",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "3f5c2336e960bfa65ae7984c903a7b97318caf73687c2ec3979d70eaeea5d7df",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉的足迹是地块上的Buff类持续伤害，不受该格有没有部署单位影响；酒神的囚笼是部署召唤物，两者不互斥，足迹可以在囚笼处生成",
+      "verdict": "pending",
+      "reason": "缺：上线后的实测。这是上线前按效果类型推的，拿黍类比时说的是「不会吧」；PRTS 页面（网页资料）只写足迹留在可通行地面，没提已有召唤物的格子。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "召唤物与召唤物之间会互斥，地块Buff之间不互斥",
+      "verdict": "reject",
+      "reason": "说得过宽：没有说明是哪类 Buff、互斥指什么；库内 qq_expansion:w000385:c01 写不同名或不同源的效果取最高，与「Buff之间不互斥」对不上。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 1 条，pending 1 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

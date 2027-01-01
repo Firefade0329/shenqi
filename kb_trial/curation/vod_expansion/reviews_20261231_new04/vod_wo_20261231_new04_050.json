@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_050",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "b6677559c4616aa1aa1195e5bd84cecef23b5b841857a0a133f6c570c4154731",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉三技能火雨不实时检测来源的攻击力，所以吃不了离弦；离弦要求弹道实时检测来源攻击力，例如普攻出手后开技能加攻，让普攻吃到加攻",
+      "verdict": "reject",
+      "reason": "吃不了离弦就是 049/c01「不实时取攻击力」的另一种说法，已并入 049/c01；离弦的定义库内已有 vod_b2_348:c01、c02。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

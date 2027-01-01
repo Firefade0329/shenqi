@@ -1,0 +1,21 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_058",
+  "batch": "20261231_new04",
+  "stem": "BV1m4xp6VEnL_p2_43225907623",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "5166aba17915b0f70e96a3b9759cba021458b01413d3eda84a82b4a3239bf298",
+  "verdict": "reject",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "塔露拉三技能火雨不能吃攻速",
+      "verdict": "reject",
+      "reason": "上线前的说法，没有实测；PRTS 页面已写明簇火发射间隔固定为 80 帧（过载 60 帧），不受塔露拉当前状态影响，没有新增信息。间隔的实测见同批 024/c01。"
+    }
+  ],
+  "review_note": "共 1 条候选：保留 0 条，reject 1 条，pending 0 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}

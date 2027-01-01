@@ -1,0 +1,27 @@
+{
+  "workorder_id": "vod_wo_20261231_new04_043",
+  "batch": "20261231_new04",
+  "stem": "BV1AoxW6kEbn_p2_43236066321",
+  "reviewer_model": "claude-opus-5-6",
+  "prompt_file": "kb_trial/curation/vod_expansion/PROMPT.md",
+  "prompt_sha256": "149f26c3f42dac677a94540bcf35438ded4be316a2e694d62bb6fec755eb806b",
+  "reviewed_at": "2026-12-31T23:40:28Z",
+  "source_sha256": "32d7897220b500f722c27813e84feef3062ea10d0707893ffbf76f27fd2277a5",
+  "verdict": "pending",
+  "claims": [],
+  "excluded": [
+    {
+      "local_id": "c01",
+      "topic": "无来源伤害不会触发塔露拉二技能；有来源的伤害若来源被某种机制清除，则会出现反击放不出的情况",
+      "verdict": "pending",
+      "reason": "缺：「无来源伤害不会触发」不会触发的是二技能，还是上一句说的「这种问题」。PRTS 页面（网页资料）写塔露拉二技能可由无来源伤害触发，直接读成二技能不触发就和页面相反。后半句（来源被清掉则反击放不出）已在 041/c01。"
+    },
+    {
+      "local_id": "c02",
+      "topic": "小水炮之类装置类单位的伤害有来源，但来源不可选中",
+      "verdict": "pending",
+      "reason": "缺：「小水炮」是哪个装置，prts_entities.json 里对不上，也可能是同场 P1 1:02 到 1:04 测的弩炮的听写。结论（有来源但来源不可选中）可以解释同批 010/c01「触发了但没有反应」；库内 20261226_backlog05_060:c01 已有「反伤选不中装置」（多萝西地雷）。"
+    }
+  ],
+  "review_note": "共 2 条候选：保留 0 条，reject 0 条，pending 2 条。只核对了逐字稿文本，未核听音频、未看画面。"
+}
