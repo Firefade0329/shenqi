@@ -76,7 +76,7 @@
 | `kb_trial/curation/qq_expansion/audit_decisions_b3.json` | 阶段三 b3 批 386 条候选的逐条裁定（含 `faultcheck` 段） |
 | `kb_trial/curation/qq_expansion/review_impact_manifest_b3.json` | b3 批 260 工单的读源影响清单（含交付文本逐 seq 复核） |
 
-**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->bc98a33389727016519079cd72ca9f61fa91d9b6c42d6f17f5b3d28b565d142a<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
+**最终 sha256**（LF 口径）：<!-- stat:curated_sha256 -->4699c8b6a57825bfbc8895420eb43b40b693e386d468790ac3c6025d5be8c5a8<!-- /stat -->（2026-09-23 时点为 `9e5a44652bc80941b014c96dd051b56029bd8566a119d9cf93632cd12912f35d`）
 
 ### 数字（全部由最终 JSON 直接统计得出）
 
@@ -94,19 +94,19 @@
 | QQ 轨按批次（`origin.card_section`） | QQ扩展(阶段四b4批) 458、QQ扩展(阶段三b3批) 302、QQ扩展(阶段二试批) 29、早期QQ窗口卡(window:*) 8 |
 | `review.status` | agent_verified 3018、user_verified 16 |
 | `evidence_review.status` | supported 2994、inherited_verified 40 |
-| `scope` | universal 1103、entity_mechanism 1008、general_mechanism 777、instance 145、未标注 1 |
+| `scope` | universal 1033、entity_mechanism 1026、general_mechanism 816、instance 158、未标注 1 |
 | 类别 `category` | 437 种（其中 258 种仅 1 条）；前 10：帧时序 414、寻路 409、索敌 326、位移 301、伤害结算 267、状态效果 167、技能特例 97、帧时序与计时器 77、干员机制 40、拆包数据 30 |
 | 含 `derived_text_repairs` 的条目 | 75 |
-| 修订过的条目（`revisions`） | 954 |
+| 修订过的条目（`revisions`） | 1123 |
 | 引文出自他人视频的条目（`attribution`） | 100 |
 | 矛盾已定取舍的条目（`conflict`） | 19 |
-| 标了重复的条目（`duplicate`） | 325 |
+| 标了重复的条目（`duplicate`） | 528 |
 | 隔离（`curation/curated_staging.json`） | 6 |
 | 黑话词表 `glossary.json` | 2099 条（`short_def` 76、`mechanic_def` 50） |
 | 分P字幕状态 | 有字幕 215、确认无字幕 29 |
 | 逐字稿 / 清洗字幕 / 原始字幕 | 215 / 215 / 215 个分P文件 |
-| `curated_high_quality.json` sha256（LF） | `bc98a33389727016519079cd72ca9f61fa91d9b6c42d6f17f5b3d28b565d142a` |
-| 同上（CRLF 工作区口径） | `8ef39388ea88dc0a5214e8fb778d2c2a462fcdc8d9d80894fe79a5b2c49ab717` |
+| `curated_high_quality.json` sha256（LF） | `4699c8b6a57825bfbc8895420eb43b40b693e386d468790ac3c6025d5be8c5a8` |
+| 同上（CRLF 工作区口径） | `5f1ea3b2da447d7dc88c47a2960b0bc02c2ee8fd49e85dca6eb937d8bed135bd` |
 <!-- stats:end -->
 
 **2026-09-23 时点记录**（保留原样，供对照）：
